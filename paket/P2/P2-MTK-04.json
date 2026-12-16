@@ -1,0 +1,163 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-04",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Kehadiran Empat Kelas",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Bima adalah ketua OSIS. Setiap bulan ia mencatat tingkat kehadiran siswa di empat kelas VII. Hasil pencatatan bulan ini disajikan dalam tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 340\">\n<g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"760\" height=\"308\" rx=\"12\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<rect x=\"20\" y=\"20\" width=\"760\" height=\"60\" rx=\"12\" fill=\"#1E1B4B\"/>\n<text x=\"60\" y=\"60\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\">Kelas</text>\n<text x=\"590\" y=\"60\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Tingkat kehadiran</text>\n<g id=\"baris-A\"><rect x=\"20\" y=\"80\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"122\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Kelas VII-A</text></g><g id=\"kehadiran-A\"><text x=\"590\" y=\"122\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">7/8</text></g>\n<g id=\"baris-B\"><rect x=\"20\" y=\"142\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"184\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Kelas VII-B</text></g><g id=\"kehadiran-B\"><text x=\"590\" y=\"184\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">0,86</text></g>\n<g id=\"baris-C\"><rect x=\"20\" y=\"204\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"246\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Kelas VII-C</text></g><g id=\"kehadiran-C\"><text x=\"590\" y=\"246\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">88%</text></g>\n<g id=\"baris-D\"><rect x=\"20\" y=\"266\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"308\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Kelas VII-D</text></g><g id=\"kehadiran-D\"><text x=\"590\" y=\"308\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">4/5</text></g>\n<rect id=\"kol-kehadiran\" x=\"430\" y=\"80\" width=\"320\" height=\"248\" fill=\"none\"/></g>\n</svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima akan memberikan penghargaan kepada satu kelas dengan kehadiran terbaik."
+   }
+  ],
+  "pertanyaan": "Penghargaan diberikan kepada kelas dengan tingkat kehadiran tertinggi. Kelas yang mendapat penghargaan adalah ....",
+  "opsi": [
+   {"huruf": "A", "teks": "Kelas VII-A"},
+   {"huruf": "B", "teks": "Kelas VII-B"},
+   {"huruf": "C", "teks": "Kelas VII-C"},
+   {"huruf": "D", "teks": "Kelas VII-D"}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [{"jeda": 4, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari yang tertinggi",
+    "narasi": "Kita cari dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Kita diminta mencari kelas dengan tingkat kehadiran yang paling tinggi.",
+      "tanda": [{"kutip": "tingkat kehadiran tertinggi", "alat": "garis", "label": "SYARAT"}],
+      "tulis": [{"teks": "Cari kehadiran TERTINGGI", "warna": "biru"}]
+     },
+     {
+      "narasi": "Perhatikan tabelnya. Bentuk angkanya berbeda-beda: ada pecahan, desimal, dan persen. Jadi tidak bisa langsung dibandingkan.",
+      "tanda": [{"svg": "tabel", "alat": "sorot", "label": "DATA"}],
+      "tulis": ["Bentuk beda → samakan dulu"]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Samakan bentuknya",
+    "langkah": "Hitung",
+    "ringkas": "Ubah semua ke desimal",
+    "narasi": "Kita ubah semua data menjadi bilangan desimal.",
+    "butir": [
+     {
+      "narasi": "Desimal paling mudah dibandingkan, jadi semua kita ubah ke bentuk desimal.",
+      "tanda": [{"svg": "kol-kehadiran", "alat": "sorot", "label": "BENTUK BEDA"}],
+      "tulis": ["Semua → desimal"]
+     },
+     {
+      "narasi": "Pecahan diubah dengan membagi pembilang oleh penyebut. Tujuh dibagi delapan hasilnya nol koma delapan tujuh lima. Empat dibagi lima hasilnya nol koma delapan.",
+      "tanda": [
+       {"svg": "kehadiran-A", "alat": "sorot", "label": "PECAHAN"},
+       {"svg": "kehadiran-D", "alat": "sorot", "label": "PECAHAN"}
+      ],
+      "tulis": ["A: 7/8 = 7 ÷ 8 = 0,875", "D: 4/5 = 4 ÷ 5 = 0,8"]
+     },
+     {
+      "narasi": "Persen berarti per seratus. Delapan puluh delapan persen sama dengan delapan puluh delapan dibagi seratus, yaitu nol koma delapan delapan.",
+      "tanda": [{"svg": "kehadiran-C", "alat": "lingkar", "label": "PERSEN"}],
+      "tulis": ["C: 88% = 88 ÷ 100 = 0,88"]
+     },
+     {
+      "narasi": "Sekarang samakan banyak angka di belakang koma menjadi tiga, lalu bandingkan dari kiri. Yang terbesar adalah nol koma delapan delapan nol, milik kelas C.",
+      "tanda": [{"svg": "kehadiran-C", "alat": "stabilo", "label": "TERTINGGI"}],
+      "tulis": [
+       "A 0,875 · B 0,860",
+       "C 0,880 · D 0,800",
+       {"teks": "0,880 > 0,875 > 0,860 > 0,800 → C tertinggi", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Sekarang kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Kelas A kehadirannya nol koma delapan tujuh lima. Memang besar, tetapi masih lebih kecil dari nol koma delapan delapan.",
+      "tanda": [{"opsi": "A", "benar": false, "catatan": "0,875 < 0,88"}]
+     },
+     {
+      "narasi": "Kelas B kehadirannya nol koma delapan enam. Masih di bawah kelas C.",
+      "tanda": [{"opsi": "B", "benar": false, "catatan": "0,86 < 0,88"}]
+     },
+     {
+      "narasi": "Kelas C kehadirannya delapan puluh delapan persen, yaitu nol koma delapan delapan. Ini yang paling tinggi.",
+      "tanda": [{"opsi": "C", "benar": true, "catatan": "0,88 paling tinggi"}]
+     },
+     {
+      "narasi": "Kelas D kehadirannya empat per lima, yaitu nol koma delapan. Ini yang paling rendah.",
+      "tanda": [{"opsi": "D", "benar": false, "catatan": "0,8 paling rendah"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan menilai dari bentuk",
+    "narasi": "Ini kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang langsung memilih pecahan tujuh per delapan, karena terlihat besar. Padahal bentuknya berbeda dan belum dibandingkan.",
+      "tulis": [{"teks": "✗ 7/8 pasti terbesar (hanya terlihat besar)", "warna": "merah"}]
+     },
+     {
+      "narasi": "Yang benar, samakan dulu semuanya menjadi desimal, lalu bandingkan dari angka paling kiri.",
+      "tulis": [{"teks": "✓ 0,875 vs 0,880 → 7 < 8", "warna": "hijau"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Samakan bentuk dulu",
+    "narasi": "Jadi jawabannya C, yaitu kelas tujuh C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membandingkan pecahan, desimal, dan persen. Tipsnya, ubah semuanya ke desimal, lalu bandingkan dari kiri.",
+      "tulis": [
+       {"teks": "Jawaban: C · Kelas VII-C", "warna": "biru"},
+       "Konsep: membandingkan pecahan, desimal, persen",
+       {"teks": "Tips: ubah semua ke desimal, banding dari kiri", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

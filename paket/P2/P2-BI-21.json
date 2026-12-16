@@ -1,0 +1,148 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-21",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 21,
+ "subelemen": "Merefleksikan pengetahuan baru dari teks",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": ["Benar", "Salah"],
+ "kunci": ["Salah", "Salah", "Benar"],
+ "judul": "Rudy dan Pesawat dari Parepare",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Rudy dan Pesawat dari Parepare"},
+   {"tipe": "paragraf", "teks": "Bacharuddin Jusuf Habibie lahir di Parepare, Sulawesi Selatan, pada 25 Juni 1936. Keluarganya memanggilnya Rudy. Ayahnya, Alwi Abdul Jalil Habibie, adalah seorang ahli pertanian. Ibunya, R.A. Tuti Marini Puspowardojo, berasal dari Yogyakarta."},
+   {"tipe": "paragraf", "teks": "Sejak kecil, Rudy gemar membaca dan senang berkuda. Setiap ada pesawat melintas di langit Parepare, ia berhenti bermain. Ia menengadah sampai suara mesinnya menghilang."},
+   {"tipe": "paragraf", "teks": "“Ayah, bagaimana pesawat bisa terbang?” tanya Rudy suatu sore. Ayahnya tidak langsung menjawab. Ia mengambil selembar kertas dan mengajak Rudy melipatnya menjadi pesawat-pesawatan."},
+   {"tipe": "paragraf", "teks": "“Kalau ingin tahu, coba dulu, lalu amati,” kata Ayah dengan sabar. Rudy menerbangkan kertas itu berkali-kali. Setiap kali jatuh, ia memperbaiki lipatannya tanpa mengeluh. Kakaknya justru cepat bosan dan memilih bermain di halaman."},
+   {"tipe": "paragraf", "teks": "Ayah Rudy lebih suka mengajak anak-anaknya mencoba sendiri daripada langsung memberi jawaban. Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh."},
+   {"tipe": "paragraf", "teks": "Pada usia empat belas tahun, Rudy kehilangan ayahnya. Keluarga mereka lalu pindah ke Bandung. Rudy belajar semakin giat dan tidak melupakan cita-citanya."},
+   {"tipe": "paragraf", "teks": "Cita-cita itu akhirnya terwujud. Rudy belajar teknik penerbangan di Jerman dan menjadi ahli pesawat terbang. Pada 10 Agustus 1995, pesawat N250 rancangan IPTN yang digagasnya terbang perdana di Bandung. Tanggal itu kini diperingati sebagai Hari Kebangkitan Teknologi Nasional."},
+   {"tipe": "paragraf", "teks": "Dari langit Parepare, perjalanan panjang Habibie dimulai."}
+  ],
+  "pertanyaan": "Setelah membaca teks tersebut, bagaimana pengetahuan dari kisah Rudy dapat diterapkan dalam kehidupan sehari-hari? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Seseorang hanya bisa meraih cita-cita besar jika orang tuanya ahli di bidang yang sama.",
+   "Saat percobaan pertama gagal, sebaiknya berhenti dan mencari kegiatan lain agar tidak membuang waktu.",
+   "Rasa ingin tahu dapat dilatih dengan mencoba dan mengamati sendiri hal-hal sederhana di sekitar kita."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka", "judul": "Soal nomor 21", "langkah": "Soal", "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [{"jeda": 7, "narasi": ""}]
+   },
+   {
+    "jenis": "baca", "judul": "Pengetahuan baru", "langkah": "Pahami", "ringkas": "Pakai info dari teks",
+    "narasi": "Kita hubungkan pengetahuan dari teks dengan tindakan sehari-hari.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan pengetahuan dari teks. Kalau bertentangan, atau terlalu mutlak, pernyataannya salah.",
+      "tulis": [
+       {"teks": "BENAR = sesuai pengetahuan dari teks", "warna": "hijau"},
+       {"teks": "SALAH = bertentangan / terlalu mutlak", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan", "judul": "Pernyataan 1", "langkah": "P1", "ringkas": "Orang tua se-bidang?",
+    "narasi": "Pernyataan satu: cita-cita besar hanya bisa diraih jika orang tua ahli di bidang yang sama.",
+    "sasaran": {"pernyataan": 1},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah bidang ayah Rudy sama dengan bidang yang ditekuni Rudy?",
+      "tanda": [{"pernyataan": 1, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Ayah Rudy ahli pertanian, sedangkan Rudy menjadi ahli pesawat terbang. Bidangnya berbeda, tetapi Rudy tetap berhasil.",
+      "tanda": [
+       {"kutip": "adalah seorang ahli pertanian", "alat": "stabilo", "label": "AYAH: PERTANIAN"},
+       {"kutip": "Rudy belajar teknik penerbangan di Jerman dan menjadi ahli pesawat terbang", "alat": "stabilo", "label": "RUDY: PESAWAT"}
+      ]
+     },
+     {
+      "narasi": "Kata hanya membuat pernyataan ini terlalu mutlak dan bertentangan dengan teks. Jadi pernyataan satu: salah.",
+      "tanda": [{"jawab": 1, "label": "Salah", "catatan": "bidang ayah berbeda"}]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan", "judul": "Pernyataan 2", "langkah": "P2", "ringkas": "Gagal, lalu berhenti?",
+    "narasi": "Pernyataan dua: saat percobaan pertama gagal, sebaiknya berhenti dan mencari kegiatan lain.",
+    "sasaran": {"pernyataan": 2},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa yang dilakukan Rudy ketika pesawat kertasnya jatuh?",
+      "tanda": [{"pernyataan": 2, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Setiap kali kertasnya jatuh, Rudy memperbaiki lipatannya tanpa mengeluh. Ia tidak berhenti seperti kakaknya.",
+      "tanda": [
+       {"kutip": "Setiap kali jatuh, ia memperbaiki lipatannya tanpa mengeluh.", "alat": "stabilo", "label": "GAGAL, COBA LAGI"},
+       {"kutip": "memilih bermain di halaman", "alat": "coret", "label": "BUKAN CONTOH"}
+      ]
+     },
+     {
+      "narasi": "Pengetahuan dari teks justru mengajarkan untuk mencoba lagi. Jadi pernyataan dua: salah.",
+      "tanda": [{"jawab": 2, "label": "Salah", "catatan": "gagal → perbaiki, coba lagi"}]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan", "judul": "Pernyataan 3", "langkah": "P3", "ringkas": "Melatih rasa ingin tahu",
+    "narasi": "Pernyataan tiga: rasa ingin tahu dapat dilatih dengan mencoba dan mengamati sendiri hal-hal sederhana.",
+    "sasaran": {"pernyataan": 3},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana rasa ingin tahu Rudy bisa terus tumbuh?",
+      "tanda": [{"pernyataan": 3, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Ayah mengajak Rudy mencoba dan mengamati dengan kertas sederhana. Teks menyebut kebiasaan itu membuat rasa ingin tahunya terus tumbuh.",
+      "tanda": [
+       {"kutip": "coba dulu, lalu amati", "alat": "stabilo", "label": "COBA & AMATI"},
+       {"kutip": "Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh.", "alat": "stabilo", "label": "HASIL KEBIASAAN"}
+      ]
+     },
+     {
+      "narasi": "Pernyataan ini sesuai dengan pengetahuan dari teks. Jadi pernyataan tiga: benar.",
+      "tanda": [{"jawab": 3, "label": "Benar", "catatan": "mencoba melatih rasa ingin tahu"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan", "judul": "Awas jebakan", "langkah": "Jebakan", "ringkas": "Kata hanya = mutlak",
+    "narasi": "Pernyataan satu paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kedengarannya masuk akal kalau anak mengikuti bidang orang tuanya. Padahal teks menunjukkan sebaliknya. Waspadai kata mutlak seperti hanya.",
+      "tulis": [
+       {"teks": "✗ cita-cita harus se-bidang orang tua", "warna": "merah"},
+       {"teks": "✓ cita-cita lahir dari rasa ingin tahu dan usaha", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab", "judul": "Jawaban", "langkah": "Jawaban", "ringkas": "Terapkan info dari teks",
+    "narasi": "Jadi jawabannya: salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan pengetahuan dari teks. Tipsnya, cari dulu bukti di teks, lalu waspadai kata yang terlalu mutlak.",
+      "tulis": [
+       {"teks": "Jawaban: S · S · B", "warna": "biru"},
+       "Konsep: refleksi pengetahuan baru",
+       {"teks": "Tips: cari bukti, waspadai kata mutlak", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

@@ -1,0 +1,238 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-05",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 5,
+ "subelemen": "Menjelaskan kelogisan hubungan sebab-akibat",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Membuat Ecobrick",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "MEMBUAT ECOBRICK"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ecobrick adalah botol plastik bekas yang diisi padat dengan sampah plastik bersih dan kering. Ecobrick dapat disusun menjadi kursi, meja, atau dinding taman. Dengan cara ini, sampah plastik tidak dibuang sembarangan atau dibakar. Selain itu, kegiatan ini melatih kita memanfaatkan barang bekas. Membuatnya mudah dan dapat dilakukan di rumah atau sekolah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: 1. Botol plastik bekas berukuran 600 mililiter; 2. Sampah plastik bersih, misalnya bungkus makanan ringan; 3. Gunting; 4. Tongkat kayu atau bambu; 5. Timbangan dapur."
+   },
+   {
+    "tipe": "judul",
+    "teks": "LANGKAH MEMBUAT ECOBRICK"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "1. KUMPULKAN SAMPAH. Kumpulkan sampah plastik, lalu jemur sampai benar-benar kering. Plastik yang basah dapat menyebabkan jamur tumbuh di dalam botol. Jangan memasukkan sampah organik."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "2. POTONG PLASTIK. Gunting sampah plastik menjadi potongan kecil agar mudah dimasukkan ke dalam botol."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "3. ISI BOTOL. Pastikan botol dalam keadaan bersih dan kering. Masukkan potongan plastik sedikit demi sedikit ke dalam botol."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "4. PADATKAN. Setiap kali menambah plastik, tekan dan tumbuk isinya dengan tongkat. Lakukan sampai botol keras dan tidak bisa ditekan lagi. Isi yang padat membuat ecobrick kuat dijadikan bahan kursi atau meja."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "5. TIMBANG. Timbang botol yang sudah penuh. Ecobrick berukuran 600 mililiter sebaiknya memiliki berat sedikitnya 200 gram. Botol yang lebih ringan berarti isinya belum cukup padat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "6. TUTUP BOTOL. Tutup botol rapat-rapat. Ecobrick siap disusun menjadi perabot."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 520' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><g id=\"langkah-1\"><rect x='20' y='20' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='95' r='36' fill='#2e7d32'/><text x='75' y='108' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>1</text><text x='130' y='85' font-size='30' font-weight='bold' fill='#1b3d1d'>KUMPULKAN</text><text x='130' y='125' font-size='26' fill='#1b3d1d'>Jemur sampai kering</text></g><g id=\"langkah-2\"><rect x='460' y='20' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='95' r='36' fill='#2e7d32'/><text x='515' y='108' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>2</text><text x='570' y='85' font-size='30' font-weight='bold' fill='#1b3d1d'>POTONG</text><text x='570' y='125' font-size='26' fill='#1b3d1d'>Gunting jadi kecil</text></g><g id=\"langkah-3\"><rect x='20' y='190' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='265' r='36' fill='#2e7d32'/><text x='75' y='278' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>3</text><text x='130' y='255' font-size='30' font-weight='bold' fill='#1b3d1d'>ISI BOTOL</text><text x='130' y='295' font-size='26' fill='#1b3d1d'>Isi sedikit-sedikit</text></g><g id=\"langkah-4\"><rect x='460' y='190' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='265' r='36' fill='#2e7d32'/><text x='515' y='278' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>4</text><text x='570' y='255' font-size='30' font-weight='bold' fill='#1b3d1d'>PADATKAN</text><text x='570' y='295' font-size='26' fill='#1b3d1d'>Tumbuk sampai keras</text></g><g id=\"langkah-5\"><rect x='20' y='360' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='435' r='36' fill='#2e7d32'/><text x='75' y='448' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>5</text><text x='130' y='425' font-size='30' font-weight='bold' fill='#1b3d1d'>TIMBANG</text><text x='130' y='465' font-size='26' fill='#1b3d1d'>600 ml: min. 200 g</text></g><g id=\"langkah-6\"><rect x='460' y='360' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='435' r='36' fill='#2e7d32'/><text x='515' y='448' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>6</text><text x='570' y='425' font-size='30' font-weight='bold' fill='#1b3d1d'>TUTUP</text><text x='570' y='465' font-size='26' fill='#1b3d1d'>Tutup rapat-rapat</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keterangan: Sampah organik adalah sampah yang berasal dari makhluk hidup dan mudah membusuk, misalnya sisa makanan."
+   }
+  ],
+  "pertanyaan": "Mengapa sampah plastik harus dijemur sampai kering sebelum dimasukkan ke dalam botol?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Supaya plastik lebih mudah digunting."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar ecobrick menjadi lebih berat."
+   },
+   {
+    "huruf": "C",
+    "teks": "Supaya jamur tidak tumbuh di dalam botol."
+   },
+   {
+    "huruf": "D",
+    "teks": "Agar plastik tidak perlu dipotong kecil."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sebab-akibat",
+    "langkah": "Pahami",
+    "ringkas": "Kenapa harus kering?",
+    "narasi": "Pertanyaan mengapa artinya kita mencari alasan atau sebab.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah alasan sampah plastik harus dijemur sampai kering.",
+      "tanda": [
+       {
+        "kutip": "sampah plastik harus dijemur sampai kering",
+        "alat": "lingkar",
+        "label": "MENCARI ALASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya ada di langkah pertama. Plastik yang basah dapat menyebabkan jamur tumbuh di dalam botol.",
+      "tanda": [
+       {
+        "kutip": "Plastik yang basah dapat menyebabkan jamur tumbuh di dalam botol.",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ],
+      "tulis": [
+       "plastik basah →",
+       {
+        "teks": "jamur tumbuh di dalam botol",
+        "warna": "biru"
+       },
+       "jadi: dijemur sampai kering"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Ada buktinya?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, supaya mudah digunting. Teks tidak menghubungkan menjemur dengan menggunting. Menggunting adalah langkah tersendiri.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, agar ecobrick lebih berat. Berat diperiksa pada langkah menimbang, dan teks tidak menyebut menjemur untuk menambah berat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, supaya jamur tidak tumbuh. Sama dengan alasan di teks, plastik basah dapat menyebabkan jamur.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "= cegah jamur"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, plastik tidak perlu dipotong. Ini bertentangan dengan langkah kedua yang meminta plastik digunting kecil.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       },
+       {
+        "kutip": "Gunting sampah plastik menjadi potongan kecil",
+        "alat": "garis",
+        "label": "LANGKAH KEDUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sebab tertukar langkah lain",
+    "narasi": "Ini jebakan di soal sebab-akibat.",
+    "butir": [
+     {
+      "narasi": "Opsi A, B, dan D memakai langkah lain di teks, yaitu menggunting dan menimbang. Alasan menjemur harus yang tertulis untuk langkah menjemur.",
+      "tulis": [
+       {
+        "teks": "✗ alasan dari langkah lain",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ alasan di langkah yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Mengapa = cari sebab",
+    "narasi": "Jadi jawabannya C, supaya jamur tidak tumbuh di dalam botol.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan sebab dan akibat. Tipsnya, cari kalimat tentang akibat buruk, karena biasanya itu alasan sebuah langkah dilakukan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: hubungan sebab-akibat",
+       {
+        "teks": "Tips: cari akibat buruk di langkahnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

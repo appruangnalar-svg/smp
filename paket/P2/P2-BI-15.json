@@ -1,0 +1,322 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-15",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 15,
+ "subelemen": "Menilai kesesuaian pendukung visual",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Poster Festival Budaya Danau Toba",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Festival Budaya Danau Toba 2027"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiga hari merayakan warisan Batak Toba di tepi danau terbesar di Indonesia."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 352\"><g id=\"tabel-jadwal\" font-size=\"22\"><rect width=\"900\" height=\"352\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0C4A6E\" stroke-width=\"2\"/><rect id=\"kepala-tabel\" width=\"900\" height=\"52\" fill=\"#0C4A6E\"/><text x=\"16\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Hari, Tanggal</text><text x=\"214\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Waktu</text><text x=\"322\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Kegiatan</text><text x=\"648\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Lokasi</text><rect id=\"baris-1\" y=\"52\" width=\"900\" height=\"50\" fill=\"#E0F2FE\"/><rect id=\"baris-2\" y=\"102\" width=\"900\" height=\"50\" fill=\"#FFFFFF\"/><rect id=\"baris-3\" y=\"152\" width=\"900\" height=\"50\" fill=\"#E0F2FE\"/><rect id=\"baris-4\" y=\"202\" width=\"900\" height=\"50\" fill=\"#FFFFFF\"/><rect id=\"baris-5\" y=\"252\" width=\"900\" height=\"50\" fill=\"#E0F2FE\"/><rect id=\"baris-6\" y=\"302\" width=\"900\" height=\"50\" fill=\"#FFFFFF\"/><text x=\"16\" y=\"85\" fill=\"#0F172A\">Jumat, 20 Agu</text><text x=\"214\" y=\"85\" fill=\"#0F172A\">09.00</text><text x=\"322\" y=\"85\" fill=\"#0F172A\">Karnaval Perahu Hias</text><text x=\"648\" y=\"85\" fill=\"#0F172A\">Dermaga Tomok</text><text x=\"16\" y=\"135\" fill=\"#0F172A\">Sabtu, 21 Agu</text><text x=\"214\" y=\"135\" fill=\"#0F172A\">09.00</text><text x=\"322\" y=\"135\" fill=\"#0F172A\">Lokakarya Menenun Ulos</text><text x=\"648\" y=\"135\" fill=\"#0F172A\">Balai Desa Ambarita</text><text x=\"16\" y=\"185\" fill=\"#0F172A\">Sabtu, 21 Agu</text><text x=\"214\" y=\"185\" fill=\"#0F172A\">19.00</text><text x=\"322\" y=\"185\" fill=\"#0F172A\">Pentas Tari Tor-tor</text><text x=\"648\" y=\"185\" fill=\"#0F172A\">Panggung Parbaba</text><text x=\"16\" y=\"235\" fill=\"#0F172A\">Minggu, 22 Agu</text><text x=\"214\" y=\"235\" fill=\"#0F172A\">08.00</text><text x=\"322\" y=\"235\" fill=\"#0F172A\">Lomba Dayung Tradisional</text><text x=\"648\" y=\"235\" fill=\"#0F172A\">Pantai Parbaba</text><text x=\"16\" y=\"285\" fill=\"#0F172A\">Minggu, 22 Agu</text><text x=\"214\" y=\"285\" fill=\"#0F172A\">16.00</text><text x=\"322\" y=\"285\" fill=\"#0F172A\">Pasar Ulos dan Kuliner</text><text x=\"648\" y=\"285\" fill=\"#0F172A\">Lapangan Pangururan</text><text x=\"16\" y=\"335\" fill=\"#0F172A\">Minggu, 22 Agu</text><text x=\"214\" y=\"335\" fill=\"#0F172A\">20.00</text><text x=\"322\" y=\"335\" fill=\"#0F172A\">Penutupan dan Gondang</text><text x=\"648\" y=\"335\" fill=\"#0F172A\">Panggung Parbaba</text><rect id=\"kolom-hari\" x=\"0\" y=\"0\" width=\"206\" height=\"352\" fill=\"none\"/><rect id=\"kolom-waktu\" x=\"206\" y=\"0\" width=\"108\" height=\"352\" fill=\"none\"/><rect id=\"kolom-kegiatan\" x=\"314\" y=\"0\" width=\"326\" height=\"352\" fill=\"none\"/><rect id=\"kolom-lokasi\" x=\"640\" y=\"0\" width=\"260\" height=\"352\" fill=\"none\"/></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Danau Toba, danau terbesar di Indonesia, bukan hanya menyimpan pemandangan yang indah. Di sekelilingnya, masyarakat Batak Toba menjaga tradisi yang diwariskan turun-temurun. Untuk memperkenalkan tradisi itu, Pemerintah Kabupaten Samosir bersama para pegiat budaya menggelar Festival Budaya Danau Toba. Tahun ini festival menampilkan seni pertunjukan, olahraga air, dan kerajinan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Rangkaian Kegiatan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Festival berlangsung pada 20–22 Agustus 2027 di Pulau Samosir. Jadwal lengkap setiap kegiatan dapat dilihat pada tabel di atas. Pengunjung dapat menikmati tari tor-tor yang diiringi musik gondang, menyaksikan lomba dayung perahu tradisional, dan berbelanja di pasar ulos."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Belajar Menenun Ulos"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ulos adalah kain tenun khas Batak yang dibuat dengan tangan. Prosesnya panjang dan membutuhkan ketelitian, sedangkan jumlah penenun muda semakin sedikit. Karena itu, panitia membuka lokakarya menenun ulos. Pengunjung, terutama anak muda, dapat mencoba menenun langsung dengan bimbingan penenun senior dari desa-desa sekitar danau."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Hadir!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Masuk ke semua kegiatan gratis. Penginapan tersedia di sekitar Tomok dan Ambarita, tetapi sebaiknya dipesan jauh hari. Mari datang, menikmati keindahan Danau Toba, dan ikut menjaga budaya Batak agar tetap hidup!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi panitia: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Mengapa dalam poster disertakan tabel jadwal? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Memudahkan pengunjung mengetahui waktu dan tempat setiap kegiatan.",
+   "Membantu pengunjung memilih kegiatan sesuai hari kedatangan.",
+   "Menunjukkan biaya yang harus dibayar pengunjung untuk setiap kegiatan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Perhatikan poster, terutama tabel jadwalnya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Perhatikan tabel",
+    "langkah": "Pahami",
+    "ringkas": "Tabel = isi kolomnya",
+    "narasi": "Kita perhatikan dulu tabel di poster.",
+    "butir": [
+     {
+      "narasi": "Tabel punya empat kolom: hari dan tanggal, waktu, kegiatan, dan lokasi.",
+      "tanda": [
+       {
+        "svg": "kepala-tabel",
+        "alat": "sorot",
+        "label": "ISI TABEL"
+       }
+      ]
+     },
+     {
+      "narasi": "Tabel ini memuat enam kegiatan yang tersebar selama tiga hari.",
+      "tanda": [
+       {
+        "svg": "tabel-jadwal",
+        "alat": "sorot",
+        "label": "JADWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan isi dan fungsi tabel. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi tabel",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak ada di tabel",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Waktu dan tempat?",
+    "narasi": "Pernyataan satu: memudahkan pengunjung mengetahui waktu dan tempat setiap kegiatan.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tabel memuat waktu dan tempat kegiatan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Ada kolom waktu dan kolom lokasi untuk setiap kegiatan.",
+      "tanda": [
+       {
+        "svg": "kolom-waktu",
+        "alat": "sorot",
+        "label": "WAKTU"
+       },
+       {
+        "svg": "kolom-lokasi",
+        "alat": "sorot",
+        "label": "LOKASI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "ada kolom waktu dan lokasi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Sesuai hari?",
+    "narasi": "Pernyataan dua: membantu pengunjung memilih kegiatan sesuai hari kedatangan.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kegiatan di tabel dikelompokkan menurut hari?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Kolom hari dan tanggal memperlihatkan kegiatan tiap hari. Misalnya, pada hari Sabtu ada lokakarya dan tari tor-tor.",
+      "tanda": [
+       {
+        "svg": "kolom-hari",
+        "alat": "sorot",
+        "label": "PER HARI"
+       }
+      ],
+      "tulis": [
+       "Sabtu: lokakarya + tor-tor"
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "kegiatan tersusun per hari"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Ada biaya?",
+    "narasi": "Pernyataan tiga: menunjukkan biaya yang harus dibayar pengunjung untuk setiap kegiatan.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tabel memuat biaya kegiatan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Kolom tabel hanya hari, waktu, kegiatan, dan lokasi. Tidak ada kolom biaya.",
+      "tanda": [
+       {
+        "svg": "kepala-tabel",
+        "alat": "sorot",
+        "label": "TANPA BIAYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kolom: hari, waktu, kegiatan, lokasi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Poster justru menyebut semua kegiatan gratis. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "kutip": "Masuk ke semua kegiatan gratis.",
+        "alat": "stabilo",
+        "label": "GRATIS"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "tidak ada kolom biaya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jadwal bukan daftar harga",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kedengarannya wajar karena poster sering memuat harga. Padahal tabel ini khusus jadwal, jadi isinya harus dicek kolom demi kolom.",
+      "tulis": [
+       {
+        "teks": "✗ poster pasti memuat harga",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek judul kolom satu per satu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Fungsi pendukung visual",
+    "narasi": "Jadi jawabannya: benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai pendukung visual dalam teks. Tipsnya, tanyakan: informasi apa yang disajikan oleh tabel itu?",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
+       "Konsep: fungsi pendukung visual",
+       {
+        "teks": "Tips: lihat judul kolom tabel",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

@@ -1,0 +1,169 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-21",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Putaran Roda Sepeda",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa tinggal di Serang. Setiap pagi ia bersepeda ke sekolah. Roda sepeda Anisa berbentuk lingkaran dengan ukuran seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 520 520\">\n<g id=\"roda\"><circle cx=\"260\" cy=\"260\" r=\"220\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"14\"/><circle cx=\"260\" cy=\"260\" r=\"196\" fill=\"none\" stroke=\"#555\" stroke-width=\"4\"/><line x1=\"84.5\" y1=\"187.3\" x2=\"435.5\" y2=\"332.7\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"84.5\" y1=\"332.7\" x2=\"435.5\" y2=\"187.3\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"187.3\" y1=\"84.5\" x2=\"332.7\" y2=\"435.5\" stroke=\"#555\" stroke-width=\"3\"/><line x1=\"187.3\" y1=\"435.5\" x2=\"332.7\" y2=\"84.5\" stroke=\"#555\" stroke-width=\"3\"/></g>\n<g id=\"diameter\"><line x1=\"40\" y1=\"260\" x2=\"480\" y2=\"260\" stroke=\"#3B82F6\" stroke-width=\"6\"/><rect x=\"190\" y=\"204\" width=\"140\" height=\"42\" fill=\"#fff\"/><text x=\"260\" y=\"236\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">70 cm</text></g>\n<circle cx=\"260\" cy=\"260\" r=\"14\" fill=\"#111\"/>\n</svg>",
+    "lebar": 0.5
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selama perjalanan, roda tersebut berputar 400 kali. Gunakan π = 22/7."
+   }
+  ],
+  "pertanyaan": "Berapa meter jarak rumah Anisa ke sekolah?",
+  "opsi": [
+   {"huruf": "A", "teks": "88 m"},
+   {"huruf": "B", "teks": "440 m"},
+   {"huruf": "C", "teks": "880 m"},
+   {"huruf": "D", "teks": "1.760 m"}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soalnya baik-baik.",
+    "butir": [{"jeda": 4, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soal",
+    "langkah": "Pahami",
+    "ringkas": "Satu putaran = keliling",
+    "narasi": "Kita cari dulu data yang dipakai.",
+    "butir": [
+     {
+      "narasi": "Roda berdiameter tujuh puluh sentimeter dan berputar empat ratus kali. Yang ditanyakan jarak dalam meter.",
+      "tanda": [
+       {"svg": "diameter", "alat": "lingkar", "label": "DIAMETER"},
+       {"kutip": "berputar 400 kali", "alat": "stabilo", "label": "BANYAK PUTARAN"}
+      ],
+      "tulis": [
+       "d = 70 cm · putaran = 400 kali",
+       "Ditanya: jarak (dalam meter)"
+      ]
+     },
+     {
+      "narasi": "Satu kali putaran roda menempuh jarak sebesar keliling roda. Jadi jarak total sama dengan keliling dikali banyak putaran.",
+      "tanda": [
+       {"kutip": "π = 22/7", "alat": "lingkar", "label": "NILAI π"}
+      ],
+      "tulis": [
+       {"teks": "1 putaran = 1 keliling", "warna": "biru"},
+       "Jarak = keliling × banyak putaran"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung jaraknya",
+    "langkah": "Hitung",
+    "ringkas": "Keliling, putaran, satuan",
+    "narasi": "Kita hitung bertahap.",
+    "butir": [
+     {
+      "narasi": "Pertama, keliling roda. Keliling sama dengan pi kali diameter. Dua puluh dua per tujuh dikali tujuh puluh sama dengan dua ratus dua puluh sentimeter.",
+      "tanda": [
+       {"svg": "roda", "alat": "sorot", "label": "KELILING RODA"}
+      ],
+      "tulis": ["K = π × d", "K = 22/7 × 70 = 220 cm"]
+     },
+     {
+      "narasi": "Kedua, kalikan dengan empat ratus putaran. Dua ratus dua puluh kali empat ratus sama dengan delapan puluh delapan ribu sentimeter.",
+      "tulis": ["Jarak = 220 × 400", "Jarak = 88.000 cm"]
+     },
+     {
+      "narasi": "Ketiga, ubah ke meter. Satu meter sama dengan seratus sentimeter, jadi dibagi seratus. Hasilnya delapan ratus delapan puluh meter.",
+      "tulis": [
+       "88.000 : 100 = 880 m",
+       {"teks": "Jarak = 880 m", "warna": "biru"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Sekarang kita cocokkan dengan setiap opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, delapan puluh delapan meter, terjadi kalau delapan puluh delapan ribu sentimeter dibagi seribu. Padahal seratus sentimeter sama dengan satu meter. Salah.",
+      "tanda": [{"opsi": "A", "benar": false, "catatan": "Salah ubah satuan"}],
+      "tulis": ["A: 88.000 : 1.000 = 88 ✗"]
+     },
+     {
+      "narasi": "Opsi B, empat ratus empat puluh meter, terjadi kalau memakai pi kali jari-jari, bukan pi kali diameter. Keliling jadi separuhnya. Salah.",
+      "tanda": [{"opsi": "B", "benar": false, "catatan": "Memakai π × r"}],
+      "tulis": ["B: 22/7 × 35 = 110 cm → 440 m ✗"]
+     },
+     {
+      "narasi": "Opsi C, delapan ratus delapan puluh meter. Sama persis dengan hasil hitungan kita. Benar.",
+      "tanda": [{"opsi": "C", "benar": true, "catatan": "Sesuai hitungan ✓"}],
+      "tulis": [{"teks": "C: 880 m ✓", "warna": "hijau"}]
+     },
+     {
+      "narasi": "Opsi D, seribu tujuh ratus enam puluh meter, terjadi kalau keliling dihitung dua kali pi kali diameter. Dua kali pi hanya dipakai untuk jari-jari, jadi hasilnya dua kali lipat. Salah.",
+      "tanda": [{"opsi": "D", "benar": false, "catatan": "Memakai 2 × π × d"}],
+      "tulis": ["D: 2 × 220 × 400 = 176.000 cm = 1.760 m ✗"]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Diameter atau jari-jari?",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak siswa mencampur rumus keliling, dan lupa mengubah sentimeter ke meter. Ingat, yang diketahui di gambar adalah diameter, bukan jari-jari.",
+      "tulis": [
+       {"teks": "✗ π × r atau 2 × π × d", "warna": "merah"},
+       {"teks": "✓ K = π × d = 2 × π × r", "warna": "hijau"},
+       {"teks": "✓ cm → m: dibagi 100", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Keliling × putaran",
+    "narasi": "Jadi jawabannya C, delapan ratus delapan puluh meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, satu putaran roda sama dengan satu keliling. Tipsnya, hitung keliling dulu, kalikan putaran, lalu ubah satuan.",
+      "tulis": [
+       {"teks": "Jawaban: C", "warna": "biru"},
+       "Konsep: 1 putaran = 1 keliling lingkaran",
+       {"teks": "Tips: K → × putaran → ubah satuan", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

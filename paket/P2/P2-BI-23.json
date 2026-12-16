@@ -1,0 +1,294 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-23",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 23,
+ "subelemen": "Menjelaskan makna bahasa kias",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tepat",
+  "Tidak Tepat",
+  "Tepat"
+ ],
+ "judul": "Subuh di Dermaga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Subuh di Dermaga"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perahu kecil didorong ke air asin,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "lampu minyak bergoyang di haluan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ombak menepuk lambung dengan sabar,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "angin darat mengantar kami ke lautan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jala ditebar, bintang masih menggantung,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tali terasa dingin di telapak tangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah berpesan, laut tak pernah kikir,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "asal kita tahu kapan harus pulang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fajar merekah merah di cakrawala,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "camar-camar berputar mengiringi layar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di dermaga, ibu menunggu dengan senyum,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan ikan perak berlompatan di keranjang."
+   }
+  ],
+  "pertanyaan": "Apa makna larik “laut tak pernah kikir, asal kita tahu kapan harus pulang” pada puisi tersebut? Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan!",
+  "pernyataan": [
+   "Laut selalu memberi hasil kepada nelayan, tetapi nelayan perlu tahu batas.",
+   "Nelayan tidak boleh pulang sebelum keranjangnya penuh dengan ikan.",
+   "Kemurahan laut perlu diimbangi dengan sikap tidak serakah."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bedah larik kias",
+    "langkah": "Pahami",
+    "ringkas": "Kata kias → makna",
+    "narasi": "Bahasa kias kita pahami dari kata yang dipakai dan kalimat di sekitarnya.",
+    "butir": [
+     {
+      "narasi": "Larik yang ditanya terdiri dari dua baris. Keduanya harus dibaca sebagai satu kalimat pesan Ayah.",
+      "tanda": [
+       {
+        "kutip": "Ayah berpesan, laut tak pernah kikir,",
+        "alat": "stabilo"
+       },
+       {
+        "kutip": "asal kita tahu kapan harus pulang.",
+        "alat": "lingkar",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Kikir artinya pelit. Jadi laut tak pernah pelit, artinya laut selalu memberi. Tetapi pemberian itu ada syaratnya, yaitu tahu kapan harus pulang.",
+      "tulis": [
+       "tak pernah kikir → laut selalu memberi",
+       "tahu kapan pulang → tahu batas, tidak serakah",
+       {
+        "teks": "makna: laut murah hati, asal manusia tahu batas",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Tepat kalau maknanya sesuai dengan larik itu. Tidak tepat kalau bertentangan atau menambah hal yang tidak ada.",
+      "tulis": [
+       {
+        "teks": "TEPAT = sesuai makna larik",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK TEPAT = bertentangan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Memberi tapi ada batas?",
+    "narasi": "Pernyataan satu: laut selalu memberi hasil kepada nelayan, tetapi nelayan perlu tahu batas.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah dua bagian pernyataan ini cocok dengan larik?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok. Laut tak pernah kikir berarti laut memberi. Tahu kapan harus pulang berarti tahu batas. Jadi pernyataan satu: tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tepat",
+        "catatan": "memberi + tahu batas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Pulang saat penuh?",
+    "narasi": "Pernyataan dua: nelayan tidak boleh pulang sebelum keranjangnya penuh dengan ikan.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah larik itu meminta nelayan menunggu sampai keranjang penuh?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Larik itu justru meminta nelayan tahu kapan pulang, bukan menunggu sampai penuh. Pernyataan ini bertentangan. Jadi pernyataan dua: tidak tepat.",
+      "tanda": [
+       {
+        "kutip": "asal kita tahu kapan harus pulang.",
+        "alat": "garis",
+        "label": "TAHU BATAS"
+       },
+       {
+        "jawab": 2,
+        "label": "Tidak Tepat",
+        "catatan": "bertentangan dengan larik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Tidak serakah?",
+    "narasi": "Pernyataan tiga: kemurahan laut perlu diimbangi dengan sikap tidak serakah.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tahu kapan pulang sama dengan tidak serakah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Orang yang tahu kapan berhenti tidak mengambil terus tanpa batas. Itu sikap tidak serakah. Jadi pernyataan tiga: tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tepat",
+        "catatan": "tahu berhenti = tak serakah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Gigih ≠ selalu benar",
+    "narasi": "Ini jebakan di soal bahasa kias.",
+    "butir": [
+     {
+      "narasi": "Pernyataan dua terdengar seperti semangat kerja keras. Tetapi makna harus sesuai larik, dan larik ini justru menekankan tahu batas.",
+      "tulis": [
+       {
+        "teks": "✗ terdengar semangat = makna larik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan dengan kata di larik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan larik",
+    "narasi": "Jadi jawabannya: tepat, tidak tepat, tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya makna bahasa kias. Tipsnya, ubah kata kias menjadi arti biasa, lalu cocokkan dengan setiap pernyataan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: T · TT · T",
+        "warna": "biru"
+       },
+       "Konsep: makna bahasa kias",
+       {
+        "teks": "Tips: kata kias → arti biasa → cocokkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

@@ -1,0 +1,197 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-04",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Sampel Buah Naga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth tinggal di Jayapura. Ia membantu pamannya memeriksa empat sampel buah naga dari kebun milik keluarga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap sampel ditimbang, lalu kadar airnya diukur. Hasilnya dicatat Ruth pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 340\">\n<g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"760\" height=\"308\" rx=\"12\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<rect x=\"20\" y=\"20\" width=\"760\" height=\"60\" rx=\"12\" fill=\"#1E1B4B\"/>\n<text x=\"60\" y=\"60\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\">Sampel</text>\n<text x=\"410\" y=\"60\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Berat (gram)</text>\n<text x=\"650\" y=\"60\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Kadar air (mL)</text>\n<g id=\"baris-A\"><rect x=\"20\" y=\"80\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"122\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Sampel A</text></g><g id=\"berat-A\"><text x=\"410\" y=\"122\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">245,6</text></g><g id=\"air-A\"><text x=\"650\" y=\"122\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">187,4</text></g><g id=\"baris-B\"><rect x=\"20\" y=\"142\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"184\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Sampel B</text></g><g id=\"berat-B\"><text x=\"410\" y=\"184\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">245,06</text></g><g id=\"air-B\"><text x=\"650\" y=\"184\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">186,75</text></g><g id=\"baris-C\"><rect x=\"20\" y=\"204\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"246\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Sampel C</text></g><g id=\"berat-C\"><text x=\"410\" y=\"246\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">244,95</text></g><g id=\"air-C\"><text x=\"650\" y=\"246\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">186,7</text></g><g id=\"baris-D\"><rect x=\"20\" y=\"266\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"308\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Sampel D</text></g><g id=\"berat-D\"><text x=\"410\" y=\"308\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">245,5</text></g><g id=\"air-D\"><text x=\"650\" y=\"308\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">190</text></g><rect id=\"kol-berat\" x=\"300\" y=\"80\" width=\"220\" height=\"248\" fill=\"none\"/><rect id=\"kol-air\" x=\"530\" y=\"80\" width=\"240\" height=\"248\" fill=\"none\"/></g>\n</svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth hanya sempat menguji satu sampel pada hari pertama."
+   }
+  ],
+  "pertanyaan": "Ruth akan menguji sampel yang paling ringan dan kadar airnya paling sedikit. Sampel yang diuji Ruth adalah ....",
+  "opsi": [
+   {"huruf": "A", "teks": "Sampel A"},
+   {"huruf": "B", "teks": "Sampel B"},
+   {"huruf": "C", "teks": "Sampel C"},
+   {"huruf": "D", "teks": "Sampel D"}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {"jeda": 4, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua syarat sekaligus!",
+    "narasi": "Kita cari dulu apa yang diminta soal.",
+    "butir": [
+     {
+      "narasi": "Sampel yang dipilih harus memenuhi dua syarat sekaligus: paling ringan dan kadar airnya paling sedikit.",
+      "tanda": [
+       {"kutip": "paling ringan dan kadar airnya paling sedikit", "alat": "garis", "label": "DUA SYARAT"}
+      ],
+      "tulis": [
+       {"teks": "Syarat: berat terkecil DAN air tersedikit", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Datanya ada di tabel ini. Kita bandingkan berat dan kadar airnya.",
+      "tanda": [
+       {"svg": "tabel", "alat": "sorot", "label": "DATA"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Bandingkan datanya",
+    "langkah": "Hitung",
+    "ringkas": "Samakan angka desimal",
+    "narasi": "Kita bandingkan satu per satu.",
+    "butir": [
+     {
+      "narasi": "Pertama, berat. Supaya mudah dibandingkan, samakan banyak angka di belakang koma menjadi dua.",
+      "tanda": [
+       {"svg": "kol-berat", "alat": "sorot", "label": "BERAT"}
+      ],
+      "tulis": [
+       "A 245,60 · B 245,06",
+       "C 244,95 · D 245,50"
+      ]
+     },
+     {
+      "narasi": "Bagian bulatnya dulu. Sampel C dua ratus empat puluh empat, yang lain dua ratus empat puluh lima. Jadi sampel C paling ringan.",
+      "tanda": [
+       {"svg": "berat-C", "alat": "lingkar", "label": "TERINGAN"}
+      ],
+      "tulis": [
+       {"teks": "244 < 245 → C teringan", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Kedua, kadar air. Samakan juga banyak angka di belakang koma menjadi dua.",
+      "tanda": [
+       {"svg": "kol-air", "alat": "sorot", "label": "KADAR AIR"}
+      ],
+      "tulis": [
+       "A 187,40 · B 186,75",
+       "C 186,70 · D 190,00"
+      ]
+     },
+     {
+      "narasi": "Sampel A dan D bulatnya lebih besar, jadi tinggal B dan C. Keduanya seratus delapan puluh enam, jadi lihat desimalnya. Tujuh puluh lebih kecil dari tujuh puluh lima.",
+      "tanda": [
+       {"svg": "air-C", "alat": "lingkar", "label": "AIR TERSEDIKIT"}
+      ],
+      "tulis": [
+       {"teks": "186,70 < 186,75 → C tersedikit", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dua syarat harus lolos",
+    "narasi": "Sekarang kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Sampel A beratnya dua ratus empat puluh lima koma enam, justru yang terberat. Tidak memenuhi.",
+      "tanda": [
+       {"opsi": "A", "benar": false, "catatan": "berat paling besar"}
+      ]
+     },
+     {
+      "narasi": "Sampel B kadar airnya cukup sedikit, tapi beratnya bukan yang paling ringan. Sampel C masih lebih ringan.",
+      "tanda": [
+       {"opsi": "B", "benar": false, "catatan": "bukan yang teringan"}
+      ]
+     },
+     {
+      "narasi": "Sampel C paling ringan dan kadar airnya juga paling sedikit. Dua syarat terpenuhi.",
+      "tanda": [
+       {"opsi": "C", "benar": true, "catatan": "teringan & air tersedikit"}
+      ]
+     },
+     {
+      "narasi": "Sampel D kadar airnya seratus sembilan puluh mililiter, yang terbanyak. Tidak memenuhi.",
+      "tanda": [
+       {"opsi": "D", "benar": false, "catatan": "air paling banyak"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lihat bulatnya dulu!",
+    "narasi": "Ini jebakan paling sering di soal desimal.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mengira dua ratus empat puluh empat koma sembilan lima lebih besar dari dua ratus empat puluh lima koma nol enam, karena sembilan puluh lima lebih besar dari enam.",
+      "tulis": [
+       {"teks": "✗ 244,95 > 245,06 (karena 95 > 6)", "warna": "merah"}
+      ]
+     },
+     {
+      "narasi": "Yang benar, bandingkan bagian bulatnya dulu. Kalau bulatnya beda, desimal tidak perlu dilihat.",
+      "tulis": [
+       {"teks": "✓ 244 < 245 → 244,95 < 245,06", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bulat dulu, lalu desimal",
+    "narasi": "Jadi jawabannya C, sampel C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membandingkan bilangan desimal. Tipsnya, bandingkan bagian bulat dulu, lalu samakan banyak desimal dan bandingkan dari kiri.",
+      "tulis": [
+       {"teks": "Jawaban: C · Sampel C", "warna": "biru"},
+       "Konsep: membandingkan bilangan desimal",
+       {"teks": "Tips: bulat dulu, lalu samakan desimal", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

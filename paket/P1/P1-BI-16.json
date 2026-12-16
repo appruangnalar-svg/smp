@@ -1,0 +1,313 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-16",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 16,
+ "subelemen": "Menjelaskan perubahan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Mapalus di Ladang Opa Tuama",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Mapalus di Ladang Opa Tuama"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Subuh itu, Mama membangunkanku lebih awal. Udara pegunungan Minahasa masih dingin. “Ayo, Noldy, hari ini mapalus di ladang Opa Tuama,” katanya sambil menyiapkan bekal."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku mengeluh. Aku lebih suka bermain gim di rumah daripada berpanas-panasan memetik jagung. Bagiku, mapalus hanya kebiasaan orang tua yang melelahkan. Namun, aku tidak berani membantah Mama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di ladang, dua puluh warga sudah berkumpul. Opa Tuama berdiri di tepi ladang sambil menatap langit yang mendung. “Jagung ini harus selesai dipetik hari ini, sebelum hujan turun besok,” katanya. Ladang itu luas. Opa sudah tua dan tenaganya tidak sebesar dulu. Kalau dikerjakan sendiri, Opa pasti butuh berhari-hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami dibagi menjadi beberapa kelompok. Aku bertugas memetik bersama Kak Rini dan Om Frans. Awalnya tanganku pegal dan aku sering berhenti. Namun, Om Frans bercerita lucu, Kak Rini mengajariku cara memetik yang cepat, dan tawa kami mengalir sepanjang pagi. Tanpa sadar, keranjangku sudah penuh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menjelang tengah hari, seluruh jagung sudah terkumpul di pondok. Opa Tuama menyuguhkan kopi dan pisang goreng untuk semua orang. Tidak ada yang menerima upah. “Sitou timou tumou tou,” kata Opa, “manusia hidup untuk memanusiakan manusia lain.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku tersenyum malu. Ternyata, pekerjaan seberat itu terasa ringan ketika dikerjakan bersama. Mapalus tidak lagi terasa seperti beban. Di perjalanan pulang, aku berjanji pada Mama bahwa aku akan ikut mapalus lagi, dengan senang hati."
+   }
+  ],
+  "pertanyaan": "Bagaimana perubahan sikap tokoh Aku terhadap mapalus dari awal sampai akhir cerita? Tentukan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Pada awal cerita, tokoh Aku menganggap mapalus sebagai kebiasaan yang melelahkan.",
+   "Setelah bekerja bersama warga, tokoh Aku merasa pekerjaan berat menjadi ringan.",
+   "Pada akhir cerita, tokoh Aku tetap enggan mengikuti mapalus."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan awal dan akhir",
+    "narasi": "Kita mulai dari pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Kata kuncinya: perubahan sikap tokoh aku. Artinya kita membandingkan sikapnya di awal dengan sikapnya di akhir cerita.",
+      "tanda": [
+       {
+        "kutip": "perubahan sikap tokoh Aku",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "sikap awal → sikap akhir"
+      ]
+     },
+     {
+      "narasi": "Aturannya: pernyataan benar hanya kalau ada kalimat buktinya. Tanpa bukti, atau bertentangan dengan teks, berarti salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = ada kalimat buktinya",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tanpa bukti / bertentangan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Bagaimana sikap awalnya?",
+    "narasi": "Pernyataan satu: pada awal cerita, tokoh aku menganggap mapalus sebagai kebiasaan yang melelahkan.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah di awal cerita tokoh aku memang menganggap mapalus melelahkan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal cerita, tokoh aku mengeluh ketika diajak ke ladang. Sikapnya jelas enggan.",
+      "tanda": [
+       {
+        "kutip": "Aku mengeluh.",
+        "alat": "stabilo",
+        "label": "SIKAP AWAL"
+       }
+      ],
+      "tulis": [
+       "awal: mengeluh, enggan"
+      ]
+     },
+     {
+      "narasi": "Ia juga menganggap mapalus kebiasaan orang tua yang melelahkan. Ini pandangan tokoh aku di awal cerita.",
+      "tanda": [
+       {
+        "kutip": "mapalus hanya kebiasaan orang tua yang melelahkan",
+        "alat": "stabilo",
+        "label": "PANDANGAN AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Isi kalimat itu sama dengan pernyataan satu. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "sesuai sikap awal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Bagaimana perasaan setelahnya?",
+    "narasi": "Pernyataan dua: setelah bekerja bersama warga, tokoh aku merasa pekerjaan berat menjadi ringan.",
+    "butir": [
+     {
+      "narasi": "Kita cari: bagaimana perasaan tokoh aku setelah ikut bekerja bersama warga?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Menjelang akhir, tokoh aku sendiri menyadari bahwa pekerjaan seberat itu terasa ringan kalau dikerjakan bersama.",
+      "tanda": [
+       {
+        "kutip": "pekerjaan seberat itu terasa ringan ketika dikerjakan bersama",
+        "alat": "stabilo",
+        "label": "PERASAAN AKHIR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "setelah bekerja bersama: terasa ringan",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalimat buktinya ada dan isinya sama. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "ada bukti di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Sikap di akhir cerita",
+    "narasi": "Pernyataan tiga: pada akhir cerita, tokoh aku tetap enggan mengikuti mapalus.",
+    "butir": [
+     {
+      "narasi": "Kita cek: apakah sampai akhir cerita tokoh aku masih enggan ikut mapalus?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di akhir cerita, tokoh aku justru berjanji pada Mama akan ikut mapalus lagi. Sikapnya sudah berubah.",
+      "tanda": [
+       {
+        "kutip": "aku berjanji pada Mama bahwa aku akan ikut mapalus lagi",
+        "alat": "stabilo",
+        "label": "SIKAP AKHIR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "awal: enggan → akhir: mau ikut lagi",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini bertentangan dengan pernyataan tiga. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "akhirnya mau ikut lagi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan campur awal dan akhir",
+    "narasi": "Pernyataan tiga paling mudah menjebak.",
+    "butir": [
+     {
+      "narasi": "Banyak yang memilih benar karena di awal cerita tokoh aku memang enggan. Padahal pernyataan tiga menanyakan sikap di akhir cerita.",
+      "tulis": [
+       {
+        "teks": "✗ \"Awalnya enggan, jadi akhirnya juga enggan\"",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Perubahan sikap berarti ada beda antara awal dan akhir. Jadi cek dulu bagian cerita mana yang ditanyakan.",
+      "tulis": [
+       {
+        "teks": "✓ Tandai dulu: awal atau akhir?",
+        "warna": "hijau"
+       },
+       {
+        "teks": "✓ Cari kalimat bukti di bagian itu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Awal beda dengan akhir",
+    "narasi": "Jadi jawabannya: benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya: perubahan sikap tokoh dari awal ke akhir cerita. Tipsnya, tandai sikap awal dan sikap akhir, lalu bandingkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
+       "Konsep: perubahan sikap tokoh",
+       {
+        "teks": "Tips: bandingkan sikap awal dan akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

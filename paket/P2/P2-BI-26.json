@@ -1,0 +1,270 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-26",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 26,
+ "subelemen": "Menentukan prediksi cerita berdasarkan rangkaian peristiwa (pengandaian)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Hasan di Kongres Pemuda",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Hasan di Kongres Pemuda"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#FEF3C7\"/><rect y=\"250\" width=\"560\" height=\"50\" fill=\"#A8A29E\"/><g id=\"gedung\"><rect x=\"60\" y=\"110\" width=\"260\" height=\"140\" fill=\"#F5F5F4\" stroke=\"#44403C\" stroke-width=\"4\"/><path d=\"M50,110 L190,50 L330,110z\" fill=\"#B91C1C\" stroke=\"#44403C\" stroke-width=\"4\"/><rect x=\"170\" y=\"170\" width=\"40\" height=\"80\" fill=\"#78350F\"/><rect x=\"90\" y=\"140\" width=\"40\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#44403C\" stroke-width=\"3\"/><rect x=\"250\" y=\"140\" width=\"40\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#44403C\" stroke-width=\"3\"/></g><g id=\"buku-catatan\"><rect x=\"360\" y=\"190\" width=\"70\" height=\"55\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"4\"/><path d=\"M395,190 v55\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><path d=\"M372,205 h12 M372,218 h12 M406,205 h14 M406,218 h14\" stroke=\"#64748B\" stroke-width=\"3\"/></g><g id=\"biola\"><ellipse cx=\"480\" cy=\"190\" rx=\"30\" ry=\"38\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"4\"/><rect x=\"474\" y=\"110\" width=\"12\" height=\"50\" fill=\"#78350F\"/><path d=\"M455,185 h50\" stroke=\"#78350F\" stroke-width=\"3\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada 27 Oktober 1928, Hasan melangkah masuk ke sebuah gedung di Batavia. Pemuda dari Bandung itu datang sebagai peserta Kongres Pemuda. Ia tiba dengan kereta api sehari sebelumnya. Ia membawa sebuah buku catatan kecil. Di dalam gedung, ia melihat pemuda dari Jawa, Sumatra, Sulawesi, dan Ambon duduk berdampingan. Pakaian dan logat mereka berbeda-beda. Hasan merasa ragu. \"Mungkinkah kami yang begitu beragam ini bersatu?\" pikirnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kongres dibuka oleh Sugondo Joyopuspito selaku ketua. Selama dua hari, para peserta membahas persatuan, pendidikan, dan kepanduan. Hasan mencatat semua pembicaraan dengan teliti. Pidato para pemuda dari berbagai daerah ia dengarkan dengan saksama. Pada 28 Oktober 1928, rapat penutup berlangsung di gedung di Jalan Kramat. Muhammad Yamin menyerahkan secarik kertas berisi rumusan ikrar kepada ketua. Ikrar itu menyatakan tekad bertanah air satu, berbangsa satu, dan menjunjung bahasa persatuan, yaitu bahasa Indonesia. Para peserta menyetujui rumusan itu dengan penuh semangat. Melihat kebulatan tekad mereka, keraguan Hasan pun lenyap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah itu, W.R. Supratman memainkan lagu \"Indonesia Raya\" dengan biolanya, tanpa syair. Seluruh ruangan hening. Hasan berdiri terpaku, matanya berkaca-kaca. Ia sadar bahwa perbedaan tidak menghalangi mereka untuk bersatu. Malam itu, Hasan menulis di bukunya, \"Kami berbeda, tetapi kami satu.\" Ia bertekad membawa semangat ikrar itu pulang ke Bandung dan menceritakannya kepada teman-temannya. Ia yakin persatuan akan membawa perubahan."
+   }
+  ],
+  "pertanyaan": "Apa yang terjadi jika para peserta tidak menyetujui rumusan ikrar? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Sugondo Joyopuspito tidak akan membuka kongres.",
+   "Hasan akan tetap merasa ragu terhadap persatuan para peserta.",
+   "Hasan tidak akan mencatat pembicaraan kongres."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu ceritanya dan pertanyaan pengandaiannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pengandaian",
+    "langkah": "Pahami",
+    "ringkas": "Sebelum tetap, sesudah berubah",
+    "narasi": "Soal ini bertanya pengandaian. Kita tentukan dulu titik pengandaiannya.",
+    "butir": [
+     {
+      "narasi": "Titik pengandaiannya: para peserta menyetujui rumusan ikrar. Sekarang kita andaikan hal ini tidak terjadi.",
+      "tanda": [
+       {
+        "kutip": "Para peserta menyetujui rumusan itu dengan penuh semangat.",
+        "alat": "stabilo",
+        "label": "TITIK PENGANDAIAN"
+       }
+      ],
+      "tulis": [
+       "andai: ikrar TIDAK disetujui"
+      ]
+     },
+     {
+      "narasi": "Aturannya: peristiwa sebelum titik itu tetap terjadi. Hanya peristiwa sesudahnya yang bisa berubah.",
+      "tulis": [
+       {
+        "teks": "SEBELUM titik = tetap terjadi",
+        "warna": "biru"
+       },
+       {
+        "teks": "SESUDAH titik = bisa berubah",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai pengandaian itu. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai pengandaian",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Pembukaan kongres?",
+    "narasi": "Pernyataan satu: Sugondo Joyopuspito tidak akan membuka kongres.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah pembukaan kongres terjadi sebelum atau sesudah ikrar disetujui?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelum. Kongres sudah dibuka di awal, jauh sebelum ikrar dibahas, dan pengandaian tidak mengubahnya. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "kutip": "Kongres dibuka oleh Sugondo Joyopuspito selaku ketua.",
+        "alat": "stabilo",
+        "label": "TERJADI LEBIH DULU"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "sudah terjadi sebelumnya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Keraguan Hasan?",
+    "narasi": "Pernyataan dua: Hasan akan tetap merasa ragu terhadap persatuan para peserta.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa yang membuat keraguan Hasan lenyap?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Keraguan lenyap karena Hasan melihat kebulatan tekad peserta. Kalau ikrar tidak disetujui, penyebab itu tidak ada. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "kutip": "Melihat kebulatan tekad mereka, keraguan Hasan pun lenyap.",
+        "alat": "stabilo",
+        "label": "SEBAB RAGU LENYAP"
+       },
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "sebab hilangnya ragu tak ada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Mencatat kongres?",
+    "narasi": "Pernyataan tiga: Hasan tidak akan mencatat pembicaraan kongres.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Hasan mencatat sebelum atau sesudah ikrar disetujui?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelum. Hasan mencatat selama kongres, jauh sebelum rapat penutup, dan pengandaian tidak mengubahnya. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "kutip": "Hasan mencatat semua pembicaraan dengan teliti.",
+        "alat": "stabilo",
+        "label": "TERJADI LEBIH DULU"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "mencatat sebelum ikrar disetujui"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang lalu tetap terjadi",
+    "narasi": "Pernyataan satu dan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Ikrar tidak disetujui bukan berarti semuanya batal. Pembukaan kongres dan kegiatan mencatat sudah terjadi sebelumnya.",
+      "tulis": [
+       {
+        "teks": "✗ ikrar gagal → semua batal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ yang sudah terjadi tetap terjadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tandai titik pengandaian",
+    "narasi": "Jadi jawabannya: salah, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan pengandaian. Tipsnya, tandai titik pengandaian, lalu pisahkan peristiwa sebelumnya yang tetap dan sesudahnya yang berubah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · S",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari pengandaian",
+       {
+        "teks": "Tips: sebelum titik tetap, sesudah berubah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

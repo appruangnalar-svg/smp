@@ -1,0 +1,308 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-12",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 12,
+ "subelemen": "Menilai ketepatan ilustrasi dengan isi teks",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Satu Botol untuk Banyak Hari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Satu Botol untuk Banyak Hari"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 560 300'><rect width='560' height='300' rx='14' fill='#FEF3C7'/><g id=\"kantin\"><rect x='190' y='12' width='180' height='40' rx='8' fill='#F59E0B' stroke='#92400E' stroke-width='2'/><text x='280' y='40' font-size='24' font-weight='bold' text-anchor='middle' fill='#111'>KANTIN</text></g><g id=\"laki-1\"><rect x='106' y='154' width='88' height='110' rx='26' fill='#3B82F6'/><circle cx='150' cy='110' r='38' fill='#FCD9B6' stroke='#B45309' stroke-width='2'/><path d='M118,98 q32,-34 64,0 q-30,-10 -64,0z' fill='#3F2A1D'/><circle cx='137' cy='106' r='4' fill='#111'/><circle cx='163' cy='106' r='4' fill='#111'/><path d='M138,114 q12,12 24,0' fill='none' stroke='#7C2D12' stroke-width='3'/></g><g id=\"botol-plastik\"><path d='M190,184 L214,202' stroke='#FCD9B6' stroke-width='10' stroke-linecap='round'/><rect x='214' y='148' width='14' height='10' rx='2' fill='#fff' stroke='#0369A1' stroke-width='2'/><rect x='206' y='158' width='30' height='64' rx='9' fill='#BAE6FD' stroke='#0369A1' stroke-width='2'/><circle cx='214' cy='204' r='8' fill='#FCD9B6' stroke='#B45309' stroke-width='2'/><text x='221' y='244' font-size='22' text-anchor='middle' fill='#111'>Beli</text></g><g id=\"perempuan-1\"><rect x='366' y='154' width='88' height='110' rx='26' fill='#FB7185'/><circle cx='410' cy='110' r='38' fill='#FCD9B6' stroke='#B45309' stroke-width='2'/><path d='M376,102 q34,-46 68,0 v30 q-10,-30 -34,-30 q-24,0 -34,30z' fill='#3F2A1D'/><circle cx='397' cy='106' r='4' fill='#111'/><circle cx='423' cy='106' r='4' fill='#111'/><path d='M398,114 q12,12 24,0' fill='none' stroke='#7C2D12' stroke-width='3'/></g><g id=\"botol-sendiri-1\"><path d='M370,184 L346,202' stroke='#FCD9B6' stroke-width='10' stroke-linecap='round'/><rect x='330' y='148' width='30' height='10' rx='3' fill='#065F46'/><rect x='326' y='158' width='38' height='64' rx='9' fill='#34D399' stroke='#047857' stroke-width='2'/><circle cx='346' cy='204' r='8' fill='#FCD9B6' stroke='#B45309' stroke-width='2'/><text x='340' y='244' font-size='22' text-anchor='middle' fill='#111'>Bawa</text></g><text x='280' y='290' font-size='22' text-anchor='middle' fill='#374151'>Gambar 1</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat istirahat sekolah, rasa haus sering datang. Banyak dari kita langsung membeli air minum dalam botol plastik di kantin. Cara ini memang praktis. Namun, kebiasaan kecil ini ternyata punya akibat yang besar. Untungnya, ada pilihan lain yang lebih baik."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Karena itu, kalian sebaiknya membawa botol minum sendiri dari rumah. Alasan pertama, cara ini menghemat uang jajan. Air minum kemasan harus dibeli setiap hari, sedangkan air dari rumah tidak perlu dibeli. Bila dihitung dalam sebulan, uang yang keluar tentu tidak sedikit. Uang yang tersisa bisa ditabung atau dipakai untuk membeli buku."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 560 300'><rect width='560' height='300' rx='14' fill='#E0F2FE'/><g id=\"laki-2\"><rect x='96' y='144' width='88' height='110' rx='26' fill='#3B82F6'/><circle cx='140' cy='100' r='38' fill='#FCD9B6' stroke='#B45309' stroke-width='2'/><path d='M108,88 q32,-34 64,0 q-30,-10 -64,0z' fill='#3F2A1D'/><circle cx='127' cy='96' r='4' fill='#111'/><circle cx='153' cy='96' r='4' fill='#111'/><path d='M128,112 q12,-12 24,0' fill='none' stroke='#7C2D12' stroke-width='3'/></g><g id=\"tempat-sampah\"><rect x='196' y='196' width='64' height='68' rx='6' fill='#9CA3AF' stroke='#4B5563' stroke-width='2'/><rect x='192' y='188' width='72' height='10' rx='3' fill='#6B7280'/></g><g id=\"lima-botol\"><rect x='198' y='156' width='10' height='34' rx='3' fill='#BAE6FD' stroke='#0369A1' stroke-width='2'/><rect x='210' y='156' width='10' height='34' rx='3' fill='#BAE6FD' stroke='#0369A1' stroke-width='2'/><rect x='222' y='156' width='10' height='34' rx='3' fill='#BAE6FD' stroke='#0369A1' stroke-width='2'/><rect x='234' y='156' width='10' height='34' rx='3' fill='#BAE6FD' stroke='#0369A1' stroke-width='2'/><rect x='246' y='156' width='10' height='34' rx='3' fill='#BAE6FD' stroke='#0369A1' stroke-width='2'/><text x='228' y='146' font-size='22' text-anchor='middle' fill='#111'>5 botol</text></g><text x='310' y='90' font-size='48' font-weight='900' text-anchor='middle' fill='#111'>VS</text><g id=\"perempuan-2\"><rect x='366' y='144' width='88' height='110' rx='26' fill='#FB7185'/><circle cx='410' cy='100' r='38' fill='#FCD9B6' stroke='#B45309' stroke-width='2'/><path d='M376,92 q34,-46 68,0 v30 q-10,-30 -34,-30 q-24,0 -34,30z' fill='#3F2A1D'/><circle cx='397' cy='96' r='4' fill='#111'/><circle cx='423' cy='96' r='4' fill='#111'/><path d='M398,106 q12,12 24,0' fill='none' stroke='#7C2D12' stroke-width='3'/></g><g id=\"botol-sendiri-2\"><rect x='326' y='186' width='30' height='10' rx='3' fill='#065F46'/><rect x='322' y='196' width='38' height='64' rx='9' fill='#34D399' stroke='#047857' stroke-width='2'/></g><g id=\"celengan\"><circle cx='494' cy='186' r='9' fill='#FDE68A' stroke='#A16207' stroke-width='2'/><rect x='476' y='248' width='10' height='14' rx='3' fill='#BE185D'/><rect x='502' y='248' width='10' height='14' rx='3' fill='#BE185D'/><ellipse cx='494' cy='230' rx='32' ry='26' fill='#F9A8D4' stroke='#BE185D' stroke-width='2'/><path d='M476,208 l6,-12 l10,8' fill='#F9A8D4' stroke='#BE185D' stroke-width='2'/><path d='M486,206 h16' stroke='#BE185D' stroke-width='3'/><circle cx='482' cy='224' r='3' fill='#111'/></g><text x='280' y='290' font-size='22' text-anchor='middle' fill='#374151'>Gambar 2</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alasan kedua, cara ini mengurangi sampah plastik. Botol plastik sekali pakai biasanya langsung dibuang setelah isinya habis. Bayangkan seorang siswa membeli satu botol setiap hari sekolah. Dalam satu minggu, ada lima botol yang menjadi sampah. Sampah plastik sulit terurai dan dapat mencemari tanah serta sungai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alasan ketiga, air yang kalian minum lebih terjamin kebersihannya. Air dari rumah dimasak sendiri sampai matang, lalu dimasukkan ke botol yang bersih. Kalian pun tahu persis dari mana air itu berasal. Asalkan botolnya rajin dicuci, kalian tidak perlu khawatir."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jadi, mulai besok, yuk bawa botol minum sendiri! Pilih botol yang kuat dan mudah dibersihkan. Isi ulang saat habis, lalu pakai lagi esok hari. Langkah kecil ini bisa kalian lakukan sekarang. Bumi dan dompet kalian akan berterima kasih."
+   }
+  ],
+  "pertanyaan": "Apakah ilustrasi sudah tepat dengan isi teks? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Lima botol plastik pada gambar kedua sesuai dengan isi teks tentang sampah botol dalam satu minggu.",
+   "Gambar pertama sudah tepat karena kedua anak sama-sama membeli air kemasan di kantin.",
+   "Celengan di samping anak laki-laki pada gambar kedua sesuai dengan isi teks tentang uang yang bisa ditabung."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Perhatikan teks dan kedua gambarnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti Benar dan Salah",
+    "langkah": "Pahami",
+    "ringkas": "Cocokkan gambar dan teks",
+    "narasi": "Soal ini menilai apakah gambar tepat dengan teks.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau gambar cocok dengan isi teks. Kalau ada bagian yang tidak cocok, pernyataan salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = gambar sesuai teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = ada bagian tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar pertama menunjukkan dua cara minum di kantin. Gambar kedua menunjukkan akibatnya, dan akan kita periksa di tiap pernyataan.",
+      "tanda": [
+       {
+        "svg": "botol-plastik",
+        "alat": "sorot",
+        "label": "BELI"
+       },
+       {
+        "svg": "botol-sendiri-1",
+        "alat": "sorot",
+        "label": "BAWA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Lima botol cocok?",
+    "narasi": "Pernyataan satu: lima botol pada gambar kedua sesuai dengan teks.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah jumlah botol pada gambar kedua cocok dengan teks?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar kedua menunjukkan lima botol dekat tempat sampah. Teks menyebut dalam satu minggu ada lima botol yang menjadi sampah.",
+      "tanda": [
+       {
+        "svg": "lima-botol",
+        "alat": "lingkar",
+        "label": "LIMA BOTOL"
+       },
+       {
+        "kutip": "Dalam satu minggu, ada lima botol yang menjadi sampah.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah dan maknanya cocok. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "lima botol sesuai teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Kedua anak beli kemasan?",
+    "narasi": "Pernyataan dua: kedua anak pada gambar pertama sama-sama membeli air kemasan.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah kedua anak membeli air kemasan di kantin?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Hanya anak laki-laki yang memegang botol plastik. Anak perempuan membawa botol minum sendiri, sesuai ajakan dalam teks.",
+      "tanda": [
+       {
+        "svg": "botol-sendiri-1",
+        "alat": "lingkar",
+        "label": "BOTOL SENDIRI"
+       },
+       {
+        "kutip": "kalian sebaiknya membawa botol minum sendiri dari rumah",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar tidak mendukung pernyataan ini. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "perempuan bawa botol sendiri"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Celengan milik siapa?",
+    "narasi": "Pernyataan tiga: celengan di samping anak laki-laki sesuai dengan teks.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: celengan itu ada di samping anak yang mana?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut uang yang tersisa bisa ditabung, yaitu dari kebiasaan membawa botol sendiri. Pada gambar, celengan ada di samping anak perempuan.",
+      "tanda": [
+       {
+        "kutip": "Uang yang tersisa bisa ditabung atau dipakai untuk membeli buku.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "svg": "celengan",
+        "alat": "lingkar",
+        "label": "SAMPING PEREMPUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "celengan → anak perempuan, bukan laki-laki",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagian tabungan cocok dengan teks, tetapi pemiliknya keliru. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "celengan milik anak perempuan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek detail gambar",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Teks memang menyebut tabungan, jadi terasa benar. Padahal gambar menunjukkan celengan di sisi anak yang lain.",
+      "tulis": [
+       {
+        "teks": "✗ ada di teks → pasti benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek juga pemiliknya di gambar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan gambar & teks",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai kesesuaian ilustrasi dengan isi teks. Tipsnya, cek setiap bagian pernyataan pada gambar dan pada teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: kesesuaian ilustrasi dan teks",
+       {
+        "teks": "Tips: cek tiap bagian kalimat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

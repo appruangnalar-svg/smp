@@ -1,0 +1,278 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-13",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Biaya Les Matematika",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Cut Nisa tinggal di Banda Aceh. Ia mengikuti les matematika di sebuah lembaga bimbingan belajar. Biaya les terdiri atas biaya pendaftaran yang dibayar satu kali dan biaya tetap untuk setiap pertemuan. Cut Nisa mencatat banyak pertemuan dan total biaya yang harus dibayar dalam bentuk himpunan pasangan berurutan sebagai berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "{(4, 240.000), (6, 330.000), (8, 420.000), (12, 600.000)}"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Catatan tersebut ditulis dalam bentuk (banyak pertemuan, total biaya dalam rupiah). Sebagai contoh, (4, 240.000) memiliki arti bahwa empat kali pertemuan les membutuhkan total biaya sebesar Rp240.000,00."
+   }
+  ],
+  "pertanyaan": "Jika x adalah banyak pertemuan, rumus fungsi f(x) yang menyatakan total biaya les adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "f(x) = 45.000x + 60.000"
+   },
+   {
+    "huruf": "B",
+    "teks": "f(x) = 60.000x + 45.000"
+   },
+   {
+    "huruf": "C",
+    "teks": "f(x) = 50.000x + 40.000"
+   },
+   {
+    "huruf": "D",
+    "teks": "f(x) = 40.000x + 80.000"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti pasangan",
+    "langkah": "Pahami",
+    "ringkas": "(pertemuan, biaya)",
+    "narasi": "Kita pahami dulu arti setiap pasangan.",
+    "butir": [
+     {
+      "narasi": "Angka pertama adalah banyak pertemuan, angka kedua adalah total biayanya. Misalnya empat pertemuan, biayanya dua ratus empat puluh ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "(4, 240.000) memiliki arti bahwa empat kali pertemuan les membutuhkan total biaya sebesar Rp240.000,00.",
+        "alat": "stabilo",
+        "label": "CARA MEMBACA"
+       }
+      ],
+      "tulis": [
+       "(x, f(x)) = (pertemuan, total biaya)"
+      ]
+     },
+     {
+      "narasi": "Biaya les terdiri atas biaya tetap per pertemuan dan biaya pendaftaran satu kali. Jadi fungsinya linear, yaitu f x sama dengan a x ditambah b.",
+      "tanda": [
+       {
+        "kutip": "biaya pendaftaran yang dibayar satu kali dan biaya tetap untuk setiap pertemuan",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "f(x) = ax + b",
+        "warna": "biru"
+       },
+       "a = biaya per pertemuan",
+       "b = biaya pendaftaran"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari a dan b",
+    "langkah": "Hitung",
+    "ringkas": "a dulu, lalu b",
+    "narasi": "Kita cari a dulu, yaitu kenaikan biaya setiap satu pertemuan.",
+    "butir": [
+     {
+      "narasi": "Dari empat ke enam pertemuan, bertambah dua pertemuan. Biayanya naik dari dua ratus empat puluh ribu ke tiga ratus tiga puluh ribu, naik sembilan puluh ribu.",
+      "tanda": [
+       {
+        "kutip": "(4, 240.000),",
+        "alat": "lingkar"
+       },
+       {
+        "kutip": "(6, 330.000),",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       "pertemuan: 6 − 4 = 2",
+       "biaya: 330.000 − 240.000 = 90.000"
+      ]
+     },
+     {
+      "narasi": "Jadi setiap satu pertemuan biayanya sembilan puluh ribu dibagi dua, yaitu empat puluh lima ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "a = 90.000 : 2 = 45.000",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Masukkan pasangan pertama. Empat puluh lima ribu kali empat sama dengan seratus delapan puluh ribu. Supaya hasilnya dua ratus empat puluh ribu, b harus enam puluh ribu.",
+      "tulis": [
+       "f(4) = 45.000 × 4 + b = 240.000",
+       "180.000 + b = 240.000",
+       {
+        "teks": "b = 60.000",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek dengan pasangan lain. Untuk dua belas pertemuan: lima ratus empat puluh ribu ditambah enam puluh ribu sama dengan enam ratus ribu. Cocok.",
+      "tanda": [
+       {
+        "kutip": "(12, 600.000)",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "f(x) = 45.000x + 60.000",
+        "warna": "biru"
+       },
+       {
+        "teks": "cek f(12) = 540.000 + 60.000 = 600.000 ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek lebih dari 1 pasangan",
+    "narasi": "Kita uji setiap opsi dengan data.",
+    "butir": [
+     {
+      "narasi": "Opsi A sama dengan rumus yang kita temukan. Cocok untuk semua pasangan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "cocok semua pasangan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, nilai a dan b tertukar. Untuk empat pertemuan hasilnya dua ratus delapan puluh lima ribu, padahal harusnya dua ratus empat puluh ribu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "a dan b tertukar"
+       }
+      ],
+      "tulis": [
+       "B: f(4) = 240.000 + 45.000 = 285.000 ≠ 240.000"
+      ]
+     },
+     {
+      "narasi": "Opsi C, untuk empat pertemuan hasilnya cocok. Tapi untuk enam pertemuan hasilnya tiga ratus empat puluh ribu, padahal harusnya tiga ratus tiga puluh ribu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "f(6) = 340.000 ≠ 330.000"
+       }
+      ],
+      "tulis": [
+       "C: f(6) = 300.000 + 40.000 = 340.000 ≠ 330.000"
+      ]
+     },
+     {
+      "narasi": "Opsi D, untuk empat pertemuan juga cocok. Tapi untuk enam pertemuan hasilnya tiga ratus dua puluh ribu, padahal harusnya tiga ratus tiga puluh ribu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "f(6) = 320.000 ≠ 330.000"
+       }
+      ],
+      "tulis": [
+       "D: f(6) = 240.000 + 80.000 = 320.000 ≠ 330.000"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek minimal 2 pasangan",
+    "narasi": "Opsi C dan D paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya mengecek pasangan pertama. Opsi C dan D sama-sama cocok untuk empat pertemuan.",
+      "tulis": [
+       {
+        "teks": "✗ cek 1 pasangan → pilih C atau D",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus yang benar harus cocok untuk semua pasangan. Minimal cek dua pasangan.",
+      "tulis": [
+       {
+        "teks": "✓ cek minimal 2 pasangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "a dulu, baru b",
+    "narasi": "Jadi jawabannya A, f x sama dengan empat puluh lima ribu x ditambah enam puluh ribu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rumus fungsi linear dari pasangan berurutan. Tipsnya, cari kenaikan per satuan dulu, lalu cari b dari satu pasangan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · f(x) = 45.000x + 60.000",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear f(x) = ax + b",
+       {
+        "teks": "Tips: a = selisih biaya : selisih pertemuan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

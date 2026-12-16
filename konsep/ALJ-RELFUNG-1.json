@@ -1,0 +1,289 @@
+{
+ "versi": "konsep-smp-0.1",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-RELFUNG-1",
+ "materi": "ALJ-RELFUNG",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Fungsi Linear",
+ "sub": "f(x) = ax + b",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Fungsi Linear"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fungsi linear adalah fungsi yang grafiknya berupa garis lurus. Bentuk umumnya:"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "f(x) = ax + b"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "b = nilai f(x) saat x = 0, yaitu titik potong dengan sumbu-y."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "a = kemiringan, yaitu naiknya f(x) setiap x bertambah 1."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: tentukan rumus fungsi dari grafik berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 370\" font-family=\"Lexend, sans-serif\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"370\" fill=\"#FFF8F0\"/><line x1=\"50\" y1=\"320\" x2=\"50\" y2=\"35.0\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"320\" x2=\"130\" y2=\"35.0\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"320\" x2=\"210\" y2=\"35.0\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"290\" y1=\"320\" x2=\"290\" y2=\"35.0\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"370\" y1=\"320\" x2=\"370\" y2=\"35.0\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"320\" x2=\"394.0\" y2=\"320\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"290\" x2=\"394.0\" y2=\"290\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"260\" x2=\"394.0\" y2=\"260\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"230\" x2=\"394.0\" y2=\"230\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"200\" x2=\"394.0\" y2=\"200\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"170\" x2=\"394.0\" y2=\"170\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"140\" x2=\"394.0\" y2=\"140\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"110\" x2=\"394.0\" y2=\"110\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"80\" x2=\"394.0\" y2=\"80\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"50\" x2=\"394.0\" y2=\"50\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"320\" x2=\"410.0\" y2=\"320\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><path d=\"M410.0 320 l-10 -6 v12z\" fill=\"#1E1B4B\"/><line id=\"sumbu-y\" x1=\"50\" y1=\"320\" x2=\"50\" y2=\"14.0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><path d=\"M50 14.0 l-6 10 h12z\" fill=\"#1E1B4B\"/><text x=\"410.0\" y=\"346\" font-size=\"18\" fill=\"#1E1B4B\" font-weight=\"700\">x</text><text x=\"60\" y=\"24\" font-size=\"18\" fill=\"#1E1B4B\" font-weight=\"700\">f(x)</text><text x=\"38\" y=\"342\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">0</text><text x=\"130\" y=\"344\" font-size=\"17\" text-anchor=\"middle\" fill=\"#475569\">1</text><text x=\"210\" y=\"344\" font-size=\"17\" text-anchor=\"middle\" fill=\"#475569\">2</text><text x=\"290\" y=\"344\" font-size=\"17\" text-anchor=\"middle\" fill=\"#475569\">3</text><text x=\"370\" y=\"344\" font-size=\"17\" text-anchor=\"middle\" fill=\"#475569\">4</text><text x=\"38\" y=\"296\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">1</text><text x=\"38\" y=\"266\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">2</text><text x=\"38\" y=\"236\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">3</text><text x=\"38\" y=\"206\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">4</text><text x=\"38\" y=\"176\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">5</text><text x=\"38\" y=\"146\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">6</text><text x=\"38\" y=\"116\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">7</text><text x=\"38\" y=\"86\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">8</text><text x=\"38\" y=\"56\" font-size=\"17\" text-anchor=\"end\" fill=\"#475569\">9</text><line id=\"garis\" x1=\"50\" y1=\"290\" x2=\"370\" y2=\"50\" stroke=\"#2563EB\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle id=\"titik-0\" cx=\"50\" cy=\"290\" r=\"7\" fill=\"#DC2626\"/><circle id=\"titik-1\" cx=\"130\" cy=\"230\" r=\"7\" fill=\"#DC2626\"/><circle id=\"titik-3\" cx=\"290\" cy=\"110\" r=\"7\" fill=\"#DC2626\"/></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Fungsi linear",
+    "langkah": "Mulai",
+    "ringkas": "Garis lurus = fungsi linear",
+    "narasi": "Grafiknya garis lurus, rumusnya cuma butuh dua angka. Yuk kenali fungsi linear.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "f(x) = ax + b",
+    "narasi": "Kita mulai dari bentuk umumnya.",
+    "butir": [
+     {
+      "narasi": "Fungsi linear grafiknya berupa garis lurus. Bentuk umumnya: f x sama dengan a x tambah b.",
+      "tanda": [
+       {
+        "kutip": "f(x) = ax + b",
+        "alat": "sorot",
+        "label": "BENTUK UMUM"
+       }
+      ]
+     },
+     {
+      "narasi": "b adalah nilai fungsi saat x sama dengan nol. Di grafik, itu titik potong dengan sumbu y.",
+      "tanda": [
+       {
+        "kutip": "b = nilai f(x) saat x = 0",
+        "alat": "stabilo",
+        "label": "ARTI b"
+       }
+      ]
+     },
+     {
+      "narasi": "a adalah kemiringan, yaitu naiknya nilai fungsi setiap x bertambah satu.",
+      "tanda": [
+       {
+        "kutip": "a = kemiringan",
+        "alat": "stabilo",
+        "label": "ARTI a"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Cari a dan b dari grafik",
+    "narasi": "Sekarang kita cari rumus dari grafik ini.",
+    "butir": [
+     {
+      "narasi": "Saat x sama dengan nol, garis ada di satu. Jadi b sama dengan satu.",
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "x = 0"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "b = 1",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "titik-0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Saat x sama dengan satu, nilainya tiga.",
+      "tanda": [
+       {
+        "svg": "titik-1",
+        "alat": "lingkar",
+        "label": "x = 1"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = 1 → f(x) = 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "titik-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari x nol ke x satu, garis maju satu dan naik dua.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-1",
+        "maju": "x +1",
+        "naik": "naik 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3 − 1 = 2",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "titik-1"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Naik dua setiap x bertambah satu. Jadi a sama dengan dua.",
+      "tulis": [
+       {
+        "teks": "a = 2 : 1 = 2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya: f x sama dengan dua x tambah satu.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "f(x) = 2x + 1"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "f(x) = 2x + 1",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek di titik lain. Saat x sama dengan tiga, dua kali tiga tambah satu sama dengan tujuh. Cocok dengan grafik.",
+      "tanda": [
+       {
+        "svg": "titik-3",
+        "alat": "lingkar",
+        "label": "CEK x = 3"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "f(3) = 2 × 3 + 1 = 7 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "titik-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "a = perubahan, bukan nilai",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahan umum: mengira a adalah nilai di satu titik, misalnya a sama dengan tiga karena saat x satu nilainya tiga.",
+      "tulis": [
+       {
+        "teks": "✗ a = 3 (nilai di x = 1)",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, a dihitung dari perubahan: selisih nilai dibagi selisih x.",
+      "tulis": [
+       {
+        "teks": "✓ a = (3 − 1) : (1 − 0) = 2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu lagi: cek rumusmu di dua titik atau lebih, jangan cuma satu.",
+      "tulis": [
+       {
+        "teks": "cek minimal 2 titik",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "b = saat x nol, a = naik per 1",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "b dibaca saat x sama dengan nol. a adalah naiknya setiap x bertambah satu.",
+      "tanda": [
+       {
+        "kutip": "f(x) = ax + b",
+        "alat": "sorot",
+        "label": "INGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "b = nilai saat x = 0",
+        "warna": "biru"
+       },
+       {
+        "teks": "a = perubahan f(x) : perubahan x",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

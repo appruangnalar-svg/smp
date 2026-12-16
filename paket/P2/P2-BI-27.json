@@ -1,0 +1,268 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-27",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 27,
+ "subelemen": "Menentukan respons emosional berdasarkan konflik/peristiwa tokoh (pendapat tokoh pembaca)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Hasan di Kongres Pemuda",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Hasan di Kongres Pemuda"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#FEF3C7\"/><rect y=\"250\" width=\"560\" height=\"50\" fill=\"#A8A29E\"/><g id=\"gedung\"><rect x=\"60\" y=\"110\" width=\"260\" height=\"140\" fill=\"#F5F5F4\" stroke=\"#44403C\" stroke-width=\"4\"/><path d=\"M50,110 L190,50 L330,110z\" fill=\"#B91C1C\" stroke=\"#44403C\" stroke-width=\"4\"/><rect x=\"170\" y=\"170\" width=\"40\" height=\"80\" fill=\"#78350F\"/><rect x=\"90\" y=\"140\" width=\"40\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#44403C\" stroke-width=\"3\"/><rect x=\"250\" y=\"140\" width=\"40\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#44403C\" stroke-width=\"3\"/></g><g id=\"buku-catatan\"><rect x=\"360\" y=\"190\" width=\"70\" height=\"55\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"4\"/><path d=\"M395,190 v55\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><path d=\"M372,205 h12 M372,218 h12 M406,205 h14 M406,218 h14\" stroke=\"#64748B\" stroke-width=\"3\"/></g><g id=\"biola\"><ellipse cx=\"480\" cy=\"190\" rx=\"30\" ry=\"38\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"4\"/><rect x=\"474\" y=\"110\" width=\"12\" height=\"50\" fill=\"#78350F\"/><path d=\"M455,185 h50\" stroke=\"#78350F\" stroke-width=\"3\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada 27 Oktober 1928, Hasan melangkah masuk ke sebuah gedung di Batavia. Pemuda dari Bandung itu datang sebagai peserta Kongres Pemuda. Ia tiba dengan kereta api sehari sebelumnya. Ia membawa sebuah buku catatan kecil. Di dalam gedung, ia melihat pemuda dari Jawa, Sumatra, Sulawesi, dan Ambon duduk berdampingan. Pakaian dan logat mereka berbeda-beda. Hasan merasa ragu. \"Mungkinkah kami yang begitu beragam ini bersatu?\" pikirnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kongres dibuka oleh Sugondo Joyopuspito selaku ketua. Selama dua hari, para peserta membahas persatuan, pendidikan, dan kepanduan. Hasan mencatat semua pembicaraan dengan teliti. Pidato para pemuda dari berbagai daerah ia dengarkan dengan saksama. Pada 28 Oktober 1928, rapat penutup berlangsung di gedung di Jalan Kramat. Muhammad Yamin menyerahkan secarik kertas berisi rumusan ikrar kepada ketua. Ikrar itu menyatakan tekad bertanah air satu, berbangsa satu, dan menjunjung bahasa persatuan, yaitu bahasa Indonesia. Para peserta menyetujui rumusan itu dengan penuh semangat. Melihat kebulatan tekad mereka, keraguan Hasan pun lenyap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah itu, W.R. Supratman memainkan lagu \"Indonesia Raya\" dengan biolanya, tanpa syair. Seluruh ruangan hening. Hasan berdiri terpaku, matanya berkaca-kaca. Ia sadar bahwa perbedaan tidak menghalangi mereka untuk bersatu. Malam itu, Hasan menulis di bukunya, \"Kami berbeda, tetapi kami satu.\" Ia bertekad membawa semangat ikrar itu pulang ke Bandung dan menceritakannya kepada teman-temannya. Ia yakin persatuan akan membawa perubahan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah membaca cerita, Rina berpendapat bahwa ia terkesan pada sikap Hasan. Rina merasa bahwa Hasan mampu mengubah keraguannya menjadi tekad. Bayu dan Citra pun setuju dengan pendapat Rina."
+   }
+  ],
+  "pertanyaan": "Alasan apa yang memperkuat Bayu dan Citra setuju dengan pendapat Rina? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Rina menyukai perubahan Hasan yang keraguannya hilang setelah melihat kebulatan tekad para peserta.",
+   "Rina terkesan karena Hasan yakin pada persatuan sejak pertama masuk gedung.",
+   "Rina menghargai tekad Hasan menceritakan semangat ikrar kepada teman-temannya di Bandung."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu cerita, pendapat Rina, dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pendapat Rina",
+    "langkah": "Pahami",
+    "ringkas": "Ragu berubah jadi tekad",
+    "narasi": "Kita pahami dulu pendapat Rina.",
+    "butir": [
+     {
+      "narasi": "Rina terkesan karena Hasan mampu mengubah keraguannya menjadi tekad.",
+      "tanda": [
+       {
+        "kutip": "Rina merasa bahwa Hasan mampu mengubah keraguannya menjadi tekad.",
+        "alat": "stabilo",
+        "label": "PENDAPAT RINA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi alasan yang memperkuat harus menunjukkan perubahan Hasan: awalnya ragu, lalu bertekad.",
+      "tulis": [
+       {
+        "teks": "ragu → lenyap → bertekad",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai teks dan mendukung pendapat Rina. Kalau tidak sesuai teks, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai teks, mendukung Rina",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai teks",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Ragu hilang?",
+    "narasi": "Pernyataan satu: Rina menyukai perubahan Hasan yang keraguannya hilang setelah melihat kebulatan tekad para peserta.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti keraguan Hasan hilang karena kebulatan tekad peserta?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Keraguan Hasan lenyap setelah ia melihat kebulatan tekad peserta, dan ini cocok dengan pendapat Rina. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "kutip": "Melihat kebulatan tekad mereka, keraguan Hasan pun lenyap.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "ragu berubah jadi yakin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Yakin sejak awal?",
+    "narasi": "Pernyataan dua: Rina terkesan karena Hasan yakin pada persatuan sejak pertama masuk gedung.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Hasan sudah yakin sejak awal?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Hasan justru merasa ragu saat baru masuk gedung. Pernyataan ini bertentangan dengan teks, jadi salah.",
+      "tanda": [
+       {
+        "kutip": "Hasan merasa ragu.",
+        "alat": "lingkar",
+        "label": "AWALNYA RAGU",
+        "warna": "merah"
+       },
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Hasan awalnya ragu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Tekad menceritakan?",
+    "narasi": "Pernyataan tiga: Rina menghargai tekad Hasan menceritakan semangat ikrar kepada teman-temannya di Bandung.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti Hasan bertekad menceritakan semangat ikrar?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Hasan bertekad membawa semangat ikrar pulang ke Bandung dan menceritakannya kepada teman-temannya. Itu wujud tekad, jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "kutip": "Ia bertekad membawa semangat ikrar itu pulang ke Bandung dan menceritakannya kepada teman-temannya.",
+        "alat": "stabilo",
+        "label": "TEKAD HASAN"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "tekad menceritakan ikrar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awal ≠ akhir",
+    "narasi": "Pernyataan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kalimatnya terdengar positif, tetapi mencampur keadaan akhir Hasan dengan keadaan awalnya. Pendapat Rina justru tentang perubahan.",
+      "tulis": [
+       {
+        "teks": "✗ kagum karena yakin sejak awal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kagum karena ragu → bertekad",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan alasan dengan peristiwa",
+    "narasi": "Jadi jawabannya: benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya respons emosional terhadap tokoh. Tipsnya, cocokkan alasan yang diberikan dengan peristiwa dan perubahan sikap tokoh yang tertulis di cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · B",
+        "warna": "biru"
+       },
+       "Konsep: respons emosional pembaca",
+       {
+        "teks": "Tips: cocokkan alasan dengan peristiwa tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

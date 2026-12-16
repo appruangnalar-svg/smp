@@ -1,0 +1,179 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-03",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 3,
+ "subelemen": "Menilai ketepatan penggunaan bahasa dalam teks (pendapat tokoh pembaca)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": ["Tepat", "Tidak Tepat"],
+ "kunci": ["Tidak Tepat", "Tidak Tepat", "Tepat"],
+ "judul": "Sistem Persinyalan Kereta Cepat",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Sistem Persinyalan Kereta Cepat"},
+   {"tipe": "svg", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" rx=\"18\" fill=\"#EEF2FF\"/><path d=\"M60,200 V140 Q60,110 100,110 H410 Q500,115 545,200 Z\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"3\"/><rect x=\"100\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"180\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"260\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"340\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"60\" y=\"176\" width=\"470\" height=\"10\" fill=\"#334155\"/><line x1=\"30\" y1=\"222\" x2=\"570\" y2=\"222\" stroke=\"#334155\" stroke-width=\"6\"/><circle cx=\"130\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"210\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"390\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"470\" cy=\"211\" r=\"11\" fill=\"#111\"/><text x=\"300\" y=\"270\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kereta cepat</text></svg>", "lebar": 0.55},
+   {"tipe": "paragraf", "teks": "Kereta Cepat Jakarta–Bandung, yang dikenal dengan nama Whoosh, beroperasi sejak Oktober 2023. Kereta ini menghubungkan Stasiun Halim di Jakarta dengan Stasiun Tegalluar di Bandung melalui jalur sepanjang sekitar 142 kilometer. Dengan kecepatan hingga 350 kilometer per jam, perjalanan yang dulu memakan waktu berjam-jam kini dapat ditempuh dalam waktu kurang dari satu jam."},
+   {"tipe": "paragraf", "teks": "Pada kecepatan setinggi itu, masinis hampir tidak sempat membaca lampu sinyal di tepi rel. Karena itu, keselamatan perjalanan dijaga oleh sistem persinyalan dalam kabin, yaitu tampilan perintah dan batas kecepatan pada layar di ruang masinis."},
+   {"tipe": "paragraf", "teks": "Perintah di layar itu dikirim melalui GSM-R, yaitu jaringan radio khusus kereta api atau penghubung data antara kereta dan pusat kendali. Seluruh data dikelola oleh Pusat Kendali Operasi, yaitu ruang pemantau seluruh pergerakan kereta. Petugas di sana juga menjaga interval antarkereta agar tetap aman."},
+   {"tipe": "paragraf", "teks": "Gagasan persinyalan kereta api sudah ada sejak abad ke-19. Salah satu tokoh penting dalam pengembangannya adalah Charles Hutton Gregory, insinyur asal Inggris yang memasang sinyal berlengan di dekat London pada tahun 1841."},
+   {"tipe": "paragraf", "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, balise di antara rel membaca posisi kereta. Kemudian, data posisi dikirim ke pusat kendali melalui GSM-R. Setelah itu, pusat kendali menghitung batas kecepatan yang aman. Terakhir, batas itu tampil di layar masinis. Bila kereta melampauinya, rem bekerja otomatis."},
+   {"tipe": "paragraf", "teks": "Glosarium: Interval: jarak waktu antara dua kereta yang berjalan berurutan."},
+   {"tipe": "paragraf", "teks": "Raka dan Salsa membaca berita tentang persinyalan kereta cepat. Raka menilai bahwa semua istilah dalam berita itu sudah dijelaskan. Salsa menilai bahwa glosarium sudah cukup untuk memahami istilah dalam berita itu. Keduanya sepakat bahwa berita itu mudah dipahami."}
+  ],
+  "pertanyaan": "Periksa pendapat Raka dan Salsa dengan isi teks! Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan!",
+  "pernyataan": [
+   "Pendapat Raka sesuai dengan isi teks, sebab semua istilah dalam teks sudah dijelaskan maknanya.",
+   "Pendapat Salsa sesuai dengan isi teks, sebab glosarium sudah cukup menjelaskan istilah dalam teks.",
+   "Istilah GSM-R dijelaskan dalam kalimat penjelas, sedangkan istilah interval dijelaskan dalam glosarium."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu teks dan pertanyaannya.",
+    "butir": [{"jeda": 5, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Periksa pendapat tokoh",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Yang diperiksa adalah pendapat Raka dan Salsa tentang cara teks menjelaskan istilah.",
+      "tanda": [
+       {"kutip": "semua istilah dalam berita itu sudah dijelaskan", "alat": "stabilo", "label": "PENDAPAT RAKA"},
+       {"kutip": "glosarium sudah cukup untuk memahami istilah dalam berita itu", "alat": "stabilo", "label": "PENDAPAT SALSA"}
+      ]
+     },
+     {
+      "narasi": "Tepat kalau pernyataan sesuai dengan isi teks. Tidak tepat kalau tidak sesuai. Pendapat tokoh harus dicek ke teks, bukan langsung dipercaya.",
+      "tulis": [
+       {"teks": "TEPAT = sesuai isi teks", "warna": "hijau"},
+       {"teks": "TIDAK TEPAT = tidak sesuai teks", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Semua istilah dijelaskan?",
+    "narasi": "Pernyataan satu: pendapat Raka sesuai isi teks, sebab semua istilah sudah dijelaskan.",
+    "sasaran": {"pernyataan": 1},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah benar tidak ada istilah yang luput dari penjelasan?",
+      "tanda": [{"pernyataan": 1, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Sistem persinyalan dalam kabin, G S M R, dan Pusat Kendali Operasi memang dijelaskan. Tetapi kata balise muncul tanpa penjelasan apa pun.",
+      "tanda": [
+       {"kutip": "Pusat Kendali Operasi, yaitu", "alat": "stabilo", "label": "DIJELASKAN"},
+       {"kutip": "balise", "alat": "lingkar", "label": "TANPA PENJELASAN"}
+      ],
+      "tulis": [{"teks": "balise → tidak ada artinya di teks", "warna": "merah"}]
+     },
+     {
+      "narasi": "Ada istilah yang tidak dijelaskan, jadi kata semua tidak benar. Pernyataan satu: tidak tepat.",
+      "tanda": [{"jawab": 1, "label": "Tidak Tepat", "catatan": "balise tidak dijelaskan"}]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Glosarium sudah cukup?",
+    "narasi": "Pernyataan dua: pendapat Salsa sesuai isi teks, sebab glosarium sudah cukup.",
+    "sasaran": {"pernyataan": 2},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa istilah yang dijelaskan oleh glosarium?",
+      "tanda": [{"pernyataan": 2, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Glosarium di akhir teks hanya memuat satu istilah, yaitu interval. Istilah lain dijelaskan lewat kalimat penjelas, bukan glosarium.",
+      "tanda": [{"kutip": "Glosarium: Interval: jarak waktu antara dua kereta yang berjalan berurutan.", "alat": "stabilo", "label": "HANYA INTERVAL"}],
+      "tulis": [{"teks": "glosarium = satu istilah saja", "warna": "merah"}]
+     },
+     {
+      "narasi": "Glosarium saja tidak cukup untuk memahami teks. Pernyataan dua: tidak tepat.",
+      "tanda": [{"jawab": 2, "label": "Tidak Tepat", "catatan": "glosarium hanya memuat interval"}]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cara menjelaskan berbeda?",
+    "narasi": "Pernyataan tiga: G S M R dijelaskan dalam kalimat penjelas, sedangkan interval dalam glosarium.",
+    "sasaran": {"pernyataan": 3},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah dua istilah itu memang dijelaskan dengan cara yang berbeda?",
+      "tanda": [{"pernyataan": 3, "alat": "sorot"}]
+     },
+     {
+      "narasi": "G S M R dijelaskan langsung dalam kalimat dengan kata yaitu. Interval dijelaskan di glosarium.",
+      "tanda": [
+       {"kutip": "GSM-R, yaitu jaringan radio khusus kereta api", "alat": "stabilo", "label": "KALIMAT PENJELAS"},
+       {"kutip": "Glosarium: Interval: jarak waktu antara dua kereta yang berjalan berurutan.", "alat": "stabilo", "label": "GLOSARIUM"}
+      ],
+      "tulis": [
+       {"teks": "GSM-R → kalimat penjelas 'yaitu'", "warna": "biru"},
+       {"teks": "interval → glosarium", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Keduanya sesuai dengan teks. Pernyataan tiga: tepat.",
+      "tanda": [{"jawab": 3, "label": "Tepat", "catatan": "GSM-R: yaitu; interval: glosarium"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada penjelasan ≠ semua",
+    "narasi": "Pernyataan satu dan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Banyak yang percaya karena teks memang banyak penjelasan dan ada glosarium. Padahal kata semua dan kata cukup harus dibuktikan satu per satu.",
+      "tulis": [
+       {"teks": "✗ banyak dijelaskan → semua dijelaskan", "warna": "merah"},
+       {"teks": "✓ cek istilah satu per satu di teks", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek pendapat ke teks",
+    "narasi": "Jadi jawabannya: tidak tepat, tidak tepat, tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan penggunaan bahasa. Tipsnya, waspadai kata mutlak seperti semua, lalu cari bukti nyata di teks.",
+      "tulis": [
+       {"teks": "Jawaban: TT · TT · T", "warna": "biru"},
+       "Konsep: menilai penggunaan bahasa",
+       {"teks": "Tips: curigai kata 'semua', cari bukti", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

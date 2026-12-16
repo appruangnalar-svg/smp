@@ -1,0 +1,322 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-19",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Layang-Layang Hendra",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Layang-Layang Hendra"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hendra bermain layang-layang di Pantai Panjang, Bengkulu. Ia berdiri di tanah datar. Gulungan benang dipegang pada ketinggian 1,2 m dari tanah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 840 590\">\n<rect width=\"840\" height=\"590\" fill=\"#F5F5F4\"/><line id=\"tanah\" x1=\"30\" y1=\"510\" x2=\"810\" y2=\"510\" stroke=\"#7C4A2D\" stroke-width=\"4\"/><g id=\"hendra\"><circle cx=\"95\" cy=\"418\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"95\" y1=\"434\" x2=\"95\" y2=\"485\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"95\" y1=\"485\" x2=\"80\" y2=\"510\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"95\" y1=\"485\" x2=\"110\" y2=\"510\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"95\" y1=\"450\" x2=\"130\" y2=\"476.4\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"95\" y1=\"450\" x2=\"75\" y2=\"478\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"95\" y=\"382\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Hendra</text></g><line id=\"sejajar\" x1=\"130\" y1=\"476.4\" x2=\"578\" y2=\"476.4\" stroke=\"#7C4A2D\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line id=\"selisih-tinggi\" x1=\"578\" y1=\"140.4\" x2=\"578\" y2=\"476.4\" stroke=\"#7C4A2D\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"578\" y1=\"476.4\" x2=\"578\" y2=\"510\" stroke=\"#7C4A2D\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><polyline id=\"siku\" points=\"564,476.4 564,462.4 578,462.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line id=\"benang\" x1=\"130\" y1=\"476.4\" x2=\"578\" y2=\"140.4\" stroke=\"#111\" stroke-width=\"4\"/><circle id=\"tangan\" cx=\"130\" cy=\"476.4\" r=\"6\" fill=\"#E11D48\"/><g id=\"layang\"><polygon points=\"578,96 606,138 578,192 550,138\" fill=\"#F9C6C0\" stroke=\"#7C4A2D\" stroke-width=\"3\"/><line x1=\"578\" y1=\"96\" x2=\"578\" y2=\"192\" stroke=\"#7C4A2D\" stroke-width=\"2\"/><line x1=\"550\" y1=\"138\" x2=\"606\" y2=\"138\" stroke=\"#7C4A2D\" stroke-width=\"2\"/></g><text id=\"label-benang\" x=\"150\" y=\"300\" font-size=\"26\" font-weight=\"700\" fill=\"#111\">benang = ?</text><g id=\"tinggi-layang\"><line x1=\"612\" y1=\"140.4\" x2=\"700\" y2=\"140.4\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><line x1=\"690\" y1=\"140.4\" x2=\"690\" y2=\"510\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"680\" y1=\"510\" x2=\"700\" y2=\"510\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"705\" y=\"335\" font-size=\"26\" font-weight=\"700\" fill=\"#111\">13,2 m</text></g><g id=\"tinggi-tangan\"><line x1=\"200\" y1=\"476.4\" x2=\"200\" y2=\"510\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"192\" y1=\"476.4\" x2=\"208\" y2=\"476.4\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"214\" y=\"503\" font-size=\"26\" font-weight=\"700\" fill=\"#111\">1,2 m</text></g><g id=\"jarak-16\"><line x1=\"130\" y1=\"545\" x2=\"578\" y2=\"545\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"130\" y1=\"535\" x2=\"130\" y2=\"555\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"578\" y1=\"535\" x2=\"578\" y2=\"555\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"354\" y=\"580\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">16 m</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Layang-layang terbang pada ketinggian 13,2 m dari tanah, tepat di atas titik yang berjarak 16 m dari Hendra."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Benang dianggap lurus dan tegang dari gulungan sampai layang-layang. Gambar tidak sesuai skala."
+   }
+  ],
+  "pertanyaan": "Berapa panjang benang yang terulur dari gulungan sampai layang-layang?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "21 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "20 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "28 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "29,2 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Cari segitiga siku-siku",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Gulungan benang dipegang pada ketinggian satu koma dua meter dari tanah. Ingat, benang mulai dari tangan Hendra, bukan dari tanah.",
+      "tanda": [
+       {
+        "kutip": "ketinggian 1,2 m dari tanah",
+        "alat": "stabilo",
+        "label": "TINGGI TANGAN"
+       },
+       {
+        "svg": "tinggi-tangan",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "tangan = 1,2 m dari tanah"
+      ]
+     },
+     {
+      "narasi": "Layang-layang berada tiga belas koma dua meter dari tanah. Jarak mendatarnya dari Hendra enam belas meter.",
+      "tanda": [
+       {
+        "kutip": "ketinggian 13,2 m dari tanah",
+        "alat": "stabilo",
+        "label": "TINGGI LAYANG"
+       },
+       {
+        "kutip": "berjarak 16 m dari Hendra",
+        "alat": "stabilo",
+        "label": "JARAK DATAR"
+       }
+      ],
+      "tulis": [
+       "layang = 13,2 m dari tanah",
+       "jarak datar = 16 m"
+      ]
+     },
+     {
+      "narasi": "Yang ditanya panjang benang. Benangnya lurus, jadi menjadi sisi miring sebuah segitiga siku-siku.",
+      "tanda": [
+       {
+        "kutip": "panjang benang yang terulur",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       },
+       {
+        "kutip": "lurus dan tegang",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "svg": "benang",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "benang = sisi miring",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung panjang benang",
+    "langkah": "Hitung",
+    "ringkas": "Cari sisi tegak dulu",
+    "narasi": "Kita hitung panjang benangnya.",
+    "butir": [
+     {
+      "narasi": "Tinggi layang-layang diukur dari tanah, sedangkan benang mulai dari tangan. Jadi kita kurangi dulu: tiga belas koma dua dikurangi satu koma dua sama dengan dua belas meter.",
+      "tanda": [
+       {
+        "svg": "tinggi-layang",
+        "alat": "sorot",
+        "label": "DARI TANAH"
+       },
+       {
+        "svg": "tinggi-tangan",
+        "alat": "sorot",
+        "label": "TANGAN"
+       }
+      ],
+      "tulis": [
+       "sisi tegak = 13,2 − 1,2 = 12 m"
+      ]
+     },
+     {
+      "narasi": "Sisi tegak dua belas meter dan sisi datar enam belas meter membentuk sudut siku-siku. Benang adalah sisi miringnya.",
+      "tanda": [
+       {
+        "svg": "selisih-tinggi",
+        "alat": "sorot",
+        "label": "SISI TEGAK"
+       },
+       {
+        "svg": "sejajar",
+        "alat": "sorot",
+        "label": "SISI DATAR"
+       },
+       {
+        "svg": "benang",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       "siku-siku: 12 dan 16",
+       "miring = benang"
+      ]
+     },
+     {
+      "narasi": "Pakai teorema Pythagoras. Dua belas kuadrat ditambah enam belas kuadrat sama dengan seratus empat puluh empat tambah dua ratus lima puluh enam, yaitu empat ratus.",
+      "tulis": [
+       "benang² = 12² + 16²",
+       "= 144 + 256 = 400"
+      ]
+     },
+     {
+      "narasi": "Akar dari empat ratus adalah dua puluh, jadi benangnya dua puluh meter. Cara cepat: dua belas dan enam belas adalah empat kali tiga dan empat kali empat, sehingga sisi miringnya empat kali lima.",
+      "tulis": [
+       {
+        "teks": "benang = √400 = 20 m",
+        "warna": "hijau"
+       },
+       {
+        "teks": "cepat: 12 : 16 = 3 : 4 → miring 5 × 4 = 20",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan dua puluh",
+    "narasi": "Kita cek keempat opsi dengan hasil dua puluh meter.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua puluh satu meter, muncul kalau tinggi tiga belas koma dua dipakai langsung. Hasilnya mendekati, tapi tinggi tangan lupa dikurangi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "lupa kurangi tinggi tangan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua puluh meter, sama dengan hasil hitungan kita. Ini benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "sisi miring = 20 m"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh delapan meter, berasal dari dua belas ditambah enam belas. Padahal benang adalah sisi miring, bukan jumlah dua sisi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "12 + 16, bukan miring"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua puluh sembilan koma dua meter, berasal dari tiga belas koma dua ditambah enam belas. Ini juga salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "13,2 + 16, salah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kurangi tinggi tangan",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai tinggi tiga belas koma dua langsung. Hasilnya sekitar dua puluh koma tujuh, lalu memilih dua puluh satu.",
+      "tulis": [
+       {
+        "teks": "✗ pakai 13,2 → ± 20,7 → pilih 21",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 13,2 − 1,2 = 12 m",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjumlahkan sisi tegak dan sisi datar menjadi dua puluh delapan meter. Padahal benang adalah sisi miring.",
+      "tulis": [
+       {
+        "teks": "✗ 12 + 16 = 28 m",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sisi miring pakai Pythagoras",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pola 3-4-5",
+    "narasi": "Jadi jawabannya B, dua puluh meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras. Tipsnya, ukur tinggi dari tangan, bukan dari tanah, dan perhatikan pola tiga empat lima.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 20 m",
+        "warna": "biru"
+       },
+       "Konsep: teorema Pythagoras",
+       {
+        "teks": "Tips: kurangi tinggi tangan, pola 3-4-5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

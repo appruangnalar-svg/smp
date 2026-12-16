@@ -1,0 +1,282 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-20",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 20,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Cermin Segitiga terhadap Sumbu-x",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan segitiga ABC dan segitiga PQR pada bidang koordinat Kartesius berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 680 500'><rect width='680' height='500' fill='#fff'/><line x1='76' y1='30' x2='76' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='120' y1='30' x2='120' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='164' y1='30' x2='164' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='208' y1='30' x2='208' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='252' y1='30' x2='252' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='296' y1='30' x2='296' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='384' y1='30' x2='384' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='428' y1='30' x2='428' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='472' y1='30' x2='472' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='516' y1='30' x2='516' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='560' y1='30' x2='560' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='604' y1='30' x2='604' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='30' x2='604' y2='30' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='74' x2='604' y2='74' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='118' x2='604' y2='118' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='162' x2='604' y2='162' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='206' x2='604' y2='206' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='294' x2='604' y2='294' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='338' x2='604' y2='338' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='382' x2='604' y2='382' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='426' x2='604' y2='426' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='470' x2='604' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line id=\"sumbu-x\" x1='76' y1='250' x2='604' y2='250' stroke='#334155' stroke-width='3'/><line x1='340' y1='30' x2='340' y2='470' stroke='#334155' stroke-width='3'/><text x='612' y='242' font-size='22' font-weight='700' fill='#334155'>x</text><text x='350' y='24' font-size='22' font-weight='700' fill='#334155'>y</text><text x='76' y='274' font-size='22' text-anchor='middle' fill='#334155'>−6</text><text x='120' y='274' font-size='22' text-anchor='middle' fill='#334155'>−5</text><text x='164' y='274' font-size='22' text-anchor='middle' fill='#334155'>−4</text><text x='208' y='274' font-size='22' text-anchor='middle' fill='#334155'>−3</text><text x='252' y='274' font-size='22' text-anchor='middle' fill='#334155'>−2</text><text x='296' y='274' font-size='22' text-anchor='middle' fill='#334155'>−1</text><text x='384' y='274' font-size='22' text-anchor='middle' fill='#334155'>1</text><text x='428' y='274' font-size='22' text-anchor='middle' fill='#334155'>2</text><text x='472' y='274' font-size='22' text-anchor='middle' fill='#334155'>3</text><text x='516' y='274' font-size='22' text-anchor='middle' fill='#334155'>4</text><text x='560' y='274' font-size='22' text-anchor='middle' fill='#334155'>5</text><text x='604' y='274' font-size='22' text-anchor='middle' fill='#334155'>6</text><text x='332' y='36' font-size='22' text-anchor='end' fill='#334155'>5</text><text x='332' y='80' font-size='22' text-anchor='end' fill='#334155'>4</text><text x='332' y='124' font-size='22' text-anchor='end' fill='#334155'>3</text><text x='332' y='168' font-size='22' text-anchor='end' fill='#334155'>2</text><text x='332' y='212' font-size='22' text-anchor='end' fill='#334155'>1</text><text x='332' y='300' font-size='22' text-anchor='end' fill='#334155'>−1</text><text x='332' y='344' font-size='22' text-anchor='end' fill='#334155'>−2</text><text x='332' y='388' font-size='22' text-anchor='end' fill='#334155'>−3</text><text x='332' y='432' font-size='22' text-anchor='end' fill='#334155'>−4</text><text x='332' y='476' font-size='22' text-anchor='end' fill='#334155'>−5</text><g id=\"seg-abc\"><polygon points='120,74 296,162 120,206' fill='#FDBA74' fill-opacity='.45' stroke='#C2410C' stroke-width='3'/><circle cx='120' cy='74' r='6' fill='#C2410C'/><circle cx='296' cy='162' r='6' fill='#C2410C'/><circle cx='120' cy='206' r='6' fill='#C2410C'/><text x='106' y='72' font-size='24' font-weight='700' text-anchor='end' fill='#C2410C'>A</text><text x='300' y='144' font-size='24' font-weight='700' fill='#C2410C'>B</text><text x='106' y='214' font-size='24' font-weight='700' text-anchor='end' fill='#C2410C'>C</text></g><g id=\"seg-pqr\"><polygon points='120,294 296,382 120,426' fill='#93C5FD' fill-opacity='.45' stroke='#1D4ED8' stroke-width='3'/><circle cx='120' cy='294' r='6' fill='#1D4ED8'/><circle cx='296' cy='382' r='6' fill='#1D4ED8'/><circle cx='120' cy='426' r='6' fill='#1D4ED8'/><text x='106' y='300' font-size='24' font-weight='700' text-anchor='end' fill='#1D4ED8'>P</text><text x='300' y='414' font-size='24' font-weight='700' fill='#1D4ED8'>Q</text><text x='106' y='440' font-size='24' font-weight='700' text-anchor='end' fill='#1D4ED8'>R</text></g><rect id=\"sisi-pr\" x='108' y='294' width='24' height='132' fill='none'/><rect id=\"sisi-ac\" x='108' y='74' width='24' height='132' fill='none'/></svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Segitiga ABC dicerminkan terhadap sumbu-x dan bayangannya adalah segitiga A'B'C'."
+   }
+  ],
+  "pertanyaan": "Pernyataan yang benar mengenai segitiga A'B'C' dan segitiga PQR adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Titik B' berhimpit dengan titik Q."
+   },
+   {
+    "huruf": "B",
+    "teks": "Segitiga A'B'C' dan segitiga PQR hanya bersentuhan di satu titik."
+   },
+   {
+    "huruf": "C",
+    "teks": "Titik A' berhimpit dengan titik P dan titik C' berhimpit dengan titik R."
+   },
+   {
+    "huruf": "D",
+    "teks": "Sisi A'C' berhimpit dengan sisi PR."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Baca koordinatnya",
+    "langkah": "Pahami",
+    "ringkas": "Catat titik-titiknya",
+    "narasi": "Kita catat dulu koordinat setiap titik pada gambar.",
+    "butir": [
+     {
+      "narasi": "Segitiga ABC: A di minus lima koma empat, B di minus satu koma dua, dan C di minus lima koma satu.",
+      "tanda": [
+       {
+        "svg": "seg-abc",
+        "alat": "sorot",
+        "label": "SEGITIGA ABC"
+       }
+      ],
+      "tulis": [
+       "A(−5, 4) · B(−1, 2) · C(−5, 1)"
+      ]
+     },
+     {
+      "narasi": "Segitiga PQR: P di minus lima koma minus satu, Q di minus satu koma minus tiga, dan R di minus lima koma minus empat.",
+      "tanda": [
+       {
+        "svg": "seg-pqr",
+        "alat": "sorot",
+        "label": "SEGITIGA PQR"
+       }
+      ],
+      "tulis": [
+       "P(−5, −1) · Q(−1, −3) · R(−5, −4)"
+      ]
+     },
+     {
+      "narasi": "Pencerminan terhadap sumbu x: nilai x tetap, nilai y berubah tandanya.",
+      "tanda": [
+       {
+        "kutip": "dicerminkan terhadap sumbu-x",
+        "alat": "lingkar",
+        "label": "CERMIN SUMBU-X"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Cermin sumbu-x: (x, y) → (x, −y)",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari bayangan ABC",
+    "langkah": "Hitung",
+    "ringkas": "Ubah tanda y",
+    "narasi": "Kita cerminkan setiap titik segitiga ABC.",
+    "butir": [
+     {
+      "narasi": "A aksen di minus lima koma minus empat. B aksen di minus satu koma minus dua. C aksen di minus lima koma minus satu.",
+      "tanda": [
+       {
+        "svg": "seg-abc",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sumbu-x",
+        "alat": "sorot",
+        "label": "SUMBU CERMIN"
+       }
+      ],
+      "tulis": [
+       "A' = (−5, −4)",
+       "B' = (−1, −2)",
+       "C' = (−5, −1)"
+      ]
+     },
+     {
+      "narasi": "Sekarang bandingkan dengan titik-titik segitiga PQR. A aksen sama dengan R. C aksen sama dengan P.",
+      "tanda": [
+       {
+        "svg": "seg-pqr",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "A'(−5, −4) = R(−5, −4)",
+       "C'(−5, −1) = P(−5, −1)"
+      ]
+     },
+     {
+      "narasi": "B aksen di minus satu koma minus dua, sedangkan Q di minus satu koma minus tiga. Jadi B aksen dan Q berbeda. Sisi A aksen C aksen sama dengan sisi PR.",
+      "tanda": [
+       {
+        "svg": "sisi-pr",
+        "alat": "sorot",
+        "label": "SISI SAMA"
+       }
+      ],
+      "tulis": [
+       "B'(−1, −2) ≠ Q(−1, −3)",
+       {
+        "teks": "Sisi A'C' = sisi PR",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan titiknya",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A salah. B aksen di minus satu koma minus dua, sedangkan Q di minus satu koma minus tiga. Letaknya berbeda.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "B' dan Q beda letak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B salah. Kedua segitiga memiliki satu sisi yang sama penuh, bahkan daerahnya saling menutupi. Bukan sekadar satu titik.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "berbagi satu sisi penuh"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C salah. Pasangannya tertukar. A aksen berhimpit dengan R, dan C aksen berhimpit dengan P.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tertukar: A'=R, C'=P"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D benar. Sisi A aksen C aksen dan sisi PR sama-sama dari minus lima koma minus empat sampai minus lima koma minus satu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "A'C' dan PR sama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan cocokkan huruf",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahan pertama: mencocokkan titik berdasarkan urutan huruf, yaitu A dengan P, B dengan Q, dan C dengan R. Padahal letak bayangan harus dihitung dulu.",
+      "tulis": [
+       {
+        "teks": "✗ A↔P, B↔Q, C↔R (urutan huruf)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hitung bayangan, lalu cocokkan koordinat",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesalahan kedua: mengubah tanda x. Itu pencerminan terhadap sumbu y. Pada sumbu x, yang berubah tanda hanya nilai y.",
+      "tulis": [
+       {
+        "teks": "✗ (x, y) → (−x, y) itu sumbu-y",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sumbu-x: (x, y) → (x, −y)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cermin sumbu-x: y berubah",
+    "narasi": "Jadi jawabannya D, sisi A aksen C aksen berhimpit dengan sisi PR.",
+    "butir": [
+     {
+      "narasi": "Konsepnya refleksi terhadap sumbu x. Tipsnya, hitung dulu koordinat bayangan lalu cocokkan satu per satu dengan titik yang ada.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · sisi A'C' berhimpit dengan sisi PR",
+        "warna": "biru"
+       },
+       "Konsep: refleksi terhadap sumbu-x",
+       {
+        "teks": "Tips: sumbu-x → x tetap, y ganti tanda",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

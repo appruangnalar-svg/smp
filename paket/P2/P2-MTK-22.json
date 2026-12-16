@@ -1,0 +1,282 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-22",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Rangka Penyangga Atap",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Arya di Yogyakarta membuat rangka penyangga atap pos ronda dari bambu. Rangka berbentuk segitiga ABC dengan AC = BC = 65 cm dan AB = 50 cm."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 530\">\n<polygon id=\"segitiga-acd\" points=\"150,420 300,420 300,60\" fill=\"#FBE7A6\" stroke=\"none\"/>\n<polygon id=\"segitiga-bcd\" points=\"300,420 450,420 300,60\" fill=\"#CFE8F7\" stroke=\"none\"/>\n<line id=\"sisi-ac\" x1=\"150\" y1=\"420\" x2=\"300\" y2=\"60\" stroke=\"#8B5A2B\" stroke-width=\"6\"/>\n<line id=\"sisi-bc\" x1=\"450\" y1=\"420\" x2=\"300\" y2=\"60\" stroke=\"#8B5A2B\" stroke-width=\"6\"/>\n<line id=\"sisi-ab\" x1=\"150\" y1=\"420\" x2=\"450\" y2=\"420\" stroke=\"#8B5A2B\" stroke-width=\"6\"/>\n<line id=\"tiang-cd\" x1=\"300\" y1=\"60\" x2=\"300\" y2=\"420\" stroke=\"#8B5A2B\" stroke-width=\"6\"/>\n<path id=\"siku-d\" d=\"M300 390 L330 390 L330 420\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/>\n<text id=\"ukuran-ac\" x=\"205\" y=\"232\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">65 cm</text>\n<text id=\"ukuran-bc\" x=\"395\" y=\"232\" font-size=\"26\" text-anchor=\"start\" fill=\"#111\">65 cm</text>\n<g id=\"ukuran-ab\"><line x1=\"150\" y1=\"508\" x2=\"450\" y2=\"508\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"150\" y1=\"496\" x2=\"150\" y2=\"520\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"450\" y1=\"496\" x2=\"450\" y2=\"520\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"300\" y=\"494\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">50 cm</text></g>\n<text x=\"300\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">C</text>\n<text x=\"130\" y=\"448\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">A</text>\n<text x=\"470\" y=\"448\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">B</text>\n<text x=\"300\" y=\"455\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">D</text>\n</svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiang CD dipasang tegak lurus terhadap AB dengan titik D pada AB, sehingga terbentuk dua segitiga siku-siku."
+   }
+  ],
+  "pertanyaan": "Berapa panjang seluruh bambu yang diperlukan Arya untuk satu rangka tersebut (sisi AB, AC, BC, dan tiang CD)?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "180 cm"
+   },
+   {
+    "huruf": "B",
+    "teks": "220 cm"
+   },
+   {
+    "huruf": "C",
+    "teks": "240 cm"
+   },
+   {
+    "huruf": "D",
+    "teks": "300 cm"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai yang diketahui",
+    "langkah": "Pahami",
+    "ringkas": "Cari panjang tiang CD",
+    "narasi": "Kita tandai dulu yang diketahui.",
+    "butir": [
+     {
+      "narasi": "Segitiga A B C punya dua sisi sama panjang, yaitu enam puluh lima sentimeter. Sisi alasnya lima puluh sentimeter.",
+      "tanda": [
+       {
+        "kutip": "AC = BC = 65 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "AB = 50 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiang C D tegak lurus A B. Artinya, di titik D terbentuk sudut siku-siku.",
+      "tanda": [
+       {
+        "kutip": "Tiang CD dipasang tegak lurus terhadap AB",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "svg": "siku-d",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya panjang seluruh bambu. Jadi semua batang dijumlahkan, termasuk tiang C D yang belum diketahui.",
+      "tanda": [
+       {
+        "kutip": "panjang seluruh bambu yang diperlukan Arya",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Ditanya: AB + AC + BC + CD",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung",
+    "langkah": "Hitung",
+    "ringkas": "Kongruen → AD → CD → total",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Segitiga A C D dan B C D sama-sama siku-siku di D. Sisi miringnya sama, dan sisi C D dipakai bersama. Jadi keduanya kongruen.",
+      "tanda": [
+       {
+        "svg": "segitiga-acd",
+        "alat": "sorot",
+        "label": "KONGRUEN"
+       },
+       {
+        "svg": "segitiga-bcd",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "AC = BC (sisi miring)",
+       "CD = CD (dipakai bersama)",
+       "△ACD ≅ △BCD"
+      ]
+     },
+     {
+      "narasi": "Karena kongruen, A D sama dengan D B. Keduanya setengah dari A B, yaitu lima puluh dibagi dua, sama dengan dua puluh lima sentimeter.",
+      "tanda": [
+       {
+        "svg": "sisi-ab",
+        "alat": "sorot",
+        "label": "AD = DB"
+       }
+      ],
+      "tulis": [
+       "AD = DB = 50 : 2 = 25 cm"
+      ]
+     },
+     {
+      "narasi": "Tiang C D dicari dengan Pythagoras pada segitiga A C D. Enam puluh lima kuadrat dikurangi dua puluh lima kuadrat sama dengan tiga ribu enam ratus. Akarnya enam puluh.",
+      "tanda": [
+       {
+        "svg": "tiang-cd",
+        "alat": "sorot",
+        "label": "CD = ?"
+       }
+      ],
+      "tulis": [
+       "CD² = 65² − 25² = 4.225 − 625 = 3.600",
+       {
+        "teks": "CD = 60 cm",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Total bambu: enam puluh lima ditambah enam puluh lima, ditambah lima puluh, ditambah enam puluh. Hasilnya dua ratus empat puluh sentimeter.",
+      "tulis": [
+       {
+        "teks": "Total = 65 + 65 + 50 + 60 = 240 cm",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, seratus delapan puluh, hanya menjumlahkan tiga sisi segitiga. Tiang C D lupa dihitung.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "lupa tiang: 65 + 65 + 50"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua ratus dua puluh, muncul kalau tiang dihitung dengan pengurangan, enam puluh lima kurang dua puluh lima sama dengan empat puluh. Itu salah, harus memakai Pythagoras.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "CD dikira 65 − 25 = 40"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua ratus empat puluh, sesuai hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "65 + 65 + 50 + 60 = 240"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga ratus, muncul kalau tiang C D dihitung dua kali, satu untuk tiap segitiga. Padahal tiangnya hanya satu batang.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tiang CD terhitung dua kali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tiang dicari pakai Pythagoras",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan mengurangkan panjang sisi begitu saja untuk mencari tiang. Tiang dicari dengan Pythagoras, dan jangan lupa tiang C D ikut dijumlahkan.",
+      "tulis": [
+       {
+        "teks": "✗ CD = 65 − 25 = 40",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ CD² = 65² − 25² = 3.600",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kongruen dulu, baru Pythagoras",
+    "narasi": "Jadi jawabannya C, dua ratus empat puluh sentimeter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kekongruenan segitiga. Tipsnya, buktikan dua segitiga kongruen dulu untuk mendapat sisi yang sama, lalu hitung sisi yang belum diketahui.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 240 cm",
+        "warna": "biru"
+       },
+       "Konsep: kekongruenan segitiga + Pythagoras",
+       {
+        "teks": "Tips: cari sisi yang sama dari segitiga kongruen",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

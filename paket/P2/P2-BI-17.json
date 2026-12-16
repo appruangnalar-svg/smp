@@ -1,0 +1,229 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-17",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 17,
+ "subelemen": "Menyusun prediksi berdasarkan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Kuda di Ujung Kain",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kuda di Ujung Kain"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siang itu, Rambu Dai duduk di bawah kolong rumah panggung di Sumba. Angin berembus pelan melewati kolong yang teduh. Di depannya, Nenek sedang mengikat helai-helai benang kapas dengan tali daun gebang. Ikatan-ikatan itu akan membentuk motif kuda pada kain ikat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Sudah dua bulan, Nek, tapi kainnya belum jadi juga,” keluh Dai. Selama ini ia hanya menonton."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nenek tersenyum. Benang yang sudah diikat akan dicelup ke dalam nila agar menjadi biru, lalu ke dalam rendaman akar mengkudu agar menjadi merah. Pencelupan itu diulang berkali-kali. Setelah kering, benang itu baru ditenun menjadi selembar kain. “Warna yang dibuat dengan sabar akan bertahan lama,” kata Nenek."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dai mendengus, lalu bangkit hendak bermain bersama teman-temannya. Namun, langkahnya terhenti. Ia melihat jari Nenek yang keriput masih cekatan bekerja. Kain itu akan dipakai pada pesta adat keluarga bulan depan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dai kembali duduk. “Nek, boleh aku coba?” Nenek menyodorkan seutas tali. Ikatan pertama Dai miring dan jarinya perih. Nenek tidak marah. Ia membetulkannya pelan-pelan. “Ulangi lagi,” katanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sejak hari itu, Dai tidak lagi mengeluh. Sepulang sekolah ia langsung duduk di samping Nenek. Ketika kain akhirnya selesai, deretan kuda tampak gagah berwarna merah dan biru. Di ujungnya ada seekor kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya. Dai tersenyum bangga."
+   }
+  ],
+  "pertanyaan": "Apa yang akan terjadi apabila Dai tetap pergi bermain dan tidak mau belajar mengikat benang? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Dai tidak lagi merasa bosan menunggu kain selesai."
+   },
+   {
+    "huruf": "B",
+    "teks": "Kain itu pasti tidak selesai sebelum pesta adat keluarga."
+   },
+   {
+    "huruf": "C",
+    "teks": "Dai belum belajar mengikat benang dari neneknya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Nenek masih mengikat benang untuk motif kuda sendirian."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Jika Dai tetap bermain",
+    "langkah": "Pahami",
+    "ringkas": "Bayangkan keadaan awal",
+    "narasi": "Pertanyaan apabila artinya kita membayangkan sesuatu yang tidak terjadi di cerita.",
+    "butir": [
+     {
+      "narasi": "Kita bayangkan Dai tetap pergi bermain dan tidak belajar. Berarti keadaannya tetap seperti sebelum ia ikut mengikat.",
+      "tanda": [
+       {
+        "kutip": "apabila Dai tetap pergi bermain",
+        "alat": "lingkar",
+        "label": "ANDAIKAN"
+       }
+      ],
+      "tulis": [
+       "jika Dai tetap bermain → keadaan awal"
+      ]
+     },
+     {
+      "narasi": "Keadaan Dai di awal: selama ini ia hanya menonton, belum ikut mengerjakan.",
+      "tanda": [
+       {
+        "kutip": "Selama ini ia hanya menonton",
+        "alat": "stabilo",
+        "label": "KEADAAN DAI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Dai: hanya menonton, mengeluh",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Keadaan Nenek di awal: ia sedang mengikat benang untuk motif kuda.",
+      "tanda": [
+       {
+        "kutip": "Nenek sedang mengikat helai-helai benang kapas",
+        "alat": "stabilo",
+        "label": "KEADAAN NENEK"
+       }
+      ],
+      "tulis": [
+       "Nenek: mengikat benang sendiri"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Ada dasarnya di teks?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, Dai tidak lagi bosan. Padahal tanpa perubahan, Dai masih mengeluh dan ingin bermain. Opsi ini bertentangan dengan cerita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, kain pasti tidak selesai sebelum pesta. Cerita tidak menyebut kain terancam terlambat. Kata pasti membuat opsi ini terlalu mutlak.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "terlalu mutlak, tak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, Dai belum belajar mengikat benang. Sesuai, karena selama ini ia hanya menonton dan baru belajar setelah duduk kembali.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "selama ini hanya menonton"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, Nenek masih mengikat benang sendirian. Sesuai, karena di awal cerita hanya Nenek yang mengikat benang.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "awalnya Nenek sendiri"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Waspada kata mutlak",
+    "narasi": "Opsi B paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kain memang akan dipakai bulan depan, jadi terasa masuk akal. Tapi cerita tidak pernah bilang kain akan terlambat. Kata pasti tidak punya dasar.",
+      "tulis": [
+       {
+        "teks": "✗ terdengar masuk akal → pilih",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari dasar di teks, waspada kata 'pasti'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tak berubah = keadaan awal",
+    "narasi": "Jadi jawabannya opsi C dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, kalau tokoh tidak berubah, bayangkan keadaan tetap seperti di awal cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari unsur cerita",
+       {
+        "teks": "Tips: tak berubah → keadaan awal",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

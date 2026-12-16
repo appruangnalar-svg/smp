@@ -1,0 +1,183 @@
+{
+  "versi_format": "bahas-smp-0.7",
+  "id": "P1-MTK-12",
+  "paket": 1,
+  "mapel": "Matematika",
+  "nomor": 12,
+  "elemen": "Aljabar",
+  "subelemen": "Bentuk Aljabar",
+  "level": "Aplikasi",
+  "bentuk": "PG",
+  "kunci": "B",
+  "judul": "Pesanan Kaos dan Topi",
+  "lembar": {
+    "blok": [
+      {
+        "tipe": "paragraf",
+        "teks": "Siti, siswa SMP di Cirebon, mengoordinasi pemesanan kaos dan topi untuk tiga kelas VIII. Berikut tabel banyak kaos dan topi yang dipesan oleh setiap kelas."
+      },
+      {
+        "tipe": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 340\">\n<g id=\"header\"><rect x=\"20\" y=\"10\" width=\"760\" height=\"80\" fill=\"#E0E7FF\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"160\" y=\"62\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kelas</text><text x=\"420\" y=\"62\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kaos</text><text x=\"660\" y=\"62\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Topi</text></g>\n<g id=\"baris-8a\"><rect x=\"20\" y=\"90\" width=\"760\" height=\"80\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"160\" y=\"142\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">VIII A</text><text x=\"420\" y=\"142\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1E1B4B\">12 buah</text><text x=\"660\" y=\"142\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1E1B4B\">5 buah</text></g>\n<g id=\"baris-8b\"><rect x=\"20\" y=\"170\" width=\"760\" height=\"80\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"160\" y=\"222\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">VIII B</text><text x=\"420\" y=\"222\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1E1B4B\">10 buah</text><text x=\"660\" y=\"222\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1E1B4B\">6 buah</text></g>\n<g id=\"baris-8c\"><rect x=\"20\" y=\"250\" width=\"760\" height=\"80\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"160\" y=\"302\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">VIII C</text><text x=\"420\" y=\"302\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1E1B4B\">8 buah</text><text x=\"660\" y=\"302\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1E1B4B\">4 buah</text></g>\n</svg>",
+        "lebar": 0.85
+      }
+    ],
+    "pertanyaan": "Apabila harga 1 kaos disimbolkan dengan “x” dan harga 1 topi disimbolkan dengan “y”, bagaimana kalimat matematika yang menyatakan total harga seluruh pesanan ketiga kelas tersebut?",
+    "opsi": [
+      { "huruf": "A", "teks": "15x + 30y" },
+      { "huruf": "B", "teks": "30x + 15y" },
+      { "huruf": "C", "teks": "22x + 11y" },
+      { "huruf": "D", "teks": "45xy" }
+    ]
+  },
+  "bahas": {
+    "adegan": [
+      {
+        "jenis": "buka",
+        "judul": "Soal nomor 12",
+        "langkah": "Soal",
+        "ringkas": "Baca dulu, ya!",
+        "narasi": "Pembahasan soal nomor dua belas. Baca dulu soalnya baik-baik.",
+        "butir": [
+          { "jeda": 4, "narasi": "" }
+        ]
+      },
+      {
+        "jenis": "baca",
+        "judul": "Pahami datanya",
+        "langkah": "Pahami",
+        "ringkas": "x = kaos, y = topi",
+        "narasi": "Kita pahami dulu datanya.",
+        "butir": [
+          {
+            "narasi": "Harga satu kaos adalah x, dan harga satu topi adalah y.",
+            "tanda": [
+              { "kutip": "disimbolkan dengan “x”", "alat": "lingkar", "label": "KAOS = x" },
+              { "kutip": "disimbolkan dengan “y”", "alat": "lingkar", "label": "TOPI = y" }
+            ],
+            "tulis": [
+              { "teks": "kaos = x · topi = y", "warna": "biru" }
+            ]
+          },
+          {
+            "narasi": "Tabel memuat pesanan kaos dan topi dari tiga kelas.",
+            "tanda": [
+              { "svg": "baris-8a", "alat": "sorot", "label": "DATA" },
+              { "svg": "baris-8b", "alat": "sorot" },
+              { "svg": "baris-8c", "alat": "sorot" }
+            ],
+            "tulis": [
+              "VIII A: 12 kaos, 5 topi",
+              "VIII B: 10 kaos, 6 topi",
+              "VIII C: 8 kaos, 4 topi"
+            ]
+          },
+          {
+            "narasi": "Yang ditanya total harga semua pesanan, jadi ketiga kelas harus dijumlahkan.",
+            "tanda": [
+              { "kutip": "total harga seluruh pesanan ketiga kelas tersebut", "alat": "garis", "label": "TOTAL 3 KELAS" }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "hitung",
+        "judul": "Susun bentuk aljabar",
+        "langkah": "Hitung",
+        "ringkas": "Jumlah kaos dan topi",
+        "narasi": "Kita jumlahkan dulu kaos dan topi dari semua kelas.",
+        "butir": [
+          {
+            "narasi": "Jumlah kaos: dua belas tambah sepuluh tambah delapan sama dengan tiga puluh.",
+            "tanda": [
+              { "svg": "header", "alat": "sorot", "label": "KAOS" }
+            ],
+            "tulis": [
+              "Kaos: 12 + 10 + 8 = 30"
+            ]
+          },
+          {
+            "narasi": "Jumlah topi: lima tambah enam tambah empat sama dengan lima belas.",
+            "tulis": [
+              "Topi: 5 + 6 + 4 = 15"
+            ]
+          },
+          {
+            "narasi": "Harga tiga puluh kaos adalah tiga puluh x. Harga lima belas topi adalah lima belas y. Totalnya tiga puluh x ditambah lima belas y.",
+            "tulis": [
+              "30 kaos = 30x",
+              "15 topi = 15y",
+              { "teks": "Total = 30x + 15y", "warna": "hijau" }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "uji",
+        "judul": "Cek setiap opsi",
+        "langkah": "Opsi",
+        "ringkas": "Cocokkan dengan hasil",
+        "narasi": "Sekarang kita cocokkan setiap opsi dengan hasil kita.",
+        "butir": [
+          {
+            "narasi": "Opsi A, lima belas x ditambah tiga puluh y. Banyak kaos dan topi tertukar.",
+            "tanda": [
+              { "opsi": "A", "benar": false, "catatan": "kaos dan topi tertukar" }
+            ]
+          },
+          {
+            "narasi": "Opsi B, tiga puluh x ditambah lima belas y. Sama persis dengan hasil kita. Cocok.",
+            "tanda": [
+              { "opsi": "B", "benar": true, "catatan": "semua kelas, benar" }
+            ]
+          },
+          {
+            "narasi": "Opsi C, dua puluh dua x ditambah sebelas y. Ini hanya pesanan kelas delapan A dan delapan B. Kelas delapan C terlupa.",
+            "tanda": [
+              { "opsi": "C", "benar": false, "catatan": "kelas VIII C terlupa" }
+            ]
+          },
+          {
+            "narasi": "Opsi D, empat puluh lima x y. Semua banyak barang dijumlahkan, lalu x dan y digabung. Padahal harga kaos dan topi berbeda.",
+            "tanda": [
+              { "opsi": "D", "benar": false, "catatan": "kaos dan topi digabung" }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "jebakan",
+        "judul": "Awas jebakan",
+        "langkah": "Jebakan",
+        "ringkas": "Jangan lupa satu kelas",
+        "narasi": "Ini jebakan yang sering terjadi.",
+        "butir": [
+          {
+            "narasi": "Kesalahannya, hanya menghitung dua kelas pertama dan lupa kelas terakhir di tabel.",
+            "tulis": [
+              { "teks": "✗ 12x + 5y + 10x + 6y = 22x + 11y", "warna": "merah" },
+              { "teks": "✓ Kelas VIII C juga dihitung", "warna": "hijau" }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "jawab",
+        "judul": "Jawaban",
+        "langkah": "Jawaban",
+        "ringkas": "Jumlahkan suku sejenis",
+        "narasi": "Jadi jawabannya B, tiga puluh x ditambah lima belas y.",
+        "butir": [
+          {
+            "narasi": "Konsepnya memodelkan masalah dengan bentuk aljabar. Tipsnya, jumlahkan dulu semua kaos dan semua topi, lalu kalikan dengan harganya.",
+            "tulis": [
+              { "teks": "Jawaban: B · 30x + 15y", "warna": "biru" },
+              "Konsep: model bentuk aljabar",
+              { "teks": "Tips: jumlah tiap barang, kalikan harga", "warna": "hijau" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

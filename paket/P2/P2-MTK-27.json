@@ -1,0 +1,371 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-27",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Langkah Harian Nabila",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nabila tinggal di Padang dan Tiur tinggal di Balige. Mereka berteman lewat aplikasi kebugaran dan sepakat mengikuti tantangan berjalan kaki. Setiap hari, aplikasi di ponsel Nabila mencatat jumlah langkahnya dalam satuan ribu langkah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiur memantau catatan Nabila selama 14 hari berturut-turut. Hasilnya ditampilkan pada diagram batang berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 460'><rect width='900' height='460' fill='#E0F2FE'/><text x='490' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>LANGKAH HARIAN NABILA SELAMA 14 HARI</text><line x1='90' y1='370' x2='880' y2='370' stroke='#93C5FD' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='320' x2='880' y2='320' stroke='#93C5FD' stroke-width='2'/><text x='78' y='328' font-size='22' text-anchor='end' fill='#475569'>2</text><line x1='90' y1='270' x2='880' y2='270' stroke='#93C5FD' stroke-width='2'/><text x='78' y='278' font-size='22' text-anchor='end' fill='#475569'>4</text><line x1='90' y1='220' x2='880' y2='220' stroke='#93C5FD' stroke-width='2'/><text x='78' y='228' font-size='22' text-anchor='end' fill='#475569'>6</text><line x1='90' y1='170' x2='880' y2='170' stroke='#93C5FD' stroke-width='2'/><text x='78' y='178' font-size='22' text-anchor='end' fill='#475569'>8</text><line x1='90' y1='120' x2='880' y2='120' stroke='#93C5FD' stroke-width='2'/><text x='78' y='128' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='70' x2='880' y2='70' stroke='#93C5FD' stroke-width='2'/><text x='78' y='78' font-size='22' text-anchor='end' fill='#475569'>12</text><g id=\"h1\"><rect x='100' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='120' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='120' y='398' font-size='22' text-anchor='middle' fill='#374151'>1</text><g id=\"h2\"><rect x='156' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='176' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='176' y='398' font-size='22' text-anchor='middle' fill='#374151'>2</text><g id=\"h3\"><rect x='212' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='232' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='232' y='398' font-size='22' text-anchor='middle' fill='#374151'>3</text><g id=\"h4\"><rect x='268' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='288' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='288' y='398' font-size='22' text-anchor='middle' fill='#374151'>4</text><g id=\"h5\"><rect x='324' y='245' width='40' height='125' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='344' y='237' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>5</text></g><text x='344' y='398' font-size='22' text-anchor='middle' fill='#374151'>5</text><g id=\"h6\"><rect x='380' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='400' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='400' y='398' font-size='22' text-anchor='middle' fill='#374151'>6</text><g id=\"h7\"><rect x='436' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='456' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='456' y='398' font-size='22' text-anchor='middle' fill='#374151'>7</text><g id=\"h8\"><rect x='492' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='512' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='512' y='398' font-size='22' text-anchor='middle' fill='#374151'>8</text><g id=\"h9\"><rect x='548' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='568' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='568' y='398' font-size='22' text-anchor='middle' fill='#374151'>9</text><g id=\"h10\"><rect x='604' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='624' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='624' y='398' font-size='22' text-anchor='middle' fill='#374151'>10</text><g id=\"h11\"><rect x='660' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='680' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='680' y='398' font-size='22' text-anchor='middle' fill='#374151'>11</text><g id=\"h12\"><rect x='716' y='95' width='40' height='275' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='736' y='87' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>11</text></g><text x='736' y='398' font-size='22' text-anchor='middle' fill='#374151'>12</text><g id=\"h13\"><rect x='772' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='792' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='792' y='398' font-size='22' text-anchor='middle' fill='#374151'>13</text><g id=\"h14\"><rect x='828' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='848' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='848' y='398' font-size='22' text-anchor='middle' fill='#374151'>14</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Langkah (ribu)</text><text x='484' y='440' font-size='24' font-weight='700' text-anchor='middle' fill='#374151'>Hari ke-</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Tiur menetapkan target: rata-rata langkah harian Nabila selama 15 hari harus mencapai 8.000 langkah. Catatan 14 hari sudah ada, dan Nabila masih akan berjalan pada hari ke-15. Pilih DUA pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Jika pada hari ke-15 Nabila berjalan 8.000 langkah, rata-rata 15 hari tepat 8.000 langkah."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar target tercapai, pada hari ke-15 Nabila harus berjalan 15.000 langkah."
+   },
+   {
+    "huruf": "C",
+    "teks": "Jika pada hari ke-15 Nabila berjalan 7.500 langkah, rata-rata 15 hari naik menjadi lebih dari 7.500 langkah."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika pada hari ke-15 Nabila berjalan 12.000 langkah, rata-rata 15 hari masih kurang dari 8.000 langkah."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa syaratnya?",
+    "langkah": "Pahami",
+    "ringkas": "Target rata-rata lima belas hari",
+    "narasi": "Kita pahami dulu targetnya.",
+    "butir": [
+     {
+      "narasi": "Targetnya, rata-rata selama lima belas hari harus delapan ribu langkah. Jadi hari kelima belas ikut dihitung.",
+      "tanda": [
+       {
+        "kutip": "selama 15 hari harus mencapai 8.000 langkah",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "target: rata-rata 15 hari = 8.000 langkah",
+        "warna": "biru"
+       },
+       "rata-rata = jumlah ÷ banyak data"
+      ]
+     },
+     {
+      "narasi": "Data empat belas hari sudah ada di diagram. Angkanya dalam ribu langkah.",
+      "tanda": [
+       {
+        "svg": "h1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h14",
+        "alat": "sorot",
+        "label": "14 HARI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita diminta memilih dua pernyataan yang benar. Jadi setiap opsi harus kita periksa.",
+      "tanda": [
+       {
+        "kutip": "DUA pernyataan yang benar",
+        "alat": "lingkar",
+        "label": "PILIH DUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Total dan target",
+    "langkah": "Hitung",
+    "ringkas": "Total target dikurangi total sekarang",
+    "narasi": "Hitungan ini dipakai untuk semua opsi.",
+    "butir": [
+     {
+      "narasi": "Kita jumlahkan semua batang. Tujuh hari pertama jumlahnya lima puluh satu, tujuh hari berikutnya lima puluh empat. Totalnya seratus lima ribu langkah.",
+      "tanda": [
+       {
+        "svg": "h1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h14",
+        "alat": "sorot",
+        "label": "TOTAL 14 HARI"
+       }
+      ],
+      "tulis": [
+       "6+8+7+8+5+9+8 = 51",
+       "7+6+8+7+11+6+9 = 54",
+       {
+        "teks": "total = 51 + 54 = 105 ribu",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata empat belas hari adalah seratus lima dibagi empat belas, yaitu tujuh koma lima ribu. Masih di bawah delapan ribu.",
+      "tulis": [
+       "rata-rata 14 hari = 105 : 14 = 7,5 ribu"
+      ]
+     },
+     {
+      "narasi": "Untuk lima belas hari dengan rata-rata delapan ribu, total yang dibutuhkan adalah delapan kali lima belas, yaitu seratus dua puluh ribu langkah.",
+      "tulis": [
+       {
+        "teks": "total target = 8 × 15 = 120 ribu",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Total sudah seratus lima. Jadi hari kelima belas harus menyumbang seratus dua puluh dikurangi seratus lima, yaitu lima belas ribu langkah.",
+      "tulis": [
+       {
+        "teks": "hari ke-15 = 120 − 105 = 15 ribu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Delapan ribu cukupkah?",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, kalau hari kelima belas delapan ribu langkah, rata-ratanya tepat delapan ribu. Kita cek.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya seratus lima ditambah delapan, yaitu seratus tiga belas. Dibagi lima belas, hasilnya sekitar tujuh koma lima tiga.",
+      "tulis": [
+       "105 + 8 = 113",
+       "113 : 15 ≈ 7,53 (kurang dari 8)"
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah. Total seratus tiga belas belum mencapai seratus dua puluh.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "total 113, kurang dari 120"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Perlu lima belas ribu?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, agar target tercapai, hari kelima belas harus lima belas ribu langkah. Kita buktikan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, hari kelima belas harus lima belas ribu. Kita cek, seratus lima ditambah lima belas sama dengan seratus dua puluh, dibagi lima belas sama dengan delapan.",
+      "tulis": [
+       "105 + 15 = 120",
+       "120 : 15 = 8 ✓"
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "butuh 15 ribu langkah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Tujuh koma lima menaikkan?",
+    "narasi": "Berikutnya opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, kalau hari kelima belas tujuh ribu lima ratus langkah, rata-ratanya naik. Kita cek.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata empat belas hari sudah tujuh koma lima ribu. Menambah nilai yang sama dengan rata-rata tidak mengubah rata-ratanya.",
+      "tulis": [
+       "105 + 7,5 = 112,5",
+       "112,5 : 15 = 7,5 (tetap)"
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah. Rata-ratanya tetap, tidak naik.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tetap 7,5 ribu, tidak naik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Dua belas ribu cukupkah?",
+    "narasi": "Terakhir opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, kalau hari kelima belas dua belas ribu langkah, rata-ratanya masih kurang dari delapan ribu. Kita cek.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya seratus lima ditambah dua belas, yaitu seratus tujuh belas. Dibagi lima belas, hasilnya tujuh koma delapan. Itu kurang dari delapan.",
+      "tulis": [
+       "105 + 12 = 117",
+       "117 : 15 = 7,8 < 8 ✓"
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar. Dua belas ribu masih kurang dari lima belas ribu yang dibutuhkan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "7,8 ribu, kurang dari 8 ribu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Target bukan nilai hari terakhir",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, mengira hari kelima belas cukup delapan ribu karena targetnya delapan ribu. Padahal rata-rata empat belas hari masih kurang, jadi kekurangannya harus ditutup.",
+      "tulis": [
+       {
+        "teks": "✗ target 8 → hari ke-15 cukup 8",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ total target − total sekarang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung total dulu",
+    "narasi": "Jadi jawabannya B dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rata-rata sama dengan jumlah dibagi banyak data. Tipsnya, cari dulu total yang dibutuhkan, lalu kurangi dengan total yang sudah ada.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan D",
+        "warna": "biru"
+       },
+       "Konsep: rata-rata = jumlah ÷ banyak data",
+       {
+        "teks": "Tips: total target − total sekarang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

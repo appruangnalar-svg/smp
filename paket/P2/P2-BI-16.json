@@ -1,0 +1,319 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-16",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 16,
+ "subelemen": "Menjelaskan perubahan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Kuda di Ujung Kain",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kuda di Ujung Kain"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siang itu, Rambu Dai duduk di bawah kolong rumah panggung di Sumba. Angin berembus pelan melewati kolong yang teduh. Di depannya, Nenek sedang mengikat helai-helai benang kapas dengan tali daun gebang. Ikatan-ikatan itu akan membentuk motif kuda pada kain ikat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Sudah dua bulan, Nek, tapi kainnya belum jadi juga,” keluh Dai. Selama ini ia hanya menonton."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nenek tersenyum. Benang yang sudah diikat akan dicelup ke dalam nila agar menjadi biru, lalu ke dalam rendaman akar mengkudu agar menjadi merah. Pencelupan itu diulang berkali-kali. Setelah kering, benang itu baru ditenun menjadi selembar kain. “Warna yang dibuat dengan sabar akan bertahan lama,” kata Nenek."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dai mendengus, lalu bangkit hendak bermain bersama teman-temannya. Namun, langkahnya terhenti. Ia melihat jari Nenek yang keriput masih cekatan bekerja. Kain itu akan dipakai pada pesta adat keluarga bulan depan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dai kembali duduk. “Nek, boleh aku coba?” Nenek menyodorkan seutas tali. Ikatan pertama Dai miring dan jarinya perih. Nenek tidak marah. Ia membetulkannya pelan-pelan. “Ulangi lagi,” katanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sejak hari itu, Dai tidak lagi mengeluh. Sepulang sekolah ia langsung duduk di samping Nenek. Ketika kain akhirnya selesai, deretan kuda tampak gagah berwarna merah dan biru. Di ujungnya ada seekor kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya. Dai tersenyum bangga."
+   }
+  ],
+  "pertanyaan": "Bagaimana perubahan sikap Dai dari awal sampai akhir cerita? Tentukan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Dai berhenti membantu Nenek setelah ikatan pertamanya miring.",
+   "Dai tidak lagi mengeluh tentang lamanya pembuatan kain.",
+   "Dai bangga pada kuda kecil buatannya di kain itu."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan awal dan akhir",
+    "narasi": "Kita mulai dari pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Kata kuncinya: perubahan sikap Dai. Jadi kita bandingkan sikap Dai di awal dan di akhir cerita.",
+      "tanda": [
+       {
+        "kutip": "perubahan sikap Dai",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "awal Dai: ? → akhir Dai: ?"
+      ]
+     },
+     {
+      "narasi": "Arti pilihannya. Benar artinya ada kalimat di cerita yang mendukung. Salah artinya bertentangan dengan cerita atau tidak ada buktinya.",
+      "tulis": [
+       {
+        "teks": "BENAR = ada kalimat buktinya",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tanpa bukti",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Apa yang terjadi sesudahnya?",
+    "narasi": "Pernyataan satu: Dai berhenti membantu Nenek setelah ikatan pertamanya miring.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Dai benar-benar berhenti membantu setelah ikatan pertamanya miring?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Memang ikatan pertama Dai miring. Tapi Nenek tidak marah dan membetulkannya pelan-pelan, lalu menyuruh Dai mengulang.",
+      "tanda": [
+       {
+        "kutip": "Ikatan pertama Dai miring",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ],
+      "tulis": [
+       "ikatan miring → dibetulkan → diulang"
+      ]
+     },
+     {
+      "narasi": "Setelah itu Dai justru langsung duduk di samping Nenek sepulang sekolah. Ia tidak berhenti.",
+      "tanda": [
+       {
+        "kutip": "Sepulang sekolah ia langsung duduk di samping Nenek",
+        "alat": "stabilo",
+        "label": "TIDAK BERHENTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu bertentangan dengan cerita: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "Dai tidak berhenti"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Awal mengeluh, akhir?",
+    "narasi": "Pernyataan dua: Dai tidak lagi mengeluh tentang lamanya pembuatan kain.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: di awal Dai mengeluh, lalu bagaimana di akhir?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal cerita, Dai mengeluh karena kain belum juga jadi setelah dua bulan.",
+      "tanda": [
+       {
+        "kutip": "Sudah dua bulan, Nek, tapi kainnya belum jadi juga",
+        "alat": "stabilo",
+        "label": "AWAL: MENGELUH"
+       }
+      ],
+      "tulis": [
+       "awal: mengeluh"
+      ]
+     },
+     {
+      "narasi": "Di bagian akhir, diceritakan langsung bahwa Dai tidak lagi mengeluh.",
+      "tanda": [
+       {
+        "kutip": "Dai tidak lagi mengeluh",
+        "alat": "stabilo",
+        "label": "AKHIR: BERUBAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "akhir: tidak lagi mengeluh",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalimat buktinya ada dan isinya sama. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "ada bukti perubahan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Kuda kecil buatan Dai",
+    "narasi": "Pernyataan tiga: Dai bangga pada kuda kecil buatannya di kain itu.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah kuda buatan Dai di kain, dan bagaimana perasaannya?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di ujung kain ada kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya, dan Dai tersenyum bangga.",
+      "tanda": [
+       {
+        "kutip": "seekor kuda kecil buatan Dai yang agak miring",
+        "alat": "stabilo",
+        "label": "BUATAN DAI"
+       },
+       {
+        "kutip": "Dai tersenyum bangga",
+        "alat": "lingkar",
+        "label": "PERASAAN"
+       }
+      ],
+      "tulis": [
+       "kuda kecil miring = buatan Dai → bangga"
+      ]
+     },
+     {
+      "narasi": "Walaupun kudanya agak miring, Dai tetap bangga. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "tersenyum bangga"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awal ≠ akhir cerita",
+    "narasi": "Pernyataan satu paling sering menjebak.",
+    "butir": [
+     {
+      "narasi": "Ikatan miring itu hanya kejadian di tengah cerita. Jangan langsung menyimpulkan Dai berhenti. Lihat dulu kelanjutannya sampai akhir.",
+      "tulis": [
+       {
+        "teks": "✗ lihat satu kejadian lalu menyimpulkan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ baca sampai akhir, bandingkan awal-akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bandingkan awal dan akhir",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan sikap tokoh. Tipsnya, bandingkan sikap tokoh di awal dengan sikapnya di akhir cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: perubahan sikap tokoh",
+       {
+        "teks": "Tips: bandingkan awal vs akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

@@ -1,0 +1,632 @@
+{
+ "BIL-BAND": {
+  "konsep": "Membandingkan pecahan, desimal, dan persen; sifat bilangan (genap, ganjil, kelipatan)",
+  "kunci": [
+   "Samakan bentuk dulu (semua desimal atau semua persen)",
+   "desimal: samakan banyak angka di belakang koma"
+  ],
+  "jebakan": [
+   "0,25 dianggap > 0,3 karena digitnya lebih banyak",
+   "¼ dianggap > ⅓ karena 4 > 3"
+  ]
+ },
+ "BIL-OPS": {
+  "konsep": "Urutan operasi; operasi pecahan dan desimal",
+  "kunci": [
+   "Kurung → pangkat → kali/bagi (kiri ke kanan) → tambah/kurang"
+  ],
+  "jebakan": [
+   "8 − 2 × 3 = 18 (dikerjakan dari kiri)",
+   "a/b + c/d = (a+c)/(b+d)"
+  ]
+ },
+ "BIL-EST": {
+  "konsep": "Membulatkan supaya mudah dihitung",
+  "kunci": [
+   "Bulatkan ke angka terdekat yang mudah, lalu hitung"
+  ],
+  "jebakan": [
+   "Hasil estimasi dianggap hasil tepat",
+   "semua dibulatkan ke atas sehingga selisihnya besar"
+  ]
+ },
+ "BIL-FPR": {
+  "konsep": "Pohon faktor, KPK, FPB",
+  "kunci": [
+   "KPK = semua faktor prima dengan pangkat tertinggi",
+   "FPB = faktor yang sama dengan pangkat terendah"
+  ],
+  "jebakan": [
+   "KPK dan FPB tertukar",
+   "1 dianggap prima",
+   "lupa bahwa 2 adalah prima"
+  ]
+ },
+ "BIL-RAS": {
+  "konsep": "Skala peta, perbandingan, laju perubahan",
+  "kunci": [
+   "Jarak sebenarnya = jarak peta × penyebut skala",
+   "1 km = 100.000 cm",
+   "laju = perubahan : waktu"
+  ],
+  "jebakan": [
+   "Satuan cm tidak diubah ke km",
+   "skala dibalik (dibagi, bukan dikali)"
+  ]
+ },
+ "BIL-SNB": {
+  "konsep": "Mengenali jenis perbandingan",
+  "kunci": [
+   "Senilai: a₁/b₁ = a₂/b₂ (makin banyak → makin banyak). Berbalik: a₁ × b₁ = a₂ × b₂ (pekerja makin banyak → hari makin sedikit)"
+  ],
+  "jebakan": [
+   "Soal pekerja dan hari dihitung sebagai senilai"
+  ]
+ },
+ "BIL-NEG": {
+  "konsep": "Posisi di garis bilangan; operasi tanda",
+  "kunci": [
+   "−5 < −2",
+   "(−) × (−) = +",
+   "a − (−b) = a + b",
+   "suhu di bawah 0 = negatif"
+  ],
+  "jebakan": [
+   "−5 dianggap > −2",
+   "lupa tanda saat mengurangi bilangan negatif"
+  ]
+ },
+ "BIL-PANG": {
+  "konsep": "Sifat-sifat pangkat",
+  "kunci": [
+   "aᵐ × aⁿ = aᵐ⁺ⁿ",
+   "aᵐ : aⁿ = aᵐ⁻ⁿ",
+   "(aᵐ)ⁿ = aᵐⁿ",
+   "a⁰ = 1",
+   "a⁻ⁿ = 1/aⁿ"
+  ],
+  "jebakan": [
+   "2³ = 6",
+   "pangkat dikali saat bilangan dikali",
+   "−3² dianggap = (−3)²"
+  ]
+ },
+ "BIL-AKAR": {
+  "konsep": "Menyederhanakan dan mengoperasikan akar",
+  "kunci": [
+   "√(ab) = √a × √b",
+   "√12 = 2√3",
+   "a√c + b√c = (a + b)√c",
+   "1/√2 = √2/2"
+  ],
+  "jebakan": [
+   "√(9 + 16) = 3 + 4",
+   "√2 + √3 = √5"
+  ]
+ },
+ "BIL-NI": {
+  "konsep": "Menulis dan mengoperasikan bilangan sangat besar/kecil",
+  "kunci": [
+   "a × 10ⁿ dengan 1 ≤ a < 10",
+   "kali: angka dikali, pangkat dijumlah"
+  ],
+  "jebakan": [
+   "25 × 10³ dianggap sudah notasi ilmiah",
+   "arah geser koma terbalik untuk bilangan kecil"
+  ]
+ },
+ "ALJ-BENTUK": {
+  "konsep": "Suku, koefisien, variabel, konstanta; suku sejenis",
+  "kunci": [
+   "Suku sejenis = variabel dan pangkat sama",
+   "tanda ikut sukunya",
+   "−(a − b) = −a + b"
+  ],
+  "jebakan": [
+   "3x + 2y = 5xy",
+   "x² + x = x³",
+   "konstanta −5 ditulis 5",
+   "koefisien 1 yang tidak tertulis dilupakan"
+  ]
+ },
+ "ALJ-SIFAT": {
+  "konsep": "Komutatif, asosiatif, distributif",
+  "kunci": [
+   "a + b = b + a",
+   "(a + b) + c = a + (b + c)",
+   "a(b + c) = ab + ac"
+  ],
+  "jebakan": [
+   "Pengurangan dan pembagian dianggap komutatif",
+   "distributif hanya dikali ke suku pertama"
+  ]
+ },
+ "ALJ-PLSV": {
+  "konsep": "Menjaga keseimbangan kedua ruas",
+  "kunci": [
+   "Lakukan operasi yang sama di kedua ruas",
+   "cek jawaban dengan substitusi"
+  ],
+  "jebakan": [
+   "Pindah ruas tanpa mengganti tanda"
+  ]
+ },
+ "ALJ-PTLSV": {
+  "konsep": "Menyelesaikan dan menggambar di garis bilangan; mengubah kalimat menjadi simbol",
+  "kunci": [
+   "Dikali/dibagi bilangan negatif → tanda dibalik",
+   "≤/≥ titik penuh, </> titik kosong",
+   "\"paling sedikit\" = ≥, \"tidak lebih dari\" = ≤"
+  ],
+  "jebakan": [
+   "Lupa membalik tanda",
+   "\"lebih dari\" ditulis ≥",
+   "arah arsiran terbalik"
+  ]
+ },
+ "ALJ-SPLDV": {
+  "konsep": "Membuat model dari cerita; eliminasi/substitusi",
+  "kunci": [
+   "Tentukan variabel → dua persamaan → selesaikan → jawab yang ditanya"
+  ],
+  "jebakan": [
+   "Berhenti di nilai x atau y padahal yang ditanya kombinasinya",
+   "salah membaca isi gambar/tumpukan"
+  ]
+ },
+ "ALJ-RELFUNG": {
+  "konsep": "Syarat fungsi; domain, kodomain, range; fungsi linear dan grafiknya",
+  "kunci": [
+   "Fungsi: setiap anggota domain tepat satu pasangan",
+   "f(x) = ax + b, dengan a = perubahan y : perubahan x dan b = nilai saat x = 0"
+  ],
+  "jebakan": [
+   "Anggota kodomain yang dapat 2 panah dianggap bukan fungsi",
+   "rumus hanya dicek pada satu titik",
+   "range tertukar dengan kodomain"
+  ]
+ },
+ "ALJ-BARIS": {
+  "konsep": "Pola gambar/bilangan; barisan aritmetika dan geometri",
+  "kunci": [
+   "Aritmetika: Uₙ = a + (n − 1)b",
+   "geometri: Uₙ = a·rⁿ⁻¹",
+   "buat tabel 3 suku pertama"
+  ],
+  "jebakan": [
+   "Memakai n, bukan (n − 1)",
+   "pola benda dua jenis hanya dihitung satu jenis"
+  ]
+ },
+ "ALJ-DERET": {
+  "konsep": "Jumlah n suku pertama",
+  "kunci": [
+   "Sₙ = n/2 × (a + Uₙ)",
+   "1 + 2 + … + n = n(n + 1)/2"
+  ],
+  "jebakan": [
+   "Uₙ (suku ke-n) tertukar dengan Sₙ (jumlah sampai n)",
+   "lupa jumlah dikali banyak objek (misalnya 2 pagar)"
+  ]
+ },
+ "GEO-SUDUT": {
+  "konsep": "Hubungan sudut",
+  "kunci": [
+   "Bertolak belakang = sama",
+   "berpelurus = 180°",
+   "berpenyiku = 90°",
+   "satu putaran = 360°"
+  ],
+  "jebakan": [
+   "Sudut berpelurus dianggap sama besar",
+   "jumlah dianggap 360°"
+  ]
+ },
+ "GEO-SEJAJAR": {
+  "konsep": "Sudut pada dua garis sejajar dan garis potong",
+  "kunci": [
+   "Sehadap, dalam berseberangan, luar berseberangan = sama",
+   "dalam sepihak = 180°"
+  ],
+  "jebakan": [
+   "Langsung 180 − x tanpa melihat posisi sudut",
+   "tanda sejajar (panah) tidak diperhatikan"
+  ]
+ },
+ "GEO-SEGITIGA": {
+  "konsep": "Jumlah sudut; sudut luar",
+  "kunci": [
+   "Jumlah sudut dalam = 180°",
+   "sudut luar = jumlah dua sudut dalam yang tidak bersebelahan"
+  ],
+  "jebakan": [
+   "Sudut luar dihitung 180° − sudut lain yang bukan pasangannya"
+  ]
+ },
+ "GEO-PYTH": {
+  "konsep": "Sisi miring; tripel",
+  "kunci": [
+   "c² = a² + b² (c = sisi di depan sudut siku-siku)",
+   "tripel 3-4-5, 5-12-13, 8-15-17, 7-24-25 dan kelipatannya"
+  ],
+  "jebakan": [
+   "c = a + b",
+   "sisi miring dimasukkan sebagai a",
+   "satuan berbeda tidak disamakan"
+  ]
+ },
+ "GEO-KONG": {
+  "konsep": "Syarat kongruen",
+  "kunci": [
+   "Sisi-sisi-sisi, sisi-sudut-sisi, sudut-sisi-sudut",
+   "sisi bersesuaian sama panjang"
+  ],
+  "jebakan": [
+   "Sisi yang tidak bersesuaian dipasangkan"
+  ]
+ },
+ "GEO-SEBANGUN": {
+  "konsep": "Sudut sama, sisi sebanding",
+  "kunci": [
+   "Skala k = sisi baru : sisi lama",
+   "keliling × k",
+   "luas × k²"
+  ],
+  "jebakan": [
+   "Luas dikali k, bukan k²",
+   "sisi dipasangkan tidak berurutan"
+  ]
+ },
+ "GEO-JARING": {
+  "konsep": "Bentuk jaring prisma, tabung, limas, kerucut; sisi yang berhimpit",
+  "kunci": [
+   "Prisma segitiga = 2 segitiga + 3 persegi panjang",
+   "panjang persegi panjang tabung = keliling alas",
+   "ikuti titik sudut saat melipat"
+  ],
+  "jebakan": [
+   "Memilih sisi yang terlihat dekat di gambar datar",
+   "jaring dengan dua sisi bertumpuk dianggap benar"
+  ]
+ },
+ "GEO-REF": {
+  "konsep": "Pencerminan",
+  "kunci": [
+   "Sumbu x: (x, −y)",
+   "sumbu y: (−x, y)",
+   "garis y = x: (y, x)",
+   "jarak ke cermin sama"
+  ],
+  "jebakan": [
+   "Sumbu x dan sumbu y tertukar"
+  ]
+ },
+ "GEO-TRANS": {
+  "konsep": "Pergeseran",
+  "kunci": [
+   "(x, y) → (x + a, y + b)",
+   "ukuran, bentuk, dan arah tetap → sisi bersesuaian sejajar"
+  ],
+  "jebakan": [
+   "Arah negatif digeser ke kanan/atas"
+  ]
+ },
+ "GEO-ROT": {
+  "konsep": "Perputaran terhadap titik O",
+  "kunci": [
+   "90° berlawanan jarum jam: (−y, x)",
+   "180°: (−x, −y)",
+   "90° searah jarum jam: (y, −x)"
+  ],
+  "jebakan": [
+   "Arah putaran tertukar"
+  ]
+ },
+ "GEO-DIL": {
+  "konsep": "Perbesaran/pengecilan terhadap O",
+  "kunci": [
+   "(x, y) → (kx, ky)",
+   "k > 1 diperbesar",
+   "0 < k < 1 diperkecil",
+   "luas × k²"
+  ],
+  "jebakan": [
+   "Luas dikali k",
+   "skala pecahan dianggap memperbesar"
+  ]
+ },
+ "GEO-SEGIBANYAK": {
+  "konsep": "Rumus luas bangun datar dan gabungannya",
+  "kunci": [
+   "Segitiga ½ × a × t",
+   "jajargenjang a × t",
+   "trapesium ½(a + b)t",
+   "belah ketupat/layang-layang ½ × d₁ × d₂",
+   "tinggi tegak lurus alas"
+  ],
+  "jebakan": [
+   "Sisi miring dipakai sebagai tinggi",
+   "keliling tertukar dengan luas",
+   "lupa × 2 pada keliling"
+  ]
+ },
+ "GEO-LINGK": {
+  "konsep": "Bagian lingkaran sebanding sudut pusat",
+  "kunci": [
+   "K = 2πr",
+   "L = πr²",
+   "busur = θ/360 × K",
+   "juring = θ/360 × L",
+   "π = 22/7 bila r kelipatan 7"
+  ],
+  "jebakan": [
+   "Diameter dipakai sebagai jari-jari",
+   "untuk lingkaran yang sama, cukup bandingkan sudut"
+  ]
+ },
+ "GEO-VOL-PRISMA": {
+  "konsep": "Luas alas × tinggi; konversi satuan",
+  "kunci": [
+   "V = L_alas × t",
+   "1 dm³ = 1 liter",
+   "1 m³ = 1.000 liter"
+  ],
+  "jebakan": [
+   "Satuan dicampur (dm, m, cm) sebelum dikalikan"
+  ]
+ },
+ "GEO-VOL-LIMAS": {
+  "konsep": "Sepertiga prisma",
+  "kunci": [
+   "V = ⅓ × L_alas × t",
+   "kerucut = ⅓πr²t"
+  ],
+  "jebakan": [
+   "Lupa ⅓",
+   "tinggi sisi tegak dipakai sebagai tinggi limas"
+  ]
+ },
+ "GEO-VOL-BOLA": {
+  "konsep": "Bola dan setengah bola",
+  "kunci": [
+   "V = ⁴⁄₃πr³",
+   "setengah bola = ⅔πr³"
+  ],
+  "jebakan": [
+   "r² dipakai, bukan r³",
+   "diameter dipakai sebagai r"
+  ]
+ },
+ "DAT-PERTANYAAN": {
+  "konsep": "Pertanyaan statistik",
+  "kunci": [
+   "Jawabannya bervariasi dan bisa dijawab dengan mengumpulkan data"
+  ],
+  "jebakan": [
+   "Pertanyaan dengan satu jawaban pasti dianggap pertanyaan statistik"
+  ]
+ },
+ "DAT-SAJI": {
+  "konsep": "Membaca diagram batang, garis, lingkaran, dan tabel",
+  "kunci": [
+   "Cek skala sumbu dan satuan",
+   "lingkaran: 360° = 100%",
+   "cocokkan titik awal, akhir, dan tengah"
+  ],
+  "jebakan": [
+   "Sumbu yang tidak mulai dari 0 membuat perbedaan tampak besar",
+   "hanya melihat bentuk grafik"
+  ]
+ },
+ "DAT-MEAN": {
+  "konsep": "Jumlah dibagi banyak data",
+  "kunci": [
+   "Rata-rata = jumlah : banyak",
+   "rata-rata gabungan = total semua : banyak semua"
+  ],
+  "jebakan": [
+   "Rata-rata gabungan dihitung dengan merata-ratakan dua rata-rata",
+   "data dikelompokkan salah"
+  ]
+ },
+ "DAT-MEDIAN": {
+  "konsep": "Nilai tengah",
+  "kunci": [
+   "Urutkan dulu",
+   "banyak data genap → rata-rata dua nilai tengah"
+  ],
+  "jebakan": [
+   "Mengambil nilai tengah tanpa mengurutkan"
+  ]
+ },
+ "DAT-MODUS": {
+  "konsep": "Nilai paling sering",
+  "kunci": [
+   "Hitung kemunculan (turus)",
+   "modus bisa lebih dari satu"
+  ],
+  "jebakan": [
+   "Batang tertinggi atau nilai terbesar dianggap modus"
+  ]
+ },
+ "DAT-JANGK": {
+  "konsep": "Sebaran data",
+  "kunci": [
+   "Jangkauan = data terbesar − data terkecil"
+  ],
+  "jebakan": [
+   "Data terakhir dikurangi data pertama tanpa diurutkan"
+  ]
+ },
+ "DAT-BANDING": {
+  "konsep": "Pusat dan sebaran",
+  "kunci": [
+   "Bandingkan rata-rata (pusat) dan jangkauan (konsistensi)",
+   "pencilan menggeser rata-rata"
+  ],
+  "jebakan": [
+   "Hanya melihat rata-rata dan mengabaikan sebaran"
+  ]
+ },
+ "PEL-TUNGGAL": {
+  "konsep": "Ruang sampel, kejadian, komplemen",
+  "kunci": [
+   "P(A) = n(A) : n(S)",
+   "0 ≤ P ≤ 1",
+   "P(bukan A) = 1 − P(A)",
+   "tanpa pengembalian → yang dicari dan totalnya sama-sama berkurang"
+  ],
+  "jebakan": [
+   "Hanya pembilang atau hanya penyebut yang dikurangi",
+   "peluang dianggap \"giliran\" (koin)"
+  ]
+ },
+ "PEL-FREL": {
+  "konsep": "Hasil percobaan",
+  "kunci": [
+   "Frekuensi relatif = banyak kejadian : banyak percobaan",
+   "frekuensi harapan = P × banyak percobaan"
+  ],
+  "jebakan": [
+   "Frekuensi relatif dianggap sama persis dengan peluang teoretis"
+  ]
+ },
+ "BI-01": {
+  "konsep": "Cari penjelasan istilah di dalam teks.",
+  "kunci": [
+   "Penanda: \"yaitu\", \"adalah\", \"merupakan\", \"disebut\", kurung, glosarium"
+  ],
+  "jebakan": [
+   "Mengambil arti istilah lain yang letaknya berdekatan",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-02": {
+  "konsep": "Cari tanda waktu, tempat, dan suasana yang nyata.",
+  "kunci": [
+   "Petang: matahari terbenam, hewan malam, azan magrib"
+  ],
+  "jebakan": [
+   "Ungkapan kias dianggap penanda latar",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-03": {
+  "konsep": "Cocokkan kata kunci pertanyaan dengan kalimat di teks.",
+  "kunci": [
+   "Jawaban tertulis jelas, misalnya \"bermanfaat untuk…\""
+  ],
+  "jebakan": [
+   "Memilih informasi yang ada di teks tapi menjawab hal lain (fungsi alat ≠ manfaat)",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-04": {
+  "konsep": "Urutkan informasi.",
+  "kunci": [
+   "Penanda urutan: \"dimulai dari\", \"lalu\", \"setelah itu\", \"terakhir\""
+  ],
+  "jebakan": [
+   "Hanya mengecek kotak awal dan akhir",
+   "isi kotak tengah tertukar",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-05": {
+  "konsep": "Ide pokok mencakup seluruh isi; pendukung menjelaskannya. Watak dilihat dari ucapan, tindakan, dan komentar tokoh lain; perubahan = sebelum vs sesudah peristiwa. Amanat = pelajaran dari peristiwa + akibatnya.",
+  "kunci": [
+   "Kalimat utama sering di awal/akhir paragraf",
+   "tujuan teks prosedur ada di bagian \"Tujuan\"",
+   "Watak ≠ ciri fisik",
+   "bedakan fakta, ucapan/rencana, dan keyakinan tokoh",
+   "Perbuatan tokoh → akibat → pesan"
+  ],
+  "jebakan": [
+   "Memilih rincian atau contoh sebagai ide pokok",
+   "bagian kecil (langkah) dianggap tujuan",
+   "Ucapan atau rencana dianggap sudah terjadi",
+   "ciri fisik dianggap watak",
+   "Memilih nasihat umum yang terdengar baik tapi tidak ada dasarnya di teks",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-06": {
+  "konsep": "Kenali sebab-akibat, perbandingan, pertentangan. Cari persamaan dan perbedaan.",
+  "kunci": [
+   "Konjungsi: \"karena\", \"sehingga\", \"akibatnya\", \"sedangkan\", \"namun\"",
+   "antarteks: bandingkan pernyataan kedua teks",
+   "Hubungkan isi gambar dengan kalimat di teks"
+  ],
+  "jebakan": [
+   "Kata-katanya ada di teks tapi digabung dengan salah",
+   "Kesimpulan tertukar antar tokoh atau antar benda",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-07": {
+  "konsep": "Telusuri rantai sebab-akibat; ubah satu sebab → akibat apa yang ikut berubah.",
+  "kunci": [
+   "\"Jika …\" → kebiasaan yang ada sejak awal tetap",
+   "yang bergantung pada sebab itu hilang"
+  ],
+  "jebakan": [
+   "Menambah informasi yang tidak ada di teks",
+   "menganggap semua hal ikut berubah",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-08": {
+  "konsep": "Pindahkan sifat benda konkret ke hal yang dibicarakan.",
+  "kunci": [
+   "Metafora, personifikasi, perumpamaan",
+   "perhatikan gambaran di sekitarnya"
+  ],
+  "jebakan": [
+   "Dimaknai harfiah",
+   "\"kenangan\" atau \"senja\" selalu dianggap sedih",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-09": {
+  "konsep": "Terapkan informasi teks pada tindakan nyata.",
+  "kunci": [
+   "Tindakan harus sejalan dengan pengetahuan dari teks"
+  ],
+  "jebakan": [
+   "Menilai dari pendapat pribadi, bukan dari teks",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-10": {
+  "konsep": "Bedakan menilai bahasa (kata, kalimat) dari menilai tampilan (warna, gambar); ilustrasi harus cocok di semua bagian.",
+  "kunci": [
+   "Fungsi peta/tabel/grafik: membantu informasi apa?"
+  ],
+  "jebakan": [
+   "Pendapat tentang warna dianggap penilaian bahasa",
+   "satu bagian pernyataan salah tapi dianggap benar",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ },
+ "BI-11": {
+  "konsep": "Alasan suka/kagum harus cocok dengan tindakan tokoh di cerita.",
+  "kunci": [
+   "Cari tindakan tokoh yang mendukung alasan itu"
+  ],
+  "jebakan": [
+   "Alasan yang terdengar adil tapi bertentangan dengan tindakan tokoh",
+   "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
+   "Ucapan atau rencana tokoh belum tentu sudah terjadi."
+  ]
+ }
+}

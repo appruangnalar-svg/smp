@@ -1,0 +1,251 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-29",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 29,
+ "subelemen": "Menyusun kesimpulan berdasarkan unsur pendukung",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C",
+  "D"
+ ],
+ "judul": "Kue Kacang untuk Pak Rahman",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kue Kacang untuk Pak Rahman"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 280\"><rect width=\"560\" height=\"280\" rx=\"14\" fill=\"#FEF3C7\"/><rect y=\"220\" width=\"560\" height=\"60\" fill=\"#D6D3D1\"/><g id=\"pohon-natal\"><polygon points=\"90,132 66,160 114,160\" fill=\"#15803D\"/><polygon points=\"90,148 58,186 122,186\" fill=\"#16A34A\"/><polygon points=\"90,168 50,210 130,210\" fill=\"#15803D\"/><rect x=\"84\" y=\"210\" width=\"12\" height=\"12\" fill=\"#78350F\"/><polygon points=\"90,116 93,124 102,124 95,129 98,138 90,133 82,138 85,129 78,124 87,124\" fill=\"#FACC15\"/><circle cx=\"82\" cy=\"152\" r=\"5\" fill=\"#DC2626\"/><circle cx=\"98\" cy=\"172\" r=\"5\" fill=\"#DC2626\"/><circle cx=\"76\" cy=\"196\" r=\"5\" fill=\"#DC2626\"/><circle cx=\"106\" cy=\"200\" r=\"5\" fill=\"#DC2626\"/></g><g id=\"mama\"><rect x=\"215\" y=\"110\" width=\"56\" height=\"110\" rx=\"18\" fill=\"#F97316\"/><circle cx=\"243\" cy=\"88\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M219,86 q24,-40 48,0 q-24,-10 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"235\" cy=\"88\" r=\"3\" fill=\"#111\"/><circle cx=\"251\" cy=\"88\" r=\"3\" fill=\"#111\"/><path d=\"M235,98 q8,7 16,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2\"/><path d=\"M268,140 q14,20 20,42\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><g id=\"kezia\"><rect x=\"380\" y=\"140\" width=\"44\" height=\"80\" rx=\"16\" fill=\"#F472B6\"/><circle cx=\"402\" cy=\"118\" r=\"20\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M382,116 q20,-34 40,0 q-20,-8 -40,0z\" fill=\"#3F2A1D\"/><circle cx=\"395\" cy=\"119\" r=\"3\" fill=\"#111\"/><circle cx=\"409\" cy=\"119\" r=\"3\" fill=\"#111\"/><path d=\"M395,128 q7,6 14,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2\"/><path d=\"M382,165 q-12,8 -20,20\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><g id=\"meja\"><rect x=\"190\" y=\"185\" width=\"340\" height=\"16\" fill=\"#92400E\"/><rect x=\"202\" y=\"201\" width=\"12\" height=\"42\" fill=\"#78350F\"/><rect x=\"506\" y=\"201\" width=\"12\" height=\"42\" fill=\"#78350F\"/></g><g id=\"toples-pita\"><rect x=\"285\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"297\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"313\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"305\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"283\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"305,137 295,127 295,137\" fill=\"#DC2626\"/><polygon points=\"305,137 315,127 315,137\" fill=\"#DC2626\"/><rect x=\"335\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"347\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"363\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"355\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"333\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"355,137 345,127 345,137\" fill=\"#DC2626\"/><polygon points=\"355,137 365,127 365,137\" fill=\"#DC2626\"/><rect x=\"440\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"452\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"468\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"460\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"438\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"460,137 450,127 450,137\" fill=\"#DC2626\"/><polygon points=\"460,137 470,127 470,137\" fill=\"#DC2626\"/></g><text x=\"280\" y=\"270\" font-size=\"22\" text-anchor=\"middle\" fill=\"#57534E\">Gambar 1</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sehari sebelum Natal, rumah Kezia di Manado dipenuhi aroma kue kacang yang baru keluar dari oven."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di sudut ruang tamu berdiri pohon Natal kecil berhias bola-bola merah. Mama menata kue kacang ke dalam tiga toples, sedangkan Kezia membantu mengikat pita merah di tutupnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Ma, kenapa toplesnya banyak sekali?” tanya Kezia. “Kita kan hanya berempat.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Satu untuk kita, satu untuk Bu Meity, dan satu lagi untuk Pak Rahman,” jawab Mama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kezia mengerutkan dahi. “Tapi Pak Rahman kan tidak merayakan Natal, Ma. Nanti beliau tidak mau menerimanya.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mama tersenyum. “Kita memberi bukan karena beliau merayakan Natal, Nak, melainkan karena kita bertetangga. Di Manado ada semboyan torang samua basudara, artinya kita semua bersaudara.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kezia belum yakin, tetapi ia tetap berjalan ke rumah sebelah sambil membawa toples berpita merah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 280\"><rect width=\"560\" height=\"280\" rx=\"14\" fill=\"#E0F2FE\"/><rect y=\"220\" width=\"560\" height=\"60\" fill=\"#BBF7D0\"/><rect x=\"340\" y=\"70\" width=\"200\" height=\"150\" fill=\"#FDE68A\"/><polygon points=\"330,70 440,10 550,70\" fill=\"#B45309\"/><rect x=\"360\" y=\"100\" width=\"60\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><rect id=\"pintu\" x=\"450\" y=\"130\" width=\"50\" height=\"90\" fill=\"#92400E\"/><g id=\"kezia-2\"><rect x=\"140\" y=\"140\" width=\"44\" height=\"80\" rx=\"16\" fill=\"#F472B6\"/><circle cx=\"162\" cy=\"118\" r=\"20\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M142,116 q20,-34 40,0 q-20,-8 -40,0z\" fill=\"#3F2A1D\"/><circle cx=\"155\" cy=\"119\" r=\"3\" fill=\"#111\"/><circle cx=\"169\" cy=\"119\" r=\"3\" fill=\"#111\"/><path d=\"M155,128 q7,6 14,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2\"/><path d=\"M184,165 q16,8 28,12\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><g id=\"toples-2\"><rect x=\"215\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"227\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"243\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"235\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"213\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"235,137 225,127 225,137\" fill=\"#DC2626\"/><polygon points=\"235,137 245,127 245,137\" fill=\"#DC2626\"/></g><g id=\"pak-rahman\"><rect x=\"300\" y=\"130\" width=\"52\" height=\"95\" rx=\"16\" fill=\"#38BDF8\"/><circle cx=\"326\" cy=\"106\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path id=\"peci-putih\" d=\"M302,98 q24,-26 48,0z\" fill=\"#FAFAFA\" stroke=\"#A8A29E\" stroke-width=\"2\"/><circle cx=\"318\" cy=\"106\" r=\"3\" fill=\"#111\"/><circle cx=\"334\" cy=\"106\" r=\"3\" fill=\"#111\"/><path id=\"senyum-rahman\" d=\"M314,115 q12,12 24,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M300,160 q-20,10 -30,18\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><text x=\"280\" y=\"270\" font-size=\"22\" text-anchor=\"middle\" fill=\"#57534E\">Gambar 2</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Rahman keluar dengan peci putihnya. Ia menerima toples itu dengan kedua tangan. “Wah, kue kacang! Terima kasih, Kezia,” katanya sambil tersenyum lebar. “Sampaikan salam Bapak untuk Mama dan Papamu. Selamat Natal!”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kezia terkejut, lalu ikut tersenyum. Ternyata Pak Rahman menerima kue itu dengan senang hati. Hati Kezia terasa hangat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sesampainya di rumah, ia berlari menemui Mama. “Ma, Pak Rahman senang sekali!”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Berbagi memang membuat semua orang bahagia,” kata Mama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Sekarang aku mengerti, Ma. Kue Natal boleh kita bagikan kepada siapa saja,” kata Kezia."
+   }
+  ],
+  "pertanyaan": "Mengapa Mama tetap memberi kue kacang kepada Pak Rahman? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Semua tetangga wajib diberi kue saat Natal."
+   },
+   {
+    "huruf": "B",
+    "teks": "Mama menganggap tetangga seperti saudara sendiri."
+   },
+   {
+    "huruf": "C",
+    "teks": "Mama berpendapat berbagi tidak harus melihat agama penerimanya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Mama memberi kue karena Pak Rahman adalah tetangganya."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari alasan Mama",
+    "langkah": "Pahami",
+    "ringkas": "Ucapan Mama = alasan",
+    "narasi": "Kita cari alasan Mama dari ucapannya sendiri.",
+    "butir": [
+     {
+      "narasi": "Mama berkata, memberi bukan karena Pak Rahman merayakan Natal, melainkan karena mereka bertetangga.",
+      "tanda": [
+       {
+        "kutip": "Kita memberi bukan karena beliau merayakan Natal, Nak, melainkan karena kita bertetangga",
+        "alat": "stabilo",
+        "label": "ALASAN MAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "memberi → karena bertetangga, bukan agama",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Mama juga menyebut semboyan Manado. Artinya, kita semua bersaudara.",
+      "tanda": [
+       {
+        "kutip": "torang samua basudara, artinya kita semua bersaudara",
+        "alat": "garis",
+        "label": "SEMBOYAN"
+       }
+      ],
+      "tulis": [
+       "torang samua basudara = kita semua bersaudara"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Kata 'wajib' & bukti",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A memakai kata wajib dan semua. Cerita tidak menyebut keharusan memberi kue kepada semua tetangga.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "terlalu mutlak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tetangga seperti saudara. Sesuai semboyan yang disebut Mama.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "torang samua basudara"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, berbagi tidak melihat agama. Sesuai ucapan Mama bahwa memberi bukan karena beliau merayakan Natal.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "bukan karena agama"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, memberi karena Pak Rahman adalah tetangga. Ini alasan yang disebut langsung oleh Mama.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "alasan langsung dari Mama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Waspadai kata mutlak",
+    "narasi": "Opsi A paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kata wajib dan semua membuat pernyataan terlalu kuat. Cerita hanya menyebut Mama memberi kepada dua tetangga, tanpa aturan keharusan.",
+      "tulis": [
+       {
+        "teks": "✗ 'wajib', 'semua' tanpa bukti",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek: teks menyebut keharusan?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari ucapan tokoh",
+    "narasi": "Jadi jawabannya opsi B, opsi C, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan dari unsur pendukung cerita. Tipsnya, cari ucapan tokoh yang menjelaskan alasan, lalu waspadai kata mutlak.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B, C, dan D",
+        "warna": "biru"
+       },
+       "Konsep: kesimpulan dari unsur cerita",
+       {
+        "teks": "Tips: waspadai kata 'wajib', 'semua'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

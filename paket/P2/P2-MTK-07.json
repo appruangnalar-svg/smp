@@ -1,0 +1,335 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-07",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "kunci": [
+  "Fungsi",
+  "Bukan Fungsi",
+  "Fungsi"
+ ],
+ "judul": "Pasangan Berurutan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan himpunan pasangan berurutan berikut. Anggota pertama pada setiap pasangan adalah anggota daerah asal."
+   }
+  ],
+  "pertanyaan": "Tentukan fungsi atau bukan fungsi pada setiap himpunan pasangan berurutan berikut!",
+  "pernyataan": [
+   "P = {(1, 4), (2, 6), (3, 4), (4, 8)}",
+   "Q = {(2, 3), (4, 5), (2, 7), (6, 9)}",
+   "R = {(1, 5), (3, 5), (5, 5), (7, 5)}"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Perhatikan ketiga himpunan pasangan berurutan.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Syarat fungsi",
+    "langkah": "Pahami",
+    "ringkas": "Cek anggota pertama!",
+    "narasi": "Kita ingat dulu syarat fungsi.",
+    "butir": [
+     {
+      "narasi": "Sebuah relasi disebut fungsi kalau setiap anggota daerah asal punya tepat satu pasangan. Jadi anggota pertama tidak boleh muncul dengan dua pasangan berbeda.",
+      "tanda": [
+       {
+        "kutip": "Anggota pertama pada setiap pasangan adalah anggota daerah asal",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "FUNGSI = tiap anggota pertama tepat 1 pasangan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "BUKAN FUNGSI = ada anggota pertama yang sama, pasangannya beda",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota kedua bebas. Boleh sama, boleh muncul berulang kali.",
+      "tulis": [
+       {
+        "teks": "anggota kedua: bebas",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Himpunan P",
+    "langkah": "P1",
+    "ringkas": "Anggota pertama beda semua?",
+    "narasi": "Pernyataan satu: himpunan P.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap anggota pertama di himpunan P hanya punya satu pasangan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota pertamanya satu, dua, tiga, dan empat. Semuanya berbeda, jadi tidak ada yang punya dua pasangan.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Anggota pertama P: 1, 2, 3, 4",
+       {
+        "teks": "semua beda → tiap anggota 1 pasangan ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Angka empat memang muncul dua kali sebagai anggota kedua. Itu boleh, karena yang dicek anggota pertama.",
+      "tanda": [
+       {
+        "kutip": "(1, 4)",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       },
+       {
+        "kutip": "(3, 4)",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "1→4 dan 3→4: boleh",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap anggota pertama punya tepat satu pasangan. Jadi himpunan P: fungsi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Fungsi",
+        "catatan": "anggota pertama beda semua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Himpunan Q",
+    "langkah": "P2",
+    "ringkas": "Ada anggota pertama sama?",
+    "narasi": "Pernyataan dua: himpunan Q.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah ada anggota pertama di himpunan Q yang muncul lebih dari sekali?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota pertamanya dua, empat, dua, dan enam. Angka dua muncul dua kali, dengan pasangan tiga dan tujuh.",
+      "tanda": [
+       {
+        "kutip": "(2, 3)",
+        "alat": "lingkar",
+        "label": "ASAL SAMA",
+        "warna": "merah"
+       },
+       {
+        "kutip": "(2, 7)",
+        "alat": "lingkar",
+        "label": "ASAL SAMA",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       "Anggota pertama Q: 2, 4, 2, 6",
+       {
+        "teks": "2→3 dan 2→7 ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota dua punya dua pasangan yang berbeda. Jadi himpunan Q: bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Bukan Fungsi",
+        "catatan": "2 punya dua pasangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Himpunan R",
+    "langkah": "P3",
+    "ringkas": "Semua tepat 1 pasangan?",
+    "narasi": "Pernyataan tiga: himpunan R.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap anggota pertama di himpunan R hanya punya satu pasangan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota pertamanya satu, tiga, lima, dan tujuh. Semuanya berbeda, dan masing-masing hanya punya satu pasangan.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Anggota pertama R: 1, 3, 5, 7",
+       {
+        "teks": "semua beda → tiap anggota 1 pasangan ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua pasangannya sama-sama lima. Itu tidak masalah, karena anggota kedua boleh berulang.",
+      "tanda": [
+       {
+        "kutip": "(1, 5)",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       },
+       {
+        "kutip": "(7, 5)",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "semua →5: tetap fungsi",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap anggota pertama punya tepat satu pasangan. Jadi himpunan R: fungsi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Fungsi",
+        "catatan": "anggota pertama beda semua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang dicek anggota pertama",
+    "narasi": "Himpunan R paling sering menjebak.",
+    "butir": [
+     {
+      "narasi": "Banyak yang memilih bukan fungsi karena semua pasangannya sama, yaitu lima.",
+      "tulis": [
+       {
+        "teks": "✗ anggota kedua sama → bukan fungsi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal yang dicek hanya anggota pertama. Selama anggota pertama tidak berulang dengan pasangan berbeda, itu fungsi.",
+      "tulis": [
+       {
+        "teks": "✓ cek anggota pertama: tidak ada yang berulang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek anggota pertama",
+    "narasi": "Jadi jawabannya: fungsi, bukan fungsi, fungsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya definisi fungsi. Tipsnya, perhatikan anggota pertama saja dan cari apakah ada yang berulang dengan pasangan berbeda.",
+      "tulis": [
+       {
+        "teks": "Jawaban: F · BF · F",
+        "warna": "biru"
+       },
+       "Konsep: definisi fungsi",
+       {
+        "teks": "Tips: cari anggota pertama yang berulang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

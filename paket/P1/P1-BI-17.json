@@ -1,0 +1,247 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-17",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 17,
+ "subelemen": "Menyusun prediksi berdasarkan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Mapalus di Ladang Opa Tuama",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Mapalus di Ladang Opa Tuama"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Subuh itu, Mama membangunkanku lebih awal. Udara pegunungan Minahasa masih dingin. “Ayo, Noldy, hari ini mapalus di ladang Opa Tuama,” katanya sambil menyiapkan bekal."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku mengeluh. Aku lebih suka bermain gim di rumah daripada berpanas-panasan memetik jagung. Bagiku, mapalus hanya kebiasaan orang tua yang melelahkan. Namun, aku tidak berani membantah Mama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di ladang, dua puluh warga sudah berkumpul. Opa Tuama berdiri di tepi ladang sambil menatap langit yang mendung. “Jagung ini harus selesai dipetik hari ini, sebelum hujan turun besok,” katanya. Ladang itu luas. Opa sudah tua dan tenaganya tidak sebesar dulu. Kalau dikerjakan sendiri, Opa pasti butuh berhari-hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami dibagi menjadi beberapa kelompok. Aku bertugas memetik bersama Kak Rini dan Om Frans. Awalnya tanganku pegal dan aku sering berhenti. Namun, Om Frans bercerita lucu, Kak Rini mengajariku cara memetik yang cepat, dan tawa kami mengalir sepanjang pagi. Tanpa sadar, keranjangku sudah penuh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menjelang tengah hari, seluruh jagung sudah terkumpul di pondok. Opa Tuama menyuguhkan kopi dan pisang goreng untuk semua orang. Tidak ada yang menerima upah. “Sitou timou tumou tou,” kata Opa, “manusia hidup untuk memanusiakan manusia lain.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku tersenyum malu. Ternyata, pekerjaan seberat itu terasa ringan ketika dikerjakan bersama. Mapalus tidak lagi terasa seperti beban. Di perjalanan pulang, aku berjanji pada Mama bahwa aku akan ikut mapalus lagi, dengan senang hati."
+   }
+  ],
+  "pertanyaan": "Apa yang akan terjadi apabila warga tidak melakukan mapalus di ladang Opa Tuama? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Jagung Opa Tuama berisiko belum selesai dipetik sebelum hujan turun."
+   },
+   {
+    "huruf": "B",
+    "teks": "Seluruh jagung sudah terkumpul di pondok sebelum tengah hari."
+   },
+   {
+    "huruf": "C",
+    "teks": "Opa Tuama membutuhkan waktu berhari-hari untuk memanen ladangnya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Opa Tuama tetap menyuguhkan kopi dan pisang goreng kepada dua puluh warga."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bayangkan tanpa mapalus",
+    "langkah": "Pahami",
+    "ringkas": "Jika tanpa mapalus = ?",
+    "narasi": "Pertanyaan apabila warga tidak mapalus artinya kita membayangkan keadaan yang berbeda dari cerita.",
+    "butir": [
+     {
+      "narasi": "Bayangkan warga tidak datang membantu. Lalu kita lihat bagian teks yang menunjukkan keadaan Opa Tuama.",
+      "tanda": [
+       {
+        "kutip": "apabila warga tidak melakukan mapalus",
+        "alat": "lingkar",
+        "label": "JIKA TANPA MAPALUS"
+       }
+      ],
+      "tulis": [
+       "tanpa warga → Opa sendirian"
+      ]
+     },
+     {
+      "narasi": "Ladangnya luas, sedangkan Opa sudah tua dan tenaganya tidak sebesar dulu.",
+      "tanda": [
+       {
+        "kutip": "Ladang itu luas.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "Opa sudah tua dan tenaganya tidak sebesar dulu",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "ladang luas + Opa sudah tua",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Tokoh aku menyebut, kalau dikerjakan sendiri, Opa pasti butuh berhari-hari.",
+      "tanda": [
+       {
+        "kutip": "Kalau dikerjakan sendiri, Opa pasti butuh berhari-hari",
+        "alat": "garis",
+        "label": "AKIBAT"
+       }
+      ],
+      "tulis": [
+       "sendiri → berhari-hari"
+      ]
+     },
+     {
+      "narasi": "Padahal ada batas waktunya: jagung harus selesai sebelum hujan turun besok.",
+      "tanda": [
+       {
+        "kutip": "sebelum hujan turun besok",
+        "alat": "stabilo",
+        "label": "BATAS WAKTU"
+       }
+      ],
+      "tulis": [
+       "batas: sebelum hujan besok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Masuk akal tanpa mapalus?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, jagung berisiko belum selesai sebelum hujan. Ladang luas dan hujan datang besok, jadi sangat masuk akal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "terlambat, hujan besok"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, semua jagung terkumpul sebelum tengah hari. Itu terjadi karena ada mapalus. Tanpa mapalus, hasilnya bertentangan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya terjadi dengan mapalus"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, Opa butuh waktu berhari-hari. Ini sesuai kalimat di cerita tentang bekerja sendiri.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "sesuai teks: berhari-hari"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, Opa menyuguhkan kopi kepada dua puluh warga. Suguhan itu untuk warga yang membantu. Kalau tidak ada mapalus, tidak ada warga yang disuguhi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tanpa warga, tak ada suguhan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan ambil kejadian asli",
+    "narasi": "Opsi B dan opsi D paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Keduanya menyebut kejadian yang memang ada di cerita. Padahal kejadian itu terjadi karena mapalus, sedangkan soal meminta keadaan tanpa mapalus.",
+      "tulis": [
+       {
+        "teks": "✗ pilih kejadian yang ada di cerita",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ bayangkan keadaan baru, lalu cari dasarnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tanpa mapalus = sendirian",
+    "narasi": "Jadi jawabannya opsi A dan opsi C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, kalau satu keadaan diubah, cari akibatnya dari fakta di teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan C",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari unsur cerita",
+       {
+        "teks": "Tips: ubah keadaan → cari akibat di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

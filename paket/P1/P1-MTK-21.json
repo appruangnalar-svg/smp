@@ -1,0 +1,186 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-21",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Lintasan Ayunan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yusuf dan adiknya, Nadia, bermain ayunan di taman kota Gorontalo. Ujung ayunan bergerak sepanjang busur lingkaran. Gambar berikut menunjukkan lintasan ujung ayunan Yusuf dan Nadia dengan titik O sebagai pusatnya. Angka pada gambar menunjukkan panjang tali dan besar sudut ayunan masing-masing."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 480\">\n<g id=\"juring-yusuf\"><path d=\"M300,40 L100,386.4 A400,400 0 0 0 500,386.4 Z\" fill=\"#DBEAFE\" stroke=\"#111\" stroke-width=\"3\"/></g>\n<g id=\"juring-nadia\"><path d=\"M300,40 L126.8,140 A200,200 0 0 0 473.2,140 Z\" fill=\"#FDE68A\" stroke=\"#111\" stroke-width=\"3\"/></g>\n<g id=\"lintasan-yusuf\"><path d=\"M100,386.4 A400,400 0 0 0 500,386.4\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"8\"/></g>\n<g id=\"lintasan-nadia\"><path d=\"M126.8,140 A200,200 0 0 0 473.2,140\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"8\"/></g>\n<text x=\"300\" y=\"385\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Yusuf</text>\n<text x=\"300\" y=\"195\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Nadia</text>\n<g id=\"sudut-yusuf\"><text x=\"300\" y=\"305\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">60°</text></g>\n<g id=\"sudut-nadia\"><text x=\"300\" y=\"108\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">120°</text></g>\n<g id=\"tali-yusuf\"><text x=\"432\" y=\"245\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">2 m</text></g>\n<g id=\"tali-nadia\"><text x=\"405\" y=\"88\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">1 m</text></g>\n<circle cx=\"300\" cy=\"40\" r=\"8\" fill=\"#111\"/>\n<text x=\"318\" y=\"34\" font-size=\"30\" font-weight=\"700\" fill=\"#111\">O</text>\n</svg>",
+    "lebar": 0.6
+   }
+  ],
+  "pertanyaan": "Manakah pernyataan yang benar mengenai panjang lintasan ayunan Yusuf dan Nadia?",
+  "opsi": [
+   {"huruf": "A", "teks": "Lintasan ayunan Yusuf sama panjang dengan lintasan ayunan Nadia"},
+   {"huruf": "B", "teks": "Lintasan ayunan Nadia lebih panjang karena sudut ayunannya lebih besar"},
+   {"huruf": "C", "teks": "Lintasan ayunan Yusuf dua kali panjang lintasan ayunan Nadia"},
+   {"huruf": "D", "teks": "Lintasan ayunan Nadia dua kali panjang lintasan ayunan Yusuf"}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {"jeda": 5, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan panjang busur",
+    "narasi": "Kita baca dulu apa yang dibandingkan.",
+    "butir": [
+     {
+      "narasi": "Ujung ayunan bergerak sepanjang busur lingkaran. Jadi panjang lintasan ayunan adalah panjang busur.",
+      "tanda": [
+       {"kutip": "Ujung ayunan bergerak sepanjang busur lingkaran.", "alat": "stabilo", "label": "POIN PENTING"}
+      ],
+      "tulis": ["lintasan ayunan = panjang busur"]
+     },
+     {
+      "narasi": "Untuk Yusuf, panjang tali dua meter dan sudut ayunannya enam puluh derajat.",
+      "tanda": [
+       {"svg": "tali-yusuf", "alat": "lingkar", "label": "JARI-JARI"},
+       {"svg": "sudut-yusuf", "alat": "lingkar", "label": "SUDUT"}
+      ],
+      "tulis": ["Yusuf: r = 2 m, sudut = 60°"]
+     },
+     {
+      "narasi": "Untuk Nadia, panjang tali satu meter dan sudut ayunannya seratus dua puluh derajat.",
+      "tanda": [
+       {"svg": "tali-nadia", "alat": "lingkar", "label": "JARI-JARI"},
+       {"svg": "sudut-nadia", "alat": "lingkar", "label": "SUDUT"}
+      ],
+      "tulis": ["Nadia: r = 1 m, sudut = 120°"]
+     },
+     {
+      "narasi": "Rumusnya, panjang busur sama dengan sudut dibagi tiga ratus enam puluh, dikali keliling lingkaran.",
+      "tulis": [
+       {"teks": "busur = (sudut/360°) × 2πr", "warna": "biru"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung panjang busur",
+    "langkah": "Hitung",
+    "ringkas": "Hitung dua lintasan",
+    "narasi": "Sekarang kita hitung panjang kedua lintasan.",
+    "butir": [
+     {
+      "narasi": "Yusuf: enam puluh derajat adalah seperenam lingkaran. Kelilingnya dua pi kali dua, yaitu empat pi. Seperenam dari empat pi adalah dua pi per tiga meter.",
+      "tanda": [
+       {"svg": "lintasan-yusuf", "alat": "sorot", "label": "LINTASAN YUSUF"}
+      ],
+      "tulis": ["Yusuf: 60/360 × 2π × 2", "= 1/6 × 4π = 2π/3 m"]
+     },
+     {
+      "narasi": "Nadia: seratus dua puluh derajat adalah sepertiga lingkaran. Kelilingnya dua pi kali satu, yaitu dua pi. Sepertiga dari dua pi adalah dua pi per tiga meter.",
+      "tanda": [
+       {"svg": "lintasan-nadia", "alat": "sorot", "label": "LINTASAN NADIA"}
+      ],
+      "tulis": ["Nadia: 120/360 × 2π × 1", "= 1/3 × 2π = 2π/3 m"]
+     },
+     {
+      "narasi": "Hasilnya sama. Kedua lintasan panjangnya dua pi per tiga meter.",
+      "tulis": [
+       {"teks": "Yusuf = Nadia = 2π/3 m", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Kita cocokkan setiap opsi dengan hasil hitungan.",
+    "butir": [
+     {
+      "narasi": "Opsi A: lintasan Yusuf sama panjang dengan lintasan Nadia. Hitungan kita menunjukkan keduanya dua pi per tiga meter. Benar.",
+      "tanda": [
+       {"opsi": "A", "benar": true, "catatan": "sama-sama 2π/3 m ✓"}
+      ],
+      "tulis": [
+       {"teks": "A: 2π/3 = 2π/3 ✓", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Opsi B: lintasan Nadia lebih panjang karena sudutnya lebih besar. Padahal tali Nadia lebih pendek, jadi lingkarannya lebih kecil. Salah.",
+      "tanda": [
+       {"opsi": "B", "benar": false, "catatan": "tali Nadia lebih pendek"}
+      ],
+      "tulis": ["B: sudut besar, tapi r kecil ✗"]
+     },
+     {
+      "narasi": "Opsi C: lintasan Yusuf dua kali lintasan Nadia. Ini terjadi kalau hanya melihat tali yang dua kali lebih panjang, tanpa menghitung sudut. Salah.",
+      "tanda": [
+       {"opsi": "C", "benar": false, "catatan": "sudut lupa dihitung"}
+      ],
+      "tulis": ["C: hanya banding r (2 : 1) ✗"]
+     },
+     {
+      "narasi": "Opsi D: lintasan Nadia dua kali lintasan Yusuf. Ini terjadi kalau hanya melihat sudut yang dua kali lebih besar, tanpa menghitung tali. Salah.",
+      "tanda": [
+       {"opsi": "D", "benar": false, "catatan": "tali lupa dihitung"}
+      ],
+      "tulis": ["D: hanya banding sudut (120 : 60) ✗"]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sudut dan tali sama penting",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya melihat sudut saja atau tali saja. Padahal panjang busur dipengaruhi sudut dan jari-jari sekaligus.",
+      "tulis": [
+       {"teks": "✗ sudut besar → busur pasti panjang", "warna": "merah"},
+       {"teks": "✓ hitung sudut × jari-jari dua-duanya", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kedua lintasan sama panjang",
+    "narasi": "Jadi jawabannya A, lintasan ayunan Yusuf sama panjang dengan lintasan ayunan Nadia.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, panjang busur bergantung pada sudut dan jari-jari. Tipsnya, bandingkan hasil kali sudut dan jari-jari. Di sini seratus dua puluh sama dengan seratus dua puluh.",
+      "tulis": [
+       {"teks": "Jawaban: A", "warna": "biru"},
+       "Konsep: busur = sudut/360° × 2πr",
+       {"teks": "Tips: banding sudut × r → 60×2 = 120×1", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-01",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Cahaya Matahari Menuju Bumi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Cahaya Matahari Menuju Bumi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Intan di Banjarmasin sedang belajar tentang Tata Surya. Ia membaca bahwa jarak Bumi–Matahari sekitar 1,5 × 10⁸ km dan kecepatan cahaya sekitar 3 × 10⁵ km/detik."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "waktu = jarak : kecepatan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Waktu yang dibutuhkan cahaya Matahari untuk sampai ke Bumi, dalam notasi ilmiah, adalah ... detik."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "4,5 × 10¹³"
+   },
+   {
+    "huruf": "B",
+    "teks": "2 × 10³"
+   },
+   {
+    "huruf": "C",
+    "teks": "5 × 10³"
+   },
+   {
+    "huruf": "D",
+    "teks": "5 × 10²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali datanya",
+    "langkah": "Pahami",
+    "ringkas": "Jarak dibagi kecepatan",
+    "narasi": "Kita pahami dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Intan ingin tahu berapa lama cahaya Matahari sampai ke Bumi. Kita tandai dulu jarak dan kecepatan cahaya.",
+      "tanda": [
+       {
+        "kutip": "1,5 × 10⁸ km",
+        "alat": "stabilo",
+        "label": "JARAK"
+       },
+       {
+        "kutip": "3 × 10⁵ km/detik",
+        "alat": "stabilo",
+        "label": "KECEPATAN"
+       }
+      ],
+      "tulis": [
+       "jarak = 1,5 × 10⁸ km",
+       "kecepatan = 3 × 10⁵ km/detik"
+      ]
+     },
+     {
+      "narasi": "Rumusnya sudah diberikan. Waktu sama dengan jarak dibagi kecepatan.",
+      "tanda": [
+       {
+        "kutip": "waktu = jarak : kecepatan",
+        "alat": "garis",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "waktu = jarak : kecepatan",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil akhir harus berbentuk notasi ilmiah, yaitu a kali sepuluh pangkat n, dengan a lebih dari atau sama dengan satu dan kurang dari sepuluh.",
+      "tulis": [
+       {
+        "teks": "Notasi ilmiah: a × 10ⁿ, 1 ≤ a < 10",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung waktunya",
+    "langkah": "Hitung",
+    "ringkas": "Bagi depan, kurangi pangkat",
+    "narasi": "Sekarang kita hitung waktunya.",
+    "butir": [
+     {
+      "narasi": "Kita bagi dulu bilangan depannya. Satu koma lima dibagi tiga sama dengan nol koma lima.",
+      "tanda": [
+       {
+        "kutip": "1,5",
+        "alat": "stabilo",
+        "label": "BILANGAN DEPAN"
+       },
+       {
+        "kutip": "3 × 10⁵",
+        "alat": "stabilo",
+        "label": "PEMBAGI"
+       }
+      ],
+      "tulis": [
+       "(1,5 × 10⁸) : (3 × 10⁵)",
+       "1,5 : 3 = 0,5"
+      ]
+     },
+     {
+      "narasi": "Lalu pangkat sepuluhnya dikurang. Delapan dikurang lima sama dengan tiga.",
+      "tanda": [
+       {
+        "kutip": "10⁸",
+        "alat": "lingkar",
+        "label": "DIBAGI → DIKURANG"
+       },
+       {
+        "kutip": "10⁵",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       "10⁸ : 10⁵ = 10⁸⁻⁵",
+       {
+        "teks": "= 10³",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya nol koma lima kali sepuluh pangkat tiga. Tetapi bentuk ini belum notasi ilmiah, karena bilangan depannya kurang dari satu.",
+      "tulis": [
+       {
+        "teks": "0,5 × 10³  (belum notasi ilmiah)",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Geser koma satu tempat ke kanan, maka pangkatnya turun satu. Jadi hasilnya lima kali sepuluh pangkat dua detik.",
+      "tulis": [
+       {
+        "teks": "0,5 × 10³ = 5 × 10²",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, empat koma lima kali sepuluh pangkat tiga belas. Ini muncul kalau jarak dikali dengan kecepatan. Padahal mencari waktu berarti dibagi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dikali, bukan dibagi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua kali sepuluh pangkat tiga. Ini muncul kalau bilangan depan dibalik, yaitu tiga dibagi satu koma lima. Padahal jarak yang dibagi kecepatan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "3 : 1,5 = 2, terbalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, lima kali sepuluh pangkat tiga. Ini muncul kalau lupa mengurangi pangkat saat koma digeser. Padahal pangkatnya harus turun menjadi dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "koma digeser, pangkat lupa turun"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, lima kali sepuluh pangkat dua, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "0,5 × 10³ = 5 × 10²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagi, lalu rapikan bentuknya",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, jarak dan kecepatan langsung dikalikan. Padahal waktu dicari dengan membagi.",
+      "tulis": [
+       {
+        "teks": "✗ jarak × kecepatan = 4,5 × 10¹³",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, berhenti di nol koma lima kali sepuluh pangkat tiga. Bentuk akhir harus diubah menjadi notasi ilmiah.",
+      "tulis": [
+       {
+        "teks": "✗ 0,5 × 10³ → depan kurang dari 1",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ waktu = jarak : kecepatan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "✓ 0,5 × 10³ = 5 × 10²",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bagi dulu, lalu rapikan",
+    "narasi": "Jadi jawabannya D, lima kali sepuluh pangkat dua detik.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pembagian bilangan berpangkat dalam notasi ilmiah. Tipsnya, bagi bilangan depan, kurangi pangkat sepuluh, lalu cek apakah bilangan depan sudah antara satu dan sepuluh.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 5 × 10² detik",
+        "warna": "biru"
+       },
+       "Konsep: pembagian pada notasi ilmiah",
+       {
+        "teks": "Tips: bagi depan, kurangi pangkat, rapikan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

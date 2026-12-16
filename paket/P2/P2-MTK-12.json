@@ -1,0 +1,312 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-12",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 12,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Pagar Taman Daeng Rani",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Daeng Rani tinggal di Bone, Sulawesi Selatan. Di halaman belakang rumahnya, ia membuat taman berbentuk huruf L. Semua sudut taman siku-siku. Ukuran sebagian sisi taman ditunjukkan pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 800 520'><polygon id=\"taman\" points='210,430 610,430 610,280 435,280 435,105 210,105' fill='#DCFCE7' stroke='#166534' stroke-width='4'/><text x='322' y='285' font-size='28' font-weight='700' text-anchor='middle' fill='#166534'>Taman</text><line id=\"sisi-bawah\" x1='210' y1='430' x2='610' y2='430' stroke='#166534' stroke-width='6'/><line id=\"sisi-kanan\" x1='610' y1='430' x2='610' y2='280' stroke='#166534' stroke-width='6'/><line id=\"sisi-tangga-datar\" x1='610' y1='280' x2='435' y2='280' stroke='#166534' stroke-width='6'/><line id=\"sisi-tangga-tegak\" x1='435' y1='280' x2='435' y2='105' stroke='#166534' stroke-width='6'/><line id=\"sisi-atas\" x1='435' y1='105' x2='210' y2='105' stroke='#166534' stroke-width='6'/><line id=\"sisi-kiri\" x1='210' y1='105' x2='210' y2='430' stroke='#166534' stroke-width='6'/><text id=\"label-bawah\" x='410' y='478' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>(3x + 4) m</text><text id=\"label-kanan\" x='628' y='364' font-size='28' font-weight='700' text-anchor='start' fill='#1E1B4B'>(x + 2) m</text><text id=\"label-atas\" x='322' y='80' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>(2x + 1) m</text><text id=\"label-kiri\" x='192' y='275' font-size='28' font-weight='700' text-anchor='end' fill='#1E1B4B'>(2x + 5) m</text><text id=\"tanya-datar\" x='522' y='262' font-size='28' font-weight='700' text-anchor='middle' fill='#B91C1C'>?</text><text id=\"tanya-tegak\" x='455' y='200' font-size='28' font-weight='700' text-anchor='start' fill='#B91C1C'>?</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Daeng Rani akan memasang pagar di seluruh tepi taman. Panjang pagar yang diperlukan sama dengan keliling taman. Bentuk aljabar yang menyatakan keliling taman tersebut (dalam meter) adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "10x + 18"
+   },
+   {
+    "huruf": "B",
+    "teks": "8x + 12"
+   },
+   {
+    "huruf": "C",
+    "teks": "5x + 9"
+   },
+   {
+    "huruf": "D",
+    "teks": "10x + 9"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Taman bentuk L",
+    "narasi": "Kita pahami dulu gambar dan soalnya.",
+    "butir": [
+     {
+      "narasi": "Taman Daeng Rani berbentuk huruf L. Ini bangun gabungan.",
+      "tanda": [
+       {
+        "kutip": "taman berbentuk huruf L",
+        "alat": "stabilo",
+        "label": "BENTUK L"
+       }
+      ],
+      "tulis": [
+       "Taman = bangun L (gabungan)"
+      ]
+     },
+     {
+      "narasi": "Empat sisi sudah diketahui panjangnya. Dua sisi bertanda tanya, yaitu sisi tangga, belum diketahui.",
+      "tanda": [
+       {
+        "svg": "sisi-bawah",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "sisi-kanan",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-atas",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-kiri",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Bawah: 3x + 4",
+       "Kanan: x + 2",
+       "Atas: 2x + 1",
+       "Kiri: 2x + 5"
+      ]
+     },
+     {
+      "narasi": "Semua sudut siku-siku. Jadi sisi sejajar bisa kita bandingkan panjangnya.",
+      "tanda": [
+       {
+        "kutip": "Semua sudut taman siku-siku",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Pagar dipasang di seluruh tepi taman. Artinya yang dicari adalah keliling, yaitu jumlah semua sisi.",
+      "tanda": [
+       {
+        "kutip": "seluruh tepi taman",
+        "alat": "lingkar",
+        "label": "KELILING"
+       }
+      ],
+      "tulis": [
+       "Keliling = jumlah 6 sisi"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari dua sisi yang hilang",
+    "langkah": "Hitung",
+    "ringkas": "Sisi tangga dulu",
+    "narasi": "Kita cari dulu dua sisi tangga yang belum diketahui.",
+    "butir": [
+     {
+      "narasi": "Sisi bawah panjangnya tiga x tambah empat, sisi atas dua x tambah satu. Sisi tangga yang mendatar adalah selisihnya, yaitu x tambah tiga.",
+      "tanda": [
+       {
+        "svg": "sisi-tangga-datar",
+        "alat": "sorot",
+        "label": "SISI HILANG"
+       },
+       {
+        "svg": "sisi-bawah",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-atas",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Datar = bawah − atas",
+       "(3x + 4) − (2x + 1) = x + 3"
+      ]
+     },
+     {
+      "narasi": "Sisi kiri panjangnya dua x tambah lima, sisi kanan x tambah dua. Sisi tangga yang tegak adalah selisihnya, yaitu x tambah tiga.",
+      "tanda": [
+       {
+        "svg": "sisi-tangga-tegak",
+        "alat": "sorot",
+        "label": "SISI HILANG"
+       },
+       {
+        "svg": "sisi-kiri",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-kanan",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Tegak = kiri − kanan",
+       "(2x + 5) − (x + 2) = x + 3"
+      ]
+     },
+     {
+      "narasi": "Jumlahkan semua sisi. Suku x: tiga tambah satu tambah satu tambah satu tambah dua tambah dua sama dengan sepuluh. Angka: empat tambah dua tambah tiga tambah tiga tambah satu tambah lima sama dengan delapan belas.",
+      "tulis": [
+       "K = (3x+4) + (x+2) + (x+3) + (x+3) + (2x+1) + (2x+5)",
+       "x: 3 + 1 + 1 + 1 + 2 + 2 = 10",
+       "angka: 4 + 2 + 3 + 3 + 1 + 5 = 18",
+       {
+        "teks": "Keliling = 10x + 18",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Cara cepat: keliling bangun L sama dengan keliling persegi panjang yang membungkusnya. Panjangnya tiga x tambah empat, tingginya dua x tambah lima.",
+      "tulis": [
+       {
+        "teks": "Cepat: 2 × [(3x+4) + (2x+5)] = 2(5x+9) = 10x + 18",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Bandingkan hasilnya",
+    "narasi": "Sekarang kita cek setiap opsi dengan hasil tadi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, sepuluh x tambah delapan belas, sama dengan hasil kita. Cocok.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "jumlah keenam sisi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, delapan x tambah dua belas, hanya menjumlahkan empat sisi yang sudah diketahui ukurannya. Dua sisi tangga terlupa.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "sisi tangga terlupa"
+       }
+      ],
+      "tulis": [
+       "B: 8x + 12 = hanya 4 sisi"
+      ]
+     },
+     {
+      "narasi": "Opsi C, lima x tambah sembilan, hanya panjang ditambah tinggi. Itu setengah keliling.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "baru setengah keliling"
+       }
+      ],
+      "tulis": [
+       "C: 5x + 9 = setengah keliling"
+      ]
+     },
+     {
+      "narasi": "Opsi D, sepuluh x tambah sembilan. Bagian x sudah benar, tetapi angka sembilan lupa ikut dikali dua.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "angka lupa dikali dua"
+       }
+      ],
+      "tulis": [
+       "D: 2(5x) + 9, seharusnya 2(5x + 9)"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung semua sisi",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya menjumlahkan sisi yang sudah diketahui ukurannya. Padahal dua sisi tangga juga bagian dari tepi taman.",
+      "tulis": [
+       {
+        "teks": "✗ 4 sisi saja = 8x + 12",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 6 sisi, sisi tangga dicari dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlahkan semua sisi",
+    "narasi": "Jadi jawabannya A, sepuluh x tambah delapan belas.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memodelkan keliling bangun gabungan dengan bentuk aljabar. Tipsnya, cari dulu sisi yang hilang, lalu jumlahkan semua sisi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 10x + 18",
+        "warna": "biru"
+       },
+       "Konsep: model aljabar keliling gabungan",
+       {
+        "teks": "Tips: cari sisi hilang, jumlah semua sisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

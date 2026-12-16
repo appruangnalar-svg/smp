@@ -1,0 +1,150 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-22",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 22,
+ "subelemen": "Menentukan kosakata yang sesuai dengan latar",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Hujan di Kampung",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Hujan di Kampung"},
+   {"tipe": "paragraf", "teks": "(puisi asli, karya Tim Ruang Nalar)"},
+   {"tipe": "paragraf", "teks": "Awan kelabu menutup langit kampung,"},
+   {"tipe": "paragraf", "teks": "angin membawa bau tanah basah."},
+   {"tipe": "paragraf", "teks": "Anak-anak berlarian di halaman,"},
+   {"tipe": "paragraf", "teks": "tertawa menadah air dari talang."},
+   {"tipe": "paragraf", "teks": "Ibu mengangkat jemuran dengan tergesa,"},
+   {"tipe": "paragraf", "teks": "ayah menutup pintu kandang bebek."},
+   {"tipe": "paragraf", "teks": "Parit kecil di tepi jalan meluap,"},
+   {"tipe": "paragraf", "teks": "mengalirkan daun dan perahu kertas."},
+   {"tipe": "paragraf", "teks": "Hujan menabuh atap seng sepanjang sore,"},
+   {"tipe": "paragraf", "teks": "menyanyikan lagu lama yang menghangatkan rumah."},
+   {"tipe": "paragraf", "teks": "Setelah reda, pelangi menggantung di atas sawah,"},
+   {"tipe": "paragraf", "teks": "dan kampung kembali segar seperti baru dilahirkan."}
+  ],
+  "pertanyaan": "Manakah kosakata yang menggambarkan suasana saat hujan turun berdasarkan puisi tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {"huruf": "A", "teks": "Bau tanah basah."},
+   {"huruf": "B", "teks": "Pelangi menggantung."},
+   {"huruf": "C", "teks": "Hujan menabuh atap seng."},
+   {"huruf": "D", "teks": "Kampung kembali segar."}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {"jeda": 5, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ciri saat hujan turun",
+    "langkah": "Pahami",
+    "ringkas": "Saat hujan, bukan sesudahnya",
+    "narasi": "Kita cari dulu ciri suasana saat hujan turun.",
+    "butir": [
+     {
+      "narasi": "Yang ditanyakan adalah suasana saat hujan sedang turun. Jadi kita harus teliti membedakan waktunya.",
+      "tanda": [
+       {"kutip": "suasana saat hujan turun", "alat": "lingkar", "label": "YANG DICARI"}
+      ],
+      "tulis": [
+       {"teks": "yang dicari = suasana SAAT hujan turun", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Tanda saat hujan turun, misalnya bau tanah, bunyi air di atap, dan langit mendung. Hal yang muncul setelah reda tidak termasuk.",
+      "tulis": [
+       "tanda saat hujan: bau tanah, bunyi atap, langit mendung",
+       "bukan: yang muncul setelah hujan reda"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Saat hujan atau sesudahnya?",
+    "narasi": "Kita cek keempat opsi satu per satu.",
+    "butir": [
+     {
+      "narasi": "Bau tanah basah dibawa angin pada bagian puisi saat hujan sedang turun, sebelum kata setelah reda. Ini tanda suasana hujan.",
+      "tanda": [
+       {"kutip": "angin membawa bau tanah basah.", "alat": "stabilo", "label": "TANDA HUJAN"},
+       {"opsi": "A", "benar": true, "catatan": "bau tanah saat hujan"}
+      ]
+     },
+     {
+      "narasi": "Pelangi baru muncul setelah hujan reda. Puisi sendiri menulis kata setelah reda.",
+      "tanda": [
+       {"kutip": "Setelah reda, pelangi menggantung di atas sawah,", "alat": "stabilo", "label": "SETELAH REDA"},
+       {"opsi": "B", "benar": false, "catatan": "muncul sesudah hujan reda"}
+      ]
+     },
+     {
+      "narasi": "Bunyi air hujan yang menabuh atap seng terdengar ketika hujan sedang turun.",
+      "tanda": [
+       {"kutip": "Hujan menabuh atap seng sepanjang sore,", "alat": "stabilo", "label": "BUNYI HUJAN"},
+       {"opsi": "C", "benar": true, "catatan": "bunyi atap saat hujan"}
+      ]
+     },
+     {
+      "narasi": "Kampung kembali segar adalah keadaan sesudah hujan berhenti, bukan saat hujan turun.",
+      "tanda": [
+       {"kutip": "dan kampung kembali segar seperti baru dilahirkan.", "alat": "stabilo", "label": "SESUDAH HUJAN"},
+       {"opsi": "D", "benar": false, "catatan": "keadaan sesudah hujan"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sesudah hujan ≠ saat hujan",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pelangi dan kampung yang segar memang berhubungan dengan hujan. Tetapi keduanya terjadi sesudah hujan reda, sedangkan soal menanyakan saat hujan turun.",
+      "tulis": [
+       {"teks": "✗ semua yang berkaitan hujan = suasana hujan", "warna": "merah"},
+       {"teks": "✓ cek waktunya: saat atau sesudah?", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek waktunya dulu",
+    "narasi": "Jadi jawabannya opsi A dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kosakata yang sesuai dengan latar. Tipsnya, tentukan dulu waktu yang ditanyakan, lalu pilih kata yang terjadi pada waktu itu.",
+      "tulis": [
+       {"teks": "Jawaban: A, C", "warna": "biru"},
+       "Konsep: kosakata sesuai latar",
+       {"teks": "Tips: cek waktunya, saat atau sesudah", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

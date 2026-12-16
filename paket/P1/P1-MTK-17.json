@@ -1,0 +1,293 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-17",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Jaring-jaring Tabung",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan gambar jaring-jaring tabung berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 540\">\n<g id=\"lingkaran-1\"><circle cx=\"300\" cy=\"120\" r=\"70\" fill=\"#1E40AF\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"120\" r=\"21\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"/><text x=\"300\" y=\"129\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">1</text></g>\n<g id=\"selimut\"><polygon points=\"80,190 520,190 520,390 80,390\" fill=\"#16A34A\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"290\" r=\"21\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"/><text x=\"300\" y=\"299\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">2</text></g>\n<g id=\"lingkaran-3\"><circle cx=\"300\" cy=\"460\" r=\"70\" fill=\"#F97316\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"460\" r=\"21\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"/><text x=\"300\" y=\"469\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">3</text></g>\n<line id=\"rusuk-ab\" x1=\"80\" y1=\"190\" x2=\"520\" y2=\"190\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"rusuk-bc\" x1=\"520\" y1=\"190\" x2=\"520\" y2=\"390\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"rusuk-cd\" x1=\"520\" y1=\"390\" x2=\"80\" y2=\"390\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"rusuk-ad\" x1=\"80\" y1=\"190\" x2=\"80\" y2=\"390\" stroke=\"#111\" stroke-width=\"3\"/>\n<g id=\"ukuran-ad\"><line x1=\"112\" y1=\"200\" x2=\"112\" y2=\"380\" stroke=\"#fff\" stroke-width=\"2.5\"/><line x1=\"102\" y1=\"200\" x2=\"122\" y2=\"200\" stroke=\"#fff\" stroke-width=\"2.5\"/><line x1=\"102\" y1=\"380\" x2=\"122\" y2=\"380\" stroke=\"#fff\" stroke-width=\"2.5\"/><text id=\"label-20\" x=\"175\" y=\"299\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">20 cm</text></g>\n<text x=\"45\" y=\"185\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">A</text>\n<text x=\"555\" y=\"185\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">B</text>\n<text x=\"555\" y=\"420\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">C</text>\n<text x=\"45\" y=\"420\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">D</text>\n</svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jari-jari lingkaran 1 dan lingkaran 3 adalah 7 cm. Gunakan π = 22/7."
+   }
+  ],
+  "pertanyaan": "Jika jaring-jaring tersebut dilipat menjadi tabung, sisi AD pada selimut akan berhimpit dengan ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "sisi BC dengan panjang 20 cm"
+   },
+   {
+    "huruf": "B",
+    "teks": "sisi BC dengan panjang 44 cm"
+   },
+   {
+    "huruf": "C",
+    "teks": "sisi AB dengan panjang 20 cm"
+   },
+   {
+    "huruf": "D",
+    "teks": "sisi CD dengan panjang 44 cm"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bagiannya",
+    "langkah": "Pahami",
+    "ringkas": "Selimut dan dua tutup",
+    "narasi": "Kita kenali dulu bagian jaring-jaring tabung.",
+    "butir": [
+     {
+      "narasi": "Jaring-jaring tabung terdiri dari dua lingkaran dan satu persegi panjang.",
+      "tanda": [
+       {
+        "svg": "lingkaran-1",
+        "alat": "sorot",
+        "label": "LINGKARAN"
+       },
+       {
+        "svg": "lingkaran-3",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "tabung = 2 lingkaran + 1 selimut"
+      ]
+     },
+     {
+      "narasi": "Persegi panjang nomor dua adalah selimut tabung. Lingkaran nomor satu dan tiga adalah tutup dan alasnya.",
+      "tanda": [
+       {
+        "svg": "selimut",
+        "alat": "sorot",
+        "label": "SELIMUT"
+       }
+      ],
+      "tulis": [
+       "selimut = nomor 2"
+      ]
+     },
+     {
+      "narasi": "Kita diberi jari-jari tujuh sentimeter dan nilai pi dua puluh dua per tujuh. Ini data untuk menghitung panjang.",
+      "tanda": [
+       {
+        "kutip": "Jari-jari lingkaran 1 dan lingkaran 3 adalah 7 cm.",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "Gunakan π = 22/7.",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       "r = 7 cm · π = 22/7"
+      ]
+     },
+     {
+      "narasi": "Yang dicari: sisi mana yang berhimpit dengan sisi AD, dan berapa panjangnya.",
+      "tanda": [
+       {
+        "kutip": "sisi AD",
+        "alat": "lingkar",
+        "label": "YANG DICARI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Gulung selimutnya",
+    "langkah": "Hitung",
+    "ringkas": "Lipat lalu hitung",
+    "narasi": "Kita bayangkan selimut digulung, lalu kita hitung panjangnya.",
+    "butir": [
+     {
+      "narasi": "Saat digulung, sisi kiri AD bertemu dengan sisi kanan BC. Keduanya menjadi satu garis tegak pada tabung.",
+      "tanda": [
+       {
+        "svg": "rusuk-ad",
+        "alat": "lingkar",
+        "label": "SISI KIRI"
+       },
+       {
+        "svg": "rusuk-bc",
+        "alat": "lingkar",
+        "label": "SISI KANAN"
+       }
+      ],
+      "tulis": [
+       "AD bertemu BC"
+      ]
+     },
+     {
+      "narasi": "Pada gambar, sisi AD berukuran dua puluh sentimeter. Sisi BC menjadi satu garis dengan AD, jadi BC juga dua puluh sentimeter. Keduanya adalah tinggi tabung.",
+      "tanda": [
+       {
+        "svg": "label-20",
+        "alat": "sorot",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       "AD = BC = 20 cm"
+      ]
+     },
+     {
+      "narasi": "Sisi AB menempel pada tepi lingkaran. Jadi panjang AB sama dengan keliling lingkaran.",
+      "tanda": [
+       {
+        "svg": "rusuk-ab",
+        "alat": "garis",
+        "label": "KELILING"
+       }
+      ],
+      "tulis": [
+       "AB = keliling lingkaran"
+      ]
+     },
+     {
+      "narasi": "Keliling sama dengan dua kali pi kali jari-jari. Dua kali dua puluh dua per tujuh kali tujuh sama dengan empat puluh empat sentimeter.",
+      "tulis": [
+       {
+        "teks": "K = 2 · 22/7 · 7 = 44 cm",
+        "warna": "biru"
+       },
+       "AB = CD = 44 cm"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sisi dan panjangnya",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Sisi AD berhimpit dengan sisi BC, dan tingginya dua puluh sentimeter. Sisi dan panjangnya cocok.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "BC · 20 cm"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi BC sudah benar. Tetapi empat puluh empat sentimeter adalah panjang AB, bukan panjang BC.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "44 cm itu panjang AB"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi AB tidak berhimpit dengan AD. Sisi AB menempel pada lingkaran satu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "AB ↔ lingkaran 1"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi CD menempel pada lingkaran tiga. Sisi CD tidak berhimpit dengan AD.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "CD ↔ lingkaran 3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tinggi bukan keliling",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, mengira sisi samping selimut sama panjang dengan keliling lingkaran. Padahal sisi samping adalah tinggi tabung.",
+      "tulis": [
+       {
+        "teks": "✗ BC = keliling = 44 cm",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ AD dan BC = tinggi = 20 cm",
+        "warna": "hijau"
+       },
+       {
+        "teks": "✓ AB dan CD = keliling = 44 cm",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "AD bertemu BC",
+    "narasi": "Jadi jawabannya A, sisi BC dengan panjang dua puluh sentimeter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jaring-jaring tabung. Tipsnya, sisi tegak selimut adalah tinggi, dan sisi mendatar selimut adalah keliling lingkaran.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · BC, 20 cm",
+        "warna": "biru"
+       },
+       "Konsep: jaring-jaring tabung",
+       {
+        "teks": "Tips: sisi tegak = tinggi, sisi datar = keliling",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

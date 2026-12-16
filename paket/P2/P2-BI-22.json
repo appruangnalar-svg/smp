@@ -1,0 +1,257 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-22",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 22,
+ "subelemen": "Menentukan kosakata yang sesuai dengan latar",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Subuh di Dermaga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Subuh di Dermaga"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perahu kecil didorong ke air asin,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "lampu minyak bergoyang di haluan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ombak menepuk lambung dengan sabar,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "angin darat mengantar kami ke lautan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jala ditebar, bintang masih menggantung,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tali terasa dingin di telapak tangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah berpesan, laut tak pernah kikir,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "asal kita tahu kapan harus pulang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fajar merekah merah di cakrawala,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "camar-camar berputar mengiringi layar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di dermaga, ibu menunggu dengan senyum,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan ikan perak berlompatan di keranjang."
+   }
+  ],
+  "pertanyaan": "Manakah kosakata yang menggambarkan suasana subuh berdasarkan puisi tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Ombak menepuk lambung."
+   },
+   {
+    "huruf": "B",
+    "teks": "Jala ditebar."
+   },
+   {
+    "huruf": "C",
+    "teks": "Bintang masih menggantung."
+   },
+   {
+    "huruf": "D",
+    "teks": "Fajar merekah."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ciri waktu subuh",
+    "langkah": "Pahami",
+    "ringkas": "Subuh = menjelang pagi",
+    "narasi": "Kita cari dulu ciri waktu subuh.",
+    "butir": [
+     {
+      "narasi": "Subuh adalah waktu dini hari menjelang pagi, saat langit mulai terang tetapi matahari belum terbit.",
+      "tanda": [
+       {
+        "kutip": "suasana subuh",
+        "alat": "lingkar",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "subuh = dini hari menjelang pagi",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kosakata yang tepat harus menunjukkan keadaan langit pada waktu itu, bukan sekadar kegiatan nelayan.",
+      "tulis": [
+       "tanda subuh: bintang masih tampak, langit mulai terang, fajar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Tanda waktu atau kegiatan?",
+    "narasi": "Kita cek keempat opsi satu per satu.",
+    "butir": [
+     {
+      "narasi": "Ombak menepuk lambung perahu menggambarkan keadaan laut. Ombak ada pagi, siang, maupun malam, jadi tidak menunjukkan subuh.",
+      "tanda": [
+       {
+        "kutip": "Ombak menepuk lambung dengan sabar,",
+        "alat": "garis",
+        "label": "KEADAAN LAUT"
+       },
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "ombak bukan tanda waktu"
+       }
+      ]
+     },
+     {
+      "narasi": "Jala ditebar adalah kegiatan nelayan. Kegiatan ini bisa terjadi kapan saja, jadi bukan tanda subuh.",
+      "tanda": [
+       {
+        "kutip": "Jala ditebar",
+        "alat": "garis",
+        "label": "KEGIATAN"
+       },
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "kegiatan, bukan waktu"
+       }
+      ]
+     },
+     {
+      "narasi": "Bintang masih tampak berarti hari belum terang. Itu ciri dini hari menjelang pagi.",
+      "tanda": [
+       {
+        "kutip": "bintang masih menggantung",
+        "alat": "stabilo",
+        "label": "LANGIT GELAP"
+       },
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "bintang = hari belum terang"
+       }
+      ]
+     },
+     {
+      "narasi": "Fajar adalah cahaya pertama sebelum matahari terbit. Kata ini langsung menunjukkan waktu subuh.",
+      "tanda": [
+       {
+        "kutip": "Fajar merekah merah di cakrawala,",
+        "alat": "stabilo",
+        "label": "CAHAYA PERTAMA"
+       },
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "fajar = subuh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kegiatan ≠ tanda waktu",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Jala ditebar dan ombak sama-sama ada di puisi tentang laut. Tetapi keduanya tidak menunjukkan waktu. Cari kata tentang langit.",
+      "tulis": [
+       {
+        "teks": "✗ semua kata di puisi = latar waktu",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari tanda langit: bintang, fajar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari tanda langit",
+    "narasi": "Jadi jawabannya opsi C dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kosakata yang menunjukkan latar waktu. Tipsnya, cari kata tentang langit, matahari, atau bintang yang muncul pada waktu tertentu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C, D",
+        "warna": "biru"
+       },
+       "Konsep: kosakata latar waktu",
+       {
+        "teks": "Tips: cari tanda langit & cahaya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

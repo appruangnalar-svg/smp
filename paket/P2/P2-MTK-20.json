@@ -1,0 +1,295 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-20",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 20,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Rotasi Segitiga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan segitiga ABC dan segitiga PQR pada bidang koordinat berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 480\">\n<rect width=\"640\" height=\"480\" fill=\"#fff\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"80\" x2=\"280\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"360\" y1=\"80\" x2=\"360\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"80\" x2=\"400\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"440\" y1=\"80\" x2=\"440\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"480\" y1=\"80\" x2=\"480\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"520\" y1=\"80\" x2=\"520\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"560\" y1=\"80\" x2=\"560\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"600\" y1=\"80\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"80\" x2=\"600\" y2=\"80\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"600\" y2=\"120\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"160\" x2=\"600\" y2=\"160\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"200\" x2=\"600\" y2=\"200\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"240\" x2=\"600\" y2=\"240\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"280\" x2=\"600\" y2=\"280\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"320\" x2=\"600\" y2=\"320\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"400\" x2=\"600\" y2=\"400\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"440\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"360\" x2=\"600\" y2=\"360\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"440\" stroke=\"#334155\" stroke-width=\"3\"/>\n<text x=\"40\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−7</text><text x=\"80\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−6</text><text x=\"120\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−5</text><text x=\"160\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−4</text><text x=\"200\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−3</text><text x=\"240\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−2</text><text x=\"280\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−1</text><text x=\"360\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">1</text><text x=\"400\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">2</text><text x=\"440\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">3</text><text x=\"480\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">4</text><text x=\"520\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">5</text><text x=\"560\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">6</text><text x=\"600\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">7</text><text x=\"312\" y=\"448\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−2</text><text x=\"312\" y=\"408\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−1</text><text x=\"312\" y=\"328\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">1</text><text x=\"312\" y=\"288\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">2</text><text x=\"312\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">3</text><text x=\"312\" y=\"208\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">4</text><text x=\"312\" y=\"168\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">5</text><text x=\"312\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">6</text><text x=\"312\" y=\"88\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">7</text>\n<circle id=\"titik-o\" cx=\"320\" cy=\"360\" r=\"9\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"336\" y=\"352\" font-size=\"22\" font-weight=\"700\" fill=\"#334155\">O</text>\n<g id=\"seg-abc\"><polygon points=\"400,320 560,320 400,200\" fill=\"#FDBA74\" fill-opacity=\".45\" stroke=\"#C2410C\" stroke-width=\"3\"/><circle cx=\"400\" cy=\"320\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"408\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">A</text><circle cx=\"560\" cy=\"320\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"566\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">B</text><circle cx=\"400\" cy=\"200\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"410\" y=\"194\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">C</text></g>\n<g id=\"seg-pqr\"><polygon points=\"280,120 160,280 280,280\" fill=\"#93C5FD\" fill-opacity=\".45\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><circle cx=\"280\" cy=\"120\" r=\"6\" fill=\"#C2410C\"/><text x=\"264\" y=\"116\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">P</text><circle cx=\"160\" cy=\"280\" r=\"6\" fill=\"#C2410C\"/><text x=\"142\" y=\"304\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">Q</text><circle cx=\"280\" cy=\"280\" r=\"6\" fill=\"#C2410C\"/><text x=\"268\" y=\"310\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">R</text></g>\n</svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Segitiga ABC dirotasi 90° berlawanan arah putaran jarum jam dengan pusat O(0, 0)."
+   }
+  ],
+  "pertanyaan": "Posisi bayangan segitiga ABC terhadap segitiga PQR adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "berhimpit"
+   },
+   {
+    "huruf": "B",
+    "teks": "bersinggungan di satu titik"
+   },
+   {
+    "huruf": "C",
+    "teks": "berpotongan membentuk daerah irisan"
+   },
+   {
+    "huruf": "D",
+    "teks": "terpisah tanpa titik sekutu"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Arah dan pusat rotasi",
+    "narasi": "Kita tandai dulu hal penting di soal.",
+    "butir": [
+     {
+      "narasi": "Rotasinya sembilan puluh derajat, dan arahnya berlawanan dengan putaran jarum jam.",
+      "tanda": [
+       {
+        "kutip": "90° berlawanan arah putaran jarum jam",
+        "alat": "stabilo",
+        "label": "ARAH ROTASI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "rotasi 90° berlawanan jarum jam",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pusat rotasinya titik O, yaitu titik asal koordinat.",
+      "tanda": [
+       {
+        "kutip": "O(0, 0)",
+        "alat": "lingkar",
+        "label": "PUSAT"
+       },
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "TITIK O"
+       }
+      ],
+      "tulis": [
+       "pusat O(0, 0)"
+      ]
+     },
+     {
+      "narasi": "Segitiga ABC: A di dua koma satu, B di enam koma satu, dan C di dua koma empat.",
+      "tanda": [
+       {
+        "svg": "seg-abc",
+        "alat": "sorot",
+        "label": "SEGITIGA ABC"
+       }
+      ],
+      "tulis": [
+       "A(2, 1) · B(6, 1) · C(2, 4)"
+      ]
+     },
+     {
+      "narasi": "Segitiga PQR: P di minus satu koma enam, Q di minus empat koma dua, dan R di minus satu koma dua.",
+      "tanda": [
+       {
+        "svg": "seg-pqr",
+        "alat": "sorot",
+        "label": "SEGITIGA PQR"
+       }
+      ],
+      "tulis": [
+       "P(−1, 6) · Q(−4, 2) · R(−1, 2)"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari bayangan ABC",
+    "langkah": "Hitung",
+    "ringkas": "Putar tiap titik",
+    "narasi": "Sekarang kita putar setiap titik segitiga ABC.",
+    "butir": [
+     {
+      "narasi": "Rumus rotasi sembilan puluh derajat berlawanan jarum jam berpusat di O: titik x koma y menjadi minus y koma x.",
+      "tulis": [
+       {
+        "teks": "(x, y) → (−y, x)",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "A menjadi minus satu koma dua. B menjadi minus satu koma enam. C menjadi minus empat koma dua.",
+      "tanda": [
+       {
+        "svg": "seg-abc",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "A' = (−1, 2)",
+       "B' = (−1, 6)",
+       "C' = (−4, 2)"
+      ]
+     },
+     {
+      "narasi": "Bandingkan dengan segitiga PQR. A aksen sama dengan R, B aksen sama dengan P, dan C aksen sama dengan Q.",
+      "tanda": [
+       {
+        "svg": "seg-pqr",
+        "alat": "sorot",
+        "label": "SAMA PERSIS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "A' = R · B' = P · C' = Q",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga titik sudut bayangan sama dengan titik sudut PQR. Jadi kedua segitiga menempati tempat yang sama.",
+      "tulis": [
+       {
+        "teks": "3 titik sudut sama → berhimpit",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Berhimpit. Ketiga titik sudut bayangan sama dengan ketiga titik sudut PQR, jadi opsi ini benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "titik sudut sama persis"
+       }
+      ]
+     },
+     {
+      "narasi": "Bersinggungan di satu titik tidak tepat. Bayangannya sama persis dengan PQR, bukan hanya menyentuh di satu titik.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "bukan satu titik saja"
+       }
+      ]
+     },
+     {
+      "narasi": "Berpotongan membentuk daerah irisan muncul kalau kita keliru memakai pencerminan terhadap sumbu Y. Soal ini meminta rotasi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "itu hasil pencerminan"
+       }
+      ]
+     },
+     {
+      "narasi": "Terpisah terjadi kalau arah putaran dibalik, yaitu searah jarum jam. Bayangannya lalu jatuh di bawah sumbu X.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu arah searah jarum"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek arah putaran",
+    "narasi": "Ini kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, siswa memutar searah jarum jam. Hasilnya A di satu koma minus dua, dan bayangan jatuh jauh dari PQR.",
+      "tulis": [
+       {
+        "teks": "✗ searah jarum: (x, y) → (y, −x)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ berlawanan jarum: (x, y) → (−y, x)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Juga keliru kalau hanya menebak dari gambar. Selalu hitung dulu koordinat bayangannya.",
+      "tulis": [
+       {
+        "teks": "✓ hitung koordinat, lalu bandingkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Putar dulu, baru bandingkan",
+    "narasi": "Jadi jawabannya A, berhimpit.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rotasi. Tipsnya, ingat rumus berlawanan jarum jam: x koma y menjadi minus y koma x, lalu cocokkan titik sudutnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · berhimpit",
+        "warna": "biru"
+       },
+       "Konsep: rotasi 90° berpusat di O",
+       {
+        "teks": "Tips: (x, y) → (−y, x), lalu cocokkan titik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

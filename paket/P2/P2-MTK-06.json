@@ -1,0 +1,321 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-06",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Suku Sejenis dan Tidak Sejenis",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Diketahui bentuk aljabar berikut ini."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "5a²b − 3ab² + 2a²b + 4ab − 7"
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, manakah di antara pernyataan berikut ini yang benar? Tentukan Benar atau Salah pada setiap pernyataan berikut terkait bentuk aljabar tersebut!",
+  "pernyataan": [
+   "Suku 5a²b dan suku 2a²b merupakan suku sejenis.",
+   "Suku −3ab² dan suku 2a²b merupakan suku sejenis.",
+   "Suku −7 tidak sejenis dengan suku 4ab."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali suku sejenis",
+    "langkah": "Pahami",
+    "ringkas": "Huruf dan pangkat harus sama",
+    "narasi": "Kita kenali dulu apa itu suku sejenis.",
+    "butir": [
+     {
+      "narasi": "Suku sejenis adalah suku yang variabelnya sama dan pangkat tiap variabelnya juga sama. Koefisiennya boleh berbeda.",
+      "tulis": [
+       {
+        "teks": "Sejenis = variabel sama + pangkat sama",
+        "warna": "biru"
+       },
+       "Koefisien boleh beda"
+      ]
+     },
+     {
+      "narasi": "Bentuk ini punya lima suku. Pisahkan suku di setiap tanda tambah atau kurang, dan tanda itu ikut sukunya.",
+      "tanda": [
+       {
+        "kutip": "5a²b − 3ab² + 2a²b + 4ab − 7",
+        "alat": "sorot",
+        "label": "5 SUKU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "5a²b | −3ab² | +2a²b | +4ab | −7",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan bentuk aljabarnya. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai bentuk aljabar",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Huruf dan pangkatnya sama?",
+    "narasi": "Pernyataan satu: suku lima a kuadrat b dan suku dua a kuadrat b merupakan suku sejenis.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kedua suku itu punya variabel dan pangkat yang sama?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima a kuadrat b memuat a berpangkat dua dan b berpangkat satu. Dua a kuadrat b juga persis begitu.",
+      "tanda": [
+       {
+        "kutip": "5a²b",
+        "alat": "stabilo",
+        "label": "BENTUK SAMA"
+       },
+       {
+        "kutip": "2a²b",
+        "alat": "stabilo",
+        "label": "BENTUK SAMA"
+       }
+      ],
+      "tulis": [
+       "5a²b → a², b",
+       "2a²b → a², b"
+      ]
+     },
+     {
+      "narasi": "Variabel dan pangkatnya sama, hanya koefisiennya berbeda. Sesuai dengan pernyataan. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "a²b sama dengan a²b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Pangkatnya tertukar",
+    "narasi": "Pernyataan dua: suku minus tiga a b kuadrat dan suku dua a kuadrat b merupakan suku sejenis.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah pangkat a dan pangkat b pada kedua suku itu sama?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada minus tiga a b kuadrat, yang berpangkat dua adalah b. Pada dua a kuadrat b, yang berpangkat dua adalah a.",
+      "tanda": [
+       {
+        "kutip": "− 3ab²",
+        "alat": "stabilo",
+        "label": "PANGKAT DUA: B"
+       },
+       {
+        "kutip": "2a²b",
+        "alat": "stabilo",
+        "label": "PANGKAT DUA: A"
+       }
+      ],
+      "tulis": [
+       "−3ab² → a¹, b²",
+       "2a²b → a², b¹",
+       {
+        "teks": "pangkatnya beda → tidak sejenis",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Hurufnya sama, tetapi pangkatnya berbeda. Tidak sesuai dengan pernyataan. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "pangkat a dan b berbeda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Konstanta lawan variabel",
+    "narasi": "Pernyataan tiga: suku minus tujuh tidak sejenis dengan suku empat a b.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kedua suku itu sama-sama punya variabel?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Minus tujuh tidak punya huruf sama sekali, jadi itu konstanta. Empat a b punya huruf a dan b.",
+      "tanda": [
+       {
+        "kutip": "− 7",
+        "alat": "lingkar",
+        "label": "TANPA VARIABEL",
+        "warna": "merah"
+       },
+       {
+        "kutip": "4ab",
+        "alat": "stabilo",
+        "label": "ADA VARIABEL"
+       }
+      ],
+      "tulis": [
+       "−7 → tanpa variabel",
+       "4ab → variabel a, b",
+       {
+        "teks": "konstanta ≠ suku bervariabel",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya memang tidak sejenis. Sesuai dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "−7 tidak punya variabel"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek huruf dan pangkat",
+    "narasi": "Ini dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya melihat huruf dan lupa memeriksa pangkatnya, sehingga a b kuadrat dan a kuadrat b dianggap sejenis.",
+      "tulis": [
+       {
+        "teks": "✗ ab² sejenis dengan a²b (hurufnya sama)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pangkat harus sama: ab² ≠ a²b",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira suku yang koefisiennya berbeda pasti tidak sejenis.",
+      "tulis": [
+       {
+        "teks": "✗ 5a²b dan 2a²b tidak sejenis (angkanya beda)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ koefisien boleh beda, yang penting a²b sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Periksa huruf, lalu pangkat",
+    "narasi": "Jadi jawabannya: benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya suku sejenis dan tidak sejenis. Tipsnya, periksa dulu hurufnya, lalu periksa pangkat tiap huruf.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · B",
+        "warna": "biru"
+       },
+       "Konsep: suku sejenis = variabel dan pangkat sama",
+       {
+        "teks": "Tips: cek huruf, lalu cek pangkat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

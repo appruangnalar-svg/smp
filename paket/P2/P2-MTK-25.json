@@ -1,0 +1,345 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-25",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 25,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Ekspor Ikan Ujang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ujang adalah eksportir ikan dari Garut. Ia mencatat ekspor ikan tuna dan ikan kakap selama enam bulan pertama tahun ini. Untuk laporan kepada mitranya, Ujang hanya ingin menampilkan ekspor ikan tuna pada bulan-bulan ketika ekspor ikan tuna lebih banyak daripada ekspor ikan kakap."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ekspor Ikan Tuna dan Kakap Januari–Juni (dalam ton)"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 460 354\"><g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"420\" height=\"314\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"420\" height=\"50\" fill=\"#FDE68A\"/><text x=\"100\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Bulan</text><text x=\"260\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tuna</text><text x=\"380\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kakap</text><rect id=\"baris-jan\" x=\"20\" y=\"70\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"100\" y=\"101\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Januari</text><g id=\"tuna-jan\"><text x=\"260\" y=\"101\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">40</text></g><g id=\"kakap-jan\"><text x=\"380\" y=\"101\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text></g><rect id=\"baris-feb\" x=\"20\" y=\"114\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"100\" y=\"145\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Februari</text><g id=\"tuna-feb\"><text x=\"260\" y=\"145\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">55</text></g><g id=\"kakap-feb\"><text x=\"380\" y=\"145\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">50</text></g><rect id=\"baris-mar\" x=\"20\" y=\"158\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"100\" y=\"189\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Maret</text><g id=\"tuna-mar\"><text x=\"260\" y=\"189\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">35</text></g><g id=\"kakap-mar\"><text x=\"380\" y=\"189\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">45</text></g><rect id=\"baris-apr\" x=\"20\" y=\"202\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"100\" y=\"233\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">April</text><g id=\"tuna-apr\"><text x=\"260\" y=\"233\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">60</text></g><g id=\"kakap-apr\"><text x=\"380\" y=\"233\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">55</text></g><rect id=\"baris-mei\" x=\"20\" y=\"246\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"100\" y=\"277\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Mei</text><g id=\"tuna-mei\"><text x=\"260\" y=\"277\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">45</text></g><g id=\"kakap-mei\"><text x=\"380\" y=\"277\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">25</text></g><rect id=\"baris-jun\" x=\"20\" y=\"290\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"100\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Juni</text><g id=\"tuna-jun\"><text x=\"260\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">50</text></g><g id=\"kakap-jun\"><text x=\"380\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">65</text></g><rect id=\"kol-tuna\" x=\"200\" y=\"70\" width=\"120\" height=\"264\" fill=\"none\"/><rect id=\"kol-kakap\" x=\"320\" y=\"70\" width=\"120\" height=\"264\" fill=\"none\"/></g></svg>",
+    "lebar": 0.55
+   }
+  ],
+  "pertanyaan": "Diagram batang manakah yang sesuai dengan laporan yang ingin dibuat Ujang?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 345\"><rect width=\"700\" height=\"345\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Ekspor Ikan Tuna</text><line x1=\"110\" y1=\"270\" x2=\"670\" y2=\"270\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">0</text><line x1=\"110\" y1=\"240\" x2=\"670\" y2=\"240\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><line x1=\"110\" y1=\"210\" x2=\"670\" y2=\"210\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"218\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">20</text><line x1=\"110\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"188\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">30</text><line x1=\"110\" y1=\"150\" x2=\"670\" y2=\"150\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"158\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">40</text><line x1=\"110\" y1=\"120\" x2=\"670\" y2=\"120\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">50</text><line x1=\"110\" y1=\"90\" x2=\"670\" y2=\"90\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"98\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">60</text><line x1=\"110\" y1=\"60\" x2=\"670\" y2=\"60\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"68\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">70</text><rect id=\"a-bar-jan\" x=\"140.0\" y=\"150\" width=\"80\" height=\"120\" fill=\"#1E6091\"/><text x=\"180.0\" y=\"142\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">40</text><text x=\"180.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Januari</text><rect id=\"a-bar-feb\" x=\"280.0\" y=\"105\" width=\"80\" height=\"165\" fill=\"#1E6091\"/><text x=\"320.0\" y=\"97\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">55</text><text x=\"320.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Februari</text><rect id=\"a-bar-apr\" x=\"420.0\" y=\"90\" width=\"80\" height=\"180\" fill=\"#1E6091\"/><text x=\"460.0\" y=\"82\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">60</text><text x=\"460.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">April</text><rect id=\"a-bar-mei\" x=\"560.0\" y=\"135\" width=\"80\" height=\"135\" fill=\"#1E6091\"/><text x=\"600.0\" y=\"127\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">45</text><text x=\"600.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Mei</text><text x=\"390\" y=\"334\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Bulan</text><text x=\"26\" y=\"165\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 165)\">Ekspor (ton)</text></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 345\"><rect width=\"700\" height=\"345\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Ekspor Ikan Kakap</text><line x1=\"110\" y1=\"270\" x2=\"670\" y2=\"270\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">0</text><line x1=\"110\" y1=\"240\" x2=\"670\" y2=\"240\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><line x1=\"110\" y1=\"210\" x2=\"670\" y2=\"210\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"218\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">20</text><line x1=\"110\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"188\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">30</text><line x1=\"110\" y1=\"150\" x2=\"670\" y2=\"150\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"158\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">40</text><line x1=\"110\" y1=\"120\" x2=\"670\" y2=\"120\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">50</text><line x1=\"110\" y1=\"90\" x2=\"670\" y2=\"90\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"98\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">60</text><line x1=\"110\" y1=\"60\" x2=\"670\" y2=\"60\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"68\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">70</text><rect id=\"b-bar-jan\" x=\"140.0\" y=\"180\" width=\"80\" height=\"90\" fill=\"#1E6091\"/><text x=\"180.0\" y=\"172\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">30</text><text x=\"180.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Januari</text><rect id=\"b-bar-feb\" x=\"280.0\" y=\"120\" width=\"80\" height=\"150\" fill=\"#1E6091\"/><text x=\"320.0\" y=\"112\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">50</text><text x=\"320.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Februari</text><rect id=\"b-bar-apr\" x=\"420.0\" y=\"105\" width=\"80\" height=\"165\" fill=\"#1E6091\"/><text x=\"460.0\" y=\"97\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">55</text><text x=\"460.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">April</text><rect id=\"b-bar-mei\" x=\"560.0\" y=\"195\" width=\"80\" height=\"75\" fill=\"#1E6091\"/><text x=\"600.0\" y=\"187\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">25</text><text x=\"600.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Mei</text><text x=\"390\" y=\"334\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Bulan</text><text x=\"26\" y=\"165\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 165)\">Ekspor (ton)</text></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 345\"><rect width=\"700\" height=\"345\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Ekspor Ikan Tuna</text><line x1=\"110\" y1=\"270\" x2=\"670\" y2=\"270\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">0</text><line x1=\"110\" y1=\"240\" x2=\"670\" y2=\"240\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><line x1=\"110\" y1=\"210\" x2=\"670\" y2=\"210\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"218\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">20</text><line x1=\"110\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"188\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">30</text><line x1=\"110\" y1=\"150\" x2=\"670\" y2=\"150\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"158\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">40</text><line x1=\"110\" y1=\"120\" x2=\"670\" y2=\"120\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">50</text><line x1=\"110\" y1=\"90\" x2=\"670\" y2=\"90\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"98\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">60</text><line x1=\"110\" y1=\"60\" x2=\"670\" y2=\"60\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"68\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">70</text><rect id=\"c-bar-jan\" x=\"163.3\" y=\"150\" width=\"80\" height=\"120\" fill=\"#1E6091\"/><text x=\"203.3\" y=\"142\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">40</text><text x=\"203.3\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Januari</text><rect id=\"c-bar-feb\" x=\"350.0\" y=\"105\" width=\"80\" height=\"165\" fill=\"#1E6091\"/><text x=\"390.0\" y=\"97\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">55</text><text x=\"390.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Februari</text><rect id=\"c-bar-mei\" x=\"536.7\" y=\"135\" width=\"80\" height=\"135\" fill=\"#1E6091\"/><text x=\"576.7\" y=\"127\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">45</text><text x=\"576.7\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Mei</text><text x=\"390\" y=\"334\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Bulan</text><text x=\"26\" y=\"165\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 165)\">Ekspor (ton)</text></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 345\"><rect width=\"700\" height=\"345\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Ekspor Ikan Tuna</text><line x1=\"110\" y1=\"270\" x2=\"670\" y2=\"270\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">0</text><line x1=\"110\" y1=\"240\" x2=\"670\" y2=\"240\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><line x1=\"110\" y1=\"210\" x2=\"670\" y2=\"210\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"218\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">20</text><line x1=\"110\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"188\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">30</text><line x1=\"110\" y1=\"150\" x2=\"670\" y2=\"150\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"158\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">40</text><line x1=\"110\" y1=\"120\" x2=\"670\" y2=\"120\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">50</text><line x1=\"110\" y1=\"90\" x2=\"670\" y2=\"90\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"98\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">60</text><line x1=\"110\" y1=\"60\" x2=\"670\" y2=\"60\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"68\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">70</text><rect id=\"d-bar-jan\" x=\"140.0\" y=\"150\" width=\"80\" height=\"120\" fill=\"#1E6091\"/><text x=\"180.0\" y=\"142\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">40</text><text x=\"180.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Januari</text><rect id=\"d-bar-feb\" x=\"280.0\" y=\"90\" width=\"80\" height=\"180\" fill=\"#1E6091\"/><text x=\"320.0\" y=\"82\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">60</text><text x=\"320.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Februari</text><rect id=\"d-bar-apr\" x=\"420.0\" y=\"105\" width=\"80\" height=\"165\" fill=\"#1E6091\"/><text x=\"460.0\" y=\"97\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">55</text><text x=\"460.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">April</text><rect id=\"d-bar-mei\" x=\"560.0\" y=\"135\" width=\"80\" height=\"135\" fill=\"#1E6091\"/><text x=\"600.0\" y=\"127\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">45</text><text x=\"600.0\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Mei</text><text x=\"390\" y=\"334\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Bulan</text><text x=\"26\" y=\"165\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 165)\">Ekspor (ton)</text></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami laporannya",
+    "langkah": "Pahami",
+    "ringkas": "Saring dulu datanya",
+    "narasi": "Kita pahami dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Tabel memuat ekspor ikan tuna dan ikan kakap selama enam bulan.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ujang hanya menampilkan satu jenis ikan, yaitu tuna. Ikan kakap tidak ikut digambar.",
+      "tanda": [
+       {
+        "kutip": "hanya ingin menampilkan ekspor ikan tuna",
+        "alat": "garis",
+        "label": "HANYA TUNA"
+       }
+      ],
+      "tulis": [
+       "Digambar: tuna saja"
+      ]
+     },
+     {
+      "narasi": "Tetapi tidak semua bulan ditampilkan. Hanya bulan ketika ekspor tuna lebih banyak daripada kakap.",
+      "tanda": [
+       {
+        "kutip": "ketika ekspor ikan tuna lebih banyak daripada ekspor ikan kakap",
+        "alat": "stabilo",
+        "label": "SYARAT BULAN"
+       }
+      ],
+      "tulis": [
+       "Syarat bulan: tuna > kakap",
+       "Jadi ada penyaringan bulan!"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Saring bulannya",
+    "langkah": "Hitung",
+    "ringkas": "Bandingkan tiap bulan",
+    "narasi": "Sekarang kita bandingkan tuna dan kakap di setiap bulan.",
+    "butir": [
+     {
+      "narasi": "Januari, tuna empat puluh ton dan kakap tiga puluh ton. Tuna lebih banyak, jadi lolos. Februari, tuna lima puluh lima dan kakap lima puluh, jadi lolos juga.",
+      "tanda": [
+       {
+        "svg": "baris-jan",
+        "alat": "stabilo",
+        "warna": "hijau",
+        "label": "LOLOS"
+       },
+       {
+        "svg": "baris-feb",
+        "alat": "stabilo",
+        "warna": "hijau",
+        "label": "LOLOS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Jan: 40 > 30 ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Feb: 55 > 50 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Maret, tuna tiga puluh lima, kakap empat puluh lima. Tuna lebih sedikit, jadi Maret tidak ditampilkan.",
+      "tanda": [
+       {
+        "svg": "baris-mar",
+        "alat": "coret",
+        "label": "TIDAK LOLOS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Mar: 35 < 45 ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "April, tuna enam puluh dan kakap lima puluh lima. Selisihnya tipis, tetapi tuna tetap lebih banyak, jadi lolos. Mei, tuna empat puluh lima dan kakap dua puluh lima, jadi lolos juga.",
+      "tanda": [
+       {
+        "svg": "baris-apr",
+        "alat": "stabilo",
+        "warna": "hijau",
+        "label": "LOLOS"
+       },
+       {
+        "svg": "baris-mei",
+        "alat": "stabilo",
+        "warna": "hijau",
+        "label": "LOLOS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Apr: 60 > 55 ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Mei: 45 > 25 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Juni, tuna lima puluh, kakap enam puluh lima. Tuna lebih sedikit, jadi tidak ditampilkan.",
+      "tanda": [
+       {
+        "svg": "baris-jun",
+        "alat": "coret",
+        "label": "TIDAK LOLOS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Jun: 50 < 65 ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi yang ditampilkan empat bulan: Januari, Februari, April, dan Mei. Nilainya diambil dari kolom tuna.",
+      "tanda": [
+       {
+        "svg": "kol-tuna",
+        "alat": "sorot",
+        "label": "AMBIL TUNA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Laporan: Jan 40, Feb 55, Apr 60, Mei 45",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap diagram",
+    "langkah": "Opsi",
+    "ringkas": "Cek jenis, bulan, nilai",
+    "narasi": "Kita cek tiap diagram: jenis ikannya, bulannya, lalu tinggi batangnya.",
+    "butir": [
+     {
+      "narasi": "Diagram A berjudul tuna, dengan bulan Januari, Februari, April, dan Mei. Tingginya empat puluh, lima puluh lima, enam puluh, dan empat puluh lima. Semuanya cocok.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "bulan dan nilai cocok"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "A: tuna; Jan, Feb, Apr, Mei; 40, 55, 60, 45 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram B bulannya sudah benar, tetapi berjudul kakap. Tingginya tiga puluh, lima puluh, lima puluh lima, dua puluh lima. Itu kolom kakap, bukan tuna.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "ini data kakap"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "B: nilai kakap (30, 50, 55, 25) ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram C hanya punya tiga batang. April tidak ada, padahal tuna enam puluh masih lebih banyak daripada kakap lima puluh lima. Selisih tipis membuat bulan ini terlewat.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "April terlewat"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "C: April hilang (60 > 55) ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram D bulannya benar, tetapi Februari dan April tertukar. Februari seharusnya lima puluh lima, dan April enam puluh.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Feb dan Apr tertukar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "D: Feb 60, Apr 55; seharusnya Feb 55, Apr 60 ✗",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Saring bulan, pilih kolom",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa menyaring bulan, atau terkecoh selisih tipis seperti April. Kedua, salah mengambil kolom, atau menukar nilai antarbulan.",
+      "tulis": [
+       {
+        "teks": "✗ semua bulan digambar / kolom kakap terambil",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ saring bulan dulu, lalu ambil kolom tuna",
+        "warna": "hijau"
+       },
+       {
+        "teks": "✓ cek tinggi tiap batang ke tabel",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tuna, empat bulan",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyajikan sebagian data tabel ke diagram batang. Tipsnya, saring bulan dengan syarat lebih dulu, baru cocokkan tinggi batang.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: diagram batang dari sebagian data",
+       {
+        "teks": "Tips: saring dulu, baru cocokkan batang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

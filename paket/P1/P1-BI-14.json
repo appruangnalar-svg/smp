@@ -1,0 +1,264 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-14",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 14,
+ "subelemen": "Menyimpulkan isi atau substansi teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Brosur Taman Nasional Komodo",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi Taman Nasional Komodo, Nusa Tenggara Timur"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 680 320'><g id=\"peta\"><rect width='680' height='320' rx='14' fill='#38BDF8'/><path id=\"batas-kawasan\" d='M20,20 L480,20 L480,285 L20,285Z' fill='none' stroke='#fff' stroke-width='3' stroke-dasharray='10 8'/><g id=\"pulau-komodo\"><path d='M70,70 L130,40 L200,60 L210,110 L170,160 L100,150 L60,120Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='135' y='195' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Pulau Komodo</text></g><g id=\"pulau-padar\"><path d='M255,195 L285,180 L315,190 L310,215 L270,220Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='270' y='255' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Pulau Padar</text></g><g id=\"pulau-rinca\"><path d='M360,130 L410,110 L460,140 L450,200 L390,210 L350,170Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='410' y='255' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Pulau Rinca</text></g><g id=\"pulau-flores\"><path d='M560,20 L680,20 L680,150 L600,150 L540,130 L520,110 L530,70Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='625' y='75' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Flores</text></g><g id=\"labuan-bajo\"><circle cx='535' cy='112' r='10' fill='#F97316' stroke='#fff' stroke-width='2'/><line x1='535' y1='122' x2='535' y2='168' stroke='#0C4A6E' stroke-width='2'/><text x='535' y='192' font-size='22' font-weight='700' fill='#0C4A6E'>Labuan Bajo</text></g><text id=\"legenda\" x='664' y='308' font-size='22' text-anchor='end' fill='#0C4A6E'>Garis putus-putus: batas kawasan</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bertemu naga purba, menjaga warisan dunia."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pernahkah Anda membayangkan melihat kadal terbesar di dunia di habitatnya? Di antara Pulau Sumbawa dan Pulau Flores, Nusa Tenggara Timur, ada kawasan yang menjadi rumah bagi komodo. Hewan ini hanya hidup liar di Indonesia."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Kenali Taman Nasional Komodo"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Taman Nasional Komodo ditetapkan pada tahun 1980 untuk melindungi komodo beserta habitatnya. Pada tahun 1991, UNESCO menetapkannya sebagai Situs Warisan Dunia. Pintu masuk perjalanan adalah Labuan Bajo di Pulau Flores. Dari sana, pengunjung naik kapal menuju pulau-pulau di dalam kawasan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Tiga Pulau yang Bisa Anda Kunjungi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pulau Komodo: pulau terbesar di kawasan ini dan tempat komodo dapat dijumpai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pulau Rinca: pulau terdekat dari Labuan Bajo, juga tempat komodo dapat dijumpai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pulau Padar: terkenal dengan pemandangan tiga teluk dari puncak bukit."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Aturan Berkunjung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Komodo adalah pemangsa yang dapat bergerak cepat dan menggigit. Karena itu, pengunjung wajib didampingi pemandu. Jaga jarak dengan komodo, jangan memberi makan, dan jangan membawa pulang apa pun dari pulau. Aturan ini menjaga keselamatan pengunjung sekaligus menjaga komodo tetap hidup alami."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Wisata yang Melestarikan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dengan mematuhi aturan, Anda ikut menjaga warisan dunia di Nusa Tenggara Timur. Setiap langkah Anda membantu komodo tetap lestari. Ayo berkunjung secara bertanggung jawab!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi kontak: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Mengapa pengunjung wajib didampingi pemandu di Taman Nasional Komodo?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Karena komodo hanya dapat dijumpai di jalur yang ditentukan oleh pemandu."
+   },
+   {
+    "huruf": "B",
+    "teks": "Karena pulau-pulau di kawasan tersebut tidak memiliki peta petunjuk."
+   },
+   {
+    "huruf": "C",
+    "teks": "Supaya pengunjung dapat memberi makan komodo dengan aman."
+   },
+   {
+    "huruf": "D",
+    "teks": "Untuk menjaga keselamatan pengunjung dan membuat komodo tidak terganggu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu brosur dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari bagiannya",
+    "langkah": "Pahami",
+    "ringkas": "Cari alasan di teks",
+    "narasi": "Kita cari bagian brosur yang membahas pemandu.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya, alasan pengunjung wajib didampingi pemandu. Bagian ini ada di Aturan Berkunjung.",
+      "tanda": [
+       {
+        "kutip": "pengunjung wajib didampingi pemandu",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasan pertama: komodo pemangsa yang dapat bergerak cepat dan menggigit. Jadi pengunjung bisa terancam bahaya.",
+      "tanda": [
+       {
+        "kutip": "Komodo adalah pemangsa yang dapat bergerak cepat dan menggigit.",
+        "alat": "stabilo",
+        "label": "BAHAYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "alasan 1: komodo bisa membahayakan",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasan kedua: aturan juga menjaga komodo tetap hidup alami, jadi komodo tidak boleh diganggu.",
+      "tanda": [
+       {
+        "kutip": "Aturan ini menjaga keselamatan pengunjung sekaligus menjaga komodo tetap hidup alami.",
+        "alat": "stabilo",
+        "label": "TUJUAN ATURAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "alasan 2: komodo tidak terganggu",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sesuai teks atau tidak?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, komodo hanya ada di jalur pemandu. Brosur tidak menyebut jalur khusus, dan komodo dijumpai di dua pulau.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, pulau tidak punya peta petunjuk. Ini tidak ada di teks, dan brosur sendiri memuat peta.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, memberi makan komodo. Ini bertentangan dengan aturan brosur, yaitu jangan memberi makan.",
+      "tanda": [
+       {
+        "kutip": "jangan memberi makan",
+        "alat": "garis",
+        "label": "ATURAN"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "bertentangan dengan aturan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, menjaga keselamatan pengunjung dan membuat komodo tidak terganggu. Cocok dengan dua alasan yang kita temukan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "keselamatan + komodo alami"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Wajar ≠ sesuai teks",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Opsi C terdengar seperti kegiatan wisata biasa, padahal aturan brosur justru melarangnya.",
+      "tulis": [
+       {
+        "teks": "✗ pilih yang terdengar wajar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek aturan di brosur",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Gabungkan dua alasan",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan isi teks. Tipsnya, kumpulkan alasan yang disebut teks, lalu cocokkan dengan opsi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: menyimpulkan isi teks",
+       {
+        "teks": "Tips: cari alasan di teks dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

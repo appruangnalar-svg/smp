@@ -1,0 +1,250 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-28",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 28,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Toples Kelereng Gilang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Gilang tinggal di Bandung. Ia menyimpan kelereng berwarna di dalam sebuah toples. Banyak kelereng di dalam toples tersebut ditunjukkan pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 240\"><rect width=\"600\" height=\"240\" fill=\"#fff\"/><g id=\"tabel\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"58\" fill=\"#E0E7FF\"/><text x=\"165\" y=\"42\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Warna Kelereng</text><text x=\"465\" y=\"42\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Banyak</text><g id=\"merah\"><circle cx=\"60\" cy=\"90\" r=\"18\" fill=\"#DC2626\" stroke=\"#7F1D1D\" stroke-width=\"2\"/><text x=\"95\" y=\"100\" font-size=\"28\" fill=\"#111\">Merah</text></g><g id=\"jml-merah\"><text x=\"465\" y=\"100\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"biru\"><circle cx=\"60\" cy=\"150\" r=\"18\" fill=\"#2563EB\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"95\" y=\"160\" font-size=\"28\" fill=\"#111\">Biru</text></g><g id=\"jml-biru\"><text x=\"465\" y=\"160\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">5</text></g><g id=\"kuning\"><circle cx=\"60\" cy=\"210\" r=\"18\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"2\"/><text x=\"95\" y=\"220\" font-size=\"28\" fill=\"#111\">Kuning</text></g><g id=\"jml-kuning\"><text x=\"465\" y=\"220\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">9</text></g><rect x=\"2\" y=\"2\" width=\"596\" height=\"236\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"330\" y1=\"2\" x2=\"330\" y2=\"238\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"60\" x2=\"598\" y2=\"60\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"120\" x2=\"598\" y2=\"120\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"180\" x2=\"598\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\"/></g></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gilang mengambil 4 kelereng dari toples tanpa melihat dan tidak mengembalikannya. Keempat kelereng itu terdiri atas 1 kelereng merah dan 3 kelereng kuning. Kemudian, Gilang mengambil 1 kelereng lagi secara acak dari toples tersebut."
+   }
+  ],
+  "pertanyaan": "Berapakah peluang kelereng yang terambil berwarna biru?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">22</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">18</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">13</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">18</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Keadaan awal",
+    "langkah": "Pahami",
+    "ringkas": "Biru tidak terambil!",
+    "narasi": "Kita pahami dulu isi toplesnya.",
+    "butir": [
+     {
+      "narasi": "Mula-mula ada delapan kelereng merah, lima biru, dan sembilan kuning. Jumlahnya dua puluh dua kelereng.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA AWAL"
+       }
+      ],
+      "tulis": [
+       "awal: 8 + 5 + 9 = 22 kelereng"
+      ]
+     },
+     {
+      "narasi": "Gilang sudah mengambil empat kelereng dan tidak mengembalikannya. Isinya satu merah dan tiga kuning.",
+      "tanda": [
+       {
+        "kutip": "tidak mengembalikannya",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "1 kelereng merah dan 3 kelereng kuning",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diambil: 1 merah + 3 kuning = 4",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya peluang kelereng biru. Perhatikan, tidak ada kelereng biru yang ikut terambil.",
+      "tanda": [
+       {
+        "svg": "jml-biru",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       "biru yang diambil: 0"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung sisa",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi yang terambil saja",
+    "narasi": "Kita hitung isi toples saat Gilang mengambil lagi.",
+    "butir": [
+     {
+      "narasi": "Sisa semua kelereng: dua puluh dua dikurang empat, sama dengan delapan belas.",
+      "tulis": [
+       "sisa total: 22 − 4 = 18"
+      ]
+     },
+     {
+      "narasi": "Kelereng biru tetap lima, karena tidak ada biru yang terambil.",
+      "tulis": [
+       "sisa biru: 5 − 0 = 5"
+      ]
+     },
+     {
+      "narasi": "Peluang terambil kelereng biru: lima dibagi delapan belas.",
+      "tulis": [
+       {
+        "teks": "P(biru) = 5/18",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Biru tetap, total berkurang",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima per dua puluh dua. Ini keadaan awal, total kelereng lupa dikurangi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "total lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima per delapan belas. Biru tetap lima, dan total tinggal delapan belas.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "5 biru dari 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga belas per delapan belas. Itu peluang terambil kelereng yang bukan biru.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "peluang bukan biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua per sembilan, sama dengan empat per delapan belas. Biru ikut dikurangi, padahal tidak terambil.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "biru ikut dikurangi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lihat warna yang terambil",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Ada yang lupa mengurangi total kelereng. Ada juga yang ikut mengurangi kelereng biru, padahal tidak ada biru yang terambil.",
+      "tulis": [
+       {
+        "teks": "✗ 5/22 atau 4/18",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ total berkurang 4, biru tetap 5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung sisa dulu",
+    "narasi": "Jadi jawabannya B, lima per delapan belas.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang pengambilan tanpa pengembalian. Tipsnya, kurangi total kelereng, lalu kurangi hanya warna yang benar-benar terambil.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 5/18",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: kurangi hanya warna yang terambil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

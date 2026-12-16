@@ -1,0 +1,281 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-28",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 28,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Kartu Bernomor Frans",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Frans, siswa SMP di Kupang, memiliki sebuah kotak berisi kartu bernomor. Setiap kartu hanya bertuliskan satu nomor. Banyak kartu untuk setiap nomor disajikan pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" fill=\"#fff\"/><g id=\"tabel\"><g id=\"kepala\"><rect x=\"60\" y=\"20\" width=\"240\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"20\" width=\"240\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"59\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Nomor Kartu</text><text x=\"420\" y=\"59\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Banyak Kartu</text></g><g id=\"baris-1\"><rect x=\"60\" y=\"80\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"80\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"114\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"420\" y=\"114\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text></g><g id=\"baris-2\"><rect x=\"60\" y=\"130\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"130\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"164\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">2</text><text x=\"420\" y=\"164\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">5</text></g><g id=\"baris-3\"><rect x=\"60\" y=\"180\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"180\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"214\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"420\" y=\"214\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"baris-4\"><rect x=\"60\" y=\"230\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"230\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"264\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text><text x=\"420\" y=\"264\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">8</text></g></g></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Frans mengambil 3 kartu secara acak dari kotak tersebut tanpa mengembalikannya. Ternyata, ia mendapatkan kartu bernomor 2, 3, dan 4. Kemudian, Frans mengambil 1 kartu lagi secara acak dari kotak itu."
+   }
+  ],
+  "pertanyaan": "Berapakah peluang Frans mendapatkan kartu bernomor genap pada pengambilan terakhir?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">13</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">23</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">11</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">23</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">13</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">11</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Isi kotak",
+    "langkah": "Pahami",
+    "ringkas": "Sudah ada yang diambil!",
+    "narasi": "Kita pahami dulu isi kotaknya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah peluang mendapat kartu bernomor genap. Nomor genap di tabel adalah dua dan empat.",
+      "tanda": [
+       {
+        "kutip": "kartu bernomor genap",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       "genap: nomor 2 dan 4"
+      ]
+     },
+     {
+      "narasi": "Kartu nomor dua ada lima. Kartu nomor empat ada delapan. Jadi, kartu genap mula-mula ada tiga belas.",
+      "tanda": [
+       {
+        "svg": "baris-2",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "svg": "baris-4",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "genap awal: 5 + 8 = 13"
+      ]
+     },
+     {
+      "narasi": "Seluruh kartu ada empat tambah lima tambah enam tambah delapan, yaitu dua puluh tiga kartu.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "SEMUA KARTU"
+       }
+      ],
+      "tulis": [
+       "total awal: 4 + 5 + 6 + 8 = 23"
+      ]
+     },
+     {
+      "narasi": "Frans sudah mengambil tiga kartu, yaitu nomor dua, tiga, dan empat. Kartu itu tidak dikembalikan.",
+      "tanda": [
+       {
+        "kutip": "kartu bernomor 2, 3, dan 4",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       },
+       {
+        "kutip": "tanpa mengembalikannya",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diambil: nomor 2, 3, 4 (2 kartu genap)",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung sisa",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi dulu",
+    "narasi": "Kita hitung isi kotak saat pengambilan terakhir.",
+    "butir": [
+     {
+      "narasi": "Sisa seluruh kartu: dua puluh tiga dikurang tiga, sama dengan dua puluh.",
+      "tulis": [
+       "sisa kartu: 23 − 3 = 20"
+      ]
+     },
+     {
+      "narasi": "Kartu genap yang terambil hanya dua, yaitu nomor dua dan nomor empat. Sisa kartu genap: tiga belas dikurang dua, sama dengan sebelas.",
+      "tulis": [
+       "sisa genap: 13 − 2 = 11"
+      ]
+     },
+     {
+      "narasi": "Peluang mendapat kartu genap: sebelas dibagi dua puluh.",
+      "tulis": [
+       {
+        "teks": "P(genap) = 11/20",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dua angka harus dikurangi",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A: keadaan awal, seolah Frans belum mengambil kartu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "keadaan awal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B: kartu genap sudah dikurangi, tapi total kartu tidak dikurangi.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "total lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C: total kartu sudah dikurangi, tapi kartu genap lupa dikurangi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "genap lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D: kartu genap dan total kartu sama-sama sudah dikurangi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "11 genap dari 20 kartu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Nomor tiga itu ganjil",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahan pertama, mengurangi kartu genap dengan tiga. Padahal kartu nomor tiga itu ganjil, jadi kartu genap hanya berkurang dua.",
+      "tulis": [
+       {
+        "teks": "✗ 13 − 3 = 10 → 10/20",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ genap berkurang 2 (nomor 2 dan 4)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesalahan kedua, hanya mengurangi salah satu angka. Pembilang dan penyebut sama-sama berubah.",
+      "tulis": [
+       {
+        "teks": "✗ 11/23 atau 13/20",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kurangi genap DAN total kartu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung sisa dulu",
+    "narasi": "Jadi jawabannya D, sebelas per dua puluh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang pengambilan tanpa pengembalian. Tipsnya, hitung dulu sisa kartu yang dicari dan sisa seluruh kartu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 11/20",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: hitung sisa dulu, baru peluang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

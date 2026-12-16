@@ -1,0 +1,1389 @@
+{
+ "versi": 1,
+ "judul": "TKA SMP",
+ "materi": {
+  "BIL-BAND": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Perbandingan & sifat bilangan"
+  },
+  "BIL-OPS": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Operasi aritmetika"
+  },
+  "BIL-EST": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Estimasi"
+  },
+  "BIL-FPR": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Faktorisasi prima"
+  },
+  "BIL-RAS": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Rasio (skala, proporsi, laju perubahan)"
+  },
+  "BIL-SNB": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Perbandingan senilai & berbalik nilai"
+  },
+  "BIL-NEG": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Bilangan bulat negatif/rasional"
+  },
+  "BIL-PANG": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Bilangan berpangkat bulat"
+  },
+  "BIL-AKAR": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Bentuk akar/irasional"
+  },
+  "BIL-NI": {
+   "mapel": "MTK",
+   "elemen": "Bilangan",
+   "nama": "Notasi ilmiah"
+  },
+  "ALJ-PLSV": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Persamaan linear satu variabel"
+  },
+  "ALJ-PTLSV": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Pertidaksamaan linear satu variabel"
+  },
+  "ALJ-SPLDV": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "SPLDV"
+  },
+  "ALJ-BENTUK": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Bentuk aljabar"
+  },
+  "ALJ-SIFAT": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Sifat operasi (komutatif, asosiatif, distributif)"
+  },
+  "ALJ-RELFUNG": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Relasi & fungsi"
+  },
+  "ALJ-BARIS": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Barisan"
+  },
+  "ALJ-DERET": {
+   "mapel": "MTK",
+   "elemen": "Aljabar",
+   "nama": "Deret berhingga"
+  },
+  "GEO-SUDUT": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Sudut garis berpotongan"
+  },
+  "GEO-SEJAJAR": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Sudut garis sejajar"
+  },
+  "GEO-SEGITIGA": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Sudut dalam/luar segitiga"
+  },
+  "GEO-PYTH": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Teorema Pythagoras"
+  },
+  "GEO-KONG": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Kekongruenan"
+  },
+  "GEO-SEBANGUN": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Kesebangunan"
+  },
+  "GEO-JARING": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Jaring-jaring prisma, tabung, limas, kerucut"
+  },
+  "GEO-REF": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Refleksi"
+  },
+  "GEO-TRANS": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Translasi"
+  },
+  "GEO-ROT": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Rotasi"
+  },
+  "GEO-DIL": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Dilatasi"
+  },
+  "GEO-SEGIBANYAK": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Keliling & luas segi banyak"
+  },
+  "GEO-LINGK": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Keliling & luas lingkaran (busur, juring)"
+  },
+  "GEO-VOL-PRISMA": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Volume prisma"
+  },
+  "GEO-VOL-LIMAS": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Volume limas"
+  },
+  "GEO-VOL-BOLA": {
+   "mapel": "MTK",
+   "elemen": "Geometri",
+   "nama": "Volume bola"
+  },
+  "DAT-PERTANYAAN": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Merumuskan pertanyaan"
+  },
+  "DAT-SAJI": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Menyajikan & menafsirkan diagram/tabel"
+  },
+  "DAT-MEAN": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Rata-rata"
+  },
+  "DAT-MEDIAN": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Median"
+  },
+  "DAT-MODUS": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Modus"
+  },
+  "DAT-JANGK": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Jangkauan"
+  },
+  "DAT-BANDING": {
+   "mapel": "MTK",
+   "elemen": "Data",
+   "nama": "Membandingkan kelompok data"
+  },
+  "PEL-TUNGGAL": {
+   "mapel": "MTK",
+   "elemen": "Peluang",
+   "nama": "Peluang kejadian tunggal"
+  },
+  "PEL-FREL": {
+   "mapel": "MTK",
+   "elemen": "Peluang",
+   "nama": "Frekuensi relatif"
+  },
+  "BI-01": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Tekstual",
+   "nama": "Istilah dalam berbagai bidang"
+  },
+  "BI-02": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Tekstual",
+   "nama": "Objek/latar dari kosakata"
+  },
+  "BI-03": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Tekstual",
+   "nama": "Informasi penting tersurat"
+  },
+  "BI-04": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Tekstual",
+   "nama": "Kerangka/bagan bagian penting teks"
+  },
+  "BI-05": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Inferensial",
+   "nama": "Ide pokok, gagasan pendukung, tokoh, peristiwa, latar, nilai"
+  },
+  "BI-06": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Inferensial",
+   "nama": "Kelogisan hubungan antarperistiwa/antargagasan (dalam/antarteks)"
+  },
+  "BI-07": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Inferensial",
+   "nama": "Memprediksi peristiwa"
+  },
+  "BI-08": {
+   "mapel": "BI",
+   "elemen": "Pemahaman Inferensial",
+   "nama": "Bahasa kias dan citraan"
+  },
+  "BI-09": {
+   "mapel": "BI",
+   "elemen": "Evaluasi dan Apresiasi",
+   "nama": "Relevansi peristiwa dengan kehidupan sehari-hari"
+  },
+  "BI-10": {
+   "mapel": "BI",
+   "elemen": "Evaluasi dan Apresiasi",
+   "nama": "Kesesuaian/keakuratan isi & bahasa (dalam/antarteks, ilustrasi, visual)"
+  },
+  "BI-11": {
+   "mapel": "BI",
+   "elemen": "Evaluasi dan Apresiasi",
+   "nama": "Respons emosional terhadap unsur fiksi"
+  }
+ },
+ "paket": [
+  {
+   "kode": "P1",
+   "nama": "Paket 1",
+   "mapel": {
+    "MTK": [
+     {
+      "id": "P1-MTK-01",
+      "nomor": 1,
+      "file": "paket/P1/P1-MTK-01.json",
+      "materi": "BIL-PANG",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Perkalian dan Pembagian Bilangan Berpangkat"
+     },
+     {
+      "id": "P1-MTK-02",
+      "nomor": 2,
+      "file": "paket/P1/P1-MTK-02.json",
+      "materi": "BIL-OPS|BIL-RAS",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Pengikut Akun UMKM Kerajinan"
+     },
+     {
+      "id": "P1-MTK-03",
+      "nomor": 3,
+      "file": "paket/P1/P1-MTK-03.json",
+      "materi": "BIL-OPS",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Pengikut Akun UMKM Kerajinan"
+     },
+     {
+      "id": "P1-MTK-04",
+      "nomor": 4,
+      "file": "paket/P1/P1-MTK-04.json",
+      "materi": "BIL-BAND",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Sampel Buah Naga"
+     },
+     {
+      "id": "P1-MTK-05",
+      "nomor": 5,
+      "file": "paket/P1/P1-MTK-05.json",
+      "materi": "BIL-NEG",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Termometer Ruang Pendingin Ikan"
+     },
+     {
+      "id": "P1-MTK-06",
+      "nomor": 6,
+      "file": "paket/P1/P1-MTK-06.json",
+      "materi": "ALJ-BENTUK",
+      "bentuk": "Kategori",
+      "tingkat": "mudah",
+      "judul": "Unsur Bentuk Aljabar"
+     },
+     {
+      "id": "P1-MTK-07",
+      "nomor": 7,
+      "file": "paket/P1/P1-MTK-07.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "Kategori",
+      "tingkat": "mudah",
+      "judul": "Ekstrakurikuler Kevin"
+     },
+     {
+      "id": "P1-MTK-08",
+      "nomor": 8,
+      "file": "paket/P1/P1-MTK-08.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Tarif Ojek Daring"
+     },
+     {
+      "id": "P1-MTK-09",
+      "nomor": 9,
+      "file": "paket/P1/P1-MTK-09.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Denah Perkemahan"
+     },
+     {
+      "id": "P1-MTK-10",
+      "nomor": 10,
+      "file": "paket/P1/P1-MTK-10.json",
+      "materi": "ALJ-PTLSV",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Garis Bilangan Penyelesaian"
+     },
+     {
+      "id": "P1-MTK-11",
+      "nomor": 11,
+      "file": "paket/P1/P1-MTK-11.json",
+      "materi": "ALJ-SPLDV",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Tiket Wahana Taman Wisata"
+     },
+     {
+      "id": "P1-MTK-12",
+      "nomor": 12,
+      "file": "paket/P1/P1-MTK-12.json",
+      "materi": "ALJ-BENTUK",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Pesanan Kaos dan Topi"
+     },
+     {
+      "id": "P1-MTK-13",
+      "nomor": 13,
+      "file": "paket/P1/P1-MTK-13.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Biaya Les Matematika"
+     },
+     {
+      "id": "P1-MTK-14",
+      "nomor": 14,
+      "file": "paket/P1/P1-MTK-14.json",
+      "materi": "ALJ-BARIS",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Gelas Piramida di Etalase"
+     },
+     {
+      "id": "P1-MTK-15",
+      "nomor": 15,
+      "file": "paket/P1/P1-MTK-15.json",
+      "materi": "ALJ-DERET|ALJ-BARIS",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Gelas Piramida di Etalase"
+     },
+     {
+      "id": "P1-MTK-16",
+      "nomor": 16,
+      "file": "paket/P1/P1-MTK-16.json",
+      "materi": "GEO-SUDUT",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Sudut Berpelurus"
+     },
+     {
+      "id": "P1-MTK-17",
+      "nomor": 17,
+      "file": "paket/P1/P1-MTK-17.json",
+      "materi": "GEO-JARING",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Jaring-jaring Tabung"
+     },
+     {
+      "id": "P1-MTK-18",
+      "nomor": 18,
+      "file": "paket/P1/P1-MTK-18.json",
+      "materi": "GEO-SEJAJAR|GEO-SEGITIGA",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Sudut pada Segitiga dan Garis Sejajar"
+     },
+     {
+      "id": "P1-MTK-19",
+      "nomor": 19,
+      "file": "paket/P1/P1-MTK-19.json",
+      "materi": "GEO-PYTH",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Layang-Layang Hendra"
+     },
+     {
+      "id": "P1-MTK-20",
+      "nomor": 20,
+      "file": "paket/P1/P1-MTK-20.json",
+      "materi": "GEO-REF",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Cermin Segitiga terhadap Sumbu-x"
+     },
+     {
+      "id": "P1-MTK-21",
+      "nomor": 21,
+      "file": "paket/P1/P1-MTK-21.json",
+      "materi": "GEO-LINGK",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Lintasan Ayunan"
+     },
+     {
+      "id": "P1-MTK-22",
+      "nomor": 22,
+      "file": "paket/P1/P1-MTK-22.json",
+      "materi": "GEO-SEBANGUN",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Bayangan Tiang Bendera"
+     },
+     {
+      "id": "P1-MTK-23",
+      "nomor": 23,
+      "file": "paket/P1/P1-MTK-23.json",
+      "materi": "GEO-VOL-PRISMA",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Bak Penampung Air"
+     },
+     {
+      "id": "P1-MTK-24",
+      "nomor": 24,
+      "file": "paket/P1/P1-MTK-24.json",
+      "materi": "GEO-VOL-PRISMA",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Bak Penampung Air"
+     },
+     {
+      "id": "P1-MTK-25",
+      "nomor": 25,
+      "file": "paket/P1/P1-MTK-25.json",
+      "materi": "DAT-SAJI",
+      "bentuk": "PG",
+      "tingkat": "sulit",
+      "judul": "Produksi Kopi dan Kakao"
+     },
+     {
+      "id": "P1-MTK-26",
+      "nomor": 26,
+      "file": "paket/P1/P1-MTK-26.json",
+      "materi": "DAT-MEDIAN",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Jam Tidur Yohanes"
+     },
+     {
+      "id": "P1-MTK-27",
+      "nomor": 27,
+      "file": "paket/P1/P1-MTK-27.json",
+      "materi": "DAT-MEAN|DAT-BANDING",
+      "bentuk": "MCMA",
+      "tingkat": "sulit",
+      "judul": "Jam Tidur dan Anjuran Dokter"
+     },
+     {
+      "id": "P1-MTK-28",
+      "nomor": 28,
+      "file": "paket/P1/P1-MTK-28.json",
+      "materi": "PEL-TUNGGAL",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Kartu Bernomor Frans"
+     },
+     {
+      "id": "P1-MTK-29",
+      "nomor": 29,
+      "file": "paket/P1/P1-MTK-29.json",
+      "materi": "PEL-FREL",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Percobaan Melempar Dadu"
+     },
+     {
+      "id": "P1-MTK-30",
+      "nomor": 30,
+      "file": "paket/P1/P1-MTK-30.json",
+      "materi": "PEL-TUNGGAL",
+      "bentuk": "MCMA",
+      "tingkat": "sulit",
+      "judul": "Bola Warna Intan"
+     }
+    ],
+    "BI": [
+     {
+      "id": "P1-BI-01",
+      "nomor": 1,
+      "file": "paket/P1/P1-BI-01.json",
+      "materi": "BI-01",
+      "bentuk": "MCMA",
+      "tingkat": "mudah",
+      "judul": "Drone Penyemprot Pupuk di Sawah"
+     },
+     {
+      "id": "P1-BI-02",
+      "nomor": 2,
+      "file": "paket/P1/P1-BI-02.json",
+      "materi": "BI-04",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Drone Penyemprot Pupuk di Sawah"
+     },
+     {
+      "id": "P1-BI-03",
+      "nomor": 3,
+      "file": "paket/P1/P1-BI-03.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Drone Penyemprot Pupuk di Sawah"
+     },
+     {
+      "id": "P1-BI-04",
+      "nomor": 4,
+      "file": "paket/P1/P1-BI-04.json",
+      "materi": "BI-03",
+      "bentuk": "MCMA",
+      "tingkat": "mudah",
+      "judul": "Membuat Kompos Takakura"
+     },
+     {
+      "id": "P1-BI-05",
+      "nomor": 5,
+      "file": "paket/P1/P1-BI-05.json",
+      "materi": "BI-06",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Membuat Kompos Takakura"
+     },
+     {
+      "id": "P1-BI-06",
+      "nomor": 6,
+      "file": "paket/P1/P1-BI-06.json",
+      "materi": "BI-07",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Membuat Kompos Takakura"
+     },
+     {
+      "id": "P1-BI-07",
+      "nomor": 7,
+      "file": "paket/P1/P1-BI-07.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Garam dan Lama Mencairnya Es"
+     },
+     {
+      "id": "P1-BI-08",
+      "nomor": 8,
+      "file": "paket/P1/P1-BI-08.json",
+      "materi": "BI-06",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Garam dan Lama Mencairnya Es"
+     },
+     {
+      "id": "P1-BI-09",
+      "nomor": 9,
+      "file": "paket/P1/P1-BI-09.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Garam dan Lama Mencairnya Es"
+     },
+     {
+      "id": "P1-BI-10",
+      "nomor": 10,
+      "file": "paket/P1/P1-BI-10.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Satu Botol untuk Banyak Hari"
+     },
+     {
+      "id": "P1-BI-11",
+      "nomor": 11,
+      "file": "paket/P1/P1-BI-11.json",
+      "materi": "BI-06",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Satu Botol untuk Banyak Hari"
+     },
+     {
+      "id": "P1-BI-12",
+      "nomor": 12,
+      "file": "paket/P1/P1-BI-12.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Satu Botol untuk Banyak Hari"
+     },
+     {
+      "id": "P1-BI-13",
+      "nomor": 13,
+      "file": "paket/P1/P1-BI-13.json",
+      "materi": "BI-05",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Brosur Taman Nasional Komodo"
+     },
+     {
+      "id": "P1-BI-14",
+      "nomor": 14,
+      "file": "paket/P1/P1-BI-14.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Brosur Taman Nasional Komodo"
+     },
+     {
+      "id": "P1-BI-15",
+      "nomor": 15,
+      "file": "paket/P1/P1-BI-15.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Brosur Taman Nasional Komodo"
+     },
+     {
+      "id": "P1-BI-16",
+      "nomor": 16,
+      "file": "paket/P1/P1-BI-16.json",
+      "materi": "BI-05",
+      "bentuk": "Kategori",
+      "tingkat": "mudah",
+      "judul": "Mapalus di Ladang Opa Tuama"
+     },
+     {
+      "id": "P1-BI-17",
+      "nomor": 17,
+      "file": "paket/P1/P1-BI-17.json",
+      "materi": "BI-07",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Mapalus di Ladang Opa Tuama"
+     },
+     {
+      "id": "P1-BI-18",
+      "nomor": 18,
+      "file": "paket/P1/P1-BI-18.json",
+      "materi": "BI-09",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Mapalus di Ladang Opa Tuama"
+     },
+     {
+      "id": "P1-BI-19",
+      "nomor": 19,
+      "file": "paket/P1/P1-BI-19.json",
+      "materi": "BI-07",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Sami dan Jejak Rahasia"
+     },
+     {
+      "id": "P1-BI-20",
+      "nomor": 20,
+      "file": "paket/P1/P1-BI-20.json",
+      "materi": "BI-06",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Sami dan Jejak Rahasia"
+     },
+     {
+      "id": "P1-BI-21",
+      "nomor": 21,
+      "file": "paket/P1/P1-BI-21.json",
+      "materi": "BI-09",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Sami dan Jejak Rahasia"
+     },
+     {
+      "id": "P1-BI-22",
+      "nomor": 22,
+      "file": "paket/P1/P1-BI-22.json",
+      "materi": "BI-02",
+      "bentuk": "MCMA",
+      "tingkat": "mudah",
+      "judul": "Hujan di Kampung"
+     },
+     {
+      "id": "P1-BI-23",
+      "nomor": 23,
+      "file": "paket/P1/P1-BI-23.json",
+      "materi": "BI-08",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Hujan di Kampung"
+     },
+     {
+      "id": "P1-BI-24",
+      "nomor": 24,
+      "file": "paket/P1/P1-BI-24.json",
+      "materi": "BI-05",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Hujan di Kampung"
+     },
+     {
+      "id": "P1-BI-25",
+      "nomor": 25,
+      "file": "paket/P1/P1-BI-25.json",
+      "materi": "BI-04",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Asal Mula Danau Kelimutu"
+     },
+     {
+      "id": "P1-BI-26",
+      "nomor": 26,
+      "file": "paket/P1/P1-BI-26.json",
+      "materi": "BI-11",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Asal Mula Danau Kelimutu"
+     },
+     {
+      "id": "P1-BI-27",
+      "nomor": 27,
+      "file": "paket/P1/P1-BI-27.json",
+      "materi": "BI-11",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Asal Mula Danau Kelimutu"
+     },
+     {
+      "id": "P1-BI-28",
+      "nomor": 28,
+      "file": "paket/P1/P1-BI-28.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Kue Kacang untuk Pak Rahman"
+     },
+     {
+      "id": "P1-BI-29",
+      "nomor": 29,
+      "file": "paket/P1/P1-BI-29.json",
+      "materi": "BI-07",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Kue Kacang untuk Pak Rahman"
+     },
+     {
+      "id": "P1-BI-30",
+      "nomor": 30,
+      "file": "paket/P1/P1-BI-30.json",
+      "materi": "BI-10",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Kue Kacang untuk Pak Rahman"
+     }
+    ]
+   }
+  },
+  {
+   "kode": "P2",
+   "nama": "Paket 2",
+   "mapel": {
+    "MTK": [
+     {
+      "id": "P2-MTK-01",
+      "nomor": 1,
+      "file": "paket/P2/P2-MTK-01.json",
+      "materi": "BIL-NI",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Cahaya Matahari Menuju Bumi"
+     },
+     {
+      "id": "P2-MTK-02",
+      "nomor": 2,
+      "file": "paket/P2/P2-MTK-02.json",
+      "materi": "BIL-RAS",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Jalur Sepeda Wisata Kota"
+     },
+     {
+      "id": "P2-MTK-03",
+      "nomor": 3,
+      "file": "paket/P2/P2-MTK-03.json",
+      "materi": "BIL-RAS",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Jalur Sepeda Wisata Kota"
+     },
+     {
+      "id": "P2-MTK-04",
+      "nomor": 4,
+      "file": "paket/P2/P2-MTK-04.json",
+      "materi": "BIL-BAND",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Kehadiran Empat Kelas"
+     },
+     {
+      "id": "P2-MTK-05",
+      "nomor": 5,
+      "file": "paket/P2/P2-MTK-05.json",
+      "materi": "BIL-FPR",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Pohon Faktor"
+     },
+     {
+      "id": "P2-MTK-06",
+      "nomor": 6,
+      "file": "paket/P2/P2-MTK-06.json",
+      "materi": "ALJ-BENTUK",
+      "bentuk": "Kategori",
+      "tingkat": "mudah",
+      "judul": "Suku Sejenis dan Tidak Sejenis"
+     },
+     {
+      "id": "P2-MTK-07",
+      "nomor": 7,
+      "file": "paket/P2/P2-MTK-07.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "Kategori",
+      "tingkat": "mudah",
+      "judul": "Pasangan Berurutan"
+     },
+     {
+      "id": "P2-MTK-08",
+      "nomor": 8,
+      "file": "paket/P2/P2-MTK-08.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Tabungan Mingguan Teguh"
+     },
+     {
+      "id": "P2-MTK-09",
+      "nomor": 9,
+      "file": "paket/P2/P2-MTK-09.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Pasar Kaget Butet"
+     },
+     {
+      "id": "P2-MTK-10",
+      "nomor": 10,
+      "file": "paket/P2/P2-MTK-10.json",
+      "materi": "ALJ-PTLSV",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Garis Bilangan"
+     },
+     {
+      "id": "P2-MTK-11",
+      "nomor": 11,
+      "file": "paket/P2/P2-MTK-11.json",
+      "materi": "ALJ-SPLDV",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Parkiran Pusat Jajanan"
+     },
+     {
+      "id": "P2-MTK-12",
+      "nomor": 12,
+      "file": "paket/P2/P2-MTK-12.json",
+      "materi": "ALJ-BENTUK",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Pagar Taman Daeng Rani"
+     },
+     {
+      "id": "P2-MTK-13",
+      "nomor": 13,
+      "file": "paket/P2/P2-MTK-13.json",
+      "materi": "ALJ-RELFUNG",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Tarif Ojek Daring"
+     },
+     {
+      "id": "P2-MTK-14",
+      "nomor": 14,
+      "file": "paket/P2/P2-MTK-14.json",
+      "materi": "ALJ-BARIS",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Meja Makan Disambung"
+     },
+     {
+      "id": "P2-MTK-15",
+      "nomor": 15,
+      "file": "paket/P2/P2-MTK-15.json",
+      "materi": "ALJ-DERET|ALJ-BARIS",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Meja Makan Disambung"
+     },
+     {
+      "id": "P2-MTK-16",
+      "nomor": 16,
+      "file": "paket/P2/P2-MTK-16.json",
+      "materi": "GEO-SUDUT",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Sudut Bertolak Belakang"
+     },
+     {
+      "id": "P2-MTK-17",
+      "nomor": 17,
+      "file": "paket/P2/P2-MTK-17.json",
+      "materi": "GEO-JARING",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Jaring-jaring Limas Segiempat"
+     },
+     {
+      "id": "P2-MTK-18",
+      "nomor": 18,
+      "file": "paket/P2/P2-MTK-18.json",
+      "materi": "GEO-SEJAJAR|GEO-SEGITIGA",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Segitiga di Antara Dua Garis Sejajar"
+     },
+     {
+      "id": "P2-MTK-19",
+      "nomor": 19,
+      "file": "paket/P2/P2-MTK-19.json",
+      "materi": "GEO-PYTH",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Tangga Nadia"
+     },
+     {
+      "id": "P2-MTK-20",
+      "nomor": 20,
+      "file": "paket/P2/P2-MTK-20.json",
+      "materi": "GEO-ROT",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Rotasi Segitiga"
+     },
+     {
+      "id": "P2-MTK-21",
+      "nomor": 21,
+      "file": "paket/P2/P2-MTK-21.json",
+      "materi": "GEO-LINGK",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Putaran Roda Sepeda"
+     },
+     {
+      "id": "P2-MTK-22",
+      "nomor": 22,
+      "file": "paket/P2/P2-MTK-22.json",
+      "materi": "GEO-KONG",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Rangka Penyangga Atap"
+     },
+     {
+      "id": "P2-MTK-23",
+      "nomor": 23,
+      "file": "paket/P2/P2-MTK-23.json",
+      "materi": "GEO-VOL-BOLA",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Cokelat Bola"
+     },
+     {
+      "id": "P2-MTK-24",
+      "nomor": 24,
+      "file": "paket/P2/P2-MTK-24.json",
+      "materi": "GEO-VOL-BOLA",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Cokelat Bola"
+     },
+     {
+      "id": "P2-MTK-25",
+      "nomor": 25,
+      "file": "paket/P2/P2-MTK-25.json",
+      "materi": "DAT-SAJI",
+      "bentuk": "PG",
+      "tingkat": "sulit",
+      "judul": "Ekspor Ikan Ujang"
+     },
+     {
+      "id": "P2-MTK-26",
+      "nomor": 26,
+      "file": "paket/P2/P2-MTK-26.json",
+      "materi": "DAT-MODUS",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Langkah Harian Nabila"
+     },
+     {
+      "id": "P2-MTK-27",
+      "nomor": 27,
+      "file": "paket/P2/P2-MTK-27.json",
+      "materi": "DAT-MEAN",
+      "bentuk": "MCMA",
+      "tingkat": "sulit",
+      "judul": "Langkah Harian Nabila"
+     },
+     {
+      "id": "P2-MTK-28",
+      "nomor": 28,
+      "file": "paket/P2/P2-MTK-28.json",
+      "materi": "PEL-TUNGGAL",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Toples Kelereng Gilang"
+     },
+     {
+      "id": "P2-MTK-29",
+      "nomor": 29,
+      "file": "paket/P2/P2-MTK-29.json",
+      "materi": "PEL-TUNGGAL",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Roda Undian Melati"
+     },
+     {
+      "id": "P2-MTK-30",
+      "nomor": 30,
+      "file": "paket/P2/P2-MTK-30.json",
+      "materi": "PEL-TUNGGAL",
+      "bentuk": "MCMA",
+      "tingkat": "sulit",
+      "judul": "Kelereng Hendra"
+     }
+    ],
+    "BI": [
+     {
+      "id": "P2-BI-01",
+      "nomor": 1,
+      "file": "paket/P2/P2-BI-01.json",
+      "materi": "BI-01",
+      "bentuk": "MCMA",
+      "tingkat": "mudah",
+      "judul": "Sistem Persinyalan Kereta Cepat"
+     },
+     {
+      "id": "P2-BI-02",
+      "nomor": 2,
+      "file": "paket/P2/P2-BI-02.json",
+      "materi": "BI-04",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Sistem Persinyalan Kereta Cepat"
+     },
+     {
+      "id": "P2-BI-03",
+      "nomor": 3,
+      "file": "paket/P2/P2-BI-03.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Sistem Persinyalan Kereta Cepat"
+     },
+     {
+      "id": "P2-BI-04",
+      "nomor": 4,
+      "file": "paket/P2/P2-BI-04.json",
+      "materi": "BI-03",
+      "bentuk": "MCMA",
+      "tingkat": "mudah",
+      "judul": "Membuat Ecobrick"
+     },
+     {
+      "id": "P2-BI-05",
+      "nomor": 5,
+      "file": "paket/P2/P2-BI-05.json",
+      "materi": "BI-06",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Membuat Ecobrick"
+     },
+     {
+      "id": "P2-BI-06",
+      "nomor": 6,
+      "file": "paket/P2/P2-BI-06.json",
+      "materi": "BI-07",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Membuat Ecobrick"
+     },
+     {
+      "id": "P2-BI-07",
+      "nomor": 7,
+      "file": "paket/P2/P2-BI-07.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Berjalan Kaki atau Bersepeda ke Sekolah"
+     },
+     {
+      "id": "P2-BI-08",
+      "nomor": 8,
+      "file": "paket/P2/P2-BI-08.json",
+      "materi": "BI-06",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Berjalan Kaki atau Bersepeda ke Sekolah"
+     },
+     {
+      "id": "P2-BI-09",
+      "nomor": 9,
+      "file": "paket/P2/P2-BI-09.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Berjalan Kaki atau Bersepeda ke Sekolah"
+     },
+     {
+      "id": "P2-BI-10",
+      "nomor": 10,
+      "file": "paket/P2/P2-BI-10.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Yuk, Hemat Listrik di Rumah"
+     },
+     {
+      "id": "P2-BI-11",
+      "nomor": 11,
+      "file": "paket/P2/P2-BI-11.json",
+      "materi": "BI-06",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Yuk, Hemat Listrik di Rumah"
+     },
+     {
+      "id": "P2-BI-12",
+      "nomor": 12,
+      "file": "paket/P2/P2-BI-12.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Yuk, Hemat Listrik di Rumah"
+     },
+     {
+      "id": "P2-BI-13",
+      "nomor": 13,
+      "file": "paket/P2/P2-BI-13.json",
+      "materi": "BI-05",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Poster Festival Budaya Danau Toba"
+     },
+     {
+      "id": "P2-BI-14",
+      "nomor": 14,
+      "file": "paket/P2/P2-BI-14.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Poster Festival Budaya Danau Toba"
+     },
+     {
+      "id": "P2-BI-15",
+      "nomor": 15,
+      "file": "paket/P2/P2-BI-15.json",
+      "materi": "BI-10",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Poster Festival Budaya Danau Toba"
+     },
+     {
+      "id": "P2-BI-16",
+      "nomor": 16,
+      "file": "paket/P2/P2-BI-16.json",
+      "materi": "BI-05",
+      "bentuk": "Kategori",
+      "tingkat": "mudah",
+      "judul": "Kuda di Ujung Kain"
+     },
+     {
+      "id": "P2-BI-17",
+      "nomor": 17,
+      "file": "paket/P2/P2-BI-17.json",
+      "materi": "BI-07",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Kuda di Ujung Kain"
+     },
+     {
+      "id": "P2-BI-18",
+      "nomor": 18,
+      "file": "paket/P2/P2-BI-18.json",
+      "materi": "BI-09",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Kuda di Ujung Kain"
+     },
+     {
+      "id": "P2-BI-19",
+      "nomor": 19,
+      "file": "paket/P2/P2-BI-19.json",
+      "materi": "BI-07",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Rudy dan Pesawat dari Parepare"
+     },
+     {
+      "id": "P2-BI-20",
+      "nomor": 20,
+      "file": "paket/P2/P2-BI-20.json",
+      "materi": "BI-06",
+      "bentuk": "Kategori",
+      "tingkat": "sedang",
+      "judul": "Rudy dan Pesawat dari Parepare"
+     },
+     {
+      "id": "P2-BI-21",
+      "nomor": 21,
+      "file": "paket/P2/P2-BI-21.json",
+      "materi": "BI-09",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Rudy dan Pesawat dari Parepare"
+     },
+     {
+      "id": "P2-BI-22",
+      "nomor": 22,
+      "file": "paket/P2/P2-BI-22.json",
+      "materi": "BI-02",
+      "bentuk": "MCMA",
+      "tingkat": "mudah",
+      "judul": "Subuh di Dermaga"
+     },
+     {
+      "id": "P2-BI-23",
+      "nomor": 23,
+      "file": "paket/P2/P2-BI-23.json",
+      "materi": "BI-08",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Subuh di Dermaga"
+     },
+     {
+      "id": "P2-BI-24",
+      "nomor": 24,
+      "file": "paket/P2/P2-BI-24.json",
+      "materi": "BI-05",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Subuh di Dermaga"
+     },
+     {
+      "id": "P2-BI-25",
+      "nomor": 25,
+      "file": "paket/P2/P2-BI-25.json",
+      "materi": "BI-04",
+      "bentuk": "PG",
+      "tingkat": "sedang",
+      "judul": "Hasan di Kongres Pemuda"
+     },
+     {
+      "id": "P2-BI-26",
+      "nomor": 26,
+      "file": "paket/P2/P2-BI-26.json",
+      "materi": "BI-11",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Hasan di Kongres Pemuda"
+     },
+     {
+      "id": "P2-BI-27",
+      "nomor": 27,
+      "file": "paket/P2/P2-BI-27.json",
+      "materi": "BI-11",
+      "bentuk": "Kategori",
+      "tingkat": "sulit",
+      "judul": "Hasan di Kongres Pemuda"
+     },
+     {
+      "id": "P2-BI-28",
+      "nomor": 28,
+      "file": "paket/P2/P2-BI-28.json",
+      "materi": "BI-05",
+      "bentuk": "PG",
+      "tingkat": "mudah",
+      "judul": "Malam Sunyi di Denpasar"
+     },
+     {
+      "id": "P2-BI-29",
+      "nomor": 29,
+      "file": "paket/P2/P2-BI-29.json",
+      "materi": "BI-07",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Malam Sunyi di Denpasar"
+     },
+     {
+      "id": "P2-BI-30",
+      "nomor": 30,
+      "file": "paket/P2/P2-BI-30.json",
+      "materi": "BI-10",
+      "bentuk": "MCMA",
+      "tingkat": "sedang",
+      "judul": "Malam Sunyi di Denpasar"
+     }
+    ]
+   }
+  }
+ ],
+ "jumlah_paket_rencana": 10,
+ "video_konsep": {
+  "ALJ-RELFUNG": [
+   {
+    "id": "K-ALJ-RELFUNG-1",
+    "file": "konsep/ALJ-RELFUNG-1.json",
+    "judul": "Fungsi linear f(x) = ax + b",
+    "durasi": "±1 menit"
+   }
+  ]
+ }
+}

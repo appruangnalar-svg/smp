@@ -1,0 +1,240 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-16",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 16,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Sudut Bertolak Belakang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Garis AB dan garis CD berpotongan di titik O seperti gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 300\">\n<defs><marker id=\"ps\" markerWidth=\"12\" markerHeight=\"12\" refX=\"6\" refY=\"6\" orient=\"auto-start-reverse\"><path d=\"M0,0 L12,6 L0,12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/></marker></defs>\n<line id=\"garis-ab\" x1=\"64\" y1=\"195\" x2=\"576\" y2=\"105\" stroke=\"#111\" stroke-width=\"4\" marker-start=\"url(#ps)\" marker-end=\"url(#ps)\"/>\n<line id=\"garis-cd\" x1=\"214\" y1=\"44\" x2=\"426\" y2=\"256\" stroke=\"#111\" stroke-width=\"4\" marker-start=\"url(#ps)\" marker-end=\"url(#ps)\"/>\n<text x=\"36\" y=\"232\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">A</text>\n<text x=\"572\" y=\"96\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">B</text>\n<text x=\"180\" y=\"40\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">C</text>\n<text x=\"432\" y=\"286\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">D</text>\n<text x=\"294\" y=\"184\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">O</text>\n<g id=\"sudut-aoc\"><path d=\"M270.8,158.7 A50,50 0 0 1 284.6,114.6\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3\"/><text x=\"90\" y=\"122\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(2x + 15)°</text></g>\n<g id=\"sudut-bod\"><path d=\"M369.2,141.3 A50,50 0 0 1 355.4,185.4\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"3\"/><text x=\"392\" y=\"198\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(4x − 25)°</text></g>\n</svg>",
+    "lebar": 0.75
+   }
+  ],
+  "pertanyaan": "Nilai x yang tepat adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5°"
+   },
+   {
+    "huruf": "B",
+    "teks": "20°"
+   },
+   {
+    "huruf": "C",
+    "teks": "40°"
+   },
+   {
+    "huruf": "D",
+    "teks": "55°"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali sudutnya",
+    "langkah": "Pahami",
+    "ringkas": "Bertolak belakang = sama besar",
+    "narasi": "Kita kenali dulu hubungan kedua sudut.",
+    "butir": [
+     {
+      "narasi": "Dua garis berpotongan di titik O. Perpotongan seperti ini membentuk dua pasang sudut yang saling berhadapan.",
+      "tanda": [
+       {
+        "kutip": "berpotongan di titik O",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua sudut pada gambar saling berhadapan di titik O. Sudut seperti ini disebut bertolak belakang, dan besarnya selalu sama.",
+      "tanda": [
+       {
+        "svg": "sudut-aoc",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "sudut-bod",
+        "alat": "lingkar",
+        "label": "BERTOLAK BELAKANG"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "bertolak belakang: besarnya sama",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung x",
+    "langkah": "Hitung",
+    "ringkas": "Samakan kedua sudut",
+    "narasi": "Kita susun persamaannya.",
+    "butir": [
+     {
+      "narasi": "Karena sama besar, dua x tambah lima belas sama dengan empat x kurang dua puluh lima.",
+      "tanda": [
+       {
+        "svg": "sudut-aoc",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sudut-bod",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "2x + 15 = 4x − 25"
+      ]
+     },
+     {
+      "narasi": "Pindahkan suku x ke satu ruas dan angka ke ruas lain. Lima belas tambah dua puluh lima sama dengan empat x kurang dua x, yaitu empat puluh sama dengan dua x.",
+      "tulis": [
+       "15 + 25 = 4x − 2x",
+       "40 = 2x"
+      ]
+     },
+     {
+      "narasi": "Bagi dua, maka x sama dengan dua puluh. Cek: dua kali dua puluh tambah lima belas sama dengan lima puluh lima, dan empat kali dua puluh kurang dua puluh lima juga lima puluh lima. Cocok.",
+      "tulis": [
+       {
+        "teks": "x = 40 : 2 = 20",
+        "warna": "hijau"
+       },
+       {
+        "teks": "cek: 55° = 55° ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima, muncul kalau angkanya dikurangkan, bukan dijumlahkan. Dua puluh lima kurang lima belas sama dengan sepuluh, jadi x sama dengan lima.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "angka dikurang, bukan dijumlah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua puluh, sesuai hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "2x = 40 → x = 20"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat puluh, muncul kalau berhenti di dua x sama dengan empat puluh dan lupa membagi dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "lupa dibagi 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, lima puluh lima, adalah besar sudutnya. Padahal yang ditanyakan nilai x.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu besar sudut, bukan x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan berjumlah 180°",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menganggap kedua sudut berjumlah seratus delapan puluh derajat. Itu hanya untuk sudut berpelurus. Sudut bertolak belakang sama besar.",
+      "tulis": [
+       {
+        "teks": "✗ jumlah = 180° (berpelurus)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ bertolak belakang: sama besar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bertolak belakang = sama",
+    "narasi": "Jadi jawabannya B, dua puluh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sudut bertolak belakang. Tipsnya, setelah dapat x, masukkan lagi ke kedua sudut dan pastikan hasilnya sama besar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · x = 20",
+        "warna": "biru"
+       },
+       "Konsep: sudut bertolak belakang sama besar",
+       {
+        "teks": "Tips: cek kedua sudut hasilnya sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

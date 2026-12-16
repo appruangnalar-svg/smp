@@ -1,0 +1,299 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-19",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Tangga Nadia",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tangga Nadia"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nadia tinggal di Kendari. Ia ingin mengecat dinding rumahnya, sehingga ia meminjam sebuah tangga aluminium. Tangga itu disandarkan pada dinding yang tegak lurus dengan tanah yang datar. Ujung atas tangga tepat menyentuh bagian bawah jendela. Berikut adalah gambarnya."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 520 450'><rect width='520' height='450' fill='#F5F5F4'/><rect x='0' y='380' width='520' height='20' fill='#D9D2C3'/><line x1='0' y1='380' x2='520' y2='380' stroke='#7C4A2D' stroke-width='2'/><rect id=\"dinding\" x='360' y='20' width='50' height='360' fill='#E7D3C4' stroke='#7C4A2D' stroke-width='2'/><rect id=\"jendela\" x='368' y='40' width='34' height='52' fill='#9EC5D0' stroke='#7C4A2D' stroke-width='2'/><g id=\"tangga-3-9\"><line x1='240' y1='380' x2='360' y2='92' stroke='#7C4A2D' stroke-width='8'/><text x='285' y='236' font-size='26' font-weight='700' text-anchor='end' fill='#111'>3,9 m</text></g><polyline id=\"siku\" points='340,380 340,360 360,360' fill='none' stroke='#111' stroke-width='2'/><g id=\"jarak-1-5\"><line x1='240' y1='410' x2='360' y2='410' stroke='#111' stroke-width='2'/><line x1='240' y1='402' x2='240' y2='418' stroke='#111' stroke-width='2'/><line x1='360' y1='402' x2='360' y2='418' stroke='#111' stroke-width='2'/><text x='300' y='440' font-size='26' font-weight='700' text-anchor='middle' fill='#111'>1,5 m</text></g><g id=\"tinggi-t\"><line x1='430' y1='92' x2='430' y2='380' stroke='#111' stroke-width='2'/><line x1='422' y1='92' x2='438' y2='92' stroke='#111' stroke-width='2'/><line x1='422' y1='380' x2='438' y2='380' stroke='#111' stroke-width='2'/><text x='442' y='244' font-size='26' font-weight='700' text-anchor='start' fill='#111'>? m</text></g></svg>",
+    "lebar": 0.7
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panjang tangga 3,9 m."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jarak kaki tangga ke dinding 1,5 m."
+   }
+  ],
+  "pertanyaan": "Berapa tinggi bagian bawah jendela dari tanah?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2,4 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "4,2 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "5,4 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "3,6 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Segitiga siku-siku",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Dinding tegak lurus dengan tanah. Jadi tangga, dinding, dan tanah membentuk segitiga siku-siku.",
+      "tanda": [
+       {
+        "kutip": "tegak lurus dengan tanah yang datar",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ],
+      "tulis": [
+       "dinding ⊥ tanah → segitiga siku-siku"
+      ]
+     },
+     {
+      "narasi": "Panjang tangga tiga koma sembilan meter. Jarak kaki tangga ke dinding satu koma lima meter.",
+      "tanda": [
+       {
+        "kutip": "Panjang tangga 3,9 m.",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "Jarak kaki tangga ke dinding 1,5 m.",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "tangga = 3,9 m (sisi miring)",
+       "jarak = 1,5 m (alas)"
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah tinggi bagian bawah jendela dari tanah. Itu sama dengan tinggi ujung tangga pada dinding.",
+      "tanda": [
+       {
+        "svg": "tinggi-t",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "ditanya: tinggi t = ?",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung tinggi jendela",
+    "langkah": "Hitung",
+    "ringkas": "Pakai Pythagoras",
+    "narasi": "Kita hitung tinggi ujung tangga.",
+    "butir": [
+     {
+      "narasi": "Tangga adalah sisi miring segitiga siku-siku. Kuadrat sisi miring sama dengan jumlah kuadrat dua sisi lainnya.",
+      "tanda": [
+       {
+        "svg": "tangga-3-9",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       "miring² = alas² + tinggi²",
+       "3,9² = 1,5² + t²"
+      ]
+     },
+     {
+      "narasi": "Tiga koma sembilan kuadrat adalah lima belas koma dua satu. Satu koma lima kuadrat adalah dua koma dua lima.",
+      "tulis": [
+       "15,21 = 2,25 + t²"
+      ]
+     },
+     {
+      "narasi": "Kurangkan kedua ruas. Lima belas koma dua satu dikurang dua koma dua lima sama dengan dua belas koma sembilan enam.",
+      "tulis": [
+       "t² = 15,21 − 2,25",
+       "t² = 12,96"
+      ]
+     },
+     {
+      "narasi": "Akar dari dua belas koma sembilan enam adalah tiga koma enam. Jadi bagian bawah jendela setinggi tiga koma enam meter.",
+      "tanda": [
+       {
+        "svg": "tinggi-t",
+        "alat": "sorot",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "t = √12,96 = 3,6 m",
+        "warna": "hijau"
+       },
+       {
+        "teks": "cepat: 1,5 : 3,9 = 5 : 13 → tripel 5-12-13, 12 × 0,3 = 3,6",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Kita cocokkan hasil tiga koma enam meter dengan keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua koma empat meter, didapat dari tiga koma sembilan dikurang satu koma lima. Panjang sisi tidak boleh dikurangkan begitu saja.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "selisih panjang, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat koma dua meter, didapat kalau kuadratnya dijumlahkan. Hasilnya lebih panjang dari tangga, padahal tinggi tidak mungkin melebihi sisi miring.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "kuadrat dijumlah, > tangga"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, lima koma empat meter, adalah jumlah panjang tangga dan jarak. Hasilnya juga lebih panjang dari tangga, jadi tidak mungkin.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "panjang dijumlah, > tangga"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga koma enam meter, sama dengan hasil hitungan kita dan lebih pendek dari tangga. Ini yang benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "t = 3,6 m"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sisi miring paling panjang",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengurangkan panjang tangga dengan jarak kaki tangga, lalu memilih dua koma empat meter.",
+      "tulis": [
+       {
+        "teks": "✗ 3,9 − 1,5 = 2,4 m",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kurangkan kuadratnya: 15,21 − 2,25",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjumlahkan kuadrat tangga dan jarak, padahal tangga adalah sisi miring. Tinggi pasti lebih pendek dari tangga.",
+      "tulis": [
+       {
+        "teks": "✗ 15,21 + 2,25 → sekitar 4,2 m",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tinggi < panjang tangga",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pola 5-12-13",
+    "narasi": "Jadi jawabannya D, tiga koma enam meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras. Tipsnya, kenali pola lima, dua belas, tiga belas, dan ingat sisi miring selalu yang terpanjang.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 3,6 m",
+        "warna": "biru"
+       },
+       "Konsep: teorema Pythagoras",
+       {
+        "teks": "Tips: pola 5-12-13 dan sisi miring terpanjang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

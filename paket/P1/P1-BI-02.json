@@ -1,0 +1,147 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-02",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "subelemen": "Menentukan bagian kerangka isi dalam teks",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Drone Penyemprot Pupuk di Sawah",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Drone Penyemprot Pupuk di Sawah"},
+   {"tipe": "svg", "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 600 340'><rect width='600' height='340' rx='18' fill='#E0F2FE'/><rect y='220' width='600' height='120' rx='18' fill='#A3E635'/><path d='M0,250 H600 M0,280 H600 M0,310 H600' stroke='#65A30D' stroke-width='3'/><path d='M250,100 L190,80 M350,100 L410,80' stroke='#334155' stroke-width='6'/><ellipse cx='190' cy='76' rx='40' ry='6' fill='#94A3B8'/><ellipse cx='410' cy='76' rx='40' ry='6' fill='#94A3B8'/><rect x='250' y='90' width='100' height='36' rx='14' fill='#334155'/><rect x='275' y='126' width='50' height='30' rx='6' fill='#0EA5E9'/><path d='M285,158 L255,215 M300,158 L300,215 M315,158 L345,215' stroke='#0369A1' stroke-width='4' stroke-dasharray='8 6'/><text x='300' y='318' font-size='22' font-weight='700' text-anchor='middle' fill='#14532D'>Drone pemupuk</text></svg>", "lebar": 0.55},
+   {"tipe": "paragraf", "teks": "Petani di Karawang, Jawa Barat, kini mulai memakai drone untuk memupuk sawah. Drone adalah pesawat kecil tanpa awak yang dikendalikan dari jauh. Karawang dikenal sebagai lumbung padi, sehingga cara bertani yang lebih efisien sangat dibutuhkan. Pada musim tanam lalu, sebuah kelompok tani di sana mencoba drone untuk memupuk sawah mereka. Pemupukan satu petak yang biasanya memakan waktu berjam-jam kini selesai dalam hitungan menit."},
+   {"tipe": "paragraf", "teks": "Sebelum terbang, petugas melakukan pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah. Hasil peta dimasukkan ke dalam sistem drone. Saat terbang, drone memakai GPS, yaitu sistem penentu posisi melalui satelit, agar jalurnya lurus dan tidak ada bagian sawah yang terlewat. Pupuk cair dari tangki disemprotkan melalui nozel secara merata."},
+   {"tipe": "paragraf", "teks": "Cara kerjanya dimulai dari pemetaan lahan. Setelah itu, petani mengisi tangki dengan pupuk cair. Kemudian, drone diterbangkan mengikuti jalur yang sudah diatur. Terakhir, petugas memeriksa hasil semprotan di seluruh petak sawah."},
+   {"tipe": "paragraf", "teks": "Menurut pengurus kelompok tani, pemupukan dengan drone lebih hemat tenaga dan mengurangi pupuk yang terbuang. Meski begitu, drone tidak bisa dipakai saat angin bertiup kencang karena semprotan dapat meleset dari sasaran."},
+   {"tipe": "paragraf", "teks": "Petugas juga perlu dilatih agar mahir mengendalikan drone. Pelatihan mencakup cara membaca peta, mengisi baterai, dan menjaga keselamatan orang di sekitar sawah. Dengan begitu, teknologi ini diharapkan dapat dipakai lebih luas oleh petani lain."},
+   {"tipe": "paragraf", "teks": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan."}
+  ],
+  "pertanyaan": "Bagaimana bagan yang menggambarkan urutan kerja penyemprotan pupuk dengan drone?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 780 200'><rect width='780' height='200' fill='#fff'/><text x='390' y='30' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>ALUR PENYEMPROTAN PUPUK DENGAN DRONE</text><g id=\"a-k1\"><rect x='10' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='90' y='106' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemetaan</text><text x='90' y='134' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>lahan</text></g><path d='M174,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"a-k2\"><rect x='208' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='288' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pengisian</text><text x='288' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>tangki</text><text x='288' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>pupuk cair</text></g><path d='M372,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"a-k3\"><rect x='406' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='486' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Penerbangan</text><text x='486' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>drone sesuai</text><text x='486' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>jalur</text></g><path d='M570,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"a-k4\"><rect x='604' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='684' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemeriksaan</text><text x='684' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>hasil</text><text x='684' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>semprotan</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 780 200'><rect width='780' height='200' fill='#fff'/><text x='390' y='30' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>ALUR PENYEMPROTAN PUPUK DENGAN DRONE</text><g id=\"b-k1\"><rect x='10' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='90' y='106' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemetaan</text><text x='90' y='134' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>lahan</text></g><path d='M174,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"b-k2\"><rect x='208' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='288' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Penerbangan</text><text x='288' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>drone sesuai</text><text x='288' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>jalur</text></g><path d='M372,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"b-k3\"><rect x='406' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='486' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pengisian</text><text x='486' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>tangki</text><text x='486' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>pupuk cair</text></g><path d='M570,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"b-k4\"><rect x='604' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='684' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemeriksaan</text><text x='684' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>hasil</text><text x='684' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>semprotan</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 780 200'><rect width='780' height='200' fill='#fff'/><text x='390' y='30' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>ALUR PENYEMPROTAN PUPUK DENGAN DRONE</text><g id=\"c-k1\"><rect x='10' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='90' y='106' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemetaan</text><text x='90' y='134' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>lahan</text></g><path d='M174,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"c-k2\"><rect x='208' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='288' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pengisian</text><text x='288' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>tangki</text><text x='288' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>pupuk cair</text></g><path d='M372,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"c-k3\"><rect x='406' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='486' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemeriksaan</text><text x='486' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>hasil</text><text x='486' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>semprotan</text></g><path d='M570,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"c-k4\"><rect x='604' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='684' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Penerbangan</text><text x='684' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>drone sesuai</text><text x='684' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>jalur</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 780 200'><rect width='780' height='200' fill='#fff'/><text x='390' y='30' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>ALUR PENYEMPROTAN PUPUK DENGAN DRONE</text><g id=\"d-k1\"><rect x='10' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='90' y='106' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemetaan</text><text x='90' y='134' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>lahan</text></g><path d='M174,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"d-k2\"><rect x='208' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='288' y='106' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pelatihan</text><text x='288' y='134' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>petugas</text></g><path d='M372,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"d-k3\"><rect x='406' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='486' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Penerbangan</text><text x='486' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>drone sesuai</text><text x='486' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>jalur</text></g><path d='M570,115 h24 m-10,-10 l10,10 -10,10' fill='none' stroke='#0369A1' stroke-width='3'/><g id=\"d-k4\"><rect x='604' y='60' width='160' height='110' rx='12' fill='#E0F2FE' stroke='#0369A1' stroke-width='2'/><text x='684' y='92' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>Pemeriksaan</text><text x='684' y='120' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>hasil</text><text x='684' y='148' font-size='22' font-weight='600' text-anchor='middle' fill='#1E1B4B'>semprotan</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu teks dan pertanyaannya.",
+    "butir": [{"jeda": 5, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari paragraf proses",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata urutan",
+    "narasi": "Kita cari paragraf yang menjelaskan cara kerja penyemprotan.",
+    "butir": [
+     {
+      "narasi": "Cara kerja drone ada di paragraf ketiga. Perhatikan kata penanda urutannya: dimulai dari, setelah itu, kemudian, dan terakhir.",
+      "tanda": [
+       {"kutip": "dimulai dari", "alat": "lingkar"},
+       {"kutip": "Terakhir,", "alat": "lingkar", "label": "PENANDA URUTAN"}
+      ]
+     },
+     {
+      "narasi": "Pertama, pemetaan lahan. Kedua, petani mengisi tangki dengan pupuk cair.",
+      "tanda": [
+       {"kutip": "dimulai dari pemetaan lahan", "alat": "stabilo", "label": "LANGKAH 1"},
+       {"kutip": "petani mengisi tangki dengan pupuk cair", "alat": "stabilo", "label": "LANGKAH 2"}
+      ],
+      "tulis": ["1. pemetaan lahan", "2. pengisian tangki pupuk cair"]
+     },
+     {
+      "narasi": "Ketiga, drone diterbangkan mengikuti jalur. Keempat, petugas memeriksa hasil semprotan.",
+      "tanda": [
+       {"kutip": "drone diterbangkan mengikuti jalur yang sudah diatur", "alat": "stabilo", "label": "LANGKAH 3"},
+       {"kutip": "petugas memeriksa hasil semprotan", "alat": "stabilo", "label": "LANGKAH 4"}
+      ],
+      "tulis": ["3. drone terbang sesuai jalur", "4. pemeriksaan hasil semprotan"]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap bagan",
+    "langkah": "Opsi",
+    "ringkas": "Urutan & isi kotak",
+    "narasi": "Kita cocokkan setiap bagan dengan urutan dari teks.",
+    "butir": [
+     {
+      "narasi": "Bagan A urutan dan isi kotaknya sama persis dengan teks.",
+      "tanda": [{"opsi": "A", "benar": true, "catatan": "sesuai urutan teks"}]
+     },
+     {
+      "narasi": "Bagan B menukar langkah kedua dan ketiga. Drone terbang sebelum tangki diisi, padahal tangki harus terisi lebih dulu.",
+      "tanda": [{"opsi": "B", "benar": false, "catatan": "langkah 2 dan 3 tertukar"}]
+     },
+     {
+      "narasi": "Bagan C menukar langkah ketiga dan keempat. Pemeriksaan hasil ditulis sebelum drone terbang.",
+      "tanda": [{"opsi": "C", "benar": false, "catatan": "langkah 3 dan 4 tertukar"}]
+     },
+     {
+      "narasi": "Bagan D memuat pelatihan petugas. Itu ada di teks, tetapi bukan langkah penyemprotan, dan pengisian tangki malah hilang.",
+      "tanda": [{"opsi": "D", "benar": false, "catatan": "langkah asing, tangki hilang"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek isi kotak juga",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Kotak pertama sama di semua bagan, jadi tidak membantu membedakan. Yang berbeda ada di kotak tengah dan kotak terakhir. Pelatihan petugas juga ada di teks, tetapi bukan langkah penyemprotan.",
+      "tulis": [
+       {"teks": "✗ cek kotak pertama saja", "warna": "merah"},
+       {"teks": "✓ cek urutan DAN isi tiap kotak", "warna": "hijau"},
+       {"teks": "✗ semua isi teks masuk bagan", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari kata penanda urutan",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyusun kerangka urutan dari teks. Tipsnya, lingkari kata penanda urutan, lalu nomori setiap langkah.",
+      "tulis": [
+       {"teks": "Jawaban: A", "warna": "biru"},
+       "Konsep: kerangka urutan proses",
+       {"teks": "Tips: lingkari 'setelah itu', 'kemudian', 'terakhir'", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

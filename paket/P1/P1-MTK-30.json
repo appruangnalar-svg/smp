@@ -1,0 +1,372 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-30",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C",
+  "D"
+ ],
+ "judul": "Bola Warna Intan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Intan di Banjarmasin menyiapkan bola berwarna merah, kuning, dan hijau di dalam sebuah kotak untuk permainan di kelasnya. Setiap warna ada paling sedikit satu bola."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mula-mula, jumlah bola kuning lebih sedikit daripada bola merah. Intan kemudian mengambil 4 bola dengan warna yang sama dari dalam kotak tanpa mengembalikannya. Setelah pengambilan, jumlah seluruh bola di dalam kotak menjadi 30 buah dan bola merah lebih banyak daripada bola hijau. Jika satu bola diambil secara acak dari kotak tersebut, peluang terambilnya bola hijau adalah 1/5."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, berapakah kemungkinan jumlah bola merah mula-mula? Pilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "12 bola"
+   },
+   {
+    "huruf": "B",
+    "teks": "13 bola"
+   },
+   {
+    "huruf": "C",
+    "teks": "16 bola"
+   },
+   {
+    "huruf": "D",
+    "teks": "20 bola"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Warna yang diambil belum pasti",
+    "narasi": "Soal ini punya beberapa syarat. Kita tandai satu per satu.",
+    "butir": [
+     {
+      "narasi": "Syarat pertama, mula-mula bola kuning lebih sedikit daripada bola merah.",
+      "tanda": [
+       {
+        "kutip": "jumlah bola kuning lebih sedikit daripada bola merah",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       }
+      ],
+      "tulis": [
+       "S1 (awal): kuning < merah"
+      ]
+     },
+     {
+      "narasi": "Intan mengambil empat bola berwarna sama, tetapi warnanya tidak disebutkan. Bisa merah, kuning, atau hijau.",
+      "tanda": [
+       {
+        "kutip": "mengambil 4 bola dengan warna yang sama",
+        "alat": "lingkar",
+        "label": "WARNA ?"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diambil 4 bola: merah, kuning, atau hijau?",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah diambil, sisa tiga puluh bola. Merah lebih banyak daripada hijau, dan peluang hijau satu per lima.",
+      "tanda": [
+       {
+        "kutip": "menjadi 30 buah",
+        "alat": "stabilo"
+       },
+       {
+        "kutip": "bola merah lebih banyak daripada bola hijau",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       },
+       {
+        "kutip": "1/5",
+        "alat": "lingkar",
+        "label": "P(HIJAU)"
+       }
+      ],
+      "tulis": [
+       "S2 (sesudah): merah > hijau · total 30 · P(hijau) = 1/5"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Keadaan sesudah",
+    "langkah": "Hitung",
+    "ringkas": "Hijau sekarang = 6",
+    "narasi": "Kita cari keadaan setelah pengambilan.",
+    "butir": [
+     {
+      "narasi": "Peluang hijau satu per lima dari tiga puluh bola. Jadi bola hijau sekarang enam.",
+      "tulis": [
+       "hijau sekarang = 1/5 × 30 = 6"
+      ]
+     },
+     {
+      "narasi": "Sisa untuk merah dan kuning: tiga puluh dikurang enam sama dengan dua puluh empat. Merah sekarang harus lebih dari enam.",
+      "tulis": [
+       "merah + kuning sekarang = 24",
+       {
+        "teks": "merah sekarang > 6",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Mula-mula ada tiga puluh empat bola, sebab empat bola sudah diambil. Sekarang kita coba tiga kemungkinan warna yang diambil.",
+      "tulis": [
+       "mula-mula total = 30 + 4 = 34",
+       {
+        "teks": "Kasus 1: ambil merah · Kasus 2: ambil kuning · Kasus 3: ambil hijau",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Pohon kasus",
+    "langkah": "Kasus",
+    "ringkas": "Coba 3 kasus",
+    "narasi": "Kita uji setiap kasus. Misalkan m dan k adalah banyak bola merah dan kuning sekarang.",
+    "butir": [
+     {
+      "narasi": "Kasus satu, yang diambil merah. Merah mula-mula bertambah empat, kuning tetap. Syarat kuning lebih sedikit dari merah memberi merah mula-mula paling sedikit lima belas.",
+      "tulis": [
+       "Kasus 1: merah awal = m+4, kuning awal = k = 24−m",
+       "24−m < m+4 → m > 10 → merah awal ≥ 15"
+      ]
+     },
+     {
+      "narasi": "Kasus dua, yang diambil kuning. Kuning mula-mula bertambah empat, merah tetap. Syarat yang sama memberi merah mula-mula paling sedikit lima belas.",
+      "tulis": [
+       "Kasus 2: merah awal = m, kuning awal = k+4 = 28−m",
+       "28−m < m → m > 14 → merah awal ≥ 15"
+      ]
+     },
+     {
+      "narasi": "Kasus tiga, yang diambil hijau. Merah dan kuning tidak berubah. Kuning lebih sedikit dari merah, jadi merah mula-mula paling sedikit tiga belas.",
+      "tulis": [
+       "Kasus 3: merah awal = m, kuning awal = 24−m",
+       "24−m < m → m > 12 → merah awal ≥ 13"
+      ]
+     },
+     {
+      "narasi": "Gabungan ketiga kasus: merah mula-mula bisa tiga belas atau lebih. Syarat merah lebih dari enam sudah terpenuhi.",
+      "tulis": [
+       {
+        "teks": "merah awal ≥ 13",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "12 bola",
+    "langkah": "A",
+    "ringkas": "Cek semua kasus",
+    "narasi": "Opsi A: dua belas bola.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Kasus satu dan dua butuh merah paling sedikit lima belas. Kasus tiga butuh paling sedikit tiga belas. Dua belas tidak cocok di ketiganya.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       },
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "semua kasus gagal"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "merah = 12: Kasus 1 ✗ Kasus 2 ✗ Kasus 3 ✗",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "13 bola",
+    "langkah": "B",
+    "ringkas": "Ada 1 contoh?",
+    "narasi": "Opsi B: tiga belas bola.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Contoh kasus tiga: merah tiga belas, kuning sebelas, hijau sepuluh. Intan mengambil empat bola hijau, sisa hijau enam. Semua syarat terpenuhi.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       },
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "contoh: 13, 11, 10"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "13 + 11 + 10 = 34 → ambil 4 hijau → 13, 11, 6 (total 30) ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "16 bola",
+    "langkah": "C",
+    "ringkas": "Ada 1 contoh?",
+    "narasi": "Opsi C: enam belas bola.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Contoh kasus satu: merah enam belas, kuning dua belas, hijau enam. Intan mengambil empat bola merah, sehingga sisanya dua belas, dua belas, dan enam. Semua syarat terpenuhi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       },
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "contoh: 16, 12, 6"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "16 + 12 + 6 = 34 → ambil 4 merah → 12, 12, 6 (total 30) ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "20 bola",
+    "langkah": "D",
+    "ringkas": "Ada 1 contoh?",
+    "narasi": "Opsi D: dua puluh bola.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Contoh kasus dua: merah dua puluh, kuning delapan, hijau enam. Intan mengambil empat bola kuning, sehingga sisanya dua puluh, empat, dan enam. Semua syarat terpenuhi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       },
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "contoh: 20, 8, 6"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "20 + 8 + 6 = 34 → ambil 4 kuning → 20, 4, 6 (total 30) ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Warna yang diambil belum pasti",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menganggap empat bola yang diambil pasti berwarna tertentu, atau lupa menambah empat ke total mula-mula. Akibatnya ada jawaban yang terlewat.",
+      "tulis": [
+       {
+        "teks": "✗ anggap pasti diambil warna tertentu",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ coba semua kasus: merah, kuning, hijau",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Buat pohon kasus",
+    "narasi": "Jadi jawabannya tiga belas, enam belas, dan dua puluh bola.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang dan logika kasus. Tipsnya, kalau ada informasi yang belum pasti, buat pohon kasus dan uji satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B, C, D (13, 16, 20 bola)",
+        "warna": "biru"
+       },
+       "Konsep: peluang + pohon kasus",
+       {
+        "teks": "Tips: info belum pasti → coba semua kasus",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

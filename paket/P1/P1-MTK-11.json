@@ -1,0 +1,320 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-11",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Tiket Wahana Taman Wisata",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tiket Wahana Taman Wisata"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Arya berlibur bersama keluarganya ke sebuah taman wisata di Yogyakarta. Di loket, terdapat papan harga dengan dua paket tiket wahana seperti gambar berikut. Harga setiap jenis tiket sama pada kedua paket."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 480\">\n<rect width=\"900\" height=\"480\" rx=\"18\" fill=\"#F5F5F4\"/>\n<g id=\"papan\"><rect x=\"30\" y=\"25\" width=\"840\" height=\"300\" rx=\"14\" fill=\"#78350F\" stroke=\"#0F172A\" stroke-width=\"3\"/><rect x=\"45\" y=\"40\" width=\"810\" height=\"270\" rx=\"10\" fill=\"#FEF3C7\"/><text x=\"450\" y=\"88\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">HARGA TIKET WAHANA</text></g>\n<g id=\"baris-1\"><rect x=\"70\" y=\"120\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#1D4ED8\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"120\" y=\"120\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"150\" y=\"120\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#1D4ED8\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"200\" y=\"120\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"230\" y=\"120\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#EA580C\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"280\" y=\"120\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"310\" y=\"120\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#EA580C\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"360\" y=\"120\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"390\" y=\"120\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#EA580C\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"440\" y=\"120\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/></g><g id=\"harga-1\"><text x=\"490\" y=\"162\" font-size=\"36\" font-weight=\"700\" fill=\"#1E1B4B\">Rp95.000,00</text></g>\n<g id=\"baris-2\"><rect x=\"70\" y=\"220\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#1D4ED8\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"120\" y=\"220\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"150\" y=\"220\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#1D4ED8\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"200\" y=\"220\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"230\" y=\"220\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#1D4ED8\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"280\" y=\"220\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/><rect x=\"310\" y=\"220\" width=\"70\" height=\"56\" rx=\"8\" fill=\"#EA580C\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"360\" y=\"220\" width=\"16\" height=\"56\" fill=\"#FDE68A\" opacity=\".85\"/></g><g id=\"harga-2\"><text x=\"490\" y=\"262\" font-size=\"36\" font-weight=\"700\" fill=\"#1E1B4B\">Rp90.000,00</text></g>\n<g id=\"keterangan\"><rect x=\"30\" y=\"345\" width=\"840\" height=\"110\" rx=\"14\" fill=\"#fff\"/><rect x=\"60\" y=\"375\" width=\"70\" height=\"50\" rx=\"8\" fill=\"#1D4ED8\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"110\" y=\"375\" width=\"16\" height=\"50\" fill=\"#FDE68A\" opacity=\".85\"/><text x=\"145\" y=\"410\" font-size=\"28\" fill=\"#1E1B4B\">= Tiket Dewasa</text><rect x=\"470\" y=\"375\" width=\"70\" height=\"50\" rx=\"8\" fill=\"#EA580C\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"520\" y=\"375\" width=\"16\" height=\"50\" fill=\"#FDE68A\" opacity=\".85\"/><text x=\"555\" y=\"410\" font-size=\"28\" fill=\"#1E1B4B\">= Tiket Anak</text></g>\n</svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Arya ingin membeli 1 tiket dewasa dan 4 tiket anak. Berapa total yang harus dibayar Arya?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rp40.000,00."
+   },
+   {
+    "huruf": "B",
+    "teks": "Rp60.000,00."
+   },
+   {
+    "huruf": "C",
+    "teks": "Rp85.000,00."
+   },
+   {
+    "huruf": "D",
+    "teks": "Rp115.000,00."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami papan harga",
+    "langkah": "Pahami",
+    "ringkas": "Hitung tiketnya!",
+    "narasi": "Kita baca dulu gambarnya dengan teliti.",
+    "butir": [
+     {
+      "narasi": "Tiket biru adalah tiket dewasa, tiket oranye adalah tiket anak.",
+      "tanda": [
+       {
+        "svg": "keterangan",
+        "alat": "sorot",
+        "label": "KETERANGAN"
+       }
+      ],
+      "tulis": [
+       "d = harga 1 tiket dewasa",
+       "a = harga 1 tiket anak"
+      ]
+     },
+     {
+      "narasi": "Harga satu tiket dewasa sama di kedua paket, begitu juga harga tiket anak.",
+      "tanda": [
+       {
+        "kutip": "Harga setiap jenis tiket sama pada kedua paket.",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Paket pertama berisi dua tiket dewasa dan tiga tiket anak, harganya sembilan puluh lima ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "baris-1",
+        "alat": "sorot",
+        "label": "2D + 3A"
+       },
+       {
+        "svg": "harga-1",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2d + 3a = 95.000",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Paket kedua berisi tiga tiket dewasa dan satu tiket anak, harganya sembilan puluh ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "baris-2",
+        "alat": "sorot",
+        "label": "3D + A"
+       },
+       {
+        "svg": "harga-2",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3d + a = 90.000",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah harga satu tiket dewasa ditambah empat tiket anak.",
+      "tanda": [
+       {
+        "kutip": "1 tiket dewasa dan 4 tiket anak",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Ditanya: d + 4a",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari harga satuan",
+    "langkah": "Hitung",
+    "ringkas": "Samakan, lalu kurangkan",
+    "narasi": "Kita cari harga tiap tiket dengan cara eliminasi.",
+    "butir": [
+     {
+      "narasi": "Kalikan persamaan kedua dengan tiga, supaya banyak tiket anaknya sama dengan persamaan pertama.",
+      "tulis": [
+       "3d + a = 90.000  (× 3)",
+       "9d + 3a = 270.000"
+      ]
+     },
+     {
+      "narasi": "Kurangkan dengan persamaan pertama. Tiket anak habis, tersisa tujuh d sama dengan seratus tujuh puluh lima ribu. Jadi d sama dengan dua puluh lima ribu.",
+      "tulis": [
+       "9d + 3a = 270.000",
+       "2d + 3a = 95.000  (−)",
+       "7d = 175.000",
+       {
+        "teks": "d = 25.000",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Masukkan ke persamaan kedua. Tiga kali dua puluh lima ribu ditambah a sama dengan sembilan puluh ribu. Jadi a sama dengan lima belas ribu.",
+      "tulis": [
+       "3(25.000) + a = 90.000",
+       "75.000 + a = 90.000",
+       {
+        "teks": "a = 15.000",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek ke paket pertama. Lima puluh ribu ditambah empat puluh lima ribu sama dengan sembilan puluh lima ribu. Cocok.",
+      "tulis": [
+       {
+        "teks": "2d + 3a = 50.000 + 45.000 = 95.000 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang hitung yang ditanya. Dua puluh lima ribu ditambah empat kali lima belas ribu, sama dengan delapan puluh lima ribu rupiah.",
+      "tulis": [
+       "d + 4a = 25.000 + 4 × 15.000",
+       {
+        "teks": "= 25.000 + 60.000 = 85.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, empat puluh ribu, itu harga satu tiket dewasa ditambah satu tiket anak. Tiket anaknya kurang tiga.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya 1 dewasa + 1 anak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam puluh ribu, itu harga empat tiket anak saja. Tiket dewasanya lupa dihitung.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "4 anak saja, dewasa lupa"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, delapan puluh lima ribu, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "25.000 + 60.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus lima belas ribu, muncul kalau jumlahnya tertukar: empat tiket dewasa ditambah satu tiket anak.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tertukar: 4 dewasa + 1 anak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Teliti saat menghitung",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menukar banyak tiket dewasa dan tiket anak saat membaca pertanyaan.",
+      "tulis": [
+       {
+        "teks": "✗ 4d + a",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ baca lagi: d + 4a",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, saat dikali tiga, hanya angka di ruas kiri yang dikali. Ruas kanan lupa.",
+      "tulis": [
+       {
+        "teks": "✗ 9d + 3a = 90.000",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 9d + 3a = 270.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Eliminasi persamaan",
+    "narasi": "Jadi jawabannya C, delapan puluh lima ribu rupiah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sistem persamaan linear dua variabel. Tipsnya, samakan dulu koefisien salah satu variabel, lalu kurangkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · Rp85.000,00",
+        "warna": "biru"
+       },
+       "Konsep: SPLDV",
+       {
+        "teks": "Tips: samakan koefisien → kurangkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

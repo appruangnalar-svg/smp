@@ -1,0 +1,289 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-29",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Percobaan Melempar Dadu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Percobaan Melempar Dadu"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lintang dari Semarang melakukan percobaan melempar sebuah dadu bersisi enam. Hasil percobaannya dicatat pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 380\"><g id=\"tabel-dadu\"><rect x=\"20\" y=\"20\" width=\"520\" height=\"338\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"520\" height=\"50\" fill=\"#FDE68A\"/><text x=\"180\" y=\"54\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Mata Dadu</text><text x=\"440\" y=\"54\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Banyak Muncul</text><g id=\"mata-1\"><rect x=\"20\" y=\"70\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><text x=\"440\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g><g id=\"mata-2\"><rect x=\"20\" y=\"118\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><text x=\"440\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text></g><g id=\"mata-3\"><rect x=\"20\" y=\"166\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><text x=\"440\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"mata-4\"><rect x=\"20\" y=\"214\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"246\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text x=\"440\" y=\"246\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">11</text></g><g id=\"mata-5\"><rect x=\"20\" y=\"262\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"294\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><text x=\"440\" y=\"294\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g><g id=\"mata-6\"><rect x=\"20\" y=\"310\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"342\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><text x=\"440\" y=\"342\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g></g></svg>",
+    "lebar": 0.6
+   }
+  ],
+  "pertanyaan": "Berapakah frekuensi relatif munculnya mata dadu bilangan prima pada percobaan Lintang?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">60</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">31</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">60</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">13</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Prima = 2, 3, 5",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Tabel ini mencatat berapa kali setiap mata dadu muncul dalam percobaan Lintang.",
+      "tanda": [
+       {
+        "svg": "tabel-dadu",
+        "alat": "sorot",
+        "label": "DATA PERCOBAAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah frekuensi relatif mata dadu bilangan prima. Frekuensi relatif artinya banyak kejadian muncul dibagi banyak seluruh percobaan.",
+      "tanda": [
+       {
+        "kutip": "frekuensi relatif munculnya mata dadu bilangan prima",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       "FR = banyak muncul : banyak percobaan"
+      ]
+     },
+     {
+      "narasi": "Bilangan prima pada dadu adalah dua, tiga, dan lima. Angka satu bukan bilangan prima.",
+      "tanda": [
+       {
+        "svg": "mata-2",
+        "alat": "sorot",
+        "label": "MATA PRIMA"
+       },
+       {
+        "svg": "mata-3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "mata-5",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "prima: 2, 3, 5",
+       {
+        "teks": "1 bukan prima",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung frekuensi relatif",
+    "langkah": "Hitung",
+    "ringkas": "Total dulu, lalu bagi",
+    "narasi": "Kita cari banyak seluruh lemparan, lalu banyak mata prima yang muncul.",
+    "butir": [
+     {
+      "narasi": "Banyak seluruh lemparan sama dengan jumlah semua frekuensi. Delapan tambah dua belas tambah sembilan tambah sebelas tambah sepuluh tambah sepuluh sama dengan enam puluh.",
+      "tanda": [
+       {
+        "svg": "tabel-dadu",
+        "alat": "sorot",
+        "label": "TOTAL LEMPARAN"
+       }
+      ],
+      "tulis": [
+       "total = 8 + 12 + 9 + 11 + 10 + 10 = 60"
+      ]
+     },
+     {
+      "narasi": "Mata dua muncul dua belas kali, mata tiga muncul sembilan kali, dan mata lima muncul sepuluh kali. Jumlahnya tiga puluh satu kali.",
+      "tanda": [
+       {
+        "svg": "mata-2",
+        "alat": "sorot",
+        "label": "PRIMA: 31"
+       },
+       {
+        "svg": "mata-3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "mata-5",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "mata 2 → 12 kali",
+       "mata 3 → 9 kali",
+       "mata 5 → 10 kali",
+       {
+        "teks": "prima = 12 + 9 + 10 = 31",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Frekuensi relatifnya tiga puluh satu per enam puluh. Pecahan ini sudah paling sederhana.",
+      "tulis": [
+       {
+        "teks": "FR = 31/60",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, satu per dua, adalah peluang teori, yaitu tiga sisi prima dari enam sisi dadu. Soal meminta hasil percobaan, bukan teori.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "peluang teori, bukan percobaan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua puluh sembilan per enam puluh, adalah frekuensi relatif mata bukan prima, yaitu satu, empat, dan enam.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "ini yang bukan prima"
+       }
+      ],
+      "tulis": [
+       "bukan prima: 8 + 11 + 10 = 29"
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga puluh satu per enam puluh, sesuai hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "31 dari 60 lemparan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga belas per dua puluh, muncul kalau angka satu dianggap prima. Hasilnya tiga puluh sembilan per enam puluh, lalu disederhanakan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "angka 1 dianggap prima"
+       }
+      ],
+      "tulis": [
+       "8 + 12 + 9 + 10 = 39 → 39/60 = 13/20"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Angka 1 bukan prima",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Ada dua kesalahan. Pertama, menganggap satu sebagai bilangan prima. Kedua, memakai peluang teori satu per dua, padahal soal meminta hasil percobaan.",
+      "tulis": [
+       {
+        "teks": "✗ 1 dianggap prima → 39/60",
+        "warna": "merah"
+       },
+       {
+        "teks": "✗ memakai peluang teori 1/2",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ prima: 2, 3, 5 → 31/60",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "FR = 31/60",
+    "narasi": "Jadi jawabannya C, tiga puluh satu per enam puluh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya frekuensi relatif, yaitu banyak kejadian muncul dibagi banyak seluruh percobaan. Tipsnya, jumlahkan dulu semua frekuensi untuk mendapat total percobaan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 31/60",
+        "warna": "biru"
+       },
+       "Konsep: FR = banyak muncul : total percobaan",
+       {
+        "teks": "Tips: total dulu, baru bagi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-10",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 10,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Garis Bilangan Penyelesaian",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan pertidaksamaan berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "6x − 4 ≤ 2x + 12"
+   }
+  ],
+  "pertanyaan": "Manakah garis bilangan yang menunjukkan himpunan penyelesaian dari pertidaksamaan tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-a\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-a)\" marker-end=\"url(#m-a)\"/><line id=\"a-arsir\" x1=\"20.0\" y1=\"40\" x2=\"470.0\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"28\" x2=\"50.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−3</text><line x1=\"110.0\" y1=\"28\" x2=\"110.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−2</text><line x1=\"170.0\" y1=\"28\" x2=\"170.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−1</text><line x1=\"230.0\" y1=\"28\" x2=\"230.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">0</text><line x1=\"290.0\" y1=\"28\" x2=\"290.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"350.0\" y1=\"28\" x2=\"350.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><line x1=\"410.0\" y1=\"28\" x2=\"410.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"470.0\" y1=\"28\" x2=\"470.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><line x1=\"530.0\" y1=\"28\" x2=\"530.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><line x1=\"590.0\" y1=\"28\" x2=\"590.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><line x1=\"650.0\" y1=\"28\" x2=\"650.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text><circle id=\"a-titik\" cx=\"470.0\" cy=\"40\" r=\"12\" fill=\"#1E1B4B\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-b\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-b)\" marker-end=\"url(#m-b)\"/><line id=\"b-arsir\" x1=\"20.0\" y1=\"40\" x2=\"470.0\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"28\" x2=\"50.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−3</text><line x1=\"110.0\" y1=\"28\" x2=\"110.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−2</text><line x1=\"170.0\" y1=\"28\" x2=\"170.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−1</text><line x1=\"230.0\" y1=\"28\" x2=\"230.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">0</text><line x1=\"290.0\" y1=\"28\" x2=\"290.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"350.0\" y1=\"28\" x2=\"350.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><line x1=\"410.0\" y1=\"28\" x2=\"410.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"470.0\" y1=\"28\" x2=\"470.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><line x1=\"530.0\" y1=\"28\" x2=\"530.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><line x1=\"590.0\" y1=\"28\" x2=\"590.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><line x1=\"650.0\" y1=\"28\" x2=\"650.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text><circle id=\"b-titik\" cx=\"470.0\" cy=\"40\" r=\"12\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-c\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-c)\" marker-end=\"url(#m-c)\"/><line id=\"c-arsir\" x1=\"470.0\" y1=\"40\" x2=\"680.0\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"28\" x2=\"50.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−3</text><line x1=\"110.0\" y1=\"28\" x2=\"110.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−2</text><line x1=\"170.0\" y1=\"28\" x2=\"170.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−1</text><line x1=\"230.0\" y1=\"28\" x2=\"230.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">0</text><line x1=\"290.0\" y1=\"28\" x2=\"290.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"350.0\" y1=\"28\" x2=\"350.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><line x1=\"410.0\" y1=\"28\" x2=\"410.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"470.0\" y1=\"28\" x2=\"470.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><line x1=\"530.0\" y1=\"28\" x2=\"530.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><line x1=\"590.0\" y1=\"28\" x2=\"590.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><line x1=\"650.0\" y1=\"28\" x2=\"650.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text><circle id=\"c-titik\" cx=\"470.0\" cy=\"40\" r=\"12\" fill=\"#1E1B4B\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-d\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-d)\" marker-end=\"url(#m-d)\"/><line id=\"d-arsir\" x1=\"20.0\" y1=\"40\" x2=\"350.0\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"28\" x2=\"50.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−3</text><line x1=\"110.0\" y1=\"28\" x2=\"110.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−2</text><line x1=\"170.0\" y1=\"28\" x2=\"170.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">−1</text><line x1=\"230.0\" y1=\"28\" x2=\"230.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">0</text><line x1=\"290.0\" y1=\"28\" x2=\"290.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"350.0\" y1=\"28\" x2=\"350.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><line x1=\"410.0\" y1=\"28\" x2=\"410.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"470.0\" y1=\"28\" x2=\"470.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><line x1=\"530.0\" y1=\"28\" x2=\"530.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><line x1=\"590.0\" y1=\"28\" x2=\"590.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><line x1=\"650.0\" y1=\"28\" x2=\"650.0\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650.0\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text><circle id=\"d-titik\" cx=\"350.0\" cy=\"40\" r=\"12\" fill=\"#1E1B4B\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Lihat tandanya",
+    "langkah": "Pahami",
+    "ringkas": "≤ artinya titik penuh",
+    "narasi": "Kita lihat dulu tanda pertidaksamaannya.",
+    "butir": [
+     {
+      "narasi": "Tandanya kurang dari sama dengan. Artinya batasnya ikut menjadi penyelesaian, jadi titiknya penuh.",
+      "tanda": [
+       {
+        "kutip": "≤",
+        "alat": "lingkar",
+        "label": "TERMASUK BATAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "≤ atau ≥ → titik penuh ●",
+        "warna": "biru"
+       },
+       {
+        "teks": "< atau > → titik kosong ○",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Selesaikan",
+    "langkah": "Hitung",
+    "ringkas": "Kumpulkan x di kiri",
+    "narasi": "Sekarang kita selesaikan pertidaksamaannya.",
+    "butir": [
+     {
+      "narasi": "Kumpulkan x di ruas kiri. Kurangi kedua ruas dengan dua x.",
+      "tanda": [
+       {
+        "kutip": "6x − 4 ≤ 2x + 12",
+        "alat": "sorot",
+        "label": "SELESAIKAN"
+       }
+      ],
+      "tulis": [
+       "6x − 4 ≤ 2x + 12",
+       "6x − 2x − 4 ≤ 12"
+      ]
+     },
+     {
+      "narasi": "Tambahkan empat ke kedua ruas. Empat x kurang dari sama dengan enam belas.",
+      "tulis": [
+       "4x ≤ 12 + 4",
+       "4x ≤ 16"
+      ]
+     },
+     {
+      "narasi": "Bagi kedua ruas dengan empat. Karena empat positif, tandanya tidak berubah. Hasilnya x kurang dari sama dengan empat.",
+      "tulis": [
+       {
+        "teks": "x ≤ 4",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi titik di empat penuh, dan arsirannya ke kiri, ke arah bilangan yang lebih kecil.",
+      "tulis": [
+       {
+        "teks": "● di 4, arsir ke KIRI",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Titik & arah",
+    "narasi": "Kita cek keempat garis bilangan: letak titik, jenis titik, dan arah arsiran.",
+    "butir": [
+     {
+      "narasi": "Opsi A: titik penuh di empat, arsiran ke kiri. Cocok dengan x kurang dari sama dengan empat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "● di 4, arsir kiri"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B: titiknya kosong. Titik kosong berarti x kurang dari empat, tanpa angka empat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "○ artinya x < 4"
+       },
+       {
+        "svg": "b-titik",
+        "alat": "lingkar",
+        "label": "TITIK KOSONG"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C: arsirannya ke kanan. Itu berarti x lebih dari sama dengan empat.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "arah kanan: x ≥ 4"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D: titiknya di dua. Ini muncul kalau minus empat dipindah tanpa mengganti tanda, sehingga hasilnya delapan, bukan enam belas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "salah pindah ruas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pindah ruas = ganti tanda",
+    "narasi": "Ini dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, minus empat pindah ke kanan tetap minus. Seharusnya berubah menjadi tambah empat.",
+      "tulis": [
+       {
+        "teks": "✗ 4x ≤ 12 − 4 → x ≤ 2",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pindah ruas → tanda berubah",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tanda kurang dari sama dengan digambar dengan titik kosong.",
+      "tulis": [
+       {
+        "teks": "✗ ≤ digambar ○",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ≤ digambar ●",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek titik & arah",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pertidaksamaan linear satu variabel. Tipsnya, selesaikan sampai x sendirian, lalu cek jenis titik dan arah arsirannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · x ≤ 4",
+        "warna": "biru"
+       },
+       "Konsep: pertidaksamaan linear satu variabel",
+       {
+        "teks": "Tips: cek jenis titik lalu arah arsiran",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

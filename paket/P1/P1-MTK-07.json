@@ -1,0 +1,339 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-07",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "kunci": [
+  "Fungsi",
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "judul": "Ekstrakurikuler Kevin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Kevin dari Ambon mencatat kegiatan ekstrakurikuler yang diikuti empat temannya. Himpunan A berisi nama siswa, yaitu Ani, Budi, Citra, dan Dedi. Himpunan B berisi nama kegiatan, yaitu Voli, Tari, Musik, dan Catur. Panah menunjukkan kegiatan yang dipilih setiap siswa."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 960 370\">\n<defs><marker id=\"mp\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1E1B4B\"/></marker></defs>\n<g id=\"diagram-1\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"350\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"90\" y=\"60\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">A</text><text x=\"230\" y=\"60\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">B</text><ellipse cx=\"90\" cy=\"198\" rx=\"58\" ry=\"118\" fill=\"#FDF3C4\"/><ellipse cx=\"230\" cy=\"198\" rx=\"58\" ry=\"118\" fill=\"#FDF3C4\"/><text x=\"96\" y=\"139\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Ani</text><circle cx=\"110\" cy=\"130\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"96\" y=\"184\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Budi</text><circle cx=\"110\" cy=\"175\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"96\" y=\"229\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Citra</text><circle cx=\"110\" cy=\"220\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"96\" y=\"274\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Dedi</text><circle cx=\"110\" cy=\"265\" r=\"7\" fill=\"#1E1B4B\"/><circle cx=\"210\" cy=\"130\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"224\" y=\"139\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Voli</text><circle cx=\"210\" cy=\"175\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"224\" y=\"184\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Tari</text><circle cx=\"210\" cy=\"220\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"224\" y=\"229\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Musik</text><circle cx=\"210\" cy=\"265\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"224\" y=\"274\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Catur</text><line x1=\"116\" y1=\"130\" x2=\"200\" y2=\"175\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"116\" y1=\"175\" x2=\"200\" y2=\"130\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"116\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"116\" y1=\"265\" x2=\"200\" y2=\"220\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><rect x=\"80\" y=\"320\" width=\"160\" height=\"34\" rx=\"17\" fill=\"#FBBF24\"/><text x=\"160\" y=\"345\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">DIAGRAM 1</text></g>\n<g id=\"diagram-2\"><rect x=\"330\" y=\"10\" width=\"300\" height=\"350\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410\" y=\"60\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">A</text><text x=\"550\" y=\"60\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">B</text><ellipse cx=\"410\" cy=\"198\" rx=\"58\" ry=\"118\" fill=\"#FDF3C4\"/><ellipse cx=\"550\" cy=\"198\" rx=\"58\" ry=\"118\" fill=\"#FDF3C4\"/><text x=\"416\" y=\"139\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Ani</text><circle cx=\"430\" cy=\"130\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"416\" y=\"184\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Budi</text><circle cx=\"430\" cy=\"175\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"416\" y=\"229\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Citra</text><circle cx=\"430\" cy=\"220\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"416\" y=\"274\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Dedi</text><circle cx=\"430\" cy=\"265\" r=\"7\" fill=\"#1E1B4B\"/><circle cx=\"530\" cy=\"130\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"544\" y=\"139\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Voli</text><circle cx=\"530\" cy=\"175\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"544\" y=\"184\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Tari</text><g id=\"d2-musik\"><circle cx=\"530\" cy=\"220\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"544\" y=\"229\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Musik</text></g><g id=\"d2-catur\"><circle cx=\"530\" cy=\"265\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"544\" y=\"274\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Catur</text></g><line x1=\"436\" y1=\"130\" x2=\"520\" y2=\"130\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"436\" y1=\"175\" x2=\"520\" y2=\"130\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"436\" y1=\"220\" x2=\"520\" y2=\"175\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"436\" y1=\"265\" x2=\"520\" y2=\"175\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><rect x=\"400\" y=\"320\" width=\"160\" height=\"34\" rx=\"17\" fill=\"#FBBF24\"/><text x=\"480\" y=\"345\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">DIAGRAM 2</text></g>\n<g id=\"diagram-3\"><rect x=\"650\" y=\"10\" width=\"300\" height=\"350\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"730\" y=\"60\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">A</text><text x=\"870\" y=\"60\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">B</text><ellipse cx=\"730\" cy=\"198\" rx=\"58\" ry=\"118\" fill=\"#FDF3C4\"/><ellipse cx=\"870\" cy=\"198\" rx=\"58\" ry=\"118\" fill=\"#FDF3C4\"/><text x=\"736\" y=\"139\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Ani</text><circle cx=\"750\" cy=\"130\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"736\" y=\"184\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Budi</text><circle cx=\"750\" cy=\"175\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"736\" y=\"274\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Dedi</text><circle cx=\"750\" cy=\"265\" r=\"7\" fill=\"#1E1B4B\"/><circle cx=\"850\" cy=\"130\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"864\" y=\"139\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Voli</text><circle cx=\"850\" cy=\"175\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"864\" y=\"184\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Tari</text><circle cx=\"850\" cy=\"220\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"864\" y=\"229\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Musik</text><circle cx=\"850\" cy=\"265\" r=\"7\" fill=\"#1E1B4B\"/><text x=\"864\" y=\"274\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">Catur</text><line x1=\"756\" y1=\"130\" x2=\"840\" y2=\"130\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"756\" y1=\"175\" x2=\"840\" y2=\"175\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"756\" y1=\"265\" x2=\"840\" y2=\"130\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><g id=\"d3-citra\"><text x=\"736\" y=\"229\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">Citra</text><circle cx=\"750\" cy=\"220\" r=\"7\" fill=\"#1E1B4B\"/><line x1=\"756\" y1=\"220\" x2=\"840\" y2=\"220\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/><line x1=\"756\" y1=\"220\" x2=\"840\" y2=\"265\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#mp)\"/></g><rect x=\"720\" y=\"320\" width=\"160\" height=\"34\" rx=\"17\" fill=\"#FBBF24\"/><text x=\"800\" y=\"345\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">DIAGRAM 3</text></g>\n</svg>"
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap diagram berikut merupakan fungsi atau bukan fungsi dari himpunan A ke himpunan B!",
+  "pernyataan": [
+   "Diagram 1",
+   "Diagram 2",
+   "Diagram 3"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Perhatikan cerita Kevin dan ketiga diagramnya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Syarat fungsi",
+    "langkah": "Pahami",
+    "ringkas": "Cek anggota A!",
+    "narasi": "Kita ingat dulu syarat fungsi.",
+    "butir": [
+     {
+      "narasi": "Panah menunjukkan kegiatan yang dipilih setiap siswa. Siswa ada di himpunan A, jadi yang kita periksa adalah panah dari anggota A.",
+      "tanda": [
+       {
+        "kutip": "Panah menunjukkan kegiatan yang dipilih setiap siswa.",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       },
+       {
+        "svg": "diagram-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "diagram-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "diagram-3",
+        "alat": "sorot",
+        "label": "CEK ANGGOTA A"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "FUNGSI = tiap anggota A tepat 1 panah",
+        "warna": "hijau"
+       },
+       {
+        "teks": "BUKAN FUNGSI = ada anggota A yang 0 atau ≥ 2 panah",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota B bebas. Boleh tidak menerima panah, boleh juga menerima lebih dari satu panah.",
+      "tulis": [
+       {
+        "teks": "anggota B: bebas",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagram 1",
+    "langkah": "P1",
+    "ringkas": "Tiap siswa 1 panah?",
+    "narasi": "Pernyataan satu: diagram satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap anggota A di diagram satu punya tepat satu panah?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       },
+       {
+        "svg": "diagram-1",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ani ke Tari, Budi ke Voli, Citra ke Catur, dan Dedi ke Musik. Keempat siswa punya tepat satu panah.",
+      "tanda": [
+       {
+        "svg": "diagram-1",
+        "alat": "sorot",
+        "label": "TEPAT SATU"
+       }
+      ],
+      "tulis": [
+       "Ani→Tari · Budi→Voli",
+       "Citra→Catur · Dedi→Musik",
+       {
+        "teks": "4 siswa, masing-masing 1 panah ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada anggota A yang kosong atau punya dua panah. Jadi diagram satu: fungsi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Fungsi",
+        "catatan": "tiap anggota A tepat 1 panah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagram 2",
+    "langkah": "P2",
+    "ringkas": "B boleh kosong?",
+    "narasi": "Pernyataan dua: diagram dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap anggota A di diagram dua punya tepat satu panah?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       },
+       {
+        "svg": "diagram-2",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ani ke Voli, Budi ke Voli, Citra ke Tari, dan Dedi ke Tari. Keempat siswa tetap punya tepat satu panah.",
+      "tanda": [
+       {
+        "svg": "diagram-2",
+        "alat": "sorot",
+        "label": "TEPAT SATU"
+       }
+      ],
+      "tulis": [
+       "Ani→Voli · Budi→Voli",
+       "Citra→Tari · Dedi→Tari",
+       {
+        "teks": "4 siswa, masing-masing 1 panah ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Memang Musik dan Catur tidak menerima panah. Itu tidak masalah, karena syarat fungsi hanya untuk anggota A.",
+      "tanda": [
+       {
+        "svg": "d2-musik",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       },
+       {
+        "svg": "d2-catur",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Musik dapat 0, Catur dapat 0: boleh",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua anggota A tepat satu panah. Jadi diagram dua: fungsi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Fungsi",
+        "catatan": "tiap anggota A tepat 1 panah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagram 3",
+    "langkah": "P3",
+    "ringkas": "Ada yang 2 panah?",
+    "narasi": "Pernyataan tiga: diagram tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap anggota A di diagram tiga punya tepat satu panah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       },
+       {
+        "svg": "diagram-3",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ani ke Voli, Budi ke Tari, dan Dedi ke Voli, masing-masing satu panah. Tapi Citra punya dua panah, ke Musik dan ke Catur.",
+      "tanda": [
+       {
+        "svg": "d3-citra",
+        "alat": "lingkar",
+        "label": "2 PANAH",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       "Ani→Voli · Budi→Tari · Dedi→Voli",
+       {
+        "teks": "Citra→Musik dan Citra→Catur ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada anggota A yang punya dua pasangan. Jadi diagram tiga: bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Bukan Fungsi",
+        "catatan": "Citra punya 2 pasangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang dicek anggota A",
+    "narasi": "Diagram dua paling sering menjebak.",
+    "butir": [
+     {
+      "narasi": "Banyak yang memilih bukan fungsi karena Voli dan Tari menerima dua panah, dan Musik tidak menerima panah.",
+      "tulis": [
+       {
+        "teks": "✗ B dapat 2 panah atau 0 panah → bukan fungsi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal yang dicek hanya anggota A, yaitu daerah asal. Setiap anggota A harus tepat satu panah.",
+      "tulis": [
+       {
+        "teks": "✓ cek dari kiri: tiap anggota A tepat 1 panah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung panah dari kiri",
+    "narasi": "Jadi jawabannya: fungsi, fungsi, bukan fungsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya definisi fungsi. Tipsnya, hitung banyak panah yang keluar dari setiap anggota A, satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: F · F · BF",
+        "warna": "biru"
+       },
+       "Konsep: definisi fungsi",
+       {
+        "teks": "Tips: hitung panah keluar tiap anggota A",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

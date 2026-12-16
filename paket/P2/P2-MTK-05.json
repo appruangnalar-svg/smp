@@ -1,0 +1,297 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-05",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 5,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Pohon Faktor",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan pohon faktor berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 400\">\n<rect id=\"semua\" width=\"700\" height=\"400\" rx=\"20\" fill=\"#FDECC8\"/>\n<g stroke=\"#475569\" stroke-width=\"3\">\n<line x1=\"350\" y1=\"82\" x2=\"200\" y2=\"118\"/>\n<line x1=\"350\" y1=\"82\" x2=\"500\" y2=\"118\"/>\n<line x1=\"200\" y1=\"182\" x2=\"120\" y2=\"218\"/>\n<line x1=\"200\" y1=\"182\" x2=\"280\" y2=\"218\"/>\n<line x1=\"500\" y1=\"182\" x2=\"420\" y2=\"218\"/>\n<line x1=\"500\" y1=\"182\" x2=\"580\" y2=\"218\"/>\n<line x1=\"580\" y1=\"282\" x2=\"520\" y2=\"318\"/>\n<line x1=\"580\" y1=\"282\" x2=\"640\" y2=\"318\"/>\n</g>\n<g id=\"akar-120\"><circle cx=\"350\" cy=\"50\" r=\"34\" fill=\"#FFF7E6\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350\" y=\"61\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">120</text></g>\n<g id=\"cabang-10\"><circle cx=\"200\" cy=\"150\" r=\"32\" fill=\"#FFF7E6\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"200\" y=\"161\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g>\n<g id=\"cabang-12\"><circle cx=\"500\" cy=\"150\" r=\"32\" fill=\"#FFF7E6\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"500\" y=\"161\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text></g>\n<g id=\"prima-2a\"><circle cx=\"120\" cy=\"250\" r=\"32\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"120\" y=\"261\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text></g>\n<g id=\"prima-5\"><circle cx=\"280\" cy=\"250\" r=\"32\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"280\" y=\"261\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></g>\n<g id=\"prima-3\"><circle cx=\"420\" cy=\"250\" r=\"32\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"420\" y=\"261\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text></g>\n<g id=\"buntu-4\"><circle cx=\"580\" cy=\"250\" r=\"32\" fill=\"#FFF7E6\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"580\" y=\"261\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></g>\n<g id=\"prima-2b\"><circle cx=\"520\" cy=\"350\" r=\"32\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"520\" y=\"361\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text></g>\n<g id=\"prima-2c\"><circle cx=\"640\" cy=\"350\" r=\"32\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"640\" y=\"361\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text></g>\n</svg>",
+    "lebar": 0.7
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Catatan: Faktorisasi prima adalah perkalian bilangan-bilangan prima yang hasilnya sama dengan bilangan tersebut."
+   }
+  ],
+  "pertanyaan": "Bilangan pada puncak pohon faktor tersebut jika ditulis dalam bentuk faktorisasi prima adalah ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2² × 3 × 5"
+   },
+   {
+    "huruf": "B",
+    "teks": "2³ × 3 × 5"
+   },
+   {
+    "huruf": "C",
+    "teks": "2 × 3 × 4 × 5"
+   },
+   {
+    "huruf": "D",
+    "teks": "2 × 3 × 5"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Kali bilangan prima saja",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah bentuk faktorisasi prima dari bilangan di puncak pohon.",
+      "tanda": [
+       {
+        "kutip": "bentuk faktorisasi prima",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Menurut catatan, faktorisasi prima adalah perkalian bilangan prima saja. Jadi semua faktornya harus bilangan prima.",
+      "tanda": [
+       {
+        "kutip": "Faktorisasi prima adalah perkalian bilangan-bilangan prima",
+        "alat": "stabilo",
+        "label": "ARTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "faktorisasi prima = kali bilangan prima saja",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Baca pohon faktor",
+    "langkah": "Hitung",
+    "ringkas": "Kumpulkan bilangan prima",
+    "narasi": "Sekarang kita baca pohonnya dari atas ke bawah.",
+    "butir": [
+     {
+      "narasi": "Di puncak ada seratus dua puluh. Bilangan itu dipecah menjadi sepuluh dan dua belas.",
+      "tanda": [
+       {
+        "svg": "akar-120",
+        "alat": "lingkar",
+        "label": "PUNCAK"
+       }
+      ],
+      "tulis": [
+       "120 = 10 × 12"
+      ]
+     },
+     {
+      "narasi": "Sepuluh menjadi dua kali lima. Dua belas menjadi tiga kali empat. Empat belum prima, jadi dipecah lagi menjadi dua kali dua.",
+      "tanda": [
+       {
+        "svg": "buntu-4",
+        "alat": "lingkar",
+        "label": "BELUM PRIMA"
+       }
+      ],
+      "tulis": [
+       "10 = 2 × 5",
+       "12 = 3 × 4",
+       "4 = 2 × 2"
+      ]
+     },
+     {
+      "narasi": "Bilangan prima di ujung pohon adalah dua, lima, tiga, dua, dan dua. Jadi ada tiga buah dua, satu tiga, dan satu lima.",
+      "tanda": [
+       {
+        "svg": "prima-2a",
+        "alat": "sorot",
+        "label": "UJUNG PRIMA"
+       },
+       {
+        "svg": "prima-5",
+        "alat": "sorot"
+       },
+       {
+        "svg": "prima-3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "prima-2b",
+        "alat": "sorot"
+       },
+       {
+        "svg": "prima-2c",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "prima: 2, 5, 3, 2, 2"
+      ]
+     },
+     {
+      "narasi": "Tiga buah dua dikalikan ditulis dua pangkat tiga. Jadi seratus dua puluh sama dengan dua pangkat tiga kali tiga kali lima.",
+      "tulis": [
+       "2 × 2 × 2 = 2³",
+       {
+        "teks": "120 = 2³ × 3 × 5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek prima & banyaknya",
+    "narasi": "Kita cek keempat opsi satu per satu.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua pangkat dua kali tiga kali lima. Hasilnya enam puluh, bukan seratus dua puluh. Satu bilangan dua terlewat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hasilnya 60, kurang satu 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua pangkat tiga kali tiga kali lima. Semuanya prima, dan hasilnya seratus dua puluh. Ini sesuai.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "semua prima, hasil 120"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua kali tiga kali empat kali lima. Hasilnya memang seratus dua puluh, tetapi empat bukan bilangan prima.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4 bukan prima"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua kali tiga kali lima. Hasilnya tiga puluh. Setiap bilangan prima hanya ditulis satu kali.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "hasilnya 30"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pecah sampai prima",
+    "narasi": "Ada tiga jebakan di sini.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti di bilangan empat. Padahal empat belum prima dan harus dipecah lagi.",
+      "tulis": [
+       {
+        "teks": "✗ 2 × 3 × 4 × 5 (ada 4)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 4 = 2 × 2, lanjutkan",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa menghitung semua bilangan dua di ujung pohon. Ada tiga bilangan dua, bukan dua.",
+      "tulis": [
+       {
+        "teks": "✗ 2² × 3 × 5",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2³ × 3 × 5 (tiga buah 2)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, menulis tiap bilangan prima satu kali saja. Bilangan yang muncul berulang harus ditulis dengan pangkat.",
+      "tulis": [
+       {
+        "teks": "✗ 2 × 3 × 5 = 30",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek hasil kali = 120",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pecah sampai semua prima!",
+    "narasi": "Jadi jawabannya B, dua pangkat tiga kali tiga kali lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya faktorisasi prima dengan pohon faktor. Tipsnya, pecah terus sampai semua ujung prima, lalu hitung banyaknya tiap bilangan prima.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 2³ × 3 × 5",
+        "warna": "biru"
+       },
+       "Konsep: faktorisasi prima (pohon faktor)",
+       {
+        "teks": "Tips: pecah sampai semua ujung prima",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-05",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 5,
+ "subelemen": "Menjelaskan kelogisan hubungan sebab-akibat",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Membuat Kompos Takakura",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membuat Kompos Takakura"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kompos Takakura adalah pupuk organik dari sisa dapur yang dibuat dalam keranjang berlubang. Cara ini dikembangkan oleh Koji Takakura, peneliti asal Jepang, dan cocok untuk rumah dengan lahan sempit. Jika dibuat dengan benar, kompos ini tidak berbau menyengat. Hasilnya dapat dipakai untuk menyuburkan tanaman di pot maupun di kebun."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: 1. Keranjang plastik berlubang; 2. Kardus bekas; 3. Dua bantalan berisi sekam; 4. Kain penutup; 5. Kompos jadi sebanyak 2 genggam sebagai starter; 6. Sisa sayur dan buah."
+   },
+   {
+    "tipe": "judul",
+    "teks": "LANGKAH MEMBUAT KOMPOS TAKAKURA"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 540' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><rect id=\"langkah-1\" x='20' y='20' width='420' height='150' rx='14' fill='#e8f5e9' stroke='#2e7d32' stroke-width='3'/><circle cx='65' cy='65' r='28' fill='#2e7d32'/><text x='65' y='75' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>1</text><text x='110' y='72' font-size='24' font-weight='bold' fill='#1b5e20'>SIAPKAN KERANJANG</text><text x='40' y='120' font-size='24' fill='#222222'>Alasi dinding dan dasar</text><text x='40' y='152' font-size='24' fill='#222222'>dengan kardus</text><rect id=\"langkah-2\" x='460' y='20' width='420' height='150' rx='14' fill='#e8f5e9' stroke='#2e7d32' stroke-width='3'/><circle cx='505' cy='65' r='28' fill='#2e7d32'/><text x='505' y='75' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>2</text><text x='550' y='72' font-size='24' font-weight='bold' fill='#1b5e20'>ISI STARTER</text><text x='480' y='120' font-size='24' fill='#222222'>Bantalan sekam di dasar,</text><text x='480' y='152' font-size='24' fill='#222222'>taburi kompos jadi</text><rect id=\"langkah-3\" x='20' y='190' width='420' height='150' rx='14' fill='#e8f5e9' stroke='#2e7d32' stroke-width='3'/><circle cx='65' cy='235' r='28' fill='#2e7d32'/><text x='65' y='245' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>3</text><text x='110' y='242' font-size='24' font-weight='bold' fill='#1b5e20'>MASUKKAN SISA DAPUR</text><text x='40' y='290' font-size='24' fill='#222222'>Potong kecil, masukkan,</text><text x='40' y='322' font-size='24' fill='#222222'>aduk bersama starter</text><rect id=\"langkah-4\" x='460' y='190' width='420' height='150' rx='14' fill='#e8f5e9' stroke='#2e7d32' stroke-width='3'/><circle cx='505' cy='235' r='28' fill='#2e7d32'/><text x='505' y='245' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>4</text><text x='550' y='242' font-size='24' font-weight='bold' fill='#1b5e20'>TUTUP KERANJANG</text><text x='480' y='290' font-size='24' fill='#222222'>Bantalan sekam di atas,</text><text x='480' y='322' font-size='24' fill='#222222'>tutup dengan kain</text><rect id=\"langkah-5\" x='20' y='360' width='420' height='150' rx='14' fill='#e8f5e9' stroke='#2e7d32' stroke-width='3'/><circle cx='65' cy='405' r='28' fill='#2e7d32'/><text x='65' y='415' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>5</text><text x='110' y='412' font-size='24' font-weight='bold' fill='#1b5e20'>SIMPAN</text><text x='40' y='460' font-size='24' fill='#222222'>Tempat teduh, aduk</text><text x='40' y='492' font-size='24' fill='#222222'>setiap beberapa hari</text><rect id=\"langkah-6\" x='460' y='360' width='420' height='150' rx='14' fill='#e8f5e9' stroke='#2e7d32' stroke-width='3'/><circle cx='505' cy='405' r='28' fill='#2e7d32'/><text x='505' y='415' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>6</text><text x='550' y='412' font-size='24' font-weight='bold' fill='#1b5e20'>PANEN</text><text x='480' y='460' font-size='24' fill='#222222'>Dua sampai empat minggu,</text><text x='480' y='492' font-size='24' fill='#222222'>kompos coklat gembur</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "1. SIAPKAN KERANJANG. Alasi dinding dan dasar keranjang dengan kardus. Kardus menyerap kelebihan air sehingga isi keranjang tidak terlalu basah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "2. ISI STARTER. Letakkan satu bantalan sekam di dasar keranjang, lalu taburkan kompos jadi sebagai starter."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "3. MASUKKAN SISA DAPUR. Potong sisa sayur dan buah menjadi bagian kecil. Masukkan ke keranjang, lalu aduk bersama starter."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "4. TUTUP KERANJANG. Letakkan bantalan sekam kedua di bagian atas, lalu tutup dengan kain. Bantalan ini menyerap bau dan menahan lalat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "5. SIMPAN. Taruh keranjang di tempat teduh yang terlindung dari hujan. Aduk isinya setiap beberapa hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "6. PANEN. Setelah dua sampai empat minggu, kompos matang berwarna coklat kehitaman dan bertekstur gembur."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keterangan: Kompos jadi adalah kompos yang sudah matang dan siap dipakai. Starter adalah bahan pemicu awal proses pengomposan. Bantalan sekam adalah kantong kain yang diisi sekam padi."
+   }
+  ],
+  "pertanyaan": "Mengapa dinding dan dasar keranjang dialasi kardus?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Supaya isi keranjang tidak terlihat dari luar."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar keranjang menjadi lebih kuat dan awet."
+   },
+   {
+    "huruf": "C",
+    "teks": "Agar kelebihan air terserap dan isi tidak terlalu basah."
+   },
+   {
+    "huruf": "D",
+    "teks": "Untuk menahan lalat dan menyerap bau."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sebab-akibat",
+    "langkah": "Pahami",
+    "ringkas": "Kenapa pakai kardus?",
+    "narasi": "Pertanyaan mengapa artinya kita mencari alasan atau sebab.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya alasan dinding dan dasar keranjang dialasi kardus.",
+      "tanda": [
+       {
+        "kutip": "Mengapa dinding dan dasar keranjang dialasi kardus",
+        "alat": "lingkar",
+        "label": "MENCARI ALASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya ada di langkah pertama. Kardus menyerap kelebihan air, sehingga isi keranjang tidak terlalu basah.",
+      "tanda": [
+       {
+        "kutip": "Kardus menyerap kelebihan air sehingga isi keranjang tidak terlalu basah.",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ],
+      "tulis": [
+       "alasi kardus →",
+       {
+        "teks": "air berlebih terserap → isi tidak terlalu basah",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Ada buktinya?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, agar isi tidak terlihat dari luar. Teks tidak menyebut hal ini sebagai alasan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, agar keranjang lebih kuat dan awet. Teks juga tidak menyebutnya. Kardus dipakai untuk urusan air.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, agar kelebihan air terserap dan isi tidak terlalu basah. Ini sama dengan kalimat alasan di langkah pertama.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "sama dengan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, menahan lalat dan menyerap bau. Itu tugas bantalan sekam di langkah keempat, bukan tugas kardus.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tertukar: fungsi bantalan"
+       },
+       {
+        "kutip": "Bantalan ini menyerap bau dan menahan lalat.",
+        "alat": "garis",
+        "label": "FUNGSI BANTALAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Fungsi tertukar",
+    "narasi": "Opsi D paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Menyerap bau dan menahan lalat memang ada di teks. Tapi itu alasan memakai bantalan sekam, bukan alasan memakai kardus.",
+      "tulis": [
+       {
+        "teks": "✗ ada di teks → alasan kardus",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek: benda mana yang dibahas?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Mengapa = cari sebab",
+    "narasi": "Jadi jawabannya C, agar kelebihan air terserap dan isi tidak terlalu basah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan sebab dan akibat. Tipsnya, cari kalimat tepat setelah benda yang ditanya, karena sering berisi alasannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: hubungan sebab-akibat",
+       {
+        "teks": "Tips: cari kalimat alasan di dekat benda yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

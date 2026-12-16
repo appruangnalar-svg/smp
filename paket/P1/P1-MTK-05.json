@@ -1,0 +1,260 @@
+{
+  "versi_format": "bahas-smp-0.7",
+  "id": "P1-MTK-05",
+  "paket": 1,
+  "mapel": "Matematika",
+  "nomor": 5,
+  "elemen": "Bilangan",
+  "subelemen": "Bilangan Real",
+  "level": "Pengetahuan & Pemahaman",
+  "bentuk": "PG",
+  "kunci": "C",
+  "judul": "Termometer Ruang Pendingin Ikan",
+  "lembar": {
+    "blok": [
+      {
+        "tipe": "paragraf",
+        "teks": "Dimas dari Malang mengunjungi sebuah pelabuhan perikanan. Di sana ia melihat termometer yang dipasang di ruang pendingin ikan. Gambar di bawah ini menunjukkan termometer tersebut."
+      },
+      {
+        "tipe": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 600\">\n<rect id=\"semua\" width=\"700\" height=\"600\" rx=\"20\" fill=\"#E0F2FE\"/>\n<text x=\"350\" y=\"40\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Termometer Ruang Pendingin Ikan</text>\n<text x=\"400\" y=\"72\" font-size=\"24\" fill=\"#475569\">°C</text>\n<rect id=\"tabung\" x=\"290\" y=\"70\" width=\"40\" height=\"400\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#475569\" stroke-width=\"4\"/>\n<g id=\"raksa\"><rect x=\"302\" y=\"390\" width=\"16\" height=\"110\" fill=\"#DC2626\"/>\n<circle cx=\"310\" cy=\"500\" r=\"40\" fill=\"#DC2626\" stroke=\"#475569\" stroke-width=\"4\"/>\n<rect x=\"302\" y=\"440\" width=\"16\" height=\"60\" fill=\"#DC2626\"/></g>\n<line x1=\"335\" y1=\"90\" x2=\"365\" y2=\"90\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<text x=\"375\" y=\"99\" font-size=\"26\" fill=\"#1E1B4B\">10</text>\n<line x1=\"335\" y1=\"150\" x2=\"365\" y2=\"150\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<text x=\"375\" y=\"159\" font-size=\"26\" fill=\"#1E1B4B\">5</text>\n<line x1=\"335\" y1=\"210\" x2=\"375\" y2=\"210\" stroke=\"#1E1B4B\" stroke-width=\"6\"/>\n<text id=\"nol\" x=\"385\" y=\"219\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\">0</text>\n<g id=\"skala-bawah\"><line x1=\"335\" y1=\"270\" x2=\"365\" y2=\"270\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<text x=\"375\" y=\"279\" font-size=\"26\" fill=\"#1E1B4B\">−5</text>\n<line x1=\"335\" y1=\"330\" x2=\"365\" y2=\"330\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<text x=\"375\" y=\"339\" font-size=\"26\" fill=\"#1E1B4B\">−10</text>\n<line x1=\"335\" y1=\"390\" x2=\"365\" y2=\"390\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<text x=\"375\" y=\"399\" font-size=\"26\" fill=\"#1E1B4B\">−15</text></g>\n<line x1=\"335\" y1=\"450\" x2=\"365\" y2=\"450\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<text id=\"min20\" x=\"375\" y=\"459\" font-size=\"26\" fill=\"#1E1B4B\">−20</text>\n<rect id=\"ujung-raksa\" x=\"296\" y=\"380\" width=\"72\" height=\"20\" rx=\"4\" fill=\"none\" stroke=\"none\"/>\n<text id=\"area-atas\" x=\"40\" y=\"150\" font-size=\"26\" fill=\"#475569\">di atas 0</text>\n<text id=\"area-bawah\" x=\"40\" y=\"330\" font-size=\"26\" fill=\"#475569\">di bawah 0</text>\n</svg>",
+        "lebar": 0.6
+      }
+    ],
+    "pertanyaan": "Suhu ruang pendingin ikan yang ditunjukkan termometer dicatat Dimas sebagai bilangan. Bilangan manakah yang ditulis Dimas?",
+    "opsi": [
+      {
+        "huruf": "A",
+        "teks": "15 °C"
+      },
+      {
+        "huruf": "B",
+        "teks": "−5 °C"
+      },
+      {
+        "huruf": "C",
+        "teks": "−15 °C"
+      },
+      {
+        "huruf": "D",
+        "teks": "−20 °C"
+      }
+    ]
+  },
+  "bahas": {
+    "adegan": [
+      {
+        "jenis": "buka",
+        "judul": "Soal nomor 5",
+        "langkah": "Soal",
+        "ringkas": "Baca dulu, ya!",
+        "narasi": "Pembahasan soal nomor lima. Baca dulu soalnya baik-baik.",
+        "butir": [
+          {
+            "jeda": 4,
+            "narasi": ""
+          }
+        ]
+      },
+      {
+        "jenis": "baca",
+        "judul": "Apa yang ditanya?",
+        "langkah": "Pahami",
+        "ringkas": "Baca ujung raksa",
+        "narasi": "Kita lihat dulu pertanyaannya.",
+        "butir": [
+          {
+            "narasi": "Yang ditanya adalah bilangan untuk suhu di termometer. Jadi kita harus membaca termometernya dengan teliti.",
+            "tanda": [
+              {
+                "kutip": "Bilangan manakah yang ditulis Dimas?",
+                "alat": "lingkar",
+                "label": "YANG DITANYA"
+              }
+            ]
+          },
+          {
+            "narasi": "Suhu dibaca dari ujung atas air raksa, yaitu bagian merah yang paling atas.",
+            "tanda": [
+              {
+                "kutip": "termometer yang dipasang di ruang pendingin ikan",
+                "alat": "stabilo",
+                "label": "TERMOMETER"
+              }
+            ],
+            "tulis": [
+              {
+                "teks": "suhu = ujung atas raksa",
+                "warna": "biru"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "hitung",
+        "judul": "Baca skalanya",
+        "langkah": "Baca",
+        "ringkas": "Bawah nol = minus",
+        "narasi": "Sekarang kita baca skala termometernya.",
+        "butir": [
+          {
+            "narasi": "Angka nol adalah batasnya. Di atas nol suhunya positif. Di bawah nol suhunya negatif, ditulis dengan tanda minus.",
+            "tanda": [
+              {
+                "svg": "nol",
+                "alat": "lingkar",
+                "label": "TITIK NOL"
+              }
+            ],
+            "tulis": [
+              "di atas 0 → positif (+)",
+              {
+                "teks": "di bawah 0 → negatif (−)",
+                "warna": "hijau"
+              }
+            ]
+          },
+          {
+            "narasi": "Dari nol, kita turun ke bawah: minus lima, minus sepuluh, lalu minus lima belas.",
+            "tanda": [
+              {
+                "svg": "skala-bawah",
+                "alat": "sorot",
+                "label": "SKALA BAWAH"
+              }
+            ],
+            "tulis": [
+              "0 → −5 → −10 → −15"
+            ]
+          },
+          {
+            "narasi": "Ujung raksa tepat di garis minus lima belas. Artinya suhunya lima belas derajat di bawah nol, ditulis minus lima belas derajat celcius.",
+            "tanda": [
+              {
+                "svg": "ujung-raksa",
+                "alat": "lingkar",
+                "label": "UJUNG RAKSA"
+              }
+            ],
+            "tulis": [
+              "ujung raksa di garis −15",
+              {
+                "teks": "15 derajat di bawah 0 = −15 °C",
+                "warna": "hijau"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "uji",
+        "judul": "Cek setiap opsi",
+        "langkah": "Opsi",
+        "ringkas": "Cek angka & tanda",
+        "narasi": "Kita cek keempat opsi: angkanya, lalu tandanya.",
+        "butir": [
+          {
+            "narasi": "Opsi A, lima belas derajat. Angkanya benar, tetapi tanda minusnya hilang. Padahal ujung raksa ada di bawah nol.",
+            "tanda": [
+              {
+                "opsi": "A",
+                "benar": false,
+                "catatan": "tanpa minus = di atas 0"
+              }
+            ]
+          },
+          {
+            "narasi": "Opsi B, minus lima derajat. Itu garis pertama di bawah nol. Ujung raksa turun jauh lebih rendah dari itu.",
+            "tanda": [
+              {
+                "opsi": "B",
+                "benar": false,
+                "catatan": "−5 °C: terlalu dekat nol"
+              }
+            ]
+          },
+          {
+            "narasi": "Opsi C, minus lima belas derajat. Ini sama dengan lima belas derajat di bawah nol, sesuai ujung raksa.",
+            "tanda": [
+              {
+                "opsi": "C",
+                "benar": true,
+                "catatan": "= 15 derajat di bawah 0"
+              }
+            ]
+          },
+          {
+            "narasi": "Opsi D, minus dua puluh derajat. Itu ujung bawah skala. Ujung raksa masih lima derajat di atasnya.",
+            "tanda": [
+              {
+                "opsi": "D",
+                "benar": false,
+                "catatan": "−20 °C: dasar skala"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "jebakan",
+        "judul": "Awas jebakan",
+        "langkah": "Jebakan",
+        "ringkas": "Jangan lupa minus",
+        "narasi": "Ada dua jebakan di sini.",
+        "butir": [
+          {
+            "narasi": "Pertama, lupa tanda minus. Angka lima belas ditulis tanpa tanda, padahal suhunya di bawah nol.",
+            "tulis": [
+              {
+                "teks": "✗ 15 °C (tanpa tanda minus)",
+                "warna": "merah"
+              },
+              {
+                "teks": "✓ di bawah 0 → −15 °C",
+                "warna": "hijau"
+              }
+            ]
+          },
+          {
+            "narasi": "Kedua, salah membaca skala. Suhu dibaca dari ujung raksa, bukan dari angka paling bawah atau paling atas.",
+            "tulis": [
+              {
+                "teks": "✗ baca angka paling bawah → −20",
+                "warna": "merah"
+              },
+              {
+                "teks": "✓ baca ujung raksa → −15",
+                "warna": "hijau"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "jawab",
+        "judul": "Jawaban",
+        "langkah": "Jawaban",
+        "ringkas": "Bawah nol = minus",
+        "narasi": "Jadi jawabannya C, minus lima belas derajat celcius.",
+        "butir": [
+          {
+            "narasi": "Konsepnya bilangan negatif untuk suhu di bawah nol. Tipsnya, lihat dulu ujung raksa ada di atas atau di bawah nol.",
+            "tulis": [
+              {
+                "teks": "Jawaban: C · −15 °C",
+                "warna": "biru"
+              },
+              "Konsep: bilangan negatif (suhu)",
+              {
+                "teks": "Tips: cek dulu di atas atau di bawah 0",
+                "warna": "hijau"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

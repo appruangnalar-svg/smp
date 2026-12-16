@@ -1,0 +1,288 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-11",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Parkiran Pusat Jajanan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Parkiran Pusat Jajanan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rahmat adalah petugas parkir di sebuah pusat jajanan di Pontianak. Pada sore hari, ia mencatat kendaraan di parkiran yang hanya berisi motor dan mobil. Hasil catatannya ditunjukkan pada gambar berikut. Setiap motor memiliki 2 roda dan setiap mobil memiliki 4 roda."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 400\">\n<rect width=\"700\" height=\"400\" rx=\"18\" fill=\"#F5F5F4\"/>\n<g id=\"parkiran\"><rect x=\"30\" y=\"20\" width=\"640\" height=\"170\" rx=\"14\" fill=\"#E2E8F0\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"350\" y=\"58\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Parkiran</text><rect x=\"68\" y=\"100\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#166534\"/><circle cx=\"60\" cy=\"140\" r=\"14\" fill=\"#0F172A\"/><circle cx=\"120\" cy=\"140\" r=\"14\" fill=\"#0F172A\"/><rect x=\"138\" y=\"100\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#166534\"/><circle cx=\"130\" cy=\"140\" r=\"14\" fill=\"#0F172A\"/><circle cx=\"190\" cy=\"140\" r=\"14\" fill=\"#0F172A\"/><rect x=\"208\" y=\"100\" width=\"44\" height=\"14\" rx=\"5\" fill=\"#166534\"/><circle cx=\"200\" cy=\"140\" r=\"14\" fill=\"#0F172A\"/><circle cx=\"260\" cy=\"140\" r=\"14\" fill=\"#0F172A\"/><rect x=\"300\" y=\"95\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#DC2626\"/><circle cx=\"322\" cy=\"140\" r=\"15\" fill=\"#0F172A\"/><circle cx=\"378\" cy=\"140\" r=\"15\" fill=\"#0F172A\"/><rect x=\"410\" y=\"95\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#DC2626\"/><circle cx=\"432\" cy=\"140\" r=\"15\" fill=\"#0F172A\"/><circle cx=\"488\" cy=\"140\" r=\"15\" fill=\"#0F172A\"/><rect x=\"520\" y=\"95\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#DC2626\"/><circle cx=\"542\" cy=\"140\" r=\"15\" fill=\"#0F172A\"/><circle cx=\"598\" cy=\"140\" r=\"15\" fill=\"#0F172A\"/><text x=\"350\" y=\"180\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">(gambar hanya sebagian)</text></g>\n<g id=\"papan-kendaraan\"><rect x=\"40\" y=\"210\" width=\"290\" height=\"76\" rx=\"12\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"238\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Jumlah kendaraan</text><text x=\"185\" y=\"276\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">40</text></g>\n<g id=\"papan-roda\"><rect x=\"370\" y=\"210\" width=\"290\" height=\"76\" rx=\"12\" fill=\"#fff\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"515\" y=\"238\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Jumlah roda</text><text x=\"515\" y=\"276\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">128</text></g>\n<g id=\"keterangan\"><rect x=\"40\" y=\"306\" width=\"620\" height=\"76\" rx=\"14\" fill=\"#fff\"/><rect x=\"60\" y=\"329\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#166534\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"135\" y=\"353\" font-size=\"26\" fill=\"#1E1B4B\">= Motor</text><rect x=\"380\" y=\"329\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#DC2626\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"455\" y=\"353\" font-size=\"26\" fill=\"#1E1B4B\">= Mobil</text></g>\n</svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Berapa banyak mobil di parkiran tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "12 mobil."
+   },
+   {
+    "huruf": "B",
+    "teks": "16 mobil."
+   },
+   {
+    "huruf": "C",
+    "teks": "20 mobil."
+   },
+   {
+    "huruf": "D",
+    "teks": "24 mobil."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Catat data parkiran",
+    "langkah": "Pahami",
+    "ringkas": "Tulis dua persamaan!",
+    "narasi": "Kita baca dulu soal dan gambarnya dengan teliti.",
+    "butir": [
+     {
+      "narasi": "Parkiran hanya berisi motor dan mobil. Motor punya dua roda, mobil punya empat roda.",
+      "tanda": [
+       {
+        "kutip": "Setiap motor memiliki 2 roda dan setiap mobil memiliki 4 roda.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "m = banyak motor",
+       "c = banyak mobil",
+       "motor: 2 roda · mobil: 4 roda"
+      ]
+     },
+     {
+      "narasi": "Papan pertama menunjukkan jumlah kendaraan, yaitu empat puluh. Gambar kendaraannya hanya sebagian, jadi tidak perlu dihitung.",
+      "tanda": [
+       {
+        "svg": "papan-kendaraan",
+        "alat": "lingkar",
+        "label": "JUMLAH KENDARAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "m + c = 40",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Papan kedua menunjukkan jumlah roda, yaitu seratus dua puluh delapan. Roda motor dua, roda mobil empat.",
+      "tanda": [
+       {
+        "svg": "papan-roda",
+        "alat": "lingkar",
+        "label": "JUMLAH RODA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2m + 4c = 128",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak mobil, bukan banyak motor.",
+      "tanda": [
+       {
+        "kutip": "Berapa banyak mobil di parkiran tersebut?",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Ditanya: c",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari banyak mobil",
+    "langkah": "Hitung",
+    "ringkas": "Hilangkan m dulu",
+    "narasi": "Kita pakai cara eliminasi supaya m hilang.",
+    "butir": [
+     {
+      "narasi": "Kalikan persamaan jumlah kendaraan dengan dua. Hasilnya dua m ditambah dua c sama dengan delapan puluh.",
+      "tulis": [
+       "m + c = 40",
+       "× 2 → 2m + 2c = 80"
+      ]
+     },
+     {
+      "narasi": "Kurangkan persamaan roda dengan hasil tadi. Dua m habis, tersisa dua c sama dengan empat puluh delapan.",
+      "tulis": [
+       "2m + 4c = 128",
+       "2m + 2c = 80  (−)",
+       "2c = 48"
+      ]
+     },
+     {
+      "narasi": "Bagi dua. Jadi banyak mobil ada dua puluh empat.",
+      "tulis": [
+       {
+        "teks": "c = 48 : 2 = 24",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Motornya empat puluh dikurang dua puluh empat, yaitu enam belas. Cek: tiga puluh dua ditambah sembilan puluh enam sama dengan seratus dua puluh delapan.",
+      "tulis": [
+       "m = 40 − 24 = 16",
+       {
+        "teks": "Cek: 2(16) + 4(24) = 32 + 96 = 128 ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua belas, muncul kalau empat puluh delapan dibagi empat. Padahal tiap mobil hanya menambah dua roda dibanding motor.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "48 : 4, harusnya : 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam belas, itu banyak motor, bukan banyak mobil.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "ini banyak motor"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh, muncul kalau mengira motor dan mobil sama banyak. Rodanya hanya seratus dua puluh, kurang dari seratus dua puluh delapan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "20 + 20 → roda 120"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua puluh empat, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "2c = 48, c = 24"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jawab yang ditanya",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti setelah menemukan banyak motor lalu memilih enam belas.",
+      "tulis": [
+       {
+        "teks": "✗ berhenti di m = 16",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ baca lagi yang ditanya: c",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membagi kelebihan roda dengan empat. Padahal mobil hanya lebih dua roda dari motor.",
+      "tulis": [
+       {
+        "teks": "✗ 48 : 4 = 12",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ selisih per mobil = 4 − 2 = 2, jadi 48 : 2",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Eliminasi, bagi dua",
+    "narasi": "Jadi jawabannya D, dua puluh empat mobil.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sistem persamaan linear dua variabel. Tipsnya, anggap semua kendaraan motor, lalu bagi kelebihan roda dengan dua.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 24 mobil",
+        "warna": "biru"
+       },
+       "Konsep: SPLDV",
+       {
+        "teks": "Tips: anggap semua motor → kelebihan roda : 2",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

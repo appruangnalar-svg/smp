@@ -1,0 +1,240 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-01",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Perkalian dan Pembagian Bilangan Berpangkat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil dari operasi bilangan berpangkat berikut adalah …."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 230\">\n<rect id=\"semua\" x=\"120\" y=\"10\" width=\"360\" height=\"210\" rx=\"16\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"2\"/>\n<g id=\"pembilang\"><text x=\"300\" y=\"92\" font-size=\"48\" text-anchor=\"middle\" fill=\"#1E1B4B\">(5<tspan font-size=\"30\" dy=\"-26\">−2</tspan><tspan dy=\"26\"> </tspan>× 5<tspan font-size=\"30\" dy=\"-26\">6</tspan><tspan dy=\"26\"> </tspan>)</text></g>\n<line x1=\"170\" y1=\"120\" x2=\"430\" y2=\"120\" stroke=\"#1E1B4B\" stroke-width=\"4\"/>\n<g id=\"penyebut\"><text x=\"300\" y=\"190\" font-size=\"48\" text-anchor=\"middle\" fill=\"#1E1B4B\">5<tspan font-size=\"30\" dy=\"-26\">−3</tspan><tspan dy=\"26\"> </tspan></text></g>\n</svg>",
+    "lebar": 0.6
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5⁻⁹"
+   },
+   {
+    "huruf": "B",
+    "teks": "5⁻⁵"
+   },
+   {
+    "huruf": "C",
+    "teks": "5¹"
+   },
+   {
+    "huruf": "D",
+    "teks": "5⁷"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bentuknya",
+    "langkah": "Pahami",
+    "ringkas": "Bilangan pokok sama!",
+    "narasi": "Kita lihat dulu bentuknya.",
+    "butir": [
+     {
+      "narasi": "Semua bilangan pokoknya sama, yaitu lima. Jadi kita cukup mengolah pangkatnya.",
+      "tanda": [
+       {
+        "svg": "semua",
+        "alat": "sorot",
+        "label": "POKOK SAMA: 5"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat dua sifat pangkat. Kalau dikali, pangkatnya dijumlah. Kalau dibagi, pangkatnya dikurang.",
+      "tulis": [
+       {
+        "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ  (dikali → dijumlah)",
+        "warna": "biru"
+       },
+       {
+        "teks": "aᵐ : aⁿ = aᵐ⁻ⁿ  (dibagi → dikurang)",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung pangkatnya",
+    "langkah": "Hitung",
+    "ringkas": "Pembilang dulu",
+    "narasi": "Kerjakan pembilangnya dulu.",
+    "butir": [
+     {
+      "narasi": "Lima pangkat minus dua dikali lima pangkat enam. Pangkatnya dijumlah: minus dua ditambah enam sama dengan empat.",
+      "tanda": [
+       {
+        "svg": "pembilang",
+        "alat": "lingkar",
+        "label": "DIKALI → DIJUMLAH"
+       }
+      ],
+      "tulis": [
+       "5⁻² × 5⁶ = 5⁻²⁺⁶",
+       {
+        "teks": "= 5⁴",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dibagi lima pangkat minus tiga. Pangkatnya dikurang: empat dikurang minus tiga sama dengan empat ditambah tiga, yaitu tujuh.",
+      "tanda": [
+       {
+        "svg": "penyebut",
+        "alat": "lingkar",
+        "label": "DIBAGI → DIKURANG"
+       }
+      ],
+      "tulis": [
+       "5⁴ : 5⁻³ = 5⁴⁻⁽⁻³⁾",
+       "= 5⁴⁺³",
+       {
+        "teks": "= 5⁷",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima pangkat minus sembilan. Ini muncul kalau pangkat pembilang dikalikan, minus dua kali enam sama dengan minus dua belas, lalu dikurang minus tiga menjadi minus sembilan. Padahal dikali berarti dijumlah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "(−2 × 6) − (−3) = −9"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima pangkat minus lima. Ini muncul kalau pangkat pembilang dikurangkan, minus dua dikurang enam sama dengan minus delapan, lalu dikurang minus tiga menjadi minus lima. Padahal dikali berarti dijumlah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "(−2 − 6) − (−3) = −5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, lima pangkat satu. Ini muncul kalau tanda minus pada penyebut terlupa, sehingga empat dikurang tiga. Padahal dikurang minus tiga berarti ditambah tiga.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "minus penyebut terlupa: 4 − 3"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, lima pangkat tujuh, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "4 − (−3) = 7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kurang minus jadi tambah",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang lupa tanda minus saat mengurangkan pangkat penyebut.",
+      "tulis": [
+       {
+        "teks": "✗ 4 − 3 = 1 (minus terlupa)",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, dikurang minus tiga berarti ditambah tiga. Jadi hasilnya tujuh.",
+      "tulis": [
+       {
+        "teks": "✓ 4 − (−3) = 4 + 3 = 7",
+        "warna": "hijau"
+       },
+       {
+        "teks": "✓ dikali → jumlah · dibagi → kurang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pembilang dulu, baru bagi",
+    "narasi": "Jadi jawabannya D, lima pangkat tujuh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sifat perkalian dan pembagian bilangan berpangkat. Tipsnya, selesaikan pembilang dulu, lalu hati-hati dengan tanda minus saat mengurangkan pangkat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 5⁷",
+        "warna": "biru"
+       },
+       "Konsep: sifat perkalian & pembagian pangkat",
+       {
+        "teks": "Tips: kurang minus = tambah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-30",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C",
+  "D"
+ ],
+ "judul": "Kelereng Hendra",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Hendra, seorang siswa di Bengkulu, menyimpan kelereng merah, kuning, dan hijau di dalam sebuah kantong."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hendra mengambil 4 kelereng dengan warna yang sama dari kantong tersebut tanpa mengembalikannya. Setelah pengambilan, jumlah seluruh kelereng yang tersisa menjadi 35 butir. Pada keadaan itu, kelereng merah lebih banyak daripada kelereng kuning, tetapi lebih sedikit daripada kelereng hijau. Jika kemudian diambil satu kelereng secara acak dari kantong tersebut, peluang terambilnya kelereng hijau adalah 2/5."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, berapakah kemungkinan jumlah kelereng merah mula-mula? Pilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "13 butir"
+   },
+   {
+    "huruf": "B",
+    "teks": "14 butir"
+   },
+   {
+    "huruf": "C",
+    "teks": "15 butir"
+   },
+   {
+    "huruf": "D",
+    "teks": "17 butir"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai informasinya",
+    "langkah": "Pahami",
+    "ringkas": "Warna yang diambil belum pasti",
+    "narasi": "Soal ini punya beberapa syarat. Kita tandai satu per satu.",
+    "butir": [
+     {
+      "narasi": "Hendra mengambil empat kelereng sewarna, tetapi warnanya tidak disebutkan. Bisa merah, kuning, atau hijau.",
+      "tanda": [
+       {
+        "kutip": "mengambil 4 kelereng dengan warna yang sama",
+        "alat": "lingkar",
+        "label": "WARNA ?"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diambil 4 kelereng sewarna: M, K, atau H?",
+        "warna": "merah"
+       },
+       "M, K, H = mula-mula · M', K', H' = sesudah"
+      ]
+     },
+     {
+      "narasi": "Sesudah pengambilan, sisa tiga puluh lima butir. Peluang terambil hijau adalah dua per lima.",
+      "tanda": [
+       {
+        "kutip": "tersisa menjadi 35 butir",
+        "alat": "stabilo"
+       },
+       {
+        "kutip": "2/5",
+        "alat": "lingkar",
+        "label": "P HIJAU"
+       }
+      ],
+      "tulis": [
+       "sesudah: total 35 · P(H) = 2/5"
+      ]
+     },
+     {
+      "narasi": "Pada keadaan sesudah itu, merah lebih banyak daripada kuning, tetapi lebih sedikit daripada hijau.",
+      "tanda": [
+       {
+        "kutip": "kelereng merah lebih banyak daripada kelereng kuning",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       },
+       {
+        "kutip": "lebih sedikit daripada kelereng hijau",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       }
+      ],
+      "tulis": [
+       "K' < M' < H'"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Keadaan sesudah",
+    "langkah": "Hitung",
+    "ringkas": "Merah sekarang 11 sampai 13",
+    "narasi": "Kita cari dulu keadaan sesudah pengambilan.",
+    "butir": [
+     {
+      "narasi": "Hijau sekarang dua per lima dari tiga puluh lima. Jadi hijau sekarang empat belas butir.",
+      "tulis": [
+       "H' = 2/5 × 35 = 14"
+      ]
+     },
+     {
+      "narasi": "Sisanya untuk merah dan kuning. Tiga puluh lima dikurang empat belas sama dengan dua puluh satu.",
+      "tulis": [
+       "M' + K' = 35 − 14 = 21"
+      ]
+     },
+     {
+      "narasi": "Merah kurang dari empat belas, jadi paling banyak tiga belas. Merah lebih dari kuning, jadi dua kali merah lebih dari dua puluh satu. Maka merah paling sedikit sebelas.",
+      "tulis": [
+       "M' < 14 → M' ≤ 13",
+       "M' > K' → 2M' > 21 → M' ≥ 11",
+       {
+        "teks": "M' = 11, 12, atau 13",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Pohon kasus",
+    "langkah": "Kasus",
+    "ringkas": "Merah diambil atau tidak",
+    "narasi": "Sekarang kita lihat dua kemungkinan untuk merah mula-mula.",
+    "butir": [
+     {
+      "narasi": "Kalau yang diambil kuning atau hijau, merah tidak berubah. Merah mula-mula sama dengan merah sekarang, yaitu sebelas, dua belas, atau tiga belas.",
+      "tulis": [
+       "bukan M diambil: M = M' → 11, 12, 13"
+      ]
+     },
+     {
+      "narasi": "Kalau yang diambil merah, merah mula-mula lebih empat dari merah sekarang. Jadi lima belas, enam belas, atau tujuh belas.",
+      "tulis": [
+       "M diambil: M = M' + 4 → 15, 16, 17"
+      ]
+     },
+     {
+      "narasi": "Gabungan kedua kasus: sebelas, dua belas, tiga belas, lima belas, enam belas, dan tujuh belas. Empat belas tidak muncul.",
+      "tulis": [
+       {
+        "teks": "M ∈ {11, 12, 13, 15, 16, 17}",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "13 butir",
+    "langkah": "A",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Opsi A: tiga belas butir.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah merah mula-mula bisa tiga belas? Kita cari satu contoh yang memenuhi semua syarat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "M = 13 ?"
+      ]
+     },
+     {
+      "narasi": "Coba keadaan sesudah: merah tiga belas, kuning delapan, hijau empat belas. Merah lebih dari kuning dan kurang dari hijau. Jumlahnya tiga puluh lima.",
+      "tanda": [
+       {
+        "kutip": "lebih sedikit daripada kelereng hijau",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       }
+      ],
+      "tulis": [
+       "sesudah: M' 13, K' 8, H' 14 → 8 < 13 < 14 ✓"
+      ]
+     },
+     {
+      "narasi": "Hendra mengambil empat kelereng kuning. Kuning mula-mula dua belas, merah tetap tiga belas. Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "merah tidak diambil"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "mula-mula: M 13, K 12, H 14 → ambil 4 K ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "14 butir",
+    "langkah": "B",
+    "ringkas": "Uji semua kasus",
+    "narasi": "Opsi B: empat belas butir.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah merah mula-mula bisa empat belas? Untuk membuktikan tidak bisa, kita uji kedua kasus.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "M = 14 ?"
+      ]
+     },
+     {
+      "narasi": "Kasus pertama, merah tidak diambil. Merah sekarang empat belas, padahal harus kurang dari hijau yang juga empat belas. Gagal.",
+      "tanda": [
+       {
+        "kutip": "lebih sedikit daripada kelereng hijau",
+        "alat": "garis",
+        "label": "GAGAL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "M tak diambil: M' = 14, H' = 14 → M' < H' ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus kedua, merah diambil. Merah sekarang sepuluh, jadi kuning sebelas, padahal merah harus lebih banyak dari kuning. Gagal juga, jadi opsi B salah.",
+      "tanda": [
+       {
+        "kutip": "kelereng merah lebih banyak daripada kelereng kuning",
+        "alat": "garis",
+        "label": "GAGAL"
+       },
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "dua kasus gagal"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "M diambil: M' = 10, K' = 21 − 10 = 11 → M' > K' ✗",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "15 butir",
+    "langkah": "C",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Opsi C: lima belas butir.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah merah mula-mula bisa lima belas? Kalau bisa, merah pasti yang diambil, karena sebelas ditambah empat sama dengan lima belas.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "M = 15 → M' = 11 ?"
+      ]
+     },
+     {
+      "narasi": "Keadaan sesudah: merah sebelas, kuning sepuluh, hijau empat belas. Merah lebih dari kuning dan kurang dari hijau. Jumlahnya tiga puluh lima.",
+      "tanda": [
+       {
+        "kutip": "kelereng merah lebih banyak daripada kelereng kuning",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       }
+      ],
+      "tulis": [
+       "sesudah: M' 11, K' 10, H' 14 → 10 < 11 < 14 ✓"
+      ]
+     },
+     {
+      "narasi": "Hendra mengambil empat kelereng merah. Merah mula-mula lima belas. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "merah diambil empat"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "mula-mula: M 15, K 10, H 14 → ambil 4 M ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "17 butir",
+    "langkah": "D",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Opsi D: tujuh belas butir.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah merah mula-mula bisa tujuh belas? Kalau bisa, merah yang diambil, dan merah sekarang tiga belas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "M = 17 → M' = 13 ?"
+      ]
+     },
+     {
+      "narasi": "Keadaan sesudah: merah tiga belas, kuning delapan, hijau empat belas. Semua syarat terpenuhi dan jumlahnya tiga puluh lima.",
+      "tanda": [
+       {
+        "kutip": "tersisa menjadi 35 butir",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       "sesudah: M' 13, K' 8, H' 14 → total 35 ✓"
+      ]
+     },
+     {
+      "narasi": "Hendra mengambil empat kelereng merah. Merah mula-mula tujuh belas. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "merah diambil empat"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "mula-mula: M 17, K 8, H 14 → ambil 4 M ✓",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Warna diambil belum pasti",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menganggap warna yang diambil sudah pasti, sehingga ada jawaban yang terlewat atau ada angka yang salah dianggap benar.",
+      "tulis": [
+       {
+        "teks": "✗ anggap pasti merah diambil, atau pasti tidak",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ uji dua kasus: M diambil, M tak diambil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bagi jadi dua kasus",
+    "narasi": "Jadi jawabannya tiga belas, lima belas, dan tujuh belas butir.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang dan logika kasus. Tipsnya, kalau ada informasi yang belum pasti, bagi menjadi kasus lalu uji satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, C, D (13, 15, 17 butir)",
+        "warna": "biru"
+       },
+       "Konsep: peluang + pohon kasus",
+       {
+        "teks": "Tips: info belum pasti → uji tiap kasus",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

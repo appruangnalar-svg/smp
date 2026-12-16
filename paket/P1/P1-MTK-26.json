@@ -1,0 +1,254 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-26",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Jam Tidur Yohanes",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes tinggal di Ende dan Maria tinggal di Manado. Keduanya bersahabat pena. Menurut anjuran dokter, siswa SMP sebaiknya tidur paling sedikit 8 jam setiap malam. Yohanes mencatat lama tidurnya selama 12 malam berturut-turut, lalu mengirim catatan itu kepada Maria."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Catatan jam tidur Yohanes ditunjukkan pada diagram berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 470\"><rect width=\"900\" height=\"470\" fill=\"#DBEAFE\"/><text x=\"480\" y=\"40\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#475569\">JAM TIDUR YOHANES SETIAP MALAM</text><line x1=\"90\" y1=\"370\" x2=\"880\" y2=\"370\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"377\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">0</text><line x1=\"90\" y1=\"310\" x2=\"880\" y2=\"310\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"317\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">2</text><line x1=\"90\" y1=\"250\" x2=\"880\" y2=\"250\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"257\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">4</text><line x1=\"90\" y1=\"190\" x2=\"880\" y2=\"190\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"197\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">6</text><line x1=\"90\" y1=\"130\" x2=\"880\" y2=\"130\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"137\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">8</text><line x1=\"90\" y1=\"70\" x2=\"880\" y2=\"70\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"77\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><g id=\"h1\"><rect x=\"106\" y=\"160\" width=\"46\" height=\"210\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"129\" y=\"152\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"h2\"><rect x=\"170\" y=\"190\" width=\"46\" height=\"180\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"193\" y=\"182\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"h3\"><rect x=\"234\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"257\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"h4\"><rect x=\"298\" y=\"100\" width=\"46\" height=\"270\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"321\" y=\"92\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">9</text></g><g id=\"h5\"><rect x=\"362\" y=\"190\" width=\"46\" height=\"180\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"385\" y=\"182\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"h6\"><rect x=\"426\" y=\"160\" width=\"46\" height=\"210\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"449\" y=\"152\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"h7\"><rect x=\"490\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"513\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"h8\"><rect x=\"554\" y=\"220\" width=\"46\" height=\"150\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"577\" y=\"212\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">5</text></g><g id=\"h9\"><rect x=\"618\" y=\"100\" width=\"46\" height=\"270\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"641\" y=\"92\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">9</text></g><g id=\"h10\"><rect x=\"682\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"705\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"h11\"><rect x=\"746\" y=\"160\" width=\"46\" height=\"210\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"769\" y=\"152\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"h12\"><rect x=\"810\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"833\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><text x=\"129\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">1</text><text x=\"193\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">2</text><text x=\"257\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">3</text><text x=\"321\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">4</text><text x=\"385\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">5</text><text x=\"449\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">6</text><text x=\"513\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">7</text><text x=\"577\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">8</text><text x=\"641\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">9</text><text x=\"705\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">10</text><text x=\"769\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">11</text><text x=\"833\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">12</text><text x=\"30\" y=\"220\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#374151\" transform=\"rotate(-90 30 220)\">Jam tidur</text><text x=\"480\" y=\"448\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#374151\">Malam ke-</text><rect id=\"kelompok-1\" x=\"100\" y=\"60\" width=\"250\" height=\"310\" fill=\"none\"/><rect id=\"kelompok-2\" x=\"356\" y=\"60\" width=\"250\" height=\"310\" fill=\"none\"/><rect id=\"kelompok-3\" x=\"612\" y=\"60\" width=\"250\" height=\"310\" fill=\"none\"/></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Median jam tidur Yohanes selama 12 malam adalah ... .",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "7 jam"
+   },
+   {
+    "huruf": "B",
+    "teks": "7,5 jam"
+   },
+   {
+    "huruf": "C",
+    "teks": "8 jam"
+   },
+   {
+    "huruf": "D",
+    "teks": "7,33 jam"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Median = nilai tengah",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah median. Median ialah nilai tengah setelah data diurutkan dari yang terkecil.",
+      "tanda": [
+       {
+        "kutip": "Median jam tidur",
+        "alat": "lingkar",
+        "label": "MEDIAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "median = nilai tengah (data diurutkan)",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Datanya ada di diagram batang. Angka di atas batang adalah jam tidur Yohanes pada malam itu.",
+      "tanda": [
+       {
+        "svg": "h1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h12",
+        "alat": "sorot",
+        "label": "12 MALAM"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Urutkan data",
+    "langkah": "Hitung",
+    "ringkas": "Urutkan, cari tengah",
+    "narasi": "Kita urutkan datanya dulu, lalu cari nilai tengahnya.",
+    "butir": [
+     {
+      "narasi": "Kita baca semua nilai dari malam pertama sampai malam kedua belas. Tujuh, enam, delapan, sembilan, enam, tujuh, delapan, lima, sembilan, delapan, tujuh, delapan.",
+      "tanda": [
+       {
+        "svg": "kelompok-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-3",
+        "alat": "sorot",
+        "label": "12 DATA"
+       }
+      ],
+      "tulis": [
+       "7, 6, 8, 9, 6, 7, 8, 5, 9, 8, 7, 8"
+      ]
+     },
+     {
+      "narasi": "Sekarang urutkan dari yang terkecil. Lima, enam, enam, tujuh, tujuh, tujuh, delapan, delapan, delapan, delapan, sembilan, sembilan.",
+      "tulis": [
+       {
+        "teks": "5, 6, 6, 7, 7, 7, 8, 8, 8, 8, 9, 9",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak datanya dua belas, jumlahnya genap. Jadi mediannya adalah rata-rata dua data di tengah, yaitu data keenam dan data ketujuh.",
+      "tulis": [
+       "n = 12 (genap) → data ke-6 dan ke-7"
+      ]
+     },
+     {
+      "narasi": "Data keenam adalah tujuh, data ketujuh adalah delapan. Tujuh ditambah delapan dibagi dua, hasilnya tujuh koma lima.",
+      "tulis": [
+       "(7 + 8) ÷ 2 = 7,5",
+       {
+        "teks": "median = 7,5 jam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan median",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Tujuh jam hanya salah satu data tengah, belum nilai tengah yang sebenarnya.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "baru salah satu data tengah"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh koma lima jam sama dengan hasil hitungan kita. Ini mediannya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "tepat di tengah"
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan jam adalah nilai yang paling sering muncul. Itu modus, bukan median.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "itu modus"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh koma tiga tiga adalah hasil jumlah semua data dibagi dua belas. Itu rata-rata, bukan median.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu rata-rata"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Data genap, ada dua tengah",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, mengambil satu data saja sebagai median, padahal banyak datanya genap. Yang benar, ambil dua data tengah lalu cari rata-ratanya.",
+      "tulis": [
+       {
+        "teks": "✗ data genap, ambil satu data saja → 7",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ rata-rata dua data tengah → 7,5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Urutkan dulu!",
+    "narasi": "Jadi jawabannya B, tujuh koma lima jam.",
+    "butir": [
+     {
+      "narasi": "Konsepnya median untuk banyak data genap. Tipsnya, urutkan dulu, lalu rata-ratakan dua data tengah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 7,5 jam",
+        "warna": "biru"
+       },
+       "Konsep: median, banyak data genap",
+       {
+        "teks": "Tips: urutkan, lalu rata-rata dua data tengah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

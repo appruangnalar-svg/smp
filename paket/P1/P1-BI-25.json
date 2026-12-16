@@ -1,0 +1,234 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-25",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 25,
+ "subelemen": "Menentukan kerangka kronologis peristiwa",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Asal Mula Danau Kelimutu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Asal Mula Danau Kelimutu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#BAE6FD\"/><path id=\"gunung\" d=\"M30,300 L170,95 L410,95 L550,300z\" fill=\"#78716C\"/><ellipse id=\"danau-1\" cx=\"235\" cy=\"135\" rx=\"46\" ry=\"20\" fill=\"#0D9488\" stroke=\"#44403C\" stroke-width=\"3\"/><ellipse id=\"danau-2\" cx=\"335\" cy=\"135\" rx=\"46\" ry=\"20\" fill=\"#4ADE80\" stroke=\"#44403C\" stroke-width=\"3\"/><ellipse id=\"danau-3\" cx=\"285\" cy=\"190\" rx=\"52\" ry=\"22\" fill=\"#7F1D1D\" stroke=\"#44403C\" stroke-width=\"3\"/><rect y=\"270\" width=\"560\" height=\"30\" fill=\"#65A30D\"/></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu kala, di lereng gunung yang kini bernama Kelimutu di Ende, hidup seorang lelaki tua bernama Ata Bupu bersama istrinya. Mereka merawat dua anak yatim piatu, Nuwa dan Muri, seperti anak sendiri. Ata Bupu dikenal bijak dan penyayang. Setiap pagi Ata Bupu mengajak warga bergotong royong menggarap ladang. Karena itu, warga sangat menghormatinya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di kampung itu tinggal pula Ata Polo, lelaki yang pandai ilmu hitam. Ia iri karena warga lebih menghormati Ata Bupu. Karena iri, ia diam-diam menebar ilmu hitamnya di ladang warga. Tanaman pun layu dan panen gagal. Ia lalu menyebarkan kabar bahwa Ata Bupu pembawa bencana. Sebagian warga percaya dan mulai menjauhi Ata Bupu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ata Bupu sedih, tetapi ia tidak membalas. Bersama istri serta kedua anaknya, ia mendaki puncak gunung dan berdoa selama tiga hari. Pada hari ketiga, bumi bergetar. Di puncak itu terbentuk tiga cekungan besar yang terisi air. Ata Bupu dan istrinya melangkah ke cekungan pertama. Nuwa dan Muri melangkah ke cekungan kedua. Ata Polo yang menyusul untuk mengganggu terperosok ke cekungan ketiga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Warga kampung yang melihat kejadian itu sadar bahwa mereka salah menilai Ata Bupu. Mereka menyesal dan memohon maaf di tepi danau. Kini ketiga danau itu dikenal sebagai Danau Kelimutu. Warna airnya sering berubah, dan warga Ende percaya warna itu merupakan pertanda dari arwah mereka."
+   }
+  ],
+  "pertanyaan": "Bagaimana urutan kejadian sejak panen warga gagal hingga terbentuk tiga cekungan?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 150\"><rect width=\"800\" height=\"150\" fill=\"#fff\"/><g id=\"a-k1\"><rect x=\"10\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"96.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kabar bencana</text><text x=\"96.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tersebar</text></g><path d=\"M186,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"a-k2\"><rect x=\"212\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"298.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panen warga</text><text x=\"298.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">gagal</text></g><path d=\"M388,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"a-k3\"><rect x=\"414\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"500.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ata Bupu</text><text x=\"500.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">berdoa</text></g><path d=\"M590,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"a-k4\"><rect x=\"616\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"702.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Terbentuk tiga</text><text x=\"702.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cekungan</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 150\"><rect width=\"800\" height=\"150\" fill=\"#fff\"/><g id=\"b-k1\"><rect x=\"10\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"96.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panen warga</text><text x=\"96.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">gagal</text></g><path d=\"M186,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"b-k2\"><rect x=\"212\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"298.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kabar bencana</text><text x=\"298.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tersebar</text></g><path d=\"M388,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"b-k3\"><rect x=\"414\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"500.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ata Bupu</text><text x=\"500.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">berdoa</text></g><path d=\"M590,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"b-k4\"><rect x=\"616\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"702.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Terbentuk tiga</text><text x=\"702.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cekungan</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 150\"><rect width=\"800\" height=\"150\" fill=\"#fff\"/><g id=\"c-k1\"><rect x=\"10\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"96.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panen warga</text><text x=\"96.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">gagal</text></g><path d=\"M186,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"c-k2\"><rect x=\"212\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"298.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kabar bencana</text><text x=\"298.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tersebar</text></g><path d=\"M388,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"c-k3\"><rect x=\"414\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"500.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Terbentuk tiga</text><text x=\"500.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cekungan</text></g><path d=\"M590,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"c-k4\"><rect x=\"616\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"702.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ata Bupu</text><text x=\"702.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">berdoa</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 150\"><rect width=\"800\" height=\"150\" fill=\"#fff\"/><g id=\"d-k1\"><rect x=\"10\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"96.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panen warga</text><text x=\"96.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">gagal</text></g><path d=\"M186,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"d-k2\"><rect x=\"212\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"298.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kabar bencana</text><text x=\"298.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tersebar</text></g><path d=\"M388,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"d-k3\"><rect x=\"414\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"500.0\" y=\"56.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ata Bupu</text><text x=\"500.0\" y=\"82.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">membalas</text><text x=\"500.0\" y=\"108.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ata Polo</text></g><path d=\"M590,75 h22 m-10,-10 l10,10 -10,10\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3\"/><g id=\"d-k4\"><rect x=\"616\" y=\"20\" width=\"172\" height=\"110\" rx=\"12\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2\"/><text x=\"702.0\" y=\"68.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Terbentuk tiga</text><text x=\"702.0\" y=\"96.0\" font-size=\"23\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cekungan</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Urutkan kejadian",
+    "langkah": "Pahami",
+    "ringkas": "Paragraf kedua dan ketiga",
+    "narasi": "Kejadian dari panen gagal sampai terbentuknya cekungan ada di paragraf kedua dan ketiga.",
+    "butir": [
+     {
+      "narasi": "Pertama, ilmu hitam Ata Polo membuat tanaman layu dan panen warga gagal.",
+      "tanda": [
+       {
+        "kutip": "Tanaman pun layu dan panen gagal.",
+        "alat": "stabilo",
+        "label": "1"
+       }
+      ],
+      "tulis": [
+       "1. panen warga gagal"
+      ]
+     },
+     {
+      "narasi": "Setelah itu, Ata Polo menyebarkan kabar bahwa Ata Bupu pembawa bencana.",
+      "tanda": [
+       {
+        "kutip": "Ia lalu menyebarkan kabar bahwa Ata Bupu pembawa bencana.",
+        "alat": "stabilo",
+        "label": "2"
+       }
+      ],
+      "tulis": [
+       "2. kabar bencana tersebar"
+      ]
+     },
+     {
+      "narasi": "Ata Bupu tidak membalas. Ia mendaki dan berdoa. Pada hari ketiga bumi bergetar, lalu terbentuk tiga cekungan.",
+      "tanda": [
+       {
+        "kutip": "ia mendaki puncak gunung dan berdoa selama tiga hari.",
+        "alat": "stabilo",
+        "label": "3"
+       },
+       {
+        "kutip": "Di puncak itu terbentuk tiga cekungan besar yang terisi air.",
+        "alat": "stabilo",
+        "label": "4"
+       }
+      ],
+      "tulis": [
+       "3. Ata Bupu berdoa",
+       {
+        "teks": "4. terbentuk tiga cekungan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap bagan",
+    "langkah": "Opsi",
+    "ringkas": "Isi & urutan kotak",
+    "narasi": "Kita cocokkan setiap bagan dengan urutan dari teks.",
+    "butir": [
+     {
+      "narasi": "Bagan A: kabar bencana tersebar lebih dulu, baru panen gagal. Padahal kabar itu disebarkan sesudah panen gagal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "kabar sesudah panen gagal"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan B: panen gagal, kabar tersebar, Ata Bupu berdoa, lalu terbentuk tiga cekungan. Isi dan urutannya sesuai teks.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "sesuai urutan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan C: cekungan terbentuk sebelum Ata Bupu berdoa. Padahal cekungan baru terbentuk setelah doa selama tiga hari.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "cekungan muncul setelah doa"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan D: Ata Bupu membalas Ata Polo. Padahal di teks, Ata Bupu sedih tetapi tidak membalas.",
+      "tanda": [
+       {
+        "kutip": "Ata Bupu sedih, tetapi ia tidak membalas.",
+        "alat": "garis",
+        "label": "TIDAK MEMBALAS"
+       },
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "teks: ia tidak membalas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sebab dulu, akibat kemudian",
+    "narasi": "Ini jebakan di soal urutan.",
+    "butir": [
+     {
+      "narasi": "Kabar bencana terdengar seperti penyebab panen gagal, padahal kabar itu muncul sesudahnya. Isi kotak juga bisa diganti dengan kejadian yang tidak ada di teks.",
+      "tulis": [
+       {
+        "teks": "✗ kabar dulu, baru panen gagal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ gagal panen → kabar → doa → cekungan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek isi tiap kotak",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kerangka kronologis. Tipsnya, nomori kejadian di teks, lalu cocokkan isi setiap kotak, bukan hanya urutannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: urutan kronologis",
+       {
+        "teks": "Tips: nomori kejadian, cek isi kotak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

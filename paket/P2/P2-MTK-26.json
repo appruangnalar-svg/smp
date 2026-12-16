@@ -1,0 +1,286 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-26",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Langkah Harian Nabila",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nabila tinggal di Padang dan Tiur tinggal di Balige. Mereka berteman lewat aplikasi kebugaran dan sepakat mengikuti tantangan berjalan kaki. Setiap hari, aplikasi di ponsel Nabila mencatat jumlah langkahnya dalam satuan ribu langkah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiur memantau catatan Nabila selama 14 hari berturut-turut. Hasilnya ditampilkan pada diagram batang berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 460'><rect width='900' height='460' fill='#E0F2FE'/><text x='490' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>LANGKAH HARIAN NABILA SELAMA 14 HARI</text><line x1='90' y1='370' x2='880' y2='370' stroke='#93C5FD' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='320' x2='880' y2='320' stroke='#93C5FD' stroke-width='2'/><text x='78' y='328' font-size='22' text-anchor='end' fill='#475569'>2</text><line x1='90' y1='270' x2='880' y2='270' stroke='#93C5FD' stroke-width='2'/><text x='78' y='278' font-size='22' text-anchor='end' fill='#475569'>4</text><line x1='90' y1='220' x2='880' y2='220' stroke='#93C5FD' stroke-width='2'/><text x='78' y='228' font-size='22' text-anchor='end' fill='#475569'>6</text><line x1='90' y1='170' x2='880' y2='170' stroke='#93C5FD' stroke-width='2'/><text x='78' y='178' font-size='22' text-anchor='end' fill='#475569'>8</text><line x1='90' y1='120' x2='880' y2='120' stroke='#93C5FD' stroke-width='2'/><text x='78' y='128' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='70' x2='880' y2='70' stroke='#93C5FD' stroke-width='2'/><text x='78' y='78' font-size='22' text-anchor='end' fill='#475569'>12</text><g id=\"h1\"><rect x='100' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='120' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='120' y='398' font-size='22' text-anchor='middle' fill='#374151'>1</text><g id=\"h2\"><rect x='156' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='176' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='176' y='398' font-size='22' text-anchor='middle' fill='#374151'>2</text><g id=\"h3\"><rect x='212' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='232' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='232' y='398' font-size='22' text-anchor='middle' fill='#374151'>3</text><g id=\"h4\"><rect x='268' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='288' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='288' y='398' font-size='22' text-anchor='middle' fill='#374151'>4</text><g id=\"h5\"><rect x='324' y='245' width='40' height='125' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='344' y='237' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>5</text></g><text x='344' y='398' font-size='22' text-anchor='middle' fill='#374151'>5</text><g id=\"h6\"><rect x='380' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='400' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='400' y='398' font-size='22' text-anchor='middle' fill='#374151'>6</text><g id=\"h7\"><rect x='436' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='456' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='456' y='398' font-size='22' text-anchor='middle' fill='#374151'>7</text><g id=\"h8\"><rect x='492' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='512' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='512' y='398' font-size='22' text-anchor='middle' fill='#374151'>8</text><g id=\"h9\"><rect x='548' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='568' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='568' y='398' font-size='22' text-anchor='middle' fill='#374151'>9</text><g id=\"h10\"><rect x='604' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='624' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='624' y='398' font-size='22' text-anchor='middle' fill='#374151'>10</text><g id=\"h11\"><rect x='660' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='680' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='680' y='398' font-size='22' text-anchor='middle' fill='#374151'>11</text><g id=\"h12\"><rect x='716' y='95' width='40' height='275' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='736' y='87' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>11</text></g><text x='736' y='398' font-size='22' text-anchor='middle' fill='#374151'>12</text><g id=\"h13\"><rect x='772' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='792' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='792' y='398' font-size='22' text-anchor='middle' fill='#374151'>13</text><g id=\"h14\"><rect x='828' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='848' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='848' y='398' font-size='22' text-anchor='middle' fill='#374151'>14</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Langkah (ribu)</text><text x='484' y='440' font-size='24' font-weight='700' text-anchor='middle' fill='#374151'>Hari ke-</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Dalam 14 hari tersebut, Nabila paling sering berjalan sebanyak ... per hari.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5.000 langkah"
+   },
+   {
+    "huruf": "B",
+    "teks": "7.000 langkah"
+   },
+   {
+    "huruf": "C",
+    "teks": "8.000 langkah"
+   },
+   {
+    "huruf": "D",
+    "teks": "11.000 langkah"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Paling sering = modus",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Paling sering artinya nilai yang paling banyak muncul. Dalam statistika disebut modus.",
+      "tanda": [
+       {
+        "kutip": "paling sering",
+        "alat": "lingkar",
+        "label": "MODUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "paling sering = modus (muncul terbanyak)",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan satuannya. Angka pada diagram dalam ribu langkah.",
+      "tanda": [
+       {
+        "kutip": "satuan ribu langkah",
+        "alat": "stabilo",
+        "label": "SATUAN"
+       }
+      ],
+      "tulis": [
+       "angka 8 di diagram = 8.000 langkah"
+      ]
+     },
+     {
+      "narasi": "Datanya ada di diagram batang. Ada empat belas batang, satu batang untuk setiap hari.",
+      "tanda": [
+       {
+        "svg": "h1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h14",
+        "alat": "sorot",
+        "label": "14 HARI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung kemunculan",
+    "langkah": "Hitung",
+    "ringkas": "Turus tiap nilai",
+    "narasi": "Kita hitung berapa kali setiap nilai muncul.",
+    "butir": [
+     {
+      "narasi": "Delapan ribu langkah muncul pada hari kedua, keempat, ketujuh, dan kesepuluh. Empat kali.",
+      "tanda": [
+       {
+        "svg": "h2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h4",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h7",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h10",
+        "alat": "sorot",
+        "label": "8 RIBU: 4×"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "8 → 4 kali",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh ribu muncul tiga kali. Enam ribu juga muncul tiga kali.",
+      "tanda": [
+       {
+        "svg": "h3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h8",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h11",
+        "alat": "sorot",
+        "label": "7 RIBU: 3×"
+       }
+      ],
+      "tulis": [
+       "7 → 3 kali · 6 → 3 kali"
+      ]
+     },
+     {
+      "narasi": "Sembilan ribu muncul dua kali. Lima ribu dan sebelas ribu masing-masing hanya sekali.",
+      "tulis": [
+       "9 → 2 kali",
+       "5 dan 11 → 1 kali"
+      ]
+     },
+     {
+      "narasi": "Yang paling sering muncul adalah delapan ribu langkah.",
+      "tulis": [
+       {
+        "teks": "modus = 8 ribu = 8.000 langkah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Tertinggi ≠ tersering",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Lima ribu adalah nilai terkecil, hanya muncul sekali.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "terkecil, muncul 1 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh ribu muncul tiga kali. Itu cukup banyak, tapi masih kalah dari delapan ribu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "muncul 3 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan ribu muncul empat kali, paling sering.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "muncul 4 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelas ribu adalah batang tertinggi, tapi hanya muncul sekali.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tertinggi, bukan tersering"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tersering ≠ tertinggi",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih batang tertinggi. Padahal yang ditanya nilai yang paling sering muncul.",
+      "tulis": [
+       {
+        "teks": "✗ batang tertinggi = 11 ribu",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ modus = nilai yang muncul terbanyak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Buat turus",
+    "narasi": "Jadi jawabannya C, delapan ribu langkah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya modus. Tipsnya, buat turus untuk setiap nilai supaya tidak ada yang terlewat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 8.000 langkah",
+        "warna": "biru"
+       },
+       "Konsep: modus",
+       {
+        "teks": "Tips: buat turus tiap nilai",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-29",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 29,
+ "subelemen": "Menyusun kesimpulan berdasarkan unsur pendukung",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Malam Sunyi di Denpasar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Malam Sunyi di Denpasar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Besok adalah hari Nyepi. Rizky menginap di rumah Wayan di Denpasar karena ibunya, seorang perawat, harus berjaga di rumah sakit. Rizky beragama Islam, sedangkan keluarga Wayan beragama Hindu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Wayan menjelaskan bahwa pada hari Nyepi warga tidak bekerja, tidak bepergian, tidak menyalakan api atau lampu, dan tidak mencari hiburan. Ia juga berkata bahwa pecalang, petugas keamanan adat, berjaga agar aturan itu dipatuhi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu Rizky berpesan agar Rizky menghormati semua aturan di rumah sahabatnya itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Nyepi pasti membosankan,” keluh Rizky. “Lalu kita ngapain seharian?”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Wayan tersenyum. “Kita makan, mengobrol, dan beristirahat. Aturan Nyepi berlaku untuk semua orang di Bali, termasuk kamu.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rizky pun menurut. Malam itu ia mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Sepanjang malam, Denpasar terasa sunyi. Tidak ada suara musik dan tidak ada cahaya lampu dari jalan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keesokan paginya, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 450\"><rect width=\"900\" height=\"450\" rx=\"22\" fill=\"#BAE6FD\"/><circle cx=\"790\" cy=\"80\" r=\"42\" fill=\"#FDE68A\"/><rect y=\"230\" width=\"900\" height=\"30\" fill=\"#D6D3D1\"/><g id=\"jalan-sepi\"><rect y=\"260\" width=\"900\" height=\"190\" fill=\"#9CA3AF\"/><rect x=\"60\" y=\"400\" width=\"90\" height=\"10\" fill=\"#F8FAFC\"/><rect x=\"260\" y=\"400\" width=\"90\" height=\"10\" fill=\"#F8FAFC\"/><rect x=\"760\" y=\"400\" width=\"90\" height=\"10\" fill=\"#F8FAFC\"/></g><g id=\"rizky-mengintip\"><circle cx=\"175\" cy=\"112\" r=\"32\" fill=\"#FCD9B6\"/><path d=\"M143,106 q32,-40 64,0 q-32,-10 -64,0z\" fill=\"#3F2A1D\"/><circle cx=\"164\" cy=\"116\" r=\"4\" fill=\"#111\"/><circle cx=\"186\" cy=\"116\" r=\"4\" fill=\"#111\"/></g><g id=\"pagar\"><rect x=\"40\" y=\"160\" width=\"270\" height=\"14\" fill=\"#92400E\"/><rect x=\"40\" y=\"205\" width=\"270\" height=\"14\" fill=\"#92400E\"/><rect x=\"50\" y=\"135\" width=\"18\" height=\"115\" fill=\"#B45309\"/><rect x=\"105\" y=\"135\" width=\"18\" height=\"115\" fill=\"#B45309\"/><rect x=\"160\" y=\"135\" width=\"18\" height=\"115\" fill=\"#B45309\"/><rect x=\"215\" y=\"135\" width=\"18\" height=\"115\" fill=\"#B45309\"/><rect x=\"270\" y=\"135\" width=\"18\" height=\"115\" fill=\"#B45309\"/></g><g id=\"pecalang\"><rect x=\"508\" y=\"178\" width=\"24\" height=\"76\" rx=\"11\" fill=\"#FCD9B6\"/><rect x=\"588\" y=\"178\" width=\"24\" height=\"76\" rx=\"11\" fill=\"#FCD9B6\"/><rect x=\"530\" y=\"170\" width=\"60\" height=\"90\" rx=\"16\" fill=\"#F8FAFC\" stroke=\"#A8A29E\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"138\" r=\"28\" fill=\"#FCD9B6\"/><path d=\"M528,130 q32,-44 64,0 q-32,-12 -64,0z\" fill=\"#111827\"/><rect x=\"530\" y=\"124\" width=\"60\" height=\"8\" fill=\"#DC2626\"/><circle cx=\"550\" cy=\"142\" r=\"4\" fill=\"#111\"/><circle cx=\"570\" cy=\"142\" r=\"4\" fill=\"#111\"/><rect x=\"540\" y=\"340\" width=\"16\" height=\"40\" fill=\"#FCD9B6\"/><rect x=\"564\" y=\"340\" width=\"16\" height=\"40\" fill=\"#FCD9B6\"/><g id=\"kain-poleng\"><rect x=\"526\" y=\"250\" width=\"17\" height=\"30\" fill=\"#111827\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"543\" y=\"250\" width=\"17\" height=\"30\" fill=\"#F8FAFC\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"560\" y=\"250\" width=\"17\" height=\"30\" fill=\"#111827\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"577\" y=\"250\" width=\"17\" height=\"30\" fill=\"#F8FAFC\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"526\" y=\"280\" width=\"17\" height=\"30\" fill=\"#F8FAFC\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"543\" y=\"280\" width=\"17\" height=\"30\" fill=\"#111827\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"560\" y=\"280\" width=\"17\" height=\"30\" fill=\"#F8FAFC\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"577\" y=\"280\" width=\"17\" height=\"30\" fill=\"#111827\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"526\" y=\"310\" width=\"17\" height=\"30\" fill=\"#111827\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"543\" y=\"310\" width=\"17\" height=\"30\" fill=\"#F8FAFC\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"560\" y=\"310\" width=\"17\" height=\"30\" fill=\"#111827\" stroke=\"#6B7280\" stroke-width=\"1\"/><rect x=\"577\" y=\"310\" width=\"17\" height=\"30\" fill=\"#F8FAFC\" stroke=\"#6B7280\" stroke-width=\"1\"/></g></g><text x=\"450\" y=\"434\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1F2937\">Gambar 1</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Kenapa rumah sakit tetap buka, Wayan?” tanya Rizky."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Karena pasien tetap perlu dirawat. Layanan darurat memang boleh berjalan,” jawab Wayan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam harinya, mereka duduk di halaman. Langit penuh bintang."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 450\"><rect width=\"900\" height=\"450\" rx=\"22\" fill=\"#0F172A\"/><g id=\"bintang\"><circle cx=\"80\" cy=\"40\" r=\"4\" fill=\"#FDE68A\"/><circle cx=\"170\" cy=\"90\" r=\"3\" fill=\"#FDE68A\"/><circle cx=\"260\" cy=\"30\" r=\"5\" fill=\"#FDE68A\"/><circle cx=\"350\" cy=\"70\" r=\"3\" fill=\"#FDE68A\"/><circle cx=\"440\" cy=\"40\" r=\"4\" fill=\"#FDE68A\"/><circle cx=\"520\" cy=\"110\" r=\"3\" fill=\"#FDE68A\"/><circle cx=\"600\" cy=\"50\" r=\"5\" fill=\"#FDE68A\"/><circle cx=\"690\" cy=\"90\" r=\"4\" fill=\"#FDE68A\"/><circle cx=\"770\" cy=\"40\" r=\"3\" fill=\"#FDE68A\"/><circle cx=\"830\" cy=\"120\" r=\"4\" fill=\"#FDE68A\"/><circle cx=\"470\" cy=\"160\" r=\"3\" fill=\"#FDE68A\"/><circle cx=\"720\" cy=\"170\" r=\"3\" fill=\"#FDE68A\"/></g><rect y=\"370\" width=\"900\" height=\"80\" fill=\"#1C1917\"/><g id=\"rumah\"><rect x=\"40\" y=\"150\" width=\"340\" height=\"220\" fill=\"#44403C\"/><polygon points=\"20,150 210,60 400,150\" fill=\"#292524\"/><rect x=\"170\" y=\"270\" width=\"60\" height=\"100\" fill=\"#292524\"/><g id=\"jendela-gelap\"><rect x=\"75\" y=\"195\" width=\"80\" height=\"80\" fill=\"#020617\" stroke=\"#A8A29E\" stroke-width=\"6\"/><rect x=\"265\" y=\"195\" width=\"80\" height=\"80\" fill=\"#020617\" stroke=\"#A8A29E\" stroke-width=\"6\"/></g></g><g id=\"wayan\"><ellipse cx=\"560\" cy=\"362\" rx=\"46\" ry=\"14\" fill=\"#334155\"/><rect x=\"534\" y=\"292\" width=\"52\" height=\"70\" rx=\"16\" fill=\"#F59E0B\"/><line x1=\"580\" y1=\"305\" x2=\"612\" y2=\"250\" stroke=\"#FCD9B6\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"560\" cy=\"258\" r=\"26\" fill=\"#FCD9B6\"/><path d=\"M534,252 q26,-38 52,0 q-26,-8 -52,0z\" fill=\"#111827\"/><circle cx=\"551\" cy=\"256\" r=\"3\" fill=\"#111\"/><circle cx=\"569\" cy=\"256\" r=\"3\" fill=\"#111\"/></g><g id=\"rizky\"><ellipse cx=\"720\" cy=\"362\" rx=\"46\" ry=\"14\" fill=\"#334155\"/><rect x=\"694\" y=\"292\" width=\"52\" height=\"70\" rx=\"16\" fill=\"#38BDF8\"/><line x1=\"740\" y1=\"305\" x2=\"772\" y2=\"250\" stroke=\"#FCD9B6\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"720\" cy=\"258\" r=\"26\" fill=\"#FCD9B6\"/><path d=\"M694,252 q26,-38 52,0 q-26,-8 -52,0z\" fill=\"#111827\"/><circle cx=\"711\" cy=\"256\" r=\"3\" fill=\"#111\"/><circle cx=\"729\" cy=\"256\" r=\"3\" fill=\"#111\"/></g><text x=\"450\" y=\"426\" font-size=\"28\" text-anchor=\"middle\" fill=\"#E2E8F0\">Gambar 2</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Indah sekali!” seru Rizky."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Karena tidak ada lampu kota, bintangnya tampak jelas,” kata Wayan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rizky tersenyum. “Kukira Nyepi itu membosankan. Ternyata hari ini membuat kita tenang dan bisa merenung.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Itulah tujuan Nyepi,” jawab Wayan."
+   }
+  ],
+  "pertanyaan": "Apa kesimpulan yang tepat berdasarkan cerita? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Semua warga dilarang keluar rumah dalam keadaan apa pun."
+   },
+   {
+    "huruf": "B",
+    "teks": "Warga yang berbeda agama saling menghormati pelaksanaan Nyepi."
+   },
+   {
+    "huruf": "C",
+    "teks": "Hanya umat Hindu yang wajib mengikuti aturan Nyepi."
+   },
+   {
+    "huruf": "D",
+    "teks": "Layanan penting seperti rumah sakit tetap berjalan saat Nyepi."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari bukti",
+    "langkah": "Pahami",
+    "ringkas": "Kumpulkan bukti cerita",
+    "narasi": "Kesimpulan harus didukung bukti dari cerita. Kita cari buktinya.",
+    "butir": [
+     {
+      "narasi": "Wayan berkata aturan Nyepi berlaku untuk semua orang di Bali, dan Rizky pun menurut.",
+      "tanda": [
+       {
+        "kutip": "Aturan Nyepi berlaku untuk semua orang di Bali, termasuk kamu.",
+        "alat": "stabilo",
+        "label": "ATURAN UMUM"
+       },
+       {
+        "kutip": "Rizky pun menurut.",
+        "alat": "garis",
+        "label": "MENURUT"
+       }
+      ],
+      "tulis": [
+       "aturan Nyepi → semua orang"
+      ]
+     },
+     {
+      "narasi": "Wayan juga menjelaskan, layanan darurat boleh berjalan karena pasien tetap perlu dirawat.",
+      "tanda": [
+       {
+        "kutip": "Karena pasien tetap perlu dirawat. Layanan darurat memang boleh berjalan,",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "rumah sakit tetap buka",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Kata 'semua' & 'hanya'",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A memakai frasa dalam keadaan apa pun. Terlalu mutlak, sebab rumah sakit tetap buka dan ibu Rizky berjaga di sana.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "terlalu mutlak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, saling menghormati. Rizky beragama Islam, keluarga Wayan beragama Hindu, tetapi Rizky menurut dan mematikan ponselnya. Kesimpulan ini didukung cerita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Rizky menurut aturan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, hanya umat Hindu. Bertentangan, karena Wayan berkata aturan berlaku untuk semua orang di Bali.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, layanan penting tetap berjalan. Sesuai ucapan Wayan tentang rumah sakit, dan ibu Rizky yang berjaga.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "layanan darurat berjalan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Waspadai kata mutlak",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Frasa dalam keadaan apa pun dan kata hanya terlihat meyakinkan, tetapi cerita punya bukti yang berlawanan.",
+      "tulis": [
+       {
+        "teks": "✗ kata mutlak langsung dianggap benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek: ada bukti yang berlawanan?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kesimpulan butuh bukti",
+    "narasi": "Jadi jawabannya opsi B dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyusun kesimpulan dari unsur pendukung cerita. Tipsnya, cari ucapan dan tindakan tokoh sebagai bukti, lalu waspadai kata mutlak.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan D",
+        "warna": "biru"
+       },
+       "Konsep: kesimpulan dari unsur cerita",
+       {
+        "teks": "Tips: cari bukti, waspadai kata mutlak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

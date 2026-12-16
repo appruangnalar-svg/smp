@@ -1,0 +1,315 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-08",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 8,
+ "subelemen": "Menjelaskan hubungan logis informasi antarteks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Berjalan Kaki atau Bersepeda ke Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Berjalan Kaki atau Bersepeda ke Sekolah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 1: Berjalan Kaki ke Sekolah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berjalan kaki ke sekolah adalah kebiasaan sederhana yang bermanfaat. Anak usia sekolah dianjurkan bergerak aktif minimal 60 menit setiap hari. Berjalan kaki membantu siswa memenuhi anjuran itu tanpa alat tambahan. Siswa yang rumahnya kurang dari 1 kilometer dari sekolah dapat tiba dalam waktu sekitar 15 menit. Selama perjalanan, siswa dapat mengobrol dengan teman dan mengenal lingkungan sekitar. Kebiasaan ini juga membuat tubuh terasa segar dan siap belajar saat siswa tiba di kelas. Berjalan kaki juga tidak menambah biaya karena siswa tidak membutuhkan bahan bakar atau tempat parkir. Namun, siswa harus berjalan di trotoar dan menyeberang di tempat yang aman. Jika banyak siswa berjalan kaki, jumlah kendaraan di sekitar sekolah berkurang dan udara menjadi lebih bersih. Karena itu, siswa yang tinggal dekat dengan sekolah sebaiknya berjalan kaki."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 2: Bersepeda ke Sekolah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bersepeda cocok bagi siswa yang rumahnya agak jauh dari sekolah. Jarak sekitar 3 kilometer dapat ditempuh dalam waktu sekitar 15 menit dengan kecepatan sedang. Jika berjalan kaki, waktu yang dibutuhkan jauh lebih lama. Bersepeda melatih otot kaki dan jantung sehingga siswa menjadi lebih bugar. Selain itu, bersepeda melatih siswa untuk disiplin, mandiri, dan mengatur waktu keberangkatan dengan baik. Biaya yang dikeluarkan juga kecil karena sepeda tidak memerlukan bahan bakar. Meski begitu, siswa harus memakai helm, memeriksa rem, dan menggunakan jalur sepeda jika tersedia. Sepeda juga perlu diparkir di tempat yang aman agar tidak hilang. Jika semakin banyak siswa bersepeda, jumlah kendaraan bermotor di sekitar sekolah berkurang dan kemacetan menurun. Oleh karena itu, siswa yang tinggal agak jauh dari sekolah sebaiknya mencoba bersepeda ke sekolah."
+   }
+  ],
+  "pertanyaan": "Bagaimana hubungan informasi antara Teks 1 dan Teks 2? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi kedua teks!",
+  "pernyataan": [
+   "Kedua teks menyarankan jarak rumah ke sekolah yang sama untuk cara berangkat yang dibahas.",
+   "Kedua teks menyebut berkurangnya kendaraan di sekitar sekolah sebagai dampak baik dari kebiasaan yang dibahas.",
+   "Kedua teks menyebut bahwa cara berangkat yang dibahas tidak memerlukan bahan bakar."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu kedua teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan dua teks",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Soal ini menanyakan hubungan informasi antara Teks satu dan Teks dua. Jadi setiap pernyataan harus dicek di kedua teks.",
+      "tanda": [
+       {
+        "kutip": "hubungan informasi antara Teks 1 dan Teks 2",
+        "alat": "stabilo",
+        "label": "ANTARTEKS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cek DUA teks, bukan satu saja",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau kedua teks mendukungnya. Kalau salah satu teks tidak mendukung atau bertentangan, pernyataan salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = Teks 1 DAN Teks 2 mendukung",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = ada teks yang tak cocok",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Jaraknya sama?",
+    "narasi": "Pernyataan satu: kedua teks menyarankan jarak rumah yang sama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jarak rumah yang cocok menurut Teks satu, dan berapa menurut Teks dua?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu cocok untuk rumah yang kurang dari satu kilometer. Teks dua menyebut jarak sekitar tiga kilometer.",
+      "tanda": [
+       {
+        "kutip": "rumahnya kurang dari 1 kilometer dari sekolah",
+        "alat": "stabilo",
+        "label": "TEKS 1"
+       },
+       {
+        "kutip": "Jarak sekitar 3 kilometer",
+        "alat": "stabilo",
+        "label": "TEKS 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Teks 1: < 1 km",
+        "warna": "biru"
+       },
+       {
+        "teks": "Teks 2: ± 3 km",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Jaraknya berbeda. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "kurang dari 1 km vs 3 km"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Kendaraan berkurang?",
+    "narasi": "Pernyataan dua: kedua teks menyebut kendaraan di sekitar sekolah berkurang sebagai dampak baik.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Teks satu dan Teks dua sama-sama menyebut jumlah kendaraan berkurang?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyebut jumlah kendaraan di sekitar sekolah berkurang. Teks dua juga menyebut kendaraan bermotor berkurang dan kemacetan menurun.",
+      "tanda": [
+       {
+        "kutip": "jumlah kendaraan di sekitar sekolah berkurang",
+        "alat": "stabilo",
+        "label": "TEKS 1"
+       },
+       {
+        "kutip": "jumlah kendaraan bermotor di sekitar sekolah berkurang",
+        "alat": "stabilo",
+        "label": "TEKS 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Teks 1 ✓ kendaraan berkurang",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Teks 2 ✓ kendaraan berkurang",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua teks sama. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "kedua teks menyebutnya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Bahan bakar?",
+    "narasi": "Pernyataan tiga: kedua teks menyebut cara berangkat itu tidak memerlukan bahan bakar.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kedua teks sama-sama menyebut tidak perlu bahan bakar?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyebut siswa tidak membutuhkan bahan bakar. Teks dua menyebut sepeda tidak memerlukan bahan bakar. Kata yang dipakai berbeda, tapi maknanya sama.",
+      "tanda": [
+       {
+        "kutip": "siswa tidak membutuhkan bahan bakar atau tempat parkir",
+        "alat": "stabilo",
+        "label": "TEKS 1"
+       },
+       {
+        "kutip": "sepeda tidak memerlukan bahan bakar",
+        "alat": "stabilo",
+        "label": "TEKS 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "membutuhkan = memerlukan (sama makna)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua teks mendukung. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "sama-sama tanpa bahan bakar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Angka sama, jarak beda",
+    "narasi": "Pernyataan satu paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kedua teks sama-sama menyebut waktu sekitar lima belas menit. Tapi jaraknya berbeda jauh, karena bersepeda menempuh jarak lebih panjang dalam waktu yang sama.",
+      "tulis": [
+       {
+        "teks": "✗ sama-sama 15 menit → jarak sama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek jaraknya: 1 km vs 3 km",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek di kedua teks",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan informasi antarteks. Tipsnya, buat catatan kecil untuk tiap teks, lalu cocokkan satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: hubungan informasi antarteks",
+       {
+        "teks": "Tips: catat Teks 1 dan Teks 2, lalu cocokkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

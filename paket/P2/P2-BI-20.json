@@ -1,0 +1,148 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-20",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 20,
+ "subelemen": "Menyimpulkan perbedaan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": ["Benar", "Salah"],
+ "kunci": ["Salah", "Benar", "Benar"],
+ "judul": "Rudy dan Pesawat dari Parepare",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Rudy dan Pesawat dari Parepare"},
+   {"tipe": "paragraf", "teks": "Bacharuddin Jusuf Habibie lahir di Parepare, Sulawesi Selatan, pada 25 Juni 1936. Keluarganya memanggilnya Rudy. Ayahnya, Alwi Abdul Jalil Habibie, adalah seorang ahli pertanian. Ibunya, R.A. Tuti Marini Puspowardojo, berasal dari Yogyakarta."},
+   {"tipe": "paragraf", "teks": "Sejak kecil, Rudy gemar membaca dan senang berkuda. Setiap ada pesawat melintas di langit Parepare, ia berhenti bermain. Ia menengadah sampai suara mesinnya menghilang."},
+   {"tipe": "paragraf", "teks": "“Ayah, bagaimana pesawat bisa terbang?” tanya Rudy suatu sore. Ayahnya tidak langsung menjawab. Ia mengambil selembar kertas dan mengajak Rudy melipatnya menjadi pesawat-pesawatan."},
+   {"tipe": "paragraf", "teks": "“Kalau ingin tahu, coba dulu, lalu amati,” kata Ayah dengan sabar. Rudy menerbangkan kertas itu berkali-kali. Setiap kali jatuh, ia memperbaiki lipatannya tanpa mengeluh. Kakaknya justru cepat bosan dan memilih bermain di halaman."},
+   {"tipe": "paragraf", "teks": "Ayah Rudy lebih suka mengajak anak-anaknya mencoba sendiri daripada langsung memberi jawaban. Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh."},
+   {"tipe": "paragraf", "teks": "Pada usia empat belas tahun, Rudy kehilangan ayahnya. Keluarga mereka lalu pindah ke Bandung. Rudy belajar semakin giat dan tidak melupakan cita-citanya."},
+   {"tipe": "paragraf", "teks": "Cita-cita itu akhirnya terwujud. Rudy belajar teknik penerbangan di Jerman dan menjadi ahli pesawat terbang. Pada 10 Agustus 1995, pesawat N250 rancangan IPTN yang digagasnya terbang perdana di Bandung. Tanggal itu kini diperingati sebagai Hari Kebangkitan Teknologi Nasional."},
+   {"tipe": "paragraf", "teks": "Dari langit Parepare, perjalanan panjang Habibie dimulai."}
+  ],
+  "pertanyaan": "Bagaimana perbedaan sifat tokoh-tokoh dalam cerita tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan sifat tokoh yang sesuai!",
+  "pernyataan": [
+   "Ayah Rudy lebih suka langsung memberi jawaban, sedangkan Rudy lebih suka mencoba sendiri.",
+   "Rudy gigih memperbaiki lipatan kertasnya, sedangkan kakaknya mudah bosan.",
+   "Ayah Rudy sabar membimbing, sedangkan Rudy memiliki rasa ingin tahu yang besar."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka", "judul": "Soal nomor 20", "langkah": "Soal", "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [{"jeda": 7, "narasi": ""}]
+   },
+   {
+    "jenis": "baca", "judul": "Cara mengenali sifat", "langkah": "Pahami", "ringkas": "Ucapan & perbuatan",
+    "narasi": "Sifat tokoh bisa dilihat dari ucapan, perbuatan, dan cara tokoh bersikap.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau kedua bagiannya, untuk tokoh pertama dan tokoh kedua, sesuai teks. Kalau satu bagian saja salah, pernyataannya salah.",
+      "tulis": [
+       {"teks": "BENAR = kedua sifat sesuai teks", "warna": "hijau"},
+       {"teks": "SALAH = ada bagian yang tidak sesuai", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan", "judul": "Pernyataan 1", "langkah": "P1", "ringkas": "Ayah langsung menjawab?",
+    "narasi": "Pernyataan satu: ayah Rudy lebih suka langsung memberi jawaban, sedangkan Rudy lebih suka mencoba sendiri.",
+    "sasaran": {"pernyataan": 1},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah ayah Rudy langsung menjawab pertanyaan anaknya?",
+      "tanda": [{"pernyataan": 1, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Saat Rudy bertanya, ayahnya tidak langsung menjawab. Ayah mengajak Rudy mencoba sendiri.",
+      "tanda": [
+       {"kutip": "Ayahnya tidak langsung menjawab.", "alat": "stabilo", "label": "AYAH TIDAK LANGSUNG"},
+       {"kutip": "lebih suka mengajak anak-anaknya mencoba sendiri", "alat": "garis", "label": "CARA AYAH"}
+      ]
+     },
+     {
+      "narasi": "Bagian tentang ayah tidak sesuai. Jadi pernyataan satu: salah.",
+      "tanda": [{"jawab": 1, "label": "Salah", "catatan": "ayah tidak langsung menjawab"}]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan", "judul": "Pernyataan 2", "langkah": "P2", "ringkas": "Gigih vs mudah bosan",
+    "narasi": "Pernyataan dua: Rudy gigih memperbaiki lipatan kertasnya, sedangkan kakaknya mudah bosan.",
+    "sasaran": {"pernyataan": 2},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana sikap Rudy dan kakaknya saat kertas terus jatuh?",
+      "tanda": [{"pernyataan": 2, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Rudy memperbaiki lipatannya tanpa mengeluh. Kakaknya cepat bosan dan memilih bermain.",
+      "tanda": [
+       {"kutip": "ia memperbaiki lipatannya tanpa mengeluh", "alat": "stabilo", "label": "RUDY GIGIH"},
+       {"kutip": "Kakaknya justru cepat bosan dan memilih bermain di halaman.", "alat": "stabilo", "label": "KAKAK BOSAN"}
+      ]
+     },
+     {
+      "narasi": "Kedua bagian sesuai. Jadi pernyataan dua: benar.",
+      "tanda": [{"jawab": 2, "label": "Benar", "catatan": "Rudy gigih, kakak bosan"}]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan", "judul": "Pernyataan 3", "langkah": "P3", "ringkas": "Sabar vs ingin tahu",
+    "narasi": "Pernyataan tiga: ayah Rudy sabar membimbing, sedangkan Rudy memiliki rasa ingin tahu yang besar.",
+    "sasaran": {"pernyataan": 3},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti ayah sabar dan Rudy ingin tahu?",
+      "tanda": [{"pernyataan": 3, "alat": "sorot"}]
+     },
+     {
+      "narasi": "Ayah berbicara dengan sabar. Rudy sendiri yang bertanya bagaimana pesawat bisa terbang.",
+      "tanda": [
+       {"kutip": "kata Ayah dengan sabar", "alat": "stabilo", "label": "AYAH SABAR"},
+       {"kutip": "bagaimana pesawat bisa terbang?", "alat": "stabilo", "label": "RUDY INGIN TAHU"}
+      ]
+     },
+     {
+      "narasi": "Kedua bagian sesuai. Jadi pernyataan tiga: benar.",
+      "tanda": [{"jawab": 3, "label": "Benar", "catatan": "ayah sabar, Rudy ingin tahu"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan", "judul": "Awas jebakan", "langkah": "Jebakan", "ringkas": "Satu bagian salah",
+    "narasi": "Pernyataan satu menjebak.",
+    "butir": [
+     {
+      "narasi": "Bagian kedua, Rudy suka mencoba sendiri, memang benar. Tetapi bagian tentang ayah salah. Satu bagian salah sudah membuat seluruh pernyataan salah.",
+      "tulis": [
+       {"teks": "✗ satu bagian benar → pernyataan benar", "warna": "merah"},
+       {"teks": "✓ kedua bagian harus benar", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab", "judul": "Jawaban", "langkah": "Jawaban", "ringkas": "Bukti dari perbuatan tokoh",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbedaan watak tokoh. Tipsnya, cari bukti dari ucapan dan perbuatan setiap tokoh, lalu periksa kedua bagian pernyataan.",
+      "tulis": [
+       {"teks": "Jawaban: S · B · B", "warna": "biru"},
+       "Konsep: watak tokoh",
+       {"teks": "Tips: cek kedua bagian pernyataan", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

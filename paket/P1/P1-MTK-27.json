@@ -1,0 +1,473 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-27",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Jam Tidur dan Anjuran Dokter",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes tinggal di Ende dan Maria tinggal di Manado. Keduanya bersahabat pena. Menurut anjuran dokter, siswa SMP sebaiknya tidur paling sedikit 8 jam setiap malam. Yohanes mencatat lama tidurnya selama 12 malam berturut-turut, lalu mengirim catatan itu kepada Maria."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Catatan jam tidur Yohanes ditunjukkan pada diagram berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 470\"><rect width=\"900\" height=\"470\" fill=\"#DBEAFE\"/><text x=\"480\" y=\"40\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#475569\">JAM TIDUR YOHANES SETIAP MALAM</text><line x1=\"90\" y1=\"370\" x2=\"880\" y2=\"370\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"377\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">0</text><line x1=\"90\" y1=\"310\" x2=\"880\" y2=\"310\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"317\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">2</text><line x1=\"90\" y1=\"250\" x2=\"880\" y2=\"250\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"257\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">4</text><line x1=\"90\" y1=\"190\" x2=\"880\" y2=\"190\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"197\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">6</text><line x1=\"90\" y1=\"130\" x2=\"880\" y2=\"130\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"137\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">8</text><line x1=\"90\" y1=\"70\" x2=\"880\" y2=\"70\" stroke=\"#93C5FD\" stroke-width=\"2\"/><text x=\"78\" y=\"77\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><g id=\"h1\"><rect x=\"106\" y=\"160\" width=\"46\" height=\"210\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"129\" y=\"152\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"h2\"><rect x=\"170\" y=\"190\" width=\"46\" height=\"180\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"193\" y=\"182\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"h3\"><rect x=\"234\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"257\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"h4\"><rect x=\"298\" y=\"100\" width=\"46\" height=\"270\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"321\" y=\"92\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">9</text></g><g id=\"h5\"><rect x=\"362\" y=\"190\" width=\"46\" height=\"180\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"385\" y=\"182\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"h6\"><rect x=\"426\" y=\"160\" width=\"46\" height=\"210\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"449\" y=\"152\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"h7\"><rect x=\"490\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"513\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"h8\"><rect x=\"554\" y=\"220\" width=\"46\" height=\"150\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"577\" y=\"212\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">5</text></g><g id=\"h9\"><rect x=\"618\" y=\"100\" width=\"46\" height=\"270\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"641\" y=\"92\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">9</text></g><g id=\"h10\"><rect x=\"682\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"705\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><g id=\"h11\"><rect x=\"746\" y=\"160\" width=\"46\" height=\"210\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"769\" y=\"152\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"h12\"><rect x=\"810\" y=\"130\" width=\"46\" height=\"240\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"833\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">8</text></g><text x=\"129\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">1</text><text x=\"193\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">2</text><text x=\"257\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">3</text><text x=\"321\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">4</text><text x=\"385\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">5</text><text x=\"449\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">6</text><text x=\"513\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">7</text><text x=\"577\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">8</text><text x=\"641\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">9</text><text x=\"705\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">10</text><text x=\"769\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">11</text><text x=\"833\" y=\"396\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">12</text><text x=\"30\" y=\"220\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#374151\" transform=\"rotate(-90 30 220)\">Jam tidur</text><text x=\"480\" y=\"448\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#374151\">Malam ke-</text><rect id=\"kelompok-1\" x=\"100\" y=\"60\" width=\"250\" height=\"310\" fill=\"none\"/><rect id=\"kelompok-2\" x=\"356\" y=\"60\" width=\"250\" height=\"310\" fill=\"none\"/><rect id=\"kelompok-3\" x=\"612\" y=\"60\" width=\"250\" height=\"310\" fill=\"none\"/></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Maria membagi 12 malam itu menjadi tiga periode, masing-masing empat malam: malam ke-1 sampai ke-4 (periode I), malam ke-5 sampai ke-8 (periode II), dan malam ke-9 sampai ke-12 (periode III). Pilihlah semua pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rata-rata jam tidur periode III tepat sama dengan anjuran dokter."
+   },
+   {
+    "huruf": "B",
+    "teks": "Rata-rata jam tidur periode II kurang 1,5 jam dari anjuran dokter."
+   },
+   {
+    "huruf": "C",
+    "teks": "Rata-rata jam tidur selama 12 malam sudah memenuhi anjuran dokter."
+   },
+   {
+    "huruf": "D",
+    "teks": "Rata-rata jam tidur periode I lebih banyak 1 jam daripada periode II."
+   },
+   {
+    "huruf": "E",
+    "teks": "Hanya periode I yang rata-rata jam tidurnya kurang dari anjuran dokter."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diketahui?",
+    "langkah": "Pahami",
+    "ringkas": "Rata-rata tiap periode",
+    "narasi": "Kita pahami dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Anjuran dokter, tidur paling sedikit delapan jam setiap malam. Ini patokan untuk membandingkan.",
+      "tanda": [
+       {
+        "kutip": "paling sedikit 8 jam setiap malam",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "anjuran: minimal 8 jam per malam",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Maria membagi dua belas malam menjadi tiga periode. Setiap periode ada empat malam.",
+      "tanda": [
+       {
+        "svg": "kelompok-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-3",
+        "alat": "sorot",
+        "label": "3 PERIODE"
+       }
+      ],
+      "tulis": [
+       "I: malam 1–4 · II: malam 5–8 · III: malam 9–12"
+      ]
+     },
+     {
+      "narasi": "Rata-rata sama dengan jumlah data dibagi banyak data. Kita hitung dulu rata-rata tiap periode.",
+      "tulis": [
+       {
+        "teks": "rata-rata = jumlah ÷ banyak data",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung rata-rata",
+    "langkah": "Hitung",
+    "ringkas": "Tiap periode dan total",
+    "narasi": "Sekarang kita hitung satu per satu.",
+    "butir": [
+     {
+      "narasi": "Periode satu: tujuh, enam, delapan, sembilan. Jumlahnya tiga puluh, dibagi empat, hasilnya tujuh koma lima.",
+      "tanda": [
+       {
+        "svg": "kelompok-1",
+        "alat": "sorot",
+        "label": "PERIODE I"
+       }
+      ],
+      "tulis": [
+       "I: 7 + 6 + 8 + 9 = 30 → 30 ÷ 4 = 7,5"
+      ]
+     },
+     {
+      "narasi": "Periode dua: enam, tujuh, delapan, lima. Jumlahnya dua puluh enam, dibagi empat, hasilnya enam koma lima.",
+      "tanda": [
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot",
+        "label": "PERIODE II"
+       }
+      ],
+      "tulis": [
+       "II: 6 + 7 + 8 + 5 = 26 → 26 ÷ 4 = 6,5"
+      ]
+     },
+     {
+      "narasi": "Periode tiga: sembilan, delapan, tujuh, delapan. Jumlahnya tiga puluh dua, dibagi empat, hasilnya delapan.",
+      "tanda": [
+       {
+        "svg": "kelompok-3",
+        "alat": "sorot",
+        "label": "PERIODE III"
+       }
+      ],
+      "tulis": [
+       "III: 9 + 8 + 7 + 8 = 32 → 32 ÷ 4 = 8"
+      ]
+     },
+     {
+      "narasi": "Untuk seluruh malam, jumlahnya tiga puluh ditambah dua puluh enam ditambah tiga puluh dua, yaitu delapan puluh delapan jam. Dibagi dua belas, hasilnya sekitar tujuh koma tiga tiga.",
+      "tulis": [
+       "total: 30 + 26 + 32 = 88",
+       {
+        "teks": "88 ÷ 12 ≈ 7,33",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan A",
+    "langkah": "A",
+    "ringkas": "Periode III sama dengan anjuran?",
+    "narasi": "Kita periksa pernyataan A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rata-rata periode tiga tepat sama dengan anjuran, yaitu delapan jam?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata periode tiga adalah delapan jam, dan anjurannya juga delapan jam. Sama persis.",
+      "tanda": [
+       {
+        "svg": "kelompok-3",
+        "alat": "sorot",
+        "label": "PERIODE III"
+       }
+      ],
+      "tulis": [
+       "III: 8 jam = anjuran 8 jam"
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "8 sama dengan 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan B",
+    "langkah": "B",
+    "ringkas": "Periode II kurang 1,5 jam?",
+    "narasi": "Sekarang pernyataan B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rata-rata periode dua kurang satu koma lima jam dari anjuran?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Anjuran delapan dikurangi rata-rata enam koma lima, hasilnya satu koma lima.",
+      "tanda": [
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot",
+        "label": "PERIODE II"
+       }
+      ],
+      "tulis": [
+       "8 − 6,5 = 1,5"
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "selisih tepat 1,5 jam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan C",
+    "langkah": "C",
+    "ringkas": "Rata-rata 12 malam cukup?",
+    "narasi": "Berikutnya pernyataan C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rata-rata seluruh dua belas malam sudah memenuhi anjuran?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata seluruhnya sekitar tujuh koma tiga tiga. Angka ini masih di bawah delapan.",
+      "tanda": [
+       {
+        "svg": "kelompok-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-3",
+        "alat": "sorot",
+        "label": "12 MALAM"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "7,33 < 8 → belum memenuhi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "7,33 kurang dari 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan D",
+    "langkah": "D",
+    "ringkas": "Periode I lebih 1 jam?",
+    "narasi": "Lanjut ke pernyataan D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rata-rata periode satu lebih banyak satu jam daripada periode dua?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh koma lima dikurangi enam koma lima, hasilnya satu.",
+      "tanda": [
+       {
+        "svg": "kelompok-1",
+        "alat": "sorot",
+        "label": "PERIODE I"
+       },
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "7,5 − 6,5 = 1"
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "selisih tepat 1 jam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan E",
+    "langkah": "E",
+    "ringkas": "Hanya periode I kurang?",
+    "narasi": "Terakhir, pernyataan E.",
+    "sasaran": {
+     "opsi": "E"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah hanya periode satu yang rata-ratanya kurang dari anjuran?",
+      "tanda": [
+       {
+        "opsi": "E",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Periode satu tujuh koma lima, di bawah delapan. Periode dua enam koma lima, juga di bawah delapan. Jadi ada dua periode yang kurang.",
+      "tanda": [
+       {
+        "svg": "kelompok-1",
+        "alat": "sorot",
+        "label": "KURANG"
+       },
+       {
+        "svg": "kelompok-2",
+        "alat": "sorot",
+        "label": "KURANG"
+       }
+      ],
+      "tulis": [
+       "I: 7,5 < 8 (kurang)",
+       "II: 6,5 < 8 (kurang)"
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan E salah.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "benar": false,
+        "catatan": "periode II juga kurang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lihat satu periode",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menganggap seluruh malam sudah cukup karena satu periode memenuhi anjuran. Padahal rata-rata seluruhnya harus dihitung sendiri.",
+      "tulis": [
+       {
+        "teks": "✗ periode III cukup → semua cukup",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hitung 88 ÷ 12 ≈ 7,33 → kurang dari 8",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung jumlah dulu",
+    "narasi": "Jadi jawabannya A, B, dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rata-rata, yaitu jumlah dibagi banyak data. Tipsnya, hitung jumlah tiap periode lebih dulu, lalu bandingkan dengan anjuran.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, D",
+        "warna": "biru"
+       },
+       "Konsep: rata-rata = jumlah ÷ banyak data",
+       {
+        "teks": "Tips: jumlahkan tiap periode, lalu bandingkan dengan 8",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

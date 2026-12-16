@@ -1,0 +1,254 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-13",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 13,
+ "subelemen": "Menjelaskan ide pokok atau fokus utama teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Brosur Taman Nasional Komodo",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi Taman Nasional Komodo, Nusa Tenggara Timur"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 680 320'><g id=\"peta\"><rect width='680' height='320' rx='14' fill='#38BDF8'/><path id=\"batas-kawasan\" d='M20,20 L480,20 L480,285 L20,285Z' fill='none' stroke='#fff' stroke-width='3' stroke-dasharray='10 8'/><g id=\"pulau-komodo\"><path d='M70,70 L130,40 L200,60 L210,110 L170,160 L100,150 L60,120Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='135' y='195' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Pulau Komodo</text></g><g id=\"pulau-padar\"><path d='M255,195 L285,180 L315,190 L310,215 L270,220Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='270' y='255' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Pulau Padar</text></g><g id=\"pulau-rinca\"><path d='M360,130 L410,110 L460,140 L450,200 L390,210 L350,170Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='410' y='255' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Pulau Rinca</text></g><g id=\"pulau-flores\"><path d='M560,20 L680,20 L680,150 L600,150 L540,130 L520,110 L530,70Z' fill='#7DD3A8' stroke='#166534' stroke-width='2'/><text x='625' y='75' font-size='22' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Flores</text></g><g id=\"labuan-bajo\"><circle cx='535' cy='112' r='10' fill='#F97316' stroke='#fff' stroke-width='2'/><line x1='535' y1='122' x2='535' y2='168' stroke='#0C4A6E' stroke-width='2'/><text x='535' y='192' font-size='22' font-weight='700' fill='#0C4A6E'>Labuan Bajo</text></g><text id=\"legenda\" x='664' y='308' font-size='22' text-anchor='end' fill='#0C4A6E'>Garis putus-putus: batas kawasan</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bertemu naga purba, menjaga warisan dunia."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pernahkah Anda membayangkan melihat kadal terbesar di dunia di habitatnya? Di antara Pulau Sumbawa dan Pulau Flores, Nusa Tenggara Timur, ada kawasan yang menjadi rumah bagi komodo. Hewan ini hanya hidup liar di Indonesia."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Kenali Taman Nasional Komodo"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Taman Nasional Komodo ditetapkan pada tahun 1980 untuk melindungi komodo beserta habitatnya. Pada tahun 1991, UNESCO menetapkannya sebagai Situs Warisan Dunia. Pintu masuk perjalanan adalah Labuan Bajo di Pulau Flores. Dari sana, pengunjung naik kapal menuju pulau-pulau di dalam kawasan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Tiga Pulau yang Bisa Anda Kunjungi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pulau Komodo: pulau terbesar di kawasan ini dan tempat komodo dapat dijumpai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pulau Rinca: pulau terdekat dari Labuan Bajo, juga tempat komodo dapat dijumpai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pulau Padar: terkenal dengan pemandangan tiga teluk dari puncak bukit."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Aturan Berkunjung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Komodo adalah pemangsa yang dapat bergerak cepat dan menggigit. Karena itu, pengunjung wajib didampingi pemandu. Jaga jarak dengan komodo, jangan memberi makan, dan jangan membawa pulang apa pun dari pulau. Aturan ini menjaga keselamatan pengunjung sekaligus menjaga komodo tetap hidup alami."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Wisata yang Melestarikan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dengan mematuhi aturan, Anda ikut menjaga warisan dunia di Nusa Tenggara Timur. Setiap langkah Anda membantu komodo tetap lestari. Ayo berkunjung secara bertanggung jawab!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi kontak: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Apa isi pokok brosur tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Memperkenalkan Taman Nasional Komodo sebagai kawasan perlindungan komodo dan warisan dunia."
+   },
+   {
+    "huruf": "B",
+    "teks": "Menawarkan paket perjalanan wisata beserta harganya kepada pembaca."
+   },
+   {
+    "huruf": "C",
+    "teks": "Mengajak pengunjung menaati aturan agar keselamatan dan kelestarian terjaga."
+   },
+   {
+    "huruf": "D",
+    "teks": "Menjelaskan bahwa komodo adalah hewan paling berbahaya di dunia."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu brosur dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari isi pokok",
+    "langkah": "Pahami",
+    "ringkas": "Pokok ≠ rincian",
+    "narasi": "Isi pokok adalah hal yang paling banyak dibahas dan menjadi alasan brosur dibuat.",
+    "butir": [
+     {
+      "narasi": "Sebagian besar brosur memperkenalkan Taman Nasional Komodo: kapan ditetapkan, apa yang dilindungi, dan pengakuannya sebagai warisan dunia.",
+      "tanda": [
+       {
+        "kutip": "Taman Nasional Komodo ditetapkan pada tahun 1980 untuk melindungi komodo beserta habitatnya.",
+        "alat": "stabilo",
+        "label": "PERKENALAN KAWASAN"
+       },
+       {
+        "kutip": "Situs Warisan Dunia",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagian akhir brosur mengajak pembaca menaati aturan supaya pengunjung selamat dan komodo tetap lestari.",
+      "tanda": [
+       {
+        "kutip": "Dengan mematuhi aturan, Anda ikut menjaga warisan dunia di Nusa Tenggara Timur.",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       },
+       {
+        "kutip": "Ayo berkunjung secara bertanggung jawab!",
+        "alat": "garis"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi pokok: perkenalan kawasan + ajakan menaati aturan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Pokok atau tidak ada?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, memperkenalkan taman nasional sebagai kawasan perlindungan komodo dan warisan dunia. Ini sesuai dengan isi terbanyak brosur.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "perkenalan kawasan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, menawarkan paket perjalanan beserta harga. Brosur tidak menyebut paket atau harga, hanya nomor kontak.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, mengajak pengunjung menaati aturan. Ini sesuai dengan bagian aturan dan kalimat penutup brosur.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "ajakan menaati aturan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, komodo hewan paling berbahaya di dunia. Brosur hanya menyebut komodo dapat menggigit, tanpa membandingkannya dengan hewan lain.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "terlalu mutlak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Seru ≠ ada di teks",
+    "narasi": "Ini jebakan di soal isi pokok.",
+    "butir": [
+     {
+      "narasi": "Pilihan yang terdengar seru atau menakutkan belum tentu ada di teks. Periksa dulu apakah brosur benar-benar membahasnya.",
+      "tulis": [
+       {
+        "teks": "✗ pilih yang terdengar menarik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan dengan isi brosur",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Perkenalan + ajakan",
+    "narasi": "Jadi jawabannya opsi A dan opsi C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pokok atau fokus utama teks. Tipsnya, pada brosur, perhatikan perkenalan kawasan dan kalimat ajakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan C",
+        "warna": "biru"
+       },
+       "Konsep: ide pokok / fokus utama",
+       {
+        "teks": "Tips: perkenalan + kalimat ajakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

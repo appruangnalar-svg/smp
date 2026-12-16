@@ -1,0 +1,265 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-27",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 27,
+ "subelemen": "Menentukan respons emosional terhadap tokoh",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Asal Mula Danau Kelimutu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Asal Mula Danau Kelimutu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#BAE6FD\"/><path id=\"gunung\" d=\"M30,300 L170,95 L410,95 L550,300z\" fill=\"#78716C\"/><ellipse id=\"danau-1\" cx=\"235\" cy=\"135\" rx=\"46\" ry=\"20\" fill=\"#0D9488\" stroke=\"#44403C\" stroke-width=\"3\"/><ellipse id=\"danau-2\" cx=\"335\" cy=\"135\" rx=\"46\" ry=\"20\" fill=\"#4ADE80\" stroke=\"#44403C\" stroke-width=\"3\"/><ellipse id=\"danau-3\" cx=\"285\" cy=\"190\" rx=\"52\" ry=\"22\" fill=\"#7F1D1D\" stroke=\"#44403C\" stroke-width=\"3\"/><rect y=\"270\" width=\"560\" height=\"30\" fill=\"#65A30D\"/></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu kala, di lereng gunung yang kini bernama Kelimutu di Ende, hidup seorang lelaki tua bernama Ata Bupu bersama istrinya. Mereka merawat dua anak yatim piatu, Nuwa dan Muri, seperti anak sendiri. Ata Bupu dikenal bijak dan penyayang. Setiap pagi Ata Bupu mengajak warga bergotong royong menggarap ladang. Karena itu, warga sangat menghormatinya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di kampung itu tinggal pula Ata Polo, lelaki yang pandai ilmu hitam. Ia iri karena warga lebih menghormati Ata Bupu. Karena iri, ia diam-diam menebar ilmu hitamnya di ladang warga. Tanaman pun layu dan panen gagal. Ia lalu menyebarkan kabar bahwa Ata Bupu pembawa bencana. Sebagian warga percaya dan mulai menjauhi Ata Bupu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ata Bupu sedih, tetapi ia tidak membalas. Bersama istri serta kedua anaknya, ia mendaki puncak gunung dan berdoa selama tiga hari. Pada hari ketiga, bumi bergetar. Di puncak itu terbentuk tiga cekungan besar yang terisi air. Ata Bupu dan istrinya melangkah ke cekungan pertama. Nuwa dan Muri melangkah ke cekungan kedua. Ata Polo yang menyusul untuk mengganggu terperosok ke cekungan ketiga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Warga kampung yang melihat kejadian itu sadar bahwa mereka salah menilai Ata Bupu. Mereka menyesal dan memohon maaf di tepi danau. Kini ketiga danau itu dikenal sebagai Danau Kelimutu. Warna airnya sering berubah, dan warga Ende percaya warna itu merupakan pertanda dari arwah mereka."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah membaca cerita, Salsa berpendapat bahwa ia kesal pada perbuatan Ata Polo. Rafi dan Tari pun setuju dengan pendapat Salsa."
+   }
+  ],
+  "pertanyaan": "Alasan apa yang memperkuat Rafi dan Tari setuju dengan pendapat Salsa? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Salsa kesal sebab Ata Polo menolak membagikan hasil panen kepada warga.",
+   "Salsa kesal sebab Ata Polo menuduh Ata Bupu pembawa bencana, padahal ialah penyebabnya.",
+   "Salsa kesal sebab Ata Polo merusak ladang warga hanya karena merasa iri."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu cerita, pendapat Salsa, dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pendapat Salsa",
+    "langkah": "Pahami",
+    "ringkas": "Kesal karena perbuatan jahat",
+    "narasi": "Kita pahami dulu pendapat Salsa.",
+    "butir": [
+     {
+      "narasi": "Salsa kesal pada perbuatan Ata Polo. Kita cari perbuatan Ata Polo yang benar-benar tertulis di cerita.",
+      "tanda": [
+       {
+        "kutip": "Salsa berpendapat bahwa ia kesal pada perbuatan Ata Polo",
+        "alat": "stabilo",
+        "label": "PENDAPAT SALSA"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya di cerita: karena iri, Ata Polo menebar ilmu hitam di ladang, lalu menyebarkan kabar bohong tentang Ata Bupu.",
+      "tanda": [
+       {
+        "kutip": "Karena iri, ia diam-diam menebar ilmu hitamnya di ladang warga.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "alasan harus ada di teks, bukan karangan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Menolak berbagi?",
+    "narasi": "Pernyataan satu: Salsa kesal sebab Ata Polo menolak membagikan hasil panen kepada warga.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Ata Polo menolak berbagi hasil panen?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada. Ata Polo tidak digambarkan menyimpan panen. Yang tertulis, panen warga gagal karena ulahnya. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "kutip": "Tanaman pun layu dan panen gagal.",
+        "alat": "garis",
+        "label": "PANEN GAGAL"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Menuduh Ata Bupu?",
+    "narasi": "Pernyataan dua: Salsa kesal sebab Ata Polo menuduh Ata Bupu pembawa bencana, padahal ialah penyebabnya.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: siapa yang menuduh, dan siapa penyebab bencananya?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ata Polo menyebarkan kabar bahwa Ata Bupu pembawa bencana. Padahal gagal panen berasal dari ilmu hitamnya sendiri. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "kutip": "Ia lalu menyebarkan kabar bahwa Ata Bupu pembawa bencana.",
+        "alat": "stabilo",
+        "label": "FITNAH"
+       },
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "menuduh padahal pelakunya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Merusak ladang?",
+    "narasi": "Pernyataan tiga: Salsa kesal sebab Ata Polo merusak ladang warga hanya karena merasa iri.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Ata Polo merusak ladang karena iri?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Karena iri, Ata Polo menebar ilmu hitam di ladang warga sehingga tanaman layu. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "kutip": "Ia iri karena warga lebih menghormati Ata Bupu.",
+        "alat": "stabilo",
+        "label": "PENYEBAB"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "ladang rusak karena iri"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jahat ≠ pasti pelit",
+    "narasi": "Pernyataan satu paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Tokoh jahat sering dikira punya semua sifat buruk, misalnya pelit. Tetapi alasan harus cocok dengan perbuatan yang benar-benar tertulis di cerita.",
+      "tulis": [
+       {
+        "teks": "✗ jahat → pasti pelit (tak ada di teks)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pakai perbuatan yang tertulis",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan tindakan tokoh",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya respons emosional terhadap tokoh. Tipsnya, cocokkan alasan yang diberikan dengan tindakan tokoh yang tertulis di cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: respons emosional pembaca",
+       {
+        "teks": "Tips: cocokkan alasan dengan tindakan tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

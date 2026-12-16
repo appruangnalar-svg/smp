@@ -1,0 +1,126 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-01",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "subelemen": "Mengidentifikasi makna istilah bidang tertentu",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": ["A", "B", "D"],
+ "judul": "Drone Penyemprot Pupuk di Sawah",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Drone Penyemprot Pupuk di Sawah"},
+   {"tipe": "svg", "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 600 340'><rect width='600' height='340' rx='18' fill='#E0F2FE'/><rect y='220' width='600' height='120' rx='18' fill='#A3E635'/><path d='M0,250 H600 M0,280 H600 M0,310 H600' stroke='#65A30D' stroke-width='3'/><path d='M250,100 L190,80 M350,100 L410,80' stroke='#334155' stroke-width='6'/><ellipse cx='190' cy='76' rx='40' ry='6' fill='#94A3B8'/><ellipse cx='410' cy='76' rx='40' ry='6' fill='#94A3B8'/><rect x='250' y='90' width='100' height='36' rx='14' fill='#334155'/><rect x='275' y='126' width='50' height='30' rx='6' fill='#0EA5E9'/><path d='M285,158 L255,215 M300,158 L300,215 M315,158 L345,215' stroke='#0369A1' stroke-width='4' stroke-dasharray='8 6'/><text x='300' y='318' font-size='22' font-weight='700' text-anchor='middle' fill='#14532D'>Drone pemupuk</text></svg>", "lebar": 0.55},
+   {"tipe": "paragraf", "teks": "Petani di Karawang, Jawa Barat, kini mulai memakai drone untuk memupuk sawah. Drone adalah pesawat kecil tanpa awak yang dikendalikan dari jauh. Karawang dikenal sebagai lumbung padi, sehingga cara bertani yang lebih efisien sangat dibutuhkan. Pada musim tanam lalu, sebuah kelompok tani di sana mencoba drone untuk memupuk sawah mereka. Pemupukan satu petak yang biasanya memakan waktu berjam-jam kini selesai dalam hitungan menit."},
+   {"tipe": "paragraf", "teks": "Sebelum terbang, petugas melakukan pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah. Hasil peta dimasukkan ke dalam sistem drone. Saat terbang, drone memakai GPS, yaitu sistem penentu posisi melalui satelit, agar jalurnya lurus dan tidak ada bagian sawah yang terlewat. Pupuk cair dari tangki disemprotkan melalui nozel secara merata."},
+   {"tipe": "paragraf", "teks": "Cara kerjanya dimulai dari pemetaan lahan. Setelah itu, petani mengisi tangki dengan pupuk cair. Kemudian, drone diterbangkan mengikuti jalur yang sudah diatur. Terakhir, petugas memeriksa hasil semprotan di seluruh petak sawah."},
+   {"tipe": "paragraf", "teks": "Menurut pengurus kelompok tani, pemupukan dengan drone lebih hemat tenaga dan mengurangi pupuk yang terbuang. Meski begitu, drone tidak bisa dipakai saat angin bertiup kencang karena semprotan dapat meleset dari sasaran."},
+   {"tipe": "paragraf", "teks": "Petugas juga perlu dilatih agar mahir mengendalikan drone. Pelatihan mencakup cara membaca peta, mengisi baterai, dan menjaga keselamatan orang di sekitar sawah. Dengan begitu, teknologi ini diharapkan dapat dipakai lebih luas oleh petani lain."},
+   {"tipe": "paragraf", "teks": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan."}
+  ],
+  "pertanyaan": "Apa yang dimaksud dengan istilah pemetaan lahan pada teks tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {"huruf": "A", "teks": "Pengukuran batas sawah."},
+   {"huruf": "B", "teks": "Pengukuran luas sawah."},
+   {"huruf": "C", "teks": "Penentuan posisi melalui satelit."},
+   {"huruf": "D", "teks": "Pengukuran bentuk sawah."}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu teks dan pertanyaannya.",
+    "butir": [{"jeda": 5, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari istilahnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata 'yaitu'",
+    "narasi": "Kita cari dulu di mana istilah pemetaan lahan dijelaskan.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya arti istilah pemetaan lahan.",
+      "tanda": [{"kutip": "pemetaan lahan pada teks tersebut", "alat": "lingkar", "label": "YANG DITANYA"}]
+     },
+     {
+      "narasi": "Penulis menjelaskan istilah itu dengan kata yaitu. Artinya, proses mengukur batas, luas, dan bentuk sawah.",
+      "tanda": [{"kutip": "pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah", "alat": "stabilo", "label": "ARTI ISTILAH"}],
+      "tulis": [{"teks": "pemetaan lahan = ukur batas, luas, bentuk sawah", "warna": "biru"}]
+     },
+     {
+      "narasi": "Di paragraf yang sama ada istilah lain, yaitu GPS. Artinya penentu posisi melalui satelit. Jangan sampai tertukar.",
+      "tanda": [{"kutip": "GPS, yaitu sistem penentu posisi melalui satelit", "alat": "garis", "label": "ISTILAH LAIN"}],
+      "tulis": ["GPS = penentu posisi lewat satelit"]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Istilah mana punya siapa?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, pengukuran batas sawah. Batas sawah memang termasuk yang diukur dalam pemetaan lahan.",
+      "tanda": [{"opsi": "A", "benar": true, "catatan": "batas sawah diukur"}]
+     },
+     {
+      "narasi": "Opsi B, pengukuran luas sawah. Luas sawah juga disebut dalam penjelasan istilah itu.",
+      "tanda": [{"opsi": "B", "benar": true, "catatan": "luas sawah diukur"}]
+     },
+     {
+      "narasi": "Opsi C, penentuan posisi melalui satelit. Ini arti GPS, bukan arti pemetaan lahan.",
+      "tanda": [{"opsi": "C", "benar": false, "catatan": "arti GPS, tertukar"}]
+     },
+     {
+      "narasi": "Opsi D, pengukuran bentuk sawah. Bentuk sawah juga termasuk yang diukur.",
+      "tanda": [{"opsi": "D", "benar": true, "catatan": "bentuk sawah diukur"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tertukar istilah",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pemetaan lahan dan GPS dijelaskan di paragraf yang sama, sama-sama dengan kata yaitu. Karena itu artinya mudah tertukar. Jawaban benar juga lebih dari satu.",
+      "tulis": [
+       {"teks": "✗ ambil arti dari kalimat sebelah", "warna": "merah"},
+       {"teks": "✓ cari kalimat yang memuat istilah yang ditanya", "warna": "hijau"},
+       {"teks": "✗ berhenti setelah dapat satu jawaban", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kata 'yaitu' = penjelasan",
+    "narasi": "Jadi jawabannya opsi A, opsi B, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memahami istilah dalam teks. Tipsnya, cari kata penanda penjelasan seperti yaitu atau adalah.",
+      "tulis": [
+       {"teks": "Jawaban: A, B, dan D", "warna": "biru"},
+       "Konsep: makna istilah dalam teks",
+       {"teks": "Tips: cari kata 'yaitu', 'adalah'", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

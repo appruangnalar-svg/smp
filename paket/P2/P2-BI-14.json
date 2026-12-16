@@ -1,0 +1,245 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-14",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 14,
+ "subelemen": "Menyimpulkan isi atau substansi teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Poster Festival Budaya Danau Toba",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Festival Budaya Danau Toba 2027"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiga hari merayakan warisan Batak Toba di tepi danau terbesar di Indonesia."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 352\"><g id=\"tabel-jadwal\" font-size=\"22\"><rect width=\"900\" height=\"352\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0C4A6E\" stroke-width=\"2\"/><rect id=\"kepala-tabel\" width=\"900\" height=\"52\" fill=\"#0C4A6E\"/><text x=\"16\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Hari, Tanggal</text><text x=\"214\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Waktu</text><text x=\"322\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Kegiatan</text><text x=\"648\" y=\"34\" font-weight=\"700\" fill=\"#FFFFFF\">Lokasi</text><rect id=\"baris-1\" y=\"52\" width=\"900\" height=\"50\" fill=\"#E0F2FE\"/><rect id=\"baris-2\" y=\"102\" width=\"900\" height=\"50\" fill=\"#FFFFFF\"/><rect id=\"baris-3\" y=\"152\" width=\"900\" height=\"50\" fill=\"#E0F2FE\"/><rect id=\"baris-4\" y=\"202\" width=\"900\" height=\"50\" fill=\"#FFFFFF\"/><rect id=\"baris-5\" y=\"252\" width=\"900\" height=\"50\" fill=\"#E0F2FE\"/><rect id=\"baris-6\" y=\"302\" width=\"900\" height=\"50\" fill=\"#FFFFFF\"/><text x=\"16\" y=\"85\" fill=\"#0F172A\">Jumat, 20 Agu</text><text x=\"214\" y=\"85\" fill=\"#0F172A\">09.00</text><text x=\"322\" y=\"85\" fill=\"#0F172A\">Karnaval Perahu Hias</text><text x=\"648\" y=\"85\" fill=\"#0F172A\">Dermaga Tomok</text><text x=\"16\" y=\"135\" fill=\"#0F172A\">Sabtu, 21 Agu</text><text x=\"214\" y=\"135\" fill=\"#0F172A\">09.00</text><text x=\"322\" y=\"135\" fill=\"#0F172A\">Lokakarya Menenun Ulos</text><text x=\"648\" y=\"135\" fill=\"#0F172A\">Balai Desa Ambarita</text><text x=\"16\" y=\"185\" fill=\"#0F172A\">Sabtu, 21 Agu</text><text x=\"214\" y=\"185\" fill=\"#0F172A\">19.00</text><text x=\"322\" y=\"185\" fill=\"#0F172A\">Pentas Tari Tor-tor</text><text x=\"648\" y=\"185\" fill=\"#0F172A\">Panggung Parbaba</text><text x=\"16\" y=\"235\" fill=\"#0F172A\">Minggu, 22 Agu</text><text x=\"214\" y=\"235\" fill=\"#0F172A\">08.00</text><text x=\"322\" y=\"235\" fill=\"#0F172A\">Lomba Dayung Tradisional</text><text x=\"648\" y=\"235\" fill=\"#0F172A\">Pantai Parbaba</text><text x=\"16\" y=\"285\" fill=\"#0F172A\">Minggu, 22 Agu</text><text x=\"214\" y=\"285\" fill=\"#0F172A\">16.00</text><text x=\"322\" y=\"285\" fill=\"#0F172A\">Pasar Ulos dan Kuliner</text><text x=\"648\" y=\"285\" fill=\"#0F172A\">Lapangan Pangururan</text><text x=\"16\" y=\"335\" fill=\"#0F172A\">Minggu, 22 Agu</text><text x=\"214\" y=\"335\" fill=\"#0F172A\">20.00</text><text x=\"322\" y=\"335\" fill=\"#0F172A\">Penutupan dan Gondang</text><text x=\"648\" y=\"335\" fill=\"#0F172A\">Panggung Parbaba</text><rect id=\"kolom-hari\" x=\"0\" y=\"0\" width=\"206\" height=\"352\" fill=\"none\"/><rect id=\"kolom-waktu\" x=\"206\" y=\"0\" width=\"108\" height=\"352\" fill=\"none\"/><rect id=\"kolom-kegiatan\" x=\"314\" y=\"0\" width=\"326\" height=\"352\" fill=\"none\"/><rect id=\"kolom-lokasi\" x=\"640\" y=\"0\" width=\"260\" height=\"352\" fill=\"none\"/></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Danau Toba, danau terbesar di Indonesia, bukan hanya menyimpan pemandangan yang indah. Di sekelilingnya, masyarakat Batak Toba menjaga tradisi yang diwariskan turun-temurun. Untuk memperkenalkan tradisi itu, Pemerintah Kabupaten Samosir bersama para pegiat budaya menggelar Festival Budaya Danau Toba. Tahun ini festival menampilkan seni pertunjukan, olahraga air, dan kerajinan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Rangkaian Kegiatan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Festival berlangsung pada 20–22 Agustus 2027 di Pulau Samosir. Jadwal lengkap setiap kegiatan dapat dilihat pada tabel di atas. Pengunjung dapat menikmati tari tor-tor yang diiringi musik gondang, menyaksikan lomba dayung perahu tradisional, dan berbelanja di pasar ulos."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Belajar Menenun Ulos"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ulos adalah kain tenun khas Batak yang dibuat dengan tangan. Prosesnya panjang dan membutuhkan ketelitian, sedangkan jumlah penenun muda semakin sedikit. Karena itu, panitia membuka lokakarya menenun ulos. Pengunjung, terutama anak muda, dapat mencoba menenun langsung dengan bimbingan penenun senior dari desa-desa sekitar danau."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Hadir!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Masuk ke semua kegiatan gratis. Penginapan tersedia di sekitar Tomok dan Ambarita, tetapi sebaiknya dipesan jauh hari. Mari datang, menikmati keindahan Danau Toba, dan ikut menjaga budaya Batak agar tetap hidup!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi panitia: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Apa kesimpulan yang tepat tentang tujuan diadakannya lokakarya menenun ulos dalam festival ini?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Agar pengunjung membeli kain ulos dalam jumlah yang sangat banyak."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar penenun senior berhenti menenun dengan cara tradisional."
+   },
+   {
+    "huruf": "C",
+    "teks": "Agar kain ulos dapat dibuat lebih cepat dengan bantuan mesin."
+   },
+   {
+    "huruf": "D",
+    "teks": "Agar keterampilan menenun ulos diwariskan kepada generasi muda."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu poster dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari bagiannya",
+    "langkah": "Pahami",
+    "ringkas": "Sebab → akibat → tujuan",
+    "narasi": "Yang ditanya tujuan lokakarya menenun ulos. Kita cari bagian yang membahas ulos.",
+    "butir": [
+     {
+      "narasi": "Bagian ini memakai kata penghubung yang menandai sebab dan akibat.",
+      "tanda": [
+       {
+        "kutip": "Karena itu",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebabnya, jumlah penenun muda semakin sedikit. Akibatnya, panitia membuka lokakarya.",
+      "tanda": [
+       {
+        "kutip": "jumlah penenun muda semakin sedikit",
+        "alat": "stabilo",
+        "label": "MASALAH"
+       },
+       {
+        "kutip": "panitia membuka lokakarya menenun ulos",
+        "alat": "stabilo",
+        "label": "TINDAKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "penenun muda sedikit → ada lokakarya",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pesertanya terutama anak muda, dibimbing penenun senior. Dari sini kita simpulkan tujuannya.",
+      "tanda": [
+       {
+        "kutip": "Pengunjung, terutama anak muda, dapat mencoba menenun langsung",
+        "alat": "garis",
+        "label": "PESERTA"
+       }
+      ],
+      "tulis": [
+       "masalah + peserta anak muda = tujuan?"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sesuai teks atau tidak?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, pengunjung membeli ulos banyak-banyak. Teks tidak menyebut tujuan itu. Pengunjung hanya diajak mencoba menenun.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, penenun senior berhenti menenun. Ini bertentangan, karena penenun senior justru membimbing pengunjung.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, ulos dibuat dengan mesin. Ini bertentangan, karena ulos dibuat dengan tangan dan mesin tidak disebut.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "ulos dibuat dengan tangan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, keterampilan menenun diwariskan kepada generasi muda. Cocok dengan masalah penenun muda yang makin sedikit.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "jawab masalah penenun muda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Masuk akal ≠ ada di teks",
+    "narasi": "Ini jebakan di soal kesimpulan.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih opsi yang terdengar masuk akal, padahal tidak didukung teks. Kesimpulan harus lahir dari fakta di bacaan.",
+      "tulis": [
+       {
+        "teks": "✗ pilih yang 'kedengarannya benar'",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ gabungkan fakta teks, lalu cocokkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Gabungkan fakta jadi simpulan",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan isi teks. Tipsnya, cari sebab dan akibat dalam teks, lalu pilih opsi yang menjawab masalahnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: menyimpulkan isi teks",
+       {
+        "teks": "Tips: cari masalah → cari solusinya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

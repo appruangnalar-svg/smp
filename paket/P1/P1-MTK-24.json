@@ -1,0 +1,291 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-24",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 24,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": ["Mungkin", "Tidak Mungkin"],
+ "kunci": ["Tidak Mungkin", "Mungkin", "Mungkin"],
+ "judul": "Bak Penampung Air",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Paulus dari Merauke dan Ratna dari Sumbawa mengikuti kegiatan penyuluhan air bersih di sebuah desa. Desa tersebut memiliki dua bak penampung air berbentuk balok, yaitu bak X dan bak Y. Ukuran kedua bak tampak pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 640 460'><g id=\"bak-x\"><text x='160' y='110' font-size='28' text-anchor='middle' fill='#111'>Bak X</text><polygon points='60,170 90,140 290,140 260,170' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='260,170 290,140 290,330 260,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='60' y='170' width='200' height='190' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id=\"ukuran-x\"><text x='160' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='160' y='444' font-size='26' text-anchor='middle' fill='#111'>1,2 m x 50 cm x 6 dm</text></g><g id=\"bak-y\"><text x='470' y='80' font-size='28' text-anchor='middle' fill='#111'>Bak Y</text><polygon points='360,140 390,110 610,110 580,140' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='580,140 610,110 610,330 580,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='360' y='140' width='220' height='220' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id=\"ukuran-y\"><text x='470' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='470' y='444' font-size='26' text-anchor='middle' fill='#111'>1,5 m x 8 dm x 40 cm</text></g></svg>",
+    "lebar": 0.75
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bak X dan bak Y keduanya terisi penuh. Paulus dan Ratna membagikan seluruh air dari kedua bak itu kepada warga memakai ember. Ember Paulus berukuran 12 liter, sedangkan ember Ratna berukuran 15 liter. Air di kedua bak dibagi habis sehingga tidak ada air yang tersisa. Semua ember yang dibawa terisi penuh. Paulus dan Ratna masing-masing mengambil air dari bak X dan bak Y. Bagaimana kemungkinan pembagian airnya?"
+   }
+  ],
+  "pertanyaan": "Tentukan mungkin atau tidak mungkin setiap pernyataan berikut! Klik pada kolom yang sesuai.",
+  "pernyataan": [
+   "Paulus mengambil 18 ember air dari bak X.",
+   "Ratna mengambil 12 ember air dari bak X dan 16 ember air dari bak Y.",
+   "Paulus mengambil 25 ember air dari bak X dan 35 ember air dari bak Y."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {"jeda": 6, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Ada 3 syarat!",
+    "narasi": "Soal ini punya banyak syarat. Kita tandai satu per satu.",
+    "butir": [
+     {
+      "narasi": "Ember Paulus dua belas liter, ember Ratna lima belas liter.",
+      "tanda": [
+       {"kutip": "Ember Paulus berukuran 12 liter", "alat": "stabilo"},
+       {"kutip": "ember Ratna berukuran 15 liter", "alat": "stabilo", "label": "UKURAN EMBER"}
+      ],
+      "tulis": [
+       "Paulus: 12 L · Ratna: 15 L"
+      ]
+     },
+     {
+      "narasi": "Syarat pertama, air di kedua bak habis tanpa sisa. Syarat kedua, semua ember terisi penuh.",
+      "tanda": [
+       {"kutip": "tidak ada air yang tersisa", "alat": "garis", "label": "SYARAT 1"},
+       {"kutip": "Semua ember yang dibawa terisi penuh", "alat": "garis", "label": "SYARAT 2"}
+      ],
+      "tulis": [
+       "S1: bak habis · S2: ember penuh"
+      ]
+     },
+     {
+      "narasi": "Syarat ketiga, Paulus dan Ratna sama-sama mengambil air dari bak X dan bak Y.",
+      "tanda": [
+       {"kutip": "masing-masing mengambil air dari bak X dan bak Y", "alat": "lingkar", "label": "SYARAT 3"}
+      ],
+      "tulis": [
+       {"teks": "S3: masing-masing ambil dari X dan Y", "warna": "merah"}
+      ]
+     },
+     {
+      "narasi": "Mungkin berarti ada pembagian yang memenuhi semua syarat. Tidak mungkin berarti tidak ada satu pun.",
+      "tulis": [
+       {"teks": "MUNGKIN = ada pembagian yang memenuhi semua syarat", "warna": "hijau"},
+       {"teks": "TIDAK MUNGKIN = tidak ada satu pun", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume kedua bak",
+    "langkah": "Hitung",
+    "ringkas": "1 dm³ = 1 liter",
+    "narasi": "Kita hitung isi kedua bak dalam liter.",
+    "butir": [
+     {
+      "narasi": "Ubah ukuran bak X ke desimeter: dua belas, lima, dan enam. Hasil kalinya tiga ratus enam puluh liter.",
+      "tanda": [
+       {"svg": "ukuran-x", "alat": "lingkar", "label": "UBAH KE dm"}
+      ],
+      "tulis": [
+       "1 dm³ = 1 liter",
+       "X: 12 dm × 5 dm × 6 dm",
+       {"teks": "V X = 360 liter", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Ubah ukuran bak Y ke desimeter: lima belas, delapan, dan empat. Hasil kalinya empat ratus delapan puluh liter.",
+      "tanda": [
+       {"svg": "ukuran-y", "alat": "lingkar", "label": "UBAH KE dm"}
+      ],
+      "tulis": [
+       "Y: 15 dm × 8 dm × 4 dm",
+       {"teks": "V Y = 480 liter", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Untuk tiap bak, air Paulus ditambah air Ratna harus sama dengan isi bak. Banyak ember keduanya harus bilangan bulat.",
+      "tulis": [
+       "tiap bak: 12 × (ember P) + 15 × (ember R) = isi bak",
+       "ember: bilangan bulat, minimal 1"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Sisa Ratna pas?",
+    "narasi": "Pernyataan satu: Paulus mengambil delapan belas ember air dari bak X.",
+    "sasaran": {"pernyataan": 1},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: kalau Paulus mengambil sebanyak itu, apakah sisanya pas untuk ember Ratna?",
+      "tanda": [
+       {"pernyataan": 1, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Paulus mengambil delapan belas kali dua belas, sama dengan dua ratus enam belas liter. Sisa bak X seratus empat puluh empat liter untuk Ratna.",
+      "tanda": [
+       {"svg": "bak-x", "alat": "sorot", "label": "VOLUME BAK X"}
+      ],
+      "tulis": [
+       "Paulus X: 18 × 12 = 216 L",
+       "sisa X: 360 − 216 = 144 L"
+      ]
+     },
+     {
+      "narasi": "Seratus empat puluh empat dibagi lima belas hasilnya sembilan koma enam, tidak bulat. Ember Ratna tidak bisa penuh semua. Jadi pernyataan satu: tidak mungkin.",
+      "tanda": [
+       {"jawab": 1, "label": "Tidak Mungkin", "catatan": "144 : 15 tidak bulat"}
+      ],
+      "tulis": [
+       {"teks": "144 : 15 = 9,6 → tidak bulat ✗", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Cari 1 contoh",
+    "narasi": "Pernyataan dua: Ratna mengambil dua belas ember dari bak X dan enam belas ember dari bak Y.",
+    "sasaran": {"pernyataan": 2},
+    "butir": [
+     {
+      "narasi": "Untuk menunjukkan mungkin, cukup tunjukkan satu pembagian yang memenuhi semua syarat.",
+      "tanda": [
+       {"pernyataan": 2, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Bak X: Ratna dua belas kali lima belas, sama dengan seratus delapan puluh liter. Sisanya seratus delapan puluh liter untuk Paulus, tepat lima belas ember.",
+      "tanda": [
+       {"svg": "bak-x", "alat": "sorot"}
+      ],
+      "tulis": [
+       "Ratna X: 12 × 15 = 180 L",
+       {"teks": "sisa X: 180 L = 15 × 12 ✓", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Bak Y: Ratna enam belas kali lima belas, sama dengan dua ratus empat puluh liter. Sisanya dua ratus empat puluh liter untuk Paulus, tepat dua puluh ember.",
+      "tanda": [
+       {"svg": "bak-y", "alat": "sorot"}
+      ],
+      "tulis": [
+       "Ratna Y: 16 × 15 = 240 L",
+       {"teks": "sisa Y: 240 L = 20 × 12 ✓", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Semua bak habis, semua ember penuh, dan keduanya mengambil dari kedua bak. Jadi pernyataan dua: mungkin.",
+      "tanda": [
+       {"jawab": 2, "label": "Mungkin", "catatan": "sisa pas untuk Paulus"}
+      ],
+      "tulis": [
+       {"teks": "S1 ✓ · S2 ✓ · S3 ✓", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cek kedua bak",
+    "narasi": "Pernyataan tiga: Paulus mengambil dua puluh lima ember dari bak X dan tiga puluh lima ember dari bak Y.",
+    "sasaran": {"pernyataan": 3},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah sisa air di kedua bak pas untuk ember Ratna?",
+      "tanda": [
+       {"pernyataan": 3, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Bak X: Paulus dua puluh lima kali dua belas, sama dengan tiga ratus liter. Sisanya enam puluh liter untuk Ratna, tepat empat ember.",
+      "tanda": [
+       {"svg": "bak-x", "alat": "sorot"}
+      ],
+      "tulis": [
+       "Paulus X: 25 × 12 = 300 L",
+       {"teks": "sisa X: 60 L = 4 × 15 ✓", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Bak Y: Paulus tiga puluh lima kali dua belas, sama dengan empat ratus dua puluh liter. Sisanya enam puluh liter untuk Ratna, tepat empat ember.",
+      "tanda": [
+       {"svg": "bak-y", "alat": "sorot"}
+      ],
+      "tulis": [
+       "Paulus Y: 35 × 12 = 420 L",
+       {"teks": "sisa Y: 60 L = 4 × 15 ✓", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Kedua bak habis, semua ember penuh, dan keduanya mendapat air dari bak X dan bak Y. Jadi pernyataan tiga: mungkin.",
+      "tanda": [
+       {"jawab": 3, "label": "Mungkin", "catatan": "kedua bak pas habis"}
+      ],
+      "tulis": [
+       {"teks": "S1 ✓ · S2 ✓ · S3 ✓", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek kedua bak",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Jangan berhenti setelah satu bak cocok. Kedua bak harus habis, dan sisanya harus pas di ember pasangannya.",
+      "tulis": [
+       {"teks": "✗ bak X cocok → langsung mungkin", "warna": "merah"},
+       {"teks": "✓ cek bak X dan bak Y, sisa harus bulat", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek habis, penuh, dua bak",
+    "narasi": "Jadi jawabannya: tidak mungkin, mungkin, mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume balok dan pembagian habis. Tipsnya, hitung sisa air tiap bak, lalu cek apakah sisanya habis dibagi ukuran ember.",
+      "tulis": [
+       {"teks": "Jawaban: TM · M · M", "warna": "biru"},
+       "Konsep: volume balok + pembagian habis",
+       {"teks": "Tips: hitung sisa, cek habis dibagi ember", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

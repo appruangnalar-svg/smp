@@ -1,0 +1,289 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-20",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 20,
+ "subelemen": "Menyimpulkan perbedaan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Sami dan Jejak Rahasia",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sami dan Jejak Rahasia"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi itu, Sami, semut pekerja yang bertugas mencari makanan, menyusuri taman di samping rumah. Di dekat tangga teras, ia menemukan remah kue yang besar sekali. “Kabar baik untuk koloni!” serunya gembira."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sambil berjalan pulang ke sarang, Sami menyentuhkan ujung perutnya ke tanah. Ia meninggalkan zat kimia bernama feromon di sepanjang jalan yang dilaluinya. Zat itu tidak terlihat, tetapi dapat dikenali semut lain melalui antena mereka."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tak jauh dari sarang, Sami berpapasan dengan Dodo. “Ikuti saja jejakku, Dodo. Remah itu ada di ujungnya,” kata Sami."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodo mengibaskan antenanya. “Aku tidak butuh jejakmu. Aku hafal taman ini, dan aku pasti tiba lebih dulu!” Ia pun menerobos semak rimbun yang belum pernah dilalui semut mana pun."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sami hanya tersenyum, lalu kembali ke remah bersama teman-temannya. Mereka berbaris rapi mengikuti jejak. Setiap kali lewat, Sami menyentuhkan perutnya lagi. “Jejak ini akan memudar jika tidak dilewati. Semakin banyak yang lewat, semakin kuat petunjuknya,” jelasnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sementara itu, Dodo berputar-putar di tengah semak. Tak ada petunjuk yang bisa ia ikuti. Kakinya lelah, dan ia mulai cemas. Tiba-tiba antenanya menangkap jejak feromon yang sangat kuat. Dengan lega, ia mengikutinya hingga sampai di remah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodo menunduk malu. “Maafkan aku, Sami. Aku terlalu sombong.” “Tidak apa-apa, Dodo. Ayo, bantu kami membawa remah ini,” jawab Sami ramah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodo mengangguk, lalu ikut memanggul remah menyusuri jejak menuju sarang."
+   }
+  ],
+  "pertanyaan": "Bagaimana perbedaan sifat tokoh yang terdapat dalam cerita tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan sifat tokoh yang sesuai!",
+  "pernyataan": [
+   "Sami adalah sosok yang peduli pada temannya, sedangkan Dodo di awal cerita bersikap sombong.",
+   "Sami bertindak tergesa-gesa, sedangkan Dodo berhati-hati dalam mengambil keputusan.",
+   "Sami cepat marah ketika Dodo tersesat, sedangkan Dodo tidak pernah menyesali sikapnya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cara mengenali sifat",
+    "langkah": "Pahami",
+    "ringkas": "Ucapan & perbuatan",
+    "narasi": "Sifat tokoh bisa dilihat dari ucapan, perbuatan, dan sikapnya terhadap tokoh lain.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau kedua bagiannya, untuk Sami dan untuk Dodo, sesuai teks. Kalau satu bagian saja salah, pernyataannya salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sifat Sami DAN Dodo sesuai",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = ada bagian yang tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Peduli vs sombong",
+    "narasi": "Pernyataan satu: Sami peduli pada temannya, sedangkan Dodo di awal cerita sombong.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti Sami peduli dan Dodo sombong?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sami mengajak Dodo mengikuti jejaknya agar sampai ke makanan. Dodo justru menolak dengan angkuh.",
+      "tanda": [
+       {
+        "kutip": "Ikuti saja jejakku, Dodo.",
+        "alat": "stabilo",
+        "label": "SAMI PEDULI"
+       },
+       {
+        "kutip": "Aku tidak butuh jejakmu.",
+        "alat": "stabilo",
+        "label": "DODO SOMBONG"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagian sesuai. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "Sami peduli, Dodo angkuh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Tergesa vs hati-hati",
+    "narasi": "Pernyataan dua: Sami tergesa-gesa, sedangkan Dodo berhati-hati.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: siapa yang bertindak tergesa-gesa, dan siapa yang teliti?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dodo langsung menerobos semak tanpa petunjuk. Sami justru teliti memperkuat jejak setiap kali lewat. Jadi sifat keduanya terbalik.",
+      "tanda": [
+       {
+        "kutip": "Ia pun menerobos semak rimbun yang belum pernah dilalui semut mana pun.",
+        "alat": "stabilo",
+        "label": "DODO TERGESA"
+       },
+       {
+        "kutip": "Setiap kali lewat, Sami menyentuhkan perutnya lagi.",
+        "alat": "stabilo",
+        "label": "SAMI TELITI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagian tidak sesuai. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "sifatnya terbalik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Pemarah vs tak menyesal",
+    "narasi": "Pernyataan tiga: Sami cepat marah saat Dodo tersesat, sedangkan Dodo tidak pernah menyesal.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana sikap Sami kepada Dodo, dan bagaimana sikap Dodo di akhir?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sami menjawab dengan ramah dan mengajak Dodo membantu. Dodo justru meminta maaf. Kedua bagian bertentangan dengan teks.",
+      "tanda": [
+       {
+        "kutip": "Tidak apa-apa, Dodo.",
+        "alat": "stabilo",
+        "label": "SAMI RAMAH"
+       },
+       {
+        "kutip": "Maafkan aku, Sami. Aku terlalu sombong.",
+        "alat": "stabilo",
+        "label": "DODO MENYESAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Sami ramah, Dodo menyesal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awas kata mutlak",
+    "narasi": "Pernyataan tiga menjebak lewat kata mutlak.",
+    "butir": [
+     {
+      "narasi": "Kata tidak pernah menyesal terdengar meyakinkan. Padahal sikap Dodo berubah dari sombong di awal menjadi menyesal di akhir cerita.",
+      "tulis": [
+       {
+        "teks": "✗ Dodo tidak pernah menyesal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Dodo berubah di akhir cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bukti dari ucapan tokoh",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbedaan watak tokoh. Tipsnya, cari bukti dari ucapan dan perbuatan tokoh, lalu periksa kedua bagian pernyataan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: watak tokoh",
+       {
+        "teks": "Tips: cek kedua bagian pernyataan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

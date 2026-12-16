@@ -1,0 +1,256 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-23",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 23,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": ["B", "C"],
+ "judul": "Bak Penampung Air",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Paulus dari Merauke dan Ratna dari Sumbawa mengikuti kegiatan penyuluhan air bersih di sebuah desa. Desa tersebut memiliki dua bak penampung air berbentuk balok, yaitu bak X dan bak Y. Ukuran kedua bak tampak pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 640 460'><g id=\"bak-x\"><text x='160' y='110' font-size='28' text-anchor='middle' fill='#111'>Bak X</text><polygon points='60,170 90,140 290,140 260,170' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='260,170 290,140 290,330 260,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='60' y='170' width='200' height='190' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id=\"ukuran-x\"><text x='160' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='160' y='444' font-size='26' text-anchor='middle' fill='#111'>1,2 m x 50 cm x 6 dm</text></g><g id=\"bak-y\"><text x='470' y='80' font-size='28' text-anchor='middle' fill='#111'>Bak Y</text><polygon points='360,140 390,110 610,110 580,140' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='580,140 610,110 610,330 580,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='360' y='140' width='220' height='220' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id=\"ukuran-y\"><text x='470' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='470' y='444' font-size='26' text-anchor='middle' fill='#111'>1,5 m x 8 dm x 40 cm</text></g></svg>",
+    "lebar": 0.75
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bak Y terisi penuh air. Paulus mengambil air dari bak itu. Pertama, ia mengisi 24 ember kecil berukuran 12 liter sampai penuh. Setelah itu, air yang tersisa ia isikan ke ember besar berukuran 15 liter. Ia hanya mengisi ember besar yang dapat terisi penuh. Bagaimana keadaan pengisian air tersebut?"
+   }
+  ],
+  "pertanyaan": "Pilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {"huruf": "A", "teks": "Banyak ember besar yang terisi penuh adalah 13."},
+   {"huruf": "B", "teks": "Setelah semua ember terisi penuh, sisa air di bak Y adalah 12 liter."},
+   {"huruf": "C", "teks": "Banyak seluruh ember yang terisi penuh adalah 36."},
+   {"huruf": "D", "teks": "Air yang dipakai untuk ember besar lebih banyak daripada air yang dipakai untuk ember kecil."}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {"jeda": 5, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Hanya bak Y",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Air yang dipakai hanya dari bak Y yang terisi penuh. Bak X tidak dipakai.",
+      "tanda": [
+       {"kutip": "Bak Y terisi penuh air.", "alat": "stabilo", "label": "HANYA BAK Y"}
+      ]
+     },
+     {
+      "narasi": "Dua puluh empat ember kecil dua belas liter diisi lebih dulu. Sisanya masuk ke ember besar lima belas liter.",
+      "tanda": [
+       {"kutip": "24 ember kecil berukuran 12 liter", "alat": "lingkar", "label": "EMBER KECIL"},
+       {"kutip": "ember besar berukuran 15 liter", "alat": "lingkar", "label": "EMBER BESAR"}
+      ]
+     },
+     {
+      "narasi": "Ember besar hanya dihitung kalau penuh. Jawaban benar lebih dari satu, jadi keempat opsi kita cek semua.",
+      "tanda": [
+       {"kutip": "Ia hanya mengisi ember besar yang dapat terisi penuh.", "alat": "garis", "label": "SYARAT"},
+       {"kutip": "Jawaban benar lebih dari satu.", "alat": "garis", "label": "CEK SEMUA"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung isinya",
+    "langkah": "Hitung",
+    "ringkas": "1 dm³ = 1 liter",
+    "narasi": "Kita hitung volume bak Y, lalu banyak ember yang terisi.",
+    "butir": [
+     {
+      "narasi": "Ubah ukuran bak Y ke desimeter, karena satu desimeter kubik sama dengan satu liter. Hasilnya lima belas, delapan, dan empat desimeter.",
+      "tanda": [
+       {"svg": "ukuran-y", "alat": "lingkar", "label": "UBAH KE dm"}
+      ],
+      "tulis": [
+       "1 dm³ = 1 liter",
+       "Y: 15 dm × 8 dm × 4 dm"
+      ]
+     },
+     {
+      "narasi": "Volume bak Y: lima belas kali delapan kali empat, sama dengan empat ratus delapan puluh liter.",
+      "tanda": [
+       {"svg": "bak-y", "alat": "sorot", "label": "BAK Y"}
+      ],
+      "tulis": [
+       {"teks": "V Y = 480 dm³ = 480 liter", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Ember kecil memakai dua puluh empat kali dua belas, sama dengan dua ratus delapan puluh delapan liter. Sisanya seratus sembilan puluh dua liter.",
+      "tulis": [
+       "ember kecil: 24 × 12 = 288 liter",
+       "sisa: 480 − 288 = 192 liter"
+      ]
+     },
+     {
+      "narasi": "Seratus sembilan puluh dua dibagi lima belas hasilnya dua belas sisa dua belas. Jadi ada dua belas ember besar penuh, dan sisa air dua belas liter.",
+      "tulis": [
+       {"teks": "192 : 15 = 12 sisa 12", "warna": "hijau"},
+       {"teks": "ember besar penuh = 12 · sisa air = 12 liter", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Ember besar penuh",
+    "narasi": "Opsi A: banyak ember besar yang terisi penuh adalah tiga belas.",
+    "sasaran": {"opsi": "A"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah air sisa cukup untuk tiga belas ember besar yang penuh?",
+      "tanda": [
+       {"opsi": "A", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Seratus sembilan puluh dua dibagi lima belas hasilnya dua belas koma delapan. Ember ketiga belas tidak penuh, jadi tidak dihitung. Opsi A salah.",
+      "tanda": [
+       {"opsi": "A", "benar": false, "catatan": "hanya 12 ember penuh"}
+      ],
+      "tulis": [
+       {"teks": "192 : 15 = 12,8 → 12 penuh ✗", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Sisa air di bak",
+    "narasi": "Opsi B: setelah semua ember penuh, sisa air di bak Y adalah dua belas liter.",
+    "sasaran": {"opsi": "B"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa liter air yang tidak masuk ember penuh?",
+      "tanda": [
+       {"opsi": "B", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Dua belas ember besar memakai seratus delapan puluh liter. Dari seratus sembilan puluh dua, sisanya dua belas liter. Opsi B benar.",
+      "tanda": [
+       {"opsi": "B", "benar": true, "catatan": "192 − 180 = 12"}
+      ],
+      "tulis": [
+       "12 × 15 = 180 liter",
+       {"teks": "192 − 180 = 12 liter ✓", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Total ember penuh",
+    "narasi": "Opsi C: banyak seluruh ember yang terisi penuh adalah tiga puluh enam.",
+    "sasaran": {"opsi": "C"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jumlah ember kecil ditambah ember besar yang penuh?",
+      "tanda": [
+       {"opsi": "C", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Ember kecil ada dua puluh empat, ember besar dua belas. Jumlahnya tiga puluh enam. Opsi C benar.",
+      "tanda": [
+       {"opsi": "C", "benar": true, "catatan": "24 + 12 = 36"}
+      ],
+      "tulis": [
+       {"teks": "24 + 12 = 36 ✓", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Besar vs kecil",
+    "narasi": "Opsi D: air untuk ember besar lebih banyak daripada air untuk ember kecil.",
+    "sasaran": {"opsi": "D"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bandingkan jumlah air di ember besar dan ember kecil.",
+      "tanda": [
+       {"opsi": "D", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Ember besar memakai seratus delapan puluh liter, ember kecil dua ratus delapan puluh delapan liter. Seratus delapan puluh lebih sedikit. Opsi D salah.",
+      "tanda": [
+       {"opsi": "D", "benar": false, "catatan": "180 < 288"}
+      ],
+      "tulis": [
+       {"teks": "180 < 288 ✗", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hanya ember penuh",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, membulatkan dua belas koma delapan menjadi tiga belas ember. Padahal ember yang tidak penuh tidak dihitung.",
+      "tulis": [
+       {"teks": "✗ 12,8 dibulatkan jadi 13 ember", "warna": "merah"},
+       {"teks": "✓ hitung ember penuh saja → 12, sisa 12 L", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "dm³ = liter",
+    "narasi": "Jadi jawabannya opsi B dan opsi C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume balok dan pembagian dengan sisa. Tipsnya, ubah semua ukuran ke desimeter, lalu hitung ember yang penuh saja.",
+      "tulis": [
+       {"teks": "Jawaban: B dan C", "warna": "biru"},
+       "Konsep: volume balok + pembagian dengan sisa",
+       {"teks": "Tips: ukuran ke dm → hasil langsung liter", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

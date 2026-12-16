@@ -1,0 +1,322 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-25",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 25,
+ "subelemen": "Menentukan kerangka kronologis peristiwa dalam teks (bagan alur)",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Hasan di Kongres Pemuda",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Hasan di Kongres Pemuda"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#FEF3C7\"/><rect y=\"250\" width=\"560\" height=\"50\" fill=\"#A8A29E\"/><g id=\"gedung\"><rect x=\"60\" y=\"110\" width=\"260\" height=\"140\" fill=\"#F5F5F4\" stroke=\"#44403C\" stroke-width=\"4\"/><path d=\"M50,110 L190,50 L330,110z\" fill=\"#B91C1C\" stroke=\"#44403C\" stroke-width=\"4\"/><rect x=\"170\" y=\"170\" width=\"40\" height=\"80\" fill=\"#78350F\"/><rect x=\"90\" y=\"140\" width=\"40\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#44403C\" stroke-width=\"3\"/><rect x=\"250\" y=\"140\" width=\"40\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#44403C\" stroke-width=\"3\"/></g><g id=\"buku-catatan\"><rect x=\"360\" y=\"190\" width=\"70\" height=\"55\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"4\"/><path d=\"M395,190 v55\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><path d=\"M372,205 h12 M372,218 h12 M406,205 h14 M406,218 h14\" stroke=\"#64748B\" stroke-width=\"3\"/></g><g id=\"biola\"><ellipse cx=\"480\" cy=\"190\" rx=\"30\" ry=\"38\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"4\"/><rect x=\"474\" y=\"110\" width=\"12\" height=\"50\" fill=\"#78350F\"/><path d=\"M455,185 h50\" stroke=\"#78350F\" stroke-width=\"3\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada 27 Oktober 1928, Hasan melangkah masuk ke sebuah gedung di Batavia. Pemuda dari Bandung itu datang sebagai peserta Kongres Pemuda. Ia tiba dengan kereta api sehari sebelumnya. Ia membawa sebuah buku catatan kecil. Di dalam gedung, ia melihat pemuda dari Jawa, Sumatra, Sulawesi, dan Ambon duduk berdampingan. Pakaian dan logat mereka berbeda-beda. Hasan merasa ragu. \"Mungkinkah kami yang begitu beragam ini bersatu?\" pikirnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kongres dibuka oleh Sugondo Joyopuspito selaku ketua. Selama dua hari, para peserta membahas persatuan, pendidikan, dan kepanduan. Hasan mencatat semua pembicaraan dengan teliti. Pidato para pemuda dari berbagai daerah ia dengarkan dengan saksama. Pada 28 Oktober 1928, rapat penutup berlangsung di gedung di Jalan Kramat. Muhammad Yamin menyerahkan secarik kertas berisi rumusan ikrar kepada ketua. Ikrar itu menyatakan tekad bertanah air satu, berbangsa satu, dan menjunjung bahasa persatuan, yaitu bahasa Indonesia. Para peserta menyetujui rumusan itu dengan penuh semangat. Melihat kebulatan tekad mereka, keraguan Hasan pun lenyap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah itu, W.R. Supratman memainkan lagu \"Indonesia Raya\" dengan biolanya, tanpa syair. Seluruh ruangan hening. Hasan berdiri terpaku, matanya berkaca-kaca. Ia sadar bahwa perbedaan tidak menghalangi mereka untuk bersatu. Malam itu, Hasan menulis di bukunya, \"Kami berbeda, tetapi kami satu.\" Ia bertekad membawa semangat ikrar itu pulang ke Bandung dan menceritakannya kepada teman-temannya. Ia yakin persatuan akan membawa perubahan."
+   }
+  ],
+  "pertanyaan": "Bagan alur yang sesuai dengan urutan peristiwa dalam cerita adalah ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan ragu pada persatuan peserta</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Peserta menyetujui rumusan ikrar</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan mencatat jalannya kongres</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan terharu mendengar biola</text></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan ragu pada persatuan peserta</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan mencatat jalannya kongres</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Peserta menyetujui rumusan ikrar</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan terharu mendengar biola</text></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan mencatat jalannya kongres</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan ragu pada persatuan peserta</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan terharu mendengar biola</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Peserta menyetujui rumusan ikrar</text></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan ragu pada persatuan peserta</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan terharu mendengar biola</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Hasan mencatat jalannya kongres</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Peserta menyetujui rumusan ikrar</text></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca dulu ceritanya, lalu lihat empat bagan alur pada pilihan.",
+    "butir": [
+     {
+      "jeda": 8,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Susun urutan peristiwa",
+    "langkah": "Pahami",
+    "ringkas": "Urut sesuai cerita",
+    "narasi": "Bagan alur menyusun peristiwa penting sesuai urutan di cerita. Kita cari dulu urutannya.",
+    "butir": [
+     {
+      "narasi": "Peristiwa pertama: Hasan merasa ragu saat melihat peserta yang beragam.",
+      "tanda": [
+       {
+        "kutip": "Hasan merasa ragu.",
+        "alat": "stabilo",
+        "label": "PERISTIWA SATU"
+       }
+      ],
+      "tulis": [
+       "1. Hasan ragu"
+      ]
+     },
+     {
+      "narasi": "Kedua: Hasan mencatat semua pembicaraan kongres dengan teliti.",
+      "tanda": [
+       {
+        "kutip": "Hasan mencatat semua pembicaraan dengan teliti.",
+        "alat": "stabilo",
+        "label": "PERISTIWA DUA"
+       }
+      ],
+      "tulis": [
+       "2. Hasan mencatat kongres"
+      ]
+     },
+     {
+      "narasi": "Ketiga: pada rapat penutup, para peserta menyetujui rumusan ikrar.",
+      "tanda": [
+       {
+        "kutip": "Para peserta menyetujui rumusan itu dengan penuh semangat.",
+        "alat": "stabilo",
+        "label": "PERISTIWA TIGA"
+       }
+      ],
+      "tulis": [
+       "3. Peserta menyetujui ikrar"
+      ]
+     },
+     {
+      "narasi": "Keempat: Hasan terharu, matanya berkaca-kaca, setelah lagu dimainkan dengan biola.",
+      "tanda": [
+       {
+        "kutip": "Hasan berdiri terpaku, matanya berkaca-kaca.",
+        "alat": "stabilo",
+        "label": "PERISTIWA EMPAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "4. Hasan terharu dengar biola",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Mencatat sebelum ikrar?",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A urutannya: ragu, menyetujui rumusan, mencatat, terharu. Yang kita cek: apakah mencatat terjadi sebelum atau sesudah ikrar disetujui?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasan mencatat selama kongres, sebelum rapat penutup. Jadi mencatat harus di urutan kedua. Opsi A salah karena dua peristiwa tertukar.",
+      "tanda": [
+       {
+        "kutip": "Pada 28 Oktober 1928, rapat penutup berlangsung di gedung di Jalan Kramat.",
+        "alat": "garis",
+        "label": "RAPAT PENUTUP"
+       },
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "mencatat dan menyetujui tertukar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Cocok dengan cerita?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B urutannya: ragu, mencatat, menyetujui, terharu. Yang kita cek: apakah keempat kotak cocok dengan urutan cerita?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok. Ragu di awal, mencatat selama kongres, menyetujui saat rapat penutup, lalu terharu setelah biola. Opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "urutan sesuai cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Ragu di awal atau tidak?",
+    "narasi": "Berikutnya opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C dimulai dari mencatat. Yang kita cek: apakah Hasan sudah mencatat sebelum merasa ragu?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Belum, Hasan sudah ragu sejak masuk gedung, jauh sebelum mencatat. Terharu pun terjadi setelah persetujuan, bukan sebelumnya. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "kutip": "Hasan merasa ragu.",
+        "alat": "garis",
+        "label": "RAGU DI AWAL"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "ragu justru yang pertama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Terharu paling akhir?",
+    "narasi": "Terakhir, opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D urutannya: ragu, terharu, mencatat, menyetujui. Yang kita cek: apakah terharu terjadi sebelum mencatat?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Hasan terharu setelah lagu Indonesia Raya dimainkan, yaitu peristiwa paling akhir. Opsi D salah.",
+      "tanda": [
+       {
+        "kutip": "Setelah itu, W.R. Supratman memainkan lagu",
+        "alat": "garis",
+        "label": "PALING AKHIR"
+       },
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "terharu seharusnya paling akhir"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pakai penanda waktu",
+    "narasi": "Urutan peristiwa mudah tertukar.",
+    "butir": [
+     {
+      "narasi": "Jangan menyusun berdasarkan perasaan. Gunakan penanda waktu di cerita, seperti tanggal, selama dua hari, setelah itu, dan malam itu.",
+      "tulis": [
+       {
+        "teks": "✗ urutan menurut perasaan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ urutan menurut penanda waktu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Ikuti penanda waktu",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kerangka kronologis peristiwa. Tipsnya, nomori peristiwa penting di cerita, lalu cocokkan dengan urutan kotak pada bagan alur.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: kerangka kronologis peristiwa",
+       {
+        "teks": "Tips: nomori peristiwa, cocokkan urutan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

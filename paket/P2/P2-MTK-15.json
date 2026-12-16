@@ -1,0 +1,255 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-15",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 15,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": ["Benar", "Salah"],
+ "kunci": ["Salah", "Salah", "Benar"],
+ "judul": "Meja Makan Disambung",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Fikri dari Palembang dan Ruth dari Jayapura menjadi panitia acara bakti sosial di sebuah aula. Mereka menyusun meja makan berbentuk persegi secara berderet dan saling disambung. Setiap meja diberi satu kursi di sisi atas dan satu kursi di sisi bawah. Selain itu, ada satu kursi di ujung kiri dan satu kursi di ujung kanan susunan. Susunan tersebut membentuk pola seperti gambar di bawah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 720 520'><rect width='720' height='520' rx='16' fill='#FEF9C3'/><text x='360' y='44' font-size='28' font-weight='700' text-anchor='middle' fill='#111'>Susunan Meja dan Kursi</text><g id=\"susunan\"><g id=\"tahap-1\"><rect x='260' y='100' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='78' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='174' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='115' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='334' y='115' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='142' font-size='26' font-weight='700' fill='#111'>Tahap 1</text></g><g id=\"tahap-2\"><rect x='260' y='250' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='330' y='250' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='228' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='228' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='324' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='324' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='265' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='404' y='265' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='292' font-size='26' font-weight='700' fill='#111'>Tahap 2</text></g><g id=\"tahap-3\"><rect x='260' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='330' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='400' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='415' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='415' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='415' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='474' y='415' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='442' font-size='26' font-weight='700' fill='#111'>Tahap 3</text></g></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth akan membuat susunan tahap 1 sampai tahap 8, masing-masing satu susunan terpisah. Semua susunan itu dipakai sekaligus. Persediaan yang ada hanya 30 meja dan 80 kursi. Apakah persediaan tersebut cukup?"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Diperlukan tambahan 8 meja.",
+   "Kursi yang tersedia cukup untuk seluruh susunan.",
+   "Total tambahan meja dan kursi yang diperlukan adalah 14."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {"jeda": 5, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Delapan susunan sekaligus",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ruth membuat tahap satu sampai delapan, dan semuanya dipakai sekaligus. Jadi ada delapan susunan terpisah.",
+      "tanda": [
+       {"kutip": "tahap 1 sampai tahap 8", "alat": "garis", "label": "8 SUSUNAN"}
+      ]
+     },
+     {
+      "narasi": "Persediaannya tiga puluh meja dan delapan puluh kursi.",
+      "tanda": [
+       {"kutip": "30 meja dan 80 kursi", "alat": "stabilo", "label": "PERSEDIAAN"}
+      ],
+      "tulis": ["Ada: 30 meja, 80 kursi"]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai hasil hitungan. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {"teks": "BENAR = sesuai hitungan", "warna": "hijau"},
+       {"teks": "SALAH = tidak sesuai", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung kebutuhan",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan 8 tahap",
+    "narasi": "Kita cari polanya, lalu hitung kebutuhannya.",
+    "butir": [
+     {
+      "narasi": "Tahap satu punya satu meja, tahap dua dua meja, tahap tiga tiga meja. Jadi tahap n punya n meja.",
+      "tanda": [
+       {"svg": "susunan", "alat": "sorot", "label": "POLA MEJA"}
+      ],
+      "tulis": [
+       "Tahap 1, 2, 3: 1, 2, 3 meja",
+       {"teks": "Tahap n: n meja", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Kursinya empat, enam, delapan. Tiap meja punya dua kursi, ditambah dua kursi ujung, jadi dua n tambah dua.",
+      "tulis": [
+       "Kursi tahap 1, 2, 3: 4, 6, 8",
+       {"teks": "Tahap n: 2n + 2 kursi", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Meja untuk tahap satu sampai delapan: satu tambah dua sampai delapan, jumlahnya tiga puluh enam.",
+      "tulis": ["Meja: 1 + 2 + … + 8 = 8 × 9 : 2 = 36"]
+     },
+     {
+      "narasi": "Kursi: dua kali tiga puluh enam adalah tujuh puluh dua, ditambah dua kali delapan untuk kursi ujung, hasilnya delapan puluh delapan.",
+      "tulis": [
+       "Kursi: 4 + 6 + … + 18",
+       "2 × 36 + 2 × 8 = 72 + 16 = 88"
+      ]
+     },
+     {
+      "narasi": "Bandingkan dengan persediaan. Meja kurang enam, kursi kurang delapan.",
+      "tulis": [
+       "meja: 36 − 30 = 6",
+       "kursi: 88 − 80 = 8",
+       {"teks": "total tambahan: 6 + 8 = 14", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Tambahan berapa meja?",
+    "narasi": "Pernyataan satu: diperlukan tambahan delapan meja.",
+    "sasaran": {"pernyataan": 1},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa meja yang kurang dari persediaan?",
+      "tanda": [
+       {"pernyataan": 1, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Kebutuhan meja tiga puluh enam, persediaan tiga puluh. Kurangnya enam, bukan delapan.",
+      "tanda": [
+       {"kutip": "30 meja dan 80 kursi", "alat": "stabilo"}
+      ],
+      "tulis": [
+       {"teks": "36 − 30 = 6 (bukan 8)", "warna": "merah"}
+      ]
+     },
+     {
+      "narasi": "Delapan adalah banyak meja di tahap kedelapan saja. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {"jawab": 1, "label": "Salah", "catatan": "butuh tambahan 6"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Kursi cukup?",
+    "narasi": "Pernyataan dua: kursi yang tersedia cukup untuk seluruh susunan.",
+    "sasaran": {"pernyataan": 2},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah delapan puluh kursi cukup untuk delapan susunan?",
+      "tanda": [
+       {"pernyataan": 2, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Kebutuhan kursi delapan puluh delapan, persediaan delapan puluh. Kursi kurang delapan, jadi tidak cukup.",
+      "tanda": [
+       {"kutip": "30 meja dan 80 kursi", "alat": "stabilo"}
+      ],
+      "tulis": [
+       {"teks": "88 > 80 → kurang 8", "warna": "merah"}
+      ]
+     },
+     {
+      "narasi": "Kalau kursi ujung terlupa, kebutuhannya hanya tujuh puluh dua dan tampak cukup. Itu keliru. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {"jawab": 2, "label": "Salah", "catatan": "kurang 8 kursi"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Total tambahan?",
+    "narasi": "Pernyataan tiga: total tambahan meja dan kursi yang diperlukan adalah empat belas.",
+    "sasaran": {"pernyataan": 3},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jumlah tambahan meja dan kursi?",
+      "tanda": [
+       {"pernyataan": 3, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Tambahan meja enam, tambahan kursi delapan. Totalnya empat belas.",
+      "tulis": [
+       {"teks": "6 + 8 = 14 ✓", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {"jawab": 3, "label": "Benar", "catatan": "6 + 8 = 14"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jumlahkan semua tahap",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya menghitung tahap kedelapan. Padahal semua tahap dari satu sampai delapan dibuat.",
+      "tulis": [
+       {"teks": "✗ 8 meja, 18 kursi", "warna": "merah"},
+       {"teks": "✓ jumlahkan tahap 1 sampai 8", "warna": "hijau"}
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa kursi ujung di setiap susunan, sehingga kebutuhan kursi terlalu sedikit.",
+      "tulis": [
+       {"teks": "✗ kursi = 2 × 36 = 72", "warna": "merah"},
+       {"teks": "✓ kursi = 72 + 16 = 88", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlah deret: n(n+1)/2",
+    "narasi": "Jadi jawabannya: salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jumlah pola bilangan. Tipsnya, satu sampai n bisa dijumlah cepat dengan n kali n tambah satu, dibagi dua.",
+      "tulis": [
+       {"teks": "Jawaban: S · S · B", "warna": "biru"},
+       "Konsep: jumlah pola bilangan",
+       {"teks": "Tips: 1 + 2 + … + 8 = 8 × 9 : 2 = 36", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

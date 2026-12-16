@@ -1,0 +1,281 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-23",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 23,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": ["A", "C"],
+ "judul": "Cokelat Bola",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Siti di Cirebon dan Cut Nisa di Banda Aceh sama-sama membuat cokelat bola. Cokelat cair disimpan dalam tabung, lalu dituang ke cetakan berbentuk bola. Tersedia dua cetakan, yaitu bola kecil dan bola besar, seperti pada gambar. Gunakan π = 3,14."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 980 430\">\n<g id=\"tabung-siti\"><text x=\"130\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tabung Siti</text><path d=\"M70,120 L70,320 A60,18 0 0 0 190,320 L190,120 Z\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"130\" cy=\"120\" rx=\"60\" ry=\"18\" fill=\"#A9743F\" stroke=\"#4B2E12\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-siti\"><text x=\"130\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text><text x=\"130\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 25 cm</text></g>\n<g id=\"tabung-nisa\"><text x=\"390\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tabung Cut Nisa</text><path d=\"M330,80 L330,320 A60,18 0 0 0 450,320 L450,80 Z\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"390\" cy=\"80\" rx=\"60\" ry=\"18\" fill=\"#A9743F\" stroke=\"#4B2E12\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-nisa\"><text x=\"390\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text><text x=\"390\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 30 cm</text></g>\n<g id=\"bola-kecil\"><circle cx=\"620\" cy=\"296\" r=\"24\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"611\" cy=\"287\" rx=\"7\" ry=\"5\" fill=\"#C9955E\"/></g>\n<g id=\"ukuran-kecil\"><text x=\"620\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Bola kecil</text><text x=\"620\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 6 cm</text></g>\n<g id=\"bola-besar\"><circle cx=\"850\" cy=\"272\" r=\"48\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"832\" cy=\"254\" rx=\"14\" ry=\"9\" fill=\"#C9955E\"/></g>\n<g id=\"ukuran-besar\"><text x=\"850\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Bola besar</text><text x=\"850\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text></g>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap tabung terisi penuh oleh cokelat cair. Setiap cetakan dituang sampai penuh dan tidak ada cokelat yang terbuang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siti menuang cokelat cair dari tabungnya ke dua cetakan bola besar terlebih dahulu. Seluruh sisa cokelat cair kemudian dituang ke cetakan bola kecil sampai habis. Bagaimana hasil cokelat bola Siti?"
+   }
+  ],
+  "pertanyaan": "Pilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {"huruf": "A", "teks": "Volume cokelat cair dalam tabung Siti adalah 2.826 cm³."},
+   {"huruf": "B", "teks": "Satu bola besar memerlukan cokelat cair dua kali lebih banyak daripada satu bola kecil."},
+   {"huruf": "C", "teks": "Sisa cokelat cair setelah dua bola besar tepat menjadi 9 bola kecil."},
+   {"huruf": "D", "teks": "Banyak seluruh bola cokelat yang dihasilkan Siti adalah 12."}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {"jeda": 6, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Hanya tabung Siti",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Soal ini hanya memakai tabung Siti. Tabung Cut Nisa tidak kita pakai.",
+      "tanda": [
+       {"svg": "tabung-siti", "alat": "sorot", "label": "TABUNG SITI"}
+      ]
+     },
+     {
+      "narasi": "Siti mencetak dua bola besar lebih dulu. Seluruh sisanya dicetak menjadi bola kecil sampai habis.",
+      "tanda": [
+       {"kutip": "dua cetakan bola besar terlebih dahulu", "alat": "stabilo", "label": "URUTAN"},
+       {"kutip": "Seluruh sisa cokelat cair kemudian dituang ke cetakan bola kecil sampai habis", "alat": "garis", "label": "SISA HABIS"}
+      ],
+      "tulis": ["2 bola besar dulu → sisa jadi bola kecil"]
+     },
+     {
+      "narasi": "Pakai pi tiga koma satu empat. Tidak ada cokelat terbuang, jadi isi tabung sama dengan jumlah isi semua bola.",
+      "tanda": [
+       {"kutip": "Gunakan π = 3,14.", "alat": "lingkar", "label": "NILAI PI"},
+       {"kutip": "tidak ada cokelat yang terbuang", "alat": "garis", "label": "TIDAK TERBUANG"}
+      ],
+      "tulis": [
+       {"teks": "V tabung = V semua bola", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Jawaban benarnya lebih dari satu, jadi keempat opsi kita cek semua.",
+      "tanda": [
+       {"kutip": "Jawaban benar lebih dari satu.", "alat": "garis", "label": "CEK SEMUA"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung volumenya",
+    "langkah": "Hitung",
+    "ringkas": "Tabung dan bola",
+    "narasi": "Kita hitung volume tabung dan kedua jenis bola.",
+    "butir": [
+     {
+      "narasi": "Tabung Siti berdiameter dua belas sentimeter, jadi jari-jarinya enam sentimeter. Tingginya dua puluh lima sentimeter.",
+      "tanda": [
+       {"svg": "ukuran-siti", "alat": "lingkar", "label": "R DAN T"}
+      ],
+      "tulis": [
+       "Tabung: r = 12 : 2 = 6 cm",
+       "t = 25 cm"
+      ]
+     },
+     {
+      "narasi": "Volume tabung sama dengan pi kali jari-jari kuadrat kali tinggi. Jadi tiga koma satu empat kali tiga puluh enam kali dua puluh lima, sama dengan dua ribu delapan ratus dua puluh enam sentimeter kubik.",
+      "tulis": [
+       "V tabung = π × r² × t",
+       {"teks": "= 3,14 × 36 × 25 = 2.826 cm³", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Bola kecil berjari-jari tiga sentimeter. Volumenya empat per tiga kali tiga koma satu empat kali dua puluh tujuh, yaitu seratus tiga belas koma nol empat sentimeter kubik.",
+      "tanda": [
+       {"svg": "bola-kecil", "alat": "sorot", "label": "BOLA KECIL"}
+      ],
+      "tulis": [
+       "V bola = 4/3 × π × r³",
+       "Kecil: r = 3 → 4/3 × 3,14 × 27",
+       {"teks": "V kecil = 113,04 cm³", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Bola besar berjari-jari enam sentimeter. Volumenya empat per tiga kali tiga koma satu empat kali dua ratus enam belas, yaitu sembilan ratus empat koma tiga dua sentimeter kubik.",
+      "tanda": [
+       {"svg": "bola-besar", "alat": "sorot", "label": "BOLA BESAR"}
+      ],
+      "tulis": [
+       "Besar: r = 6 → 4/3 × 3,14 × 216",
+       {"teks": "V besar = 904,32 cm³", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Dua bola besar memakai seribu delapan ratus delapan koma enam empat. Sisa cokelatnya seribu tujuh belas koma tiga enam sentimeter kubik.",
+      "tulis": [
+       "2 besar: 2 × 904,32 = 1.808,64",
+       {"teks": "sisa: 2.826 − 1.808,64 = 1.017,36 cm³", "warna": "biru"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Volume tabung",
+    "narasi": "Opsi A: volume cokelat cair dalam tabung Siti adalah dua ribu delapan ratus dua puluh enam sentimeter kubik.",
+    "sasaran": {"opsi": "A"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah isi tabung Siti sebesar itu?",
+      "tanda": [
+       {"opsi": "A", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Hasil hitungan tadi dua ribu delapan ratus dua puluh enam sentimeter kubik. Sama dengan opsi A. Jadi opsi A benar.",
+      "tanda": [
+       {"opsi": "A", "benar": true, "catatan": "V = 2.826 cm³"}
+      ],
+      "tulis": [
+       {"teks": "3,14 × 36 × 25 = 2.826 ✓", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Besar vs kecil",
+    "narasi": "Opsi B: satu bola besar memerlukan cokelat dua kali lebih banyak daripada satu bola kecil.",
+    "sasaran": {"opsi": "B"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa kali volume bola besar dibanding bola kecil?",
+      "tanda": [
+       {"opsi": "B", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Sembilan ratus empat koma tiga dua dibagi seratus tiga belas koma nol empat sama dengan delapan. Bola besar delapan kali lebih banyak, bukan dua kali. Opsi B salah.",
+      "tanda": [
+       {"opsi": "B", "benar": false, "catatan": "delapan kali, bukan dua"}
+      ],
+      "tulis": [
+       {"teks": "904,32 : 113,04 = 8 ≠ 2 ✗", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Sisa jadi berapa?",
+    "narasi": "Opsi C: sisa cokelat cair setelah dua bola besar tepat menjadi sembilan bola kecil.",
+    "sasaran": {"opsi": "C"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah sisa cokelat habis dibagi isi satu bola kecil, dengan hasil sembilan?",
+      "tanda": [
+       {"opsi": "C", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Sisa seribu tujuh belas koma tiga enam dibagi seratus tiga belas koma nol empat sama dengan sembilan, tanpa sisa. Jadi opsi C benar.",
+      "tanda": [
+       {"opsi": "C", "benar": true, "catatan": "1.017,36 : 113,04 = 9"}
+      ],
+      "tulis": [
+       {"teks": "1.017,36 : 113,04 = 9 ✓", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Total bola",
+    "narasi": "Opsi D: banyak seluruh bola cokelat yang dihasilkan Siti adalah dua belas.",
+    "sasaran": {"opsi": "D"},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jumlah bola besar ditambah bola kecil?",
+      "tanda": [
+       {"opsi": "D", "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Dua bola besar ditambah sembilan bola kecil sama dengan sebelas. Bukan dua belas. Jadi opsi D salah.",
+      "tanda": [
+       {"opsi": "D", "benar": false, "catatan": "totalnya 11"}
+      ],
+      "tulis": [
+       {"teks": "2 + 9 = 11 ≠ 12 ✗", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Volume naik delapan kali",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mengira diameter dua kali lipat berarti volume dua kali lipat. Padahal volume bola menjadi delapan kali.",
+      "tulis": [
+       {"teks": "✗ diameter × 2 → volume × 2", "warna": "merah"},
+       {"teks": "✓ diameter × 2 → volume × 2³ = 8", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Volume tabung = jumlah bola",
+    "narasi": "Jadi jawabannya opsi A dan opsi C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume tabung dan volume bola. Tipsnya, ubah semua cokelat menjadi satuan sentimeter kubik, lalu bandingkan isi tabung dengan jumlah isi bola.",
+      "tulis": [
+       {"teks": "Jawaban: A dan C", "warna": "biru"},
+       "Konsep: volume tabung + volume bola",
+       {"teks": "Tips: V tabung = jumlah V semua bola", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

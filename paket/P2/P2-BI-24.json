@@ -1,0 +1,309 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-24",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 24,
+ "subelemen": "Menentukan pesan atau amanat",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Subuh di Dermaga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Subuh di Dermaga"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perahu kecil didorong ke air asin,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "lampu minyak bergoyang di haluan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ombak menepuk lambung dengan sabar,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "angin darat mengantar kami ke lautan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jala ditebar, bintang masih menggantung,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tali terasa dingin di telapak tangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah berpesan, laut tak pernah kikir,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "asal kita tahu kapan harus pulang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fajar merekah merah di cakrawala,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "camar-camar berputar mengiringi layar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di dermaga, ibu menunggu dengan senyum,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan ikan perak berlompatan di keranjang."
+   }
+  ],
+  "pertanyaan": "Apa pesan yang ingin disampaikan penulis melalui puisi tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Kita sebaiknya mengambil rezeki dari alam secukupnya dan tidak berlebihan.",
+   "Nelayan sebaiknya melaut lebih jauh dan lebih lama agar hasil tangkapan lebih banyak.",
+   "Jerih payah nelayan di laut berbuah kebahagiaan bersama keluarga di dermaga."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Isi dan pesan puisi",
+    "langkah": "Pahami",
+    "ringkas": "Pesan Ayah + keluarga",
+    "narasi": "Amanat harus kita cari dari isi puisi, terutama pesan tokoh dan akhir puisi.",
+    "butir": [
+     {
+      "narasi": "Pesan paling jelas datang dari Ayah. Laut memberi, asalkan kita tahu kapan harus pulang.",
+      "tanda": [
+       {
+        "kutip": "Ayah berpesan, laut tak pernah kikir,",
+        "alat": "stabilo",
+        "label": "PESAN AYAH"
+       },
+       {
+        "kutip": "asal kita tahu kapan harus pulang.",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Di akhir puisi, ibu menunggu dengan senyum di dermaga. Ada keluarga yang menanti kepulangan nelayan.",
+      "tanda": [
+       {
+        "kutip": "Di dermaga, ibu menunggu dengan senyum,",
+        "alat": "garis",
+        "label": "KELUARGA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi: laut memberi, tahu batas, keluarga menanti",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan isi puisi. Salah kalau bertentangan atau tidak ada dasarnya.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi puisi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tanpa dasar",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Secukupnya, tak berlebihan?",
+    "narasi": "Pernyataan satu: kita sebaiknya mengambil rezeki dari alam secukupnya dan tidak berlebihan.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah dasar di puisi tentang rezeki dari laut dan sikap tidak berlebihan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Laut murah hati memberi rezeki, dan nelayan diminta tahu kapan pulang, artinya mengambil secukupnya. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "laut memberi, tahu batas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Melaut lebih jauh?",
+    "narasi": "Pernyataan dua: nelayan sebaiknya melaut lebih jauh dan lebih lama agar hasil tangkapan lebih banyak.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah puisi menganjurkan melaut lebih lama demi hasil lebih banyak?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Pesan Ayah justru mengajak tahu kapan pulang. Pernyataan ini bertentangan dengan puisi. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "kutip": "asal kita tahu kapan harus pulang.",
+        "alat": "garis",
+        "label": "TAHU BATAS"
+       },
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "bertentangan dengan pesan Ayah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Jerih payah berbuah?",
+    "narasi": "Pernyataan tiga: jerih payah nelayan di laut berbuah kebahagiaan bersama keluarga di dermaga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah gambaran bekerja di laut dan kebahagiaan di dermaga?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Nelayan menebar jala saat hari masih gelap. Di dermaga, ibu menunggu dengan senyum dan ikan berlompatan di keranjang. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "kutip": "Jala ditebar, bintang masih menggantung,",
+        "alat": "stabilo",
+        "label": "BEKERJA"
+       },
+       {
+        "kutip": "dan ikan perak berlompatan di keranjang.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "bekerja, lalu disambut senyum"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Semangat ≠ amanat puisi",
+    "narasi": "Ini jebakan di soal amanat.",
+    "butir": [
+     {
+      "narasi": "Pernyataan dua terdengar seperti semangat bekerja. Tetapi amanat harus sesuai isi puisi, dan puisi ini justru mengajarkan tahu batas.",
+      "tulis": [
+       {
+        "teks": "✗ kedengaran semangat = amanat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ amanat harus sejalan dengan isi puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Amanat dari isi puisi",
+    "narasi": "Jadi jawabannya: benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menentukan amanat puisi. Tipsnya, cari pesan tokoh dan akhir puisi, lalu cocokkan setiap pernyataan dengan keduanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · B",
+        "warna": "biru"
+       },
+       "Konsep: amanat puisi",
+       {
+        "teks": "Tips: pesan tokoh + akhir puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

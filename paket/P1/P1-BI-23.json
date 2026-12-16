@@ -1,0 +1,191 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-23",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 23,
+ "subelemen": "Menjelaskan makna bahasa kias",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tepat",
+  "Tidak Tepat",
+  "Tepat"
+ ],
+ "judul": "Hujan di Kampung",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Hujan di Kampung"},
+   {"tipe": "paragraf", "teks": "(puisi asli, karya Tim Ruang Nalar)"},
+   {"tipe": "paragraf", "teks": "Awan kelabu menutup langit kampung,"},
+   {"tipe": "paragraf", "teks": "angin membawa bau tanah basah."},
+   {"tipe": "paragraf", "teks": "Anak-anak berlarian di halaman,"},
+   {"tipe": "paragraf", "teks": "tertawa menadah air dari talang."},
+   {"tipe": "paragraf", "teks": "Ibu mengangkat jemuran dengan tergesa,"},
+   {"tipe": "paragraf", "teks": "ayah menutup pintu kandang bebek."},
+   {"tipe": "paragraf", "teks": "Parit kecil di tepi jalan meluap,"},
+   {"tipe": "paragraf", "teks": "mengalirkan daun dan perahu kertas."},
+   {"tipe": "paragraf", "teks": "Hujan menabuh atap seng sepanjang sore,"},
+   {"tipe": "paragraf", "teks": "menyanyikan lagu lama yang menghangatkan rumah."},
+   {"tipe": "paragraf", "teks": "Setelah reda, pelangi menggantung di atas sawah,"},
+   {"tipe": "paragraf", "teks": "dan kampung kembali segar seperti baru dilahirkan."}
+  ],
+  "pertanyaan": "Apa makna larik “menyanyikan lagu lama yang menghangatkan rumah” pada puisi tersebut? Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan!",
+  "pernyataan": [
+   "Bunyi hujan di atap terasa akrab, seperti lagu yang sudah lama dikenal.",
+   "Hujan membuat udara di dalam rumah menjadi panas.",
+   "Suara hujan di atap memberi rasa tenteram bagi penghuni rumah."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {"jeda": 5, "narasi": ""}
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bedah larik kias",
+    "langkah": "Pahami",
+    "ringkas": "Kata konkret → makna",
+    "narasi": "Bahasa kias kita pahami dari gambaran yang dipakai.",
+    "butir": [
+     {
+      "narasi": "Larik ini menyambung larik sebelumnya. Hujan memukul atap seng, lalu bunyinya digambarkan seperti lagu.",
+      "tanda": [
+       {"kutip": "Hujan menabuh atap seng sepanjang sore,", "alat": "stabilo"},
+       {"kutip": "menyanyikan lagu lama yang menghangatkan rumah.", "alat": "lingkar", "label": "LARIK YANG DITANYA"}
+      ]
+     },
+     {
+      "narasi": "Lagu lama adalah lagu yang sudah akrab di telinga. Menghangatkan di sini bukan soal suhu, tetapi perasaan nyaman. Jadi bunyi hujan terasa akrab dan menenangkan.",
+      "tulis": [
+       "lagu lama → bunyi yang sudah akrab",
+       "menghangatkan → perasaan nyaman (bukan suhu)",
+       {"teks": "makna: bunyi hujan akrab & menenteramkan", "warna": "biru"}
+      ]
+     },
+     {
+      "narasi": "Tepat kalau maknanya sesuai gambaran larik. Tidak tepat kalau diartikan apa adanya atau tidak sesuai.",
+      "tulis": [
+       {"teks": "TEPAT = sesuai makna kias larik", "warna": "hijau"},
+       {"teks": "TIDAK TEPAT = tidak sesuai / diartikan harfiah", "warna": "merah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Akrab seperti lagu lama?",
+    "narasi": "Pernyataan satu: bunyi hujan di atap terasa akrab, seperti lagu yang sudah lama dikenal.",
+    "sasaran": {"pernyataan": 1},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah gambaran lagu lama cocok dengan bunyi yang akrab?",
+      "tanda": [
+       {"pernyataan": 1, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Cocok. Lagu lama adalah lagu yang sudah sering didengar, sama seperti bunyi hujan di atap. Jadi pernyataan satu: tepat.",
+      "tanda": [
+       {"kutip": "menyanyikan lagu lama", "alat": "garis", "label": "BUNYI AKRAB"},
+       {"jawab": 1, "label": "Tepat", "catatan": "lagu lama = bunyi akrab"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Udara jadi panas?",
+    "narasi": "Pernyataan dua: hujan membuat udara di dalam rumah menjadi panas.",
+    "sasaran": {"pernyataan": 2},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah menghangatkan berarti suhu udara menjadi panas?",
+      "tanda": [
+       {"pernyataan": 2, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Tidak. Menghangatkan di sini kias, artinya membuat hati terasa nyaman, bukan suhu panas. Jadi pernyataan dua: tidak tepat.",
+      "tanda": [
+       {"kutip": "menghangatkan rumah.", "alat": "lingkar", "label": "KIAS, BUKAN SUHU"},
+       {"jawab": 2, "label": "Tidak Tepat", "catatan": "hangat = nyaman, bukan panas"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Rasa tenteram?",
+    "narasi": "Pernyataan tiga: suara hujan di atap memberi rasa tenteram bagi penghuni rumah.",
+    "sasaran": {"pernyataan": 3},
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah bunyi hujan itu memberi rasa nyaman bagi orang di rumah?",
+      "tanda": [
+       {"pernyataan": 3, "alat": "sorot"}
+      ]
+     },
+     {
+      "narasi": "Ya. Bunyi yang akrab dan menghangatkan rumah membuat penghuninya merasa tenteram. Jadi pernyataan tiga: tepat.",
+      "tanda": [
+       {"jawab": 3, "label": "Tepat", "catatan": "hangat → tenteram di rumah"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kias ≠ arti harfiah",
+    "narasi": "Ini jebakan di soal bahasa kias.",
+    "butir": [
+     {
+      "narasi": "Kata menghangatkan mudah diartikan apa adanya sebagai suhu panas. Padahal dalam puisi, kata itu menggambarkan perasaan.",
+      "tulis": [
+       {"teks": "✗ hangat = suhu panas", "warna": "merah"},
+       {"teks": "✓ lihat konteks: lagu lama → nyaman", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pahami lewat gambaran",
+    "narasi": "Jadi jawabannya: tepat, tidak tepat, tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya makna bahasa kias. Tipsnya, jangan artikan kata apa adanya, tetapi lihat gambaran di sekitarnya.",
+      "tulis": [
+       {"teks": "Jawaban: T · TT · T", "warna": "biru"},
+       "Konsep: makna bahasa kias",
+       {"teks": "Tips: konteks kalimat → makna kias", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

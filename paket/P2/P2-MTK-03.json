@@ -1,0 +1,569 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-03",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 3,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Tidak Mungkin",
+  "Mungkin",
+  "Mungkin"
+ ],
+ "judul": "Jalur Sepeda Wisata Kota",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jalur Sepeda Wisata Kota"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebuah kota wisata membuka empat rute jalur sepeda untuk wisatawan. Setiap rute digambar pada peta dengan skala 1 : 50.000. Panjang tiap rute pada peta diukur dengan penggaris, lalu ditulis pada peta."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Asep dari Tasikmalaya dan Sekar dari Surakarta sedang berlibur di kota itu. Keduanya ingin mencoba jalur sepeda tersebut. Berikut ini peta keempat rute."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"semua\" width=\"900\" height=\"520\" rx=\"22\" fill=\"#EEF2FF\"/><g id=\"peta\"><rect x=\"20\" y=\"20\" width=\"860\" height=\"300\" rx=\"18\" fill=\"#F0FDF4\" stroke=\"#BBF7D0\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"195\" rx=\"70\" ry=\"26\" fill=\"#BFDBFE\"/><g id=\"rute-A\"><polyline points=\"70,285 135,240 210,250 285,190\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"285\" r=\"22\" fill=\"#DC2626\"/><text x=\"70\" y=\"295\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text></g><g id=\"rute-B\"><polyline points=\"330,60 420,120 520,90 610,150 710,110\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"60\" r=\"22\" fill=\"#1D4ED8\"/><text x=\"330\" y=\"70\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">B</text></g><g id=\"rute-C\"><polyline points=\"330,290 440,250 540,290 650,240 760,285 820,235\" fill=\"none\" stroke=\"#15803D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"290\" r=\"22\" fill=\"#15803D\"/><text x=\"330\" y=\"300\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">C</text></g><g id=\"rute-D\"><polyline points=\"60,70 110,130 170,80 230,140 295,92\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"70\" r=\"22\" fill=\"#EA580C\"/><text x=\"60\" y=\"80\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">D</text></g></g><g id=\"skala\"><rect x=\"20\" y=\"335\" width=\"860\" height=\"50\" rx=\"12\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><text x=\"450\" y=\"370\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\" text-anchor=\"middle\">Skala 1 : 50.000 (panjang diukur pada peta)</text></g><g id=\"panjang-A\"><rect x=\"20\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"435\" r=\"14\" fill=\"#DC2626\"/><text x=\"74\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute A</text><text x=\"40\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">7 cm</text></g><g id=\"panjang-B\"><rect x=\"235\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"265\" cy=\"435\" r=\"14\" fill=\"#1D4ED8\"/><text x=\"289\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute B</text><text x=\"255\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12 cm</text></g><g id=\"panjang-C\"><rect x=\"450\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"435\" r=\"14\" fill=\"#15803D\"/><text x=\"504\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute C</text><text x=\"470\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">15 cm</text></g><g id=\"panjang-D\"><rect x=\"665\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"695\" cy=\"435\" r=\"14\" fill=\"#EA580C\"/><text x=\"719\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute D</text><text x=\"685\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">9 cm</text></g></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Sekar bersepeda dengan kecepatan tetap 12 km/jam dan hanya memiliki waktu 1 jam (60 menit). Ia bersepeda tanpa berhenti, setiap rute ditempuh paling banyak satu kali dari awal sampai akhir, dan waktu berpindah antarrute diabaikan. Tentukan setiap pernyataan berikut Mungkin atau Tidak Mungkin!",
+  "pernyataan": [
+   "Sekar dapat menyelesaikan tiga rute yang berbeda.",
+   "Sekar dapat menyelesaikan dua rute yang berbeda dengan jarak sebenarnya seluruhnya lebih dari 10 km.",
+   "Sekar dapat menyelesaikan dua rute yang berbeda dan masih memiliki sisa waktu paling sedikit 15 menit."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Pahami syarat dan label!",
+    "narasi": "Kita pahami dulu arti pilihan jawabannya, lalu tandai syaratnya.",
+    "butir": [
+     {
+      "narasi": "Mungkin artinya ada minimal satu keadaan yang memenuhi semua syarat. Tidak Mungkin artinya semua keadaan gagal memenuhi syarat.",
+      "tulis": [
+       {
+        "teks": "MUNGKIN = ada minimal 1 keadaan yang memenuhi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK MUNGKIN = semua keadaan gagal",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekar bersepeda dua belas kilometer per jam, dan waktunya hanya satu jam. Jadi jarak totalnya paling jauh dua belas kilometer.",
+      "tanda": [
+       {
+        "kutip": "12 km/jam",
+        "alat": "lingkar",
+        "label": "KECEPATAN"
+       },
+       {
+        "kutip": "1 jam",
+        "alat": "lingkar",
+        "label": "WAKTU"
+       }
+      ],
+      "tulis": [
+       "12 km/jam × 1 jam = 12 km",
+       {
+        "teks": "Batas: total waktu ≤ 60 menit",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap rute ditempuh paling banyak sekali, dari awal sampai akhir. Jadi dua rute yang berbeda tidak boleh sama.",
+      "tanda": [
+       {
+        "kutip": "paling banyak satu kali dari awal sampai akhir",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "Rute tidak boleh diulang"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jarak dan waktu tiap rute",
+    "langkah": "Hitung",
+    "ringkas": "Ubah ke km dan menit",
+    "narasi": "Kita hitung dulu jarak sebenarnya dan waktu tempuh tiap rute. Hasilnya dipakai untuk semua pernyataan.",
+    "butir": [
+     {
+      "narasi": "Skalanya satu banding lima puluh ribu, jadi satu sentimeter di peta sama dengan lima puluh ribu sentimeter sebenarnya. Itu sama dengan lima ratus meter, atau nol koma lima kilometer.",
+      "tanda": [
+       {
+        "kutip": "skala 1 : 50.000",
+        "alat": "lingkar",
+        "label": "SKALA"
+       }
+      ],
+      "tulis": [
+       "50.000 cm = 500 m = 0,5 km",
+       {
+        "teks": "1 cm di peta = 0,5 km",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Rute A tujuh sentimeter, jadi tiga koma lima kilometer. Rute B dua belas sentimeter, jadi enam kilometer.",
+      "tanda": [
+       {
+        "svg": "panjang-A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-B",
+        "alat": "sorot",
+        "label": "PANJANG PETA"
+       }
+      ],
+      "tulis": [
+       "A: 7 × 0,5 = 3,5 km",
+       "B: 12 × 0,5 = 6 km"
+      ]
+     },
+     {
+      "narasi": "Rute C lima belas sentimeter, jadi tujuh koma lima kilometer. Rute D sembilan sentimeter, jadi empat koma lima kilometer.",
+      "tanda": [
+       {
+        "svg": "panjang-C",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-D",
+        "alat": "sorot",
+        "label": "PANJANG PETA"
+       }
+      ],
+      "tulis": [
+       "C: 15 × 0,5 = 7,5 km",
+       "D: 9 × 0,5 = 4,5 km"
+      ]
+     },
+     {
+      "narasi": "Kecepatannya dua belas kilometer per jam, berarti satu kilometer ditempuh dalam lima menit. Waktu tiap rute tinggal dikali lima.",
+      "tanda": [
+       {
+        "kutip": "12 km/jam",
+        "alat": "lingkar",
+        "label": "KECEPATAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "1 km = 60 ÷ 12 = 5 menit",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Rute A tujuh belas koma lima menit dan rute B tiga puluh menit. Rute C tiga puluh tujuh koma lima menit dan rute D dua puluh dua koma lima menit.",
+      "tulis": [
+       "A: 3,5 × 5 = 17,5 menit",
+       "B: 6 × 5 = 30 menit",
+       "C: 7,5 × 5 = 37,5 menit",
+       "D: 4,5 × 5 = 22,5 menit"
+      ]
+     },
+     {
+      "narasi": "Waktu yang tersedia hanya enam puluh menit. Itulah batas total waktu bersepeda.",
+      "tanda": [
+       {
+        "kutip": "1 jam",
+        "alat": "lingkar",
+        "label": "BATAS WAKTU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Batas total: 60 menit",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Tiga rute berbeda",
+    "langkah": "P1",
+    "ringkas": "Cek semua kasus",
+    "narasi": "Pernyataan satu: tiga rute yang berbeda.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah tiga rute berbeda yang total waktunya tidak lebih dari enam puluh menit?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Cek: 3 rute, total waktu ≤ 60 menit?"
+      ]
+     },
+     {
+      "narasi": "Ada empat cara memilih tiga rute. Kita hitung semuanya, mulai dari A, B, dan D. Totalnya tujuh puluh menit.",
+      "tanda": [
+       {
+        "svg": "panjang-A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-B",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-D",
+        "alat": "sorot",
+        "label": "A, B, D"
+       }
+      ],
+      "tulis": [
+       "A+B+D = 17,5 + 30 + 22,5 = 70 menit"
+      ]
+     },
+     {
+      "narasi": "Berikutnya A, B, dan C, totalnya delapan puluh lima menit. Lalu A, C, dan D, totalnya tujuh puluh tujuh koma lima menit.",
+      "tanda": [
+       {
+        "svg": "panjang-A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-C",
+        "alat": "sorot",
+        "label": "KASUS LAIN"
+       }
+      ],
+      "tulis": [
+       "A+B+C = 17,5 + 30 + 37,5 = 85 menit",
+       "A+C+D = 17,5 + 37,5 + 22,5 = 77,5 menit"
+      ]
+     },
+     {
+      "narasi": "Terakhir B, C, dan D, totalnya sembilan puluh menit.",
+      "tanda": [
+       {
+        "svg": "panjang-B",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-C",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-D",
+        "alat": "sorot",
+        "label": "B, C, D"
+       }
+      ],
+      "tulis": [
+       "B+C+D = 30 + 37,5 + 22,5 = 90 menit"
+      ]
+     },
+     {
+      "narasi": "Kasus tersingkat saja sudah tujuh puluh menit. Semua kasus lebih dari enam puluh menit. Jadi pernyataan satu tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Mungkin",
+        "catatan": "semua lebih dari 60 menit"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ semua kasus > 60 menit",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua rute, lebih dari 10 km",
+    "langkah": "P2",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Pernyataan dua: dua rute berbeda dengan jarak lebih dari sepuluh kilometer.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah dua rute berbeda yang jaraknya lebih dari sepuluh kilometer, dan waktunya tidak lebih dari satu jam?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Cek: 2 rute, jarak > 10 km, waktu ≤ 60 menit?"
+      ]
+     },
+     {
+      "narasi": "Pernyataan ini mungkin kalau ada satu pasangan yang memenuhi kedua syarat. Kita coba rute A dan rute C.",
+      "tanda": [
+       {
+        "svg": "panjang-A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-C",
+        "alat": "sorot",
+        "label": "A DAN C"
+       }
+      ],
+      "tulis": [
+       "Coba: rute A dan rute C"
+      ]
+     },
+     {
+      "narasi": "Jaraknya tiga koma lima ditambah tujuh koma lima, sama dengan sebelas kilometer. Sebelas lebih dari sepuluh.",
+      "tulis": [
+       {
+        "teks": "3,5 + 7,5 = 11 km",
+        "warna": "biru"
+       },
+       {
+        "teks": "11 km > 10 km ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang waktunya. Tujuh belas koma lima ditambah tiga puluh tujuh koma lima sama dengan lima puluh lima menit. Itu tidak lebih dari enam puluh.",
+      "tulis": [
+       {
+        "teks": "17,5 + 37,5 = 55 menit",
+        "warna": "biru"
+       },
+       {
+        "teks": "55 menit ≤ 60 menit ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu pasangan sudah memenuhi semua syarat. Jadi pernyataan dua mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Mungkin",
+        "catatan": "A dan C memenuhi"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✓ A dan C: 11 km, 55 menit",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua rute, sisa waktu",
+    "langkah": "P3",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Pernyataan tiga: dua rute berbeda dan sisa waktu paling sedikit lima belas menit.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah dua rute berbeda yang membuat Sekar masih punya sisa waktu paling sedikit lima belas menit?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Cek: 2 rute, sisa waktu ≥ 15 menit?"
+      ]
+     },
+     {
+      "narasi": "Sisa waktu paling sedikit lima belas menit berarti waktu bersepeda paling lama empat puluh lima menit. Enam puluh dikurang lima belas sama dengan empat puluh lima.",
+      "tanda": [
+       {
+        "kutip": "sisa waktu paling sedikit 15 menit",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "60 − 15 = 45 menit",
+       {
+        "teks": "Syarat: total waktu ≤ 45 menit",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita coba dua rute tersingkat, yaitu A dan D. Waktunya tujuh belas koma lima ditambah dua puluh dua koma lima, sama dengan empat puluh menit.",
+      "tanda": [
+       {
+        "svg": "panjang-A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-D",
+        "alat": "sorot",
+        "label": "A DAN D"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "A + D = 17,5 + 22,5 = 40 menit",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh tidak lebih dari empat puluh lima. Sisa waktunya dua puluh menit, dan itu lebih dari lima belas.",
+      "tulis": [
+       {
+        "teks": "40 ≤ 45 ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "sisa = 60 − 40 = 20 menit ≥ 15 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu pasangan sudah memenuhi semua syarat. Jadi pernyataan tiga mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Mungkin",
+        "catatan": "A dan D, sisa 20 menit"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✓ A dan D: 40 menit, sisa 20 menit",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Skala dan semua kasus",
+    "narasi": "Ada tiga jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, panjang di peta langsung dipakai sebagai jarak. Padahal waktu dihitung dari jarak sebenarnya.",
+      "tulis": [
+       {
+        "teks": "✗ 7 cm + 9 cm langsung dipakai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ubah ke km dulu pakai skala",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, untuk Tidak Mungkin, mengecek satu kasus saja tidak cukup. Semua kasus harus gagal. Untuk Mungkin, satu contoh yang memenuhi semua syarat sudah cukup.",
+      "tulis": [
+       {
+        "teks": "✗ cek 1 kasus, lalu bilang Tidak Mungkin",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Tidak Mungkin = semua kasus gagal",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, sisa waktu bukan waktu bersepeda. Sisa waktu adalah enam puluh menit dikurangi waktu bersepeda.",
+      "tulis": [
+       {
+        "teks": "✗ sisa waktu = waktu bersepeda",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sisa = 60 − waktu bersepeda",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Ubah semua ke menit",
+    "narasi": "Jadi jawabannya: tidak mungkin, mungkin, mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya skala, jarak, dan waktu. Tipsnya, ubah semua rute ke menit dulu, lalu cek kasusnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak Mungkin, Mungkin, Mungkin",
+        "warna": "biru"
+       },
+       "Konsep: skala, jarak, dan waktu",
+       {
+        "teks": "Tips: ubah semua rute ke menit dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

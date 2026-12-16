@@ -1,0 +1,219 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-07",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 7,
+ "subelemen": "Menyimpulkan tujuan penulis",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Garam dan Lama Mencairnya Es",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Garam dan Lama Mencairnya Es"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Eksperimen Dapur: Es Batu Bertemu Garam!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahukah kamu? Di negara bermusim dingin, jalan yang tertutup es sering ditaburi garam. Garam larut dalam lapisan air tipis di permukaan es dan menurunkan titik beku air. Akibatnya, es lebih mudah mencair meskipun suhu sekitarnya masih rendah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tujuan: Mengetahui pengaruh garam dapur terhadap lama mencairnya es batu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat: tiga piring plastik, sendok makan, stopwatch. Bahan: tiga es batu berukuran sama, garam dapur, gula pasir."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Langkah Percobaan: 1. Letakkan satu es batu di setiap piring, lalu beri nama piring A, B, dan C. 2. Biarkan piring A tanpa taburan. 3. Taburi es batu di piring B dengan satu sendok makan garam. 4. Taburi es batu di piring C dengan satu sendok makan gula. 5. Letakkan ketiga piring di ruangan yang sama. 6. Nyalakan stopwatch dan amati es setiap 10 menit. 7. Catat waktu saat es mencair seluruhnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil Percobaan: Es batu di piring B mencair seluruhnya dalam 35 menit. Es batu di piring C mencair dalam 50 menit, lebih cepat sedikit daripada es di piring A yang mencair dalam 55 menit."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kesimpulan: Garam mempercepat mencairnya es batu. Garam menurunkan titik beku air, sehingga es di piring B mencair paling cepat. Gula juga berpengaruh, tetapi pengaruhnya jauh lebih kecil. Jadi, garam lebih efektif daripada gula untuk mencairkan es."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 330' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><rect id=\"infografik\" x='4' y='4' width='892' height='322' rx='18' fill='#E6F3FC' stroke='#1E6FB8' stroke-width='4'/><circle id=\"ikon-stopwatch\" cx='70' cy='50' r='22' fill='#FFFFFF' stroke='#1E6FB8' stroke-width='5'/><line x1='70' y1='50' x2='70' y2='36' stroke='#1E6FB8' stroke-width='4'/><rect x='62' y='18' width='16' height='8' fill='#1E6FB8'/><text x='450' y='60' font-size='30' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Waktu es mencair seluruhnya</text><rect id=\"es-a\" x='120' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id=\"label-a\" x='165' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring A</text><text x='165' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Tanpa taburan</text><text id=\"waktu-a\" x='165' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>55 menit</text><rect id=\"es-b\" x='405' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id=\"label-b\" x='450' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring B</text><text x='450' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Taburan garam</text><text id=\"waktu-b\" x='450' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>35 menit</text><rect id=\"es-c\" x='690' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id=\"label-c\" x='735' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring C</text><text x='735' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Taburan gula</text><text id=\"waktu-c\" x='735' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>50 menit</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Mengapa penulis menyampaikan informasi tentang percobaan garam dan es batu?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Menjelaskan cara membuat es batu agar tidak mudah mencair."
+   },
+   {
+    "huruf": "B",
+    "teks": "Menganalisis pengaruh garam terhadap lama mencairnya es batu."
+   },
+   {
+    "huruf": "C",
+    "teks": "Menyajikan langkah-langkah menaburkan garam dan gula pada es batu."
+   },
+   {
+    "huruf": "D",
+    "teks": "Membandingkan gula dan garam sebagai bahan pengawet makanan."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari tujuan",
+    "langkah": "Pahami",
+    "ringkas": "Ada bagian Tujuan!",
+    "narasi": "Pertanyaan mengapa penulis menyampaikan artinya kita mencari tujuan penulis.",
+    "butir": [
+     {
+      "narasi": "Laporan percobaan ini punya bagian khusus berjudul tujuan. Isinya: mengetahui pengaruh garam terhadap lama mencairnya es batu.",
+      "tanda": [
+       {
+        "kutip": "Mengetahui pengaruh garam dapur terhadap lama mencairnya es batu.",
+        "alat": "stabilo",
+        "label": "TUJUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tujuan: pengaruh garam → lama es mencair",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesimpulan juga menjawab tujuan itu. Garam mempercepat mencairnya es batu.",
+      "tanda": [
+       {
+        "kutip": "Garam mempercepat mencairnya es batu.",
+        "alat": "garis",
+        "label": "KESIMPULAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Tujuan atau bagian kecil?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, cara membuat es batu agar tidak mudah mencair. Teks tidak membahas pembuatan es. Teks justru membahas es yang mencair.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak dibahas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, menganalisis pengaruh garam terhadap lama mencairnya es batu. Sama dengan bagian tujuan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "= bagian Tujuan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, langkah menaburkan garam dan gula. Itu hanya bagian dari cara kerja, bukan tujuan utama.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "bagian langkah saja"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, gula dan garam sebagai pengawet makanan. Teks membandingkan pengaruh keduanya pada es, bukan sebagai pengawet.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "pengawet tidak dibahas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagian ≠ tujuan",
+    "narasi": "Opsi C paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Langkah menaburkan garam dan gula memang ada di teks, bahkan cukup panjang. Tapi langkah adalah cara mencapai tujuan, bukan tujuannya.",
+      "tulis": [
+       {
+        "teks": "✗ langkah percobaan = tujuan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tujuan = untuk apa percobaan dilakukan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Baca bagian Tujuan",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan tujuan penulis. Tipsnya, pada laporan percobaan, baca bagian tujuan dan kesimpulan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: tujuan penulis",
+       {
+        "teks": "Tips: baca bagian Tujuan & Kesimpulan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

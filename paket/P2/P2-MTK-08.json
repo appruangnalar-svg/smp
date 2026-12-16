@@ -1,0 +1,388 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-08",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Tabungan Mingguan Teguh",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh adalah siswa SMP di Madiun. Ia menabung di celengan setiap minggu. Celengannya sudah berisi sejumlah uang sejak awal. Setiap minggu ia memasukkan uang dalam jumlah yang sama. Grafik berikut menunjukkan jumlah tabungan Teguh pada beberapa minggu pertama."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 720 580\">\n<rect id=\"grafik\" width=\"720\" height=\"580\" rx=\"16\" fill=\"#FFF7EC\"/>\n<line x1=\"255\" y1=\"20\" x2=\"255\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"335\" y1=\"20\" x2=\"335\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"415\" y1=\"20\" x2=\"415\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"495\" y1=\"20\" x2=\"495\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"575\" y1=\"20\" x2=\"575\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"655\" y1=\"20\" x2=\"655\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"380\" x2=\"670\" y2=\"380\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"330\" x2=\"670\" y2=\"330\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"280\" x2=\"670\" y2=\"280\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"230\" x2=\"670\" y2=\"230\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"130\" x2=\"670\" y2=\"130\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"80\" x2=\"670\" y2=\"80\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"470\" x2=\"175\" y2=\"16\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#pa)\"/>\n<line x1=\"175\" y1=\"470\" x2=\"697\" y2=\"470\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#pa)\"/>\n<defs><marker id=\"pa\" markerWidth=\"12\" markerHeight=\"12\" refX=\"6\" refY=\"6\" orient=\"auto\"><path d=\"M0,0 L12,6 L0,12 z\" fill=\"#1E1B4B\"/></marker></defs>\n<text x=\"161\" y=\"389\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">150.000</text><text x=\"161\" y=\"339\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">180.000</text><text x=\"161\" y=\"289\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">210.000</text><text x=\"161\" y=\"239\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">240.000</text><text x=\"161\" y=\"189\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">270.000</text><text x=\"161\" y=\"139\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">300.000</text><text x=\"161\" y=\"89\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">330.000</text><text x=\"161\" y=\"490\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">0</text>\n<text x=\"255\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><text x=\"335\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><text x=\"415\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><text x=\"495\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text x=\"575\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><text x=\"655\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text>\n<path d=\"M167,440 l16,-10 M167,456 l16,-10\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<line id=\"garis\" x1=\"175\" y1=\"380\" x2=\"655\" y2=\"80\" stroke=\"#1E1B4B\" stroke-width=\"5\"/>\n<g id=\"titik-0\"><circle cx=\"175\" cy=\"380\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-2\"><circle cx=\"335\" cy=\"280\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-4\"><circle cx=\"495\" cy=\"180\" r=\"9\" fill=\"#DC2626\"/></g>\n<text x=\"430\" y=\"560\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Minggu ke-</text>\n<text x=\"28\" y=\"250\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\" transform=\"rotate(-90 28 250)\">Jumlah Tabungan (Rupiah)</text>\n</svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh akan terus menabung dengan cara yang sama setiap minggu."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Tabungan Teguh bertambah Rp30.000,00 setiap minggu.",
+   "Pada minggu ke-10, tabungan Teguh sebesar Rp450.000,00.",
+   "Tabungan Teguh mencapai Rp600.000,00 pada minggu ke-12."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Menabung tetap tiap minggu",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Setiap minggu Teguh memasukkan uang dalam jumlah yang sama. Artinya, tabungannya naik tetap, dan grafiknya berupa garis lurus.",
+      "tanda": [
+       {
+        "kutip": "Setiap minggu ia memasukkan uang dalam jumlah yang sama.",
+        "alat": "garis",
+        "label": "JUMLAH TETAP"
+       }
+      ],
+      "tulis": [
+       "Naik tetap tiap minggu → garis lurus"
+      ]
+     },
+     {
+      "narasi": "Teguh akan terus menabung dengan cara yang sama. Jadi pola dari grafik tetap berlaku untuk minggu-minggu berikutnya.",
+      "tanda": [
+       {
+        "kutip": "Teguh akan terus menabung dengan cara yang sama setiap minggu.",
+        "alat": "stabilo",
+        "label": "POLA SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai hasil hitungan dari grafik. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai hitungan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Baca grafiknya",
+    "langkah": "Grafik",
+    "ringkas": "Cari tabungan awal dan kenaikan",
+    "narasi": "Sekarang kita baca grafiknya.",
+    "butir": [
+     {
+      "narasi": "Pada minggu nol, tabungannya seratus lima puluh ribu rupiah. Itu tabungan awal Teguh.",
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "AWAL 150.000"
+       }
+      ],
+      "tulis": [
+       "Minggu 0: 150.000"
+      ]
+     },
+     {
+      "narasi": "Pada minggu kedua, tabungannya dua ratus sepuluh ribu rupiah. Dalam dua minggu, tabungan naik enam puluh ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "titik-2",
+        "alat": "lingkar",
+        "label": "MINGGU 2"
+       }
+      ],
+      "tulis": [
+       "Minggu 2: 210.000",
+       "210.000 − 150.000 = 60.000"
+      ]
+     },
+     {
+      "narasi": "Enam puluh ribu dibagi dua minggu, hasilnya tiga puluh ribu rupiah per minggu.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "NAIK TETAP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "60.000 : 2 = 30.000 per minggu",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya: tabungan sama dengan seratus lima puluh ribu ditambah tiga puluh ribu kali banyak minggu.",
+      "tulis": [
+       {
+        "teks": "Tabungan = 150.000 + 30.000 × minggu",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek rumusnya di minggu keempat. Seratus lima puluh ribu ditambah seratus dua puluh ribu sama dengan dua ratus tujuh puluh ribu. Cocok dengan titik di grafik.",
+      "tanda": [
+       {
+        "svg": "titik-4",
+        "alat": "lingkar",
+        "label": "CEK 270.000"
+       }
+      ],
+      "tulis": [
+       "150.000 + 30.000 × 4 = 270.000 ✓"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Cek kenaikan per minggu",
+    "narasi": "Pernyataan satu: tabungan Teguh bertambah tiga puluh ribu rupiah setiap minggu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kenaikan tiap minggu memang tiga puluh ribu rupiah?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari grafik, dalam dua minggu tabungan naik dari seratus lima puluh ribu menjadi dua ratus sepuluh ribu. Naik enam puluh ribu, jadi tiga puluh ribu tiap minggu.",
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "AWAL"
+       },
+       {
+        "svg": "titik-2",
+        "alat": "lingkar",
+        "label": "MINGGU 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "(210.000 − 150.000) : 2 = 30.000 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "naik 30.000 per minggu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Hitung minggu kesepuluh",
+    "narasi": "Pernyataan dua: pada minggu kesepuluh, tabungan Teguh empat ratus lima puluh ribu rupiah.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa tabungan Teguh pada minggu kesepuluh menurut rumus?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teguh terus menabung dengan cara yang sama, jadi rumusnya tetap berlaku. Tiga puluh ribu kali sepuluh sama dengan tiga ratus ribu. Ditambah tabungan awal, hasilnya empat ratus lima puluh ribu.",
+      "tanda": [
+       {
+        "kutip": "Teguh akan terus menabung dengan cara yang sama setiap minggu.",
+        "alat": "stabilo",
+        "label": "POLA SAMA"
+       }
+      ],
+      "tulis": [
+       "30.000 × 10 = 300.000",
+       {
+        "teks": "150.000 + 300.000 = 450.000 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "hasilnya 450.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Hitung minggu kedua belas",
+    "narasi": "Pernyataan tiga: tabungan Teguh mencapai enam ratus ribu rupiah pada minggu kedua belas.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa tabungan Teguh pada minggu kedua belas? Apakah sudah enam ratus ribu rupiah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh ribu kali dua belas sama dengan tiga ratus enam puluh ribu. Ditambah tabungan awal, hasilnya lima ratus sepuluh ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "POLA SAMA"
+       }
+      ],
+      "tulis": [
+       "30.000 × 12 = 360.000",
+       "150.000 + 360.000 = 510.000"
+      ]
+     },
+     {
+      "narasi": "Lima ratus sepuluh ribu tidak sama dengan enam ratus ribu. Enam ratus ribu baru tercapai pada minggu kelima belas.",
+      "tulis": [
+       {
+        "teks": "510.000 ≠ 600.000 ✗",
+        "warna": "merah"
+       },
+       {
+        "teks": "(600.000 − 150.000) : 30.000 = 15 minggu",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "minggu ke-12: 510.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kurangi tabungan awal dulu",
+    "narasi": "Ini jebakan paling sering di soal ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, langsung membagi enam ratus ribu dengan tiga puluh ribu, tanpa mengurangi tabungan awal.",
+      "tulis": [
+       {
+        "teks": "✗ 600.000 : 30.000 = 20 minggu",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, kurangi dulu tabungan awal, baru bagi dengan kenaikan per minggu.",
+      "tulis": [
+       {
+        "teks": "✓ (600.000 − 150.000) : 30.000 = 15 minggu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari rumusnya dulu",
+    "narasi": "Jadi jawabannya: benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fungsi linear dari grafik. Tipsnya, cari titik awal dan kenaikan tiap minggu, lalu tulis rumusnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari grafik",
+       {
+        "teks": "Tips: titik awal + kenaikan per minggu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

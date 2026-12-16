@@ -1,0 +1,135 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-02",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "subelemen": "Menentukan bagian kerangka isi/informasi dalam teks (bagan alur)",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Sistem Persinyalan Kereta Cepat",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Sistem Persinyalan Kereta Cepat"},
+   {"tipe": "svg", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" rx=\"18\" fill=\"#EEF2FF\"/><path d=\"M60,200 V140 Q60,110 100,110 H410 Q500,115 545,200 Z\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"3\"/><rect x=\"100\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"180\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"260\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"340\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"60\" y=\"176\" width=\"470\" height=\"10\" fill=\"#334155\"/><line x1=\"30\" y1=\"222\" x2=\"570\" y2=\"222\" stroke=\"#334155\" stroke-width=\"6\"/><circle cx=\"130\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"210\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"390\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"470\" cy=\"211\" r=\"11\" fill=\"#111\"/><text x=\"300\" y=\"270\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kereta cepat</text></svg>", "lebar": 0.55},
+   {"tipe": "paragraf", "teks": "Kereta Cepat Jakarta–Bandung, yang dikenal dengan nama Whoosh, beroperasi sejak Oktober 2023. Kereta ini menghubungkan Stasiun Halim di Jakarta dengan Stasiun Tegalluar di Bandung melalui jalur sepanjang sekitar 142 kilometer. Dengan kecepatan hingga 350 kilometer per jam, perjalanan yang dulu memakan waktu berjam-jam kini dapat ditempuh dalam waktu kurang dari satu jam."},
+   {"tipe": "paragraf", "teks": "Pada kecepatan setinggi itu, masinis hampir tidak sempat membaca lampu sinyal di tepi rel. Karena itu, keselamatan perjalanan dijaga oleh sistem persinyalan dalam kabin, yaitu tampilan perintah dan batas kecepatan pada layar di ruang masinis."},
+   {"tipe": "paragraf", "teks": "Perintah di layar itu dikirim melalui GSM-R, yaitu jaringan radio khusus kereta api atau penghubung data antara kereta dan pusat kendali. Seluruh data dikelola oleh Pusat Kendali Operasi, yaitu ruang pemantau seluruh pergerakan kereta. Petugas di sana juga menjaga interval antarkereta agar tetap aman."},
+   {"tipe": "paragraf", "teks": "Gagasan persinyalan kereta api sudah ada sejak abad ke-19. Salah satu tokoh penting dalam pengembangannya adalah Charles Hutton Gregory, insinyur asal Inggris yang memasang sinyal berlengan di dekat London pada tahun 1841."},
+   {"tipe": "paragraf", "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, balise di antara rel membaca posisi kereta. Kemudian, data posisi dikirim ke pusat kendali melalui GSM-R. Setelah itu, pusat kendali menghitung batas kecepatan yang aman. Terakhir, batas itu tampil di layar masinis. Bila kereta melampauinya, rem bekerja otomatis."},
+   {"tipe": "paragraf", "teks": "Glosarium: Interval: jarak waktu antara dua kereta yang berjalan berurutan."}
+  ],
+  "pertanyaan": "Bagaimana bagan yang menggambarkan cara kerja sistem persinyalan dalam kabin pada kereta cepat?",
+  "opsi": [
+   {"huruf": "A", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PERSINYALAN KABIN</text><g id=\"a-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Balise</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">membaca</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">posisi</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kereta</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Pusat kendali</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghitung</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">batas</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kecepatan</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"478\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke pusat</text><text x=\"478\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kendali lewat</text><text x=\"478\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">GSM-R</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Batas tampil</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">di layar</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">masinis</text></g></svg>"},
+   {"huruf": "B", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PERSINYALAN KABIN</text><g id=\"b-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Balise</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">membaca</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">posisi</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kereta</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke pusat</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kendali lewat</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">GSM-R</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Pusat kendali</text><text x=\"478\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghitung</text><text x=\"478\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">batas</text><text x=\"478\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kecepatan</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Batas tampil</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">di layar</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">masinis</text></g></svg>"},
+   {"huruf": "C", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PERSINYALAN KABIN</text><g id=\"c-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Balise</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">membaca</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">posisi</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kereta</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke layar</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">masinis</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lewat GSM-R</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Pusat kendali</text><text x=\"478\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghitung</text><text x=\"478\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">batas</text><text x=\"478\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kecepatan</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Batas tampil</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">di pusat</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kendali</text></g></svg>"},
+   {"huruf": "D", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PERSINYALAN KABIN</text><g id=\"d-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Balise</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">membaca</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">posisi</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kereta</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke pusat</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">kendali lewat</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">GSM-R</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Batas tampil</text><text x=\"478\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">di layar</text><text x=\"478\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">masinis</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kereta</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">mengerem</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">otomatis</text></g></svg>"}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu teks dan pertanyaannya.",
+    "butir": [{"jeda": 5, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari paragraf cara kerja",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata urutan",
+    "narasi": "Kita cari paragraf yang menjelaskan cara kerja persinyalan.",
+    "butir": [
+     {
+      "narasi": "Cara kerjanya ada di paragraf sebelum glosarium. Perhatikan kata penanda urutan: mula-mula, kemudian, setelah itu, dan terakhir.",
+      "tanda": [
+       {"kutip": "Mula-mula,", "alat": "lingkar"},
+       {"kutip": "Terakhir,", "alat": "lingkar", "label": "PENANDA URUTAN"}
+      ]
+     },
+     {
+      "narasi": "Pertama, balise membaca posisi kereta. Kedua, data posisi dikirim ke pusat kendali melalui G S M R.",
+      "tanda": [
+       {"kutip": "balise di antara rel membaca posisi kereta", "alat": "stabilo", "label": "LANGKAH 1"},
+       {"kutip": "data posisi dikirim ke pusat kendali melalui GSM-R", "alat": "stabilo", "label": "LANGKAH 2"}
+      ],
+      "tulis": ["1. balise membaca posisi kereta", "2. data dikirim ke pusat kendali lewat GSM-R"]
+     },
+     {
+      "narasi": "Ketiga, pusat kendali menghitung batas kecepatan. Keempat, batas itu tampil di layar masinis. Rem otomatis hanya akibat bila batas dilampaui, bukan tahap tetap.",
+      "tanda": [
+       {"kutip": "pusat kendali menghitung batas kecepatan yang aman", "alat": "stabilo", "label": "LANGKAH 3"},
+       {"kutip": "batas itu tampil di layar masinis", "alat": "stabilo", "label": "LANGKAH 4"},
+       {"kutip": "Bila kereta melampauinya, rem bekerja otomatis.", "alat": "garis", "label": "AKIBAT BERSYARAT"}
+      ],
+      "tulis": ["3. pusat kendali menghitung batas kecepatan", "4. batas tampil di layar masinis", "rem otomatis = akibat, bukan tahap"]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap bagan",
+    "langkah": "Opsi",
+    "ringkas": "Urutan & isi kotak",
+    "narasi": "Kita cocokkan setiap bagan dengan urutan dari teks.",
+    "butir": [
+     {
+      "narasi": "Bagan A menukar langkah kedua dan ketiga. Pusat kendali menghitung batas sebelum menerima data, padahal data harus dikirim dulu.",
+      "tanda": [{"opsi": "A", "benar": false, "catatan": "langkah 2 dan 3 tertukar"}]
+     },
+     {
+      "narasi": "Bagan B urutan dan isi kotaknya sama dengan teks. Rem otomatis tidak dimasukkan karena hanya akibat, bukan tahap.",
+      "tanda": [{"opsi": "B", "benar": true, "catatan": "sesuai urutan teks"}]
+     },
+     {
+      "narasi": "Bagan C salah tujuan. Data dikirim ke layar masinis, padahal ke pusat kendali. Batas tampil di pusat kendali, padahal di layar masinis.",
+      "tanda": [{"opsi": "C", "benar": false, "catatan": "tujuan data tertukar"}]
+     },
+     {
+      "narasi": "Bagan D tidak memuat langkah menghitung batas. Kotak terakhirnya juga keliru, sebab rem hanya bekerja bila batas dilampaui, bukan tahap tetap.",
+      "tanda": [{"opsi": "D", "benar": false, "catatan": "langkah hitung hilang"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek tujuan tiap kotak",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya mencocokkan urutan jenis langkah. Bagan C urutannya benar, tetapi tujuan data di kotaknya tertukar.",
+      "tulis": [
+       {"teks": "✗ cek urutan langkah saja", "warna": "merah"},
+       {"teks": "✓ cek urutan DAN tujuan tiap kotak", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari kata penanda urutan",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyusun kerangka urutan dari teks. Tipsnya, lingkari kata penanda urutan, lalu nomori setiap langkah.",
+      "tulis": [
+       {"teks": "Jawaban: B", "warna": "biru"},
+       "Konsep: kerangka urutan proses",
+       {"teks": "Tips: lingkari 'mula-mula', 'setelah itu', 'terakhir'", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

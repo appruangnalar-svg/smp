@@ -1,0 +1,558 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-09",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Boleh didirikan tenda",
+  "Tidak boleh"
+ ],
+ "kunci": [
+  "Boleh didirikan tenda",
+  "Tidak boleh",
+  "Tidak boleh"
+ ],
+ "judul": "Denah Perkemahan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Denah Perkemahan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Galih, siswa dari Purwokerto, mengikuti perkemahan akhir pekan. Panitia membagikan denah perkemahan berpetak koordinat berikut. Satu petak mewakili satu satuan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 940 700\">\n<rect width=\"940\" height=\"700\" fill=\"#fff\"/>\n<rect x=\"30\" y=\"30\" width=\"640\" height=\"640\" fill=\"#F8FAF0\"/>\n<rect id=\"lapangan-1\" x=\"70\" y=\"70\" width=\"240\" height=\"240\" fill=\"#BBF7D0\"/>\n<rect id=\"hutan\" x=\"390\" y=\"70\" width=\"240\" height=\"240\" fill=\"#5F9E5A\"/>\n<rect id=\"lereng\" x=\"70\" y=\"390\" width=\"240\" height=\"240\" fill=\"#D9BF8F\"/>\n<rect id=\"lapangan-2\" x=\"390\" y=\"390\" width=\"240\" height=\"240\" fill=\"#BBF7D0\"/>\n<g id=\"jalan\"><rect x=\"30\" y=\"310\" width=\"640\" height=\"80\" fill=\"#D1D5DB\"/><rect x=\"310\" y=\"30\" width=\"80\" height=\"640\" fill=\"#D1D5DB\"/></g>\n<rect id=\"api-unggun\" x=\"150\" y=\"150\" width=\"80\" height=\"80\" fill=\"#F87171\"/>\n<rect id=\"dapur-umum\" x=\"430\" y=\"470\" width=\"80\" height=\"80\" fill=\"#FDBA74\"/>\n<circle cx=\"470\" cy=\"230\" r=\"18\" fill=\"#2F6B3A\"/>\n<circle cx=\"550\" cy=\"230\" r=\"18\" fill=\"#2F6B3A\"/>\n<circle cx=\"470\" cy=\"150\" r=\"18\" fill=\"#2F6B3A\"/>\n<circle cx=\"550\" cy=\"150\" r=\"18\" fill=\"#2F6B3A\"/>\n<circle cx=\"590\" cy=\"110\" r=\"18\" fill=\"#2F6B3A\"/>\n<circle cx=\"430\" cy=\"110\" r=\"18\" fill=\"#2F6B3A\"/>\n<line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"30\" x2=\"670\" y2=\"30\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"70\" x2=\"670\" y2=\"70\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"110\" x2=\"670\" y2=\"110\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"150\" x2=\"670\" y2=\"150\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"190\" x2=\"670\" y2=\"190\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"230\" x2=\"670\" y2=\"230\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"270\" x2=\"670\" y2=\"270\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"310\" y1=\"30\" x2=\"310\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"310\" x2=\"670\" y2=\"310\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"350\" y1=\"30\" x2=\"350\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"350\" x2=\"670\" y2=\"350\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"390\" y1=\"30\" x2=\"390\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"390\" x2=\"670\" y2=\"390\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"430\" x2=\"670\" y2=\"430\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"470\" y1=\"30\" x2=\"470\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"470\" x2=\"670\" y2=\"470\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"510\" y1=\"30\" x2=\"510\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"510\" x2=\"670\" y2=\"510\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"550\" y1=\"30\" x2=\"550\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"550\" x2=\"670\" y2=\"550\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"590\" y1=\"30\" x2=\"590\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"590\" x2=\"670\" y2=\"590\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"630\" y1=\"30\" x2=\"630\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"630\" x2=\"670\" y2=\"630\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"670\" y1=\"30\" x2=\"670\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line x1=\"30\" y1=\"670\" x2=\"670\" y2=\"670\" stroke=\"#334155\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n<line id=\"sumbu-x\" x1=\"30\" y1=\"350\" x2=\"670\" y2=\"350\" stroke=\"#1D4ED8\" stroke-width=\"4\"/>\n<line id=\"sumbu-y\" x1=\"350\" y1=\"30\" x2=\"350\" y2=\"670\" stroke=\"#1D4ED8\" stroke-width=\"4\"/>\n<text x=\"30\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">−8</text>\n<text x=\"344\" y=\"678\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">−8</text>\n<text x=\"110\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">−6</text>\n<text x=\"344\" y=\"598\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">−6</text>\n<text x=\"190\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">−4</text>\n<text x=\"344\" y=\"518\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">−4</text>\n<text x=\"270\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">−2</text>\n<text x=\"344\" y=\"438\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">−2</text>\n<text x=\"430\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text>\n<text x=\"344\" y=\"278\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">2</text>\n<text x=\"510\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text>\n<text x=\"344\" y=\"198\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">4</text>\n<text x=\"590\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text>\n<text x=\"344\" y=\"118\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">6</text>\n<text x=\"670\" y=\"376\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text>\n<text x=\"344\" y=\"38\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">8</text>\n<text x=\"682\" y=\"342\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">x</text>\n<text x=\"358\" y=\"22\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">y</text>\n<rect x=\"700\" y=\"40\" width=\"200\" height=\"50\" rx=\"25\" fill=\"#BBF7D0\" stroke=\"#334155\" stroke-opacity=\".4\"/>\n<text x=\"800\" y=\"74\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Lapangan</text>\n<rect x=\"700\" y=\"110\" width=\"200\" height=\"50\" rx=\"25\" fill=\"#5F9E5A\" stroke=\"#334155\" stroke-opacity=\".4\"/>\n<text x=\"800\" y=\"144\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Hutan</text>\n<rect x=\"700\" y=\"180\" width=\"200\" height=\"50\" rx=\"25\" fill=\"#D9BF8F\" stroke=\"#334155\" stroke-opacity=\".4\"/>\n<text x=\"800\" y=\"214\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Lereng</text>\n<rect x=\"700\" y=\"250\" width=\"200\" height=\"50\" rx=\"25\" fill=\"#D1D5DB\" stroke=\"#334155\" stroke-opacity=\".4\"/>\n<text x=\"800\" y=\"284\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Jalan</text>\n<rect x=\"700\" y=\"320\" width=\"200\" height=\"50\" rx=\"25\" fill=\"#F87171\" stroke=\"#334155\" stroke-opacity=\".4\"/>\n<text x=\"800\" y=\"354\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Api unggun</text>\n<rect x=\"700\" y=\"390\" width=\"200\" height=\"50\" rx=\"25\" fill=\"#FDBA74\" stroke=\"#334155\" stroke-opacity=\".4\"/>\n<text x=\"800\" y=\"424\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Dapur umum</text>\n<rect id=\"t-min2-6\" x=\"258\" y=\"98\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"t-min4-4\" x=\"178\" y=\"178\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"t-min5-min3\" x=\"138\" y=\"458\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"t-5-min3\" x=\"538\" y=\"458\" width=\"24\" height=\"24\" fill=\"none\"/>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, tenda hanya boleh didirikan di dalam lapangan, yaitu daerah hijau muda. Kedua, tenda tidak boleh didirikan di area api unggun dan area dapur umum."
+   }
+  ],
+  "pertanyaan": "Galih akan memilih titik untuk mendirikan tendanya. Tentukan \"Boleh didirikan tenda\" atau \"Tidak boleh\" untuk setiap titik berikut!",
+  "pernyataan": [
+   "(-2,6)",
+   "(-4,4)",
+   "(-5,-3)"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca denahnya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari aturannya",
+    "langkah": "Pahami",
+    "ringkas": "Dua aturan tenda!",
+    "narasi": "Kita cari dulu aturan mendirikan tenda.",
+    "butir": [
+     {
+      "narasi": "Aturan pertama, tenda hanya boleh di dalam lapangan, yaitu daerah hijau muda.",
+      "tanda": [
+       {
+        "kutip": "hanya boleh didirikan di dalam lapangan",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       },
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lapangan-2",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       }
+      ],
+      "tulis": [
+       "Syarat 1: di dalam lapangan (hijau muda)"
+      ]
+     },
+     {
+      "narasi": "Aturan kedua, tenda tidak boleh di area api unggun dan dapur umum.",
+      "tanda": [
+       {
+        "kutip": "tidak boleh didirikan di area api unggun dan area dapur umum",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       },
+       {
+        "svg": "api-unggun",
+        "alat": "sorot"
+       },
+       {
+        "svg": "dapur-umum",
+        "alat": "sorot",
+        "label": "AREA LARANGAN"
+       }
+      ],
+      "tulis": [
+       "Syarat 2: bukan api unggun / dapur umum"
+      ]
+     },
+     {
+      "narasi": "Boleh didirikan tenda kalau kedua aturan terpenuhi. Kalau salah satu gagal, tidak boleh.",
+      "tulis": [
+       {
+        "teks": "BOLEH = syarat 1 ✓ dan syarat 2 ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK BOLEH = ada syarat yang gagal",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Cara membaca titik: angka pertama x, ke kanan kalau positif, ke kiri kalau negatif. Angka kedua y, ke atas kalau positif, ke bawah kalau negatif.",
+      "tanda": [
+       {
+        "svg": "sumbu-x",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sumbu-y",
+        "alat": "sorot",
+        "label": "DUA SUMBU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "(x, y): x kanan(+)/kiri(−), y atas(+)/bawah(−)",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kenali daerahnya",
+    "langkah": "Hitung",
+    "ringkas": "Batas tiap daerah",
+    "narasi": "Sebelum mengecek titik, kita baca dulu batas tiap daerah dan area larangan.",
+    "butir": [
+     {
+      "narasi": "Lapangan kiri atas mencakup x dari minus tujuh sampai minus satu, dan y dari satu sampai tujuh.",
+      "tanda": [
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       }
+      ],
+      "tulis": [
+       "lapangan kiri atas: −7 ≤ x ≤ −1 · 1 ≤ y ≤ 7"
+      ]
+     },
+     {
+      "narasi": "Hutan mencakup x dari satu sampai tujuh, dan y dari satu sampai tujuh.",
+      "tanda": [
+       {
+        "svg": "hutan",
+        "alat": "sorot",
+        "label": "HUTAN"
+       }
+      ],
+      "tulis": [
+       "hutan: 1 ≤ x ≤ 7 · 1 ≤ y ≤ 7"
+      ]
+     },
+     {
+      "narasi": "Lereng mencakup x dari minus tujuh sampai minus satu, dan y dari minus tujuh sampai minus satu.",
+      "tanda": [
+       {
+        "svg": "lereng",
+        "alat": "sorot",
+        "label": "LERENG"
+       }
+      ],
+      "tulis": [
+       "lereng: −7 ≤ x ≤ −1 · −7 ≤ y ≤ −1"
+      ]
+     },
+     {
+      "narasi": "Lapangan kanan bawah mencakup x dari satu sampai tujuh, dan y dari minus tujuh sampai minus satu.",
+      "tanda": [
+       {
+        "svg": "lapangan-2",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       }
+      ],
+      "tulis": [
+       "lapangan kanan bawah: 1 ≤ x ≤ 7 · −7 ≤ y ≤ −1"
+      ]
+     },
+     {
+      "narasi": "Api unggun mencakup x dari minus lima sampai minus tiga, dan y dari tiga sampai lima.",
+      "tanda": [
+       {
+        "svg": "api-unggun",
+        "alat": "sorot",
+        "label": "API UNGGUN"
+       }
+      ],
+      "tulis": [
+       "api unggun: −5 ≤ x ≤ −3 · 3 ≤ y ≤ 5"
+      ]
+     },
+     {
+      "narasi": "Dapur umum mencakup x dari dua sampai empat, dan y dari minus lima sampai minus tiga.",
+      "tanda": [
+       {
+        "svg": "dapur-umum",
+        "alat": "sorot",
+        "label": "DAPUR UMUM"
+       }
+      ],
+      "tulis": [
+       "dapur umum: 2 ≤ x ≤ 4 · −5 ≤ y ≤ −3"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (−2, 6)",
+    "langkah": "P1",
+    "ringkas": "Lapangan dan kosong?",
+    "narasi": "Pernyataan satu: titik minus dua koma enam.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: titik ini ada di daerah mana, dan apakah di area larangan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus dua, geser ke kiri dua. Y enam, naik enam. Titiknya masuk lapangan kiri atas, sebab x ada di antara minus tujuh dan minus satu, dan y di antara satu dan tujuh.",
+      "tanda": [
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       },
+       {
+        "svg": "t-min2-6",
+        "alat": "lingkar",
+        "label": "TITIK 1"
+       }
+      ],
+      "tulis": [
+       "x = −2 → kiri · y = 6 → atas",
+       "−7 ≤ x ≤ −1 ✓ · 1 ≤ y ≤ 7 ✓",
+       {
+        "teks": "di dalam lapangan ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Api unggun hanya sampai y lima, sedangkan y titik kita enam. Jadi titik ini di luar api unggun.",
+      "tanda": [
+       {
+        "svg": "api-unggun",
+        "alat": "sorot",
+        "label": "API UNGGUN"
+       },
+       {
+        "svg": "t-min2-6",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       "api unggun: 3 ≤ y ≤ 5 → y = 6 di luar"
+      ]
+     },
+     {
+      "narasi": "Dapur umum ada di daerah y negatif, sedangkan y titik kita positif. Jadi titik ini juga di luar dapur umum.",
+      "tanda": [
+       {
+        "svg": "dapur-umum",
+        "alat": "sorot",
+        "label": "DAPUR UMUM"
+       },
+       {
+        "svg": "t-min2-6",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       "dapur umum: −5 ≤ y ≤ −3 → y = 6 di luar",
+       {
+        "teks": "bukan area larangan ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua aturan terpenuhi. Jadi titik ini boleh didirikan tenda.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Boleh didirikan tenda",
+        "catatan": "di lapangan, bukan larangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (−4, 4)",
+    "langkah": "P2",
+    "ringkas": "Ada area larangan?",
+    "narasi": "Pernyataan dua: titik minus empat koma empat.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: titik ini ada di daerah mana, dan apakah di area larangan?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus empat, geser ke kiri empat. Y empat, naik empat. Titiknya di lapangan kiri atas, karena x ada di antara minus tujuh dan minus satu, dan y di antara satu dan tujuh.",
+      "tanda": [
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       },
+       {
+        "svg": "t-min4-4",
+        "alat": "lingkar",
+        "label": "TITIK 2"
+       }
+      ],
+      "tulis": [
+       "x = −4 → kiri · y = 4 → atas",
+       "−7 ≤ x ≤ −1 ✓ · 1 ≤ y ≤ 7 ✓",
+       {
+        "teks": "di dalam lapangan ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tapi titik ini juga ada di daerah merah, yaitu api unggun.",
+      "tanda": [
+       {
+        "svg": "api-unggun",
+        "alat": "sorot",
+        "label": "API UNGGUN",
+        "warna": "merah"
+       },
+       {
+        "svg": "t-min4-4",
+        "alat": "lingkar",
+        "label": "AREA LARANGAN",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "titik di dalam area merah",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek angkanya. X minus empat ada di antara minus lima dan minus tiga. Y empat ada di antara tiga dan lima.",
+      "tulis": [
+       "api unggun: −5 ≤ x ≤ −3 dan 3 ≤ y ≤ 5",
+       {
+        "teks": "x = −4 ✓ · y = 4 ✓ → di dalam api unggun ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Aturan kedua gagal. Jadi titik ini tidak boleh didirikan tenda.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak boleh",
+        "catatan": "di area api unggun"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (−5, −3)",
+    "langkah": "P3",
+    "ringkas": "Lokasinya lapangan?",
+    "narasi": "Pernyataan tiga: titik minus lima koma minus tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: titik ini ada di daerah mana?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus lima, geser ke kiri lima. Y minus tiga, turun tiga. Titiknya di daerah cokelat, yaitu lereng, karena x dan y sama-sama di antara minus tujuh dan minus satu.",
+      "tanda": [
+       {
+        "svg": "lereng",
+        "alat": "sorot",
+        "label": "LERENG"
+       },
+       {
+        "svg": "t-min5-min3",
+        "alat": "lingkar",
+        "label": "TITIK 3",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       "x = −5 → kiri · y = −3 → bawah",
+       "−7 ≤ x ≤ −1 ✓ · −7 ≤ y ≤ −1 ✓",
+       {
+        "teks": "lereng, bukan lapangan ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Lereng bukan lapangan. Aturan pertama sudah gagal, jadi aturan kedua tidak perlu dicek lagi.",
+      "tulis": [
+       {
+        "teks": "syarat 1 gagal → sudah tidak boleh",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi titik ini tidak boleh didirikan tenda.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak boleh",
+        "catatan": "bukan di lapangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tanda minus penting",
+    "narasi": "Ada dua jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, tanda minus diabaikan. Titik minus lima koma minus tiga bisa terbaca lima koma minus tiga, yang jatuh di lapangan kanan bawah dan tampak boleh.",
+      "tanda": [
+       {
+        "svg": "t-5-min3",
+        "alat": "lingkar",
+        "label": "SALAH BACA",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ (−5, −3) dibaca (5, −3) → tampak boleh",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ minus berarti ke kiri atau ke bawah",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya mengecek daerahnya. Titik di lapangan belum tentu boleh, karena masih ada api unggun dan dapur umum.",
+      "tanda": [
+       {
+        "svg": "api-unggun",
+        "alat": "sorot"
+       },
+       {
+        "svg": "dapur-umum",
+        "alat": "sorot",
+        "label": "AREA LARANGAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ di lapangan → pasti boleh",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek dua syarat: lapangan & bukan larangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek dua syarat",
+    "narasi": "Jadi jawabannya: boleh, tidak boleh, tidak boleh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membaca titik pada koordinat Kartesius. Tipsnya, mulai dari titik nol, geser sesuai x dulu, baru y.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Boleh · Tidak · Tidak",
+        "warna": "biru"
+       },
+       "Konsep: titik pada koordinat Kartesius",
+       {
+        "teks": "Tips: dari titik 0, geser x dulu baru y",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

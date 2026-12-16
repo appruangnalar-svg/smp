@@ -1,0 +1,318 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-MTK-06",
+ "paket": 1,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Unsur Bentuk Aljabar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan bentuk aljabar berikut ini."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "3x² − 5y² + y − 6x + 8"
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, tentukan Benar atau Salah pada setiap pernyataan berikut terkait bentuk aljabar tersebut!",
+  "pernyataan": [
+   "Koefisien x adalah 3.",
+   "Bentuk aljabar tersebut terdiri atas 4 suku.",
+   "Konstanta pada bentuk aljabar tersebut adalah 8."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali unsurnya",
+    "langkah": "Pahami",
+    "ringkas": "Suku, koefisien, konstanta",
+    "narasi": "Kita kenali dulu unsur-unsur bentuk aljabar.",
+    "butir": [
+     {
+      "narasi": "Suku adalah bagian yang dipisahkan tanda tambah atau kurang. Koefisien adalah angka di depan variabel. Konstanta adalah suku tanpa variabel.",
+      "tulis": [
+       "Suku = dipisah tanda + atau −",
+       "Koefisien = angka di depan variabel",
+       {
+        "teks": "Konstanta = suku tanpa variabel",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pisahkan sukunya di setiap tanda tambah atau kurang. Tandanya ikut sukunya. Bentuk ini punya lima suku.",
+      "tanda": [
+       {
+        "kutip": "3x² − 5y² + y − 6x + 8",
+        "alat": "sorot",
+        "label": "5 SUKU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3x² | −5y² | +y | −6x | +8",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan bentuk aljabarnya. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai bentuk aljabar",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "x dan x² beda!",
+    "narasi": "Pernyataan satu: koefisien x adalah tiga.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: suku mana yang memuat x saja, dan berapa angka di depannya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Angka tiga ada di depan x kuadrat, bukan di depan x. Itu koefisien x kuadrat, jadi pengecoh.",
+      "tanda": [
+       {
+        "kutip": "3x²",
+        "alat": "coret",
+        "label": "PENGECOH",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3x² → koefisien x² (bukan x)",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Suku yang memuat x saja adalah minus enam x. Jadi koefisien x adalah minus enam. Tidak sesuai dengan pernyataan, jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "kutip": "− 6x",
+        "alat": "lingkar",
+        "label": "KOEFISIEN x"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "koefisien x adalah −6"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "−6x → koefisien x = −6",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Hitung semua suku",
+    "narasi": "Pernyataan dua: bentuk aljabar tersebut terdiri atas empat suku.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: ada berapa suku kalau dipisahkan di setiap tanda tambah dan kurang?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita hitung satu per satu. Tiga x kuadrat, minus lima y kuadrat, y, minus enam x, dan delapan. Jumlahnya lima suku.",
+      "tanda": [
+       {
+        "kutip": "3x² − 5y² + y − 6x + 8",
+        "alat": "sorot",
+        "label": "5 SUKU"
+       }
+      ],
+      "tulis": [
+       "3x² | −5y² | +y | −6x | +8",
+       {
+        "teks": "banyak suku = 5",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak sesuai dengan pernyataan, karena sukunya lima, bukan empat. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "sukunya ada 5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Suku tanpa variabel",
+    "narasi": "Pernyataan tiga: konstanta pada bentuk aljabar tersebut adalah delapan.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: suku mana yang tidak punya variabel, dan berapa nilainya?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat suku pertama punya huruf x atau y. Hanya satu suku yang tanpa huruf, yaitu delapan. Tandanya tambah, jadi konstantanya delapan.",
+      "tanda": [
+       {
+        "kutip": "+ 8",
+        "alat": "lingkar",
+        "label": "KONSTANTA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "suku tanpa variabel: +8",
+        "warna": "biru"
+       },
+       "konstanta = 8"
+      ]
+     },
+     {
+      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "suku tanpa variabel adalah 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lihat pangkatnya",
+    "narasi": "Ini dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira angka di depan x kuadrat sebagai koefisien x. Padahal x dan x kuadrat adalah suku yang berbeda.",
+      "tulis": [
+       {
+        "teks": "✗ koefisien x = 3 (dari 3x²)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ koefisien x = −6 (dari −6x)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menghitung suku hanya yang ada angkanya, sehingga suku y terlewat dan sukunya dianggap empat.",
+      "tulis": [
+       {
+        "teks": "✗ suku y tidak dihitung → 4 suku",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ y = 1·y → tetap suku → 5 suku",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pisahkan sukunya dulu",
+    "narasi": "Jadi jawabannya: salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya unsur bentuk aljabar: suku, koefisien, dan konstanta. Tipsnya, pisahkan dulu setiap suku bersama tandanya, lalu perhatikan pangkat variabelnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · S · B",
+        "warna": "biru"
+       },
+       "Konsep: suku, koefisien, konstanta",
+       {
+        "teks": "Tips: pisah suku bersama tandanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

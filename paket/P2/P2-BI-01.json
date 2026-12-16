@@ -1,0 +1,128 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-01",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "subelemen": "Mengidentifikasi makna penggunaan istilah bidang tertentu dalam teks",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": ["C", "D"],
+ "judul": "Sistem Persinyalan Kereta Cepat",
+ "lembar": {
+  "blok": [
+   {"tipe": "judul", "teks": "Sistem Persinyalan Kereta Cepat"},
+   {"tipe": "svg", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" rx=\"18\" fill=\"#EEF2FF\"/><path d=\"M60,200 V140 Q60,110 100,110 H410 Q500,115 545,200 Z\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"3\"/><rect x=\"100\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"180\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"260\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"340\" y=\"130\" width=\"60\" height=\"34\" rx=\"6\" fill=\"#E2E8F0\"/><rect x=\"60\" y=\"176\" width=\"470\" height=\"10\" fill=\"#334155\"/><line x1=\"30\" y1=\"222\" x2=\"570\" y2=\"222\" stroke=\"#334155\" stroke-width=\"6\"/><circle cx=\"130\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"210\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"390\" cy=\"211\" r=\"11\" fill=\"#111\"/><circle cx=\"470\" cy=\"211\" r=\"11\" fill=\"#111\"/><text x=\"300\" y=\"270\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kereta cepat</text></svg>", "lebar": 0.55},
+   {"tipe": "paragraf", "teks": "Kereta Cepat Jakarta–Bandung, yang dikenal dengan nama Whoosh, beroperasi sejak Oktober 2023. Kereta ini menghubungkan Stasiun Halim di Jakarta dengan Stasiun Tegalluar di Bandung melalui jalur sepanjang sekitar 142 kilometer. Dengan kecepatan hingga 350 kilometer per jam, perjalanan yang dulu memakan waktu berjam-jam kini dapat ditempuh dalam waktu kurang dari satu jam."},
+   {"tipe": "paragraf", "teks": "Pada kecepatan setinggi itu, masinis hampir tidak sempat membaca lampu sinyal di tepi rel. Karena itu, keselamatan perjalanan dijaga oleh sistem persinyalan dalam kabin, yaitu tampilan perintah dan batas kecepatan pada layar di ruang masinis."},
+   {"tipe": "paragraf", "teks": "Perintah di layar itu dikirim melalui GSM-R, yaitu jaringan radio khusus kereta api atau penghubung data antara kereta dan pusat kendali. Seluruh data dikelola oleh Pusat Kendali Operasi, yaitu ruang pemantau seluruh pergerakan kereta. Petugas di sana juga menjaga interval antarkereta agar tetap aman."},
+   {"tipe": "paragraf", "teks": "Gagasan persinyalan kereta api sudah ada sejak abad ke-19. Salah satu tokoh penting dalam pengembangannya adalah Charles Hutton Gregory, insinyur asal Inggris yang memasang sinyal berlengan di dekat London pada tahun 1841."},
+   {"tipe": "paragraf", "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, balise di antara rel membaca posisi kereta. Kemudian, data posisi dikirim ke pusat kendali melalui GSM-R. Setelah itu, pusat kendali menghitung batas kecepatan yang aman. Terakhir, batas itu tampil di layar masinis. Bila kereta melampauinya, rem bekerja otomatis."},
+   {"tipe": "paragraf", "teks": "Glosarium: Interval: jarak waktu antara dua kereta yang berjalan berurutan."}
+  ],
+  "pertanyaan": "Apa yang dimaksud dengan istilah GSM-R pada sistem persinyalan kereta cepat? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {"huruf": "A", "teks": "Tampilan perintah pada layar masinis."},
+   {"huruf": "B", "teks": "Ruang pemantau seluruh pergerakan kereta."},
+   {"huruf": "C", "teks": "Jaringan radio khusus kereta api."},
+   {"huruf": "D", "teks": "Penghubung data antara kereta dan pusat kendali."}
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu teks dan pertanyaannya.",
+    "butir": [{"jeda": 5, "narasi": ""}]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari istilahnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata 'yaitu'",
+    "narasi": "Kita cari dulu di mana istilah G S M R dijelaskan.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya arti istilah G S M R.",
+      "tanda": [{"kutip": "istilah GSM-R pada sistem persinyalan kereta cepat", "alat": "lingkar", "label": "YANG DITANYA"}]
+     },
+     {
+      "narasi": "Penulis menjelaskan istilah dengan kata yaitu. Ini kalimatnya: G S M R, yaitu jaringan radio khusus kereta api atau penghubung data antara kereta dan pusat kendali.",
+      "tanda": [{"kutip": "GSM-R, yaitu jaringan radio khusus kereta api atau penghubung data antara kereta dan pusat kendali", "alat": "stabilo", "label": "ARTI GSM-R"}],
+      "tulis": [{"teks": "GSM-R = jaringan radio kereta / penghubung data", "warna": "biru"}]
+     },
+     {
+      "narasi": "Perhatikan, di dekatnya ada dua istilah lain yang juga dijelaskan. Jangan sampai tertukar.",
+      "tanda": [
+       {"kutip": "sistem persinyalan dalam kabin, yaitu tampilan perintah dan batas kecepatan pada layar di ruang masinis", "alat": "garis", "label": "ISTILAH LAIN"},
+       {"kutip": "Pusat Kendali Operasi, yaitu ruang pemantau seluruh pergerakan kereta", "alat": "garis", "label": "ISTILAH LAIN"}
+      ],
+      "tulis": ["persinyalan dalam kabin = perintah di layar masinis", "Pusat Kendali Operasi = ruang pemantau kereta"]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Istilah mana punya siapa?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tampilan perintah pada layar masinis. Ini arti sistem persinyalan dalam kabin, bukan G S M R.",
+      "tanda": [{"opsi": "A", "benar": false, "catatan": "arti persinyalan kabin"}]
+     },
+     {
+      "narasi": "Opsi B, ruang pemantau seluruh pergerakan kereta. Ini arti Pusat Kendali Operasi.",
+      "tanda": [{"opsi": "B", "benar": false, "catatan": "arti Pusat Kendali Operasi"}]
+     },
+     {
+      "narasi": "Opsi C, jaringan radio khusus kereta api. Ini tertulis sebagai arti G S M R.",
+      "tanda": [{"opsi": "C", "benar": true, "catatan": "arti GSM-R"}]
+     },
+     {
+      "narasi": "Opsi D, penghubung data antara kereta dan pusat kendali. Ini juga tertulis sebagai arti G S M R.",
+      "tanda": [{"opsi": "D", "benar": true, "catatan": "arti GSM-R"}]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tiga istilah berdekatan",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Tiga istilah dijelaskan di paragraf yang berdekatan, sehingga artinya mudah tertukar. Satu istilah juga punya dua arti yang sama benar.",
+      "tulis": [
+       {"teks": "✗ ambil arti dari kalimat sebelah", "warna": "merah"},
+       {"teks": "✓ cari kalimat yang memuat GSM-R", "warna": "hijau"}
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kata 'yaitu' = penjelasan",
+    "narasi": "Jadi jawabannya opsi C dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memahami istilah dalam teks. Tipsnya, cari kata penanda penjelasan seperti yaitu, adalah, atau artinya.",
+      "tulis": [
+       {"teks": "Jawaban: C dan D", "warna": "biru"},
+       "Konsep: makna istilah dalam teks",
+       {"teks": "Tips: cari kata 'yaitu', 'adalah'", "warna": "hijau"}
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

@@ -1,0 +1,397 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-MTK-09",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Lapak kosong",
+  "Lapak terisi"
+ ],
+ "kunci": [
+  "Lapak kosong",
+  "Lapak terisi",
+  "Lapak terisi"
+ ],
+ "judul": "Pasar Kaget Butet",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pasar Kaget Butet"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Butet tinggal di Medan. Setiap hari Minggu, ia berjualan di pasar kaget dekat rumahnya. Panitia membuat denah pasar pada petak koordinat. Jalan utama pasar berada di sepanjang sumbu x dan sumbu y. Lapak berwarna sudah ditempati pedagang, sedangkan lapak bergaris putus-putus masih kosong."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 940 660\">\n<rect width=\"940\" height=\"660\" fill=\"#fff\"/>\n<line x1=\"42\" y1=\"618\" x2=\"42\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"618\" x2=\"618\" y2=\"618\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"78\" y1=\"618\" x2=\"78\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"582\" x2=\"618\" y2=\"582\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"114\" y1=\"618\" x2=\"114\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"546\" x2=\"618\" y2=\"546\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"150\" y1=\"618\" x2=\"150\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"510\" x2=\"618\" y2=\"510\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"186\" y1=\"618\" x2=\"186\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"474\" x2=\"618\" y2=\"474\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"222\" y1=\"618\" x2=\"222\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"438\" x2=\"618\" y2=\"438\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"258\" y1=\"618\" x2=\"258\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"402\" x2=\"618\" y2=\"402\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"294\" y1=\"618\" x2=\"294\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"366\" x2=\"618\" y2=\"366\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"330\" y1=\"618\" x2=\"330\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"330\" x2=\"618\" y2=\"330\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"366\" y1=\"618\" x2=\"366\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"294\" x2=\"618\" y2=\"294\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"402\" y1=\"618\" x2=\"402\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"258\" x2=\"618\" y2=\"258\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"438\" y1=\"618\" x2=\"438\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"222\" x2=\"618\" y2=\"222\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"474\" y1=\"618\" x2=\"474\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"186\" x2=\"618\" y2=\"186\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"510\" y1=\"618\" x2=\"510\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"150\" x2=\"618\" y2=\"150\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"546\" y1=\"618\" x2=\"546\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"114\" x2=\"618\" y2=\"114\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"582\" y1=\"618\" x2=\"582\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"78\" x2=\"618\" y2=\"78\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"618\" y1=\"618\" x2=\"618\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<line x1=\"42\" y1=\"42\" x2=\"618\" y2=\"42\" stroke=\"#94A3B8\" stroke-opacity=\".45\" stroke-width=\"1.5\"/>\n<g id=\"grup-terisi\"><rect id=\"lapak-3\" x=\"402\" y=\"186\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#FDBA74\" stroke=\"#9A3412\" stroke-width=\"3\"/><text x=\"492\" y=\"230\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#431407\">Sayur</text><rect id=\"lapak-5\" x=\"78\" y=\"402\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#FDBA74\" stroke=\"#9A3412\" stroke-width=\"3\"/><text x=\"168\" y=\"446\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#431407\">Pakaian</text><rect id=\"lapak-7\" x=\"402\" y=\"402\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#FDBA74\" stroke=\"#9A3412\" stroke-width=\"3\"/><text x=\"492\" y=\"446\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#431407\">Gorengan</text><rect id=\"lapak-8\" x=\"402\" y=\"510\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#FDBA74\" stroke=\"#9A3412\" stroke-width=\"3\"/><text x=\"492\" y=\"554\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#431407\">Ikan</text></g>\n<g id=\"grup-kosong\"><rect id=\"lapak-1\" x=\"78\" y=\"186\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"3\" stroke-dasharray=\"12 8\"/><rect id=\"lapak-2\" x=\"78\" y=\"78\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"3\" stroke-dasharray=\"12 8\"/><rect id=\"lapak-4\" x=\"402\" y=\"78\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"3\" stroke-dasharray=\"12 8\"/><rect id=\"lapak-6\" x=\"78\" y=\"510\" width=\"180\" height=\"72\" rx=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"3\" stroke-dasharray=\"12 8\"/></g>\n<line id=\"sumbu-x\" x1=\"42\" y1=\"330\" x2=\"618\" y2=\"330\" stroke=\"#1D4ED8\" stroke-width=\"4\"/>\n<line id=\"sumbu-y\" x1=\"330\" y1=\"618\" x2=\"330\" y2=\"42\" stroke=\"#1D4ED8\" stroke-width=\"4\"/>\n<text x=\"42\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">-8</text>\n<text x=\"322\" y=\"626\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">-8</text>\n<text x=\"114\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">-6</text>\n<text x=\"322\" y=\"554\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">-6</text>\n<text x=\"186\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">-4</text>\n<text x=\"322\" y=\"482\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">-4</text>\n<text x=\"258\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">-2</text>\n<text x=\"322\" y=\"410\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">-2</text>\n<text x=\"402\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text>\n<text x=\"322\" y=\"266\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">2</text>\n<text x=\"474\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text>\n<text x=\"322\" y=\"194\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">4</text>\n<text x=\"546\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text>\n<text x=\"322\" y=\"122\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">6</text>\n<text x=\"618\" y=\"358\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text>\n<text x=\"322\" y=\"50\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">8</text>\n<text x=\"626\" y=\"322\" font-size=\"26\" font-weight=\"700\" fill=\"#1D4ED8\">x</text>\n<text x=\"340\" y=\"38\" font-size=\"26\" font-weight=\"700\" fill=\"#1D4ED8\">y</text>\n<rect id=\"legenda-terisi\" x=\"680\" y=\"40\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#FDBA74\" stroke=\"#9A3412\" stroke-width=\"3\"/><text x=\"755\" y=\"72\" font-size=\"24\" font-weight=\"700\" fill=\"#1E1B4B\">Lapak terisi</text>\n<rect id=\"legenda-kosong\" x=\"680\" y=\"110\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"3\" stroke-dasharray=\"10 6\"/><text x=\"755\" y=\"142\" font-size=\"24\" font-weight=\"700\" fill=\"#1E1B4B\">Lapak kosong</text>\n<rect id=\"titik-min3-6\" x=\"210\" y=\"102\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"titik-3-min6\" x=\"426\" y=\"534\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"titik-min6-min3\" x=\"102\" y=\"426\" width=\"24\" height=\"24\" fill=\"none\"/>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Butet mencatat beberapa titik pada denah. Setiap titik terletak di dalam salah satu lapak, bukan di tepi lapak."
+   }
+  ],
+  "pertanyaan": "Tentukan status lapak pada setiap titik berikut, apakah \"Lapak kosong\" atau \"Lapak terisi\"!",
+  "pernyataan": [
+   "Titik (-3,6)",
+   "Titik (3,-6)",
+   "Titik (-6,-3)"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami denahnya",
+    "langkah": "Pahami",
+    "ringkas": "Terisi atau kosong?",
+    "narasi": "Kita pahami dulu aturan pada denah pasar.",
+    "butir": [
+     {
+      "narasi": "Lapak berwarna berarti sudah terisi pedagang.",
+      "tanda": [
+       {
+        "kutip": "Lapak berwarna sudah ditempati pedagang",
+        "alat": "stabilo",
+        "label": "TERISI"
+       },
+       {
+        "svg": "legenda-terisi",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Berwarna = terisi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Lapak bergaris putus-putus berarti masih kosong.",
+      "tanda": [
+       {
+        "kutip": "lapak bergaris putus-putus masih kosong",
+        "alat": "stabilo",
+        "label": "KOSONG"
+       },
+       {
+        "svg": "legenda-kosong",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Putus-putus = kosong",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap titik ada di dalam lapak. Jadi kita cukup mencari titik itu berada di lapak yang mana.",
+      "tanda": [
+       {
+        "kutip": "di dalam salah satu lapak",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "Titik di dalam lapak → lihat jenis lapaknya"
+      ]
+     },
+     {
+      "narasi": "Cara membaca titik: angka pertama adalah x, ke kanan kalau positif dan ke kiri kalau negatif. Angka kedua adalah y, ke atas kalau positif dan ke bawah kalau negatif.",
+      "tanda": [
+       {
+        "svg": "sumbu-x",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sumbu-y",
+        "alat": "sorot",
+        "label": "DUA SUMBU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "(x, y): x kanan(+)/kiri(−), y atas(+)/bawah(−)",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (−3, 6)",
+    "langkah": "P1",
+    "ringkas": "Di lapak mana?",
+    "narasi": "Pernyataan satu: titik minus tiga koma enam.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: titik ini jatuh di lapak yang mana, kosong atau terisi?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus tiga, geser ke kiri tiga. Y enam, naik enam. Titiknya ada di kiri atas.",
+      "tanda": [
+       {
+        "svg": "titik-min3-6",
+        "alat": "lingkar",
+        "label": "(-3, 6)"
+       }
+      ],
+      "tulis": [
+       "x = −3 → kiri 3 · y = 6 → atas 6"
+      ]
+     },
+     {
+      "narasi": "Titik itu jatuh di lapak bergaris putus-putus, yang paling atas di sisi kiri. Lapak itu masih kosong.",
+      "tanda": [
+       {
+        "svg": "lapak-2",
+        "alat": "sorot",
+        "label": "LAPAK KOSONG"
+       },
+       {
+        "svg": "titik-min3-6",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "lapak putus-putus ✓ kosong",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi titik ini berada di lapak kosong.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Lapak kosong",
+        "catatan": "lapak putus-putus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (3, −6)",
+    "langkah": "P2",
+    "ringkas": "Di lapak mana?",
+    "narasi": "Pernyataan dua: titik tiga koma minus enam.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: titik ini jatuh di lapak yang mana?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X tiga, geser ke kanan tiga. Y minus enam, turun enam. Titiknya ada di kanan bawah.",
+      "tanda": [
+       {
+        "svg": "titik-3-min6",
+        "alat": "lingkar",
+        "label": "(3, -6)"
+       }
+      ],
+      "tulis": [
+       "x = 3 → kanan 3 · y = −6 → bawah 6"
+      ]
+     },
+     {
+      "narasi": "Titik itu jatuh di lapak berwarna yang bertuliskan Ikan. Lapak itu sudah terisi.",
+      "tanda": [
+       {
+        "svg": "lapak-8",
+        "alat": "sorot",
+        "label": "LAPAK IKAN"
+       },
+       {
+        "svg": "titik-3-min6",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "lapak berwarna ✓ terisi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi titik ini berada di lapak terisi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Lapak terisi",
+        "catatan": "lapak Ikan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (−6, −3)",
+    "langkah": "P3",
+    "ringkas": "Di lapak mana?",
+    "narasi": "Pernyataan tiga: titik minus enam koma minus tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: titik ini jatuh di lapak yang mana?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus enam, geser ke kiri enam. Y minus tiga, turun tiga. Titiknya ada di kiri bawah.",
+      "tanda": [
+       {
+        "svg": "titik-min6-min3",
+        "alat": "lingkar",
+        "label": "(-6, -3)"
+       }
+      ],
+      "tulis": [
+       "x = −6 → kiri 6 · y = −3 → bawah 3"
+      ]
+     },
+     {
+      "narasi": "Titik itu jatuh di lapak berwarna yang bertuliskan Pakaian. Lapak itu sudah terisi.",
+      "tanda": [
+       {
+        "svg": "lapak-5",
+        "alat": "sorot",
+        "label": "LAPAK PAKAIAN"
+       },
+       {
+        "svg": "titik-min6-min3",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "lapak berwarna ✓ terisi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi titik ini berada di lapak terisi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Lapak terisi",
+        "catatan": "lapak Pakaian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Angka pertama = x",
+    "narasi": "Ada dua jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, x dan y tertukar. Titik minus tiga koma enam bisa salah dibaca sebagai enam ke kanan lalu tiga ke bawah, dan itu jatuh di lapak yang terisi.",
+      "tulis": [
+       {
+        "teks": "✗ (−3, 6) dibaca x = 6, y = −3 → terisi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ angka pertama selalu x",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tanda minus terlewat. Titik tiga koma minus enam bisa salah dibaca menjadi tiga koma enam, yaitu lapak kosong di kanan atas.",
+      "tulis": [
+       {
+        "teks": "✗ (3, −6) dibaca (3, 6) → kosong",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ minus berarti ke kiri atau ke bawah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "x dulu, baru y",
+    "narasi": "Jadi jawabannya: lapak kosong, lapak terisi, lapak terisi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membaca titik pada koordinat Kartesius. Tipsnya, mulai dari titik nol, geser sesuai x dulu, baru sesuai y.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Kosong · Terisi · Terisi",
+        "warna": "biru"
+       },
+       "Konsep: titik pada koordinat Kartesius",
+       {
+        "teks": "Tips: dari titik 0, geser x dulu baru y",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

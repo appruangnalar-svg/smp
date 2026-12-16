@@ -1,0 +1,304 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-21",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 21,
+ "subelemen": "Merefleksikan pengetahuan baru dari teks",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Sami dan Jejak Rahasia",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sami dan Jejak Rahasia"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi itu, Sami, semut pekerja yang bertugas mencari makanan, menyusuri taman di samping rumah. Di dekat tangga teras, ia menemukan remah kue yang besar sekali. “Kabar baik untuk koloni!” serunya gembira."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sambil berjalan pulang ke sarang, Sami menyentuhkan ujung perutnya ke tanah. Ia meninggalkan zat kimia bernama feromon di sepanjang jalan yang dilaluinya. Zat itu tidak terlihat, tetapi dapat dikenali semut lain melalui antena mereka."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tak jauh dari sarang, Sami berpapasan dengan Dodo. “Ikuti saja jejakku, Dodo. Remah itu ada di ujungnya,” kata Sami."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodo mengibaskan antenanya. “Aku tidak butuh jejakmu. Aku hafal taman ini, dan aku pasti tiba lebih dulu!” Ia pun menerobos semak rimbun yang belum pernah dilalui semut mana pun."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sami hanya tersenyum, lalu kembali ke remah bersama teman-temannya. Mereka berbaris rapi mengikuti jejak. Setiap kali lewat, Sami menyentuhkan perutnya lagi. “Jejak ini akan memudar jika tidak dilewati. Semakin banyak yang lewat, semakin kuat petunjuknya,” jelasnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sementara itu, Dodo berputar-putar di tengah semak. Tak ada petunjuk yang bisa ia ikuti. Kakinya lelah, dan ia mulai cemas. Tiba-tiba antenanya menangkap jejak feromon yang sangat kuat. Dengan lega, ia mengikutinya hingga sampai di remah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodo menunduk malu. “Maafkan aku, Sami. Aku terlalu sombong.” “Tidak apa-apa, Dodo. Ayo, bantu kami membawa remah ini,” jawab Sami ramah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodo mengangguk, lalu ikut memanggul remah menyusuri jejak menuju sarang."
+   }
+  ],
+  "pertanyaan": "Setelah membaca teks tersebut, bagaimana tindakan yang tepat ketika kamu melihat barisan semut di rumah? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Membersihkan jalur yang dilalui barisan semut dan menyimpan makanan di wadah tertutup, supaya semut lain tidak terus mengikuti jejak ke sumber makanan.",
+   "Cukup menyingkirkan semut yang berada paling depan, karena hanya semut itu yang membawa petunjuk arah bagi semut lain.",
+   "Segera membersihkan sisa makanan begitu ada beberapa semut datang, sebelum jejaknya makin kuat karena makin banyak semut yang lewat."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pengetahuan baru",
+    "langkah": "Pahami",
+    "ringkas": "Pakai info dari teks",
+    "narasi": "Kita hubungkan pengetahuan dari teks dengan tindakan nyata di rumah.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau tindakannya sesuai dengan pengetahuan dari teks. Kalau bertentangan, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai pengetahuan dari teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari teks kita dapat empat pengetahuan. Jejak tertinggal di jalan, dikenali lewat antena, memudar jika tidak dilewati, dan menguat jika banyak dilewati.",
+      "tanda": [
+       {
+        "kutip": "Zat itu tidak terlihat, tetapi dapat dikenali semut lain melalui antena mereka.",
+        "alat": "stabilo",
+        "label": "FAKTA JEJAK"
+       }
+      ],
+      "tulis": [
+       "jejak tertinggal di jalan",
+       "dikenali semut lewat antena",
+       "memudar jika tidak dilewati",
+       "makin kuat jika banyak dilewati"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Bersihkan jalur, tutup makanan",
+    "narasi": "Pernyataan satu: membersihkan jalur semut dan menyimpan makanan di wadah tertutup.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: mengapa semut berbaris, dan apa yang membuat mereka datang?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Semut berbaris karena mengikuti jejak menuju sumber makanan. Tanpa semut yang lewat, jejak memudar.",
+      "tanda": [
+       {
+        "kutip": "Mereka berbaris rapi mengikuti jejak.",
+        "alat": "stabilo",
+        "label": "IKUT JEJAK"
+       },
+       {
+        "kutip": "Remah itu ada di ujungnya",
+        "alat": "stabilo",
+        "label": "SUMBER MAKANAN"
+       },
+       {
+        "kutip": "Jejak ini akan memudar jika tidak dilewati.",
+        "alat": "stabilo",
+        "label": "JEJAK MEMUDAR"
+       }
+      ],
+      "tulis": [
+       "jejak + makanan = semut datang",
+       "jejak dihapus, makanan disimpan → semut tak datang"
+      ]
+     },
+     {
+      "narasi": "Tindakan ini sesuai dengan pengetahuan dari teks. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "jejak dan makanan dihilangkan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Semut terdepan saja?",
+    "narasi": "Pernyataan dua: cukup menyingkirkan semut yang paling depan.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah petunjuk arah dibawa oleh semut paling depan?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Petunjuk arah bukan dibawa semut, tetapi ditinggalkan di jalan yang dilalui. Menyingkirkan satu semut tidak menghapus jejaknya.",
+      "tanda": [
+       {
+        "kutip": "Ia meninggalkan zat kimia bernama feromon di sepanjang jalan yang dilaluinya.",
+        "alat": "stabilo",
+        "label": "JEJAK DI JALAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Semut lain tetap bisa mengikuti jejak yang tertinggal. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "jejak tertinggal di jalan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Bersihkan sebelum jejak kuat",
+    "narasi": "Pernyataan tiga: segera membersihkan sisa makanan sebelum jejaknya makin kuat.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa yang terjadi pada jejak kalau makin banyak semut yang lewat?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Makin banyak semut lewat, jejak makin kuat. Jadi membersihkan lebih awal mencegah semut makin banyak berdatangan.",
+      "tanda": [
+       {
+        "kutip": "Semakin banyak yang lewat, semakin kuat petunjuknya",
+        "alat": "stabilo",
+        "label": "JEJAK MAKIN KUAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Tindakan ini sesuai dengan pengetahuan dari teks. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "cegah jejak menguat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jejak, bukan semutnya",
+    "narasi": "Pernyataan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Semut yang terlihat mudah dianggap sebagai pembawa petunjuk. Padahal menurut teks, petunjuk itu ada di jalan yang dilalui, jadi jejak dan makanan yang harus diatasi.",
+      "tulis": [
+       {
+        "teks": "✗ singkirkan semut terdepan saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hapus jejak + jauhkan makanan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Terapkan info dari teks",
+    "narasi": "Jadi jawabannya: benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan pengetahuan dari teks. Tipsnya, cari dulu informasi di teks yang berhubungan dengan setiap tindakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · B",
+        "warna": "biru"
+       },
+       "Konsep: refleksi pengetahuan baru",
+       {
+        "teks": "Tips: cari info yang terkait tiap tindakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

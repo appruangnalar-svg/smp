@@ -1,0 +1,289 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P1-BI-30",
+ "paket": 1,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 30,
+ "subelemen": "Menilai kesesuaian ilustrasi dengan isi teks",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C",
+  "D"
+ ],
+ "judul": "Kue Kacang untuk Pak Rahman",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kue Kacang untuk Pak Rahman"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 280\"><rect width=\"560\" height=\"280\" rx=\"14\" fill=\"#FEF3C7\"/><rect y=\"220\" width=\"560\" height=\"60\" fill=\"#D6D3D1\"/><g id=\"pohon-natal\"><polygon points=\"90,132 66,160 114,160\" fill=\"#15803D\"/><polygon points=\"90,148 58,186 122,186\" fill=\"#16A34A\"/><polygon points=\"90,168 50,210 130,210\" fill=\"#15803D\"/><rect x=\"84\" y=\"210\" width=\"12\" height=\"12\" fill=\"#78350F\"/><polygon points=\"90,116 93,124 102,124 95,129 98,138 90,133 82,138 85,129 78,124 87,124\" fill=\"#FACC15\"/><circle cx=\"82\" cy=\"152\" r=\"5\" fill=\"#DC2626\"/><circle cx=\"98\" cy=\"172\" r=\"5\" fill=\"#DC2626\"/><circle cx=\"76\" cy=\"196\" r=\"5\" fill=\"#DC2626\"/><circle cx=\"106\" cy=\"200\" r=\"5\" fill=\"#DC2626\"/></g><g id=\"mama\"><rect x=\"215\" y=\"110\" width=\"56\" height=\"110\" rx=\"18\" fill=\"#F97316\"/><circle cx=\"243\" cy=\"88\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M219,86 q24,-40 48,0 q-24,-10 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"235\" cy=\"88\" r=\"3\" fill=\"#111\"/><circle cx=\"251\" cy=\"88\" r=\"3\" fill=\"#111\"/><path d=\"M235,98 q8,7 16,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2\"/><path d=\"M268,140 q14,20 20,42\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><g id=\"kezia\"><rect x=\"380\" y=\"140\" width=\"44\" height=\"80\" rx=\"16\" fill=\"#F472B6\"/><circle cx=\"402\" cy=\"118\" r=\"20\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M382,116 q20,-34 40,0 q-20,-8 -40,0z\" fill=\"#3F2A1D\"/><circle cx=\"395\" cy=\"119\" r=\"3\" fill=\"#111\"/><circle cx=\"409\" cy=\"119\" r=\"3\" fill=\"#111\"/><path d=\"M395,128 q7,6 14,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2\"/><path d=\"M382,165 q-12,8 -20,20\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><g id=\"meja\"><rect x=\"190\" y=\"185\" width=\"340\" height=\"16\" fill=\"#92400E\"/><rect x=\"202\" y=\"201\" width=\"12\" height=\"42\" fill=\"#78350F\"/><rect x=\"506\" y=\"201\" width=\"12\" height=\"42\" fill=\"#78350F\"/></g><g id=\"toples-pita\"><rect x=\"285\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"297\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"313\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"305\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"283\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"305,137 295,127 295,137\" fill=\"#DC2626\"/><polygon points=\"305,137 315,127 315,137\" fill=\"#DC2626\"/><rect x=\"335\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"347\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"363\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"355\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"333\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"355,137 345,127 345,137\" fill=\"#DC2626\"/><polygon points=\"355,137 365,127 365,137\" fill=\"#DC2626\"/><rect x=\"440\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"452\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"468\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"460\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"438\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"460,137 450,127 450,137\" fill=\"#DC2626\"/><polygon points=\"460,137 470,127 470,137\" fill=\"#DC2626\"/></g><text x=\"280\" y=\"270\" font-size=\"22\" text-anchor=\"middle\" fill=\"#57534E\">Gambar 1</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sehari sebelum Natal, rumah Kezia di Manado dipenuhi aroma kue kacang yang baru keluar dari oven."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di sudut ruang tamu berdiri pohon Natal kecil berhias bola-bola merah. Mama menata kue kacang ke dalam tiga toples, sedangkan Kezia membantu mengikat pita merah di tutupnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Ma, kenapa toplesnya banyak sekali?” tanya Kezia. “Kita kan hanya berempat.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Satu untuk kita, satu untuk Bu Meity, dan satu lagi untuk Pak Rahman,” jawab Mama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kezia mengerutkan dahi. “Tapi Pak Rahman kan tidak merayakan Natal, Ma. Nanti beliau tidak mau menerimanya.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mama tersenyum. “Kita memberi bukan karena beliau merayakan Natal, Nak, melainkan karena kita bertetangga. Di Manado ada semboyan torang samua basudara, artinya kita semua bersaudara.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kezia belum yakin, tetapi ia tetap berjalan ke rumah sebelah sambil membawa toples berpita merah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 280\"><rect width=\"560\" height=\"280\" rx=\"14\" fill=\"#E0F2FE\"/><rect y=\"220\" width=\"560\" height=\"60\" fill=\"#BBF7D0\"/><rect x=\"340\" y=\"70\" width=\"200\" height=\"150\" fill=\"#FDE68A\"/><polygon points=\"330,70 440,10 550,70\" fill=\"#B45309\"/><rect x=\"360\" y=\"100\" width=\"60\" height=\"40\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><rect id=\"pintu\" x=\"450\" y=\"130\" width=\"50\" height=\"90\" fill=\"#92400E\"/><g id=\"kezia-2\"><rect x=\"140\" y=\"140\" width=\"44\" height=\"80\" rx=\"16\" fill=\"#F472B6\"/><circle cx=\"162\" cy=\"118\" r=\"20\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M142,116 q20,-34 40,0 q-20,-8 -40,0z\" fill=\"#3F2A1D\"/><circle cx=\"155\" cy=\"119\" r=\"3\" fill=\"#111\"/><circle cx=\"169\" cy=\"119\" r=\"3\" fill=\"#111\"/><path d=\"M155,128 q7,6 14,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2\"/><path d=\"M184,165 q16,8 28,12\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><g id=\"toples-2\"><rect x=\"215\" y=\"145\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"227\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"243\" cy=\"170\" r=\"7\" fill=\"#D97706\"/><circle cx=\"235\" cy=\"157\" r=\"7\" fill=\"#D97706\"/><rect x=\"213\" y=\"137\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#DC2626\"/><polygon points=\"235,137 225,127 225,137\" fill=\"#DC2626\"/><polygon points=\"235,137 245,127 245,137\" fill=\"#DC2626\"/></g><g id=\"pak-rahman\"><rect x=\"300\" y=\"130\" width=\"52\" height=\"95\" rx=\"16\" fill=\"#38BDF8\"/><circle cx=\"326\" cy=\"106\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path id=\"peci-putih\" d=\"M302,98 q24,-26 48,0z\" fill=\"#FAFAFA\" stroke=\"#A8A29E\" stroke-width=\"2\"/><circle cx=\"318\" cy=\"106\" r=\"3\" fill=\"#111\"/><circle cx=\"334\" cy=\"106\" r=\"3\" fill=\"#111\"/><path id=\"senyum-rahman\" d=\"M314,115 q12,12 24,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M300,160 q-20,10 -30,18\" fill=\"none\" stroke=\"#FCD9B6\" stroke-width=\"8\"/></g><text x=\"280\" y=\"270\" font-size=\"22\" text-anchor=\"middle\" fill=\"#57534E\">Gambar 2</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Rahman keluar dengan peci putihnya. Ia menerima toples itu dengan kedua tangan. “Wah, kue kacang! Terima kasih, Kezia,” katanya sambil tersenyum lebar. “Sampaikan salam Bapak untuk Mama dan Papamu. Selamat Natal!”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kezia terkejut, lalu ikut tersenyum. Ternyata Pak Rahman menerima kue itu dengan senang hati. Hati Kezia terasa hangat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sesampainya di rumah, ia berlari menemui Mama. “Ma, Pak Rahman senang sekali!”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Berbagi memang membuat semua orang bahagia,” kata Mama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Sekarang aku mengerti, Ma. Kue Natal boleh kita bagikan kepada siapa saja,” kata Kezia."
+   }
+  ],
+  "pertanyaan": "Manakah bagian gambar yang sesuai dengan isi teks? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Pada Gambar 2, Pak Rahman tampak murung saat menerima toples."
+   },
+   {
+    "huruf": "B",
+    "teks": "Pada Gambar 1, terdapat pohon Natal kecil berhias bola-bola merah."
+   },
+   {
+    "huruf": "C",
+    "teks": "Pada Gambar 1, Mama dan Kezia menyiapkan toples berpita merah."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pada Gambar 2, Kezia membawa toples berpita merah ke rumah tetangga."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Perhatikan kedua gambar dan ceritanya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Gambar + teks",
+    "langkah": "Pahami",
+    "ringkas": "Hubungkan gambar & teks",
+    "narasi": "Kita hubungkan setiap gambar dengan kalimat di teks.",
+    "butir": [
+     {
+      "narasi": "Di gambar satu, ada pohon Natal kecil berhias bola merah, serta Mama dan Kezia bersama toples-toples berpita merah.",
+      "tanda": [
+       {
+        "svg": "pohon-natal",
+        "alat": "sorot",
+        "label": "POHON NATAL"
+       },
+       {
+        "svg": "toples-pita",
+        "alat": "sorot",
+        "label": "TOPLES PITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut pohon Natal kecil di sudut ruang tamu. Teks juga menyebut Mama menata kue ke toples dan Kezia mengikat pita merah.",
+      "tanda": [
+       {
+        "kutip": "Di sudut ruang tamu berdiri pohon Natal kecil berhias bola-bola merah.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "Mama menata kue kacang ke dalam tiga toples, sedangkan Kezia membantu mengikat pita merah di tutupnya.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "gambar 1 = pohon + toples pita merah",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Di gambar dua, Kezia membawa toples dan Pak Rahman tersenyum. Teks menyebut hal yang sama.",
+      "tanda": [
+       {
+        "svg": "toples-2",
+        "alat": "sorot",
+        "label": "TOPLES"
+       },
+       {
+        "kutip": "Kezia belum yakin, tetapi ia tetap berjalan ke rumah sebelah sambil membawa toples berpita merah.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "katanya sambil tersenyum lebar",
+        "alat": "garis",
+        "label": "SENYUM"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "gambar 2 = toples dibawa, Pak Rahman tersenyum",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocok dengan teks?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, Pak Rahman murung di gambar dua. Gambar menunjukkan beliau tersenyum, dan teks juga menyebut beliau tersenyum lebar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "bertentangan: beliau tersenyum"
+       },
+       {
+        "svg": "senyum-rahman",
+        "alat": "lingkar",
+        "label": "SENYUM"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, pohon Natal kecil berhias bola-bola merah di gambar satu. Sesuai kalimat teks tentang pohon Natal di sudut ruang tamu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "sesuai kalimat pohon Natal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, Mama dan Kezia menyiapkan toples berpita merah. Sesuai kalimat Mama menata kue dan Kezia mengikat pita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "Mama menata, Kezia berpita"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, Kezia membawa toples berpita merah di gambar dua. Sesuai kalimat Kezia berjalan sambil membawa toples.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Kezia membawa toples"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek gambar DAN teks",
+    "narasi": "Opsi A paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Pak Rahman memang ada di cerita dan di gambar dua. Tetapi ekspresinya tidak cocok, sebab di cerita dan di gambar beliau tersenyum, bukan murung.",
+      "tulis": [
+       {
+        "teks": "✗ tokoh ada di gambar → pasti cocok",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek: ekspresi & kegiatan sama dengan teks?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan gambar & teks",
+    "narasi": "Jadi jawabannya opsi B, opsi C, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesesuaian ilustrasi dengan isi teks. Tipsnya, cari kalimat di teks yang menggambarkan kejadian di dalam gambar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B, C, dan D",
+        "warna": "biru"
+       },
+       "Konsep: kesesuaian ilustrasi dan teks",
+       {
+        "teks": "Tips: cari kalimat yang sama dengan gambar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

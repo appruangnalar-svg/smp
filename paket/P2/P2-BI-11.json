@@ -1,0 +1,249 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P2-BI-11",
+ "paket": 2,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 11,
+ "subelemen": "Membandingkan informasi dalam teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Yuk, Hemat Listrik di Rumah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Yuk, Hemat Listrik di Rumah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pernahkah kalian meninggalkan kamar tanpa mematikan lampu? Atau membiarkan televisi menyala padahal tidak ada yang menonton? Mungkin kalian menganggapnya sepele. Padahal, kebiasaan kecil seperti itu membuat listrik terbuang sia-sia. Coba ingat kembali kebiasaan di rumah kalian."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lihat saja keluarga Dina. Lampu ruang tamu mereka menyala sejak pagi, padahal matahari sudah bersinar terang. Televisi dibiarkan menyala, sedangkan penghuninya sibuk di kamar. Pengisi daya ponsel pun terus tertancap di stopkontak. Akibatnya, tagihan listrik mereka mencapai Rp450.000 setiap bulan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#FDF6E3\"/><path d=\"M0,236 H560 V286 q0,14 -14,14 H14 q-14,0 -14,-14z\" fill=\"#E7D3B0\"/><g id=\"jendela\"><rect x=\"30\" y=\"40\" width=\"130\" height=\"110\" fill=\"#BAE6FD\" stroke=\"#92400E\" stroke-width=\"5\"/><path d=\"M95,40 v110 M30,95 h130\" stroke=\"#92400E\" stroke-width=\"4\"/></g><g id=\"matahari\"><circle cx=\"62\" cy=\"67\" r=\"13\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"2\"/><path d=\"M62,44 v6 M62,84 v6 M39,67 h6 M79,67 h6 M74,55 l4,-4 M50,55 l-4,-4 M74,79 l4,4 M50,79 l-4,4\" stroke=\"#CA8A04\" stroke-width=\"3\"/></g><g id=\"lampu-menyala\"><path d=\"M250,0 V50\" stroke=\"#374151\" stroke-width=\"3\"/><circle cx=\"250\" cy=\"92\" r=\"40\" fill=\"#FEF08A\" opacity=\"0.6\"/><path d=\"M228,80 L272,80 L260,52 L240,52z\" fill=\"#F59E0B\" stroke=\"#92400E\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"88\" r=\"9\" fill=\"#FDE047\" stroke=\"#CA8A04\" stroke-width=\"2\"/></g><g id=\"sofa-kosong\"><rect x=\"190\" y=\"150\" width=\"130\" height=\"44\" rx=\"12\" fill=\"#8B5CF6\"/><rect x=\"180\" y=\"184\" width=\"150\" height=\"50\" rx=\"12\" fill=\"#A78BFA\" stroke=\"#6D28D9\" stroke-width=\"2\"/></g><g id=\"televisi-menyala\"><rect x=\"385\" y=\"196\" width=\"135\" height=\"40\" fill=\"#92400E\"/><rect x=\"395\" y=\"106\" width=\"115\" height=\"86\" rx=\"6\" fill=\"#111827\"/><rect x=\"404\" y=\"114\" width=\"97\" height=\"70\" fill=\"#38BDF8\"/><circle cx=\"440\" cy=\"140\" r=\"10\" fill=\"#FDE047\"/><path d=\"M404,184 L440,156 L465,172 L485,160 L501,172 V184z\" fill=\"#22C55E\"/></g><g id=\"pengisi-daya\"><rect x=\"70\" y=\"182\" width=\"30\" height=\"42\" rx=\"4\" fill=\"#F3F4F6\" stroke=\"#9CA3AF\" stroke-width=\"2\"/><rect x=\"77\" y=\"192\" width=\"16\" height=\"16\" rx=\"2\" fill=\"#374151\"/><path d=\"M85,208 q0,28 26,24\" fill=\"none\" stroke=\"#374151\" stroke-width=\"4\"/><rect x=\"108\" y=\"224\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#374151\"/></g><text x=\"280\" y=\"288\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 1</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bandingkan dengan keluarga Raka. Mereka mematikan lampu saat siang hari dan mencabut pengisi daya setelah ponsel penuh. Dengan begitu, listrik tidak terbuang percuma. Televisi hanya dinyalakan ketika ada acara yang ditonton. Tagihan listrik mereka hanya Rp250.000 setiap bulan. Sisa uangnya mereka tabung untuk keperluan lain."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#F3F4F6\"/><rect id=\"panel-dina\" x=\"10\" y=\"10\" width=\"265\" height=\"245\" rx=\"12\" fill=\"#FEE2E2\"/><rect id=\"panel-raka\" x=\"285\" y=\"10\" width=\"265\" height=\"245\" rx=\"12\" fill=\"#DCFCE7\"/><text x=\"142\" y=\"40\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7F1D1D\">Keluarga Dina</text><text x=\"417\" y=\"40\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14532D\">Keluarga Raka</text><g id=\"dina\"><rect x=\"35\" y=\"140\" width=\"70\" height=\"105\" rx=\"24\" fill=\"#FB7185\"/><circle cx=\"70\" cy=\"108\" r=\"30\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M40,100 q30,-40 60,0 v20 q-8,-24 -30,-24 q-22,0 -30,24z\" fill=\"#3F2A1D\"/><circle cx=\"60\" cy=\"104\" r=\"3.5\" fill=\"#111\"/><circle cx=\"80\" cy=\"104\" r=\"3.5\" fill=\"#111\"/><path d=\"M58,124 q12,-10 24,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><g id=\"tagihan-dina\"><rect x=\"120\" y=\"70\" width=\"145\" height=\"72\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#B91C1C\" stroke-width=\"3\"/><text x=\"192\" y=\"98\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Tagihan</text><text x=\"192\" y=\"128\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#B91C1C\">Rp450.000</text></g><g id=\"raka\"><rect x=\"310\" y=\"140\" width=\"70\" height=\"105\" rx=\"24\" fill=\"#3B82F6\"/><circle cx=\"345\" cy=\"108\" r=\"30\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M315,96 q30,-34 60,0 q-28,-8 -60,0z\" fill=\"#3F2A1D\"/><circle cx=\"335\" cy=\"104\" r=\"3.5\" fill=\"#111\"/><circle cx=\"355\" cy=\"104\" r=\"3.5\" fill=\"#111\"/><path d=\"M333,116 q12,12 24,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><g id=\"tagihan-raka\"><rect x=\"395\" y=\"70\" width=\"145\" height=\"72\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#15803D\" stroke-width=\"3\"/><text x=\"467\" y=\"98\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Tagihan</text><text x=\"467\" y=\"128\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#15803D\">Rp250.000</text></g><g id=\"tabungan-raka\"><rect x=\"450\" y=\"175\" width=\"70\" height=\"70\" rx=\"8\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><rect x=\"445\" y=\"165\" width=\"80\" height=\"12\" rx=\"4\" fill=\"#0369A1\"/><circle cx=\"463\" cy=\"230\" r=\"9\" fill=\"#FDE68A\" stroke=\"#A16207\"/><circle cx=\"485\" cy=\"230\" r=\"9\" fill=\"#FDE68A\" stroke=\"#A16207\"/><circle cx=\"507\" cy=\"230\" r=\"9\" fill=\"#FDE68A\" stroke=\"#A16207\"/><circle cx=\"474\" cy=\"212\" r=\"9\" fill=\"#FDE68A\" stroke=\"#A16207\"/><circle cx=\"496\" cy=\"212\" r=\"9\" fill=\"#FDE68A\" stroke=\"#A16207\"/><circle cx=\"485\" cy=\"194\" r=\"9\" fill=\"#FDE68A\" stroke=\"#A16207\"/></g><text x=\"280\" y=\"282\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 2</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hemat listrik bukan hanya soal uang. Sebagian besar listrik di Indonesia masih dihasilkan dari pembangkit berbahan bakar batu bara. Semakin banyak listrik yang dipakai, semakin banyak pula polusi udara yang dihasilkan. Dengan menghemat listrik, kita ikut menjaga udara agar tetap bersih."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayo, mulai dari rumah sendiri! Matikan lampu yang tidak dipakai, cabut pengisi daya yang tidak digunakan, dan matikan televisi saat tidak ditonton. Ajak juga adik dan kakak untuk ikut melakukannya. Langkah kecil dari kita akan memberi manfaat besar bagi keluarga dan lingkungan."
+   }
+  ],
+  "pertanyaan": "Bagaimana perbedaan kedua keluarga yang digambarkan pada teks dan ilustrasi tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Tagihan listrik keluarga Dina lebih besar daripada tagihan listrik keluarga Raka."
+   },
+   {
+    "huruf": "B",
+    "teks": "Keluarga Raka membiarkan pengisi daya terus tertancap di stopkontak."
+   },
+   {
+    "huruf": "C",
+    "teks": "Keluarga Dina hanya menyalakan televisi ketika ada acara yang ditonton."
+   },
+   {
+    "huruf": "D",
+    "teks": "Keluarga Raka tidak memiliki sisa uang untuk ditabung."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Perhatikan teks dan kedua gambarnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bandingkan dua keluarga",
+    "langkah": "Pahami",
+    "ringkas": "Dina vs Raka",
+    "narasi": "Kita kumpulkan dulu data kedua keluarga.",
+    "butir": [
+     {
+      "narasi": "Teks membandingkan dua keluarga. Tagihan listrik keluarga Dina empat ratus lima puluh ribu rupiah. Tagihan keluarga Raka dua ratus lima puluh ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "tagihan listrik mereka mencapai Rp450.000 setiap bulan",
+        "alat": "stabilo",
+        "label": "DINA"
+       },
+       {
+        "kutip": "Tagihan listrik mereka hanya Rp250.000 setiap bulan",
+        "alat": "stabilo",
+        "label": "RAKA"
+       }
+      ],
+      "tulis": [
+       "Dina: tagihan Rp450.000",
+       "Raka: tagihan Rp250.000"
+      ]
+     },
+     {
+      "narasi": "Gambar kedua menunjukkan hal yang sama. Kertas tagihan Dina angkanya lebih besar daripada tagihan Raka.",
+      "tanda": [
+       {
+        "svg": "tagihan-dina",
+        "alat": "sorot",
+        "label": "LEBIH BESAR"
+       },
+       {
+        "svg": "tagihan-raka",
+        "alat": "sorot",
+        "label": "LEBIH KECIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang bandingkan kebiasaannya. Dina membiarkan lampu menyala, sedangkan Raka mematikan lampu dan mencabut pengisi daya.",
+      "tanda": [
+       {
+        "kutip": "Lampu ruang tamu mereka menyala sejak pagi",
+        "alat": "garis",
+        "label": "KEBIASAAN DINA"
+       },
+       {
+        "kutip": "mematikan lampu saat siang hari dan mencabut pengisi daya setelah ponsel penuh",
+        "alat": "garis",
+        "label": "KEBIASAAN RAKA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Dina: boros → tagihan besar",
+        "warna": "merah"
+       },
+       {
+        "teks": "Raka: hemat → tagihan kecil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Siapa melakukan apa?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tagihan keluarga Dina lebih besar daripada keluarga Raka. Sesuai teks dan gambar kedua.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Dina lebih besar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B tertukar. Yang membiarkan pengisi daya tertancap adalah keluarga Dina, bukan keluarga Raka.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tertukar: itu Dina"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C juga tertukar. Yang menyalakan televisi hanya saat ditonton adalah keluarga Raka.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tertukar: itu Raka"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D bertentangan dengan teks. Sisa uang keluarga Raka justru ditabung.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Raka punya sisa uang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awas tertukar",
+    "narasi": "Opsi B dan C adalah jebakan.",
+    "butir": [
+     {
+      "narasi": "Isi kalimatnya benar ada di teks, tetapi pelakunya ditukar. Jadi periksa dulu siapa yang melakukan kebiasaan itu.",
+      "tulis": [
+       {
+        "teks": "✗ asal ada di teks = benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek siapa pelakunya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Buat tabel pembanding",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membandingkan informasi. Tipsnya, catat data tiap tokoh dengan rapi, lalu cocokkan satu per satu dengan opsi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: membandingkan informasi",
+       {
+        "teks": "Tips: catat data tiap tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

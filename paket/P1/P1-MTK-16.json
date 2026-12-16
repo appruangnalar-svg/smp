@@ -1,0 +1,171 @@
+{
+  "versi_format": "bahas-smp-0.7",
+  "id": "P1-MTK-16",
+  "paket": 1,
+  "mapel": "Matematika",
+  "nomor": 16,
+  "elemen": "Geometri dan Pengukuran",
+  "subelemen": "Objek Geometri",
+  "level": "Pengetahuan & Pemahaman",
+  "bentuk": "PG",
+  "kunci": "B",
+  "judul": "Sudut Berpelurus",
+  "lembar": {
+    "blok": [
+      {
+        "tipe": "paragraf",
+        "teks": "Perhatikan gambar berikut. Titik Q terletak pada garis AB."
+      },
+      {
+        "tipe": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 300\">\n<defs><marker id=\"ps\" markerWidth=\"12\" markerHeight=\"12\" refX=\"6\" refY=\"6\" orient=\"auto-start-reverse\"><path d=\"M0,0 L12,6 L0,12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/></marker></defs>\n<line id=\"garis-ab\" x1=\"40\" y1=\"220\" x2=\"600\" y2=\"220\" stroke=\"#111\" stroke-width=\"4\" marker-start=\"url(#ps)\" marker-end=\"url(#ps)\"/>\n<line id=\"garis-pq\" x1=\"320\" y1=\"220\" x2=\"300\" y2=\"31\" stroke=\"#111\" stroke-width=\"4\" marker-end=\"url(#ps)\"/>\n<text x=\"276\" y=\"30\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">P</text>\n<text x=\"60\" y=\"268\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">A</text><text x=\"308\" y=\"268\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">Q</text><text x=\"575\" y=\"268\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">B</text>\n<g id=\"sudut-kiri\"><path d=\"M270,220 A50,50 0 0 1 315,170\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3\"/><text x=\"258\" y=\"190\" font-size=\"30\" font-weight=\"700\" fill=\"#111\" text-anchor=\"end\">(3x − 6)°</text></g>\n<g id=\"sudut-kanan\"><path d=\"M315,170 A50,50 0 0 1 370,220\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"3\"/><text x=\"382\" y=\"196\" font-size=\"30\" font-weight=\"700\" fill=\"#111\">(2x + 36)°</text></g>\n</svg>",
+        "lebar": 0.75
+      }
+    ],
+    "pertanyaan": "Nilai x pada gambar tersebut adalah ....",
+    "opsi": [
+      {"huruf": "A", "teks": "12°"},
+      {"huruf": "B", "teks": "30°"},
+      {"huruf": "C", "teks": "66°"},
+      {"huruf": "D", "teks": "150°"}
+    ]
+  },
+  "bahas": {
+    "adegan": [
+      {
+        "jenis": "buka",
+        "judul": "Soal nomor 16",
+        "langkah": "Soal",
+        "ringkas": "Baca dulu, ya!",
+        "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+        "butir": [
+          {"jeda": 3, "narasi": ""}
+        ]
+      },
+      {
+        "jenis": "baca",
+        "judul": "Kenali sudutnya",
+        "langkah": "Pahami",
+        "ringkas": "Satu garis lurus = 180°",
+        "narasi": "Kita kenali dulu hubungan kedua sudut.",
+        "butir": [
+          {
+            "narasi": "Garis AB adalah garis lurus, dan titik Q berada di garis itu.",
+            "tanda": [
+              {"svg": "garis-ab", "alat": "stabilo", "label": "GARIS LURUS"}
+            ]
+          },
+          {
+            "narasi": "Kedua sudut bersebelahan dan berada di sisi yang sama dari garis lurus. Sudut seperti ini disebut berpelurus, jumlahnya seratus delapan puluh derajat.",
+            "tanda": [
+              {"svg": "sudut-kiri", "alat": "lingkar"},
+              {"svg": "sudut-kanan", "alat": "lingkar", "label": "BERPELURUS"}
+            ],
+            "tulis": [
+              {"teks": "berpelurus: jumlah = 180°", "warna": "biru"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "hitung",
+        "judul": "Hitung x",
+        "langkah": "Hitung",
+        "ringkas": "Susun persamaan",
+        "narasi": "Kita susun persamaannya.",
+        "butir": [
+          {
+            "narasi": "Sudut kiri tiga x kurang enam, sudut kanan dua x tambah tiga puluh enam. Jumlah keduanya seratus delapan puluh.",
+            "tanda": [
+              {"svg": "sudut-kiri", "alat": "sorot"},
+              {"svg": "sudut-kanan", "alat": "sorot"}
+            ],
+            "tulis": [
+              "(3x − 6) + (2x + 36) = 180",
+              "5x + 30 = 180"
+            ]
+          },
+          {
+            "narasi": "Lima x sama dengan seratus delapan puluh dikurang tiga puluh, yaitu seratus lima puluh. Lalu bagi lima, x sama dengan tiga puluh.",
+            "tulis": [
+              "5x = 150",
+              {"teks": "x = 150 : 5 = 30", "warna": "hijau"}
+            ]
+          },
+          {
+            "narasi": "Cek: sudut kiri delapan puluh empat derajat, sudut kanan sembilan puluh enam derajat. Jumlahnya seratus delapan puluh. Cocok.",
+            "tulis": [
+              {"teks": "cek: 84° + 96° = 180° ✓", "warna": "hijau"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "uji",
+        "judul": "Cek setiap opsi",
+        "langkah": "Opsi",
+        "ringkas": "Dari mana opsi salah?",
+        "narasi": "Kita cek keempat opsi.",
+        "butir": [
+          {
+            "narasi": "Opsi A, dua belas, muncul kalau jumlah kedua sudut dianggap sembilan puluh derajat. Padahal jumlahnya seratus delapan puluh derajat.",
+            "tanda": [
+              {"opsi": "A", "benar": false, "catatan": "dianggap jumlah 90°"}
+            ]
+          },
+          {
+            "narasi": "Opsi B, tiga puluh, sesuai hasil kita.",
+            "tanda": [
+              {"opsi": "B", "benar": true, "catatan": "5x = 150 → x = 30"}
+            ]
+          },
+          {
+            "narasi": "Opsi C, enam puluh enam, muncul kalau jumlahnya dianggap tiga ratus enam puluh derajat.",
+            "tanda": [
+              {"opsi": "C", "benar": false, "catatan": "dianggap jumlah 360°"}
+            ]
+          },
+          {
+            "narasi": "Opsi D, seratus lima puluh, muncul kalau lupa membagi lima.",
+            "tanda": [
+              {"opsi": "D", "benar": false, "catatan": "lupa dibagi 5"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "jebakan",
+        "judul": "Awas jebakan",
+        "langkah": "Jebakan",
+        "ringkas": "Selesaikan sampai x",
+        "narasi": "Ini jebakan yang sering terjadi.",
+        "butir": [
+          {
+            "narasi": "Kesalahannya, berhenti di lima x sama dengan seratus lima puluh, lalu langsung memilih seratus lima puluh.",
+            "tulis": [
+              {"teks": "✗ 5x = 150 → jawab 150", "warna": "merah"},
+              {"teks": "✓ x sendirian: 150 : 5 = 30", "warna": "hijau"}
+            ]
+          }
+        ]
+      },
+      {
+        "jenis": "jawab",
+        "judul": "Jawaban",
+        "langkah": "Jawaban",
+        "ringkas": "Berpelurus = 180°",
+        "narasi": "Jadi jawabannya B, tiga puluh.",
+        "butir": [
+          {
+            "narasi": "Konsepnya sudut berpelurus. Tipsnya, setelah dapat x, masukkan lagi ke soal untuk mengecek bahwa jumlahnya seratus delapan puluh.",
+            "tulis": [
+              {"teks": "Jawaban: B · x = 30", "warna": "biru"},
+              "Konsep: sudut berpelurus (180°)",
+              {"teks": "Tips: cek ulang jumlahnya 180°", "warna": "hijau"}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
