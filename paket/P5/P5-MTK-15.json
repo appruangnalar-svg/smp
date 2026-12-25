@@ -1,0 +1,1020 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-15",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 15,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Display Kaleng Toko",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Display Kaleng Toko"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa di Serang dan Arya di Yogyakarta bekerja di toko swalayan yang berbeda. Keduanya menyusun kaleng susu yang sama ukurannya sebagai display. Susunan tahap 1, tahap 2, dan tahap 3 terlihat pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 390\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"390\" fill=\"#ffffff\"/><g id=\"tahap-1\"><rect x=\"70\" y=\"291\" width=\"88\" height=\"12\" fill=\"#8a6d4b\"/><g id=\"pendek-1\"><circle cx=\"92\" cy=\"270\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"92\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"92\" cy=\"226\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"92\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-1-1\"><circle cx=\"136\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"136\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"136\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"136\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"136\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"136\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g></g><text id=\"label-tahap-1\" x=\"114\" y=\"350\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 1</text><g id=\"tahap-2\"><rect x=\"350\" y=\"291\" width=\"132\" height=\"12\" fill=\"#8a6d4b\"/><g id=\"pendek-2\"><circle cx=\"372\" cy=\"270\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"372\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"372\" cy=\"226\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"372\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-2-1\"><circle cx=\"416\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"416\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"416\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"416\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"416\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"416\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-2-2\"><circle cx=\"460\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"460\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"460\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"460\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"460\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"460\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g></g><text id=\"label-tahap-2\" x=\"416\" y=\"350\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 2</text><g id=\"tahap-3\"><rect x=\"630\" y=\"291\" width=\"176\" height=\"12\" fill=\"#8a6d4b\"/><g id=\"pendek-3\"><circle cx=\"652\" cy=\"270\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"652\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"652\" cy=\"226\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"652\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-3-1\"><circle cx=\"696\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"696\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"696\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"696\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-3-2\"><circle cx=\"740\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"740\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"740\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"740\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"740\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"740\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-3-3\"><circle cx=\"784\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"784\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"784\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"784\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"784\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"784\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g></g><text id=\"label-tahap-3\" x=\"718\" y=\"350\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 3</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahap berikutnya disusun dengan pola yang sama. Setiap tahap dibuat sebagai satu display tersendiri."
+   }
+  ],
+  "pertanyaan": "Arya memiliki persediaan 200 kaleng. Ia membuat display secara berurutan mulai dari tahap 1, tahap 2, dan seterusnya, dan setiap display harus selesai penuh. Tentukan setiap pernyataan berikut Benar atau Salah!",
+  "pernyataan": [
+   "Persediaan Arya cukup untuk menyelesaikan display tahap 1 sampai tahap 10.",
+   "Jika persediaan ditambah 20 kaleng, Arya dapat menyelesaikan display tahap 1 sampai tahap 12.",
+   "Setelah display tahap 1 sampai tahap 10 selesai, sisa kaleng tidak cukup untuk display tahap 11."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Benar, Salah, dan polanya",
+    "narasi": "Kita pahami dulu arti pilihan dan datanya.",
+    "butir": [
+     {
+      "narasi": "Di soal ini kita memilih Benar atau Salah. Benar berarti pernyataan sesuai hasil hitung.",
+      "tulis": [
+       "BENAR = sesuai hasil hitung"
+      ],
+      "tanda": [
+       {
+        "kutip": "Benar atau Salah",
+        "alat": "lingkar",
+        "label": "PILIH SATU"
+       }
+      ]
+     },
+     {
+      "narasi": "Salah berarti ada bagian yang tidak sesuai.",
+      "tulis": [
+       "SALAH = ada yang tidak sesuai"
+      ]
+     },
+     {
+      "narasi": "Setiap tahap dibuat sebagai display sendiri. Jadi kaleng dari semua tahap yang dibuat harus dijumlahkan.",
+      "tanda": [
+       {
+        "kutip": "Setiap tahap dibuat sebagai satu display tersendiri.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Arya punya dua ratus kaleng. Ia membuat display berurutan, dan tiap display harus selesai penuh.",
+      "tanda": [
+       {
+        "kutip": "200 kaleng",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       },
+       {
+        "kutip": "setiap display harus selesai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari gambar, tahap satu ada lima kaleng, tahap dua delapan, dan tahap tiga sebelas.",
+      "tulis": [
+       {
+        "label": "Pola",
+        "teks": "5 → 8 → 11",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "8",
+          "svg": "tahap-2"
+         },
+         {
+          "angka": "11",
+          "svg": "tahap-3"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "tahap-1",
+        "alat": "sorot",
+        "label": "TAHAP SATU"
+       },
+       {
+        "svg": "tahap-2",
+        "alat": "sorot",
+        "label": "TAHAP DUA"
+       },
+       {
+        "svg": "tahap-3",
+        "alat": "sorot",
+        "label": "TAHAP TIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiap tahap bertambah satu kolom berisi tiga kaleng.",
+      "tulis": [
+       {
+        "teks": "tiap tahap + 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "tinggi-2-2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlah sepuluh tahap",
+    "langkah": "Hitung",
+    "ringkas": "Pasangkan awal dan akhir",
+    "narasi": "Pertama kita hitung kaleng untuk sepuluh tahap pertama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu. Lima adalah kaleng tahap pertama, dan tiap tahap bertambah tiga kaleng.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "U₁ = 5 ; tiap tahap + 3",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-2-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: jumlah kaleng untuk sepuluh tahap pertama.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "S₁₀ = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: tahap satu adalah titik awal."
+     },
+     {
+      "narasi": "Jadi dari tahap satu ke tahap sepuluh ada sepuluh dikurangi satu, yaitu sembilan kali bertambah.",
+      "tulis": [
+       {
+        "label": "① Kali tambah",
+        "teks": "10 − 1 = 9",
+        "dari": [
+         {
+          "angka": "10",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sembilan kali bertambah tiga. Sembilan kali tiga sama dengan dua puluh tujuh.",
+      "tulis": [
+       {
+        "label": "② Tambahan",
+        "teks": "9 × 3 = 27",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "27",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kaleng tahap sepuluh adalah lima ditambah dua puluh tujuh, yaitu tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Tahap sepuluh",
+        "teks": "5 + 27 = 32",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "27",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: pasangkan tahap pertama dengan tahap kesepuluh."
+     },
+     {
+      "narasi": "Lima ditambah tiga puluh dua sama dengan tiga puluh tujuh.",
+      "tulis": [
+       {
+        "label": "④ Satu pasang",
+        "teks": "5 + 32 = 37",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "32",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "37",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pasangan lain juga tiga puluh tujuh, sebab yang depan naik tiga dan yang belakang turun tiga."
+     },
+     {
+      "narasi": "Langkah lima: sepuluh tahap dipasangkan dua-dua. Sepuluh dibagi dua sama dengan lima pasang.",
+      "tulis": [
+       {
+        "label": "⑤ Banyak pasang",
+        "teks": "10 : 2 = 5",
+        "dari": [
+         {
+          "angka": "10",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam: lima pasang, masing-masing tiga puluh tujuh. Lima kali tiga puluh tujuh sama dengan seratus delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "⑥ Jumlah",
+        "teks": "5 × 37 = 185",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h5"
+         },
+         {
+          "angka": "37",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "185",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sepuluh tahap pertama memerlukan seratus delapan puluh lima kaleng.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "S₁₀ = 185 kaleng",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "185",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Tahap sebelas dan dua belas",
+    "langkah": "Hitung",
+    "ringkas": "Lanjutkan dari tahap sepuluh",
+    "narasi": "Berikutnya kita lanjutkan ke tahap sebelas dan tahap dua belas.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, kaleng tahap sepuluh ada tiga puluh dua, dan jumlah sepuluh tahap pertama seratus delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "U₁₀ = 32 ; S₁₀ = 185",
+        "hasil": [
+         {
+          "angka": "32",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "185",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiap tahap tetap bertambah tiga kaleng.",
+      "tulis": [
+       {
+        "teks": "tiap tahap + 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "tinggi-2-2"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari: jumlah kaleng sampai tahap sebelas dan sampai tahap dua belas.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "S₁₁ = … ? ; S₁₂ = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kaleng tahap sebelas adalah tiga ditambah tiga puluh dua, yaitu tiga puluh lima.",
+      "tulis": [
+       {
+        "label": "① Tahap sebelas",
+        "teks": "3 + 32 = 35",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d3"
+         },
+         {
+          "angka": "32",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "35",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlah sebelas tahap adalah seratus delapan puluh lima ditambah tiga puluh lima, yaitu dua ratus dua puluh.",
+      "tulis": [
+       {
+        "label": "② Jumlah sebelas",
+        "teks": "185 + 35 = 220",
+        "dari": [
+         {
+          "angka": "185",
+          "hasil": "d2"
+         },
+         {
+          "angka": "35",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "220",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kaleng tahap dua belas adalah tiga ditambah tiga puluh lima, yaitu tiga puluh delapan.",
+      "tulis": [
+       {
+        "label": "③ Tahap dua belas",
+        "teks": "3 + 35 = 38",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d3"
+         },
+         {
+          "angka": "35",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "38",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: jumlah dua belas tahap adalah dua ratus dua puluh ditambah tiga puluh delapan, yaitu dua ratus lima puluh delapan.",
+      "tulis": [
+       {
+        "label": "④ Jumlah dua belas",
+        "teks": "220 + 38 = 258",
+        "dari": [
+         {
+          "angka": "220",
+          "hasil": "h2"
+         },
+         {
+          "angka": "38",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "258",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sebelas tahap memerlukan dua ratus dua puluh kaleng, dan dua belas tahap memerlukan dua ratus lima puluh delapan kaleng.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "S₁₁ = 220 ; S₁₂ = 258",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "220",
+          "hasil": "h2"
+         },
+         {
+          "angka": "258",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan pertama",
+    "langkah": "P1",
+    "ringkas": "Cukup untuk sepuluh tahap?",
+    "narasi": "Kita mulai dari pernyataan pertama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: apakah persediaan Arya cukup untuk menyelesaikan display dari tahap satu sampai tahap sepuluh?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: persediaan Arya dua ratus kaleng. Untuk sepuluh tahap pertama diperlukan seratus delapan puluh lima kaleng.",
+      "tanda": [
+       {
+        "kutip": "200 kaleng",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "persediaan = 200 ; perlu = 185",
+        "dari": [
+         {
+          "angka": "200",
+          "kutip": "200 kaleng"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "200",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "185",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek apakah cukup. Dua ratus dikurangi seratus delapan puluh lima sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "persediaan ≥ perlu ?"
+       },
+       {
+        "label": "① Sisa",
+        "teks": "200 − 185 = 15",
+        "dari": [
+         {
+          "angka": "200",
+          "hasil": "e1"
+         },
+         {
+          "angka": "185",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya lima belas, tidak minus. Jadi persediaan cukup, dan pernyataan pertama Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "185 ≤ 200"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa 15 ≥ 0 → cukup → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "g1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan kedua",
+    "langkah": "P2",
+    "ringkas": "Tambah dua puluh, cukup?",
+    "narasi": "Sekarang pernyataan kedua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: kalau persediaan ditambah dua puluh kaleng, apakah Arya dapat menyelesaikan display sampai tahap dua belas?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: persediaan baru adalah dua ratus ditambah dua puluh. Kita tulis kedua data itu.",
+      "tanda": [
+       {
+        "kutip": "20 kaleng",
+        "alat": "lingkar",
+        "label": "TAMBAHAN"
+       },
+       {
+        "kutip": "200 kaleng",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tambah = 20 ; persediaan = 200",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "20 kaleng"
+         },
+         {
+          "angka": "200",
+          "kutip": "200 kaleng"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "200",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kebutuhan sampai tahap dua belas sudah kita hitung, yaitu dua ratus lima puluh delapan kaleng.",
+      "tulis": [
+       {
+        "teks": "S₁₂ = 258",
+        "hasil": {
+         "angka": "258",
+         "id": "e3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicek: apakah persediaan baru mencapai kebutuhan sampai tahap dua belas?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "persediaan baru ≥ S₁₂ ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua puluh ditambah dua ratus sama dengan dua ratus dua puluh.",
+      "tulis": [
+       {
+        "label": "① Persediaan baru",
+        "teks": "20 + 200 = 220",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "e1"
+         },
+         {
+          "angka": "200",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "220",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan. Dua ratus dua puluh kurang dari dua ratus lima puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Bandingkan",
+        "teks": "220 < 258",
+        "dari": [
+         {
+          "angka": "220",
+          "hasil": "h1"
+         },
+         {
+          "angka": "258",
+          "hasil": "e3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Persediaan baru kurang dari kebutuhan, jadi belum cukup sampai tahap dua belas. Pernyataan kedua Salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "220 kurang dari 258"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "persediaan baru kurang → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan ketiga",
+    "langkah": "P3",
+    "ringkas": "Sisa cukup untuk tahap sebelas?",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: setelah display sampai tahap sepuluh selesai, apakah sisa kaleng tidak cukup untuk display tahap sebelas?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: persediaan dua ratus kaleng, sepuluh tahap pertama memakai seratus delapan puluh lima, dan tahap sebelas butuh tiga puluh lima kaleng.",
+      "tanda": [
+       {
+        "kutip": "200 kaleng",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "persediaan = 200 ; S₁₀ = 185",
+        "dari": [
+         {
+          "angka": "200",
+          "kutip": "200 kaleng"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "200",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "185",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "U₁₁ = 35",
+        "hasil": {
+         "angka": "35",
+         "id": "e3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicek: apakah sisa kaleng mencapai kebutuhan tahap sebelas?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa ≥ U₁₁ ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisa kaleng adalah dua ratus dikurangi seratus delapan puluh lima, yaitu lima belas.",
+      "tulis": [
+       {
+        "label": "① Sisa",
+        "teks": "200 − 185 = 15",
+        "dari": [
+         {
+          "angka": "200",
+          "hasil": "e1"
+         },
+         {
+          "angka": "185",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan. Lima belas kurang dari tiga puluh lima.",
+      "tulis": [
+       {
+        "label": "② Bandingkan",
+        "teks": "15 < 35",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "g1"
+         },
+         {
+          "angka": "35",
+          "hasil": "e3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sisa tidak cukup untuk tahap sebelas. Itu sesuai dengan pernyataan, jadi pernyataan ketiga Benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "15 kurang dari 35"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa kurang dari kebutuhan → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jumlah bukan kali suku terakhir",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira jumlah sepuluh tahap sama dengan sepuluh kali kaleng tahap terakhir. Hasilnya terlalu besar, karena tahap awal lebih sedikit.",
+      "tulis": [
+       {
+        "teks": "✗ 10 × 32 = 320",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "pernyataan": 1
+         }
+        ]
+       },
+       {
+        "teks": "✓ 5 × 37 = 185",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, dua ratus dua puluh itu tepat sama dengan jumlah sebelas tahap, bukan dua belas tahap.",
+      "tulis": [
+       {
+        "teks": "✗ 220 → sampai tahap 12",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap 12"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 220 = S₁₁ → sampai tahap 11",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "11",
+          "kutip": "tahap 11"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi hanya cukup sampai tahap sebelas."
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung jumlah, bandingkan persediaan",
+    "narasi": "Jadi jawabannya: pernyataan satu Benar, pernyataan dua Salah, pernyataan tiga Benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jumlah suku pada deret dan kecukupan bahan."
+     },
+     {
+      "narasi": "Caranya sama dengan rumus jumlah suku: banyak suku dibagi dua, dikali suku pertama ditambah suku terakhir."
+     },
+     {
+      "narasi": "Tipsnya, bandingkan hasilnya dengan persediaan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: jumlah n suku (deret) dan kecukupan bahan",
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "Sₙ = n/2 × (U₁ + Uₙ)"
+       },
+       {
+        "teks": "Tips: pasangkan awal dan akhir, lalu bandingkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

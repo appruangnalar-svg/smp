@@ -175,13 +175,18 @@
       ]
      },
      {
-      "narasi": "Opsi B, Dodo mengikuti jejak teman-temannya. Ia sudah merasakan manfaat jejak dan ikut menyusurinya pulang. Jadi ini kelanjutan yang masuk akal.",
+      "narasi": "Opsi B, Dodo mengikuti jejak teman-temannya. Ia sudah merasakan manfaat jejak dan ikut menyusurinya pulang.",
       "tanda": [
        {
         "kutip": "Dodo mengangguk, lalu ikut memanggul remah menyusuri jejak menuju sarang.",
         "alat": "stabilo",
         "label": "IKUT JEJAK"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi ini kelanjutan yang masuk akal.",
+      "tanda": [
        {
         "opsi": "B",
         "benar": true,
@@ -190,7 +195,10 @@
       ]
      },
      {
-      "narasi": "Opsi C, Sami berhenti menandai jalan. Ini bertentangan dengan ucapan Sami bahwa jejak memudar jika tidak dilewati. Yang mengaku hafal taman hanya Dodo, dan ia justru tersesat.",
+      "narasi": "Opsi C, Sami berhenti menandai jalan. Ini bertentangan dengan ucapan Sami bahwa jejak memudar jika tidak dilewati."
+     },
+     {
+      "narasi": "Yang mengaku hafal taman hanya Dodo, dan ia justru tersesat.",
       "tanda": [
        {
         "opsi": "C",
@@ -219,7 +227,7 @@
     "narasi": "Ini jebakan di soal ini.",
     "butir": [
      {
-      "narasi": "Jangan mengira Dodo akan mengulang kesalahannya. Ia sudah tersesat, menyesal, dan mendapat pelajaran. Sikap tokoh di akhir cerita menjadi petunjuk kelanjutannya.",
+      "narasi": "Jangan mengira Dodo akan mengulang kesalahannya. Ia sudah tersesat, menyesal, dan mendapat pelajaran.",
       "tulis": [
        {
         "teks": "✗ Dodo tetap cari jalan sendiri",
@@ -230,6 +238,9 @@
         "warna": "hijau"
        }
       ]
+     },
+     {
+      "narasi": "Sikap tokoh di akhir cerita menjadi petunjuk kelanjutannya."
      }
     ]
    },

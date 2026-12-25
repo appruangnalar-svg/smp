@@ -1,0 +1,322 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-18",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 18,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Lampu di Rumah Kosong",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Lampu di Rumah Kosong"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sudah tiga malam jendela rumah tua di ujung gang itu menyala. Padahal, setahu warga Lasem, rumah itu kosong sejak sepuluh tahun lalu. “Jangan lewat sana setelah magrib. Ada penunggunya,” bisik Pak Karto di pos ronda. Kabar itu cepat beredar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Damar mendengarnya dengan bulu kuduk berdiri. Namun, ia juga penasaran. Cahaya itu selalu muncul pukul tujuh dan padam pukul sembilan. “Masa hantu punya jadwal?” katanya kepada Tika."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam keempat, keduanya mendatangi rumah itu bersama Pak RT sambil membawa senter. Gang terasa lebih panjang dan gelap. Daun kering berderak di bawah sandal mereka. Dari celah jendela tercium bau lilin yang meleleh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak RT mengetuk pintu. Seorang nenek membukanya dengan canting di tangan. Di belakangnya terbentang kain batik yang baru separuh jadi. “Saya Sri, dulu tinggal di sini,” katanya. “Saya pulang untuk menyelesaikan batik peninggalan ibu saya. Listriknya belum menyala, jadi saya memakai lampu minyak.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Damar menurunkan senternya. Ruangan yang tadi ia bayangkan menyeramkan ternyata hangat dan penuh warna merah. Mbah Sri mempersilakan mereka duduk. Tika bertanya tentang nama motifnya, dan Damar mencatat jawabannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Esok malamnya jendela itu menyala lagi. Kali ini ada empat pasang sandal di depan pintu."
+   }
+  ],
+  "pertanyaan": "Peristiwa dalam cerita tersebut dapat dijadikan pelajaran dalam kehidupan sehari-hari, yaitu ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "menjauhi tempat yang sedang ramai dibicarakan warga agar tetap aman"
+   },
+   {
+    "huruf": "B",
+    "teks": "mendatangi tempat gelap seorang diri untuk menguji keberanian"
+   },
+   {
+    "huruf": "C",
+    "teks": "mencari tahu kebenaran suatu kabar dengan cara yang aman"
+   },
+   {
+    "huruf": "D",
+    "teks": "meneruskan kabar aneh kepada tetangga supaya semua berhati-hati"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu cerita dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tindakan dan hasilnya",
+    "langkah": "Pahami",
+    "ringkas": "Penasaran, tetapi hati-hati",
+    "narasi": "Kita lihat cara Damar menghadapi kabar itu.",
+    "butir": [
+     {
+      "narasi": "Damar memperhatikan jadwal cahayanya. Ia tidak langsung percaya.",
+      "tanda": [
+       {
+        "kutip": "Masa hantu punya jadwal?",
+        "alat": "stabilo",
+        "label": "BERPIKIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia datang bersama Tika dan Pak RT, lalu mendapat penjelasan yang sebenarnya.",
+      "tanda": [
+       {
+        "kutip": "bersama Pak RT sambil membawa senter",
+        "alat": "stabilo",
+        "label": "CARA AMAN"
+       }
+      ],
+      "tulis": [
+       "Kabar → dicek dengan aman → jelas"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: menjauhi tempat",
+    "langkah": "A",
+    "ringkas": "Kebalikan tindakan tokoh",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Damar menjauhi rumah itu?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu saran Pak Karto. Damar justru mendatanginya untuk mencari tahu.",
+      "tanda": [
+       {
+        "kutip": "Jangan lewat sana setelah magrib.",
+        "alat": "garis",
+        "label": "SARAN PAK KARTO"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak sesuai tindakan Damar. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Damar justru datang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: datang sendirian",
+    "langkah": "B",
+    "ringkas": "Mereka bertiga",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Damar datang seorang diri?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia pergi bertiga dan membawa senter. Tujuannya mencari tahu, bukan menguji keberanian.",
+      "tanda": [
+       {
+        "kutip": "keduanya mendatangi rumah itu bersama Pak RT",
+        "alat": "stabilo",
+        "label": "BERTIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak sesuai cerita. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak sendirian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: mencari kebenaran",
+    "langkah": "C",
+    "ringkas": "Sesuai peristiwa",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah mereka mencari kebenaran dengan cara yang aman?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Mereka mengajak Pak RT, mengetuk pintu, lalu bertanya kepada penghuninya.",
+      "tanda": [
+       {
+        "kutip": "Pak RT mengetuk pintu.",
+        "alat": "stabilo",
+        "label": "CARA AMAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua sesuai cerita. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "dicek dengan aman"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: meneruskan kabar",
+    "langkah": "D",
+    "ringkas": "Membuat takut",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kabar itu perlu diteruskan?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kabar itu ternyata keliru. Meneruskannya hanya membuat warga takut.",
+      "tanda": [
+       {
+        "kutip": "Ada penunggunya",
+        "alat": "garis",
+        "label": "KABAR KELIRU"
+       }
+      ]
+     },
+     {
+      "narasi": "Kabarnya belum jelas benar. Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "kabarnya keliru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Berani tetap hati-hati",
+    "narasi": "Opsi B terdengar berani.",
+    "butir": [
+     {
+      "narasi": "Damar memang berani, tetapi ia mengajak orang dewasa dan membawa senter. Itu yang membuat tindakannya patut dicontoh.",
+      "tulis": [
+       {
+        "teks": "✗ Berani → datang sendirian",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Berani → tetap dengan cara aman",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan cerita. Tipsnya, perhatikan cara tokoh bertindak, bukan hanya hasilnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: refleksi peristiwa cerita",
+       {
+        "teks": "Tips: perhatikan cara bertindaknya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

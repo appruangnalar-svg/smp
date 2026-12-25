@@ -1,0 +1,378 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-DIL-1",
+ "materi": "GEO-DIL",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Dilatasi",
+ "sub": "perbesaran dari titik O",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Dilatasi (Perbesaran)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dilatasi mengubah ukuran bangun, tetapi bentuknya tetap."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "(x, y) → (k × x, k × y)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "k lebih dari 1: membesar. k antara 0 dan 1: mengecil."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: segitiga ABC didilatasi dengan pusat O dan skala 2. Di mana bayangannya?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 256\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"256\" fill=\"#FFF8F0\"/><line x1=\"58.0\" y1=\"242\" x2=\"58.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"96.0\" y1=\"242\" x2=\"96.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"134.0\" y1=\"242\" x2=\"134.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"172.0\" y1=\"242\" x2=\"172.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"210.0\" y1=\"242\" x2=\"210.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"248.0\" y1=\"242\" x2=\"248.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"286.0\" y1=\"242\" x2=\"286.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"324.0\" y1=\"242\" x2=\"324.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"362.0\" y1=\"242\" x2=\"362.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"242\" x2=\"362.0\" y2=\"242\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"204\" x2=\"362.0\" y2=\"204\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"166\" x2=\"362.0\" y2=\"166\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"128\" x2=\"362.0\" y2=\"128\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"90\" x2=\"362.0\" y2=\"90\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"52\" x2=\"362.0\" y2=\"52\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"14\" x2=\"362.0\" y2=\"14\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-linecap=\"round\" /><line x1=\"58.0\" y1=\"204\" x2=\"362.0\" y2=\"204\" stroke=\"#1E1B4B\" stroke-width=\"3\" stroke-linecap=\"round\" /><line x1=\"96.0\" y1=\"242\" x2=\"96.0\" y2=\"14\" stroke=\"#1E1B4B\" stroke-width=\"3\" stroke-linecap=\"round\" /><text x=\"58.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">−1</text><text x=\"134.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">1</text><text x=\"172.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">2</text><text x=\"210.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">3</text><text x=\"248.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">4</text><text x=\"286.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">5</text><text x=\"324.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">6</text><text x=\"362.0\" y=\"221\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#475569\">7</text><text x=\"89.0\" y=\"247\" font-size=\"13\" font-weight=\"800\" text-anchor=\"end\" fill=\"#475569\">−1</text><text x=\"89.0\" y=\"171\" font-size=\"13\" font-weight=\"800\" text-anchor=\"end\" fill=\"#475569\">1</text><text x=\"89.0\" y=\"133\" font-size=\"13\" font-weight=\"800\" text-anchor=\"end\" fill=\"#475569\">2</text><text x=\"89.0\" y=\"95\" font-size=\"13\" font-weight=\"800\" text-anchor=\"end\" fill=\"#475569\">3</text><text x=\"89.0\" y=\"57\" font-size=\"13\" font-weight=\"800\" text-anchor=\"end\" fill=\"#475569\">4</text><text x=\"89.0\" y=\"19\" font-size=\"13\" font-weight=\"800\" text-anchor=\"end\" fill=\"#475569\">5</text><path d=\"M134.0 166 L210.0 166 L134.0 128 Z\" fill=\"#FDBA74\" fill-opacity=\".6\" stroke=\"#C2410C\" stroke-width=\"3.5\"/><text id=\"pA\" x=\"130.0\" y=\"188\" font-size=\"16\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#9A3412\">A(1, 1)</text><text id=\"pB\" x=\"218.0\" y=\"160\" font-size=\"16\" font-weight=\"800\" text-anchor=\"start\" fill=\"#9A3412\">B(3, 1)</text><text id=\"pC\" x=\"138.0\" y=\"119\" font-size=\"16\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#9A3412\">C(1, 2)</text></svg>",
+    "lebar": 0.84
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Dilatasi",
+    "langkah": "Mulai",
+    "ringkas": "Membesar dari satu titik",
+    "narasi": "Bangun diperbesar dua kali. Luasnya jadi berapa kali?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Jarak dari O dikali k",
+    "narasi": "Titik O jadi pusatnya.",
+    "butir": [
+     {
+      "narasi": "Setiap titik menjauh dari O sampai jaraknya dua kali lipat.",
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        9
+       ],
+       "y": [
+        -0.8,
+        4.8
+       ],
+       "asal": {
+        "A": [
+         1,
+         1
+        ],
+        "B": [
+         3,
+         1
+        ],
+        "C": [
+         1,
+         2
+        ]
+       },
+       "ubah": {
+        "skala": 2
+       },
+       "pusat": true,
+       "penuh": true
+      }
+     },
+     {
+      "narasi": "Jadi x dan y sama-sama dikali dua.",
+      "tanda": [
+       {
+        "kutip": "(x, y) → (k × x, k × y)",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "(x, y) → (2x, 2y)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Skala 2, pusat O",
+    "narasi": "Kita cari satu per satu.",
+    "butir": [
+     {
+      "narasi": "Titik A satu koma satu, menjadi dua koma dua.",
+      "tulis": [
+       {
+        "teks": "A(1, 1) → A′(2, 2)",
+        "label": "① A",
+        "dari": [
+         {
+          "angka": "1, 1",
+          "svg": "pA"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        9
+       ],
+       "y": [
+        -0.8,
+        4.8
+       ],
+       "asal": {
+        "A": [
+         1,
+         1
+        ],
+        "B": [
+         3,
+         1
+        ],
+        "C": [
+         1,
+         2
+        ]
+       },
+       "ubah": {
+        "skala": 2
+       },
+       "titik": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Titik B tiga koma satu, menjadi enam koma dua.",
+      "tulis": [
+       {
+        "teks": "B(3, 1) → B′(6, 2)",
+        "label": "② B",
+        "dari": [
+         {
+          "angka": "3, 1",
+          "svg": "pB"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        9
+       ],
+       "y": [
+        -0.8,
+        4.8
+       ],
+       "asal": {
+        "A": [
+         1,
+         1
+        ],
+        "B": [
+         3,
+         1
+        ],
+        "C": [
+         1,
+         2
+        ]
+       },
+       "ubah": {
+        "skala": 2
+       },
+       "titik": [
+        "B"
+       ],
+       "sudah": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Titik C satu koma dua, menjadi dua koma empat.",
+      "tulis": [
+       {
+        "teks": "C(1, 2) → C′(2, 4)",
+        "label": "③ C",
+        "dari": [
+         {
+          "angka": "1, 2",
+          "svg": "pC"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        9
+       ],
+       "y": [
+        -0.8,
+        4.8
+       ],
+       "asal": {
+        "A": [
+         1,
+         1
+        ],
+        "B": [
+         3,
+         1
+        ],
+        "C": [
+         1,
+         2
+        ]
+       },
+       "ubah": {
+        "skala": 2
+       },
+       "titik": [
+        "C"
+       ],
+       "sudah": [
+        "A",
+        "B"
+       ]
+      }
+     },
+     {
+      "narasi": "Sekarang luasnya. Alas dan tinggi mula-mula dua dan satu, luasnya satu. Bayangannya empat dan dua, luasnya empat.",
+      "tulis": [
+       {
+        "teks": "luas lama = 2 × 1 : 2 = 1",
+        "label": "Lama"
+       },
+       {
+        "teks": "luas baru = 4 × 2 : 2 = 4",
+        "label": "Baru",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        9
+       ],
+       "y": [
+        -0.8,
+        4.8
+       ],
+       "asal": {
+        "A": [
+         1,
+         1
+        ],
+        "B": [
+         3,
+         1
+        ],
+        "C": [
+         1,
+         2
+        ]
+       },
+       "ubah": {
+        "skala": 2
+       },
+       "penuh": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Luas × k²",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, luas hanya dikali dua. Padahal luas dikali dua kali dua, yaitu empat.",
+      "tulis": [
+       {
+        "teks": "✗ luas × 2",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ luas × 2² = luas × 4",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, skala setengah dianggap memperbesar. Skala kurang dari satu justru memperkecil.",
+      "tanda": [
+       {
+        "kutip": "k antara 0 dan 1: mengecil",
+        "alat": "stabilo",
+        "label": "MENGECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "k = 1/2 → mengecil",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Titik × k, luas × k²",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Kalikan x dan y dengan k. Untuk luas, kalikan dengan k kuadrat.",
+      "tanda": [
+       {
+        "kutip": "(x, y) → (k × x, k × y)",
+        "alat": "sorot",
+        "label": "INGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "titik, sisi × k",
+        "warna": "biru"
+       },
+       {
+        "teks": "luas × k²",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-09",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 9,
+ "subelemen": "Menilai kesesuaian isi dengan membandingkan informasi antarteks",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Sesuai",
+  "Tidak Sesuai"
+ ],
+ "kunci": [
+  "Sesuai",
+  "Tidak Sesuai",
+  "Sesuai"
+ ],
+ "judul": "Penanaman Mangrove di Demak dan Fungsi Mangrove",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Penanaman Mangrove di Demak dan Fungsi Mangrove"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 1: Siswa Tanam Mangrove di Pesisir Demak"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Demak, Sabtu pagi. Sebanyak 120 siswa SMP bersama warga menanam 1.500 bibit mangrove di pesisir Desa Bedono, Kecamatan Sayung, Kabupaten Demak. Kegiatan dimulai pukul 07.00 dan selesai menjelang siang. Bibit yang ditanam berjenis bakau, yaitu Rhizophora, dan ditancapkan di lumpur dekat bibir pantai. Bibit itu dibawa dari tempat persemaian dengan perahu kecil. Penanaman dilakukan untuk mengurangi abrasi, yaitu pengikisan daratan oleh gelombang laut. Dalam beberapa tahun terakhir, abrasi telah menggerus pantai desa tersebut. Menurut warga, air laut kini masuk ke permukiman saat pasang tinggi. Kepala desa berharap bibit itu tumbuh dan melindungi rumah warga. “Kami akan merawat bibit ini setiap minggu,” katanya. Sebelum menanam, para siswa mendapat arahan dari petugas pesisir tentang cara menancapkan bibit dengan benar. Kegiatan ini akan dilanjutkan bulan depan di bagian pantai yang lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 2: Fungsi Mangrove bagi Pesisir"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mangrove adalah kelompok tumbuhan yang hidup di daerah pasang surut di tepi laut. Sebagian jenis mangrove memiliki akar napas yang muncul dari lumpur untuk mengambil udara. Tumbuhan ini mempunyai fungsi penting bagi pesisir. Pertama, akar mangrove yang rapat meredam gelombang dan menahan lumpur sehingga abrasi berkurang. Kedua, hutan mangrove menjadi tempat ikan, udang, dan kepiting bertelur dan berkembang biak. Ketiga, mangrove menyerap dan menyimpan karbon dalam jumlah besar sehingga membantu mengurangi gas rumah kaca di udara. Keempat, akar dan lumpur mangrove menyaring sebagian zat pencemar sebelum air mencapai laut lepas. Namun, manfaat tersebut baru terasa setelah mangrove tumbuh besar dan rapat. Bibit yang baru ditanam masih rentan terhadap ombak dan sampah, sehingga perlu dirawat. Dengan berbagai fungsi itu, mangrove menjadi pelindung alami bagi pesisir dan makhluk hidup di sekitarnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah membaca kedua teks, Fajar, Mira, dan Yoga berpendapat sebagai berikut."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fajar: “Menurutku kedua teks saling mendukung. Teks 1 melaporkan penanaman mangrove untuk mengurangi abrasi, sedangkan Teks 2 menjelaskan akar mangrove dapat meredam gelombang.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mira: “Menurutku masalah abrasi di Desa Bedono pasti selesai karena 1.500 bibit sudah ditanam, dan hal ini terbukti oleh Teks 2.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Yoga: “Menurutku Teks 1 menyebut tujuan penanaman untuk melindungi pantai. Teks 2 menambahkan fungsi lain, yaitu tempat ikan, udang, dan kepiting berkembang biak.”"
+   }
+  ],
+  "pertanyaan": "Pendapat siapakah yang lebih sesuai untuk menilai isi kedua teks? Klik pada pilihan Sesuai atau Tidak Sesuai untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Fajar karena pendapatnya didukung oleh tujuan penanaman pada Teks 1 dan fungsi akar mangrove pada Teks 2.",
+   "Mira karena pendapatnya sejalan dengan penjelasan manfaat mangrove pada kedua teks.",
+   "Yoga karena pendapatnya sesuai dengan perbandingan isi Teks 1 dan Teks 2."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu kedua teks, pendapat ketiga anak, dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 9,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Cocokkan dengan teks",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Yang dinilai adalah kecocokan pendapat dengan isi kedua teks. Jadi setiap pendapat harus dicocokkan dengan Teks satu dan Teks dua.",
+      "tanda": [
+       {
+        "kutip": "menilai isi kedua teks",
+        "alat": "lingkar",
+        "label": "ISI KEDUA TEKS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pendapat dicocokkan dengan Teks 1 & 2",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Sesuai kalau pendapat didukung kedua teks. Tidak sesuai kalau bertentangan dengan teks atau terlalu berlebihan.",
+      "tulis": [
+       {
+        "teks": "SESUAI = didukung isi teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK SESUAI = bertentangan / berlebihan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Pendapat Fajar cocok?",
+    "narasi": "Pernyataan satu: Fajar, karena pendapatnya didukung tujuan penanaman pada Teks satu dan fungsi akar pada Teks dua.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah Teks satu menanam untuk mengurangi abrasi, dan Teks dua menyebut akar meredam gelombang?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyebut penanaman untuk mengurangi abrasi. Teks dua menyebut akar mangrove yang rapat meredam gelombang.",
+      "tulis": [
+       {
+        "teks": "Teks 1 ✓ kurangi abrasi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Teks 2 ✓ akar redam gelombang",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "Penanaman dilakukan untuk mengurangi abrasi",
+        "alat": "stabilo",
+        "label": "TEKS 1"
+       },
+       {
+        "kutip": "akar mangrove yang rapat meredam gelombang",
+        "alat": "stabilo",
+        "label": "TEKS 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya sama dengan kata Fajar."
+     },
+     {
+      "narasi": "Pendapat Fajar didukung kedua teks. Jadi pernyataan satu: sesuai.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Sesuai",
+        "catatan": "didukung kedua teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Pendapat Mira cocok?",
+    "narasi": "Pernyataan dua: Mira, karena pendapatnya sejalan dengan penjelasan manfaat mangrove pada kedua teks.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah abrasi pasti selesai setelah bibit ditanam, seperti kata Mira?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu hanya menyebut penanaman untuk mengurangi abrasi, bukan menyelesaikannya.",
+      "tulis": [
+       {
+        "teks": "Teks 1: mengurangi, bukan menyelesaikan",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dua menyebut manfaat baru terasa setelah mangrove tumbuh besar, jadi bibit baru perlu waktu.",
+      "tulis": [
+       {
+        "teks": "Teks 2: manfaat setelah tumbuh besar",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "pasti selesai karena 1.500 bibit sudah ditanam",
+        "alat": "coret",
+        "label": "TERLALU MUTLAK"
+       },
+       {
+        "kutip": "manfaat tersebut baru terasa setelah mangrove tumbuh besar dan rapat",
+        "alat": "stabilo",
+        "label": "BUTUH WAKTU"
+       }
+      ]
+     },
+     {
+      "narasi": "Pendapat Mira berlebihan dan tidak didukung teks. Jadi pernyataan dua: tidak sesuai.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Sesuai",
+        "catatan": "terlalu mutlak, tak didukung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Pendapat Yoga cocok?",
+    "narasi": "Pernyataan tiga: Yoga, karena pendapatnya sesuai dengan perbandingan isi Teks satu dan Teks dua.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah Teks satu menyebut tujuan melindungi pantai, dan Teks dua menambahkan fungsi tempat ikan berkembang biak?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyebut tujuan mengurangi abrasi dan melindungi rumah warga.",
+      "tulis": [
+       {
+        "teks": "Teks 1: melindungi pantai & rumah",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "tumbuh dan melindungi rumah warga",
+        "alat": "stabilo",
+        "label": "TEKS 1: LINDUNGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dua menambahkan tempat ikan, udang, dan kepiting bertelur dan berkembang biak.",
+      "tulis": [
+       {
+        "teks": "Teks 2: + tempat ikan berkembang biak",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "tempat ikan, udang, dan kepiting bertelur dan berkembang biak",
+        "alat": "stabilo",
+        "label": "TEKS 2: HABITAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Perbandingan Yoga cocok dengan kedua teks. Jadi pernyataan tiga: sesuai.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Sesuai",
+        "catatan": "perbandingan tepat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awas kata 'pasti'",
+    "narasi": "Pernyataan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Angka seribu lima ratus bibit terdengar besar, jadi pendapat Mira tampak masuk akal."
+     },
+     {
+      "narasi": "Tapi teks hanya menyebut mengurangi abrasi, dan bibit baru perlu waktu serta perawatan.",
+      "tulis": [
+       {
+        "teks": "✗ bibit banyak → masalah pasti selesai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek kata 'pasti' vs 'mengurangi'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan pendapat & teks",
+    "narasi": "Jadi jawabannya: sesuai, tidak sesuai, sesuai.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai kesesuaian pendapat dengan isi dua teks."
+     },
+     {
+      "narasi": "Tipsnya, cocokkan pendapat dengan kedua teks, dan waspadai kata yang terlalu mutlak seperti pasti.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · TS · S",
+        "warna": "biru"
+       },
+       "Konsep: menilai kesesuaian antarteks",
+       {
+        "teks": "Tips: cek kedua teks, waspada 'pasti'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

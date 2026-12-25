@@ -159,17 +159,20 @@
       ]
      },
      {
-      "narasi": "Saat dilipat, segitiga satu berdiri di atas AB. Segitiga dua ikut terlipat ke sisi alas berikutnya yang juga memuat titik B, yaitu BC.",
+      "narasi": "Saat dilipat, segitiga satu berdiri di atas AB."
+     },
+     {
+      "narasi": "Segitiga dua ikut terlipat ke sisi alas berikutnya yang juga memuat titik B, yaitu BC.",
+      "tulis": [
+       "sisi alas yang memuat B: AB dan BC",
+       "AB sudah dipakai sisi 1"
+      ],
       "tanda": [
        {
         "svg": "rusuk-bc",
         "alat": "lingkar",
         "label": "SISI ALAS BC"
        }
-      ],
-      "tulis": [
-       "sisi alas yang memuat B: AB dan BC",
-       "AB sudah dipakai sisi 1"
       ]
      },
      {
@@ -252,12 +255,17 @@
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Kesalahannya, mengira hanya segitiga yang menempel langsung pada alas yang bisa menutup rusuk alas. Padahal segitiga dua menempel pada sisi tegak, tetapi tetap menutup BC.",
+      "narasi": "Kesalahannya, mengira hanya segitiga yang menempel langsung pada alas yang bisa menutup rusuk alas.",
       "tulis": [
        {
         "teks": "✗ tidak menempel ke alas → bukan BC",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal segitiga dua menempel pada sisi tegak, tetapi tetap menutup BC.",
+      "tulis": [
        {
         "teks": "✓ ikuti titik B: sisi 1 lalu sisi 2",
         "warna": "hijau"

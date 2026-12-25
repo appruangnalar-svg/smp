@@ -1,0 +1,319 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-04",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Kemasan Beras Paling Hemat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Siti tinggal di Cirebon. Ia membandingkan harga beras dengan merek yang sama dalam empat ukuran kemasan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 350' font-family='Arial, Helvetica, sans-serif'><g id='tabel'><rect x='0' y='0' width='430' height='70' fill='#0F766E'/><text x='215' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Isi kemasan</text><rect x='430' y='0' width='470' height='70' fill='#0F766E'/><text x='665' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Harga</text><g id='k2'><g id='k2-1'><rect x='0' y='70' width='430' height='70' fill='#ECFDF5' stroke='#94A3B8' stroke-width='2'/><text x='215' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>2 kg</text></g><g id='k2-2'><rect x='430' y='70' width='470' height='70' fill='#ECFDF5' stroke='#94A3B8' stroke-width='2'/><text x='665' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>Rp30.000</text></g></g><g id='k3'><g id='k3-1'><rect x='0' y='140' width='430' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='215' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>3 kg</text></g><g id='k3-2'><rect x='430' y='140' width='470' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='665' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>Rp43.500</text></g></g><g id='k5'><g id='k5-1'><rect x='0' y='210' width='430' height='70' fill='#ECFDF5' stroke='#94A3B8' stroke-width='2'/><text x='215' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>5 kg</text></g><g id='k5-2'><rect x='430' y='210' width='470' height='70' fill='#ECFDF5' stroke='#94A3B8' stroke-width='2'/><text x='665' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>Rp70.000</text></g></g><g id='k10'><g id='k10-1'><rect x='0' y='280' width='430' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='215' y='325' text-anchor='middle' font-size='28' fill='#0F172A'>10 kg</text></g><g id='k10-2'><rect x='430' y='280' width='470' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='665' y='325' text-anchor='middle' font-size='28' fill='#0F172A'>Rp146.000</text></g></g></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siti memilih kemasan yang harga per kilogramnya paling murah."
+   }
+  ],
+  "pertanyaan": "Kemasan yang dipilih Siti adalah kemasan ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2 kg"
+   },
+   {
+    "huruf": "B",
+    "teks": "3 kg"
+   },
+   {
+    "huruf": "C",
+    "teks": "5 kg"
+   },
+   {
+    "huruf": "D",
+    "teks": "10 kg"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soal dan tabelnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Samakan satuannya",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan harga 1 kg",
+    "narasi": "Kita pahami dulu cara membandingkannya.",
+    "butir": [
+     {
+      "narasi": "Isi kemasannya berbeda, jadi harganya tidak bisa langsung dibandingkan. Yang dibandingkan adalah harga setiap satu kilogram.",
+      "tanda": [
+       {
+        "kutip": "harga per kilogramnya paling murah",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "harga per kg = harga : isi",
+        "label": "Rumus",
+        "gaya": "rumus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Harga tiap satu kilogram",
+    "langkah": "Hitung",
+    "ringkas": "Bagi harga dengan isinya",
+    "narasi": "Kita hitung satu per satu.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, isi dan harga tiap kemasan. Yang ditanya, harga per kilogram yang paling murah.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "harga per kg termurah = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan dua kilogram: tiga puluh ribu dibagi dua sama dengan lima belas ribu.",
+      "tulis": [
+       {
+        "teks": "30.000 : 2 = 15.000",
+        "label": "① 2 kg",
+        "dari": [
+         {
+          "angka": "30.000",
+          "svg": "k2-2"
+         },
+         {
+          "angka": "2",
+          "svg": "k2-1"
+         }
+        ],
+        "hasil": {
+         "angka": "15.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan tiga kilogram: empat puluh tiga ribu lima ratus dibagi tiga sama dengan empat belas ribu lima ratus.",
+      "tulis": [
+       {
+        "teks": "43.500 : 3 = 14.500",
+        "label": "② 3 kg",
+        "dari": [
+         {
+          "angka": "43.500",
+          "svg": "k3-2"
+         },
+         {
+          "angka": "3",
+          "svg": "k3-1"
+         }
+        ],
+        "hasil": {
+         "angka": "14.500",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan lima kilogram: tujuh puluh ribu dibagi lima sama dengan empat belas ribu.",
+      "tulis": [
+       {
+        "teks": "70.000 : 5 = 14.000",
+        "label": "③ 5 kg",
+        "dari": [
+         {
+          "angka": "70.000",
+          "svg": "k5-2"
+         },
+         {
+          "angka": "5",
+          "svg": "k5-1"
+         }
+        ],
+        "hasil": {
+         "angka": "14.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan sepuluh kilogram: seratus empat puluh enam ribu dibagi sepuluh sama dengan empat belas ribu enam ratus.",
+      "tulis": [
+       {
+        "teks": "146.000 : 10 = 14.600",
+        "label": "④ 10 kg",
+        "dari": [
+         {
+          "angka": "146.000",
+          "svg": "k10-2"
+         },
+         {
+          "angka": "10",
+          "svg": "k10-1"
+         }
+        ],
+        "hasil": {
+         "angka": "14.600",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang paling kecil adalah empat belas ribu, yaitu kemasan lima kilogram.",
+      "tulis": [
+       {
+        "teks": "14.000 paling murah → 5 kg",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "14.000",
+          "hasil": "h3"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan harga per kg",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Kemasan dua kilogram memang harganya paling kecil. Tetapi harga per kilogramnya justru paling mahal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Rp15.000 per kg"
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan tiga kilogram masih lebih mahal lima ratus rupiah per kilogram.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Rp14.500 per kg"
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan lima kilogram paling murah, yaitu empat belas ribu rupiah per kilogram.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "Rp14.000 per kg"
+       }
+      ]
+     },
+     {
+      "narasi": "Kemasan sepuluh kilogram paling besar, tetapi harga per kilogramnya bukan yang termurah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Rp14.600 per kg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Besar belum tentu hemat",
+    "narasi": "Ada satu kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mengira kemasan terbesar pasti paling hemat. Hitung dulu harga per kilogramnya.",
+      "tulis": [
+       {
+        "teks": "✗ kemasan besar → pasti hemat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ bandingkan harga untuk 1 kg",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C, kemasan lima kilogram.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbandingan harga satuan. Tipsnya, samakan dulu menjadi harga untuk satu kilogram.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: harga satuan",
+       {
+        "teks": "Tips: samakan menjadi harga 1 kg",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

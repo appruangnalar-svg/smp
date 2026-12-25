@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-07",
  "paket": 2,
  "mapel": "Matematika",
@@ -55,19 +55,24 @@
     "narasi": "Kita ingat dulu syarat fungsi.",
     "butir": [
      {
-      "narasi": "Sebuah relasi disebut fungsi kalau setiap anggota daerah asal punya tepat satu pasangan. Jadi anggota pertama tidak boleh muncul dengan dua pasangan berbeda.",
+      "narasi": "Sebuah relasi disebut fungsi kalau setiap anggota daerah asal punya tepat satu pasangan.",
+      "tulis": [
+       {
+        "teks": "FUNGSI = tiap anggota pertama tepat 1 pasangan",
+        "warna": "hijau"
+       }
+      ],
       "tanda": [
        {
         "kutip": "Anggota pertama pada setiap pasangan adalah anggota daerah asal",
         "alat": "garis",
         "label": "SYARAT"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Jadi anggota pertama tidak boleh muncul dengan dua pasangan berbeda.",
       "tulis": [
-       {
-        "teks": "FUNGSI = tiap anggota pertama tepat 1 pasangan",
-        "warna": "hijau"
-       },
        {
         "teks": "BUKAN FUNGSI = ada anggota pertama yang sama, pasangannya beda",
         "warna": "merah"
@@ -113,9 +118,8 @@
        }
       ],
       "tulis": [
-       "Anggota pertama P: 1, 2, 3, 4",
        {
-        "teks": "semua beda → tiap anggota 1 pasangan ✓",
+        "teks": "semua x pertama beda → tiap x 1 pasangan ✓",
         "warna": "hijau"
        }
       ]
@@ -138,8 +142,14 @@
       ],
       "tulis": [
        {
-        "teks": "1→4 dan 3→4: boleh",
-        "warna": "biru"
+        "teks": "y sama = 4 : boleh",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "(1, 4)"
+         }
+        ]
        }
       ]
      },
@@ -150,6 +160,13 @@
         "jawab": 1,
         "label": "Fungsi",
         "catatan": "anggota pertama beda semua"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "P = fungsi",
+        "warna": "hijau"
        }
       ]
      }
@@ -191,10 +208,20 @@
        }
       ],
       "tulis": [
-       "Anggota pertama Q: 2, 4, 2, 6",
+       "x pertama sama muncul dua kali",
        {
-        "teks": "2→3 dan 2→7 ✗",
-        "warna": "merah"
+        "teks": "pasangan: 3 dan 7 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "(2, 3)"
+         },
+         {
+          "angka": "7",
+          "kutip": "(2, 7)"
+         }
+        ]
        }
       ]
      },
@@ -205,6 +232,13 @@
         "jawab": 2,
         "label": "Bukan Fungsi",
         "catatan": "2 punya dua pasangan"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Q = bukan fungsi",
+        "warna": "merah"
        }
       ]
      }
@@ -238,9 +272,8 @@
        }
       ],
       "tulis": [
-       "Anggota pertama R: 1, 3, 5, 7",
        {
-        "teks": "semua beda → tiap anggota 1 pasangan ✓",
+        "teks": "semua x pertama beda → tiap x 1 pasangan ✓",
         "warna": "hijau"
        }
       ]
@@ -263,8 +296,14 @@
       ],
       "tulis": [
        {
-        "teks": "semua →5: tetap fungsi",
-        "warna": "biru"
+        "teks": "y sama = 5 : boleh",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "(1, 5)"
+         }
+        ]
        }
       ]
      },
@@ -275,6 +314,13 @@
         "jawab": 3,
         "label": "Fungsi",
         "catatan": "anggota pertama beda semua"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "R = fungsi",
+        "warna": "hijau"
        }
       ]
      }

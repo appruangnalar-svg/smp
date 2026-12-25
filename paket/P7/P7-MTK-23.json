@@ -1,0 +1,901 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-23",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 23,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Tandon Air dan Galon",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh dari Madiun dan Butet dari Medan memakai sebuah tandon air berbentuk balok. Ukuran tandon tampak pada gambar. Saat ini air di tandon setinggi 25 cm. Air itu akan dipindahkan ke galon besar dan galon kecil."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 560\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"tandon\"><polygon points=\"270,150 360,90 660,90 570,150\" fill=\"#e5e7eb\" stroke=\"#374151\" stroke-width=\"3\"/><rect x=\"270\" y=\"150\" width=\"300\" height=\"120\" fill=\"#f3f4f6\" stroke=\"#374151\" stroke-width=\"3\"/><polygon points=\"570,150 660,90 660,210 570,270\" fill=\"#d1d5db\" stroke=\"#374151\" stroke-width=\"3\"/></g><g id=\"air-tandon\"><rect x=\"271\" y=\"195\" width=\"298\" height=\"74\" fill=\"#7dd3fc\"/><polygon points=\"570,195 660,135 660,210 570,270\" fill=\"#38bdf8\"/><line x1=\"270\" y1=\"195\" x2=\"570\" y2=\"195\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/></g><text id=\"tinggi\" x=\"255\" y=\"185\" text-anchor=\"end\" font-size=\"28\" fill=\"#1f2937\">tinggi 40 cm</text><text id=\"air\" x=\"255\" y=\"250\" text-anchor=\"end\" font-size=\"28\" fill=\"#1d4ed8\">tinggi air 25 cm</text><text id=\"panjang\" x=\"420\" y=\"315\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">panjang 100 cm</text><text id=\"lebar\" x=\"680\" y=\"130\" text-anchor=\"start\" font-size=\"28\" fill=\"#1f2937\">lebar 60 cm</text><g id=\"bentuk-galon-besar\"><rect x=\"220\" y=\"370\" width=\"110\" height=\"130\" rx=\"14\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"3\"/><rect x=\"256\" y=\"352\" width=\"36\" height=\"18\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"3\"/></g><g id=\"bentuk-galon-kecil\"><rect x=\"600\" y=\"420\" width=\"70\" height=\"80\" rx=\"14\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"3\"/><rect x=\"623\" y=\"402\" width=\"23\" height=\"18\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"3\"/></g><text id=\"galon-besar\" x=\"275\" y=\"540\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Galon besar 19 liter</text><text id=\"galon-kecil\" x=\"635\" y=\"540\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Galon kecil 5 liter</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap galon diisi sampai penuh dan boleh dipakai berulang. Tidak ada air yang tumpah. Ingat, 1 liter sama dengan 1.000 cm³."
+   }
+  ],
+  "pertanyaan": "Teguh ingin memeriksa kapasitas tandon dan air yang akan dipindahkan. Pernyataan manakah yang benar? Pilih semua jawaban yang benar.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kapasitas tandon jika penuh adalah 240 liter."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar tandon penuh, masih diperlukan 150 liter air lagi."
+   },
+   {
+    "huruf": "C",
+    "teks": "Air di tandon saat ini dapat mengisi 8 galon besar sampai penuh."
+   },
+   {
+    "huruf": "D",
+    "teks": "Air di tandon saat ini dapat mengisi 7 galon besar sampai penuh dan masih tersisa 17 liter."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali datanya",
+    "langkah": "Pahami",
+    "ringkas": "Tandon, air, dan galon",
+    "narasi": "Kita pahami dulu soalnya.",
+    "butir": [
+     {
+      "narasi": "Tandon berbentuk balok. Air di dalamnya baru setinggi sebagian tandon.",
+      "tanda": [
+       {
+        "svg": "tandon",
+        "alat": "sorot",
+        "label": "TANDON"
+       },
+       {
+        "svg": "air-tandon",
+        "alat": "sorot",
+        "label": "AIR SEKARANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua galon, yaitu besar dan kecil. Setiap galon diisi sampai penuh.",
+      "tanda": [
+       {
+        "svg": "galon-besar",
+        "alat": "sorot",
+        "label": "GALON BESAR"
+       },
+       {
+        "kutip": "Setiap galon diisi sampai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Ukuran tandon dalam sentimeter, sedangkan galon dalam liter. Jadi satuannya harus disamakan.",
+      "tanda": [
+       {
+        "kutip": "1 liter sama dengan 1.000 cm³",
+        "alat": "garis",
+        "label": "SATUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawaban benar boleh lebih dari satu. Jadi, semua opsi harus dicek.",
+      "tanda": [
+       {
+        "kutip": "Pilih semua jawaban yang benar.",
+        "alat": "garis",
+        "label": "PERHATIKAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume tandon penuh",
+    "langkah": "Hitung",
+    "ringkas": "Kapasitas tandon",
+    "narasi": "Kita cari kapasitas tandon kalau penuh.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, panjang seratus, lebar enam puluh, dan tinggi empat puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "panjang",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "lebar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "tinggi",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "p = 100 ; l = 60 ; t = 40",
+        "dari": [
+         {
+          "angka": "100",
+          "svg": "panjang"
+         },
+         {
+          "angka": "60",
+          "svg": "lebar"
+         },
+         {
+          "angka": "40",
+          "svg": "tinggi"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "p",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "l",
+          "kotak": false
+         },
+         {
+          "angka": "40",
+          "id": "t",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume tandon dalam liter.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume tandon = … liter ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon"
+      }
+     },
+     {
+      "narasi": "Volume balok adalah panjang kali lebar kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = p × l × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon"
+      }
+     },
+     {
+      "narasi": "Kalikan panjang dengan lebar. Hasilnya enam ribu.",
+      "tulis": [
+       {
+        "label": "① p × l",
+        "teks": "100 × 60 = 6.000",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "p"
+         },
+         {
+          "angka": "60",
+          "hasil": "l"
+         }
+        ],
+        "hasil": {
+         "angka": "6.000",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dengan tinggi. Hasilnya dua ratus empat puluh ribu sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "② × t",
+        "teks": "6.000 × 40 = 240.000",
+        "dari": [
+         {
+          "angka": "6.000",
+          "hasil": "a"
+         },
+         {
+          "angka": "40",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "240.000",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ubah ke liter. Satu liter sama dengan seribu sentimeter kubik, jadi bagi seribu.",
+      "tanda": [
+       {
+        "kutip": "1.000 cm³",
+        "alat": "lingkar",
+        "label": "SATUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Ke liter",
+        "teks": "240.000 : 1.000 = 240",
+        "dari": [
+         {
+          "angka": "240.000",
+          "hasil": "v"
+         },
+         {
+          "angka": "1.000",
+          "kutip": "1.000 cm³"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tandon yang penuh memuat dua ratus empat puluh liter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kapasitas = 240 liter",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "c"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume air sekarang",
+    "langkah": "Hitung",
+    "ringkas": "Air di tandon",
+    "narasi": "Kita cari banyak air di tandon sekarang.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, panjang seratus, lebar enam puluh, dan tinggi air dua puluh lima sentimeter.",
+      "tanda": [
+       {
+        "svg": "panjang",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "lebar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "air",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "p = 100 ; l = 60",
+        "dari": [
+         {
+          "angka": "100",
+          "svg": "panjang"
+         },
+         {
+          "angka": "60",
+          "svg": "lebar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "p",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "l",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Diketahui",
+        "teks": "tinggi air = 25",
+        "dari": [
+         {
+          "angka": "25",
+          "svg": "air"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "t",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Yang ditanya, banyak air dalam liter.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "air = … liter ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Air membentuk balok dengan tinggi sebesar tinggi air.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = p × l × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Kalikan panjang dengan lebar. Hasilnya enam ribu.",
+      "tulis": [
+       {
+        "label": "① p × l",
+        "teks": "100 × 60 = 6.000",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "p"
+         },
+         {
+          "angka": "60",
+          "hasil": "l"
+         }
+        ],
+        "hasil": {
+         "angka": "6.000",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dengan tinggi air. Hasilnya seratus lima puluh ribu sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "② × t",
+        "teks": "6.000 × 25 = 150.000",
+        "dari": [
+         {
+          "angka": "6.000",
+          "hasil": "a"
+         },
+         {
+          "angka": "25",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "150.000",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ubah ke liter dengan membagi seribu.",
+      "tanda": [
+       {
+        "kutip": "1.000 cm³",
+        "alat": "lingkar",
+        "label": "SATUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Ke liter",
+        "teks": "150.000 : 1.000 = 150",
+        "dari": [
+         {
+          "angka": "150.000",
+          "hasil": "v"
+         },
+         {
+          "angka": "1.000",
+          "kutip": "1.000 cm³"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi air di tandon sekarang seratus lima puluh liter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "air = 150 liter",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "150",
+          "hasil": "c"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Kapasitas tandon",
+    "langkah": "A",
+    "ringkas": "Cek opsi A",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kapasitas tandon penuh dua ratus empat puluh liter?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Hitungan tadi memberi hasil yang sama dengan opsi.",
+      "tanda": [
+       {
+        "svg": "tandon",
+        "alat": "sorot",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cek",
+        "teks": "240 liter (opsi) = 240 liter (hitungan)",
+        "dari": [
+         {
+          "angka": "240",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok. Opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "kapasitas 240 liter"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kapasitas = 240 liter",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Air yang kurang",
+    "langkah": "B",
+    "ringkas": "Cek opsi B",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah air yang masih diperlukan sama dengan seratus lima puluh liter?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus lima puluh liter adalah air yang sudah ada. Yang masih diperlukan adalah selisihnya dengan kapasitas.",
+      "tulis": [
+       {
+        "label": "① Selisih",
+        "teks": "240 − 150 = 90",
+        "hasil": {
+         "angka": "90",
+         "id": "x"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang masih diperlukan sembilan puluh liter, bukan seratus lima puluh liter. Opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "kurang 90 liter"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "90 liter, bukan 150 liter",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "x"
+         },
+         {
+          "angka": "150",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Delapan galon besar",
+    "langkah": "C",
+    "ringkas": "Cek opsi C",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Cukupkah air sekarang untuk delapan galon besar?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan galon besar membutuhkan seratus lima puluh dua liter.",
+      "tanda": [
+       {
+        "svg": "galon-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Butuh",
+        "teks": "8 × 19 = 152",
+        "dari": [
+         {
+          "angka": "8",
+          "opsi": "C"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "152",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Air hanya seratus lima puluh liter, kurang dua liter. Opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "kurang 2 liter"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "152 > 150, kurang",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "152",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Tujuh galon besar",
+    "langkah": "D",
+    "ringkas": "Cek opsi D",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Cukupkah air sekarang untuk tujuh galon besar dengan sisa tujuh belas liter?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh galon besar membutuhkan seratus tiga puluh tiga liter.",
+      "tulis": [
+       {
+        "label": "① Butuh",
+        "teks": "7 × 19 = 133",
+        "dari": [
+         {
+          "angka": "7",
+          "opsi": "D"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "133",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi air yang ada. Sisanya tujuh belas liter.",
+      "tulis": [
+       {
+        "label": "② Sisa",
+        "teks": "150 − 133 = 17",
+        "dari": [
+         {
+          "angka": "133",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "17",
+         "id": "s"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya sama dengan opsi. Opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "sisa 17 liter"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa 17 liter, sesuai opsi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "17",
+          "hasil": "s"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satuan dan selisih",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengubah sentimeter kubik ke liter. Hasilnya jauh terlalu besar.",
+      "tulis": [
+       {
+        "teks": "✗ 240.000 liter",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 240.000 cm³ = 240 liter",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira air yang masih diperlukan sama dengan air yang sudah ada.",
+      "tulis": [
+       {
+        "teks": "✗ kurang = isi sekarang",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kurang = kapasitas − isi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "A dan D",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume balok. Tipsnya, samakan satuan dulu, lalu hitung volume dan bandingkan.",
+      "tulis": [
+       "Jawaban: A dan D",
+       "Konsep: V balok = p × l × t",
+       {
+        "teks": "Tips: ubah cm³ ke liter dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

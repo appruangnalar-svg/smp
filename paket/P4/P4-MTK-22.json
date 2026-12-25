@@ -1,0 +1,417 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-22",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Maket Rumah Adat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Lintang di Semarang membuat maket rumah adat Joglo untuk tugas sekolah. Lantai maket berbentuk persegi panjang dengan panjang 30 cm dan lebar 20 cm."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 380\">\n<text id=\"skala\" x=\"450\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Maket lantai · skala 1 : 40</text>\n<rect id=\"lantai-maket\" x=\"150\" y=\"70\" width=\"600\" height=\"200\" fill=\"#F0B730\" stroke=\"#B7791F\" stroke-width=\"4\"/>\n<text x=\"450\" y=\"182\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">LANTAI MAKET</text>\n<g id=\"panjang-maket\"><line x1=\"150\" y1=\"305\" x2=\"750\" y2=\"305\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"150\" y1=\"293\" x2=\"150\" y2=\"317\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"750\" y1=\"293\" x2=\"750\" y2=\"317\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"450\" y=\"352\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">30 cm</text></g>\n<g id=\"lebar-maket\"><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"270\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"98\" y1=\"70\" x2=\"122\" y2=\"70\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"98\" y1=\"270\" x2=\"122\" y2=\"270\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"78\" y=\"170\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 78 170)\">20 cm</text></g>\n</svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Skala maket adalah 1 : 40."
+   }
+  ],
+  "pertanyaan": "Berapa luas lantai rumah adat sebenarnya?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2,4 m²"
+   },
+   {
+    "huruf": "B",
+    "teks": "40 m²"
+   },
+   {
+    "huruf": "C",
+    "teks": "96 m²"
+   },
+   {
+    "huruf": "D",
+    "teks": "960 m²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai yang diketahui",
+    "langkah": "Pahami",
+    "ringkas": "Maket kecil, rumah besar",
+    "narasi": "Kita tandai dulu yang diketahui.",
+    "butir": [
+     {
+      "narasi": "Lantai maket berukuran tiga puluh kali dua puluh sentimeter.",
+      "tanda": [
+       {
+        "kutip": "panjang 30 cm dan lebar 20 cm",
+        "alat": "stabilo",
+        "label": "DATA MAKET"
+       }
+      ]
+     },
+     {
+      "narasi": "Skalanya satu banding empat puluh. Artinya, setiap satu sentimeter di maket sama dengan empat puluh sentimeter di rumah sebenarnya.",
+      "tanda": [
+       {
+        "kutip": "Skala maket adalah 1 : 40.",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "svg": "skala",
+        "alat": "lingkar",
+        "label": "SKALA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya luas lantai rumah sebenarnya, dalam meter persegi. Ukuran maket masih dalam sentimeter, jadi nanti kita ubah satuannya.",
+      "tanda": [
+       {
+        "kutip": "luas lantai rumah adat sebenarnya",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung",
+    "langkah": "Hitung",
+    "ringkas": "Skala, ukuran asli, luas",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Lantai maket tiga puluh kali dua puluh sentimeter, dengan skala satu banding empat puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "maket: p = 30 ; l = 20",
+        "dari": [
+         {
+          "angka": "30",
+          "kutip": "30 cm"
+         },
+         {
+          "angka": "20",
+          "kutip": "20 cm"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "skala = 1 : 40",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "1 : 40"
+         },
+         {
+          "angka": "40",
+          "svg": "skala"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya luas lantai rumah sebenarnya, dalam meter persegi. Luas persegi panjang sama dengan panjang kali lebar.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "luas asli = … m² ?"
+       },
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = p × l"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu sentimeter di maket sama dengan empat puluh sentimeter asli.",
+      "tanda": [
+       {
+        "svg": "skala",
+        "alat": "sorot",
+        "label": "SKALA"
+       }
+      ]
+     },
+     {
+      "narasi": "Karena satu meter seratus sentimeter, empat puluh sentimeter sama dengan nol koma empat meter.",
+      "tulis": [
+       {
+        "label": "① Skala",
+        "teks": "40 : 100 = 0,4",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "0,4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Panjang asli: tiga puluh dikali nol koma empat sama dengan dua belas meter.",
+      "tanda": [
+       {
+        "svg": "panjang-maket",
+        "alat": "sorot",
+        "label": "PANJANG ASLI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Panjang",
+        "teks": "30 × 0,4 = 12",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "0,4",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lebar asli: dua puluh dikali nol koma empat sama dengan delapan meter.",
+      "tanda": [
+       {
+        "svg": "lebar-maket",
+        "alat": "sorot",
+        "label": "LEBAR ASLI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Lebar",
+        "teks": "20 × 0,4 = 8",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "d2"
+         },
+         {
+          "angka": "0,4",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas lantai asli: dua belas kali delapan sama dengan sembilan puluh enam meter persegi.",
+      "tanda": [
+       {
+        "svg": "lantai-maket",
+        "alat": "sorot",
+        "label": "LUAS ASLI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Luas",
+        "teks": "L = 12 × 8 = 96",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h2"
+         },
+         {
+          "angka": "8",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "96",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas lantai rumah adat sebenarnya adalah sembilan puluh enam meter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L = 96 m²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "96",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua koma empat meter persegi, muncul kalau luas maket hanya dikali empat puluh."
+     },
+     {
+      "narasi": "Padahal luas harus dikali skala dikuadratkan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "skala luas tidak dikuadratkan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat puluh meter persegi, adalah keliling lantai sebenarnya, dua kali dua belas ditambah delapan. Itu keliling, bukan luas.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "itu keliling asli: 40 m"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, sembilan puluh enam meter persegi, sesuai hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "12 × 8 = 96 m²"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, sembilan ratus enam puluh meter persegi, muncul kalau sembilan ratus enam puluh ribu sentimeter persegi dibagi seribu."
+     },
+     {
+      "narasi": "Padahal satu meter persegi sama dengan sepuluh ribu sentimeter persegi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "salah ubah cm² ke m²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Luas pakai skala kuadrat",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan mengalikan luas maket dengan skala saja. Luas melibatkan dua sisi, jadi skalanya dikuadratkan. Perhatikan juga satuan akhirnya.",
+      "tulis": [
+       {
+        "teks": "✗ 600 × 40 = 24.000 cm² (skala tunggal)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 600 × 40² = 960.000 cm² = 96 m²",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Panjang dan lebar dulu",
+    "narasi": "Jadi jawabannya C, sembilan puluh enam meter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesebangunan pada skala model. Tipsnya, ubah panjang dan lebar ke ukuran asli lebih dulu, lalu hitung luasnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 96 m²",
+        "warna": "biru"
+       },
+       "Konsep: kesebangunan (skala model)",
+       {
+        "teks": "Tips: kalikan sisi dulu, baru hitung luas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

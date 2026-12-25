@@ -1,0 +1,382 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-22",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Kekongruenan dan Kesebangunan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Dua Layar Ponsel",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Dua Layar Ponsel"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melati tinggal di Pekanbaru. Ia membandingkan layar ponsel lamanya dengan layar ponsel barunya. Kedua layar berbentuk persegi panjang dan sebangun. Ukuran kedua layar tampak pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 420\" role=\"img\"><rect id=\"layar-lama\" x=\"30\" y=\"150\" width=\"300\" height=\"180\" rx=\"10\" fill=\"#e8f1fb\" stroke=\"#1f3a5f\" stroke-width=\"4\"/><rect id=\"layar-baru\" x=\"440\" y=\"60\" width=\"450\" height=\"270\" rx=\"12\" fill=\"#eaf6ea\" stroke=\"#1f5f3a\" stroke-width=\"4\"/><text x=\"180\" y=\"248\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1f3a5f\">Layar lama</text><text x=\"665\" y=\"203\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1f5f3a\">Layar baru</text><text id=\"panjang-lama\" x=\"180\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">10 cm</text><text id=\"lebar-lama\" x=\"342\" y=\"249\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">6 cm</text><text id=\"panjang-baru\" x=\"665\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">15 cm</text><text id=\"lebar-baru\" x=\"902\" y=\"203\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">? cm</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Luas layar ponsel baru Melati adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "60 cm²"
+   },
+   {
+    "huruf": "B",
+    "teks": "90 cm²"
+   },
+   {
+    "huruf": "C",
+    "teks": "165 cm²"
+   },
+   {
+    "huruf": "D",
+    "teks": "135 cm²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Sebangun, cari lebar baru",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Melati membandingkan dua layar ponsel. Yang ditanya adalah luas layar ponsel yang baru.",
+      "tanda": [
+       {
+        "kutip": "Luas layar ponsel baru",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua layar sebangun. Artinya bentuknya sama, dan sisi yang bersesuaian punya perbandingan yang sama.",
+      "tanda": [
+       {
+        "kutip": "sebangun",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "SEBANGUN → sisi bersesuaian sebanding"
+      ]
+     },
+     {
+      "narasi": "Pada gambar, lebar layar baru belum diketahui. Kita cari dulu nilainya, baru luasnya.",
+      "tanda": [
+       {
+        "svg": "lebar-baru",
+        "alat": "lingkar",
+        "label": "BELUM TAHU"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas persegi panjang sama dengan panjang kali lebar.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = p × l"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari lebar, lalu luas",
+    "langkah": "Hitung",
+    "ringkas": "Skala, lebar, luas",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Layar lama panjangnya sepuluh sentimeter dan lebarnya enam sentimeter. Layar baru panjangnya lima belas sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "panjang lama = 10",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "panjang-lama"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "lebar lama = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "lebar-lama"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "panjang baru = 15",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "panjang-baru"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa luas layar baru?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "luas baru = … cm² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari skalanya. Panjang berubah dari sepuluh menjadi lima belas, jadi skalanya satu koma lima.",
+      "tulis": [
+       {
+        "label": "① Skala",
+        "teks": "15 : 10 = 1,5",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d3"
+         },
+         {
+          "angka": "10",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "1,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: lebar layar lama dikali skala. Enam kali satu koma lima sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "② Lebar baru",
+        "teks": "6 × 1,5 = 9",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: luas sama dengan panjang kali lebar, yaitu lima belas kali sembilan sama dengan seratus tiga puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Luas",
+        "teks": "15 × 9 = 135",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d3"
+         },
+         {
+          "angka": "9",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "135",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas layar baru adalah seratus tiga puluh lima sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "luas baru = 135 cm²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "135",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk asal opsi yang salah.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam puluh. Ini luas layar lama, yaitu sepuluh kali enam. Yang ditanya luas layar baru.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu luas layar lama"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sembilan puluh. Ini muncul kalau panjang baru dikali lebar lama. Padahal lebar juga ikut membesar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "lebar lupa diperbesar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seratus enam puluh lima. Ini muncul kalau lebar lama ditambah selisih panjang. Padahal sebangun memakai perkalian, bukan penjumlahan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "sebangun dikali, bukan ditambah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus tiga puluh lima, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "15 × 9 = 135"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kalikan, jangan tambah",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menambah sisi dengan selisih panjang. Pada bangun sebangun, sisi diperbesar dengan dikali skala.",
+      "tulis": [
+       {
+        "teks": "✗ sisi ditambah selisih",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sisi dikali skala",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya memperbesar panjang dan membiarkan lebar. Semua sisi harus diperbesar dengan skala yang sama.",
+      "tulis": [
+       {
+        "teks": "✗ lebar lama dibiarkan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ panjang dan lebar sama-sama dikali skala",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari skala, kalikan sisi",
+    "narasi": "Jadi jawabannya D, seratus tiga puluh lima sentimeter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesebangunan persegi panjang. Tipsnya, cari skala dari sisi yang diketahui, kalikan ke sisi yang lain, lalu hitung luasnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 135 cm²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "135",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: kesebangunan persegi panjang",
+       {
+        "teks": "Tips: cari skala, kalikan semua sisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

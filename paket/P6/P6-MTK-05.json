@@ -1,0 +1,344 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-05",
+ "paket": 6,
+ "nomor": 5,
+ "mapel": "Matematika",
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Takaran Gula Kue Bingka",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Intan dari Banjarmasin akan membuat kue bingka. Dalam resep, takaran gula pasir tertulis 0,35 kilogram. Intan ingin menuliskan takaran itu sebagai pecahan biasa."
+   }
+  ],
+  "pertanyaan": "Bentuk pecahan biasa paling sederhana dari takaran gula pasir itu adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "7/2"
+   },
+   {
+    "huruf": "B",
+    "teks": "3/5"
+   },
+   {
+    "huruf": "C",
+    "teks": "7/20"
+   },
+   {
+    "huruf": "D",
+    "teks": "7/200"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca takaran gula yang ditulis Intan.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Desimal jadi pecahan",
+    "narasi": "Kita cari dulu data dan syaratnya.",
+    "butir": [
+     {
+      "narasi": "Takaran gula pasir tertulis sebagai bilangan desimal. Inilah bilangan yang akan kita ubah.",
+      "tanda": [
+       {
+        "kutip": "0,35 kilogram",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya harus berupa pecahan biasa yang paling sederhana. Artinya, pecahan itu tidak boleh bisa disederhanakan lagi.",
+      "tanda": [
+       {
+        "kutip": "pecahan biasa paling sederhana",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan banyak angka di belakang koma. Banyak angka itu menentukan penyebutnya.",
+      "tanda": [
+       {
+        "kutip": "0,35",
+        "alat": "lingkar",
+        "label": "DESIMAL"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Ubah ke pecahan",
+    "langkah": "Hitung",
+    "ringkas": "Per seratus, lalu sederhanakan",
+    "narasi": "Sekarang kita ubah desimalnya.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, takaran gula pasir nol koma tiga lima kilogram.",
+      "tanda": [
+       {
+        "kutip": "0,35 kilogram",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "gula = 0,35 kg",
+        "dari": [
+         {
+          "angka": "0,35",
+          "kutip": "0,35 kilogram"
+         }
+        ],
+        "hasil": {
+         "angka": "0,35",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, bentuk pecahan biasa paling sederhana.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "pecahan sederhana = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Ada dua angka di belakang koma, jadi penyebutnya seratus. Dua angka itu menjadi pembilangnya.",
+      "tulis": [
+       {
+        "label": "① Per seratus",
+        "teks": "0,35 = 35/100",
+        "dari": [
+         {
+          "angka": "0,35",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "35/100",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Tiga puluh lima dan seratus sama-sama habis dibagi lima. Bagi pembilang dan penyebutnya dengan lima.",
+      "tulis": [
+       {
+        "label": "② Bagi lima",
+        "teks": "bagi 5: 35/100 = 7/20",
+        "dari": [
+         {
+          "angka": "35/100",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "7/20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Tujuh dan dua puluh tidak punya pembagi bersama selain satu. Jadi pecahan ini sudah paling sederhana.",
+      "tulis": [
+       {
+        "label": "③ Cek",
+        "teks": "7/20 tak bisa dibagi lagi",
+        "dari": [
+         {
+          "angka": "7/20",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, nol koma tiga lima sama dengan tujuh per dua puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "0,35 kg = 7/20 kg",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "0,35",
+          "hasil": "d1"
+         },
+         {
+          "angka": "7/20",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Periksa nilai tiap pecahan",
+    "narasi": "Kita periksa nilai setiap opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A salah. Pecahan ini dari tiga puluh lima per sepuluh yang disederhanakan, nilainya tiga koma lima."
+     },
+     {
+      "narasi": "Penyebut sepuluh keliru karena ada dua angka di belakang koma.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dari 35/10, nilainya 3,5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B salah. Pecahan ini sama dengan nol koma enam. Angka tiga dan lima dibaca terpisah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "nilainya 0,6"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C benar. Pecahan ini berasal dari tiga puluh lima per seratus yang sudah disederhanakan. Nilainya nol koma tiga lima.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "per seratus, lalu disederhanakan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D salah. Pecahan ini dari tiga puluh lima per seribu yang disederhanakan, nilainya nol koma nol tiga lima."
+     },
+     {
+      "narasi": "Penyebut seribu keliru karena hanya ada dua angka di belakang koma.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "dari 35/1000, nilainya 0,035"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung angka di belakang koma",
+    "narasi": "Ada satu kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak siswa memakai penyebut sepuluh, seperti pada satu angka di belakang koma. Padahal di sini ada dua angka.",
+      "tanda": [
+       {
+        "kutip": "0,35",
+        "alat": "lingkar",
+        "label": "DUA ANGKA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 0,35 = 35/10",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "0,35",
+          "kutip": "0,35 kilogram"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara benarnya, dua angka di belakang koma berarti per seratus.",
+      "tulis": [
+       {
+        "teks": "✓ 0,35 = 35/100",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "0,35",
+          "kutip": "0,35 kilogram"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Penyebut sesuai angka desimal",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya mengubah desimal menjadi pecahan biasa. Tipsnya, lihat banyak angka di belakang koma, lalu sederhanakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 7/20",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "7/20",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: desimal → pecahan biasa",
+       {
+        "teks": "Tips: 2 angka di belakang koma → per 100, lalu sederhanakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

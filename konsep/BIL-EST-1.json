@@ -1,0 +1,239 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-EST-1",
+ "materi": "BIL-EST",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Estimasi",
+ "sub": "perkiraan yang masuk akal",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Estimasi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Estimasi adalah perkiraan. Bulatkan ke angka terdekat yang mudah, lalu hitung."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tanda ≈ dibaca \"kira-kira\"."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: sebuah aula punya 21 baris. Tiap baris berisi 38 kursi. Kira-kira berapa kursi seluruhnya?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Estimasi",
+    "langkah": "Mulai",
+    "ringkas": "Bulatkan ke yang terdekat",
+    "narasi": "Tiga puluh delapan kali dua puluh satu. Bisa dikira-kira tanpa menghitung panjang.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Cari yang terdekat",
+    "narasi": "Kita lihat di garis bilangan.",
+    "butir": [
+     {
+      "narasi": "Tiga puluh delapan berada di antara tiga puluh dan empat puluh. Lebih dekat ke empat puluh.",
+      "tulis": [
+       {
+        "teks": "38 ≈ 40"
+       }
+      ],
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": 30,
+       "ke": 40,
+       "mulai": 38,
+       "lompat": [
+        2
+       ],
+       "tebal": [
+        30,
+        40
+       ],
+       "teks": "38 ≈ 40"
+      }
+     },
+     {
+      "narasi": "Dua puluh satu lebih dekat ke dua puluh. Jadi dibulatkan ke bawah.",
+      "tulis": [
+       {
+        "teks": "21 ≈ 20"
+       }
+      ],
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": 20,
+       "ke": 30,
+       "mulai": 21,
+       "lompat": [
+        -1
+       ],
+       "tebal": [
+        20,
+        30
+       ],
+       "teks": "21 ≈ 20"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "38 × 21",
+    "narasi": "Sekarang kita kira-kira kursinya.",
+    "butir": [
+     {
+      "narasi": "Bulatkan keduanya. Tiga puluh delapan jadi empat puluh, dua puluh satu jadi dua puluh.",
+      "tulis": [
+       {
+        "teks": "38 ≈ 40",
+        "label": "① Bulatkan",
+        "dari": [
+         {
+          "angka": "38",
+          "kutip": "38 kursi"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "a"
+        }
+       },
+       {
+        "teks": "21 ≈ 20",
+        "dari": [
+         {
+          "angka": "21",
+          "kutip": "21 baris"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh kali dua puluh sama dengan delapan ratus.",
+      "tulis": [
+       {
+        "teks": "40 × 20 = 800",
+        "label": "② Hitung",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "a"
+         },
+         {
+          "angka": "20",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kira-kira ada delapan ratus kursi.",
+      "tulis": [
+       {
+        "teks": "≈ 800 kursi",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil tepatnya tujuh ratus sembilan puluh delapan. Dekat sekali.",
+      "tulis": [
+       {
+        "teks": "38 × 21 = 798",
+        "label": "Tepatnya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan semua ke atas",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, semua dibulatkan ke atas. Empat puluh kali tiga puluh jadi seribu dua ratus. Terlalu jauh.",
+      "tulis": [
+       {
+        "teks": "✗ 40 × 30 = 1.200",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 40 × 20 = 800",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap estimasi sebagai hasil tepat. Pakai tanda kira-kira.",
+      "tanda": [
+       {
+        "kutip": "Tanda ≈",
+        "alat": "stabilo",
+        "label": "KIRA-KIRA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "≈ bukan =",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Terdekat, bukan ke atas",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Bulatkan ke angka terdekat yang mudah, lalu hitung. Hasilnya perkiraan.",
+      "tulis": [
+       {
+        "teks": "bulatkan ke terdekat",
+        "warna": "biru"
+       },
+       {
+        "teks": "pakai ≈",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

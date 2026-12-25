@@ -1,0 +1,508 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-11",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Tiket Kereta Ketut",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tiket Kereta Ketut"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketut tinggal di Gianyar. Ia membeli tiket kereta untuk keluarganya. Banyak tiket dan harga satu tiket tiap kelas tertera pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 330\"><rect width=\"900\" height=\"330\" rx=\"16\" fill=\"#ffffff\"/><text x=\"450\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#334155\">Tiket kereta yang dibeli Ketut</text><g id=\"kol-kelas\"><rect x=\"40\" y=\"64\" width=\"260\" height=\"70\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"170\" y=\"109\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" font-weight=\"bold\" fill=\"#1f2937\">Kelas</text></g><g id=\"kol-banyak\"><rect x=\"300\" y=\"64\" width=\"260\" height=\"70\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"430\" y=\"109\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" font-weight=\"bold\" fill=\"#1f2937\">Banyak tiket</text></g><g id=\"kol-harga\"><rect x=\"560\" y=\"64\" width=\"300\" height=\"70\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"710\" y=\"109\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" font-weight=\"bold\" fill=\"#1f2937\">Harga satu tiket</text></g><g id=\"baris-eks\"><rect x=\"40\" y=\"134\" width=\"260\" height=\"80\" fill=\"#fde68a\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"170\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">Eksekutif</text></g><g id=\"sel-eks-banyak\"><rect x=\"300\" y=\"134\" width=\"260\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"430\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">4</text></g><g id=\"sel-eks-harga\"><rect x=\"560\" y=\"134\" width=\"300\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"710\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">?</text></g><g id=\"baris-eko\"><rect x=\"40\" y=\"214\" width=\"260\" height=\"80\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"170\" y=\"264\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">Ekonomi</text></g><g id=\"sel-eko-banyak\"><rect x=\"300\" y=\"214\" width=\"260\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"430\" y=\"264\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">2</text></g><g id=\"sel-eko-harga\"><rect x=\"560\" y=\"214\" width=\"300\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"710\" y=\"264\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">Rp120.000</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Untuk semua tiket itu, Ketut membayar Rp1.040.000,00."
+   }
+  ],
+  "pertanyaan": "Harga satu tiket kelas eksekutif adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rp120.000,00"
+   },
+   {
+    "huruf": "B",
+    "teks": "Rp160.000,00"
+   },
+   {
+    "huruf": "C",
+    "teks": "Rp200.000,00"
+   },
+   {
+    "huruf": "D",
+    "teks": "Rp260.000,00"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tiket Ketut",
+    "langkah": "Pahami",
+    "ringkas": "Tabel dan total bayar",
+    "narasi": "Kita cari informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ketut membeli tiket dua kelas, yaitu eksekutif dan ekonomi.",
+      "tanda": [
+       {
+        "svg": "baris-eks",
+        "alat": "sorot",
+        "label": "EKSEKUTIF"
+       },
+       {
+        "svg": "baris-eko",
+        "alat": "sorot",
+        "label": "EKONOMI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketut membeli empat tiket eksekutif, dan harga satu tiketnya belum diketahui.",
+      "tanda": [
+       {
+        "svg": "sel-eks-banyak",
+        "alat": "stabilo",
+        "label": "BANYAK EKSEKUTIF"
+       },
+       {
+        "svg": "sel-eks-harga",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia juga membeli dua tiket ekonomi, harga satu tiketnya seratus dua puluh ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "sel-eko-banyak",
+        "alat": "stabilo",
+        "label": "BANYAK EKONOMI"
+       },
+       {
+        "svg": "sel-eko-harga",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Seluruh tiket dibayar satu juta empat puluh ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "Rp1.040.000,00",
+        "alat": "stabilo",
+        "label": "TOTAL BAYAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah harga satu tiket eksekutif.",
+      "tanda": [
+       {
+        "kutip": "Harga satu tiket kelas eksekutif",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari harga eksekutif",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi dulu tiket ekonomi",
+    "narasi": "Kita pisahkan bayaran tiket ekonomi dulu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Total bayar dan banyak tiket eksekutif.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "total = 1.040.000 ; eksekutif = 4 tiket",
+        "dari": [
+         {
+          "angka": "1.040.000",
+          "kutip": "Rp1.040.000,00"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-eks-banyak"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1.040.000",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiket ekonomi ada dua, harganya seratus dua puluh ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "ekonomi = 2 tiket ; 120.000",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "sel-eko-banyak"
+         },
+         {
+          "angka": "120.000",
+          "svg": "sel-eko-harga"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "120.000",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, berapa harga satu tiket eksekutif?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "harga eksekutif = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Dua tiket ekonomi harganya dua kali seratus dua puluh ribu, yaitu dua ratus empat puluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "① Bayar ekonomi",
+        "teks": "2 × 120.000 = 240.000",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d3"
+         },
+         {
+          "angka": "120.000",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "240.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Sisa uang itulah bayaran empat tiket eksekutif, yaitu delapan ratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "② Sisa",
+        "teks": "1.040.000 − 240.000 = 800.000",
+        "dari": [
+         {
+          "angka": "1.040.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "240.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "800.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Harga satu tiket eksekutif adalah delapan ratus ribu dibagi empat, sama dengan dua ratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "③ Harga satu",
+        "teks": "800.000 : 4 = 200.000",
+        "dari": [
+         {
+          "angka": "800.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "200.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, satu tiket eksekutif harganya dua ratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "warna": "hijau",
+        "teks": "eksekutif = Rp200.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kaitkan ke PLSV",
+    "langkah": "Hitung",
+    "ringkas": "Ini disebut PLSV",
+    "narasi": "Cara nalar tadi bisa dikaitkan dengan pelajaran di sekolah.",
+    "butir": [
+     {
+      "narasi": "Soal ini persamaan linear satu variabel. Misalkan x harga satu tiket eksekutif. Bayaran semua tiket menjadi satu persamaan.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "4x + 240.000 = 1.040.000",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "sel-eks-banyak"
+         },
+         {
+          "angka": "1.040.000",
+          "kutip": "Rp1.040.000,00"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari persamaan itu, empat x sama dengan delapan ratus ribu, sehingga x sama dengan dua ratus ribu.",
+      "tulis": [
+       {
+        "gaya": "rumus",
+        "teks": "4x = 800.000 → x = 200.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan cara nalar tadi."
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, seratus dua puluh ribu rupiah. Ini harga tiket ekonomi pada tabel, bukan harga tiket eksekutif.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu harga tiket ekonomi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seratus enam puluh ribu rupiah. Kita uji."
+     },
+     {
+      "narasi": "Empat kali seratus enam puluh ribu ditambah dua ratus empat puluh ribu sama dengan delapan ratus delapan puluh ribu."
+     },
+     {
+      "narasi": "Itu bukan total bayarnya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hasilnya 880.000, bukan total"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua ratus ribu rupiah. Kita uji."
+     },
+     {
+      "narasi": "Delapan ratus ribu ditambah dua ratus empat puluh ribu sama dengan satu juta empat puluh ribu, cocok dengan total bayar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "800.000 + 240.000 = total"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua ratus enam puluh ribu rupiah. Ini muncul kalau total bayar langsung dibagi empat."
+     },
+     {
+      "narasi": "Padahal sebagian uang dipakai untuk tiket ekonomi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "lupa bayar tiket ekonomi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa tiket ekonomi",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, membagi total bayar langsung dengan empat. Cara itu mengabaikan tiket ekonomi.",
+      "tulis": [
+       {
+        "warna": "merah",
+        "teks": "✗ 1.040.000 : 4 = 260.000",
+        "dari": [
+         {
+          "angka": "1.040.000",
+          "kutip": "Rp1.040.000,00"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-eks-banyak"
+         }
+        ]
+       },
+       {
+        "warna": "hijau",
+        "teks": "✓ (1.040.000 − 240.000) : 4 = 200.000",
+        "dari": [
+         {
+          "angka": "1.040.000",
+          "kutip": "Rp1.040.000,00"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-eks-banyak"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memilih angka dari tabel begitu saja. Harga seratus dua puluh ribu milik tiket ekonomi, bukan eksekutif.",
+      "tulis": [
+       {
+        "warna": "merah",
+        "teks": "✗ eksekutif = 120.000",
+        "dari": [
+         {
+          "angka": "120.000",
+          "svg": "sel-eko-harga"
+         }
+        ]
+       },
+       {
+        "warna": "hijau",
+        "teks": "✓ eksekutif = 200.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kurangi ekonomi, lalu bagi",
+    "narasi": "Jadi jawabannya C, dua ratus ribu rupiah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya persamaan linear satu variabel."
+     },
+     {
+      "narasi": "Tipsnya, pisahkan dulu bayaran barang yang harganya sudah diketahui, lalu bagi sisanya dengan banyak barang yang dicari.",
+      "tulis": [
+       {
+        "warna": "biru",
+        "teks": "Jawaban: C · Rp200.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: PLSV dalam kehidupan sehari-hari",
+       {
+        "warna": "hijau",
+        "teks": "Tips: kurangi yang diketahui, lalu bagi"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

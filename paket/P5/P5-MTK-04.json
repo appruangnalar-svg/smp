@@ -1,0 +1,439 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-04",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Catatan Waktu Lari 100 m",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Catatan Waktu Lari 100 m"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rahmat, seorang pelatih atletik di Pontianak, mencatat waktu lari 100 m lima atletnya. Hasilnya disajikan pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 430\"><rect id=\"tabel\" x=\"100\" y=\"20\" width=\"700\" height=\"390\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"100\" y=\"20\" width=\"700\" height=\"65\" fill=\"#dbeafe\" stroke=\"#333\" stroke-width=\"2\"/><text id=\"kepala-nama\" x=\"275\" y=\"63\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Nama Atlet</text><text id=\"kepala-waktu\" x=\"625\" y=\"63\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Waktu (detik)</text><rect id=\"baris-andi\" x=\"100\" y=\"85\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"128\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">Andi</text><text id=\"waktu-andi\" x=\"625\" y=\"128\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">12,4</text><rect id=\"baris-bima\" x=\"100\" y=\"150\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"193\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">Bima</text><text id=\"waktu-bima\" x=\"625\" y=\"193\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">12,35</text><rect id=\"baris-candra\" x=\"100\" y=\"215\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"258\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">Candra</text><text id=\"waktu-candra\" x=\"625\" y=\"258\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">12,09</text><rect id=\"baris-dimas\" x=\"100\" y=\"280\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"323\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">Dimas</text><text id=\"waktu-dimas\" x=\"625\" y=\"323\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">12,5</text><rect id=\"baris-eko\" x=\"100\" y=\"345\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"388\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">Eko</text><text id=\"waktu-eko\" x=\"625\" y=\"388\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">12,305</text><line x1=\"450\" y1=\"20\" x2=\"450\" y2=\"410\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Urutan atlet dari yang tercepat sampai yang paling lambat adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Candra, Eko, Bima, Andi, Dimas"
+   },
+   {
+    "huruf": "B",
+    "teks": "Andi, Dimas, Candra, Bima, Eko"
+   },
+   {
+    "huruf": "C",
+    "teks": "Dimas, Andi, Bima, Eko, Candra"
+   },
+   {
+    "huruf": "D",
+    "teks": "Candra, Bima, Eko, Andi, Dimas"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang dicari?",
+    "langkah": "Pahami",
+    "ringkas": "Tercepat berarti waktu terkecil",
+    "narasi": "Kita pahami dulu soalnya.",
+    "butir": [
+     {
+      "narasi": "Tabel ini berisi catatan waktu lari seratus meter dari lima atlet. Satuannya detik.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita diminta mengurutkan dari yang tercepat. Pelari tercepat butuh waktu paling sedikit. Jadi, urutkan waktunya dari yang terkecil.",
+      "tanda": [
+       {
+        "kutip": "tercepat",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "tercepat = waktu paling kecil"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Samakan, lalu urutkan",
+    "langkah": "Hitung",
+    "ringkas": "Samakan angka desimal",
+    "narasi": "Sekarang kita urutkan waktunya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui, yaitu waktu kelima atlet.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Andi = 12,4 ; Bima = 12,35",
+        "dari": [
+         {
+          "angka": "12,4",
+          "svg": "waktu-andi"
+         },
+         {
+          "angka": "12,35",
+          "svg": "waktu-bima"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12,4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "12,35",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "Candra = 12,09 ; Dimas = 12,5",
+        "dari": [
+         {
+          "angka": "12,09",
+          "svg": "waktu-candra"
+         },
+         {
+          "angka": "12,5",
+          "svg": "waktu-dimas"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12,09",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "12,5",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "Eko = 12,305",
+        "dari": [
+         {
+          "angka": "12,305",
+          "svg": "waktu-eko"
+         }
+        ],
+        "hasil": {
+         "angka": "12,305",
+         "id": "d5",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah urutan atlet dari yang tercepat.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "urutan dari tercepat = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, samakan menjadi tiga angka di belakang koma."
+     },
+     {
+      "narasi": "Untuk Andi dan Bima, kita tambahkan nol di belakang. Nilainya tidak berubah.",
+      "tulis": [
+       {
+        "label": "① Samakan",
+        "teks": "12,4 = 12,400 ; 12,35 = 12,350",
+        "dari": [
+         {
+          "angka": "12,4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12,35",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12,400",
+          "id": "h1"
+         },
+         {
+          "angka": "12,350",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lakukan hal yang sama untuk Candra dan Dimas. Waktu Eko sudah punya tiga angka di belakang koma.",
+      "tulis": [
+       {
+        "teks": "12,09 = 12,090 ; 12,5 = 12,500",
+        "dari": [
+         {
+          "angka": "12,09",
+          "hasil": "d3"
+         },
+         {
+          "angka": "12,5",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12,090",
+          "id": "h3"
+         },
+         {
+          "angka": "12,500",
+          "id": "h4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, urutkan dari yang terkecil. Tiga waktu pertama adalah milik Candra, lalu Eko, lalu Bima.",
+      "tulis": [
+       {
+        "label": "② Urutkan",
+        "teks": "12,090 < 12,305 < 12,350",
+        "dari": [
+         {
+          "angka": "12,090",
+          "hasil": "h3"
+         },
+         {
+          "angka": "12,305",
+          "hasil": "d5"
+         },
+         {
+          "angka": "12,350",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah Bima, ada Andi, lalu Dimas.",
+      "tulis": [
+       {
+        "teks": "12,350 < 12,400 < 12,500",
+        "dari": [
+         {
+          "angka": "12,350",
+          "hasil": "h2"
+         },
+         {
+          "angka": "12,400",
+          "hasil": "h1"
+         },
+         {
+          "angka": "12,500",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi urutannya Candra, Eko, Bima, Andi, dan Dimas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Candra, Eko, Bima, Andi, Dimas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A sama persis dengan urutan yang kita dapat. Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "waktu terkecil ke terbesar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B salah. Urutan ini muncul kalau angka di belakang koma dibaca seperti bilangan bulat, tanpa menyamakan banyak angkanya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "desimal belum disamakan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C salah. Ini urutan dari yang paling lambat ke yang tercepat, jadi arahnya terbalik.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "urutannya terbalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D salah karena Eko ditaruh sesudah Bima."
+     },
+     {
+      "narasi": "Ini muncul kalau tiga nol lima dikira lebih besar daripada tiga lima."
+     },
+     {
+      "narasi": "Padahal angka perseratusnya nol dan lima, jadi Eko lebih cepat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Eko lebih cepat dari Bima"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tertipu banyak angka",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira dua belas koma empat lebih kecil daripada dua belas koma nol sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ 12,4 < 12,09",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12,4",
+          "svg": "waktu-andi"
+         },
+         {
+          "angka": "12,09",
+          "svg": "waktu-candra"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal angka persepuluhannya empat dan nol, jadi dua belas koma nol sembilan lebih kecil.",
+      "tulis": [
+       {
+        "teks": "✓ 12,40 > 12,09",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12,40",
+          "svg": "waktu-andi"
+         },
+         {
+          "angka": "12,09",
+          "svg": "waktu-candra"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira waktu yang paling besar adalah pelari tercepat. Ingat, makin sedikit waktunya, makin cepat larinya.",
+      "tulis": [
+       {
+        "teks": "✗ waktu terbesar = tercepat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ waktu terkecil = tercepat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Waktu kecil, lari cepat",
+    "narasi": "Jadi jawabannya A, yaitu Candra, Eko, Bima, Andi, Dimas.",
+    "butir": [
+     {
+      "narasi": "Konsepnya mengurutkan bilangan desimal. Tipsnya, samakan banyak angka di belakang koma, lalu bandingkan dari kiri.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: mengurutkan bilangan desimal",
+       {
+        "teks": "Tips: samakan angka di belakang koma",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

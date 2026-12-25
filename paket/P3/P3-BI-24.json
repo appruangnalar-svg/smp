@@ -1,0 +1,309 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-24",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 24,
+ "subelemen": "Menentukan pesan atau amanat",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Pagi di Dapur Ibu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pagi di Dapur Ibu"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayam jantan berkokok, ibu sudah terjaga,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "api tungku menyala di dapur kecil."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Air dalam periuk mulai berdesis,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "uap nasi mengepul menyapa jendela."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pisau beradu dengan talenan, berirama,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "bawang diiris, harumnya memenuhi rumah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tangan ibu cekatan, tak pernah mengeluh,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "menyiapkan bekal untuk kami berangkat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Embun masih basah di rumput halaman,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "cahaya pagi mengintip dari celah dinding."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di meja, secangkir teh hangat menanti,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan doa ibu terselip di dalam bekal."
+   }
+  ],
+  "pertanyaan": "Apa pesan yang ingin disampaikan penulis melalui puisi tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Anak sebaiknya membantu ibu memasak di dapur setiap pagi.",
+   "Kita sebaiknya menghargai kasih sayang ibu yang tulus dalam pekerjaan sehari-hari.",
+   "Ibu baru mau bekerja di dapur kalau anak-anaknya memberi imbalan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Isi dan pesan puisi",
+    "langkah": "Pahami",
+    "ringkas": "Ibu tulus, tak mengeluh",
+    "narasi": "Amanat harus kita cari dari isi puisi, terutama sikap tokoh dan akhir puisi.",
+    "butir": [
+     {
+      "narasi": "Ibu bekerja di dapur tanpa pernah mengeluh demi anak-anaknya.",
+      "tanda": [
+       {
+        "kutip": "Tangan ibu cekatan, tak pernah mengeluh,",
+        "alat": "stabilo",
+        "label": "KETULUSAN IBU"
+       },
+       {
+        "kutip": "menyiapkan bekal untuk kami berangkat.",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Di akhir puisi, doa ibu ikut menyertai bekal. Kasih sayang ibu hadir dalam hal yang sederhana.",
+      "tanda": [
+       {
+        "kutip": "dan doa ibu terselip di dalam bekal.",
+        "alat": "garis",
+        "label": "DOA IBU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi: ibu bekerja tulus, tak mengeluh, menyertakan doa",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan isi puisi. Salah kalau bertentangan atau tidak ada dasarnya.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi puisi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tanpa dasar",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Anak membantu memasak?",
+    "narasi": "Pernyataan satu: anak sebaiknya membantu ibu memasak di dapur setiap pagi.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bagian puisi yang menyebut anak membantu ibu memasak?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada. Dalam puisi hanya ibu yang bekerja di dapur, dan tidak ada ajakan agar anak membantu.",
+      "tanda": [
+       {
+        "kutip": "menyiapkan bekal untuk kami berangkat.",
+        "alat": "garis",
+        "label": "HANYA IBU BEKERJA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "tidak ada dasar di puisi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Hargai kasih ibu?",
+    "narasi": "Pernyataan dua: kita sebaiknya menghargai kasih sayang ibu yang tulus dalam pekerjaan sehari-hari.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah dasar di puisi tentang ibu yang tulus dalam pekerjaannya?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Ibu bekerja tanpa mengeluh dan menyertakan doa, itulah kasih sayang yang tulus. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "ibu tulus, tak mengeluh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Ibu bekerja demi imbalan?",
+    "narasi": "Pernyataan tiga: ibu baru mau bekerja di dapur kalau anak-anaknya memberi imbalan.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah ibu dalam puisi bekerja karena menunggu imbalan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Ibu bekerja tanpa mengeluh dan tidak ada tanda ia meminta imbalan, sehingga pernyataan ini bertentangan. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "kutip": "Tangan ibu cekatan, tak pernah mengeluh,",
+        "alat": "garis",
+        "label": "TANPA MENGELUH"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "bertentangan dengan ketulusan ibu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Nasihat bagus ≠ amanat",
+    "narasi": "Ini jebakan di soal amanat.",
+    "butir": [
+     {
+      "narasi": "Pernyataan satu terdengar seperti nasihat yang baik. Tetapi amanat harus berasal dari isi puisi, bukan sekadar nasihat umum.",
+      "tulis": [
+       {
+        "teks": "✗ nasihat bagus = amanat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ amanat harus ada dasarnya di puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Amanat dari isi puisi",
+    "narasi": "Jadi jawabannya: salah, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menentukan amanat puisi. Tipsnya, cari sikap tokoh dan akhir puisi, lalu cocokkan setiap pernyataan dengan keduanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · S",
+        "warna": "biru"
+       },
+       "Konsep: amanat puisi",
+       {
+        "teks": "Tips: sikap tokoh + akhir puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

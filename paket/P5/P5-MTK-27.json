@@ -1,0 +1,2016 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-27",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Skor Lomba Cerdas Cermat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Skor Lomba Cerdas Cermat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Putri dari Palu dan Paulus dari Merauke menjadi panitia pencatat skor lomba cerdas cermat. Lomba diikuti delapan regu dan terdiri atas dua babak. Skor setiap regu dicatat pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 530\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"530\" fill=\"#ffffff\"/><rect x=\"30\" y=\"20\" width=\"840\" height=\"56\" fill=\"#dfe8f5\" stroke=\"#555\" stroke-width=\"2\"/><text id=\"kepala-regu\" x=\"50\" y=\"58\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">Regu</text><text id=\"kepala-b1\" x=\"480\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">Babak I</text><text id=\"kepala-b2\" x=\"750\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">Babak II</text><rect id=\"baris-elang\" x=\"30\" y=\"76\" width=\"840\" height=\"54\" fill=\"#ffffff\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-elang\" x=\"50\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Elang</text><text id=\"b1-elang\" x=\"480\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">85</text><text id=\"b2-elang\" x=\"750\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">95</text><rect id=\"baris-garuda\" x=\"30\" y=\"130\" width=\"840\" height=\"54\" fill=\"#f4f6fa\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-garuda\" x=\"50\" y=\"166\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Garuda</text><text id=\"b1-garuda\" x=\"480\" y=\"166\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">65</text><text id=\"b2-garuda\" x=\"750\" y=\"166\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">85</text><rect id=\"baris-kasuari\" x=\"30\" y=\"184\" width=\"840\" height=\"54\" fill=\"#ffffff\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-kasuari\" x=\"50\" y=\"220\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kasuari</text><text id=\"b1-kasuari\" x=\"480\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">90</text><text id=\"b2-kasuari\" x=\"750\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">80</text><rect id=\"baris-nuri\" x=\"30\" y=\"238\" width=\"840\" height=\"54\" fill=\"#f4f6fa\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-nuri\" x=\"50\" y=\"274\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Nuri</text><text id=\"b1-nuri\" x=\"480\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">50</text><text id=\"b2-nuri\" x=\"750\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">85</text><rect id=\"baris-merpati\" x=\"30\" y=\"292\" width=\"840\" height=\"54\" fill=\"#ffffff\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-merpati\" x=\"50\" y=\"328\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Merpati</text><text id=\"b1-merpati\" x=\"480\" y=\"328\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">80</text><text id=\"b2-merpati\" x=\"750\" y=\"328\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">90</text><rect id=\"baris-rajawali\" x=\"30\" y=\"346\" width=\"840\" height=\"54\" fill=\"#f4f6fa\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-rajawali\" x=\"50\" y=\"382\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Rajawali</text><text id=\"b1-rajawali\" x=\"480\" y=\"382\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">75</text><text id=\"b2-rajawali\" x=\"750\" y=\"382\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">90</text><rect id=\"baris-cenderawasih\" x=\"30\" y=\"400\" width=\"840\" height=\"54\" fill=\"#ffffff\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-cenderawasih\" x=\"50\" y=\"436\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Cenderawasih</text><text id=\"b1-cenderawasih\" x=\"480\" y=\"436\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">85</text><text id=\"b2-cenderawasih\" x=\"750\" y=\"436\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">80</text><rect id=\"baris-kakatua\" x=\"30\" y=\"454\" width=\"840\" height=\"54\" fill=\"#f4f6fa\" stroke=\"#999\" stroke-width=\"1\"/><text id=\"nama-kakatua\" x=\"50\" y=\"490\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kakatua</text><text id=\"b1-kakatua\" x=\"480\" y=\"490\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">70</text><text id=\"b2-kakatua\" x=\"750\" y=\"490\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">75</text><line x1=\"330\" y1=\"20\" x2=\"330\" y2=\"508\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"630\" y1=\"20\" x2=\"630\" y2=\"508\" stroke=\"#555\" stroke-width=\"2\"/><rect id=\"tabel-skor\" x=\"30\" y=\"20\" width=\"840\" height=\"488\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><rect id=\"kolom-b1\" x=\"330\" y=\"76\" width=\"300\" height=\"432\" fill=\"none\"/><rect id=\"kolom-b2\" x=\"630\" y=\"76\" width=\"240\" height=\"432\" fill=\"none\"/></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Paulus ingin membandingkan skor Babak I dan Babak II. Rata-rata gabungan adalah rata-rata dari seluruh skor pada Babak I dan Babak II. Pilihlah semua pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rata-rata gabungan seluruh regu adalah 80."
+   },
+   {
+    "huruf": "B",
+    "teks": "Regu Garuda mengalami kenaikan skor terbesar dari Babak I ke Babak II."
+   },
+   {
+    "huruf": "C",
+    "teks": "Ada 3 regu yang skornya turun dari Babak I ke Babak II."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika skor Babak II setiap regu ditambah 5, rata-rata gabungan menjadi 82,5."
+   },
+   {
+    "huruf": "E",
+    "teks": "Jika skor Babak II setiap regu ditambah 5, rata-rata gabungan menjadi 85."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca soal dan kelima pernyataannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa itu rata-rata gabungan?",
+    "langkah": "Pahami",
+    "ringkas": "Jumlah semua : banyak skor",
+    "narasi": "Kita pahami dulu istilahnya.",
+    "butir": [
+     {
+      "narasi": "Rata-rata gabungan dihitung dari seluruh skor pada dua babak sekaligus.",
+      "tanda": [
+       {
+        "kutip": "rata-rata dari seluruh skor pada Babak I dan Babak II",
+        "alat": "stabilo",
+        "label": "DEFINISI"
+       },
+       {
+        "kutip": "terdiri atas dua babak",
+        "alat": "lingkar",
+        "label": "BANYAK BABAK"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada delapan regu dan dua babak, jadi ada enam belas skor.",
+      "tanda": [
+       {
+        "kutip": "diikuti delapan regu",
+        "alat": "lingkar",
+        "label": "BANYAK REGU"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya, rata-rata sama dengan jumlah semua skor dibagi banyak skor. Kita pakai rumus ini untuk mengecek setiap pernyataan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "rata-rata = jumlah semua skor : banyak skor"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlah skor Babak I",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan kolom Babak I",
+    "narasi": "Pertama, kita cari jumlah skor babak satu.",
+    "butir": [
+     {
+      "narasi": "Ada delapan skor pada babak satu.",
+      "tanda": [
+       {
+        "svg": "kolom-b1",
+        "alat": "sorot",
+        "label": "BABAK I"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Babak I: 8 skor",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "tumbuh": true,
+       "judul": "Babak I"
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah jumlah semua skor babak satu.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jumlah = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "judul": "Babak I"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan tiga skor pertama, yaitu delapan puluh lima, enam puluh lima, dan sembilan puluh. Hasilnya dua ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "① Tiga awal",
+        "teks": "85 + 65 + 90 = 240",
+        "dari": [
+         {
+          "angka": "85",
+          "svg": "b1-elang"
+         },
+         {
+          "angka": "65",
+          "svg": "b1-garuda"
+         },
+         {
+          "angka": "90",
+          "svg": "b1-kasuari"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sorot": [
+        0,
+        1,
+        2
+       ],
+       "total": "240",
+       "judul": "Babak I"
+      }
+     },
+     {
+      "narasi": "Langkah dua: tiga skor berikutnya, yaitu lima puluh, delapan puluh, dan tujuh puluh lima. Hasilnya dua ratus lima.",
+      "tulis": [
+       {
+        "label": "② Tiga lagi",
+        "teks": "50 + 80 + 75 = 205",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "b1-nuri"
+         },
+         {
+          "angka": "80",
+          "svg": "b1-merpati"
+         },
+         {
+          "angka": "75",
+          "svg": "b1-rajawali"
+         }
+        ],
+        "hasil": {
+         "angka": "205",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2
+       ],
+       "sorot": [
+        3,
+        4,
+        5
+       ],
+       "total": "205",
+       "judul": "Babak I"
+      }
+     },
+     {
+      "narasi": "Langkah tiga: dua skor terakhir, yaitu delapan puluh lima dan tujuh puluh. Hasilnya seratus lima puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Dua akhir",
+        "teks": "85 + 70 = 155",
+        "dari": [
+         {
+          "angka": "85",
+          "svg": "b1-cenderawasih"
+         },
+         {
+          "angka": "70",
+          "svg": "b1-kakatua"
+         }
+        ],
+        "hasil": {
+         "angka": "155",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "sorot": [
+        6,
+        7
+       ],
+       "total": "155",
+       "judul": "Babak I"
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan ketiga hasil. Dua ratus empat puluh, dua ratus lima, dan seratus lima puluh lima, hasilnya enam ratus.",
+      "tulis": [
+       {
+        "label": "④ Semua",
+        "teks": "240 + 205 + 155 = 600",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "h1"
+         },
+         {
+          "angka": "205",
+          "hasil": "h2"
+         },
+         {
+          "angka": "155",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "600",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "total": "600",
+       "judul": "Babak I"
+      }
+     },
+     {
+      "narasi": "Jadi jumlah skor babak satu adalah enam ratus.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jumlah Babak I = 600",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "600",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "total": "600",
+       "judul": "Babak I"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlah skor Babak II",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan kolom Babak II",
+    "narasi": "Kedua, kita cari jumlah skor babak dua.",
+    "butir": [
+     {
+      "narasi": "Ada delapan skor pada babak dua.",
+      "tanda": [
+       {
+        "svg": "kolom-b2",
+        "alat": "sorot",
+        "label": "BABAK II"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Babak II: 8 skor",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "tumbuh": true,
+       "judul": "Babak II"
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah jumlah semua skor babak dua.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jumlah = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "judul": "Babak II"
+      }
+     },
+     {
+      "narasi": "Langkah satu: sembilan puluh lima, delapan puluh lima, dan delapan puluh. Hasilnya dua ratus enam puluh.",
+      "tulis": [
+       {
+        "label": "① Tiga awal",
+        "teks": "95 + 85 + 80 = 260",
+        "dari": [
+         {
+          "angka": "95",
+          "svg": "b2-elang"
+         },
+         {
+          "angka": "85",
+          "svg": "b2-garuda"
+         },
+         {
+          "angka": "80",
+          "svg": "b2-kasuari"
+         }
+        ],
+        "hasil": {
+         "angka": "260",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sorot": [
+        0,
+        1,
+        2
+       ],
+       "total": "260",
+       "judul": "Babak II"
+      }
+     },
+     {
+      "narasi": "Langkah dua: delapan puluh lima, sembilan puluh, dan sembilan puluh. Hasilnya dua ratus enam puluh lima.",
+      "tulis": [
+       {
+        "label": "② Tiga lagi",
+        "teks": "85 + 90 + 90 = 265",
+        "dari": [
+         {
+          "angka": "85",
+          "svg": "b2-nuri"
+         },
+         {
+          "angka": "90",
+          "svg": "b2-merpati"
+         },
+         {
+          "angka": "90",
+          "svg": "b2-rajawali"
+         }
+        ],
+        "hasil": {
+         "angka": "265",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2
+       ],
+       "sorot": [
+        3,
+        4,
+        5
+       ],
+       "total": "265",
+       "judul": "Babak II"
+      }
+     },
+     {
+      "narasi": "Langkah tiga: delapan puluh dan tujuh puluh lima. Hasilnya seratus lima puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Dua akhir",
+        "teks": "80 + 75 = 155",
+        "dari": [
+         {
+          "angka": "80",
+          "svg": "b2-cenderawasih"
+         },
+         {
+          "angka": "75",
+          "svg": "b2-kakatua"
+         }
+        ],
+        "hasil": {
+         "angka": "155",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "sorot": [
+        6,
+        7
+       ],
+       "total": "155",
+       "judul": "Babak II"
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan ketiga hasil. Hasilnya enam ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "④ Semua",
+        "teks": "260 + 265 + 155 = 680",
+        "dari": [
+         {
+          "angka": "260",
+          "hasil": "h1"
+         },
+         {
+          "angka": "265",
+          "hasil": "h2"
+         },
+         {
+          "angka": "155",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "680",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "total": "680",
+       "judul": "Babak II"
+      }
+     },
+     {
+      "narasi": "Jadi jumlah skor babak dua adalah enam ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jumlah Babak II = 680",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "680",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "nama": [
+        "Elang",
+        "Garuda",
+        "Kasuari",
+        "Nuri",
+        "Merpati",
+        "Rajawali",
+        "Cendra",
+        "Kakatua"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "total": "680",
+       "judul": "Babak II"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata gabungan",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah semua : enam belas",
+    "narasi": "Ketiga, kita gabungkan kedua babak.",
+    "butir": [
+     {
+      "narasi": "Dari dua hitungan tadi, jumlah babak satu enam ratus dan jumlah babak dua enam ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah I = 600 ; jumlah II = 680",
+        "hasil": [
+         {
+          "angka": "600",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "680",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "tumbuh": true,
+       "judul": "Babak I dan II",
+       "pisah": 8
+      }
+     },
+     {
+      "narasi": "Lalu ada delapan regu dan dua babak.",
+      "tulis": [
+       {
+        "teks": "regu = 8 ; babak = 2",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         },
+         {
+          "angka": "2",
+          "kutip": "terdiri atas dua babak"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "judul": "Babak I dan II",
+       "pisah": 8
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah rata-rata gabungan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata gabungan = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "judul": "Babak I dan II",
+       "pisah": 8
+      }
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan skor kedua babak. Enam ratus ditambah enam ratus delapan puluh sama dengan seribu dua ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "600 + 680 = 1.280",
+        "dari": [
+         {
+          "angka": "600",
+          "hasil": "d1"
+         },
+         {
+          "angka": "680",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "1.280",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "total": "1.280",
+       "judul": "Babak I dan II",
+       "pisah": 8
+      }
+     },
+     {
+      "narasi": "Langkah dua: hitung banyak skor. Delapan regu dikali dua babak sama dengan enam belas skor.",
+      "tulis": [
+       {
+        "label": "② Banyak",
+        "teks": "8 × 2 = 16",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d3"
+         },
+         {
+          "angka": "2",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "judul": "Babak I dan II",
+       "pisah": 8
+      }
+     },
+     {
+      "narasi": "Langkah tiga: bagi jumlah dengan banyak skor. Seribu dua ratus delapan puluh dibagi enam belas sama dengan delapan puluh.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "1.280 : 16 = 80",
+        "dari": [
+         {
+          "angka": "1.280",
+          "hasil": "h1"
+         },
+         {
+          "angka": "16",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "rata": 80,
+       "judul": "Babak I dan II"
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata gabungan adalah delapan puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata gabungan = 80",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        85,
+        65,
+        90,
+        50,
+        80,
+        75,
+        85,
+        70,
+        95,
+        85,
+        80,
+        85,
+        90,
+        90,
+        80,
+        75
+       ],
+       "rata": 80,
+       "judul": "Babak I dan II",
+       "tunda": -5
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Rata-rata gabungan",
+    "narasi": "Opsi A. Kita cek rata-rata gabungannya.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: rata-rata gabungan seluruh regu adalah delapan puluh. Kita cocokkan dengan hasil hitungan tadi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "rata-rata gabungan = 80 ?",
+        "dari": [
+         {
+          "angka": "80",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti: jumlah semua skor seribu dua ratus delapan puluh, dibagi enam belas skor, hasilnya delapan puluh. Cocok.",
+      "tanda": [
+       {
+        "svg": "tabel-skor",
+        "alat": "sorot",
+        "label": "SEMUA SKOR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "1.280 : 16 = 80"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek dengan cara lain."
+     },
+     {
+      "narasi": "Dari hitungan tadi, jumlah babak satu enam ratus dan jumlah babak dua enam ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah I = 600 ; jumlah II = 680",
+        "hasil": [
+         {
+          "angka": "600",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "680",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata babak satu: enam ratus dibagi delapan sama dengan tujuh puluh lima.",
+      "tulis": [
+       {
+        "label": "① Rata I",
+        "teks": "600 : 8 = 75",
+        "dari": [
+         {
+          "angka": "600",
+          "hasil": "d1"
+         },
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         }
+        ],
+        "hasil": {
+         "angka": "75",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata babak dua: enam ratus delapan puluh dibagi delapan sama dengan delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "② Rata II",
+        "teks": "680 : 8 = 85",
+        "dari": [
+         {
+          "angka": "680",
+          "hasil": "d2"
+         },
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         }
+        ],
+        "hasil": {
+         "angka": "85",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak skor tiap babak sama, jadi rata-rata gabungan adalah rata-rata dari dua rata-rata itu."
+     },
+     {
+      "narasi": "Jumlahkan dulu: tujuh puluh lima ditambah delapan puluh lima sama dengan seratus enam puluh.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "75 + 85 = 160",
+        "dari": [
+         {
+          "angka": "75",
+          "hasil": "h1"
+         },
+         {
+          "angka": "85",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "160",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu bagi dua. Seratus enam puluh dibagi dua sama dengan delapan puluh, cocok dengan hasil tadi.",
+      "tulis": [
+       {
+        "label": "④ Bagi dua",
+        "teks": "160 : 2 = 80",
+        "dari": [
+         {
+          "angka": "160",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "1.280 : 16 = 80"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "80 = 80 → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Kenaikan terbesar",
+    "narasi": "Opsi B. Kita cek kenaikan skor tiap regu.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: Garuda mengalami kenaikan terbesar. Kenaikan adalah skor babak dua dikurangi skor babak satu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "kenaikan terbesar = Garuda ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti pertama: Garuda naik dari enam puluh lima ke delapan puluh lima. Kenaikannya dua puluh.",
+      "tanda": [
+       {
+        "svg": "baris-garuda",
+        "alat": "sorot",
+        "label": "GARUDA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Garuda",
+        "teks": "85 − 65 = 20",
+        "dari": [
+         {
+          "angka": "85",
+          "svg": "b2-garuda"
+         },
+         {
+          "angka": "65",
+          "svg": "b1-garuda"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti kedua: Nuri naik dari lima puluh ke delapan puluh lima. Kenaikannya tiga puluh lima.",
+      "tanda": [
+       {
+        "svg": "baris-nuri",
+        "alat": "sorot",
+        "label": "NURI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Nuri",
+        "teks": "85 − 50 = 35",
+        "dari": [
+         {
+          "angka": "85",
+          "svg": "b2-nuri"
+         },
+         {
+          "angka": "50",
+          "svg": "b1-nuri"
+         }
+        ],
+        "hasil": {
+         "angka": "35",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh lima lebih besar dari dua puluh. Jadi ada regu yang naiknya lebih besar daripada Garuda.",
+      "tulis": [
+       {
+        "label": "③ Banding",
+        "teks": "35 > 20",
+        "dari": [
+         {
+          "angka": "35",
+          "hasil": "h2"
+         },
+         {
+          "angka": "20",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Nuri naik 35"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Nuri lebih besar → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Regu yang turun",
+    "narasi": "Opsi C. Kita cek regu mana saja yang skornya turun.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: ada tiga regu yang skornya turun. Regu turun bila skor babak dua lebih kecil daripada skor babak satu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "regu turun = 3 ?",
+        "dari": [
+         {
+          "angka": "3",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti pertama: Kasuari turun dari sembilan puluh ke delapan puluh.",
+      "tanda": [
+       {
+        "svg": "baris-kasuari",
+        "alat": "sorot",
+        "label": "TURUN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Kasuari",
+        "teks": "90 → 80 turun",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "b1-kasuari"
+         },
+         {
+          "angka": "80",
+          "svg": "b2-kasuari"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti kedua: Cenderawasih turun dari delapan puluh lima ke delapan puluh.",
+      "tanda": [
+       {
+        "svg": "baris-cenderawasih",
+        "alat": "sorot",
+        "label": "TURUN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Cendera",
+        "teks": "85 → 80 turun",
+        "dari": [
+         {
+          "angka": "85",
+          "svg": "b1-cenderawasih"
+         },
+         {
+          "angka": "80",
+          "svg": "b2-cenderawasih"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti ketiga: enam regu yang lain, yaitu Elang, Garuda, Nuri, Merpati, Rajawali, dan Kakatua, semuanya naik.",
+      "tanda": [
+       {
+        "svg": "baris-elang",
+        "alat": "sorot",
+        "label": "NAIK"
+       },
+       {
+        "svg": "baris-garuda",
+        "alat": "sorot"
+       },
+       {
+        "svg": "baris-nuri",
+        "alat": "sorot"
+       },
+       {
+        "svg": "baris-merpati",
+        "alat": "sorot"
+       },
+       {
+        "svg": "baris-rajawali",
+        "alat": "sorot"
+       },
+       {
+        "svg": "baris-kakatua",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Lainnya",
+        "teks": "regu lain: semua naik"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi yang turun hanya dua regu, bukan tiga. Pernyataan C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "hanya 2 regu turun"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "turun hanya 2, bukan 3 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Tambah lima di babak dua",
+    "narasi": "Opsi D. Kita hitung rata-rata gabungan yang baru.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: kalau skor babak dua setiap regu ditambah lima, rata-rata gabungan jadi delapan puluh dua koma lima.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, kita punya jumlah dan banyak skor.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah = 1.280 ; banyak skor = 16",
+        "hasil": [
+         {
+          "angka": "1.280",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata baru = 82,5 ?",
+        "dari": [
+         {
+          "angka": "82,5",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: setiap regu mendapat tambahan lima, dan ada delapan regu. Jumlah skor bertambah empat puluh.",
+      "tulis": [
+       {
+        "label": "① Tambahan",
+        "teks": "5 × 8 = 40",
+        "dari": [
+         {
+          "angka": "5",
+          "opsi": "D"
+         },
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlah baru sama dengan seribu dua ratus delapan puluh ditambah empat puluh, yaitu seribu tiga ratus dua puluh.",
+      "tulis": [
+       {
+        "label": "② Jumlah baru",
+        "teks": "1.280 + 40 = 1.320",
+        "dari": [
+         {
+          "angka": "1.280",
+          "hasil": "d1"
+         },
+         {
+          "angka": "40",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "1.320",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bagi dengan enam belas. Hasilnya delapan puluh dua koma lima.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "1.320 : 16 = 82,5",
+        "dari": [
+         {
+          "angka": "1.320",
+          "hasil": "h2"
+         },
+         {
+          "angka": "16",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "82,5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan D benar."
+     },
+     {
+      "narasi": "Cara cepat: hanya babak dua yang naik lima, jadi rata-rata gabungan naik separuhnya, yaitu dua koma lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata baru = 82,5 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "82,5",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "80 + 2,5 = 82,5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi E",
+    "langkah": "E",
+    "ringkas": "Hanya separuh skor naik",
+    "narasi": "Opsi E. Kita cek apakah rata-rata gabungan naik lima.",
+    "sasaran": {
+     "opsi": "E"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: rata-rata gabungan menjadi delapan puluh lima. Rata-rata gabungan yang lama adalah delapan puluh.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "rata-rata lama = 80",
+        "hasil": {
+         "angka": "80",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah rata-rata baru.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata baru = 85 ?",
+        "dari": [
+         {
+          "angka": "85",
+          "opsi": "E"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: tambahan lima hanya untuk delapan skor babak dua. Jumlah skor bertambah empat puluh.",
+      "tulis": [
+       {
+        "label": "① Tambahan",
+        "teks": "5 × 8 = 40",
+        "dari": [
+         {
+          "angka": "5",
+          "opsi": "E"
+         },
+         {
+          "angka": "8",
+          "kutip": "diikuti delapan regu"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bagi empat puluh dengan enam belas, banyak seluruh skor. Rata-rata hanya naik dua koma lima.",
+      "tulis": [
+       {
+        "label": "② Kenaikan",
+        "teks": "40 : 16 = 2,5",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "2,5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan ke rata-rata lama. Delapan puluh ditambah dua koma lima sama dengan delapan puluh dua koma lima.",
+      "tulis": [
+       {
+        "label": "③ Baru",
+        "teks": "80 + 2,5 = 82,5",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2,5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "82,5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan puluh dua koma lima tidak sama dengan delapan puluh lima. Pernyataan E salah.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "benar": false,
+        "catatan": "hanya 8 dari 16 skor naik"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "82,5 ≠ 85 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "82,5",
+          "hasil": "h3"
+         },
+         {
+          "angka": "85",
+          "opsi": "E"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Rata-rata dan kenaikan",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menjumlahkan dua rata-rata tanpa dibagi dua. Rata-rata gabungan adalah rata-ratanya, bukan jumlahnya.",
+      "tulis": [
+       {
+        "teks": "✗ 75 + 85 = 160",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ (75 + 85) : 2 = 80",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira semua skor naik lima. Padahal yang naik hanya skor babak dua, jadi hanya separuh dari seluruh skor.",
+      "tulis": [
+       {
+        "teks": "✗ 80 + 5 = 85",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "85",
+          "opsi": "E"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 80 + 2,5 = 82,5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "82,5",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlah semua : banyak skor",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rata-rata gabungan. Tipsnya, jumlahkan semua skor lalu bagi banyak skor, dan perhatikan skor mana saja yang berubah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D · 80 dan 82,5",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "80",
+          "opsi": "A"
+         },
+         {
+          "angka": "82,5",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: rata-rata gabungan",
+       {
+        "teks": "Tips: jumlah semua : banyak skor",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

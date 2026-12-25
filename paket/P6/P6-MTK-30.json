@@ -1,0 +1,838 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-30",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Kantong Benih Nabila",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nabila, seorang siswa SMP di Padang, mempunyai sebuah kantong yang hanya berisi benih cabai dan benih tomat. Jika satu benih diambil secara acak, peluang terambil benih cabai adalah 2/5."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nabila lalu mengambil 10 benih cabai dan 20 benih tomat untuk disemai. Benih itu tidak dikembalikan ke kantong. Sekarang, peluang terambil benih cabai menjadi 9/20."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, pilihlah pernyataan yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Banyak benih tomat di dalam kantong mula-mula adalah 42 butir."
+   },
+   {
+    "huruf": "B",
+    "teks": "Banyak benih cabai yang tersisa di kantong setelah pengambilan adalah 9 butir."
+   },
+   {
+    "huruf": "C",
+    "teks": "Banyak benih tomat yang tersisa di kantong setelah pengambilan adalah 24 butir."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika kemudian 8 benih tomat lagi diambil dari kantong itu, peluang terambil benih cabai menjadi 9/16."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami kantong benih",
+    "langkah": "Pahami",
+    "ringkas": "Dua jenis benih berkurang",
+    "narasi": "Kita cari dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Peluang terambil benih cabai mula-mula adalah dua per lima. Ini keadaan sebelum ada benih yang diambil.",
+      "tanda": [
+       {
+        "kutip": "2/5",
+        "alat": "lingkar",
+        "label": "PELUANG AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu Nabila mengambil sepuluh benih cabai dan dua puluh benih tomat. Benih itu tidak dikembalikan, jadi kedua jenis benih berkurang.",
+      "tanda": [
+       {
+        "kutip": "mengambil 10 benih cabai dan 20 benih tomat",
+        "alat": "stabilo",
+        "label": "PERUBAHAN"
+       },
+       {
+        "kutip": "tidak dikembalikan",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah itu peluang terambil benih cabai menjadi sembilan per dua puluh. Angka ini bukan banyak benih yang sebenarnya.",
+      "tanda": [
+       {
+        "kutip": "9/20",
+        "alat": "lingkar",
+        "label": "PELUANG AKHIR"
+       }
+      ],
+      "tulis": [
+       "Kunci: 9/20 hanya perbandingan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Susun persamaan",
+    "langkah": "Hitung",
+    "ringkas": "Misalkan, lalu buat persamaan",
+    "narasi": "Banyak benih belum diketahui, jadi kita buat pemisalan.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui: peluang awal, benih yang diambil, dan peluang akhir.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "peluang awal = 2/5",
+        "dari": [
+         {
+          "angka": "2/5",
+          "kutip": "2/5"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "diambil: 10 cabai, 20 tomat",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         },
+         {
+          "angka": "20",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         }
+        ]
+       },
+       {
+        "teks": "peluang akhir = 9/20",
+        "dari": [
+         {
+          "angka": "9/20",
+          "kutip": "9/20"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak benih mula-mula.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "benih awal = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Peluang cabai dua per lima, jadi kita misalkan cabai dua k dan seluruh benih lima k.",
+      "tulis": [
+       {
+        "label": "① Misal",
+        "teks": "misal cabai = 2k, total = 5k",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2k",
+          "id": "m1"
+         },
+         {
+          "angka": "5k",
+          "id": "m2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Benih yang diambil ada dua jenis, jadi kita jumlahkan.",
+      "tulis": [
+       {
+        "label": "② Diambil",
+        "teks": "diambil = 10 + 20 = 30",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         },
+         {
+          "angka": "20",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "t1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Benih cabai berkurang sepuluh, sehingga sisanya dua k dikurangi sepuluh.",
+      "tulis": [
+       {
+        "label": "③ Cabai",
+        "teks": "cabai sisa = 2k − 10",
+        "dari": [
+         {
+          "angka": "2k",
+          "hasil": "m1"
+         },
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         }
+        ],
+        "hasil": {
+         "angka": "2k − 10",
+         "id": "r1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Seluruh benih berkurang tiga puluh, sehingga sisanya lima k dikurangi tiga puluh.",
+      "tulis": [
+       {
+        "label": "④ Total",
+        "teks": "total sisa = 5k − 30",
+        "dari": [
+         {
+          "angka": "5k",
+          "hasil": "m2"
+         },
+         {
+          "angka": "30",
+          "hasil": "t1"
+         }
+        ],
+        "hasil": {
+         "angka": "5k − 30",
+         "id": "r2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima. Peluang akhir sama dengan benih cabai sisa dibagi seluruh benih sisa, yaitu sembilan per dua puluh.",
+      "tulis": [
+       {
+        "label": "⑤ Persamaan",
+        "teks": "(2k − 10)/(5k − 30) = 9/20",
+        "dari": [
+         {
+          "angka": "2k − 10",
+          "hasil": "r1"
+         },
+         {
+          "angka": "5k − 30",
+          "hasil": "r2"
+         },
+         {
+          "angka": "9/20",
+          "kutip": "9/20"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari banyak benih",
+    "langkah": "Hitung",
+    "ringkas": "Selesaikan persamaan",
+    "narasi": "Sekarang kita selesaikan persamaannya untuk mencari k.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah banyak benih tomat mula-mula.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "benih tomat awal = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Dari persamaan sebelumnya, kita kalikan silang.",
+      "tulis": [
+       {
+        "label": "① Kali silang",
+        "teks": "20(2k − 10) = 9(5k − 30)",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "9/20"
+         },
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         },
+         {
+          "angka": "9",
+          "kutip": "9/20"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Kita buka kurungnya.",
+      "tulis": [
+       {
+        "label": "② Buka kurung",
+        "teks": "40k − 200 = 45k − 270",
+        "hasil": [
+         {
+          "angka": "200",
+          "id": "p1"
+         },
+         {
+          "angka": "270",
+          "id": "p2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Kita pindahkan suku k ke satu sisi dan angka ke sisi lain."
+     },
+     {
+      "narasi": "Hasilnya lima k sama dengan dua ratus tujuh puluh dikurangi dua ratus.",
+      "tulis": [
+       {
+        "label": "③ Pindah ruas",
+        "teks": "5k = 270 − 200",
+        "dari": [
+         {
+          "angka": "270",
+          "hasil": "p2"
+         },
+         {
+          "angka": "200",
+          "hasil": "p1"
+         }
+        ],
+        "hasil": {
+         "angka": "270 − 200",
+         "id": "q1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Dua ratus tujuh puluh dikurangi dua ratus sama dengan tujuh puluh. Jadi lima k sama dengan tujuh puluh.",
+      "tulis": [
+       {
+        "label": "④ Hitung",
+        "teks": "270 − 200 = 70",
+        "dari": [
+         {
+          "angka": "270 − 200",
+          "hasil": "q1"
+         }
+        ],
+        "hasil": {
+         "angka": "70",
+         "id": "p3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima. Tujuh puluh dibagi lima, sehingga k sama dengan empat belas.",
+      "tulis": [
+       {
+        "label": "⑤ Nilai k",
+        "teks": "k = 70 : 5 = 14",
+        "dari": [
+         {
+          "angka": "70",
+          "hasil": "p3"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "k1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam. Seluruh benih mula-mula adalah lima k.",
+      "tulis": [
+       {
+        "label": "⑥ Total",
+        "teks": "total = 5 × 14 = 70",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "k1"
+         }
+        ],
+        "hasil": {
+         "angka": "70",
+         "id": "T1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tujuh. Benih cabai mula-mula adalah dua k.",
+      "tulis": [
+       {
+        "label": "⑦ Cabai",
+        "teks": "cabai = 2 × 14 = 28",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "k1"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "C1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi benih tomat mula-mula adalah tujuh puluh dikurangi dua puluh delapan, yaitu empat puluh dua.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tomat = 70 − 28 = 42",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "70",
+          "hasil": "T1"
+         },
+         {
+          "angka": "28",
+          "hasil": "C1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan A",
+    "langkah": "A",
+    "ringkas": "Tomat awal empat puluh dua",
+    "narasi": "Apakah benih tomat mula-mula ada empat puluh dua butir?",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Kita uji dulu hasil kita. Dua puluh delapan dari tujuh puluh sama dengan dua per lima. Cocok dengan peluang awal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Uji",
+        "teks": "28/70 = 2/5",
+        "dari": [
+         {
+          "angka": "2/5",
+          "kutip": "2/5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Benih tomat adalah seluruh benih dikurangi benih cabai. Tujuh puluh dikurangi dua puluh delapan sama dengan empat puluh dua.",
+      "tulis": [
+       {
+        "label": "② Tomat",
+        "teks": "70 − 28 = 42",
+        "hasil": {
+         "angka": "42",
+         "id": "a1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan A. Jadi pernyataan A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "tomat awal 42"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "42 = 42",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "a1"
+         },
+         {
+          "angka": "42",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan B",
+    "langkah": "B",
+    "ringkas": "Cabai sisa delapan belas",
+    "narasi": "Apakah benih cabai yang tersisa ada sembilan butir?",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Cabai mula-mula dua puluh delapan, lalu diambil sepuluh. Sisanya delapan belas.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cabai sisa",
+        "teks": "28 − 10 = 18",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "b1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan belas tidak sama dengan sembilan. Angka sembilan hanya pembilang pada pecahan akhir. Jadi pernyataan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "sisa cabai 18"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "18 ≠ 9",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "b1"
+         },
+         {
+          "angka": "9",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan C",
+    "langkah": "C",
+    "ringkas": "Tomat sisa dua puluh dua",
+    "narasi": "Apakah benih tomat yang tersisa ada dua puluh empat butir?",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Tomat mula-mula empat puluh dua, lalu diambil dua puluh. Sisanya dua puluh dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tomat sisa",
+        "teks": "42 − 20 = 22",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "mengambil 10 benih cabai dan 20 benih tomat"
+         }
+        ],
+        "hasil": {
+         "angka": "22",
+         "id": "c1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh dua tidak sama dengan dua puluh empat. Jadi pernyataan C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "sisa tomat 22"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "22 ≠ 24",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "22",
+          "hasil": "c1"
+         },
+         {
+          "angka": "24",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan D",
+    "langkah": "D",
+    "ringkas": "Delapan tomat lagi diambil",
+    "narasi": "Bagaimana peluang cabai jika delapan tomat lagi diambil?",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Setelah pengambilan, sisa cabai delapan belas dan sisa tomat dua puluh dua. Delapan tomat lagi diambil, tomat tinggal empat belas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tomat",
+        "teks": "22 − 8 = 14",
+        "dari": [
+         {
+          "angka": "8",
+          "opsi": "D"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "e1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cabai tetap delapan belas. Jadi seluruh benih sekarang ada tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "② Total",
+        "teks": "18 + 14 = 32",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "e2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang cabai adalah delapan belas per tiga puluh dua, sama dengan sembilan per enam belas. Jadi pernyataan D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "18/32 = 9/16"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "18/32 = 9/16",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "32",
+          "hasil": "e2"
+         },
+         {
+          "angka": "9/16",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pecahan bukan banyak benih",
+    "narasi": "Kesalahan yang sering terjadi adalah mengira pembilang dan penyebut sama dengan banyak benih.",
+    "butir": [
+     {
+      "narasi": "Cara ini salah. Sembilan per dua puluh sudah bentuk paling sederhana, bukan banyak benih yang sebenarnya.",
+      "tulis": [
+       {
+        "teks": "✗ cabai sisa = 9, total sisa = 20",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "kutip": "9/20"
+         },
+         {
+          "angka": "20",
+          "kutip": "9/20"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, pecahan itu sama nilainya dengan pecahan lain."
+     },
+     {
+      "narasi": "Banyak benih sisa yang sebenarnya adalah delapan belas dan empat puluh.",
+      "tulis": [
+       {
+        "teks": "✓ 9/20 = 18/40 → cabai sisa 18",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9/20",
+          "kutip": "9/20"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Gunakan pemisalan",
+    "narasi": "Jadi pernyataan yang benar adalah A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang setelah pengambilan tanpa pengembalian. Tipsnya, misalkan banyak benih sesuai peluang awal, lalu buat persamaan dari peluang akhir.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: misalkan 2k dan 5k",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

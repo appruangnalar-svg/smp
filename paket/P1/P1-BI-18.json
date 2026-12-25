@@ -52,7 +52,7 @@
    },
    {
     "huruf": "C",
-    "teks": "Kerja sama dalam mengerjakan tugas berat dapat meringankan beban dan mempererat kebersamaan."
+    "teks": "Kerja sama dapat meringankan tugas yang berat dan mempererat kebersamaan."
    },
    {
     "huruf": "D",
@@ -160,7 +160,10 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, pekerjaan lebih cepat kalau pembantunya diberi upah. Di cerita tidak ada upah, tetapi pekerjaan tetap selesai. Jadi upah bukan penyebabnya.",
+      "narasi": "Opsi A, pekerjaan lebih cepat kalau pembantunya diberi upah."
+     },
+     {
+      "narasi": "Di cerita tidak ada upah, tetapi pekerjaan tetap selesai. Jadi upah bukan penyebabnya.",
       "tanda": [
        {
         "opsi": "A",
@@ -209,7 +212,10 @@
     "narasi": "Ini cara aman memilih teladan.",
     "butir": [
      {
-      "narasi": "Teladan yang tepat harus berdasar peristiwa dalam cerita. Jangan memilih nasihat yang terdengar masuk akal menurut diri sendiri tetapi tidak ada dasarnya di cerita.",
+      "narasi": "Teladan yang tepat harus berdasar peristiwa dalam cerita."
+     },
+     {
+      "narasi": "Jangan memilih nasihat yang terdengar masuk akal menurut diri sendiri tetapi tidak ada dasarnya di cerita.",
       "tulis": [
        {
         "teks": "✗ pilih opsi yang menurutku masuk akal",

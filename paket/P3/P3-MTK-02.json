@@ -1,0 +1,1164 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-02",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 2,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Kue Lapis untuk Acara Keluarga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kue Lapis untuk Acara Keluarga"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Salsa dari Jambi dan Yusuf dari Gorontalo masing-masing akan membuat kue lapis untuk acara keluarga. Kue dibuat di salah satu dari empat katering, dan stok bahan antarkatering tidak boleh digabung. Berikut ini resep kue lapis dan stok bahan tiap katering."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 540\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"semua\" width=\"900\" height=\"540\" rx=\"22\" fill=\"#FFF7ED\"/><g id=\"resep\"><rect x=\"20\" y=\"15\" width=\"860\" height=\"195\" rx=\"18\" fill=\"#fff\" stroke=\"#FED7AA\" stroke-width=\"3\"/><text id=\"judul-resep\" x=\"450\" y=\"58\" font-size=\"30\" font-weight=\"700\" fill=\"#7C2D12\" text-anchor=\"middle\">Resep untuk 10 porsi kue lapis</text><g id=\"bahan-tepung\"><rect x=\"30\" y=\"80\" width=\"195\" height=\"110\" rx=\"14\" fill=\"#FFEDD5\"/><text x=\"127\" y=\"120\" font-size=\"26\" fill=\"#7C2D12\" text-anchor=\"middle\">Tepung terigu</text><text id=\"val-tepung\" x=\"127\" y=\"168\" font-size=\"34\" font-weight=\"700\" fill=\"#7C2D12\" text-anchor=\"middle\">500 g</text></g><g id=\"bahan-gula\"><rect x=\"245\" y=\"80\" width=\"195\" height=\"110\" rx=\"14\" fill=\"#FFEDD5\"/><text x=\"342\" y=\"120\" font-size=\"26\" fill=\"#7C2D12\" text-anchor=\"middle\">Gula pasir</text><text id=\"val-gula\" x=\"342\" y=\"168\" font-size=\"34\" font-weight=\"700\" fill=\"#7C2D12\" text-anchor=\"middle\">200 g</text></g><g id=\"bahan-telur\"><rect x=\"460\" y=\"80\" width=\"195\" height=\"110\" rx=\"14\" fill=\"#FFEDD5\"/><text x=\"557\" y=\"120\" font-size=\"26\" fill=\"#7C2D12\" text-anchor=\"middle\">Telur</text><text id=\"val-telur\" x=\"557\" y=\"168\" font-size=\"34\" font-weight=\"700\" fill=\"#7C2D12\" text-anchor=\"middle\">5 butir</text></g><g id=\"bahan-santan\"><rect x=\"675\" y=\"80\" width=\"195\" height=\"110\" rx=\"14\" fill=\"#FFEDD5\"/><text x=\"772\" y=\"120\" font-size=\"26\" fill=\"#7C2D12\" text-anchor=\"middle\">Santan</text><text id=\"val-santan\" x=\"772\" y=\"168\" font-size=\"34\" font-weight=\"700\" fill=\"#7C2D12\" text-anchor=\"middle\">400 ml</text></g></g><g id=\"stok\"><rect x=\"20\" y=\"225\" width=\"860\" height=\"305\" rx=\"18\" fill=\"#fff\" stroke=\"#FED7AA\" stroke-width=\"3\"/><text x=\"450\" y=\"262\" font-size=\"30\" font-weight=\"700\" fill=\"#7C2D12\" text-anchor=\"middle\">Stok bahan tiap katering</text><text x=\"40\" y=\"305\" font-size=\"26\" font-weight=\"700\" fill=\"#475569\">Katering</text><text x=\"320\" y=\"305\" font-size=\"26\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">Tepung (g)</text><text x=\"455\" y=\"305\" font-size=\"26\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">Gula (g)</text><text x=\"610\" y=\"305\" font-size=\"26\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">Telur (butir)</text><text x=\"790\" y=\"305\" font-size=\"26\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">Santan (ml)</text><g id=\"stok-melati\"><rect x=\"30\" y=\"321\" width=\"840\" height=\"44\" rx=\"10\" fill=\"#FFF7ED\"/><text x=\"40\" y=\"355\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\">Melati</text><text id=\"sel-melati-tepung\" x=\"320\" y=\"355\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.600</text><text id=\"sel-melati-gula\" x=\"455\" y=\"355\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">540</text><text id=\"sel-melati-telur\" x=\"610\" y=\"355\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">16</text><text id=\"sel-melati-santan\" x=\"790\" y=\"355\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.300</text></g><g id=\"stok-mawar\"><rect x=\"30\" y=\"371\" width=\"840\" height=\"44\" rx=\"10\" fill=\"#fff\"/><text x=\"40\" y=\"405\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\">Mawar</text><text id=\"sel-mawar-tepung\" x=\"320\" y=\"405\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.500</text><text id=\"sel-mawar-gula\" x=\"455\" y=\"405\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">600</text><text id=\"sel-mawar-telur\" x=\"610\" y=\"405\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">15</text><text id=\"sel-mawar-santan\" x=\"790\" y=\"405\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.200</text></g><g id=\"stok-cempaka\"><rect x=\"30\" y=\"421\" width=\"840\" height=\"44\" rx=\"10\" fill=\"#FFF7ED\"/><text x=\"40\" y=\"455\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\">Cempaka</text><text id=\"sel-cempaka-tepung\" x=\"320\" y=\"455\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">2.000</text><text id=\"sel-cempaka-gula\" x=\"455\" y=\"455\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">700</text><text id=\"sel-cempaka-telur\" x=\"610\" y=\"455\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">14</text><text id=\"sel-cempaka-santan\" x=\"790\" y=\"455\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.500</text></g><g id=\"stok-dahlia\"><rect x=\"30\" y=\"471\" width=\"840\" height=\"44\" rx=\"10\" fill=\"#fff\"/><text x=\"40\" y=\"505\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\">Dahlia</text><text id=\"sel-dahlia-tepung\" x=\"320\" y=\"505\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.800</text><text id=\"sel-dahlia-gula\" x=\"455\" y=\"505\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">640</text><text id=\"sel-dahlia-telur\" x=\"610\" y=\"505\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">16</text><text id=\"sel-dahlia-santan\" x=\"790\" y=\"505\" font-size=\"28\" fill=\"#1E1B4B\" text-anchor=\"middle\">1.280</text></g></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Banyak bahan sebanding dengan banyak porsi. Bahan dikatakan cukup jika stok tidak kurang dari kebutuhan."
+   }
+  ],
+  "pertanyaan": "Salsa akan membuat 30 porsi kue lapis di satu katering saja. Katering apa yang stok bahannya cukup untuk pesanan Salsa? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Katering Melati."
+   },
+   {
+    "huruf": "B",
+    "teks": "Katering Mawar."
+   },
+   {
+    "huruf": "C",
+    "teks": "Katering Cempaka."
+   },
+   {
+    "huruf": "D",
+    "teks": "Katering Dahlia."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Cari pesanan dan syarat!",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Salsa membuat tiga puluh porsi kue lapis di satu katering saja.",
+      "tanda": [
+       {
+        "kutip": "30 porsi",
+        "alat": "lingkar",
+        "label": "PESANAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Pesanan Salsa: 30 porsi",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "30",
+          "kutip": "30 porsi"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bahan cukup kalau stok tidak kurang dari kebutuhan. Artinya stok yang sama persis dengan kebutuhan juga cukup.",
+      "tanda": [
+       {
+        "kutip": "Bahan dikatakan cukup jika stok tidak kurang dari kebutuhan.",
+        "alat": "garis",
+        "label": "SYARAT CUKUP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cukup: stok ≥ kebutuhan",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak bahan sebanding dengan banyak porsi. Jadi kalau porsinya bertambah, semua bahan bertambah dengan kelipatan yang sama.",
+      "tanda": [
+       {
+        "kutip": "Banyak bahan sebanding dengan banyak porsi.",
+        "alat": "garis",
+        "label": "SEBANDING"
+       }
+      ],
+      "tulis": [
+       "porsi naik → semua bahan naik sebanding"
+      ]
+     },
+     {
+      "narasi": "Resep dan stok tiap katering ada di infografis ini.",
+      "tanda": [
+       {
+        "svg": "resep",
+        "alat": "sorot"
+       },
+       {
+        "svg": "stok",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawaban benarnya lebih dari satu, jadi keempat katering harus dicek satu per satu.",
+      "tanda": [
+       {
+        "kutip": "Jawaban benar lebih dari satu.",
+        "alat": "garis",
+        "label": "CEK SEMUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kebutuhan 30 porsi",
+    "langkah": "Hitung",
+    "ringkas": "Kalikan resep",
+    "narasi": "Kita hitung dulu kebutuhan bahan untuk tiga puluh porsi. Hasilnya dipakai untuk semua opsi.",
+    "butir": [
+     {
+      "narasi": "Pesanan Salsa tiga puluh porsi, sedangkan resep di infografis untuk sepuluh porsi.",
+      "tanda": [
+       {
+        "kutip": "30 porsi",
+        "alat": "lingkar",
+        "label": "PESANAN"
+       },
+       {
+        "svg": "judul-resep",
+        "alat": "lingkar",
+        "label": "RESEP"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pesanan = 30 porsi ; resep = 10 porsi",
+        "dari": [
+         {
+          "angka": "30",
+          "kutip": "30 porsi"
+         },
+         {
+          "angka": "10",
+          "svg": "judul-resep"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: bahan yang dibutuhkan untuk tiga puluh porsi.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kebutuhan 30 porsi = … ?",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh dibagi sepuluh sama dengan tiga. Jadi semua bahan dikali tiga.",
+      "tulis": [
+       {
+        "label": "① Kali resep",
+        "teks": "30 : 10 = 3",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tepung tiga kali lima ratus sama dengan seribu lima ratus gram.",
+      "tanda": [
+       {
+        "svg": "bahan-tepung",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Tepung",
+        "teks": "3 × 500 = 1.500",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "500",
+          "svg": "val-tepung"
+         }
+        ],
+        "hasil": {
+         "angka": "1.500",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Gula tiga kali dua ratus sama dengan enam ratus gram.",
+      "tanda": [
+       {
+        "svg": "bahan-gula",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Gula",
+        "teks": "3 × 200 = 600",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "200",
+          "svg": "val-gula"
+         }
+        ],
+        "hasil": {
+         "angka": "600",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Telur tiga kali lima sama dengan lima belas butir.",
+      "tanda": [
+       {
+        "svg": "bahan-telur",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Telur",
+        "teks": "3 × 5 = 15",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "svg": "val-telur"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Santan tiga kali empat ratus sama dengan seribu dua ratus mililiter.",
+      "tanda": [
+       {
+        "svg": "bahan-santan",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑤ Santan",
+        "teks": "3 × 400 = 1.200",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "400",
+          "svg": "val-santan"
+         }
+        ],
+        "hasil": {
+         "angka": "1.200",
+         "id": "h5"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Katering Melati",
+    "langkah": "A",
+    "ringkas": "Cek empat bahan",
+    "narasi": "Opsi A: Katering Melati.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah stok Katering Melati cukup untuk keempat bahan?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kebutuhan tiga puluh porsi dari hitungan tadi: tepung seribu lima ratus gram, dan gula enam ratus gram.",
+      "tanda": [
+       {
+        "svg": "stok-melati",
+        "alat": "sorot",
+        "label": "STOK MELATI"
+       }
+      ]
+     },
+     {
+      "narasi": "Telur lima belas butir, dan santan seribu dua ratus mililiter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "butuh: 1.500 g ; 600 g ; 15 butir ; 1.200 ml",
+        "hasil": [
+         {
+          "angka": "1.500",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "600",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1.200",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: stok dikurangi kebutuhan, apakah tidak negatif untuk semua bahan?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "stok − butuh ≥ 0 untuk semua bahan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Stok tepung seribu enam ratus dikurangi seribu lima ratus, sisanya seratus. Tepung cukup.",
+      "tanda": [
+       {
+        "svg": "sel-melati-tepung",
+        "alat": "lingkar",
+        "label": "STOK TEPUNG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tepung",
+        "teks": "1.600 − 1.500 = 100",
+        "dari": [
+         {
+          "angka": "1.600",
+          "svg": "sel-melati-tepung"
+         },
+         {
+          "angka": "1.500",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok gula lima ratus empat puluh dikurangi enam ratus, hasilnya minus enam puluh. Gula kurang.",
+      "tanda": [
+       {
+        "svg": "sel-melati-gula",
+        "alat": "lingkar",
+        "label": "STOK GULA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Gula",
+        "teks": "540 − 600 = −60",
+        "dari": [
+         {
+          "angka": "540",
+          "svg": "sel-melati-gula"
+         },
+         {
+          "angka": "600",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "−60",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu bahan kurang, jadi pesanan tidak bisa selesai. Katering Melati tidak dipilih.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "gula kurang 60 g"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "gula −60 → tidak cukup",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−60",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Katering Mawar",
+    "langkah": "B",
+    "ringkas": "Cek empat bahan",
+    "narasi": "Opsi B: Katering Mawar.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah stok Katering Mawar cukup untuk keempat bahan?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tanda": [
+       {
+        "svg": "stok-mawar",
+        "alat": "sorot",
+        "label": "STOK MAWAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "butuh: 1.500 g ; 600 g ; 15 butir ; 1.200 ml",
+        "hasil": [
+         {
+          "angka": "1.500",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "600",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1.200",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "stok − butuh ≥ 0 untuk semua bahan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Stok tepung seribu lima ratus dikurangi seribu lima ratus, hasilnya nol. Tepung pas, jadi cukup.",
+      "tanda": [
+       {
+        "svg": "sel-mawar-tepung",
+        "alat": "lingkar",
+        "label": "STOK TEPUNG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tepung",
+        "teks": "1.500 − 1.500 = 0",
+        "dari": [
+         {
+          "angka": "1.500",
+          "svg": "sel-mawar-tepung"
+         },
+         {
+          "angka": "1.500",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "0",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok gula enam ratus dikurangi enam ratus, hasilnya nol. Cukup.",
+      "tanda": [
+       {
+        "svg": "sel-mawar-gula",
+        "alat": "lingkar",
+        "label": "STOK GULA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Gula",
+        "teks": "600 − 600 = 0",
+        "dari": [
+         {
+          "angka": "600",
+          "svg": "sel-mawar-gula"
+         },
+         {
+          "angka": "600",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "0",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok telur lima belas dikurangi lima belas, hasilnya nol. Cukup.",
+      "tanda": [
+       {
+        "svg": "sel-mawar-telur",
+        "alat": "lingkar",
+        "label": "STOK TELUR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Telur",
+        "teks": "15 − 15 = 0",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "sel-mawar-telur"
+         },
+         {
+          "angka": "15",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "0",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok santan seribu dua ratus dikurangi seribu dua ratus, hasilnya nol. Cukup.",
+      "tanda": [
+       {
+        "svg": "sel-mawar-santan",
+        "alat": "lingkar",
+        "label": "STOK SANTAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Santan",
+        "teks": "1.200 − 1.200 = 0",
+        "dari": [
+         {
+          "angka": "1.200",
+          "svg": "sel-mawar-santan"
+         },
+         {
+          "angka": "1.200",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "0",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Semua selisih nol, tidak ada yang negatif. Stok yang pas tetap cukup, jadi Katering Mawar dipilih.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "semua bahan pas"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "semua selisih 0 → cukup",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Katering Cempaka",
+    "langkah": "C",
+    "ringkas": "Cek empat bahan",
+    "narasi": "Opsi C: Katering Cempaka.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah stok Katering Cempaka cukup untuk keempat bahan?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tanda": [
+       {
+        "svg": "stok-cempaka",
+        "alat": "sorot",
+        "label": "STOK CEMPAKA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "butuh: 1.500 g ; 600 g ; 15 butir ; 1.200 ml",
+        "hasil": [
+         {
+          "angka": "1.500",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "600",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1.200",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "stok − butuh ≥ 0 untuk semua bahan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Stok tepung dua ribu dikurangi seribu lima ratus, sisanya lima ratus. Cukup.",
+      "tanda": [
+       {
+        "svg": "sel-cempaka-tepung",
+        "alat": "lingkar",
+        "label": "STOK TEPUNG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tepung",
+        "teks": "2.000 − 1.500 = 500",
+        "dari": [
+         {
+          "angka": "2.000",
+          "svg": "sel-cempaka-tepung"
+         },
+         {
+          "angka": "1.500",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "500",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok gula tujuh ratus dikurangi enam ratus, sisanya seratus. Cukup.",
+      "tanda": [
+       {
+        "svg": "sel-cempaka-gula",
+        "alat": "lingkar",
+        "label": "STOK GULA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Gula",
+        "teks": "700 − 600 = 100",
+        "dari": [
+         {
+          "angka": "700",
+          "svg": "sel-cempaka-gula"
+         },
+         {
+          "angka": "600",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok telur empat belas dikurangi lima belas, hasilnya minus satu. Telur kurang satu butir.",
+      "tanda": [
+       {
+        "svg": "sel-cempaka-telur",
+        "alat": "lingkar",
+        "label": "STOK TELUR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Telur",
+        "teks": "14 − 15 = −1",
+        "dari": [
+         {
+          "angka": "14",
+          "svg": "sel-cempaka-telur"
+         },
+         {
+          "angka": "15",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "−1",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu bahan kurang, jadi pesanan tidak bisa selesai. Katering Cempaka tidak dipilih.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "telur kurang 1 butir"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "telur −1 → tidak cukup",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−1",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Katering Dahlia",
+    "langkah": "D",
+    "ringkas": "Cek empat bahan",
+    "narasi": "Opsi D: Katering Dahlia.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah stok Katering Dahlia cukup untuk keempat bahan?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tanda": [
+       {
+        "svg": "stok-dahlia",
+        "alat": "sorot",
+        "label": "STOK DAHLIA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "butuh: 1.500 g ; 600 g ; 15 butir ; 1.200 ml",
+        "hasil": [
+         {
+          "angka": "1.500",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "600",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1.200",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "stok − butuh ≥ 0 untuk semua bahan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Stok tepung seribu delapan ratus dikurangi seribu lima ratus, sisanya tiga ratus.",
+      "tanda": [
+       {
+        "svg": "sel-dahlia-tepung",
+        "alat": "lingkar",
+        "label": "STOK TEPUNG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tepung",
+        "teks": "1.800 − 1.500 = 300",
+        "dari": [
+         {
+          "angka": "1.800",
+          "svg": "sel-dahlia-tepung"
+         },
+         {
+          "angka": "1.500",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "300",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok gula enam ratus empat puluh dikurangi enam ratus, sisanya empat puluh.",
+      "tanda": [
+       {
+        "svg": "sel-dahlia-gula",
+        "alat": "lingkar",
+        "label": "STOK GULA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Gula",
+        "teks": "640 − 600 = 40",
+        "dari": [
+         {
+          "angka": "640",
+          "svg": "sel-dahlia-gula"
+         },
+         {
+          "angka": "600",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok telur enam belas dikurangi lima belas, sisanya satu.",
+      "tanda": [
+       {
+        "svg": "sel-dahlia-telur",
+        "alat": "lingkar",
+        "label": "STOK TELUR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Telur",
+        "teks": "16 − 15 = 1",
+        "dari": [
+         {
+          "angka": "16",
+          "svg": "sel-dahlia-telur"
+         },
+         {
+          "angka": "15",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Stok santan seribu dua ratus delapan puluh dikurangi seribu dua ratus, sisanya delapan puluh.",
+      "tanda": [
+       {
+        "svg": "sel-dahlia-santan",
+        "alat": "lingkar",
+        "label": "STOK SANTAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Santan",
+        "teks": "1.280 − 1.200 = 80",
+        "dari": [
+         {
+          "angka": "1.280",
+          "svg": "sel-dahlia-santan"
+         },
+         {
+          "angka": "1.200",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada selisih negatif. Semua bahan cukup, jadi Katering Dahlia dipilih.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "semua bahan cukup"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "semua selisih ≥ 0 → cukup",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek semua bahan",
+    "narasi": "Ada tiga jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengecek satu bahan saja. Cempaka punya tepung dan gula banyak, tapi telurnya kurang.",
+      "tulis": [
+       {
+        "teks": "✗ tepung cukup, berarti cukup",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ semua bahan harus cukup",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memakai jumlah bahan resep sepuluh porsi. Pesanan tiga puluh porsi, jadi bahan harus dikali tiga.",
+      "tulis": [
+       {
+        "teks": "✗ bandingkan dengan resep 10 porsi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kalikan 3 dulu",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, menganggap stok yang pas itu kurang. Stok sama persis dengan kebutuhan tetap cukup, seperti Katering Mawar.",
+      "tulis": [
+       {
+        "teks": "✗ stok = kebutuhan, dianggap kurang",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cukup: stok ≥ kebutuhan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kalikan, lalu bandingkan",
+    "narasi": "Jadi jawabannya Katering Mawar dan Katering Dahlia.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbandingan senilai. Tipsnya, hitung dulu kebutuhan semua bahan, lalu bandingkan satu per satu dengan stok.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B (Mawar) dan D (Dahlia)",
+        "warna": "biru"
+       },
+       "Konsep: perbandingan senilai",
+       {
+        "teks": "Tips: hitung kebutuhan dulu, cek 4 bahan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

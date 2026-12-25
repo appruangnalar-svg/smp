@@ -1,0 +1,323 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-08",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 8,
+ "subelemen": "Menjelaskan hubungan logis informasi antarteks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Penanaman Mangrove di Demak dan Fungsi Mangrove",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Penanaman Mangrove di Demak dan Fungsi Mangrove"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 1: Siswa Tanam Mangrove di Pesisir Demak"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Demak, Sabtu pagi. Sebanyak 120 siswa SMP bersama warga menanam 1.500 bibit mangrove di pesisir Desa Bedono, Kecamatan Sayung, Kabupaten Demak. Kegiatan dimulai pukul 07.00 dan selesai menjelang siang. Bibit yang ditanam berjenis bakau, yaitu Rhizophora, dan ditancapkan di lumpur dekat bibir pantai. Bibit itu dibawa dari tempat persemaian dengan perahu kecil. Penanaman dilakukan untuk mengurangi abrasi, yaitu pengikisan daratan oleh gelombang laut. Dalam beberapa tahun terakhir, abrasi telah menggerus pantai desa tersebut. Menurut warga, air laut kini masuk ke permukiman saat pasang tinggi. Kepala desa berharap bibit itu tumbuh dan melindungi rumah warga. “Kami akan merawat bibit ini setiap minggu,” katanya. Sebelum menanam, para siswa mendapat arahan dari petugas pesisir tentang cara menancapkan bibit dengan benar. Kegiatan ini akan dilanjutkan bulan depan di bagian pantai yang lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 2: Fungsi Mangrove bagi Pesisir"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mangrove adalah kelompok tumbuhan yang hidup di daerah pasang surut di tepi laut. Sebagian jenis mangrove memiliki akar napas yang muncul dari lumpur untuk mengambil udara. Tumbuhan ini mempunyai fungsi penting bagi pesisir. Pertama, akar mangrove yang rapat meredam gelombang dan menahan lumpur sehingga abrasi berkurang. Kedua, hutan mangrove menjadi tempat ikan, udang, dan kepiting bertelur dan berkembang biak. Ketiga, mangrove menyerap dan menyimpan karbon dalam jumlah besar sehingga membantu mengurangi gas rumah kaca di udara. Keempat, akar dan lumpur mangrove menyaring sebagian zat pencemar sebelum air mencapai laut lepas. Namun, manfaat tersebut baru terasa setelah mangrove tumbuh besar dan rapat. Bibit yang baru ditanam masih rentan terhadap ombak dan sampah, sehingga perlu dirawat. Dengan berbagai fungsi itu, mangrove menjadi pelindung alami bagi pesisir dan makhluk hidup di sekitarnya."
+   }
+  ],
+  "pertanyaan": "Bagaimana hubungan informasi antara Teks 1 dan Teks 2? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi kedua teks!",
+  "pernyataan": [
+   "Penanaman mangrove untuk mengurangi abrasi pada Teks 1 sejalan dengan fungsi akar mangrove pada Teks 2.",
+   "Kedua teks sama-sama menyebut Kabupaten Demak sebagai tempat mangrove ditanam.",
+   "Menurut Teks 1 dan Teks 2, abrasi di pesisir terjadi karena akar mangrove menahan lumpur."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu kedua teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 8,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan dua teks",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Soal ini menanyakan hubungan informasi antara Teks satu dan Teks dua. Jadi setiap pernyataan harus dicek di kedua teks.",
+      "tanda": [
+       {
+        "kutip": "hubungan informasi antara Teks 1 dan Teks 2",
+        "alat": "stabilo",
+        "label": "ANTARTEKS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cek DUA teks, bukan satu saja",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau kedua teks mendukungnya. Kalau salah satu teks tidak menyebutnya atau bertentangan, pernyataan salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = Teks 1 DAN Teks 2 mendukung",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tak ada / bertentangan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Tujuan sejalan fungsi?",
+    "narasi": "Pernyataan satu: penanaman untuk mengurangi abrasi sejalan dengan fungsi akar mangrove.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa alasan penanaman di Teks satu, dan apa fungsi akar mangrove di Teks dua?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menanam mangrove untuk mengurangi abrasi. Teks dua menyebut akar mangrove meredam gelombang sehingga abrasi berkurang.",
+      "tanda": [
+       {
+        "kutip": "Penanaman dilakukan untuk mengurangi abrasi",
+        "alat": "stabilo",
+        "label": "TEKS 1"
+       },
+       {
+        "kutip": "akar mangrove yang rapat meredam gelombang dan menahan lumpur sehingga abrasi berkurang",
+        "alat": "stabilo",
+        "label": "TEKS 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Teks 1: tanam → kurangi abrasi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Teks 2: akar → abrasi berkurang",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuan dan fungsinya sejalan. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "sama-sama kurangi abrasi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Demak di kedua teks?",
+    "narasi": "Pernyataan dua: kedua teks sama-sama menyebut Kabupaten Demak sebagai tempat mangrove ditanam.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Teks satu dan Teks dua sama-sama menyebut nama tempat itu?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyebut Kabupaten Demak dengan jelas. Teks dua tidak menyebut nama tempat, hanya menjelaskan mangrove secara umum.",
+      "tanda": [
+       {
+        "kutip": "menanam 1.500 bibit mangrove di pesisir Desa Bedono, Kecamatan Sayung, Kabupaten Demak",
+        "alat": "stabilo",
+        "label": "TEKS 1: DEMAK"
+       },
+       {
+        "kutip": "Mangrove adalah kelompok tumbuhan yang hidup di daerah pasang surut di tepi laut.",
+        "alat": "stabilo",
+        "label": "TEKS 2: UMUM"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Teks 1 ✓ Demak",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Teks 2 ✗ tak ada nama tempat",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Hanya satu teks yang menyebutnya. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Teks 2 tak menyebut Demak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Akar penyebab abrasi?",
+    "narasi": "Pernyataan tiga: menurut kedua teks, abrasi terjadi karena akar mangrove menahan lumpur.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa penyebab abrasi menurut Teks satu, dan apa hubungan akar dengan abrasi menurut Teks dua?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyebut abrasi adalah pengikisan oleh gelombang laut.",
+      "tulis": [
+       {
+        "teks": "penyebab abrasi = gelombang laut",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "pengikisan daratan oleh gelombang laut",
+        "alat": "stabilo",
+        "label": "PENYEBAB ABRASI"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dua menyebut akar menahan lumpur sehingga abrasi berkurang. Jadi akar bukan penyebab abrasi, melainkan pengurangnya.",
+      "tulis": [
+       "akar menahan lumpur → abrasi BERKURANG"
+      ],
+      "tanda": [
+       {
+        "kutip": "akar mangrove yang rapat meredam gelombang dan menahan lumpur sehingga abrasi berkurang",
+        "alat": "stabilo",
+        "label": "AKAR → ABRASI"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebab dan akibatnya terbalik. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "akar mengurangi abrasi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kata ada, arah terbalik",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kata abrasi, akar, dan lumpur memang ada di teks. Tapi hubungannya dibalik. Kita harus mengecek arah sebab dan akibatnya.",
+      "tulis": [
+       {
+        "teks": "✗ kata-katanya ada → pasti benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek arah: akar → abrasi berkurang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek di kedua teks",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan informasi antarteks. Tipsnya, catat isi tiap teks, lalu cocokkan satu per satu dan perhatikan arah sebab dan akibat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: hubungan informasi antarteks",
+       {
+        "teks": "Tips: catat tiap teks, cek arah sebab-akibat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

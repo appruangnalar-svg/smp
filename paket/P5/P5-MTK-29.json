@@ -1,0 +1,426 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-29",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Hari Hujan di Gianyar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Hari Hujan di Gianyar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketut tinggal di Gianyar. Selama bulan April, ia mencatat cuaca setiap hari. Hasilnya disajikan pada tabel berikut. Hari hujan mencakup hujan ringan dan hujan lebat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 350\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\"><rect id=\"tabel\" x=\"20\" y=\"10\" width=\"860\" height=\"324\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"20\" y=\"10\" width=\"540\" height=\"54\" fill=\"#e8eef7\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"560\" y=\"10\" width=\"320\" height=\"54\" fill=\"#e8eef7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"46\" font-weight=\"bold\">Cuaca</text><text x=\"580\" y=\"46\" font-weight=\"bold\">Banyak hari</text><rect id=\"baris-cerah\" x=\"20\" y=\"64\" width=\"540\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-cerah\" x=\"560\" y=\"64\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"101\">Cerah</text><text x=\"580\" y=\"101\">11</text><rect id=\"baris-berawan\" x=\"20\" y=\"118\" width=\"540\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-berawan\" x=\"560\" y=\"118\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"155\">Berawan</text><text x=\"580\" y=\"155\">7</text><rect id=\"baris-ringan\" x=\"20\" y=\"172\" width=\"540\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-ringan\" x=\"560\" y=\"172\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"209\">Hujan ringan</text><text x=\"580\" y=\"209\">8</text><rect id=\"baris-lebat\" x=\"20\" y=\"226\" width=\"540\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-lebat\" x=\"560\" y=\"226\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"263\">Hujan lebat</text><text x=\"580\" y=\"263\">4</text><rect id=\"baris-jumlah\" x=\"20\" y=\"280\" width=\"540\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-jumlah\" x=\"560\" y=\"280\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"317\" font-weight=\"bold\">Jumlah</text><text x=\"580\" y=\"317\" font-weight=\"bold\">30</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berdasarkan catatan Ketut, frekuensi relatif hari hujan pada bulan April adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2/15"
+   },
+   {
+    "huruf": "B",
+    "teks": "4/15"
+   },
+   {
+    "huruf": "C",
+    "teks": "2/5"
+   },
+   {
+    "huruf": "D",
+    "teks": "2/3"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Hujan ringan dan lebat",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Ketut mencatat cuaca setiap hari selama bulan April. Perhatikan, hari hujan mencakup hujan ringan dan hujan lebat sekaligus.",
+      "tanda": [
+       {
+        "kutip": "Hari hujan mencakup hujan ringan dan hujan lebat.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanyakan adalah frekuensi relatif hari hujan.",
+      "tanda": [
+       {
+        "kutip": "frekuensi relatif",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Datanya ada pada tabel. Kita pakai banyak hari untuk tiap jenis cuaca.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Frekuensi relatif adalah perbandingan banyak kejadian yang kita cari dengan banyak seluruh pengamatan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "frekuensi relatif = banyak kejadian / seluruh hari"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung frekuensi relatif",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan hujan, lalu bagi",
+    "narasi": "Kita hitung bersama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Hujan ringan ada delapan hari, hujan lebat empat hari, dan seluruhnya tiga puluh hari.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "hujan ringan = 8",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "sel-ringan"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "hujan lebat = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "sel-lebat"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "seluruh hari = 30",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "sel-jumlah"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa frekuensi relatif hari hujan?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "frekuensi relatif hujan = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hari hujan adalah hujan ringan ditambah hujan lebat. Delapan ditambah empat sama dengan dua belas.",
+      "tulis": [
+       {
+        "label": "① Hari hujan",
+        "teks": "8 + 4 = 12",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan hari hujan dengan seluruh hari. Hasilnya dua belas per tiga puluh.",
+      "tulis": [
+       {
+        "label": "② Bandingkan",
+        "teks": "12/30",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "12/30",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bagi pembilang dan penyebut dengan enam. Hasilnya dua per lima.",
+      "tulis": [
+       {
+        "label": "③ Sederhanakan",
+        "teks": "12/30 = 2/5",
+        "dari": [
+         {
+          "angka": "12/30",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "2/5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi frekuensi relatif hari hujan adalah dua per lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "frekuensi relatif = 2/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2/5",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua per lima belas."
+     },
+     {
+      "narasi": "Ini muncul kalau yang dihitung hanya hujan lebat, yaitu empat per tiga puluh."
+     },
+     {
+      "narasi": "Padahal hujan ringan juga hari hujan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya hujan lebat"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat per lima belas."
+     },
+     {
+      "narasi": "Ini muncul kalau yang dihitung hanya hujan ringan, yaitu delapan per tiga puluh."
+     },
+     {
+      "narasi": "Padahal hujan lebat juga hari hujan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya hujan ringan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua per lima, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "12/30 = 2/5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua per tiga."
+     },
+     {
+      "narasi": "Ini muncul kalau hari hujan dibandingkan dengan hari tidak hujan, yaitu dua belas per delapan belas."
+     },
+     {
+      "narasi": "Padahal pembandingnya harus seluruh hari.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "pembanding bukan seluruh hari"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Semua hari hujan, bagi seluruh hari",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya menghitung satu jenis hujan. Padahal soal meminta semua hari hujan, ringan dan lebat.",
+      "tulis": [
+       {
+        "teks": "✗ lebat saja: 4 dari 30",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "sel-lebat"
+         },
+         {
+          "angka": "30",
+          "svg": "sel-jumlah"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 8 + 4 = 12 dari 30",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "sel-ringan"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-lebat"
+         },
+         {
+          "angka": "30",
+          "svg": "sel-jumlah"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membandingkan hari hujan dengan hari tidak hujan. Frekuensi relatif selalu membandingkan dengan seluruh pengamatan.",
+      "tulis": [
+       {
+        "teks": "✗ 12 : 18 = 2/3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 12 : 30 = 2/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "sel-jumlah"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlahkan hujan, bagi seluruh hari",
+    "narasi": "Jadi jawabannya C, dua per lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya frekuensi relatif. Tipsnya, jumlahkan dulu semua hari hujan, lalu bagi dengan seluruh hari dan sederhanakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 2/5",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "2/5",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: frekuensi relatif = kejadian : seluruh hari",
+       {
+        "teks": "Tips: jumlah semua hari hujan, bagi seluruh hari",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

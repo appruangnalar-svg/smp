@@ -1,0 +1,313 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-18",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 18,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Merefleksikan peristiwa dari teks dalam kehidupan sehari-hari",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Bangku Cadangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bangku Cadangan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Namaku tidak disebut lagi. Pak Frans hanya membacakan enam nama pemain inti tim voli putri. Aku, Elsa, kembali duduk di bangku cadangan. Padahal, hampir setiap sore aku berlatih di lapangan dekat pantai di Ambon. Kulempar handukku ke dalam tas. Suara peluit wasit terdengar nyaring, tetapi rasanya bukan untukku."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Duduk di sini membosankan,” gerutuku. Merry, kapten tim kami, menyodorkan sebuah buku tulis. “Kalau begitu, tolong catat ke mana lawan sering memukul bola,” katanya. Dengan setengah hati, kuterima buku itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Set pertama dimulai. Awalnya aku hanya mencoret-coret. Lama-lama aku melihat sesuatu yang tidak disadari teman-temanku di lapangan. Pemain lawan bernomor tujuh hampir selalu memukul bola ke sudut kiri belakang. Kutulis, lalu kuhitung. Delapan dari sepuluh pukulannya jatuh di sana. Kami kalah pada set itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat jeda, kutunjukkan catatanku dengan ragu. Merry membacanya, lalu menggeser posisi dua pemain belakang. Pada set berikutnya, pukulan nomor tujuh berkali-kali dapat ditahan. Penonton bersorak. Tanpa sadar, aku ikut berdiri dan berteriak memberi semangat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami akhirnya menang. Merry berlari ke bangku cadangan dan memelukku. “Matamu ikut bermain hari ini,” katanya. Pak Frans mengangguk kepadaku. Dadaku terasa hangat. Kutatap bangku kayu itu. Ternyata, dari sinilah lapangan terlihat paling jelas."
+   }
+  ],
+  "pertanyaan": "Pelajaran dari peristiwa yang dialami Elsa dapat diterapkan oleh siswa yang ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "tetap membantu kelompok meskipun perannya tidak terlihat."
+   },
+   {
+    "huruf": "B",
+    "teks": "menolak tugas kecil karena merasa mampu mengerjakan tugas besar."
+   },
+   {
+    "huruf": "C",
+    "teks": "menyimpan sendiri informasi penting sampai diminta oleh ketua."
+   },
+   {
+    "huruf": "D",
+    "teks": "berhenti berlatih ketika belum terpilih menjadi pemain inti."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu cerpen dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari pelajarannya",
+    "langkah": "Pahami",
+    "ringkas": "Dari tindakan tokoh",
+    "narasi": "Kita lihat apa yang dilakukan Elsa.",
+    "butir": [
+     {
+      "narasi": "Elsa tidak bermain di lapangan. Tetapi catatannya membantu timnya menang.",
+      "tanda": [
+       {
+        "kutip": "kutunjukkan catatanku",
+        "alat": "stabilo",
+        "label": "TINDAKAN"
+       },
+       {
+        "kutip": "Kami akhirnya menang.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ],
+      "tulis": [
+       "peran kecil → tetap membantu"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: tetap membantu",
+    "langkah": "A",
+    "ringkas": "Sama dengan tindakan Elsa",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah siswa ini tetap membantu walau perannya tidak terlihat?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Ini mirip dengan Elsa, yang membantu dari bangku cadangan.",
+      "tanda": [
+       {
+        "kutip": "Matamu ikut bermain hari ini",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "seperti Elsa di bangku cadangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: menolak tugas kecil",
+    "langkah": "B",
+    "ringkas": "Berlawanan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Elsa menolak tugas kecil?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Walau setengah hati, ia tetap menerima tugas mencatat.",
+      "tanda": [
+       {
+        "kutip": "kuterima buku itu",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Elsa menerima tugas kecil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: menyimpan informasi",
+    "langkah": "C",
+    "ringkas": "Berlawanan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Elsa menyimpan catatannya sendiri?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Saat jeda, ia menunjukkannya walau ragu.",
+      "tanda": [
+       {
+        "kutip": "Saat jeda, kutunjukkan catatanku dengan ragu.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Elsa membagikan catatannya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: berhenti berlatih",
+    "langkah": "D",
+    "ringkas": "Tidak terjadi",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Elsa berhenti berlatih?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Teks menyebut ia berlatih hampir setiap sore.",
+      "tanda": [
+       {
+        "kutip": "hampir setiap sore aku berlatih",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tidak sesuai dengan cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pelajaran, bukan keluhan",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Elsa sempat mengeluh di awal. Pelajaran cerita diambil dari tindakannya setelah itu.",
+      "tulis": [
+       {
+        "teks": "✗ ambil dari keluhan di awal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ambil dari tindakan dan hasilnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "A",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan peristiwa. Tipsnya, cari tindakan tokoh yang membawa hasil baik.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: refleksi peristiwa dalam kehidupan",
+       {
+        "teks": "Tips: cari tindakan yang berhasil baik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

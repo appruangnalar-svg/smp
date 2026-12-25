@@ -1,0 +1,332 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-07",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "kunci": [
+  "Bukan Fungsi",
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "judul": "Mesin Minuman Otomatis",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Mesin Minuman Otomatis"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Salsa di Jambi mencoba tiga mesin minuman otomatis. Setiap mesin mempunyai tombol 1, 2, dan 3. Relasi yang dipakai adalah “menghasilkan”, yaitu dari himpunan tombol {1, 2, 3} ke himpunan minuman {Teh, Susu, Kopi, Jus}."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 400' font-family='Arial, Helvetica, sans-serif'><g id='mesin-1'><rect x='6' y='6' width='288' height='388' rx='20' fill='#7C3AED'/><rect x='18' y='70' width='264' height='312' rx='12' fill='#ffffff'/><text x='150' y='50' text-anchor='middle' font-size='30' font-weight='700' fill='#ffffff'>Mesin 1</text><g id='m1-t1'><circle cx='56' cy='126' r='27' fill='#7C3AED'/><text x='56' y='136' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>1</text><path d='M90 126 l20 0' stroke='#475569' stroke-width='4'/><path d='M108 118 l14 8 l-14 8 Z' fill='#475569'/><text x='132' y='136' font-size='28' font-weight='700' fill='#0F172A'>Teh</text></g><g id='m1-t2'><circle cx='56' cy='226' r='27' fill='#7C3AED'/><text x='56' y='236' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>2</text><path d='M90 226 l20 0' stroke='#475569' stroke-width='4'/><path d='M108 218 l14 8 l-14 8 Z' fill='#475569'/><text x='132' y='220' font-size='28' font-weight='700' fill='#0F172A'>Susu</text><text x='132' y='252' font-size='28' font-weight='700' fill='#0F172A'>atau Kopi</text></g><g id='m1-t3'><circle cx='56' cy='326' r='27' fill='#7C3AED'/><text x='56' y='336' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>3</text><path d='M90 326 l20 0' stroke='#475569' stroke-width='4'/><path d='M108 318 l14 8 l-14 8 Z' fill='#475569'/><text x='132' y='336' font-size='28' font-weight='700' fill='#0F172A'>Jus</text></g></g><g id='mesin-2'><rect x='306' y='6' width='288' height='388' rx='20' fill='#0369A1'/><rect x='318' y='70' width='264' height='312' rx='12' fill='#ffffff'/><text x='450' y='50' text-anchor='middle' font-size='30' font-weight='700' fill='#ffffff'>Mesin 2</text><g id='m2-t1'><circle cx='356' cy='126' r='27' fill='#0369A1'/><text x='356' y='136' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>1</text><path d='M390 126 l20 0' stroke='#475569' stroke-width='4'/><path d='M408 118 l14 8 l-14 8 Z' fill='#475569'/><text x='432' y='136' font-size='28' font-weight='700' fill='#0F172A'>Teh</text></g><g id='m2-t2'><circle cx='356' cy='226' r='27' fill='#0369A1'/><text x='356' y='236' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>2</text><path d='M390 226 l20 0' stroke='#475569' stroke-width='4'/><path d='M408 218 l14 8 l-14 8 Z' fill='#475569'/><text x='432' y='236' font-size='28' font-weight='700' fill='#0F172A'>Teh</text></g><g id='m2-t3'><circle cx='356' cy='326' r='27' fill='#0369A1'/><text x='356' y='336' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>3</text><path d='M390 326 l20 0' stroke='#475569' stroke-width='4'/><path d='M408 318 l14 8 l-14 8 Z' fill='#475569'/><text x='432' y='336' font-size='28' font-weight='700' fill='#0F172A'>Jus</text></g></g><g id='mesin-3'><rect x='606' y='6' width='288' height='388' rx='20' fill='#B45309'/><rect x='618' y='70' width='264' height='312' rx='12' fill='#ffffff'/><text x='750' y='50' text-anchor='middle' font-size='30' font-weight='700' fill='#ffffff'>Mesin 3</text><g id='m3-t1'><circle cx='656' cy='126' r='27' fill='#B45309'/><text x='656' y='136' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>1</text><path d='M690 126 l20 0' stroke='#475569' stroke-width='4'/><path d='M708 118 l14 8 l-14 8 Z' fill='#475569'/><text x='732' y='136' font-size='28' font-weight='700' fill='#0F172A'>Kopi</text></g><g id='m3-t2'><circle cx='656' cy='226' r='27' fill='#B45309'/><text x='656' y='236' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>2</text><path d='M690 226 l20 0' stroke='#475569' stroke-width='4'/><path d='M708 218 l14 8 l-14 8 Z' fill='#475569'/><text x='732' y='236' font-size='28' font-weight='700' fill='#B91C1C'>(kosong)</text></g><g id='m3-t3'><circle cx='656' cy='326' r='27' fill='#B45309'/><text x='656' y='336' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>3</text><path d='M690 326 l20 0' stroke='#475569' stroke-width='4'/><path d='M708 318 l14 8 l-14 8 Z' fill='#475569'/><text x='732' y='336' font-size='28' font-weight='700' fill='#0F172A'>Susu</text></g></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tulisan “Susu atau Kopi” berarti tombol itu kadang menghasilkan susu dan kadang menghasilkan kopi. Tulisan “(kosong)” berarti tombol itu tidak menghasilkan minuman apa pun."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah relasi pada setiap mesin merupakan Fungsi atau Bukan Fungsi!",
+  "pernyataan": [
+   "Relasi pada Mesin 1",
+   "Relasi pada Mesin 2",
+   "Relasi pada Mesin 3"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu soal dan gambar ketiga mesinnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Syarat fungsi",
+    "langkah": "Pahami",
+    "ringkas": "Tepat satu hasil",
+    "narasi": "Kita pahami dulu relasinya.",
+    "butir": [
+     {
+      "narasi": "Himpunan asalnya adalah tombol, yaitu satu, dua, dan tiga. Pasangannya adalah minuman.",
+      "tanda": [
+       {
+        "kutip": "dari himpunan tombol {1, 2, 3}",
+        "alat": "stabilo",
+        "label": "ASAL"
+       }
+      ],
+      "tulis": [
+       "asal: tombol",
+       "pasangan: minuman"
+      ]
+     },
+     {
+      "narasi": "Disebut fungsi kalau setiap tombol punya tepat satu hasil. Tidak boleh dua, dan tidak boleh kosong.",
+      "tulis": [
+       {
+        "teks": "FUNGSI = tiap tombol tepat 1 hasil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu: Mesin 1",
+    "langkah": "P1",
+    "ringkas": "Cek hasil tiap tombol",
+    "narasi": "Kita cek Mesin satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah setiap tombol pada Mesin satu punya tepat satu hasil?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tombol satu hanya teh, dan tombol tiga hanya jus. Keduanya tidak masalah.",
+      "tanda": [
+       {
+        "svg": "m1-t1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "m1-t3",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "1 → Teh",
+       "3 → Jus"
+      ]
+     },
+     {
+      "narasi": "Tombol dua bisa menghasilkan susu, bisa juga kopi. Ada dua hasil.",
+      "tanda": [
+       {
+        "svg": "m1-t2",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2 → Susu dan Kopi ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada tombol dengan dua hasil. Jadi Mesin satu Bukan Fungsi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Bukan Fungsi",
+        "catatan": "tombol 2 punya 2 hasil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua: Mesin 2",
+    "langkah": "P2",
+    "ringkas": "Hasil boleh sama",
+    "narasi": "Sekarang Mesin dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah setiap tombol pada Mesin dua punya tepat satu hasil?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tombol satu menghasilkan teh. Tombol dua juga teh. Tombol tiga menghasilkan jus.",
+      "tanda": [
+       {
+        "svg": "mesin-2",
+        "alat": "sorot",
+        "label": "CEK TOMBOL"
+       }
+      ],
+      "tulis": [
+       "1 → Teh",
+       "2 → Teh",
+       "3 → Jus"
+      ]
+     },
+     {
+      "narasi": "Dua tombol boleh menghasilkan minuman yang sama. Yang penting, setiap tombol tetap punya satu hasil.",
+      "tanda": [
+       {
+        "svg": "m2-t1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "m2-t2",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "hasil sama → tetap boleh ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua tombol punya tepat satu hasil. Jadi Mesin dua Fungsi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Fungsi",
+        "catatan": "tiap tombol 1 hasil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga: Mesin 3",
+    "langkah": "P3",
+    "ringkas": "Tidak boleh kosong",
+    "narasi": "Terakhir, Mesin tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah setiap tombol pada Mesin tiga punya tepat satu hasil?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tombol dua tidak menghasilkan apa pun. Berarti ada anggota himpunan asal yang tidak punya pasangan.",
+      "tanda": [
+       {
+        "svg": "m3-t2",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2 → tidak ada pasangan ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada tombol yang kosong. Jadi Mesin tiga Bukan Fungsi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Bukan Fungsi",
+        "catatan": "tombol 2 tidak punya hasil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lihat dari sisi tombol",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira hasil yang sama berarti bukan fungsi. Yang dicek adalah tombolnya, bukan minumannya.",
+      "tulis": [
+       {
+        "teks": "✗ dua tombol → Teh: bukan fungsi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ dua tombol → Teh: boleh",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tombol yang kosong dibiarkan. Setiap anggota himpunan asal harus punya pasangan.",
+      "tulis": [
+       {
+        "teks": "✗ satu tombol kosong tidak apa-apa",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ semua tombol wajib punya hasil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bukan Fungsi · Fungsi · Bukan Fungsi",
+    "narasi": "Jadi jawabannya Bukan Fungsi, Fungsi, Bukan Fungsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya syarat fungsi. Tipsnya, periksa satu per satu anggota himpunan asalnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Bukan Fungsi · Fungsi · Bukan Fungsi",
+        "warna": "biru"
+       },
+       "Konsep: syarat fungsi",
+       {
+        "teks": "Tips: cek tiap anggota asal: tepat satu?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

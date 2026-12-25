@@ -1,0 +1,290 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-16",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 16,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menjelaskan perubahan unsur intrinsik dalam teks",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Bangku Cadangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bangku Cadangan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Namaku tidak disebut lagi. Pak Frans hanya membacakan enam nama pemain inti tim voli putri. Aku, Elsa, kembali duduk di bangku cadangan. Padahal, hampir setiap sore aku berlatih di lapangan dekat pantai di Ambon. Kulempar handukku ke dalam tas. Suara peluit wasit terdengar nyaring, tetapi rasanya bukan untukku."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Duduk di sini membosankan,” gerutuku. Merry, kapten tim kami, menyodorkan sebuah buku tulis. “Kalau begitu, tolong catat ke mana lawan sering memukul bola,” katanya. Dengan setengah hati, kuterima buku itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Set pertama dimulai. Awalnya aku hanya mencoret-coret. Lama-lama aku melihat sesuatu yang tidak disadari teman-temanku di lapangan. Pemain lawan bernomor tujuh hampir selalu memukul bola ke sudut kiri belakang. Kutulis, lalu kuhitung. Delapan dari sepuluh pukulannya jatuh di sana. Kami kalah pada set itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat jeda, kutunjukkan catatanku dengan ragu. Merry membacanya, lalu menggeser posisi dua pemain belakang. Pada set berikutnya, pukulan nomor tujuh berkali-kali dapat ditahan. Penonton bersorak. Tanpa sadar, aku ikut berdiri dan berteriak memberi semangat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami akhirnya menang. Merry berlari ke bangku cadangan dan memelukku. “Matamu ikut bermain hari ini,” katanya. Pak Frans mengangguk kepadaku. Dadaku terasa hangat. Kutatap bangku kayu itu. Ternyata, dari sinilah lapangan terlihat paling jelas."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan berikut tentang perubahan dalam cerita tersebut!",
+  "pernyataan": [
+   "Sejak awal cerita, Elsa senang mencatat arah pukulan lawan.",
+   "Sikap Merry kepada Elsa berubah dari peduli menjadi tidak peduli setelah set pertama.",
+   "Elsa semula menganggap bangku cadangan membosankan, lalu menyadari bahwa perannya tetap berguna."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu cerpen dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bandingkan awal dan akhir",
+    "langkah": "Pahami",
+    "ringkas": "Apa yang berubah?",
+    "narasi": "Kita bandingkan dulu keadaan di awal dan di akhir.",
+    "butir": [
+     {
+      "narasi": "Di awal, Elsa kesal. Baginya, duduk di bangku cadangan itu membosankan.",
+      "tanda": [
+       {
+        "kutip": "Duduk di sini membosankan",
+        "alat": "stabilo",
+        "label": "AWAL"
+       }
+      ],
+      "tulis": [
+       "awal: kesal dan bosan"
+      ]
+     },
+     {
+      "narasi": "Di akhir, ia melihat bangku itu dengan cara yang berbeda. Dari sana lapangan terlihat paling jelas.",
+      "tanda": [
+       {
+        "kutip": "dari sinilah lapangan terlihat paling jelas",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ],
+      "tulis": [
+       "akhir: merasa berguna"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Cek kata “sejak awal”",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Elsa senang mencatat sejak awal?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Ia menerima buku itu dengan setengah hati, dan awalnya hanya mencoret-coret.",
+      "tanda": [
+       {
+        "kutip": "Dengan setengah hati, kuterima buku itu.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "Awalnya aku hanya mencoret-coret.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "awalnya setengah hati"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Cek sikap Merry",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Merry menjadi tidak peduli kepada Elsa?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Merry membaca catatan Elsa, lalu memeluknya setelah menang.",
+      "tanda": [
+       {
+        "kutip": "Merry membacanya",
+        "alat": "stabilo",
+        "label": "PEDULI"
+       },
+       {
+        "kutip": "Merry berlari ke bangku cadangan dan memelukku.",
+        "alat": "stabilo",
+        "label": "PEDULI"
+       }
+      ]
+     },
+     {
+      "narasi": "Sikap Merry tetap peduli. Jadi pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Merry tetap peduli"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Cek awal dan akhir",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah pandangan Elsa tentang bangku cadangan berubah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Semula ia merasa bosan. Setelah catatannya membantu tim, ia sadar perannya berguna.",
+      "tanda": [
+       {
+        "kutip": "Duduk di sini membosankan",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Matamu ikut bermain hari ini",
+        "alat": "stabilo",
+        "label": "PENYEBAB"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagiannya cocok. Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "bosan → merasa berguna"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awal dan akhir jangan tertukar",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Elsa memang akhirnya mencatat dengan sungguh-sungguh. Tetapi itu bukan sejak awal cerita.",
+      "tulis": [
+       {
+        "teks": "✗ keadaan akhir = keadaan awal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek keadaan awal dan akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah · Salah · Benar",
+    "narasi": "Jadi jawabannya salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan pada tokoh. Tipsnya, tulis perasaan tokoh di awal dan di akhir cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: perubahan unsur intrinsik",
+       {
+        "teks": "Tips: catat keadaan awal dan akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

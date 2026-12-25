@@ -1,0 +1,540 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-13",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Aljabar – Relasi dan Fungsi",
+ "subelemen": "Rumus fungsi linear dari pasangan berurutan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Tumpukan Gelas Plastik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tumpukan Gelas Plastik"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Butet di Medan menumpuk gelas plastik yang ukurannya sama untuk dijual. Tinggi tumpukan 3 gelas dan 8 gelas ditunjukkan pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 430' font-family='Arial, Helvetica, sans-serif'><rect x='5' y='5' width='790' height='420' rx='16' fill='#F5F3FF'/><path d='M60 350 L740 350' stroke='#4C1D95' stroke-width='5'/><g id='tumpuk-1'><path d='M188 306 L170 174 L290 174 L272 306 Z' fill='#DDD6FE' stroke='#5B21B6' stroke-width='3'/><path d='M188 328 L170 196 L290 196 L272 328 Z' fill='#C4B5FD' stroke='#5B21B6' stroke-width='3'/><path d='M188 350 L170 218 L290 218 L272 350 Z' fill='#DDD6FE' stroke='#5B21B6' stroke-width='3'/></g><path d='M314 350 L314 174' stroke='#DC2626' stroke-width='4'/><path d='M304 350 l20 0 M304 174 l20 0' stroke='#DC2626' stroke-width='4'/><text id='tinggi-1' x='328' y='272' font-size='30' font-weight='700' fill='#DC2626'>16 cm</text><text id='banyak-1' x='230' y='398' font-size='30' font-weight='700' text-anchor='middle' fill='#2E1065'>3 gelas</text><g id='tumpuk-2'><path d='M518 196 L500 64 L620 64 L602 196 Z' fill='#C4B5FD' stroke='#5B21B6' stroke-width='3'/><path d='M518 218 L500 86 L620 86 L602 218 Z' fill='#DDD6FE' stroke='#5B21B6' stroke-width='3'/><path d='M518 240 L500 108 L620 108 L602 240 Z' fill='#C4B5FD' stroke='#5B21B6' stroke-width='3'/><path d='M518 262 L500 130 L620 130 L602 262 Z' fill='#DDD6FE' stroke='#5B21B6' stroke-width='3'/><path d='M518 284 L500 152 L620 152 L602 284 Z' fill='#C4B5FD' stroke='#5B21B6' stroke-width='3'/><path d='M518 306 L500 174 L620 174 L602 306 Z' fill='#DDD6FE' stroke='#5B21B6' stroke-width='3'/><path d='M518 328 L500 196 L620 196 L602 328 Z' fill='#C4B5FD' stroke='#5B21B6' stroke-width='3'/><path d='M518 350 L500 218 L620 218 L602 350 Z' fill='#DDD6FE' stroke='#5B21B6' stroke-width='3'/></g><path d='M644 350 L644 64' stroke='#DC2626' stroke-width='4'/><path d='M634 350 l20 0 M634 64 l20 0' stroke='#DC2626' stroke-width='4'/><text id='tinggi-2' x='658' y='217' font-size='30' font-weight='700' fill='#DC2626'>26 cm</text><text id='banyak-2' x='560' y='398' font-size='30' font-weight='700' text-anchor='middle' fill='#2E1065'>8 gelas</text></svg>",
+    "lebar": 0.95
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap gelas yang ditambahkan menaikkan tinggi tumpukan sama besar. Hubungan itu dapat ditulis sebagai pasangan berurutan (banyak gelas, tinggi tumpukan dalam cm), yaitu {(3, 16), (8, 26)}."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jika x menyatakan banyak gelas, rumus fungsi tinggi tumpukan f(x) dalam cm adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "f(x) = 2x + 12"
+   },
+   {
+    "huruf": "B",
+    "teks": "f(x) = 10x + 2"
+   },
+   {
+    "huruf": "C",
+    "teks": "f(x) = 2x + 16"
+   },
+   {
+    "huruf": "D",
+    "teks": "f(x) = 2x + 10"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soal dan gambarnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Perhatikan tumpukannya",
+    "langkah": "Pahami",
+    "ringkas": "Gelas masuk ke gelas lain",
+    "narasi": "Kita perhatikan dulu cara gelas ditumpuk.",
+    "butir": [
+     {
+      "narasi": "Gelas masuk ke dalam gelas lain. Jadi setiap gelas tambahan hanya menambah tinggi bagian bibirnya.",
+      "tanda": [
+       {
+        "svg": "tumpuk-2",
+        "alat": "sorot",
+        "label": "8 GELAS"
+       }
+      ],
+      "tulis": [
+       "tambah 1 gelas → naik tetap"
+      ]
+     },
+     {
+      "narasi": "Pasangan berurutannya berarti banyak gelas dan tinggi tumpukan.",
+      "tanda": [
+       {
+        "kutip": "{(3, 16), (8, 26)}",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "(x, f(x)) = (gelas, tinggi)"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari naik per gelas",
+    "langkah": "Hitung",
+    "ringkas": "Naik berapa cm?",
+    "narasi": "Kita cari dulu tinggi bertambah berapa setiap satu gelas.",
+    "butir": [
+     {
+      "narasi": "Tiga gelas tingginya enam belas sentimeter.",
+      "tulis": [
+       {
+        "teks": "3 gelas → 16 cm",
+        "label": "Diketahui",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "banyak-1"
+         },
+         {
+          "angka": "16",
+          "svg": "tinggi-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan gelas tingginya dua puluh enam sentimeter.",
+      "tulis": [
+       {
+        "teks": "8 gelas → 26 cm",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "banyak-2"
+         },
+         {
+          "angka": "26",
+          "svg": "tinggi-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "26",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: naik berapa sentimeter setiap gelas?",
+      "tulis": [
+       {
+        "teks": "naik per gelas = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: selisih tingginya sepuluh sentimeter.",
+      "tulis": [
+       {
+        "teks": "26 − 16 = 10",
+        "label": "① Naik",
+        "dari": [
+         {
+          "angka": "26",
+          "hasil": "d4"
+         },
+         {
+          "angka": "16",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: selisih banyak gelasnya lima.",
+      "tulis": [
+       {
+        "teks": "8 − 3 = 5",
+        "label": "② Gelas",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sepuluh dibagi lima sama dengan dua sentimeter setiap gelas.",
+      "tulis": [
+       {
+        "teks": "10 : 5 = 2",
+        "label": "③ Per gelas",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, setiap gelas menambah tinggi dua sentimeter.",
+      "tulis": [
+       {
+        "teks": "naik 2 cm per gelas",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "h3"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari angka tetapnya",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi bagian 2x",
+    "narasi": "Sekarang kita cari angka tetap pada fungsinya.",
+    "butir": [
+     {
+      "narasi": "Setiap gelas menambah dua sentimeter.",
+      "tulis": [
+       {
+        "teks": "naik per gelas = 2",
+        "label": "Diketahui",
+        "hasil": {
+         "angka": "2",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga gelas tingginya enam belas sentimeter.",
+      "tulis": [
+       {
+        "teks": "3 gelas → 16 cm",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "banyak-1"
+         },
+         {
+          "angka": "16",
+          "svg": "tinggi-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: angka tetapnya.",
+      "tulis": [
+       {
+        "teks": "16 = 2 × 3 + … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua kali tiga sama dengan enam.",
+      "tulis": [
+       {
+        "teks": "2 × 3 = 6",
+        "label": "① Bagian x",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: enam belas dikurangi enam sama dengan sepuluh.",
+      "tulis": [
+       {
+        "teks": "16 − 6 = 10",
+        "label": "② Tetap",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "d3"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek dengan delapan gelas. Dua kali delapan sama dengan enam belas.",
+      "tulis": [
+       {
+        "teks": "2 × 8 = 16",
+        "label": "③ Cek",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "8",
+          "svg": "banyak-2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Enam belas tambah sepuluh sama dengan dua puluh enam. Cocok dengan gambar.",
+      "tulis": [
+       {
+        "teks": "16 + 10 = 26",
+        "label": "④ Cek",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10",
+          "hasil": "h2"
+         },
+         {
+          "angka": "26",
+          "svg": "tinggi-2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, fungsinya f x sama dengan dua x tambah sepuluh.",
+      "tulis": [
+       {
+        "teks": "f(x) = 2x + 10",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "h2"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dua angkanya",
+    "narasi": "Kita cocokkan setiap opsi dengan hasil tadi.",
+    "butir": [
+     {
+      "narasi": "Opsi A memakai dua belas. Itu tinggi satu gelas. Coba tiga gelas, hasilnya delapan belas, tidak cocok.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "3 gelas jadi 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B menukar kedua angka. Tiga gelas menjadi tiga puluh dua.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "angkanya tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C memakai enam belas. Padahal enam belas itu tinggi tiga gelas.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "16 itu tinggi 3 gelas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D cocok untuk tiga gelas dan delapan gelas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "cocok: 16 dan 26"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan tinggi satu gelas",
+    "narasi": "Opsi A paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Satu gelas memang tingginya dua belas sentimeter. Tetapi dua sentimeter gelas pertama sudah dihitung di bagian dua x.",
+      "tulis": [
+       {
+        "teks": "✗ angka tetap = tinggi 1 gelas",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ angka tetap = nilai saat x = 0",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "D",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rumus fungsi linear dari dua pasangan. Tipsnya, uji rumus dengan kedua data.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari dua pasangan",
+       {
+        "teks": "Tips: uji dengan kedua data",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

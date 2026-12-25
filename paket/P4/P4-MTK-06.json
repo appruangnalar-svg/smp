@@ -1,0 +1,590 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-06",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Biaya Sewa Tenda",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Cut Nisa di Banda Aceh akan menyewa tenda untuk berkemah bersama teman-temannya. Biaya sewa tenda adalah Rp45.000 per hari, ditambah biaya antar Rp30.000 yang dibayar sekali saja. Jika tenda disewa selama x hari, total biayanya (dalam rupiah) dinyatakan dengan bentuk aljabar berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "45.000x + 30.000"
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, manakah di antara pernyataan berikut ini yang benar? Tentukan Benar atau Salah pada setiap pernyataan berikut terkait bentuk aljabar tersebut!",
+  "pernyataan": [
+   "Koefisien x pada bentuk aljabar tersebut adalah 45.000.",
+   "Konstanta pada bentuk aljabar tersebut adalah 45.000.",
+   "Angka 30.000 menunjukkan biaya yang bertambah setiap hari."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali unsur biaya",
+    "langkah": "Pahami",
+    "ringkas": "Koefisien dan konstanta",
+    "narasi": "Kita kenali dulu unsur bentuk aljabar dan kaitannya dengan cerita.",
+    "butir": [
+     {
+      "narasi": "Koefisien adalah angka di depan variabel. Konstanta adalah suku tanpa variabel.",
+      "tulis": [
+       "Koefisien = angka di depan variabel",
+       {
+        "teks": "Konstanta = suku tanpa variabel",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang kita cocokkan dengan ceritanya. Biaya sewa dihitung per hari, jadi ikut berubah mengikuti banyak hari.",
+      "tanda": [
+       {
+        "kutip": "Rp45.000 per hari",
+        "alat": "stabilo",
+        "label": "BIAYA PER HARI"
+       }
+      ],
+      "tulis": [
+       "per hari → dikali x"
+      ]
+     },
+     {
+      "narasi": "Biaya antar dibayar sekali saja. Jadi nilainya tetap, berapa pun banyak harinya.",
+      "tanda": [
+       {
+        "kutip": "Rp30.000 yang dibayar sekali saja",
+        "alat": "stabilo",
+        "label": "BIAYA TETAP"
+       }
+      ],
+      "tulis": [
+       "sekali saja → tetap"
+      ]
+     },
+     {
+      "narasi": "Jadi bentuk aljabarnya punya dua suku. Suku pertama memuat x, suku kedua tidak punya variabel.",
+      "tanda": [
+       {
+        "kutip": "45.000x + 30.000",
+        "alat": "sorot",
+        "label": "2 SUKU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "45.000x | +30.000",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "45.000",
+          "kutip": "45.000x"
+         },
+         {
+          "angka": "30.000",
+          "kutip": "+ 30.000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan bentuk aljabarnya. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai bentuk aljabar",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Angka di depan x",
+    "narasi": "Pernyataan satu: koefisien x pada bentuk aljabar tersebut adalah empat puluh lima ribu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa angka yang menempel di depan x?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Suku yang memuat x adalah empat puluh lima ribu x.",
+      "tanda": [
+       {
+        "kutip": "45.000x",
+        "alat": "lingkar",
+        "label": "KOEFISIEN X"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "suku x = 45.000x",
+        "dari": [
+         {
+          "angka": "45.000",
+          "kutip": "45.000x"
+         }
+        ],
+        "hasil": {
+         "angka": "45.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan bilang koefisien x adalah empat puluh lima ribu. Benarkah?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "koefisien x = 45.000 ?",
+        "dari": [
+         {
+          "angka": "45.000",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Angka di depan x memang empat puluh lima ribu. Itu biaya sewa untuk setiap hari. Jadi pernyataan satu: benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "koefisien x = 45.000 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "koefisien x adalah 45.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Konstanta tanpa variabel",
+    "narasi": "Pernyataan dua: konstanta pada bentuk aljabar tersebut adalah empat puluh lima ribu.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: suku mana yang tidak punya variabel?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Suku tanpa x adalah tiga puluh ribu. Suku itulah konstantanya.",
+      "tanda": [
+       {
+        "kutip": "+ 30.000",
+        "alat": "lingkar",
+        "label": "TANPA VARIABEL",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "suku tanpa x = +30.000",
+        "dari": [
+         {
+          "angka": "30.000",
+          "kutip": "+ 30.000"
+         }
+        ],
+        "hasil": {
+         "angka": "30.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan bilang konstantanya empat puluh lima ribu. Benarkah?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "konstanta = 45.000 ?",
+        "dari": [
+         {
+          "angka": "45.000",
+          "pernyataan": 2
+         }
+        ],
+        "hasil": {
+         "angka": "45.000",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Konstantanya tiga puluh ribu, bukan empat puluh lima ribu. Empat puluh lima ribu menempel pada x. Jadi pernyataan dua: salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "30.000 ≠ 45.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "30.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "45.000",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "konstantanya 30.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Biaya antar tetap",
+    "narasi": "Pernyataan tiga: angka tiga puluh ribu menunjukkan biaya yang bertambah setiap hari.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tiga puluh ribu ikut bertambah ketika harinya bertambah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: sewa tenda empat puluh lima ribu untuk setiap hari.",
+      "tanda": [
+       {
+        "kutip": "Rp45.000 per hari",
+        "alat": "stabilo",
+        "label": "SEWA PER HARI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sewa = 45.000 per hari",
+        "dari": [
+         {
+          "angka": "45.000",
+          "kutip": "Rp45.000 per hari"
+         }
+        ],
+        "hasil": {
+         "angka": "45.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya antar tiga puluh ribu, dibayar sekali saja.",
+      "tanda": [
+       {
+        "kutip": "Rp30.000 yang dibayar sekali saja",
+        "alat": "stabilo",
+        "label": "BIAYA TETAP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "antar = 30.000 sekali",
+        "dari": [
+         {
+          "angka": "30.000",
+          "kutip": "Rp30.000 yang dibayar sekali saja"
+         }
+        ],
+        "hasil": {
+         "angka": "30.000",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "naik tiap hari = 30.000 ?",
+        "dari": [
+         {
+          "angka": "30.000",
+          "kutip": "Angka 30.000"
+         }
+        ],
+        "hasil": {
+         "angka": "30.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: total untuk satu hari. Empat puluh lima ribu ditambah tiga puluh ribu sama dengan tujuh puluh lima ribu.",
+      "tulis": [
+       {
+        "label": "① Satu hari",
+        "teks": "45.000 + 30.000 = 75.000",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "30.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "75.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sewa untuk dua hari. Empat puluh lima ribu dikali dua sama dengan sembilan puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Sewa",
+        "teks": "45.000 × 2 = 90.000",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "90.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan biaya antar yang hanya satu kali."
+     },
+     {
+      "narasi": "Sembilan puluh ribu ditambah tiga puluh ribu sama dengan seratus dua puluh ribu.",
+      "tulis": [
+       {
+        "label": "③ Dua hari",
+        "teks": "90.000 + 30.000 = 120.000",
+        "dari": [
+         {
+          "angka": "90.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "30.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "120.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: cari selisihnya. Seratus dua puluh ribu dikurangi tujuh puluh lima ribu sama dengan empat puluh lima ribu.",
+      "tulis": [
+       {
+        "label": "④ Selisih",
+        "teks": "120.000 − 75.000 = 45.000",
+        "dari": [
+         {
+          "angka": "120.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "75.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "45.000",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap tambah satu hari, total naik empat puluh lima ribu, bukan tiga puluh ribu. Jadi pernyataan tiga: salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 45.000 ≠ 30.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "h4"
+         },
+         {
+          "angka": "30.000",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "30.000 tidak bertambah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Koefisien lawan konstanta",
+    "narasi": "Ini dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, koefisien dan konstanta tertukar. Padahal koefisien menempel pada x, sedangkan konstanta berdiri sendiri.",
+      "tulis": [
+       {
+        "teks": "✗ konstanta = 45.000",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ koefisien x = 45.000, konstanta = 30.000",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira semua angka pada biaya ikut bertambah setiap hari.",
+      "tulis": [
+       {
+        "teks": "✗ 30.000 bertambah setiap hari",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hanya 45.000x yang berubah, 30.000 tetap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek angka menempel pada x",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya koefisien dan konstanta pada model biaya."
+     },
+     {
+      "narasi": "Tipsnya, angka yang menempel pada x adalah koefisien, angka yang berdiri sendiri adalah konstanta.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: koefisien dan konstanta",
+       {
+        "teks": "Tips: menempel pada x = koefisien",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

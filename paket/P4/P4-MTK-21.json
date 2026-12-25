@@ -1,0 +1,509 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-21",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Potongan Martabak",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Frans tinggal di Kupang. Ia membeli martabak manis berbentuk lingkaran dengan diameter 30 cm. Martabak itu dipotong menjadi tiga juring, yaitu A, B, dan C, seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 520 520\">\n<g id=\"juring-b\"><path d=\"M260,260 L480,260 A220,220 0 0 0 260,40 Z\" fill=\"#93C5FD\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"352\" y=\"182\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">B</text></g>\n<g id=\"juring-a\"><path d=\"M260,260 L260,40 A220,220 0 0 0 150,69.5 Z\" fill=\"#FCD34D\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"236\" y=\"168\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">A</text></g>\n<g id=\"juring-c\"><path d=\"M260,260 L150,69.5 A220,220 0 1 0 480,260 Z\" fill=\"#FDBA74\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"200\" y=\"378\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">C</text></g>\n<circle cx=\"260\" cy=\"260\" r=\"220\" fill=\"none\" stroke=\"#111\" stroke-width=\"6\"/>\n<g id=\"sudut-b\"><path d=\"M284,260 v-24 h-24\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/></g>\n<g id=\"sudut-a\"><text x=\"215\" y=\"100\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">30°</text></g>\n<circle cx=\"260\" cy=\"260\" r=\"6\" fill=\"#111\"/>\n</svg>",
+    "lebar": 0.55
+   }
+  ],
+  "pertanyaan": "Pernyataan manakah yang benar tentang luas potongan martabak Frans?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Luas juring B dua kali luas juring A"
+   },
+   {
+    "huruf": "B",
+    "teks": "Luas juring C delapan kali luas juring A"
+   },
+   {
+    "huruf": "C",
+    "teks": "Luas juring C tiga kali luas juring B"
+   },
+   {
+    "huruf": "D",
+    "teks": "Luas juring B setengah dari luas juring C"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soal",
+    "langkah": "Pahami",
+    "ringkas": "Luas juring ∼ sudut",
+    "narasi": "Kita baca dulu data pada gambar.",
+    "butir": [
+     {
+      "narasi": "Martabak dipotong menjadi tiga juring.",
+      "tanda": [
+       {
+        "kutip": "dipotong menjadi tiga juring",
+        "alat": "stabilo",
+        "label": "TIGA JURING"
+       },
+       {
+        "svg": "sudut-a",
+        "alat": "lingkar",
+        "label": "SUDUT A"
+       },
+       {
+        "svg": "sudut-b",
+        "alat": "sorot",
+        "label": "SUDUT SIKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Juring A sudutnya tiga puluh derajat, dan juring B punya tanda siku, jadi sembilan puluh derajat."
+     },
+     {
+      "narasi": "Juring C tidak diberi ukuran."
+     },
+     {
+      "narasi": "Ketiga juring ada di lingkaran yang sama. Jadi perbandingan luasnya sama dengan perbandingan sudutnya. Ukuran diameter tidak perlu dihitung.",
+      "tanda": [
+       {
+        "kutip": "diameter 30 cm",
+        "alat": "coret",
+        "label": "TIDAK DIPAKAI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "lingkaran sama → luas juring sebanding sudut",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari sudut C",
+    "langkah": "Hitung",
+    "ringkas": "Sisa sudut, lalu banding",
+    "narasi": "Kita cari dulu sudut juring C.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Juring A sudutnya tiga puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-a",
+        "alat": "lingkar",
+        "label": "SUDUT A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = 30°",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "sudut-a"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Juring B punya tanda siku, jadi sudutnya sembilan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-b",
+        "alat": "lingkar",
+        "label": "SUDUT SIKU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "B = 90°",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "sudut-b"
+         }
+        ],
+        "hasil": {
+         "angka": "90",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu lingkaran penuh sama dengan tiga ratus enam puluh derajat.",
+      "tulis": [
+       {
+        "teks": "lingkaran penuh = 360°",
+        "hasil": {
+         "angka": "360",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: perbandingan sudut juring A, B, dan C.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "A : B : C = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: gabungkan sudut A dan B. Tiga puluh ditambah sembilan puluh sama dengan seratus dua puluh derajat.",
+      "tulis": [
+       {
+        "label": "① A + B",
+        "teks": "30 + 90 = 120",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "90",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sisanya untuk juring C.",
+      "tanda": [
+       {
+        "svg": "juring-c",
+        "alat": "sorot",
+        "label": "JURING C"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga ratus enam puluh dikurang seratus dua puluh sama dengan dua ratus empat puluh derajat.",
+      "tulis": [
+       {
+        "label": "② Sisa",
+        "teks": "360 − 120 = 240",
+        "dari": [
+         {
+          "angka": "360",
+          "hasil": "d3"
+         },
+         {
+          "angka": "120",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sudutnya tiga puluh, sembilan puluh, dan dua ratus empat puluh derajat. Perbandingan luas juring sama dengan perbandingan sudut ini.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "A : B : C = 30 : 90 : 240",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "90",
+          "hasil": "d2"
+         },
+         {
+          "angka": "240",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan perbandingan",
+    "narasi": "Sekarang kita cek setiap pernyataan dengan sudutnya.",
+    "butir": [
+     {
+      "narasi": "Sudut juring A tiga puluh derajat, B sembilan puluh derajat, dan C dua ratus empat puluh derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = 30° ; B = 90° ; C = 240°",
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "dA",
+          "kotak": false
+         },
+         {
+          "angka": "90",
+          "id": "dB",
+          "kotak": false
+         },
+         {
+          "angka": "240",
+          "id": "dC",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A, juring B dua kali juring A? Sembilan puluh dibagi tiga puluh sama dengan tiga, bukan dua. Salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "B = 3 × A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Opsi A",
+        "teks": "A: 90 : 30 = 3 ≠ 2 ✗",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "dB"
+         },
+         {
+          "angka": "30",
+          "hasil": "dA"
+         },
+         {
+          "angka": "2",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, juring C delapan kali juring A? Dua ratus empat puluh dibagi tiga puluh sama dengan delapan. Cocok.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "240 : 30 = 8 ✓"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Opsi B",
+        "teks": "B: 240 : 30 = 8 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "dC"
+         },
+         {
+          "angka": "30",
+          "hasil": "dA"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, juring C tiga kali juring B?"
+     },
+     {
+      "narasi": "Tiga kali sembilan puluh sama dengan dua ratus tujuh puluh, bukan dua ratus empat puluh. Salah.",
+      "tulis": [
+       {
+        "label": "③ Opsi C",
+        "teks": "C: 3 × 90 = 270 ≠ 240 ✗",
+        "dari": [
+         {
+          "angka": "3",
+          "opsi": "C"
+         },
+         {
+          "angka": "90",
+          "hasil": "dB"
+         },
+         {
+          "angka": "240",
+          "hasil": "dC"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "270 ≠ 240"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, juring B setengah dari juring C?"
+     },
+     {
+      "narasi": "Setengah dari dua ratus empat puluh adalah seratus dua puluh, bukan sembilan puluh. Salah.",
+      "tulis": [
+       {
+        "label": "④ Opsi D",
+        "teks": "D: 240 : 2 = 120 ≠ 90 ✗",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "dC"
+         },
+         {
+          "angka": "2",
+          "opsi": "D"
+         },
+         {
+          "angka": "90",
+          "hasil": "dB"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "120 ≠ 90"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tebak sudut C",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahan pertama, lupa mengurangkan sudut A, lalu menebak sudut juring C.",
+      "tulis": [
+       {
+        "teks": "✗ C = 360° − 90° = 270°",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "sudut-b"
+         }
+        ]
+       },
+       {
+        "teks": "✓ C = 360° − 30° − 90° = 240°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "sudut-a"
+         },
+         {
+          "angka": "90",
+          "svg": "sudut-b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kesalahan kedua, menghitung luas satu per satu memakai diameter. Padahal lingkarannya sama, jadi cukup bandingkan sudut.",
+      "tulis": [
+       {
+        "teks": "✗ hitung luas tiap juring pakai diameter",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ lingkaran sama → cukup banding sudut",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari sudut, lalu banding",
+    "narasi": "Jadi jawabannya B, luas juring C delapan kali luas juring A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, luas juring sebanding dengan sudut pusatnya. Tipsnya, cari dulu sudut yang belum diketahui, lalu bandingkan sudutnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: luas juring sebanding sudut pusat",
+       {
+        "teks": "Tips: 360° − sudut lain → banding sudut",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-09",
  "paket": 1,
  "mapel": "Matematika",
@@ -125,7 +125,7 @@
       ]
      },
      {
-      "narasi": "Cara membaca titik: angka pertama x, ke kanan kalau positif, ke kiri kalau negatif. Angka kedua y, ke atas kalau positif, ke bawah kalau negatif.",
+      "narasi": "Cara membaca titik: angka pertama x, ke kanan kalau positif, ke kiri kalau negatif.",
       "tanda": [
        {
         "svg": "sumbu-x",
@@ -136,7 +136,10 @@
         "alat": "sorot",
         "label": "DUA SUMBU"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Angka kedua y, ke atas kalau positif, ke bawah kalau negatif.",
       "tulis": [
        {
         "teks": "(x, y): x kanan(+)/kiri(−), y atas(+)/bawah(−)",
@@ -148,65 +151,91 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Kenali daerahnya",
+    "judul": "Batas tiap daerah",
     "langkah": "Hitung",
-    "ringkas": "Batas tiap daerah",
-    "narasi": "Sebelum mengecek titik, kita baca dulu batas tiap daerah dan area larangan.",
+    "ringkas": "Baca batas dari denah",
+    "narasi": "Sebelum mengecek titik, kita baca dulu batas tiap daerah dari denah.",
     "butir": [
      {
-      "narasi": "Lapangan kiri atas mencakup x dari minus tujuh sampai minus satu, dan y dari satu sampai tujuh.",
+      "narasi": "Lapangan kiri atas: x dari minus tujuh sampai minus satu, dan y dari satu sampai tujuh.",
       "tanda": [
        {
         "svg": "lapangan-1",
         "alat": "sorot",
-        "label": "LAPANGAN"
+        "label": "KIRI ATAS"
        }
       ],
       "tulis": [
-       "lapangan kiri atas: −7 ≤ x ≤ −1 · 1 ≤ y ≤ 7"
-      ]
-     },
-     {
-      "narasi": "Hutan mencakup x dari satu sampai tujuh, dan y dari satu sampai tujuh.",
-      "tanda": [
        {
-        "svg": "hutan",
-        "alat": "sorot",
-        "label": "HUTAN"
-       }
-      ],
-      "tulis": [
-       "hutan: 1 ≤ x ≤ 7 · 1 ≤ y ≤ 7"
-      ]
-     },
-     {
-      "narasi": "Lereng mencakup x dari minus tujuh sampai minus satu, dan y dari minus tujuh sampai minus satu.",
-      "tanda": [
+        "teks": "−7 ≤ x ≤ −1",
+        "dari": [
+         {
+          "angka": "−7",
+          "svg": "lapangan-1"
+         },
+         {
+          "angka": "−1",
+          "svg": "lapangan-1"
+         }
+        ],
+        "label": "① Kiri atas"
+       },
        {
-        "svg": "lereng",
-        "alat": "sorot",
-        "label": "LERENG"
+        "teks": "1 ≤ y ≤ 7",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "lapangan-1"
+         },
+         {
+          "angka": "7",
+          "svg": "lapangan-1"
+         }
+        ]
        }
-      ],
-      "tulis": [
-       "lereng: −7 ≤ x ≤ −1 · −7 ≤ y ≤ −1"
       ]
      },
      {
-      "narasi": "Lapangan kanan bawah mencakup x dari satu sampai tujuh, dan y dari minus tujuh sampai minus satu.",
+      "narasi": "Lapangan kanan bawah: x dari satu sampai tujuh, dan y dari minus tujuh sampai minus satu.",
       "tanda": [
        {
         "svg": "lapangan-2",
         "alat": "sorot",
-        "label": "LAPANGAN"
+        "label": "KANAN BAWAH"
        }
       ],
       "tulis": [
-       "lapangan kanan bawah: 1 ≤ x ≤ 7 · −7 ≤ y ≤ −1"
+       {
+        "teks": "1 ≤ x ≤ 7",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "lapangan-2"
+         },
+         {
+          "angka": "7",
+          "svg": "lapangan-2"
+         }
+        ],
+        "label": "② Kanan bawah"
+       },
+       {
+        "teks": "−7 ≤ y ≤ −1",
+        "dari": [
+         {
+          "angka": "−7",
+          "svg": "lapangan-2"
+         },
+         {
+          "angka": "−1",
+          "svg": "lapangan-2"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Api unggun mencakup x dari minus lima sampai minus tiga, dan y dari tiga sampai lima.",
+      "narasi": "Api unggun: x dari minus lima sampai minus tiga, dan y dari tiga sampai lima.",
       "tanda": [
        {
         "svg": "api-unggun",
@@ -215,11 +244,37 @@
        }
       ],
       "tulis": [
-       "api unggun: −5 ≤ x ≤ −3 · 3 ≤ y ≤ 5"
+       {
+        "teks": "−5 ≤ x ≤ −3",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "api-unggun"
+         },
+         {
+          "angka": "−3",
+          "svg": "api-unggun"
+         }
+        ],
+        "label": "③ Api unggun"
+       },
+       {
+        "teks": "3 ≤ y ≤ 5",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "api-unggun"
+         },
+         {
+          "angka": "5",
+          "svg": "api-unggun"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Dapur umum mencakup x dari dua sampai empat, dan y dari minus lima sampai minus tiga.",
+      "narasi": "Dapur umum: x dari dua sampai empat, dan y dari minus lima sampai minus tiga.",
       "tanda": [
        {
         "svg": "dapur-umum",
@@ -228,7 +283,33 @@
        }
       ],
       "tulis": [
-       "dapur umum: 2 ≤ x ≤ 4 · −5 ≤ y ≤ −3"
+       {
+        "teks": "2 ≤ x ≤ 4",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "dapur-umum"
+         },
+         {
+          "angka": "4",
+          "svg": "dapur-umum"
+         }
+        ],
+        "label": "④ Dapur umum"
+       },
+       {
+        "teks": "−5 ≤ y ≤ −3",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "dapur-umum"
+         },
+         {
+          "angka": "−3",
+          "svg": "dapur-umum"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -244,7 +325,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: titik ini ada di daerah mana, dan apakah di area larangan?",
+      "narasi": "Yang kita cek: apakah titik ini di dalam lapangan, dan tidak di api unggun maupun dapur umum?",
       "tanda": [
        {
         "pernyataan": 1,
@@ -253,13 +334,8 @@
       ]
      },
      {
-      "narasi": "X minus dua, geser ke kiri dua. Y enam, naik enam. Titiknya masuk lapangan kiri atas, sebab x ada di antara minus tujuh dan minus satu, dan y di antara satu dan tujuh.",
+      "narasi": "Diketahui titik minus dua koma enam. Artinya geser ke kiri dua, lalu naik enam.",
       "tanda": [
-       {
-        "svg": "lapangan-1",
-        "alat": "sorot",
-        "label": "LAPANGAN"
-       },
        {
         "svg": "t-min2-6",
         "alat": "lingkar",
@@ -267,16 +343,95 @@
        }
       ],
       "tulis": [
-       "x = −2 → kiri · y = 6 → atas",
-       "−7 ≤ x ≤ −1 ✓ · 1 ≤ y ≤ 7 ✓",
        {
-        "teks": "di dalam lapangan ✓",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "x = −2 · y = 6",
+        "dari": [
+         {
+          "angka": "−2",
+          "pernyataan": 1
+         },
+         {
+          "angka": "6",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "tenda boleh didirikan ?"
        }
       ]
      },
      {
-      "narasi": "Api unggun hanya sampai y lima, sedangkan y titik kita enam. Jadi titik ini di luar api unggun.",
+      "narasi": "Langkah satu: apakah x ada di lapangan kiri atas? Minus dua ada di antara minus tujuh dan minus satu.",
+      "tanda": [
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cek x",
+        "teks": "−7 ≤ −2 ≤ −1 → di dalam",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−7",
+          "svg": "lapangan-1"
+         },
+         {
+          "angka": "−2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "−1",
+          "svg": "lapangan-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: apakah y juga cocok? Enam ada di antara satu dan tujuh, jadi titik ini di dalam lapangan.",
+      "tulis": [
+       {
+        "label": "② Cek y",
+        "teks": "1 ≤ 6 ≤ 7 → di dalam",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "lapangan-1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "7",
+          "svg": "lapangan-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: api unggun hanya sampai y lima. Enam lebih besar dari lima, jadi titik ini di luar api unggun.",
       "tanda": [
        {
         "svg": "api-unggun",
@@ -289,11 +444,25 @@
        }
       ],
       "tulis": [
-       "api unggun: 3 ≤ y ≤ 5 → y = 6 di luar"
+       {
+        "label": "③ Api unggun",
+        "teks": "6 > 5 → di luar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "5",
+          "svg": "api-unggun"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Dapur umum ada di daerah y negatif, sedangkan y titik kita positif. Jadi titik ini juga di luar dapur umum.",
+      "narasi": "Langkah empat: bagian atas dapur umum ada di y minus tiga.",
       "tanda": [
        {
         "svg": "dapur-umum",
@@ -304,17 +473,37 @@
         "svg": "t-min2-6",
         "alat": "lingkar"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Enam lebih besar dari minus tiga, jadi titik ini di luar dapur umum.",
       "tulis": [
-       "dapur umum: −5 ≤ y ≤ −3 → y = 6 di luar",
        {
-        "teks": "bukan area larangan ✓",
-        "warna": "hijau"
+        "label": "④ Dapur umum",
+        "teks": "6 > −3 → di luar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "−3",
+          "svg": "dapur-umum"
+         }
+        ]
        }
       ]
      },
      {
       "narasi": "Dua aturan terpenuhi. Jadi titik ini boleh didirikan tenda.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "di lapangan, bukan larangan → Boleh",
+        "warna": "hijau"
+       }
+      ],
       "tanda": [
        {
         "jawab": 1,
@@ -336,7 +525,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: titik ini ada di daerah mana, dan apakah di area larangan?",
+      "narasi": "Yang kita cek: apakah titik ini di dalam lapangan, dan tidak di api unggun maupun dapur umum?",
       "tanda": [
        {
         "pernyataan": 2,
@@ -345,13 +534,8 @@
       ]
      },
      {
-      "narasi": "X minus empat, geser ke kiri empat. Y empat, naik empat. Titiknya di lapangan kiri atas, karena x ada di antara minus tujuh dan minus satu, dan y di antara satu dan tujuh.",
+      "narasi": "Diketahui titik minus empat koma empat. Artinya geser ke kiri empat, lalu naik empat.",
       "tanda": [
-       {
-        "svg": "lapangan-1",
-        "alat": "sorot",
-        "label": "LAPANGAN"
-       },
        {
         "svg": "t-min4-4",
         "alat": "lingkar",
@@ -359,16 +543,95 @@
        }
       ],
       "tulis": [
-       "x = −4 → kiri · y = 4 → atas",
-       "−7 ≤ x ≤ −1 ✓ · 1 ≤ y ≤ 7 ✓",
        {
-        "teks": "di dalam lapangan ✓",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "x = −4 · y = 4",
+        "dari": [
+         {
+          "angka": "−4",
+          "pernyataan": 2
+         },
+         {
+          "angka": "4",
+          "pernyataan": 2
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "tenda boleh didirikan ?"
        }
       ]
      },
      {
-      "narasi": "Tapi titik ini juga ada di daerah merah, yaitu api unggun.",
+      "narasi": "Langkah satu: apakah x ada di lapangan kiri atas? Minus empat ada di antara minus tujuh dan minus satu.",
+      "tanda": [
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot",
+        "label": "LAPANGAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cek x",
+        "teks": "−7 ≤ −4 ≤ −1 → di dalam",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−7",
+          "svg": "lapangan-1"
+         },
+         {
+          "angka": "−4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "−1",
+          "svg": "lapangan-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: y juga cocok. Empat ada di antara satu dan tujuh, jadi aturan pertama terpenuhi.",
+      "tulis": [
+       {
+        "label": "② Cek y",
+        "teks": "1 ≤ 4 ≤ 7 → di dalam",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "lapangan-1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "7",
+          "svg": "lapangan-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sekarang cek api unggun. Minus empat ada di antara minus lima dan minus tiga.",
       "tanda": [
        {
         "svg": "api-unggun",
@@ -385,23 +648,59 @@
       ],
       "tulis": [
        {
-        "teks": "titik di dalam area merah",
-        "warna": "merah"
+        "label": "③ Api x",
+        "teks": "−5 ≤ −4 ≤ −3 → di dalam",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "api-unggun"
+         },
+         {
+          "angka": "−4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "−3",
+          "svg": "api-unggun"
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Kita cek angkanya. X minus empat ada di antara minus lima dan minus tiga. Y empat ada di antara tiga dan lima.",
+      "narasi": "Langkah empat: y juga cocok. Empat ada di antara tiga dan lima, jadi titik ini di dalam api unggun.",
       "tulis": [
-       "api unggun: −5 ≤ x ≤ −3 dan 3 ≤ y ≤ 5",
        {
-        "teks": "x = −4 ✓ · y = 4 ✓ → di dalam api unggun ✗",
-        "warna": "merah"
+        "label": "④ Api y",
+        "teks": "3 ≤ 4 ≤ 5 → di dalam",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "api-unggun"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "5",
+          "svg": "api-unggun"
+         }
+        ]
        }
       ]
      },
      {
       "narasi": "Aturan kedua gagal. Jadi titik ini tidak boleh didirikan tenda.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "di dalam api unggun → Tidak boleh",
+        "warna": "merah"
+       }
+      ],
       "tanda": [
        {
         "jawab": 2,
@@ -423,7 +722,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: titik ini ada di daerah mana?",
+      "narasi": "Yang kita cek: apakah titik ini di dalam lapangan?",
       "tanda": [
        {
         "pernyataan": 3,
@@ -432,7 +731,35 @@
       ]
      },
      {
-      "narasi": "X minus lima, geser ke kiri lima. Y minus tiga, turun tiga. Titiknya di daerah cokelat, yaitu lereng, karena x dan y sama-sama di antara minus tujuh dan minus satu.",
+      "narasi": "Diketahui titik minus lima koma minus tiga. Artinya geser ke kiri lima, lalu turun tiga.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "x = −5 · y = −3",
+        "dari": [
+         {
+          "angka": "−5",
+          "pernyataan": 3
+         },
+         {
+          "angka": "−3",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "−3",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
       "tanda": [
        {
         "svg": "lereng",
@@ -445,27 +772,92 @@
         "label": "TITIK 3",
         "warna": "merah"
        }
+      ]
+     },
+     {
+      "narasi": "Titiknya jatuh di daerah cokelat, yaitu lereng."
+     },
+     {
+      "narasi": "Yang ditanya: bolehkah tenda didirikan di titik ini?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "tenda boleh didirikan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Lapangan ada dua.",
+      "tanda": [
+       {
+        "svg": "lapangan-1",
+        "alat": "sorot",
+        "label": "KIRI ATAS"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek yang kiri atas dulu: batas bawahnya y satu, sedangkan y titik kita minus tiga."
+     },
+     {
+      "narasi": "Minus tiga lebih kecil dari satu, jadi di luar.",
+      "tulis": [
+       {
+        "label": "① Kiri atas",
+        "teks": "−3 < 1 → di luar",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−3",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1",
+          "svg": "lapangan-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang lapangan kanan bawah: batas kirinya x satu, sedangkan x titik kita minus lima.",
+      "tanda": [
+       {
+        "svg": "lapangan-2",
+        "alat": "sorot",
+        "label": "KANAN BAWAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Minus lima lebih kecil dari satu, jadi juga di luar.",
+      "tulis": [
+       {
+        "label": "② Kanan bawah",
+        "teks": "−5 < 1 → di luar",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "svg": "lapangan-2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Titik ini tidak ada di kedua lapangan. Aturan pertama gagal, jadi tenda tidak boleh didirikan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "bukan di lapangan → Tidak boleh",
+        "warna": "merah"
+       }
       ],
-      "tulis": [
-       "x = −5 → kiri · y = −3 → bawah",
-       "−7 ≤ x ≤ −1 ✓ · −7 ≤ y ≤ −1 ✓",
-       {
-        "teks": "lereng, bukan lapangan ✗",
-        "warna": "merah"
-       }
-      ]
-     },
-     {
-      "narasi": "Lereng bukan lapangan. Aturan pertama sudah gagal, jadi aturan kedua tidak perlu dicek lagi.",
-      "tulis": [
-       {
-        "teks": "syarat 1 gagal → sudah tidak boleh",
-        "warna": "merah"
-       }
-      ]
-     },
-     {
-      "narasi": "Jadi titik ini tidak boleh didirikan tenda.",
       "tanda": [
        {
         "jawab": 3,
@@ -484,7 +876,7 @@
     "narasi": "Ada dua jebakan di soal ini.",
     "butir": [
      {
-      "narasi": "Pertama, tanda minus diabaikan. Titik minus lima koma minus tiga bisa terbaca lima koma minus tiga, yang jatuh di lapangan kanan bawah dan tampak boleh.",
+      "narasi": "Pertama, tanda minus diabaikan. Minus lima bisa terbaca lima, dan titik itu jatuh di lapangan kanan bawah, sehingga tampak boleh.",
       "tanda": [
        {
         "svg": "t-5-min3",
@@ -495,8 +887,14 @@
       ],
       "tulis": [
        {
-        "teks": "✗ (−5, −3) dibaca (5, −3) → tampak boleh",
-        "warna": "merah"
+        "teks": "✗ x = −5 dibaca x = 5 → tampak boleh",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−5",
+          "pernyataan": 3
+         }
+        ]
        },
        {
         "teks": "✓ minus berarti ke kiri atau ke bawah",

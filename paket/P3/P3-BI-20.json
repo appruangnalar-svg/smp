@@ -1,0 +1,293 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-20",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 20,
+ "subelemen": "Menyimpulkan perbedaan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Bima dan Suara yang Kembali",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bima dan Suara yang Kembali"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di sebuah gua di tepi hutan, hidup sekoloni kelelawar pemakan serangga. Siang hari mereka tidur bergelantungan terbalik di dinding gua. Saat senja tiba, mereka terbang keluar untuk mencari makan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima, kelelawar yang paling muda, tampak murung. “Aku iri pada burung hantu,” keluhnya. “Matanya besar dan tajam. Mataku kecil. Pasti aku tidak bisa terbang dengan baik di tempat gelap.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bu Laras, kelelawar tertua di koloni itu, tersenyum. “Mata kecil bukan masalah, Bima. Kita punya cara lain untuk mengenali sekitar,” katanya sabar. “Keluarkan suara melengking yang terlalu tinggi untuk telinga manusia, lalu dengarkan baik-baik.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima menurut. Suaranya menabrak sebatang pohon dan memantul kembali ke telinganya. “Semakin dekat bendanya, semakin cepat pantulan itu kembali,” jelas Bu Laras. “Dari situ kita tahu jarak dan bentuk benda. Cara ini disebut ekolokasi.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Beberapa saat kemudian, Bima menangkap pantulan kecil yang bergerak cepat di depannya. Ia melesat dan menyambar seekor nyamuk. “Aku berhasil!” serunya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Bagus,” kata Bu Laras. “Tetapi kemampuan ini harus terus dilatih.” Bima pun berlatih setiap senja. Bu Laras mengawasinya dari jauh dan sesekali memberi petunjuk. Lama-kelamaan, ia makin cepat menghindari ranting dan menangkap mangsa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kini Bima tidak lagi iri pada burung hantu. Ia sadar bahwa setiap makhluk memiliki kelebihan sendiri. Dengan percaya diri, ia terbang di tengah gelap malam."
+   }
+  ],
+  "pertanyaan": "Bagaimana perbedaan sifat tokoh-tokoh dalam cerita tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan sifat tokoh yang sesuai!",
+  "pernyataan": [
+   "Bu Laras sabar membimbing, sedangkan Bima pada awalnya merasa minder.",
+   "Bu Laras mudah marah pada yang muda, sedangkan Bima tekun berlatih.",
+   "Bima sempat iri pada burung hantu, sedangkan Bu Laras menghargai kelebihan yang dimiliki kelelawar."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cara mengenali sifat",
+    "langkah": "Pahami",
+    "ringkas": "Ucapan & perbuatan",
+    "narasi": "Sifat tokoh bisa dilihat dari ucapan, perbuatan, dan cara tokoh bersikap.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau kedua bagiannya, untuk tokoh pertama dan tokoh kedua, sesuai teks. Kalau satu bagian saja salah, pernyataannya salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = kedua sifat sesuai teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = ada bagian yang tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Sabar vs minder",
+    "narasi": "Pernyataan satu: Bu Laras sabar membimbing, sedangkan Bima pada awalnya merasa minder.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti Bu Laras sabar dan Bima minder di awal?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bu Laras berbicara dengan sabar. Bima merasa pasti tidak bisa terbang dengan baik, tanda ia kurang percaya diri.",
+      "tanda": [
+       {
+        "kutip": "katanya sabar",
+        "alat": "stabilo",
+        "label": "BU LARAS SABAR"
+       },
+       {
+        "kutip": "Pasti aku tidak bisa terbang dengan baik di tempat gelap.",
+        "alat": "stabilo",
+        "label": "BIMA MINDER"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagian sesuai. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "Bu Laras sabar, Bima minder"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Pemarah vs tekun",
+    "narasi": "Pernyataan dua: Bu Laras mudah marah pada yang muda, sedangkan Bima tekun berlatih.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana sikap Bu Laras dan Bima?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bima memang berlatih setiap senja. Tetapi Bu Laras tersenyum dan berbicara dengan sabar, bukan marah.",
+      "tanda": [
+       {
+        "kutip": "Bima pun berlatih setiap senja.",
+        "alat": "stabilo",
+        "label": "BIMA TEKUN"
+       },
+       {
+        "kutip": "katanya sabar",
+        "alat": "coret",
+        "label": "BUKAN PEMARAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagian tentang Bu Laras tidak sesuai. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Bu Laras sabar, bukan pemarah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Iri vs menghargai",
+    "narasi": "Pernyataan tiga: Bima sempat iri pada burung hantu, sedangkan Bu Laras menghargai kelebihan kelelawar.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti Bima iri dan Bu Laras menghargai kelebihan kelelawar?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bima mengaku iri pada burung hantu.",
+      "tanda": [
+       {
+        "kutip": "Aku iri pada burung hantu",
+        "alat": "stabilo",
+        "label": "BIMA IRI"
+       }
+      ]
+     },
+     {
+      "narasi": "Bu Laras menyebut mata kecil bukan masalah karena kelelawar punya cara lain untuk mengenali sekitar.",
+      "tanda": [
+       {
+        "kutip": "Mata kecil bukan masalah, Bima.",
+        "alat": "stabilo",
+        "label": "MENGHARGAI KELEBIHAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagian sesuai. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "Bima iri, Bu Laras menghargai"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu bagian benar saja",
+    "narasi": "Pernyataan dua menjebak.",
+    "butir": [
+     {
+      "narasi": "Bagian kedua, Bima tekun berlatih, memang benar. Tetapi bagian tentang Bu Laras salah."
+     },
+     {
+      "narasi": "Satu bagian salah sudah membuat seluruh pernyataan salah.",
+      "tulis": [
+       {
+        "teks": "✗ satu bagian benar → pernyataan benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kedua bagian harus benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bukti dari ucapan & perbuatan",
+    "narasi": "Jadi jawabannya: benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbedaan watak tokoh. Tipsnya, cari bukti dari ucapan dan perbuatan setiap tokoh, lalu periksa kedua bagian pernyataan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · B",
+        "warna": "biru"
+       },
+       "Konsep: watak tokoh",
+       {
+        "teks": "Tips: cek kedua bagian pernyataan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

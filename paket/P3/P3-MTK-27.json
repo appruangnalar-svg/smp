@@ -1,0 +1,1617 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-27",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Panen Jagung Kelompok Tani",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth tinggal di Jayapura dan Dimas tinggal di Malang. Keduanya membina kelompok tani jagung. Setiap kelompok terdiri atas lima petani. Ruth membina Kelompok Jayapura, dan Dimas membina Kelompok Malang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah musim panen, hasil panen jagung setiap petani dicatat dalam satuan kuintal. Hasilnya ditampilkan pada diagram batang berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 470'><rect width='900' height='470' fill='#F0FDF4'/><text x='480' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>HASIL PANEN JAGUNG TIAP PETANI</text><line x1='90' y1='370' x2='880' y2='370' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='320' x2='880' y2='320' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='328' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='270' x2='880' y2='270' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='278' font-size='22' text-anchor='end' fill='#475569'>20</text><line x1='90' y1='220' x2='880' y2='220' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='228' font-size='22' text-anchor='end' fill='#475569'>30</text><line x1='90' y1='170' x2='880' y2='170' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='178' font-size='22' text-anchor='end' fill='#475569'>40</text><line x1='90' y1='120' x2='880' y2='120' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='128' font-size='22' text-anchor='end' fill='#475569'>50</text><line x1='90' y1='70' x2='880' y2='70' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='78' font-size='22' text-anchor='end' fill='#475569'>60</text><g id='j1'><rect x='100' y='150' width='50' height='220' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='125' y='142' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>44</text></g><text x='125' y='398' font-size='22' text-anchor='middle' fill='#374151'>J1</text><g id='j2'><rect x='176' y='90' width='50' height='280' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='201' y='82' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>56</text></g><text x='201' y='398' font-size='22' text-anchor='middle' fill='#374151'>J2</text><g id='j3'><rect x='252' y='130' width='50' height='240' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='277' y='122' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>48</text></g><text x='277' y='398' font-size='22' text-anchor='middle' fill='#374151'>J3</text><g id='j4'><rect x='328' y='70' width='50' height='300' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='353' y='62' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>60</text></g><text x='353' y='398' font-size='22' text-anchor='middle' fill='#374151'>J4</text><g id='j5'><rect x='404' y='160' width='50' height='210' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='429' y='152' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>42</text></g><text x='429' y='398' font-size='22' text-anchor='middle' fill='#374151'>J5</text><g id='m1'><rect x='480' y='120' width='50' height='250' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='505' y='112' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>50</text></g><text x='505' y='398' font-size='22' text-anchor='middle' fill='#374151'>M1</text><g id='m2'><rect x='556' y='135' width='50' height='235' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='581' y='127' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>47</text></g><text x='581' y='398' font-size='22' text-anchor='middle' fill='#374151'>M2</text><g id='m3'><rect x='632' y='110' width='50' height='260' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='657' y='102' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>52</text></g><text x='657' y='398' font-size='22' text-anchor='middle' fill='#374151'>M3</text><g id='m4'><rect x='708' y='125' width='50' height='245' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='733' y='117' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>49</text></g><text x='733' y='398' font-size='22' text-anchor='middle' fill='#374151'>M4</text><g id='m5'><rect x='784' y='110' width='50' height='260' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='809' y='102' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>52</text></g><text x='809' y='398' font-size='22' text-anchor='middle' fill='#374151'>M5</text><text x='277' y='436' font-size='24' font-weight='700' text-anchor='middle' fill='#047857'>Kelompok Jayapura</text><text x='657' y='436' font-size='24' font-weight='700' text-anchor='middle' fill='#B45309'>Kelompok Malang</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Panen (kuintal)</text><rect id='kelompok-jayapura' x='92' y='60' width='370' height='320' fill='none'/><rect id='kelompok-malang' x='472' y='60' width='370' height='320' fill='none'/></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Ruth dan Dimas membandingkan kedua kelompok dengan memakai rata-rata dan jangkauan hasil panen. Pilih DUA pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rata-rata hasil panen Kelompok Jayapura lebih tinggi daripada Kelompok Malang."
+   },
+   {
+    "huruf": "B",
+    "teks": "Jangkauan Kelompok Malang lebih besar daripada Kelompok Jayapura, sehingga hasil panennya lebih bervariasi."
+   },
+   {
+    "huruf": "C",
+    "teks": "Kedua kelompok memiliki rata-rata yang sama, tetapi hasil panen Kelompok Malang lebih merata."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika seorang petani dengan hasil panen 62 kuintal bergabung ke Kelompok Malang, rata-rata kelompok itu menjadi 52 kuintal dan jangkauannya menjadi 15 kuintal."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang dibandingkan?",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan rata-rata dan jangkauan",
+    "narasi": "Kita pahami dulu tugasnya.",
+    "butir": [
+     {
+      "narasi": "Kedua kelompok dibandingkan dengan dua ukuran. Rata-rata menunjukkan pusat data, jangkauan menunjukkan seberapa tersebar data.",
+      "tanda": [
+       {
+        "kutip": "rata-rata dan jangkauan",
+        "alat": "garis",
+        "label": "DUA UKURAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "rata-rata = pusat data",
+        "warna": "biru"
+       },
+       {
+        "teks": "jangkauan kecil = data lebih merata",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Datanya ada di diagram. Satu kelompok berisi lima petani, dan angkanya dalam kuintal.",
+      "tanda": [
+       {
+        "svg": "kelompok-jayapura",
+        "alat": "sorot",
+        "label": "JAYAPURA"
+       },
+       {
+        "svg": "kelompok-malang",
+        "alat": "sorot",
+        "label": "MALANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita diminta memilih dua pernyataan yang benar. Jadi setiap opsi harus kita periksa.",
+      "tanda": [
+       {
+        "kutip": "DUA pernyataan yang benar",
+        "alat": "lingkar",
+        "label": "PILIH DUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata Jayapura",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah lalu bagi",
+    "narasi": "Kita mulai dari Kelompok Jayapura.",
+    "butir": [
+     {
+      "narasi": "Diketahui: setiap kelompok terdiri atas lima petani.",
+      "tanda": [
+       {
+        "svg": "kelompok-jayapura",
+        "alat": "sorot",
+        "label": "JAYAPURA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "banyak petani = 5",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "lima petani"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Ditanya: berapa rata-rata Kelompok Jayapura?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata Jayapura = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura"
+      }
+     },
+     {
+      "narasi": "Rata-rata sama dengan jumlah dibagi banyak data.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "rata-rata = jumlah ÷ banyak data"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura"
+      }
+     },
+     {
+      "narasi": "Jumlahkan bertahap. Tiga petani pertama: empat puluh empat tambah lima puluh enam tambah empat puluh delapan, hasilnya seratus empat puluh delapan.",
+      "tanda": [
+       {
+        "svg": "j1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "j2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "j3",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Petani 1–3",
+        "teks": "44 + 56 + 48 = 148",
+        "dari": [
+         {
+          "angka": "44",
+          "svg": "j1"
+         },
+         {
+          "angka": "56",
+          "svg": "j2"
+         },
+         {
+          "angka": "48",
+          "svg": "j3"
+         }
+        ],
+        "hasil": {
+         "angka": "148",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "sorot": [
+        0,
+        1,
+        2
+       ],
+       "sudah": [],
+       "total": "148"
+      }
+     },
+     {
+      "narasi": "Tambahkan dua petani terakhir: seratus empat puluh delapan tambah enam puluh tambah empat puluh dua, hasilnya dua ratus lima puluh.",
+      "tanda": [
+       {
+        "svg": "j4",
+        "alat": "sorot"
+       },
+       {
+        "svg": "j5",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Petani 4–5",
+        "teks": "148 + 60 + 42 = 250",
+        "dari": [
+         {
+          "angka": "148",
+          "hasil": "h1"
+         },
+         {
+          "angka": "60",
+          "svg": "j4"
+         },
+         {
+          "angka": "42",
+          "svg": "j5"
+         }
+        ],
+        "hasil": {
+         "angka": "250",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "sorot": [
+        3,
+        4
+       ],
+       "sudah": [
+        0,
+        1,
+        2
+       ],
+       "total": "250"
+      }
+     },
+     {
+      "narasi": "Dibagi lima, rata-ratanya lima puluh kuintal.",
+      "tulis": [
+       {
+        "label": "③ Rata-rata",
+        "teks": "250 : 5 = 50",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "h2"
+         },
+         {
+          "angka": "5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "rata": 50
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata Kelompok Jayapura lima puluh kuintal.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata Jayapura = 50",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "rata": 50,
+       "tunda": -5
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata Malang",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah lalu bagi",
+    "narasi": "Sekarang Kelompok Malang.",
+    "butir": [
+     {
+      "narasi": "Diketahui: setiap kelompok terdiri atas lima petani.",
+      "tanda": [
+       {
+        "svg": "kelompok-malang",
+        "alat": "sorot",
+        "label": "MALANG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "banyak petani = 5",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "lima petani"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Ditanya: berapa rata-rata Kelompok Malang?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata Malang = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang"
+      }
+     },
+     {
+      "narasi": "Rata-rata sama dengan jumlah dibagi banyak data.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "rata-rata = jumlah ÷ banyak data"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang"
+      }
+     },
+     {
+      "narasi": "Jumlahkan bertahap. Tiga petani pertama: lima puluh tambah empat puluh tujuh tambah lima puluh dua, hasilnya seratus empat puluh sembilan.",
+      "tanda": [
+       {
+        "svg": "m1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "m2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "m3",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Petani 1–3",
+        "teks": "50 + 47 + 52 = 149",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "m1"
+         },
+         {
+          "angka": "47",
+          "svg": "m2"
+         },
+         {
+          "angka": "52",
+          "svg": "m3"
+         }
+        ],
+        "hasil": {
+         "angka": "149",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "sorot": [
+        0,
+        1,
+        2
+       ],
+       "sudah": [],
+       "total": "149"
+      }
+     },
+     {
+      "narasi": "Tambahkan dua petani terakhir: seratus empat puluh sembilan tambah empat puluh sembilan tambah lima puluh dua, hasilnya dua ratus lima puluh.",
+      "tanda": [
+       {
+        "svg": "m4",
+        "alat": "sorot"
+       },
+       {
+        "svg": "m5",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Petani 4–5",
+        "teks": "149 + 49 + 52 = 250",
+        "dari": [
+         {
+          "angka": "149",
+          "hasil": "h1"
+         },
+         {
+          "angka": "49",
+          "svg": "m4"
+         },
+         {
+          "angka": "52",
+          "svg": "m5"
+         }
+        ],
+        "hasil": {
+         "angka": "250",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "sorot": [
+        3,
+        4
+       ],
+       "sudah": [
+        0,
+        1,
+        2
+       ],
+       "total": "250"
+      }
+     },
+     {
+      "narasi": "Dibagi lima, rata-ratanya lima puluh kuintal.",
+      "tulis": [
+       {
+        "label": "③ Rata-rata",
+        "teks": "250 : 5 = 50",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "h2"
+         },
+         {
+          "angka": "5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "rata": 50
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata Kelompok Malang lima puluh kuintal.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata Malang = 50",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "rata": 50,
+       "tunda": -5
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jangkauan kedua kelompok",
+    "langkah": "Hitung",
+    "ringkas": "Terbesar dikurangi terkecil",
+    "narasi": "Terakhir, kita hitung jangkauan tiap kelompok.",
+    "butir": [
+     {
+      "narasi": "Diketahui: Kelompok Jayapura, terbesar enam puluh dan terkecil empat puluh dua.",
+      "tanda": [
+       {
+        "svg": "j4",
+        "alat": "sorot",
+        "label": "TERBESAR"
+       },
+       {
+        "svg": "j5",
+        "alat": "sorot",
+        "label": "TERKECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Jayapura: terbesar = 60 ; terkecil = 42",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "j4"
+         },
+         {
+          "angka": "42",
+          "svg": "j5"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "60",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "42",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "jangkauan": [
+        "maks",
+        "min"
+       ]
+      }
+     },
+     {
+      "narasi": "Kelompok Malang, terbesar lima puluh dua dan terkecil empat puluh tujuh.",
+      "tanda": [
+       {
+        "svg": "m3",
+        "alat": "sorot",
+        "label": "TERBESAR"
+       },
+       {
+        "svg": "m2",
+        "alat": "sorot",
+        "label": "TERKECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Malang: terbesar = 52 ; terkecil = 47",
+        "dari": [
+         {
+          "angka": "52",
+          "svg": "m3"
+         },
+         {
+          "angka": "47",
+          "svg": "m2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "52",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "47",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "jangkauan": [
+        "maks",
+        "min"
+       ]
+      }
+     },
+     {
+      "narasi": "Ditanya: berapa jangkauan masing-masing kelompok?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jangkauan tiap kelompok = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jangkauan sama dengan nilai terbesar dikurangi nilai terkecil.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "jangkauan = terbesar − terkecil"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jayapura: enam puluh dikurangi empat puluh dua, hasilnya delapan belas.",
+      "tulis": [
+       {
+        "label": "① Jayapura",
+        "teks": "60 − 42 = 18",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "42",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "judul": "Jayapura",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Malang: lima puluh dua dikurangi empat puluh tujuh, hasilnya lima.",
+      "tulis": [
+       {
+        "label": "② Malang",
+        "teks": "52 − 47 = 5",
+        "dari": [
+         {
+          "angka": "52",
+          "hasil": "d3"
+         },
+         {
+          "angka": "47",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jadi jangkauan Malang lima, jauh lebih kecil daripada Jayapura yang delapan belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Malang 5 < Jayapura 18",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h2"
+         },
+         {
+          "angka": "18",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "judul": "Malang",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Jayapura lebih tinggi?",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, rata-rata Kelompok Jayapura lebih tinggi daripada Kelompok Malang. Kita bandingkan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: rata-rata Kelompok Jayapura lima puluh kuintal.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "rata-rata Jayapura = 50",
+        "hasil": {
+         "angka": "50",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata Kelompok Malang juga lima puluh kuintal.",
+      "tulis": [
+       {
+        "teks": "rata-rata Malang = 50",
+        "hasil": {
+         "angka": "50",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "Jayapura > Malang ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh sama dengan lima puluh. Rata-ratanya sama, jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "rata-rata sama, 50 kuintal"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "50 = 50 → sama → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d1"
+         },
+         {
+          "angka": "50",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Malang lebih bervariasi?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, jangkauan Kelompok Malang lebih besar sehingga hasilnya lebih bervariasi. Kita cek jangkauannya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: jangkauan Kelompok Jayapura delapan belas kuintal.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jangkauan Jayapura = 18",
+        "hasil": {
+         "angka": "18",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan Kelompok Malang lima kuintal.",
+      "tulis": [
+       {
+        "teks": "jangkauan Malang = 5",
+        "hasil": {
+         "angka": "5",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "Malang > Jayapura ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima lebih kecil dari delapan belas. Jadi opsi B salah, premisnya keliru.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "jangkauan Malang lebih kecil"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "5 < 18 → Malang lebih kecil → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "18",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Sama rata-rata, Malang merata?",
+    "narasi": "Berikutnya opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, rata-rata sama, tetapi hasil panen Kelompok Malang lebih merata. Kita cek dua hal.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: rata-rata kedua kelompok sama, yaitu lima puluh kuintal.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "rata-rata kedua kelompok = 50",
+        "hasil": {
+         "angka": "50",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan Jayapura delapan belas, jangkauan Malang lima.",
+      "tulis": [
+       {
+        "teks": "jangkauan Jayapura = 18 ; Malang = 5",
+        "hasil": [
+         {
+          "angka": "18",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata sama, Malang lebih merata ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan kecil berarti data lebih rapat. Lima lebih kecil dari delapan belas, jadi Malang lebih merata.",
+      "tulis": [
+       {
+        "label": "① Sebaran",
+        "teks": "5 < 18 → Malang lebih rapat",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d3"
+         },
+         {
+          "angka": "18",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua hal terbukti. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "rata-rata sama, Malang lebih merata"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata sama ; Malang lebih merata → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Tambah petani enam puluh dua",
+    "narasi": "Terakhir opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, kalau petani dengan enam puluh dua kuintal bergabung ke Kelompok Malang, rata-ratanya lima puluh dua dan jangkauannya lima belas. Kita hitung keduanya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: jumlah lama dua ratus lima puluh, dan nilai terkecil empat puluh tujuh.",
+      "tanda": [
+       {
+        "svg": "m2",
+        "alat": "sorot",
+        "label": "TERKECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah lama = 250 ; terkecil = 47",
+        "dari": [
+         {
+          "angka": "47",
+          "svg": "m2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "250",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "47",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Petani lama lima orang, petani baru enam puluh dua kuintal.",
+      "tulis": [
+       {
+        "teks": "banyak lama = 5 ; petani baru = 62",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "lima petani"
+         },
+         {
+          "angka": "62",
+          "opsi": "D"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "62",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata baru dan jangkauan baru = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah baru: dua ratus lima puluh ditambah enam puluh dua, hasilnya tiga ratus dua belas.",
+      "tulis": [
+       {
+        "label": "① Jumlah baru",
+        "teks": "250 + 62 = 312",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "d1"
+         },
+         {
+          "angka": "62",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "312",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak petani sekarang lima ditambah satu, hasilnya enam.",
+      "tulis": [
+       {
+        "label": "② Banyak baru",
+        "teks": "5 + 1 = 6",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d3"
+         },
+         {
+          "angka": "1",
+          "kutip": "seorang petani"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rata-rata baru: tiga ratus dua belas dibagi enam, hasilnya lima puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Rata-rata baru",
+        "teks": "312 : 6 = 52",
+        "dari": [
+         {
+          "angka": "312",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "52",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai terbesar sekarang enam puluh dua. Jangkauan baru: enam puluh dua dikurangi empat puluh tujuh, hasilnya lima belas.",
+      "tulis": [
+       {
+        "label": "④ Jangkauan baru",
+        "teks": "62 − 47 = 15",
+        "dari": [
+         {
+          "angka": "62",
+          "hasil": "d4"
+         },
+         {
+          "angka": "47",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya cocok dengan opsi D. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "rata-rata 52, jangkauan 15"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "52 dan 15 cocok → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "52",
+          "hasil": "h3"
+         },
+         {
+          "angka": "15",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Rata-rata sama belum berarti sama",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menganggap dua kelompok sama persis karena rata-ratanya sama, atau mengira jangkauan besar berarti data merata.",
+      "tulis": [
+       {
+        "teks": "✗ rata-rata sama → data sama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✗ jangkauan besar = merata",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal jangkauan kecil yang berarti data rapat.",
+      "tulis": [
+       {
+        "teks": "✓ jangkauan kecil = lebih merata",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung rata-rata, lalu jangkauan",
+    "narasi": "Jadi jawabannya C dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rata-rata menunjukkan pusat data, jangkauan menunjukkan sebaran. Tipsnya, hitung dua-duanya sebelum membandingkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: rata-rata = pusat, jangkauan = sebaran",
+       {
+        "teks": "Tips: hitung rata-rata dan jangkauan dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

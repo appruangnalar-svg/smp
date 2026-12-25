@@ -1,0 +1,274 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-12",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 12,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Ketepatan ilustrasi dengan isi teks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Ayo Pilah Sampah dari Rumah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ayo Pilah Sampah dari Rumah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teman-teman, pernahkah kalian membuang kulit pisang, botol plastik, dan kaleng ke satu tempat sampah? Cara itu terlihat praktis. Namun, sampah yang tercampur dapat menimbulkan masalah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 1: Situasi awal</text><g id='g1-tong'><path d='M250 210 L650 210 L610 430 L290 430 Z' fill='#cfe3f0' stroke='#333' stroke-width='4'/><text x='450' y='340' font-size='30' text-anchor='middle'>satu tempat sampah</text></g><g id='g1-pisang'><path d='M290 140 Q310 215 380 208 Q340 185 320 135 Z' fill='#f2cc30' stroke='#333' stroke-width='3'/><text x='250' y='105' font-size='28' text-anchor='middle'>kulit pisang</text></g><g id='g1-botol'><rect x='425' y='135' width='50' height='75' rx='12' fill='#bfe8ff' stroke='#333' stroke-width='3'/><rect x='438' y='118' width='24' height='18' fill='#2a6fdb'/><text x='450' y='105' font-size='28' text-anchor='middle'>botol plastik</text></g><g id='g1-kaleng'><rect x='540' y='145' width='60' height='65' rx='6' fill='#c9c9c9' stroke='#333' stroke-width='3'/><ellipse cx='570' cy='145' rx='30' ry='9' fill='#eee' stroke='#333' stroke-width='3'/><text x='650' y='105' font-size='28' text-anchor='middle'>kaleng</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah organik berasal dari makhluk hidup, misalnya sisa sayur, kulit buah, dan daun kering. Sampah jenis ini mudah membusuk. Sampah anorganik umumnya berasal dari bahan buatan pabrik, misalnya botol plastik dan kaleng. Sampah jenis ini sangat lama terurai. Karena sifatnya berbeda, keduanya perlu ditangani dengan cara berbeda."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Apa akibatnya jika keduanya disatukan? Sisa makanan yang membusuk menimbulkan bau dan mengundang lalat. Botol dan kaleng pun ikut kotor. Akibatnya, barang yang masih bisa didaur ulang menjadi sulit dimanfaatkan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 2: Akibatnya</text><g id='g2-tong'><path d='M250 210 L650 210 L610 430 L290 430 Z' fill='#cfe3f0' stroke='#333' stroke-width='4'/><text x='450' y='340' font-size='30' text-anchor='middle'>satu tempat sampah</text></g><g id='g2-pisang'><path d='M290 140 Q310 215 380 208 Q340 185 320 135 Z' fill='#6b4a1f' stroke='#333' stroke-width='3'/><text x='250' y='105' font-size='28' text-anchor='middle'>pisang busuk</text></g><g id='g2-botol'><rect x='425' y='135' width='50' height='75' rx='12' fill='#bfe8ff' stroke='#333' stroke-width='3'/><rect x='438' y='118' width='24' height='18' fill='#2a6fdb'/><circle cx='442' cy='165' r='11' fill='#7a5522'/><circle cx='462' cy='192' r='8' fill='#7a5522'/><text x='450' y='105' font-size='28' text-anchor='middle'>botol kotor</text></g><g id='g2-kaleng'><rect x='540' y='145' width='60' height='65' rx='6' fill='#c9c9c9' stroke='#333' stroke-width='3'/><ellipse cx='570' cy='145' rx='30' ry='9' fill='#eee' stroke='#333' stroke-width='3'/><circle cx='560' cy='175' r='11' fill='#7a5522'/><circle cx='583' cy='195' r='8' fill='#7a5522'/><text x='660' y='105' font-size='28' text-anchor='middle'>kaleng kotor</text></g><g id='g2-lalat'><ellipse cx='710' cy='190' rx='14' ry='9' fill='#222'/><ellipse cx='705' cy='178' rx='9' ry='6' fill='#ddd' stroke='#333'/><ellipse cx='770' cy='250' rx='14' ry='9' fill='#222'/><ellipse cx='765' cy='238' rx='9' ry='6' fill='#ddd' stroke='#333'/><ellipse cx='700' cy='285' rx='14' ry='9' fill='#222'/><ellipse cx='695' cy='273' rx='9' ry='6' fill='#ddd' stroke='#333'/><text x='760' y='340' font-size='30' text-anchor='middle'>lalat</text></g><g id='g2-bau'><path d='M140 320 q-30 -30 0 -60 q30 -30 0 -60 M200 320 q-30 -30 0 -60 q30 -30 0 -60' fill='none' stroke='#5a8f29' stroke-width='6'/><text x='170' y='370' font-size='30' text-anchor='middle'>bau</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebaliknya, sampah yang dipilah lebih mudah diolah. Sampah organik dapat dijadikan kompos untuk menyuburkan tanaman. Botol plastik dan kaleng yang bersih dapat disetorkan ke bank sampah untuk didaur ulang. Dengan begitu, sampah yang dibuang ke tempat pembuangan akhir dapat berkurang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Caranya tidak sulit. Sediakan dua tempat sampah, lalu beri tulisan Organik dan Anorganik. Kosongkan dan bilas botol serta kaleng sebelum membuangnya. Letakkan kedua tempat sampah di dekat dapur agar mudah dijangkau. Ajak juga seluruh anggota keluarga untuk melakukan hal yang sama. Kebiasaan ini bisa kita lakukan setiap hari. Ayo, mulai pilah sampah dari rumah hari ini! Lingkungan yang bersih berawal dari kebiasaan kita."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap penilaian berikut tentang ketepatan ilustrasi dengan isi teks!",
+  "pernyataan": [
+   "Gambar 1 tepat untuk paragraf pertama karena menunjukkan kulit pisang, botol plastik, dan kaleng dalam satu tempat sampah.",
+   "Gambar 2 tepat untuk paragraf ketiga karena menunjukkan bau, lalat, serta botol dan kaleng yang kotor.",
+   "Gambar 2 tepat untuk ajakan pada paragraf kelima karena menunjukkan sampah sudah dipisahkan menurut jenisnya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Cocokkan gambar dan teks",
+    "narasi": "Pembahasan soal nomor dua belas. Baca setiap penilaiannya dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti Benar dan Salah",
+    "langkah": "Pahami",
+    "ringkas": "Gambar harus cocok teks",
+    "narasi": "Kita pahami dulu arti kedua pilihan.",
+    "butir": [
+     {
+      "narasi": "Benar berarti penilaiannya cocok dengan gambar dan teks. Salah berarti ada bagian yang tidak cocok.",
+      "tulis": [
+       "BENAR = cocok dengan gambar dan teks",
+       "SALAH = ada yang tidak cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Cek paragraf pertama",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "narasi": "Apakah Gambar satu sesuai dengan paragraf pertama?",
+    "butir": [
+     {
+      "narasi": "Paragraf pertama menyebut kulit pisang, botol plastik, dan kaleng dalam satu tempat sampah.",
+      "tanda": [
+       {
+        "kutip": "membuang kulit pisang, botol plastik, dan kaleng ke satu tempat sampah",
+        "alat": "stabilo",
+        "label": "ISI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga benda itu tampak pada Gambar satu, di atas satu tempat sampah. Jadi pernyataan pertama benar.",
+      "tanda": [
+       {
+        "svg": "g1-tong",
+        "alat": "sorot",
+        "label": "COCOK"
+       },
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "benda dan tempat sesuai"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Cek paragraf ketiga",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "narasi": "Apakah Gambar dua sesuai dengan paragraf ketiga?",
+    "butir": [
+     {
+      "narasi": "Teks menyebut bau, lalat, serta botol dan kaleng yang ikut kotor.",
+      "tanda": [
+       {
+        "kutip": "menimbulkan bau dan mengundang lalat. Botol dan kaleng pun ikut kotor.",
+        "alat": "stabilo",
+        "label": "ISI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Bau dan lalat tampak pada gambar.",
+      "tanda": [
+       {
+        "svg": "g2-bau",
+        "alat": "sorot",
+        "label": "BAU"
+       },
+       {
+        "svg": "g2-lalat",
+        "alat": "sorot",
+        "label": "LALAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Botol dan kalengnya juga bernoda. Jadi pernyataan kedua benar.",
+      "tanda": [
+       {
+        "svg": "g2-botol",
+        "alat": "sorot",
+        "label": "KOTOR"
+       },
+       {
+        "svg": "g2-kaleng",
+        "alat": "sorot",
+        "label": "KOTOR"
+       },
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "semua akibat tampak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cek paragraf kelima",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "narasi": "Apakah Gambar dua menunjukkan sampah sudah dipisahkan?",
+    "butir": [
+     {
+      "narasi": "Paragraf kelima mengajak kita menyediakan dua tempat sampah dengan tulisan berbeda.",
+      "tanda": [
+       {
+        "kutip": "Sediakan dua tempat sampah, lalu beri tulisan Organik dan Anorganik.",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar dua hanya punya satu tempat sampah, dan isinya masih tercampur. Jadi pernyataan ketiga salah.",
+      "tanda": [
+       {
+        "svg": "g2-tong",
+        "alat": "sorot",
+        "label": "MASIH TERCAMPUR"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "belum dipilah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Topik sama belum cocok",
+    "narasi": "Gambar dengan topik sama belum tentu tepat.",
+    "butir": [
+     {
+      "narasi": "Gambar dua memang tentang sampah. Namun, ia menunjukkan akibat sampah tercampur, bukan cara memilahnya.",
+      "tulis": [
+       {
+        "teks": "✗ sama-sama sampah, pasti cocok",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan detail gambar dengan teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Benar, Salah",
+    "narasi": "Jadi jawabannya benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan ilustrasi. Tipsnya, cari setiap detail teks di dalam gambar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Benar, Salah",
+        "warna": "biru"
+       },
+       "Konsep: ketepatan ilustrasi dan teks",
+       {
+        "teks": "Tips: cocokkan detail satu per satu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

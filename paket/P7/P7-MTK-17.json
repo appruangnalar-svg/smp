@@ -1,0 +1,455 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-17",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Memilih Alas dan Tutup",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan rancangan jaring-jaring tabung berikut! Persegi panjang adalah selimut tabung. Keempat lingkaran sama besar. Keliling setiap lingkaran sama dengan panjang sisi atas persegi panjang. Sisi atas lebih panjang daripada sisi samping. Dua lingkaran akan dipakai, sedangkan dua lingkaran lainnya dibuang."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 740 560\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"selimut\" x=\"150\" y=\"190\" width=\"440\" height=\"200\" fill=\"#fff3d6\"/><line id=\"sisi-atas\" x1=\"150\" y1=\"190\" x2=\"590\" y2=\"190\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"sisi-bawah\" x1=\"150\" y1=\"390\" x2=\"590\" y2=\"390\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"sisi-kiri\" x1=\"150\" y1=\"190\" x2=\"150\" y2=\"390\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"sisi-kanan\" x1=\"590\" y1=\"190\" x2=\"590\" y2=\"390\" stroke=\"#111111\" stroke-width=\"4\"/><circle id=\"lingkaran-1\" cx=\"240\" cy=\"120\" r=\"70\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><circle id=\"lingkaran-2\" cx=\"80\" cy=\"290\" r=\"70\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><circle id=\"lingkaran-3\" cx=\"660\" cy=\"290\" r=\"70\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><circle id=\"lingkaran-4\" cx=\"500\" cy=\"460\" r=\"70\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><text id=\"nomor-1\" x=\"240\" y=\"132\" font-size=\"34\" text-anchor=\"middle\">1</text><text id=\"nomor-2\" x=\"80\" y=\"302\" font-size=\"34\" text-anchor=\"middle\">2</text><text id=\"nomor-3\" x=\"660\" y=\"302\" font-size=\"34\" text-anchor=\"middle\">3</text><text id=\"nomor-4\" x=\"500\" y=\"472\" font-size=\"34\" text-anchor=\"middle\">4</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Agar terbentuk tabung tertutup, lingkaran yang harus dipakai sebagai alas dan tutup adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "lingkaran 1 dan lingkaran 2"
+   },
+   {
+    "huruf": "B",
+    "teks": "lingkaran 2 dan lingkaran 3"
+   },
+   {
+    "huruf": "C",
+    "teks": "lingkaran 3 dan lingkaran 4"
+   },
+   {
+    "huruf": "D",
+    "teks": "lingkaran 1 dan lingkaran 4"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami rancangannya",
+    "langkah": "Pahami",
+    "ringkas": "Perhatikan keliling lingkaran",
+    "narasi": "Kita pahami dulu informasinya.",
+    "butir": [
+     {
+      "narasi": "Keliling lingkaran sama dengan panjang sisi atas. Sisi atas lebih panjang daripada sisi samping.",
+      "tanda": [
+       {
+        "kutip": "Keliling setiap lingkaran sama dengan panjang sisi atas persegi panjang",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "Sisi atas lebih panjang daripada sisi samping",
+        "alat": "garis",
+        "label": "PENTING"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah dua lingkaran untuk menjadi alas dan tutup tabung.",
+      "tanda": [
+       {
+        "kutip": "lingkaran yang harus dipakai sebagai alas dan tutup",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       "Tabung tertutup = selimut + alas + tutup"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Gulung selimutnya",
+    "langkah": "Gulung",
+    "ringkas": "Cari letak mulut tabung",
+    "narasi": "Kita bayangkan selimutnya digulung.",
+    "butir": [
+     {
+      "narasi": "Sisi bawah sama panjang dengan sisi atas. Hanya kedua sisi itu yang sepanjang keliling lingkaran. Jadi, keduanya melengkung menjadi dua mulut tabung.",
+      "tanda": [
+       {
+        "svg": "sisi-atas",
+        "alat": "sorot",
+        "label": "MULUT ATAS"
+       },
+       {
+        "svg": "sisi-bawah",
+        "alat": "sorot",
+        "label": "MULUT BAWAH"
+       }
+      ],
+      "tulis": [
+       "Mulut tabung: sisi atas dan sisi bawah"
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-tabung-pilih",
+       "lipat": [
+        0,
+        0.5
+       ]
+      }
+     },
+     {
+      "narasi": "Mulut atas ditutup oleh lingkaran yang menempel di sisi atas. Itu adalah lingkaran satu.",
+      "tanda": [
+       {
+        "svg": "lingkaran-1",
+        "alat": "sorot",
+        "label": "ATAS"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Atas",
+        "teks": "lingkaran 1",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "nomor-1"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-tabung-pilih",
+       "lipat": [
+        0.5,
+        0.85
+       ]
+      }
+     },
+     {
+      "narasi": "Mulut bawah ditutup oleh lingkaran yang menempel di sisi bawah. Itu adalah lingkaran empat.",
+      "tanda": [
+       {
+        "svg": "lingkaran-4",
+        "alat": "sorot",
+        "label": "BAWAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Bawah",
+        "teks": "lingkaran 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "nomor-4"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-tabung-pilih",
+       "lipat": [
+        0.85,
+        1
+       ],
+       "bawah": true
+      }
+     },
+     {
+      "narasi": "Sisi kiri dan sisi kanan saling menempel menjadi sambungan selimut. Jadi, lingkaran dua dan tiga tidak berada di mulut tabung.",
+      "tanda": [
+       {
+        "svg": "sisi-kiri",
+        "alat": "sorot",
+        "label": "SAMBUNGAN"
+       },
+       {
+        "svg": "sisi-kanan",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Samping",
+        "teks": "lingkaran 2 dan 3 tidak dipakai",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         },
+         {
+          "angka": "3",
+          "svg": "nomor-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Satu lingkaran salah tempat",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "narasi": "Bisakah lingkaran satu dan lingkaran dua dipakai?",
+    "butir": [
+     {
+      "narasi": "Lingkaran satu sudah tepat di sisi atas. Namun, lingkaran dua menempel di sisi kiri.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lingkaran-2",
+        "alat": "sorot",
+        "label": "SALAH TEMPAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi A salah. Mulut bawah tabung masih terbuka.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Lingkaran 2 di samping"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Berhadapan belum tentu cocok",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "narasi": "Bisakah lingkaran dua dan lingkaran tiga dipakai?",
+    "butir": [
+     {
+      "narasi": "Keduanya tampak berhadapan pada gambar. Namun, keduanya menempel di sisi samping yang akan menjadi sambungan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lingkaran-2",
+        "alat": "sorot",
+        "label": "DI SAMPING"
+       },
+       {
+        "svg": "lingkaran-3",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi B salah. Sisi samping terlalu pendek untuk mengelilingi lingkaran.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Keduanya di sisi samping"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Mulut atas terbuka",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "narasi": "Bisakah lingkaran tiga dan lingkaran empat dipakai?",
+    "butir": [
+     {
+      "narasi": "Lingkaran empat sudah tepat di sisi bawah. Namun, lingkaran tiga menempel di sisi kanan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lingkaran-3",
+        "alat": "sorot",
+        "label": "SALAH TEMPAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi C salah. Mulut atas tabung masih terbuka.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Lingkaran 3 di samping"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Atas dan bawah",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "narasi": "Bisakah lingkaran satu dan lingkaran empat dipakai?",
+    "butir": [
+     {
+      "narasi": "Lingkaran satu ada di sisi atas dan lingkaran empat ada di sisi bawah. Posisi kiri atau kanannya tidak harus sejajar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lingkaran-1",
+        "alat": "sorot",
+        "label": "TUTUP"
+       },
+       {
+        "svg": "lingkaran-4",
+        "alat": "sorot",
+        "label": "ALAS"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi D benar. Kedua mulut tabung tertutup.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Menutup kedua mulut tabung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tertipu posisi",
+    "narasi": "Kesalahan yang sering terjadi adalah memilih lingkaran yang tampak sejajar.",
+    "butir": [
+     {
+      "narasi": "Lingkaran dua dan tiga memang sejajar, tetapi menempel di sisi yang salah.",
+      "tulis": [
+       {
+        "teks": "✗ lingkaran 2 dan 3",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         },
+         {
+          "angka": "3",
+          "svg": "nomor-3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, cari sisi yang panjangnya sama dengan keliling lingkaran. Pilih satu lingkaran di setiap sisi itu.",
+      "tulis": [
+       {
+        "teks": "✓ lingkaran 1 dan 4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "nomor-1"
+         },
+         {
+          "angka": "4",
+          "svg": "nomor-4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lingkaran satu dan empat",
+    "narasi": "Jadi jawabannya D, lingkaran satu dan lingkaran empat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jaring-jaring tabung. Tipsnya, alas dan tutup menempel pada dua sisi berseberangan yang sepanjang keliling lingkaran.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · lingkaran 1 dan 4",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "1",
+          "opsi": "D"
+         },
+         {
+          "angka": "4",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: jaring-jaring tabung",
+       {
+        "teks": "Tips: cari sisi sepanjang keliling",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

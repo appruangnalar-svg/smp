@@ -136,23 +136,28 @@
       ]
      },
      {
-      "narasi": "Teks menyebut pohon Natal kecil di sudut ruang tamu. Teks juga menyebut Mama menata kue ke toples dan Kezia mengikat pita merah.",
+      "narasi": "Teks menyebut pohon Natal kecil di sudut ruang tamu.",
       "tanda": [
        {
         "kutip": "Di sudut ruang tamu berdiri pohon Natal kecil berhias bola-bola merah.",
         "alat": "stabilo",
         "label": "FAKTA"
-       },
-       {
-        "kutip": "Mama menata kue kacang ke dalam tiga toples, sedangkan Kezia membantu mengikat pita merah di tutupnya.",
-        "alat": "stabilo",
-        "label": "BUKTI"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Teks juga menyebut Mama menata kue ke toples dan Kezia mengikat pita merah.",
       "tulis": [
        {
         "teks": "gambar 1 = pohon + toples pita merah",
         "warna": "biru"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "Mama menata kue kacang ke dalam tiga toples, sedangkan Kezia membantu mengikat pita merah di tutupnya.",
+        "alat": "stabilo",
+        "label": "BUKTI"
        }
       ]
      },
@@ -207,7 +212,10 @@
       ]
      },
      {
-      "narasi": "Opsi B, pohon Natal kecil berhias bola-bola merah di gambar satu. Sesuai kalimat teks tentang pohon Natal di sudut ruang tamu.",
+      "narasi": "Opsi B, pohon Natal kecil berhias bola-bola merah di gambar satu."
+     },
+     {
+      "narasi": "Sesuai kalimat teks tentang pohon Natal di sudut ruang tamu.",
       "tanda": [
        {
         "opsi": "B",
@@ -246,7 +254,10 @@
     "narasi": "Opsi A paling menjebak.",
     "butir": [
      {
-      "narasi": "Pak Rahman memang ada di cerita dan di gambar dua. Tetapi ekspresinya tidak cocok, sebab di cerita dan di gambar beliau tersenyum, bukan murung.",
+      "narasi": "Pak Rahman memang ada di cerita dan di gambar dua."
+     },
+     {
+      "narasi": "Tetapi ekspresinya tidak cocok, sebab di cerita dan di gambar beliau tersenyum, bukan murung.",
       "tulis": [
        {
         "teks": "✗ tokoh ada di gambar → pasti cocok",

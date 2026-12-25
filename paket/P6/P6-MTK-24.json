@@ -1,0 +1,1120 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-24",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 24,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Tidak Mungkin",
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "judul": "Es Krim Setengah Bola",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nadia dari Kendari dan Galih dari Purwokerto membantu di sebuah kedai es krim. Wadah besar berbentuk setengah bola dan terisi penuh es krim. Es krim itu dibagikan ke cup yang juga berbentuk setengah bola. Ukuran semua wadah tampak pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 470\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"wadah-besar\"><path d=\"M30 170 A200 200 0 0 0 430 170 Z\" fill=\"#fbcfe8\" stroke=\"#9d174d\" stroke-width=\"3\"/><ellipse cx=\"230\" cy=\"170\" rx=\"200\" ry=\"24\" fill=\"#fff7fb\" stroke=\"#9d174d\" stroke-width=\"3\"/><line x1=\"230\" y1=\"170\" x2=\"430\" y2=\"170\" stroke=\"#1d4ed8\" stroke-width=\"4\"/></g><text x=\"330\" y=\"138\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1d4ed8\">r</text><text id=\"nama-besar\" x=\"230\" y=\"110\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Wadah besar</text><text id=\"r-besar\" x=\"230\" y=\"440\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">r = 12 cm</text><g id=\"wadah-sedang\"><path d=\"M490 170 A100 100 0 0 0 690 170 Z\" fill=\"#fde68a\" stroke=\"#9d174d\" stroke-width=\"3\"/><ellipse cx=\"590\" cy=\"170\" rx=\"100\" ry=\"12\" fill=\"#fff7fb\" stroke=\"#9d174d\" stroke-width=\"3\"/><line x1=\"590\" y1=\"170\" x2=\"690\" y2=\"170\" stroke=\"#1d4ed8\" stroke-width=\"4\"/></g><text x=\"640\" y=\"150\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1d4ed8\">r</text><text id=\"nama-sedang\" x=\"590\" y=\"110\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Cup sedang</text><text id=\"r-sedang\" x=\"590\" y=\"440\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">r = 6 cm</text><g id=\"wadah-kecil\"><path d=\"M740 170 A50 50 0 0 0 840 170 Z\" fill=\"#bbf7d0\" stroke=\"#9d174d\" stroke-width=\"3\"/><ellipse cx=\"790\" cy=\"170\" rx=\"50\" ry=\"6\" fill=\"#fff7fb\" stroke=\"#9d174d\" stroke-width=\"3\"/><line x1=\"790\" y1=\"170\" x2=\"840\" y2=\"170\" stroke=\"#1d4ed8\" stroke-width=\"4\"/></g><text x=\"815\" y=\"156\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1d4ed8\">r</text><text id=\"nama-kecil\" x=\"790\" y=\"110\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Cup kecil</text><text id=\"r-kecil\" x=\"790\" y=\"440\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">r = 3 cm</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Huruf r pada gambar menunjukkan jari-jari. Setiap cup diisi sampai penuh dan boleh dipakai berulang. Es krim tidak ada yang tumpah atau menyusut. Volume boleh ditulis dalam bentuk kelipatan π."
+   }
+  ],
+  "pertanyaan": "Galih ingin membagi seluruh es krim di wadah besar ke cup. Ia boleh memakai satu ukuran cup saja atau kedua ukuran. Tentukan Mungkin atau Tidak Mungkin untuk setiap pernyataan berikut!",
+  "pernyataan": [
+   "Semua es krim habis dan banyak cup kecil yang terisi tepat 20.",
+   "Semua es krim habis dan banyak seluruh cup yang terisi tepat 29.",
+   "Semua es krim habis dan banyak cup sedang yang terisi paling sedikit 9."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Arti kedua label",
+    "narasi": "Kita pahami dulu arti kedua label.",
+    "butir": [
+     {
+      "narasi": "Mungkin berarti ada minimal satu pembagian yang memenuhi semua syarat. Tidak mungkin berarti semua pembagian gagal.",
+      "tulis": [
+       "MUNGKIN = ada minimal 1 pembagian",
+       "TIDAK MUNGKIN = semua pembagian gagal"
+      ]
+     },
+     {
+      "narasi": "Semua es krim harus habis, dan setiap cup harus terisi penuh. Banyak cup harus bilangan bulat.",
+      "tanda": [
+       {
+        "kutip": "Setiap cup diisi sampai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "Semua es krim habis",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume cup kecil",
+    "langkah": "Hitung",
+    "ringkas": "Volume cup kecil",
+    "narasi": "Kita cari volume cup kecil. Wadah berbentuk setengah bola.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, jari-jari cup kecil adalah tiga sentimeter.",
+      "tanda": [
+       {
+        "svg": "r-kecil",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "r = 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "r-kecil"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "r",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3
+       ],
+       "satuan": "cm",
+       "nama": "Cup kecil"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu wadah.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume cup kecil = … π cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3
+       ],
+       "satuan": "cm",
+       "nama": "Cup kecil"
+      }
+     },
+     {
+      "narasi": "Volume bola adalah empat per tiga pi r pangkat tiga. Setengah bola berarti dua per tiga pi r pangkat tiga.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅔ × π × r × r × r"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3
+       ],
+       "satuan": "cm",
+       "nama": "Cup kecil"
+      }
+     },
+     {
+      "narasi": "Kalikan jari-jari dengan dirinya sendiri. Hasilnya sembilan.",
+      "tulis": [
+       {
+        "label": "① r × r",
+        "teks": "3 × 3 = 9",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "r"
+         },
+         {
+          "angka": "3",
+          "hasil": "r"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan sekali lagi dengan jari-jari. Hasilnya dua puluh tujuh.",
+      "tulis": [
+       {
+        "label": "② × r",
+        "teks": "9 × 3 = 27",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "a"
+         },
+         {
+          "angka": "3",
+          "hasil": "r"
+         }
+        ],
+        "hasil": {
+         "angka": "27",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi tiga. Hasilnya sembilan.",
+      "tulis": [
+       {
+        "label": "③ Bagi tiga",
+        "teks": "27 : 3 = 9",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dua. Hasilnya delapan belas.",
+      "tulis": [
+       {
+        "label": "④ Kali dua",
+        "teks": "9 × 2 = 18",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "c"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume cup kecil adalah delapan belas pi sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V cup kecil = 18π cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3
+       ],
+       "satuan": "cm",
+       "nama": "Cup kecil",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume cup sedang",
+    "langkah": "Hitung",
+    "ringkas": "Volume cup sedang",
+    "narasi": "Kita cari volume cup sedang. Wadah berbentuk setengah bola.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, jari-jari cup sedang adalah enam sentimeter.",
+      "tanda": [
+       {
+        "svg": "r-sedang",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "r = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "r-sedang"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "r",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6
+       ],
+       "satuan": "cm",
+       "nama": "Cup sedang"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu wadah.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume cup sedang = … π cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6
+       ],
+       "satuan": "cm",
+       "nama": "Cup sedang"
+      }
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅔ × π × r × r × r"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6
+       ],
+       "satuan": "cm",
+       "nama": "Cup sedang"
+      }
+     },
+     {
+      "narasi": "Kalikan jari-jari dengan dirinya sendiri. Hasilnya tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "① r × r",
+        "teks": "6 × 6 = 36",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "r"
+         },
+         {
+          "angka": "6",
+          "hasil": "r"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan sekali lagi dengan jari-jari. Hasilnya dua ratus enam belas.",
+      "tulis": [
+       {
+        "label": "② × r",
+        "teks": "36 × 6 = 216",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "a"
+         },
+         {
+          "angka": "6",
+          "hasil": "r"
+         }
+        ],
+        "hasil": {
+         "angka": "216",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi tiga. Hasilnya tujuh puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Bagi tiga",
+        "teks": "216 : 3 = 72",
+        "dari": [
+         {
+          "angka": "216",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "72",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dua. Hasilnya seratus empat puluh empat.",
+      "tulis": [
+       {
+        "label": "④ Kali dua",
+        "teks": "72 × 2 = 144",
+        "dari": [
+         {
+          "angka": "72",
+          "hasil": "c"
+         }
+        ],
+        "hasil": {
+         "angka": "144",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume cup sedang adalah seratus empat puluh empat pi sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V cup sedang = 144π cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "144",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6
+       ],
+       "satuan": "cm",
+       "nama": "Cup sedang",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume wadah besar",
+    "langkah": "Hitung",
+    "ringkas": "Volume wadah besar",
+    "narasi": "Kita cari volume wadah besar. Wadah berbentuk setengah bola.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, jari-jari wadah besar adalah dua belas sentimeter.",
+      "tanda": [
+       {
+        "svg": "r-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "r = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "r-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "r",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6,
+        12
+       ],
+       "satuan": "cm",
+       "nama": "Wadah besar"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu wadah.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume wadah besar = … π cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6,
+        12
+       ],
+       "satuan": "cm",
+       "nama": "Wadah besar"
+      }
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅔ × π × r × r × r"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6,
+        12
+       ],
+       "satuan": "cm",
+       "nama": "Wadah besar"
+      }
+     },
+     {
+      "narasi": "Kalikan jari-jari dengan dirinya sendiri. Hasilnya seratus empat puluh empat.",
+      "tulis": [
+       {
+        "label": "① r × r",
+        "teks": "12 × 12 = 144",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "r"
+         },
+         {
+          "angka": "12",
+          "hasil": "r"
+         }
+        ],
+        "hasil": {
+         "angka": "144",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan sekali lagi dengan jari-jari. Hasilnya seribu tujuh ratus dua puluh delapan.",
+      "tulis": [
+       {
+        "label": "② × r",
+        "teks": "144 × 12 = 1.728",
+        "dari": [
+         {
+          "angka": "144",
+          "hasil": "a"
+         },
+         {
+          "angka": "12",
+          "hasil": "r"
+         }
+        ],
+        "hasil": {
+         "angka": "1.728",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi tiga. Hasilnya lima ratus tujuh puluh enam.",
+      "tulis": [
+       {
+        "label": "③ Bagi tiga",
+        "teks": "1.728 : 3 = 576",
+        "dari": [
+         {
+          "angka": "1.728",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "576",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dua. Hasilnya seribu seratus lima puluh dua.",
+      "tulis": [
+       {
+        "label": "④ Kali dua",
+        "teks": "576 × 2 = 1.152",
+        "dari": [
+         {
+          "angka": "576",
+          "hasil": "c"
+         }
+        ],
+        "hasil": {
+         "angka": "1.152",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume wadah besar adalah seribu seratus lima puluh dua pi sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V wadah besar = 1.152π cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.152",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3,
+        6,
+        12
+       ],
+       "satuan": "cm",
+       "nama": "Wadah besar",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Satukan ukuran",
+    "langkah": "Hitung",
+    "ringkas": "Semua dalam cup kecil",
+    "narasi": "Sekarang kita ubah semuanya ke cup kecil.",
+    "butir": [
+     {
+      "narasi": "Bagi volume cup sedang dengan volume cup kecil. Satu cup sedang setara delapan cup kecil.",
+      "tulis": [
+       {
+        "label": "① Sedang",
+        "teks": "144 : 18 = 8",
+        "hasil": {
+         "angka": "8",
+         "id": "p"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi volume wadah besar dengan volume cup kecil. Wadah besar setara enam puluh empat cup kecil.",
+      "tulis": [
+       {
+        "label": "② Wadah",
+        "teks": "1.152 : 18 = 64",
+        "hasil": {
+         "angka": "64",
+         "id": "w"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cup sedang paling banyak delapan, karena sembilan cup sedang sudah melebihi isi wadah.",
+      "tulis": [
+       {
+        "label": "③ Batas",
+        "teks": "9 × 8 = 72 > 64",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "p"
+         },
+         {
+          "angka": "64",
+          "hasil": "w"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi cup kecil ditambah delapan kali cup sedang harus sama dengan enam puluh empat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kecil + 8 × sedang = 64",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "p"
+         },
+         {
+          "angka": "64",
+          "hasil": "w"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Daftar semua pembagian",
+    "langkah": "Kasus",
+    "ringkas": "Sembilan kemungkinan",
+    "narasi": "Kita daftar semua pembagian yang habis.",
+    "butir": [
+     {
+      "narasi": "Jika tidak ada cup sedang, cup kecilnya enam puluh empat. Setiap tambah satu cup sedang, cup kecil berkurang delapan.",
+      "tulis": [
+       {
+        "teks": "sedang 0 → kecil 64"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang satu, cup kecilnya lima puluh enam.",
+      "tulis": [
+       {
+        "teks": "sedang 1 → kecil 56"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang dua, cup kecilnya empat puluh delapan.",
+      "tulis": [
+       {
+        "teks": "sedang 2 → kecil 48"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang tiga, cup kecilnya empat puluh.",
+      "tulis": [
+       {
+        "teks": "sedang 3 → kecil 40"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang empat, cup kecilnya tiga puluh dua.",
+      "tulis": [
+       {
+        "teks": "sedang 4 → kecil 32"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang lima, cup kecilnya dua puluh empat.",
+      "tulis": [
+       {
+        "teks": "sedang 5 → kecil 24"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang enam, cup kecilnya enam belas.",
+      "tulis": [
+       {
+        "teks": "sedang 6 → kecil 16"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang tujuh, cup kecilnya delapan.",
+      "tulis": [
+       {
+        "teks": "sedang 7 → kecil 8"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika cup sedang delapan, cup kecilnya tidak ada.",
+      "tulis": [
+       {
+        "teks": "sedang 8 → kecil 0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua puluh cup kecil?",
+    "langkah": "P1",
+    "ringkas": "Cek pernyataan satu",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Adakah pembagian dengan cup kecil tepat dua puluh?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat semua pembagian tadi. Banyak cup kecil selalu kelipatan delapan.",
+      "tulis": [
+       {
+        "label": "① Cek",
+        "teks": "kecil: 64, 56, 48, 40, 32, 24, 16, 8, 0"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh dibagi delapan bersisa empat. Dua puluh bukan kelipatan delapan.",
+      "tulis": [
+       {
+        "label": "② Bagi",
+        "teks": "20 : 8 = 2 sisa 4",
+        "dari": [
+         {
+          "angka": "20",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada pembagian dengan dua puluh cup kecil. Pernyataan satu tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Mungkin",
+        "catatan": "20 bukan kelipatan 8"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "20 tidak ada di daftar",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "20",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua puluh sembilan cup?",
+    "langkah": "P2",
+    "ringkas": "Cek pernyataan dua",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah seluruh cup yang terisi tepat dua puluh sembilan?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari daftar, ambil lima cup sedang dan dua puluh empat cup kecil. Jumlahnya dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "24 + 5 = 29",
+        "dari": [
+         {
+          "angka": "29",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cek isinya. Lima cup sedang memuat tujuh ratus dua puluh pi.",
+      "tulis": [
+       {
+        "label": "② Sedang",
+        "teks": "5 × 144 = 720",
+        "hasil": {
+         "angka": "720",
+         "id": "s"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh empat cup kecil memuat empat ratus tiga puluh dua pi.",
+      "tulis": [
+       {
+        "label": "③ Kecil",
+        "teks": "24 × 18 = 432",
+        "hasil": {
+         "angka": "432",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya seribu seratus lima puluh dua pi, sama dengan isi wadah besar.",
+      "tulis": [
+       {
+        "label": "④ Total",
+        "teks": "720 + 432 = 1.152",
+        "dari": [
+         {
+          "angka": "720",
+          "hasil": "s"
+         },
+         {
+          "angka": "432",
+          "hasil": "k"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Semua syarat terpenuhi. Pernyataan dua mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Mungkin",
+        "catatan": "24 kecil, 5 sedang"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "24 kecil dan 5 sedang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Sembilan cup sedang?",
+    "langkah": "P3",
+    "ringkas": "Cek pernyataan tiga",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah cup sedang yang terisi paling sedikit sembilan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan cup sedang membutuhkan seribu dua ratus sembilan puluh enam pi.",
+      "tulis": [
+       {
+        "label": "① Butuh",
+        "teks": "9 × 144 = 1.296",
+        "dari": [
+         {
+          "angka": "9",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": {
+         "angka": "1.296",
+         "id": "u"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi wadah besar hanya seribu seratus lima puluh dua pi. Jadi sembilan cup sedang sudah tidak cukup.",
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "1.296 > 1.152",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1.296",
+          "hasil": "u"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lebih dari sembilan cup sedang tentu lebih tidak cukup. Pernyataan tiga tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Mungkin",
+        "catatan": "9 sedang melebihi isi"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "paling banyak 8 cup sedang",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pangkat tiga, semua kasus",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira jari-jari dua kali berarti volume dua kali. Padahal volumenya delapan kali.",
+      "tulis": [
+       {
+        "teks": "✗ r dua kali → V dua kali",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ r dua kali → V delapan kali",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap tidak mungkin hanya karena satu percobaan gagal. Semua pembagian harus diperiksa.",
+      "tulis": [
+       {
+        "teks": "✗ coba satu pembagian, lalu menyerah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ periksa semua 9 pembagian",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tidak, mungkin, tidak",
+    "narasi": "Jadi jawabannya tidak mungkin, mungkin, tidak mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume setengah bola dan pembagian isi. Tipsnya, ubah semua ukuran ke cup terkecil, lalu daftar semua pembagian.",
+      "tulis": [
+       "Jawaban: Tidak Mungkin, Mungkin, Tidak Mungkin",
+       "Konsep: V setengah bola = ⅔ × π × r³",
+       {
+        "teks": "Tips: 1 sedang = 8 kecil, daftar kasusnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

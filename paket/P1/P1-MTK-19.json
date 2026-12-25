@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-19",
  "paket": 1,
  "mapel": "Matematika",
@@ -88,9 +88,6 @@
         "svg": "tinggi-tangan",
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "tangan = 1,2 m dari tanah"
       ]
      },
      {
@@ -106,10 +103,6 @@
         "alat": "stabilo",
         "label": "JARAK DATAR"
        }
-      ],
-      "tulis": [
-       "layang = 13,2 m dari tanah",
-       "jarak datar = 16 m"
       ]
      },
      {
@@ -131,10 +124,7 @@
        }
       ],
       "tulis": [
-       {
-        "teks": "benang = sisi miring",
-        "warna": "merah"
-       }
+       "benang = sisi miring"
       ]
      }
     ]
@@ -147,25 +137,76 @@
     "narasi": "Kita hitung panjang benangnya.",
     "butir": [
      {
-      "narasi": "Tinggi layang-layang diukur dari tanah, sedangkan benang mulai dari tangan. Jadi kita kurangi dulu: tiga belas koma dua dikurangi satu koma dua sama dengan dua belas meter.",
-      "tanda": [
-       {
-        "svg": "tinggi-layang",
-        "alat": "sorot",
-        "label": "DARI TANAH"
-       },
-       {
-        "svg": "tinggi-tangan",
-        "alat": "sorot",
-        "label": "TANGAN"
-       }
-      ],
+      "narasi": "Kita tulis dulu yang diketahui dari gambar."
+     },
+     {
+      "narasi": "Tinggi layang-layang tiga belas koma dua meter, dan tangan Hendra satu koma dua meter dari tanah.",
       "tulis": [
-       "sisi tegak = 13,2 − 1,2 = 12 m"
+       {
+        "label": "Diketahui",
+        "teks": "layang = 13,2 ; tangan = 1,2",
+        "dari": [
+         {
+          "angka": "13,2",
+          "svg": "tinggi-layang"
+         },
+         {
+          "angka": "1,2",
+          "svg": "tinggi-tangan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "13,2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "1,2",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Sisi tegak dua belas meter dan sisi datar enam belas meter membentuk sudut siku-siku. Benang adalah sisi miringnya.",
+      "narasi": "Jarak mendatar dari Hendra ke titik di bawah layang-layang adalah enam belas meter.",
+      "tulis": [
+       {
+        "teks": "jarak datar = 16",
+        "dari": [
+         {
+          "angka": "16",
+          "svg": "jarak-16"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa panjang benang?",
+      "tanda": [
+       {
+        "kutip": "panjang benang yang terulur",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "benang = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Benang adalah sisi miring segitiga siku-siku, jadi kita pakai teorema Pythagoras.",
       "tanda": [
        {
         "svg": "selisih-tinggi",
@@ -182,29 +223,143 @@
         "alat": "sorot",
         "label": "SISI MIRING"
        }
-      ],
-      "tulis": [
-       "siku-siku: 12 dan 16",
-       "miring = benang"
       ]
      },
      {
-      "narasi": "Pakai teorema Pythagoras. Dua belas kuadrat ditambah enam belas kuadrat sama dengan seratus empat puluh empat tambah dua ratus lima puluh enam, yaitu empat ratus.",
-      "tulis": [
-       "benang² = 12² + 16²",
-       "= 144 + 256 = 400"
-      ]
-     },
-     {
-      "narasi": "Akar dari empat ratus adalah dua puluh, jadi benangnya dua puluh meter. Cara cepat: dua belas dan enam belas adalah empat kali tiga dan empat kali empat, sehingga sisi miringnya empat kali lima.",
+      "narasi": "Kuadrat sisi miring sama dengan kuadrat sisi tegak ditambah kuadrat sisi datar.",
       "tulis": [
        {
-        "teks": "benang = √400 = 20 m",
-        "warna": "hijau"
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "miring² = tegak² + datar²"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: tinggi layang-layang diukur dari tanah, sedangkan benang mulai dari tangan.",
+      "tanda": [
+       {
+        "svg": "tinggi-layang",
+        "alat": "sorot",
+        "label": "DARI TANAH"
        },
        {
-        "teks": "cepat: 12 : 16 = 3 : 4 → miring 5 × 4 = 20",
-        "warna": "biru"
+        "svg": "tinggi-tangan",
+        "alat": "sorot",
+        "label": "TANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kurangi dulu: tiga belas koma dua dikurangi satu koma dua sama dengan dua belas.",
+      "tulis": [
+       {
+        "label": "① Tegak",
+        "teks": "13,2 − 1,2 = 12",
+        "dari": [
+         {
+          "angka": "13,2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1,2",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: masukkan ke rumus, lalu kuadratkan."
+     },
+     {
+      "narasi": "Dua belas kuadrat adalah seratus empat puluh empat, dan enam belas kuadrat adalah dua ratus lima puluh enam.",
+      "tulis": [
+       {
+        "label": "② Kuadrat",
+        "teks": "12² + 16² = 144 + 256",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         },
+         {
+          "angka": "16",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "144",
+          "id": "h2"
+         },
+         {
+          "angka": "256",
+          "id": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan keduanya. Seratus empat puluh empat tambah dua ratus lima puluh enam sama dengan empat ratus.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "144 + 256 = 400",
+        "dari": [
+         {
+          "angka": "144",
+          "hasil": "h2"
+         },
+         {
+          "angka": "256",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "400",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: tarik akar. Akar dari empat ratus adalah dua puluh.",
+      "tulis": [
+       {
+        "label": "④ Akar",
+        "teks": "√400 = 20",
+        "dari": [
+         {
+          "angka": "400",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi panjang benang dua puluh meter. Itu cocok dengan opsi B.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "benang = 20 m → B",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h5"
+         }
+        ]
        }
       ]
      }
@@ -218,7 +373,10 @@
     "narasi": "Kita cek keempat opsi dengan hasil dua puluh meter.",
     "butir": [
      {
-      "narasi": "Opsi A, dua puluh satu meter, muncul kalau tinggi tiga belas koma dua dipakai langsung. Hasilnya mendekati, tapi tinggi tangan lupa dikurangi.",
+      "narasi": "Opsi A, dua puluh satu meter, muncul kalau tinggi tiga belas koma dua dipakai langsung."
+     },
+     {
+      "narasi": "Hasilnya mendekati, tapi tinggi tangan lupa dikurangi.",
       "tanda": [
        {
         "opsi": "A",
@@ -238,7 +396,10 @@
       ]
      },
      {
-      "narasi": "Opsi C, dua puluh delapan meter, berasal dari dua belas ditambah enam belas. Padahal benang adalah sisi miring, bukan jumlah dua sisi.",
+      "narasi": "Opsi C, dua puluh delapan meter, berasal dari dua belas ditambah enam belas."
+     },
+     {
+      "narasi": "Padahal benang adalah sisi miring, bukan jumlah dua sisi.",
       "tanda": [
        {
         "opsi": "C",
@@ -271,11 +432,32 @@
       "tulis": [
        {
         "teks": "✗ pakai 13,2 → ± 20,7 → pilih 21",
-        "warna": "merah"
-       },
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "13,2",
+          "svg": "tinggi-layang"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, tinggi layang-layang dikurangi tinggi tangan dulu.",
+      "tulis": [
        {
         "teks": "✓ 13,2 − 1,2 = 12 m",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13,2",
+          "svg": "tinggi-layang"
+         },
+         {
+          "angka": "1,2",
+          "svg": "tinggi-tangan"
+         }
+        ]
        }
       ]
      },
@@ -284,8 +466,19 @@
       "tulis": [
        {
         "teks": "✗ 12 + 16 = 28 m",
-        "warna": "merah"
-       },
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "16",
+          "svg": "jarak-16"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, sisi miring dicari dengan teorema Pythagoras.",
+      "tulis": [
        {
         "teks": "✓ sisi miring pakai Pythagoras",
         "warna": "hijau"

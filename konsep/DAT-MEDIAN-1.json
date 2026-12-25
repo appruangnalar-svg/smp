@@ -1,0 +1,430 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-MEDIAN-1",
+ "materi": "DAT-MEDIAN",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Median",
+ "sub": "nilai tengah setelah diurutkan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Median"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Median adalah nilai yang berada tepat di tengah setelah data diurutkan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 1: nilai kuis 5 siswa"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 86\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"86\" fill=\"#FFF8F0\"/><g id=\"data5\"><g id=\"g7\"><rect x=\"45\" y=\"12\" width=\"58\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"74\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"g4\"><rect x=\"113\" y=\"12\" width=\"58\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"142\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></g><g id=\"g9\"><rect x=\"181\" y=\"12\" width=\"58\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"210\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"g5\"><rect x=\"249\" y=\"12\" width=\"58\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"278\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></g><g id=\"g6\"><rect x=\"317\" y=\"12\" width=\"58\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"346\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text></g></g></svg>",
+    "lebar": 0.86
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 2: nilai kuis 6 siswa"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 86\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"86\" fill=\"#FFF8F0\"/><g id=\"data6\"><g id=\"h7\"><rect x=\"26\" y=\"12\" width=\"54\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"52\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"h4\"><rect x=\"88\" y=\"12\" width=\"54\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"116\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></g><g id=\"h9\"><rect x=\"152\" y=\"12\" width=\"54\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"178\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"h5\"><rect x=\"214\" y=\"12\" width=\"54\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"242\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></g><g id=\"h6\"><rect x=\"278\" y=\"12\" width=\"54\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"304\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text></g><g id=\"h8\"><rect x=\"340\" y=\"12\" width=\"54\" height=\"62\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"368\" y=\"54\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g></g></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Median",
+    "langkah": "Mulai",
+    "ringkas": "Median = nilai tengah",
+    "narasi": "Median itu nilai tengah. Tapi tengahnya yang mana? Yuk kita lihat.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Urutkan dulu, baru cari tengah",
+    "narasi": "Kita mulai dari artinya.",
+    "butir": [
+     {
+      "narasi": "Median adalah nilai yang tepat di tengah, setelah data diurutkan.",
+      "tanda": [
+       {
+        "kutip": "tepat di tengah setelah data diurutkan",
+        "alat": "stabilo",
+        "label": "ARTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi separuh data ada di kirinya, dan separuh lagi di kanannya. Ada dua langkah: urutkan, lalu ambil yang tengah.",
+      "tulis": [
+       {
+        "teks": "① urutkan"
+       },
+       {
+        "teks": "② ambil yang di tengah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Data ganjil",
+    "langkah": "Data ganjil",
+    "ringkas": "5 data: satu nilai tengah",
+    "narasi": "Contoh pertama, nilai kuis lima siswa.",
+    "butir": [
+     {
+      "narasi": "Datanya tujuh, empat, sembilan, lima, dan enam. Masih acak.",
+      "tanda": [
+       {
+        "svg": "data5",
+        "alat": "sorot",
+        "label": "5 DATA"
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6
+       ]
+      }
+     },
+     {
+      "narasi": "Urutkan dari yang terkecil: empat, lima, enam, tujuh, sembilan.",
+      "tulis": [
+       {
+        "teks": "4, 5, 6, 7, 9",
+        "label": "① Urutkan",
+        "hasil": {
+         "angka": "6",
+         "id": "m"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6
+       ],
+       "ke": 5,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Coret satu dari kiri dan satu dari kanan, terus sampai tersisa yang di tengah.",
+      "tulis": [
+       {
+        "teks": "tengah = data ke-3",
+        "label": "② Tengah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6
+       ],
+       "dari": 5,
+       "tengah": true
+      }
+     },
+     {
+      "narasi": "Yang tersisa enam. Jadi mediannya enam.",
+      "tulis": [
+       {
+        "teks": "median = 6",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "m"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6
+       ],
+       "dari": 5,
+       "tengah": true,
+       "tetap": true,
+       "median": "6",
+       "tunda": 0
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Data genap",
+    "langkah": "Data genap",
+    "ringkas": "6 data: dua nilai tengah",
+    "narasi": "Contoh kedua, sekarang ada enam siswa.",
+    "butir": [
+     {
+      "narasi": "Satu siswa ditambahkan, nilainya delapan. Jadi ada enam data.",
+      "tanda": [
+       {
+        "svg": "h8",
+        "alat": "lingkar",
+        "label": "BARU"
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6,
+        8
+       ]
+      }
+     },
+     {
+      "narasi": "Urutkan lagi: empat, lima, enam, tujuh, delapan, sembilan.",
+      "tulis": [
+       {
+        "teks": "4, 5, 6, 7, 8, 9",
+        "label": "① Urutkan",
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "p"
+         },
+         {
+          "angka": "7",
+          "id": "q"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6,
+        8
+       ],
+       "ke": 6,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Coret dari kedua ujung. Kali ini tersisa dua nilai di tengah, enam dan tujuh.",
+      "tulis": [
+       {
+        "teks": "tengah = 6 dan 7",
+        "label": "② Tengah",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "p"
+         },
+         {
+          "angka": "7",
+          "hasil": "q"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6,
+        8
+       ],
+       "dari": 6,
+       "tengah": true
+      }
+     },
+     {
+      "narasi": "Kalau ada dua, cari rata-ratanya. Enam tambah tujuh sama dengan tiga belas.",
+      "tulis": [
+       {
+        "teks": "6 + 7 = 13",
+        "hasil": {
+         "angka": "13",
+         "id": "jm"
+        },
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "p"
+         },
+         {
+          "angka": "7",
+          "hasil": "q"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6,
+        8
+       ],
+       "dari": 6,
+       "tengah": true,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Lalu tiga belas dibagi dua sama dengan enam koma lima.",
+      "tulis": [
+       {
+        "teks": "13 : 2 = 6,5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "jm"
+         }
+        ],
+        "label": "Jadi"
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        4,
+        9,
+        5,
+        6,
+        8
+       ],
+       "dari": 6,
+       "tengah": true,
+       "tetap": true,
+       "median": "6,5",
+       "tunda": 0
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa urutkan",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahan paling umum: langsung mengambil yang di tengah tanpa mengurutkan. Di contoh pertama, jawabannya jadi sembilan. Itu salah.",
+      "tanda": [
+       {
+        "svg": "g9",
+        "alat": "lingkar",
+        "label": "BELUM URUT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ median = 9",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "g9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan justru nilai terbesar. Setelah diurutkan, yang di tengah adalah enam.",
+      "tanda": [
+       {
+        "svg": "g6",
+        "alat": "lingkar",
+        "label": "MEDIAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✓ median = 6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "g6"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Urutkan → ambil tengah",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Urutkan dulu. Kalau banyak datanya ganjil, ambil satu yang di tengah. Kalau genap, rata-ratakan dua yang di tengah.",
+      "tulis": [
+       {
+        "teks": "ganjil → 1 nilai tengah",
+        "warna": "biru"
+       },
+       {
+        "teks": "genap → rata-rata 2 nilai tengah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,424 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-18",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 18,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Sudut pada Rangka Atap",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Sekar tinggal di Surakarta. Ia membuat model rangka atap rumah dari batang kayu. Dua kasau, yaitu AC dan BC, bertemu di titik C. Kaki kasau berada di titik A dan titik B pada balok bawah AB. Balok bubungan melalui titik C dan sejajar dengan balok bawah AB."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 560\"><polygon id=\"segitiga-abc\" points=\"525.5,153.2 120,470 680,470\" fill=\"#eaf2fb\"/><line id=\"balok-bubungan\" x1=\"60\" y1=\"153.2\" x2=\"840\" y2=\"153.2\" stroke=\"#333\" stroke-width=\"6\" stroke-linecap=\"round\"/><line id=\"balok-bawah\" x1=\"80\" y1=\"470\" x2=\"720\" y2=\"470\" stroke=\"#333\" stroke-width=\"6\" stroke-linecap=\"round\"/><line id=\"kasau-kiri\" x1=\"525.5\" y1=\"153.2\" x2=\"120\" y2=\"470\" stroke=\"#8e5a2b\" stroke-width=\"8\" stroke-linecap=\"round\"/><line id=\"kasau-kanan\" x1=\"525.5\" y1=\"153.2\" x2=\"680\" y2=\"470\" stroke=\"#8e5a2b\" stroke-width=\"8\" stroke-linecap=\"round\"/><text x=\"230\" y=\"128\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">balok bubungan</text><text x=\"400\" y=\"515\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">balok bawah</text><g id=\"sudut-luar\"><path d=\"M 465.5 153.2 A 60 60 0 0 0 478.2 190.2\" fill=\"none\" stroke=\"#d35400\" stroke-width=\"4\"/><text x=\"415\" y=\"200\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">38°</text></g><g id=\"sudut-b\"><path d=\"M 620 470 A 60 60 0 0 1 653.7 416.1\" fill=\"none\" stroke=\"#d35400\" stroke-width=\"4\"/><text x=\"585\" y=\"445\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">64°</text></g><g id=\"sudut-c\"><path d=\"M 486.1 184 A 50 50 0 0 0 547.4 198.2\" fill=\"none\" stroke=\"#d35400\" stroke-width=\"4\"/><text x=\"516\" y=\"245\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">?</text></g><g id=\"titik-a\"><circle cx=\"120\" cy=\"470\" r=\"6\" fill=\"#111\"/><text x=\"120\" y=\"512\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">A</text></g><g id=\"titik-b\"><circle cx=\"680\" cy=\"470\" r=\"6\" fill=\"#111\"/><text x=\"680\" y=\"512\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">B</text></g><g id=\"titik-c\"><circle cx=\"525.5\" cy=\"153.2\" r=\"6\" fill=\"#111\"/><text x=\"560\" y=\"125\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">C</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sudut di sebelah kiri titik C, antara balok bubungan dan kasau AC, besar 38°. Sudut CBA besar 64°. Letak kedua sudut itu tampak pada gambar."
+   }
+  ],
+  "pertanyaan": "Besar sudut ACB adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "78°"
+   },
+   {
+    "huruf": "B",
+    "teks": "38°"
+   },
+   {
+    "huruf": "C",
+    "teks": "64°"
+   },
+   {
+    "huruf": "D",
+    "teks": "102°"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu soal dan gambarnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali gambarnya",
+    "langkah": "Pahami",
+    "ringkas": "Balok bubungan sejajar balok bawah",
+    "narasi": "Kita cari petunjuk penting di soal.",
+    "butir": [
+     {
+      "narasi": "Balok bubungan melalui titik C dan sejajar dengan balok bawah A B.",
+      "tanda": [
+       {
+        "kutip": "sejajar dengan balok bawah AB",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       },
+       {
+        "svg": "balok-bubungan",
+        "alat": "sorot",
+        "label": "SEJAJAR"
+       },
+       {
+        "svg": "balok-bawah",
+        "alat": "sorot",
+        "label": "SEJAJAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini kunci untuk memindahkan besar sudut dari C ke A."
+     },
+     {
+      "narasi": "Dua kasau dan balok bawah membentuk segitiga A B C.",
+      "tanda": [
+       {
+        "svg": "segitiga-abc",
+        "alat": "sorot",
+        "label": "SEGITIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah sudut di puncak, yaitu sudut A C B.",
+      "tanda": [
+       {
+        "kutip": "Besar sudut ACB",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat dua sifat. Pada garis sejajar, sudut dalam berseberangan sama besar. Jumlah sudut dalam segitiga seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "dalam berseberangan → sama besar"
+       },
+       {
+        "gaya": "rumus",
+        "teks": "jumlah sudut segitiga = 180°"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari sudut puncak",
+    "langkah": "Hitung",
+    "ringkas": "Cari A, lalu C",
+    "narasi": "Kita cari sudut segitiga satu per satu.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, sudut di sebelah kiri titik C tiga puluh delapan derajat. Sudut C B A enam puluh empat derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-luar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "sudut-b",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sudut kiri C = 38° ; ∠B = 64°",
+        "dari": [
+         {
+          "angka": "38°",
+          "kutip": "besar 38°"
+         },
+         {
+          "angka": "64°",
+          "kutip": "besar 64°"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "38°",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "64°",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, besar sudut A C B.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "∠ACB = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Sudut A dan sudut di sebelah kiri C berseberangan di dalam garis sejajar.",
+      "tanda": [
+       {
+        "svg": "kasau-kiri",
+        "alat": "sorot",
+        "label": "PEMOTONG"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, sudut A juga tiga puluh delapan derajat.",
+      "tulis": [
+       {
+        "label": "① Sudut A",
+        "teks": "∠A = 38°",
+        "dari": [
+         {
+          "angka": "38°",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "38°",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Jumlahkan dua sudut segitiga yang sudah kita punya, yaitu sudut A dan sudut B.",
+      "tulis": [
+       {
+        "label": "② Jumlah",
+        "teks": "38° + 64° = 102°",
+        "dari": [
+         {
+          "angka": "38°",
+          "hasil": "h1"
+         },
+         {
+          "angka": "64°",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "102°",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Kurangkan jumlah itu dari seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-c",
+        "alat": "sorot",
+        "label": "DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Sudut C",
+        "teks": "180° − 102° = 78°",
+        "dari": [
+         {
+          "angka": "102°",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "78°",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, besar sudut A C B adalah tujuh puluh delapan derajat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "∠ACB = 78°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "78°",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tujuh puluh delapan derajat, sama dengan hasil hitungan kita. Opsi ini benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "180° − 102° = 78°"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga puluh delapan derajat. Itu besar sudut A dan sudut di luar segitiga, bukan sudut di puncak.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Ini sudut A"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam puluh empat derajat. Itu besar sudut B yang sudah diketahui, bukan sudut C.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Ini sudut B"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus dua derajat. Itu baru jumlah sudut A dan sudut B."
+     },
+     {
+      "narasi": "Masih harus dikurangkan dari seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Baru jumlah A + B"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sudut luar bukan sudut C",
+    "narasi": "Kesalahan yang sering terjadi adalah salah memilih sudut.",
+    "butir": [
+     {
+      "narasi": "Sudut tiga puluh delapan derajat ada di luar segitiga. Jangan langsung dipakai sebagai sudut A C B.",
+      "tanda": [
+       {
+        "svg": "sudut-luar",
+        "alat": "sorot",
+        "label": "DI LUAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ ∠ACB = 38°",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "38°",
+          "kutip": "besar 38°"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, pindahkan dulu ke sudut A lewat sudut berseberangan. Barulah sudut C dicari dari jumlah sudut segitiga.",
+      "tulis": [
+       {
+        "teks": "✓ ∠A = 38° → ∠C = 78°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "38°",
+          "kutip": "besar 38°"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sejajar dulu, lalu segitiga",
+    "narasi": "Jadi jawabannya A, tujuh puluh delapan derajat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya garis sejajar dan sudut segitiga. Cara cepatnya, kurangkan seratus delapan puluh dengan dua sudut yang diketahui.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 78°",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "78°",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: sudut berseberangan dan jumlah sudut segitiga",
+       {
+        "teks": "Tips: ∠C = 180° − 38° − 64° = 78°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "38°",
+          "kutip": "besar 38°"
+         },
+         {
+          "angka": "64°",
+          "kutip": "besar 64°"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

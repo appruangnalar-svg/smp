@@ -1,0 +1,208 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-RAS-1",
+ "materi": "BIL-RAS",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Skala dan Laju",
+ "sub": "dari peta ke jarak nyata",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Skala dan Laju"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Skala 1 : 200.000 artinya 1 cm di peta = 200.000 cm sebenarnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "1 km = 100.000 cm"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "jarak = jarak peta × skala"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: dua desa berjarak 5 cm di peta dengan skala 1 : 200.000. Rina bersepeda 0,5 jam. Berapa jarak dan kecepatannya?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Skala dan laju",
+    "langkah": "Mulai",
+    "ringkas": "Satu sentimeter di peta",
+    "narasi": "Lima sentimeter di peta. Sebenarnya sejauh apa?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "1 cm mewakili 2 km",
+    "narasi": "Kita baca skalanya.",
+    "butir": [
+     {
+      "narasi": "Satu sentimeter di peta mewakili dua ratus ribu sentimeter.",
+      "tulis": [
+       {
+        "teks": "1 cm → 200.000 cm",
+        "dari": [
+         {
+          "angka": "200.000",
+          "kutip": "1 : 200.000 artinya"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Satu kilometer sama dengan seratus ribu sentimeter. Jadi dua ratus ribu sentimeter sama dengan dua kilometer.",
+      "tanda": [
+       {
+        "kutip": "1 km = 100.000 cm",
+        "alat": "stabilo",
+        "label": "UBAH SATUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "200.000 cm = 2 km"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang ukur di peta. Setiap satu sentimeter, bertambah dua kilometer.",
+      "gerak": {
+       "bentuk": "skala",
+       "cm": 5,
+       "km": 2
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Jarak dan kecepatan",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Lima kali dua ratus ribu sama dengan satu juta sentimeter.",
+      "tulis": [
+       {
+        "teks": "5 × 200.000 = 1.000.000 cm",
+        "label": "① Kali",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "5 cm di peta"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Ubah ke kilometer. Hasilnya sepuluh kilometer.",
+      "tulis": [
+       {
+        "teks": "1.000.000 cm = 10 km",
+        "label": "② Jarak",
+        "warna": "hijau",
+        "hasil": {
+         "angka": "10",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kecepatan adalah jarak dibagi waktu. Sepuluh dibagi setengah jam, sama dengan dua puluh kilometer per jam.",
+      "tulis": [
+       {
+        "teks": "10 : 0,5 = 20 km/jam",
+        "label": "③ Laju",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "a"
+         },
+         {
+          "angka": "0,5",
+          "kutip": "0,5 jam"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek satuannya",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengubah satuan. Satu juta itu sentimeter, bukan kilometer.",
+      "tulis": [
+       {
+        "teks": "✗ jarak = 1.000.000 km",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, terbalik. Dari peta ke sebenarnya dikali. Dari sebenarnya ke peta dibagi.",
+      "tulis": [
+       {
+        "teks": "peta → sebenarnya: kali",
+        "warna": "biru"
+       },
+       {
+        "teks": "sebenarnya → peta: bagi",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Kali, lalu ubah satuan",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Kalikan dengan skala, lalu ubah sentimeter ke kilometer dengan mencoret lima nol.",
+      "tulis": [
+       {
+        "teks": "jarak peta × skala",
+        "warna": "biru"
+       },
+       {
+        "teks": "cm → km: bagi 100.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

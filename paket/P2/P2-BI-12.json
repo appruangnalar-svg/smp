@@ -294,7 +294,7 @@
     "narasi": "Pernyataan tiga paling menjebak.",
     "butir": [
      {
-      "narasi": "Bagian televisi menyala memang cocok dengan gambar. Tetapi bagian sedang ditonton tidak cocok. Satu bagian yang salah membuat seluruh pernyataan salah.",
+      "narasi": "Bagian televisi menyala memang cocok dengan gambar. Tetapi bagian sedang ditonton tidak cocok.",
       "tulis": [
        {
         "teks": "✗ sebagian cocok → benar",
@@ -305,6 +305,9 @@
         "warna": "hijau"
        }
       ]
+     },
+     {
+      "narasi": "Satu bagian yang salah membuat seluruh pernyataan salah."
      }
     ]
    },

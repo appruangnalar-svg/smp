@@ -1,0 +1,579 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-19",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Rute Kapal Teguh",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Rute Kapal Teguh"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh dari Madiun berlibur ke sebuah pulau dengan menumpang kapal. Kapal berangkat dari pelabuhan, berlayar ke arah timur, lalu berbelok ke arah utara hingga tiba di pulau. Arah timur dan arah utara saling tegak lurus. Rute berangkat itu ditunjukkan pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 520 440'><rect width='520' height='440' fill='#E6F2F6'/><g id='jalur-lurus'><line x1='60' y1='360' x2='348' y2='144' stroke='#111' stroke-width='5' stroke-dasharray='16 10'/><text x='200' y='236' font-size='26' font-weight='700' text-anchor='end' fill='#111'>? km</text></g><g id='rute-timur'><line x1='60' y1='360' x2='348' y2='360' stroke='#1D4ED8' stroke-width='6'/><text x='204' y='400' font-size='26' font-weight='700' text-anchor='middle' fill='#111'>36 km</text></g><g id='rute-utara'><line x1='348' y1='360' x2='348' y2='144' stroke='#1D4ED8' stroke-width='6'/><text x='364' y='268' font-size='26' font-weight='700' text-anchor='start' fill='#111'>27 km</text></g><polyline id='siku' points='324,360 324,336 348,336' fill='none' stroke='#111' stroke-width='2'/><g id='pelabuhan'><circle cx='60' cy='360' r='10' fill='#7C4A2D'/><text x='20' y='424' font-size='26' font-weight='700' text-anchor='start' fill='#111'>Pelabuhan</text></g><g id='pulau'><ellipse cx='348' cy='144' rx='40' ry='24' fill='#86C98B' stroke='#2F6B3A' stroke-width='2'/><text x='396' y='152' font-size='26' font-weight='700' text-anchor='start' fill='#111'>Pulau</text></g><line x1='470' y1='100' x2='470' y2='50' stroke='#111' stroke-width='3'/><polygon points='470,36 460,56 480,56' fill='#111'/><text x='470' y='26' font-size='26' font-weight='700' text-anchor='middle' fill='#111'>U</text></svg>",
+    "lebar": 0.7
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jarak yang ditempuh ke arah timur adalah 36 km, dan ke arah utara adalah 27 km."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat pulang, kapal memilih jalur lurus dari pulau langsung ke pelabuhan."
+   }
+  ],
+  "pertanyaan": "Berapa kilometer jalur lurus itu lebih pendek daripada rute berangkat?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "9 km"
+   },
+   {
+    "huruf": "B",
+    "teks": "45 km"
+   },
+   {
+    "huruf": "C",
+    "teks": "18 km"
+   },
+   {
+    "huruf": "D",
+    "teks": "63 km"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Ada segitiga siku-siku",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Kapal berlayar ke timur, lalu ke utara."
+     },
+     {
+      "narasi": "Timur dan utara saling tegak lurus, jadi rute berangkat membentuk dua sisi tegak segitiga siku-siku.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "timur ⊥ utara → segitiga siku-siku"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "Arah timur dan arah utara saling tegak lurus.",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Ke arah timur tiga puluh enam kilometer, dan ke arah utara dua puluh tujuh kilometer.",
+      "tanda": [
+       {
+        "kutip": "Jarak yang ditempuh ke arah timur adalah 36 km, dan ke arah utara adalah 27 km.",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah selisih. Jadi kita perlu dua panjang: rute berangkat dan jalur lurus.",
+      "tanda": [
+       {
+        "svg": "jalur-lurus",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "rute-timur",
+        "alat": "sorot",
+        "label": "RUTE BERANGKAT"
+       },
+       {
+        "svg": "rute-utara",
+        "alat": "sorot"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung jalur lurus",
+    "langkah": "Hitung",
+    "ringkas": "Jalur lurus = sisi miring",
+    "narasi": "Kita cari dulu panjang jalur lurus.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: ke arah timur tiga puluh enam kilometer, dan ke arah utara dua puluh tujuh kilometer.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "timur = 36 km ; utara = 27 km",
+        "dari": [
+         {
+          "angka": "36",
+          "kutip": "36 km"
+         },
+         {
+          "angka": "27",
+          "kutip": "27 km"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "36",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "27",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa panjang jalur lurus dari pulau ke pelabuhan?",
+      "tanda": [
+       {
+        "svg": "jalur-lurus",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jalur lurus = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jalur lurus adalah sisi miring segitiga siku-siku. Kita pakai rumus Pythagoras.",
+      "tanda": [
+       {
+        "svg": "jalur-lurus",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "miring² = timur² + utara²"
+       }
+      ]
+     },
+     {
+      "narasi": "Masukkan angkanya: tiga puluh enam dan dua puluh tujuh.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "lurus² = 36² + 27²",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "d1"
+         },
+         {
+          "angka": "27",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh enam kuadrat hasilnya seribu dua ratus sembilan puluh enam.",
+      "tulis": [
+       {
+        "label": "② Timur",
+        "teks": "36² = 1.296",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "1.296",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh tujuh kuadrat hasilnya tujuh ratus dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "③ Utara",
+        "teks": "27² = 729",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "729",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahkan keduanya. Hasilnya dua ribu dua puluh lima.",
+      "tulis": [
+       {
+        "label": "④ Jumlah",
+        "teks": "1.296 + 729 = 2.025",
+        "dari": [
+         {
+          "angka": "1.296",
+          "hasil": "h1"
+         },
+         {
+          "angka": "729",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "2.025",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Akar dari dua ribu dua puluh lima adalah empat puluh lima.",
+      "tulis": [
+       {
+        "label": "⑤ Akar",
+        "teks": "√2.025 = 45",
+        "dari": [
+         {
+          "angka": "2.025",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "45",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi jalur lurus empat puluh lima kilometer.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "lurus = 45 km",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "45",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung selisih",
+    "langkah": "Hitung",
+    "ringkas": "Rute dikurang jalur lurus",
+    "narasi": "Sekarang kita cari selisihnya.",
+    "butir": [
+     {
+      "narasi": "Data ini masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "timur = 36 ; utara = 27",
+        "dari": [
+         {
+          "angka": "36",
+          "kutip": "36 km"
+         },
+         {
+          "angka": "27",
+          "kutip": "27 km"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "36",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "27",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, jalur lurus empat puluh lima kilometer.",
+      "tulis": [
+       {
+        "teks": "lurus = 45",
+        "hasil": {
+         "angka": "45",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa kilometer jalur lurus lebih pendek daripada rute berangkat?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rute − lurus = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rute berangkat adalah jumlah dua sisi tegak. Tiga puluh enam ditambah dua puluh tujuh sama dengan enam puluh tiga kilometer.",
+      "tanda": [
+       {
+        "svg": "rute-timur",
+        "alat": "sorot",
+        "label": "RUTE BERANGKAT"
+       },
+       {
+        "svg": "rute-utara",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Rute",
+        "teks": "36 + 27 = 63",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "d1"
+         },
+         {
+          "angka": "27",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "63",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi dengan jalur lurus. Enam puluh tiga dikurang empat puluh lima sama dengan delapan belas kilometer.",
+      "tulis": [
+       {
+        "label": "② Selisih",
+        "teks": "63 − 45 = 18",
+        "dari": [
+         {
+          "angka": "63",
+          "hasil": "h1"
+         },
+         {
+          "angka": "45",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi jalur lurus lebih pendek delapan belas kilometer.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "selisih = 18 km",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Kita cocokkan hasil delapan belas kilometer dengan keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, sembilan kilometer, adalah selisih dua sisi tegak, yaitu tiga puluh enam dikurang dua puluh tujuh."
+     },
+     {
+      "narasi": "Itu tidak menjawab pertanyaan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "selisih dua sisi, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat puluh lima kilometer, adalah panjang jalur lurus itu sendiri. Padahal yang ditanya selisihnya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "panjang jalur, bukan selisih"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, delapan belas kilometer, sama dengan enam puluh tiga dikurang empat puluh lima. Ini yang benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "63 − 45 = 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam puluh tiga kilometer, adalah panjang seluruh rute berangkat. Padahal yang ditanya selisihnya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "panjang rute, bukan selisih"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Baca yang ditanya",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti setelah menemukan jalur lurus, lalu memilih empat puluh lima kilometer.",
+      "tulis": [
+       {
+        "teks": "✗ 45 km = jalur lurus saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ditanya selisih: 63 − 45",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap jalur lurus sama dengan jumlah dua sisi tegak. Padahal jalur lurus adalah sisi miring, yang lebih pendek.",
+      "tulis": [
+       {
+        "teks": "✗ lurus = 36 + 27 = 63 km",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "36",
+          "kutip": "36 km"
+         },
+         {
+          "angka": "27",
+          "kutip": "27 km"
+         }
+        ]
+       },
+       {
+        "teks": "✓ sisi miring pakai Pythagoras",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pola 3-4-5",
+    "narasi": "Jadi jawabannya C, delapan belas kilometer.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras. Tipsnya, kenali pola tiga, empat, lima, lalu baca baik-baik apa yang ditanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 18 km",
+        "warna": "biru"
+       },
+       "Konsep: teorema Pythagoras",
+       {
+        "teks": "Tips: pola 3-4-5 dan cek yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

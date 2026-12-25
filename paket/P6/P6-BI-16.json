@@ -1,0 +1,294 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-16",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 16,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Lampu di Rumah Kosong",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Lampu di Rumah Kosong"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sudah tiga malam jendela rumah tua di ujung gang itu menyala. Padahal, setahu warga Lasem, rumah itu kosong sejak sepuluh tahun lalu. “Jangan lewat sana setelah magrib. Ada penunggunya,” bisik Pak Karto di pos ronda. Kabar itu cepat beredar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Damar mendengarnya dengan bulu kuduk berdiri. Namun, ia juga penasaran. Cahaya itu selalu muncul pukul tujuh dan padam pukul sembilan. “Masa hantu punya jadwal?” katanya kepada Tika."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam keempat, keduanya mendatangi rumah itu bersama Pak RT sambil membawa senter. Gang terasa lebih panjang dan gelap. Daun kering berderak di bawah sandal mereka. Dari celah jendela tercium bau lilin yang meleleh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak RT mengetuk pintu. Seorang nenek membukanya dengan canting di tangan. Di belakangnya terbentang kain batik yang baru separuh jadi. “Saya Sri, dulu tinggal di sini,” katanya. “Saya pulang untuk menyelesaikan batik peninggalan ibu saya. Listriknya belum menyala, jadi saya memakai lampu minyak.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Damar menurunkan senternya. Ruangan yang tadi ia bayangkan menyeramkan ternyata hangat dan penuh warna merah. Mbah Sri mempersilakan mereka duduk. Tika bertanya tentang nama motifnya, dan Damar mencatat jawabannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Esok malamnya jendela itu menyala lagi. Kali ini ada empat pasang sandal di depan pintu."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan berikut tentang perubahan dalam cerita tersebut!",
+  "pernyataan": [
+   "Sejak awal cerita, Damar sudah mengetahui bahwa Mbah Sri menempati rumah itu.",
+   "Suasana cerita berubah dari menegangkan menjadi hangat setelah pintu dibuka.",
+   "Pada akhir cerita, warga makin menjauhi rumah itu karena cahayanya muncul lagi."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu cerita dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ikuti suasananya",
+    "langkah": "Pahami",
+    "ringkas": "Tegang lalu hangat",
+    "narasi": "Cerita ini mengubah suasana, bukan hanya sikap tokoh.",
+    "butir": [
+     {
+      "narasi": "Sebelum pintu dibuka, suasananya tegang. Gangnya gelap, dan daun kering berderak.",
+      "tanda": [
+       {
+        "kutip": "Gang terasa lebih panjang dan gelap.",
+        "alat": "stabilo",
+        "label": "TEGANG"
+       },
+       {
+        "kutip": "Daun kering berderak di bawah sandal mereka.",
+        "alat": "stabilo",
+        "label": "TEGANG"
+       }
+      ],
+      "tulis": [
+       "Sebelum: gelap, tegang"
+      ]
+     },
+     {
+      "narasi": "Setelah pintu dibuka, suasananya berubah menjadi hangat.",
+      "tanda": [
+       {
+        "kutip": "ternyata hangat dan penuh warna merah",
+        "alat": "stabilo",
+        "label": "HANGAT"
+       }
+      ],
+      "tulis": [
+       "Sesudah: hangat"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Apa yang Damar tahu?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Damar sudah tahu sejak awal?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal, Damar merinding dan penasaran. Ia belum tahu siapa yang ada di rumah itu.",
+      "tanda": [
+       {
+        "kutip": "ia juga penasaran",
+        "alat": "stabilo",
+        "label": "BELUM TAHU"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia baru tahu setelah pintu dibuka. Jadi pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "baru tahu kemudian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Bandingkan dua suasana",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah suasananya berubah setelah pintu dibuka?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kata tadi dan ternyata menandai perubahan itu.",
+      "tanda": [
+       {
+        "kutip": "Ruangan yang tadi ia bayangkan menyeramkan ternyata hangat",
+        "alat": "stabilo",
+        "label": "PENANDA"
+       }
+      ]
+     },
+     {
+      "narasi": "Damar juga menurunkan senternya. Itu tanda ia tidak lagi tegang.",
+      "tanda": [
+       {
+        "kutip": "Damar menurunkan senternya.",
+        "alat": "garis",
+        "label": "TIDAK TEGANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Suasana berubah dari tegang menjadi hangat. Jadi pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "tegang menjadi hangat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Baca kalimat terakhir",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rumah itu makin dijauhi?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di depan pintu ada empat pasang sandal. Artinya, ada orang yang datang berkunjung.",
+      "tanda": [
+       {
+        "kutip": "ada empat pasang sandal di depan pintu",
+        "alat": "stabilo",
+        "label": "ADA TAMU"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumah itu justru dikunjungi. Jadi pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "justru ada tamu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Petunjuk kecil bermakna",
+    "narasi": "Jendela yang menyala lagi mudah dikira pertanda buruk.",
+    "butir": [
+     {
+      "narasi": "Di awal, cahaya itu menakutkan. Di akhir, cahaya yang sama berarti Mbah Sri sedang membatik dan menerima tamu.",
+      "tulis": [
+       {
+        "teks": "✗ Menyala lagi → menakutkan lagi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Empat pasang sandal → ada tamu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Benar, Salah",
+    "narasi": "Jadi jawabannya Salah, Benar, Salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan unsur cerita. Tipsnya, bandingkan suasana sebelum dan sesudah peristiwa penting.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah, Benar, Salah",
+        "warna": "biru"
+       },
+       "Konsep: perubahan suasana cerita",
+       {
+        "teks": "Tips: cek sebelum dan sesudah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

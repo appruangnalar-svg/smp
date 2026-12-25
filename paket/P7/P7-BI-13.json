@@ -1,0 +1,354 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-13",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 13,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Bengkel Sabtu: Perbaiki, Jangan Buang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bengkel Sabtu: Perbaiki, Jangan Buang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kipas angin mati? Mainan patah? Jangan buru-buru dibuang! Bengkel Sabtu adalah tempat warga Kampung Melati memperbaiki barang rusak bersama relawan. Di sini, barang lama mendapat kesempatan kedua dan kita belajar memperbaikinya sendiri. Belum pernah memegang obeng? Tidak masalah! Relawan akan membimbingmu selangkah demi selangkah."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Cara Ikut"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Daftarkan barangmu di meja depan. Relawan akan memeriksa kerusakannya, lalu kamu memperbaikinya bersama mereka. Alat dipinjamkan gratis. Suku cadang baru dibayar sesuai harga toko. Setiap orang boleh membawa paling banyak dua barang."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jadwal dan Tempat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bengkel dibuka setiap Sabtu pukul 08.00–12.00 WIB di Balai RW 05. Anak di bawah 13 tahun perlu didampingi orang dewasa. Televisi tabung dan microwave tidak diterima karena berbahaya jika dibuka."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Barang yang Sering Datang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selama tiga bulan terakhir, hampir separuh barang yang dibawa warga adalah elektronik kecil, seperti kipas angin dan setrika. Mainan berada di urutan kedua."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 440' font-family='Arial, Helvetica, sans-serif'><rect id='semua-diagram' width='900' height='440' rx='16' fill='#F8FAFC'/><text id='judul-diagram' x='450' y='44' text-anchor='middle' font-size='30' font-weight='700' fill='#0F172A'>Jenis Barang yang Dibawa Warga</text><path id='juring-elektronik' d='M230 250 L230.0 85.0 A165 165 0 0 1 281.0 406.9 Z' fill='#1D4ED8' stroke='#ffffff' stroke-width='4'/><text x='334' y='243' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>45%</text><g id='ket-elektronik'><rect x='500' y='130' width='36' height='36' rx='7' fill='#1D4ED8'/><text x='554' y='159' font-size='31' fill='#0F172A'>Elektronik kecil</text></g><path id='juring-mainan' d='M230 250 L281.0 406.9 A165 165 0 0 1 73.1 301.0 Z' fill='#EA580C' stroke='#ffffff' stroke-width='4'/><text x='182' y='354' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>25%</text><g id='ket-mainan'><rect x='500' y='204' width='36' height='36' rx='7' fill='#EA580C'/><text x='554' y='233' font-size='31' fill='#0F172A'>Mainan</text></g><path id='juring-pakaian' d='M230 250 L73.1 301.0 A165 165 0 0 1 133.0 116.5 Z' fill='#15803D' stroke='#ffffff' stroke-width='4'/><text x='130' y='227' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>20%</text><g id='ket-pakaian'><rect x='500' y='278' width='36' height='36' rx='7' fill='#15803D'/><text x='554' y='307' font-size='31' fill='#0F172A'>Pakaian</text></g><path id='juring-sepeda' d='M230 250 L133.0 116.5 A165 165 0 0 1 230.0 85.0 Z' fill='#7C3AED' stroke='#ffffff' stroke-width='4'/><text x='197' y='160' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>10%</text><g id='ket-sepeda'><rect x='500' y='352' width='36' height='36' rx='7' fill='#7C3AED'/><text x='554' y='381' font-size='31' fill='#0F172A'>Sepeda</text></g></svg>",
+    "lebar": 0.95
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Datang!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Satu barang yang diperbaiki berarti satu sampah berkurang. Punya keahlian menjahit atau menyolder? Bergabunglah menjadi relawan. Ajak juga keluarga dan tetanggamu. Ayo, bawa barang rusakmu Sabtu ini!"
+   }
+  ],
+  "pertanyaan": "Manakah pernyataan yang menunjukkan fokus utama brosur tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Menjelaskan alasan microwave tidak boleh dibuka oleh relawan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Memperkenalkan Bengkel Sabtu sebagai tempat memperbaiki barang rusak."
+   },
+   {
+    "huruf": "C",
+    "teks": "Memberi tahu bahwa suku cadang baru harus dibayar sesuai harga toko."
+   },
+   {
+    "huruf": "D",
+    "teks": "Mengajak warga memperbaiki barang agar sampah berkurang."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu brosur dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari benang merahnya",
+    "langkah": "Pahami",
+    "ringkas": "Fokus, bukan rincian",
+    "narasi": "Kita bedakan dulu fokus utama dan rincian.",
+    "butir": [
+     {
+      "narasi": "Judulnya sudah memberi petunjuk. Perbaiki, jangan buang.",
+      "tanda": [
+       {
+        "kutip": "Perbaiki, Jangan Buang",
+        "alat": "stabilo",
+        "label": "PETUNJUK"
+       }
+      ],
+      "tulis": [
+       "judul → fokus brosur"
+      ]
+     },
+     {
+      "narasi": "Fokus utama didukung banyak bagian. Rincian hanya muncul di satu kalimat.",
+      "tulis": [
+       "FOKUS = didukung banyak bagian",
+       "RINCIAN = satu kalimat saja"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: microwave",
+    "langkah": "A",
+    "ringkas": "Rincian aturan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah alasan microwave tidak diterima menjadi fokus brosur?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukan. Itu hanya satu kalimat di bagian jadwal dan tempat.",
+      "tanda": [
+       {
+        "kutip": "Televisi tabung dan microwave tidak diterima",
+        "alat": "garis",
+        "label": "RINCIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya satu aturan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: tempat memperbaiki",
+    "langkah": "B",
+    "ringkas": "Didukung banyak bagian",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah brosur memperkenalkan Bengkel Sabtu sebagai tempat memperbaiki barang?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Pembukanya menjelaskan bengkel ini. Cara ikut dan jadwalnya juga dijelaskan.",
+      "tanda": [
+       {
+        "kutip": "tempat warga Kampung Melati memperbaiki barang rusak bersama relawan",
+        "alat": "stabilo",
+        "label": "PENGENALAN"
+       },
+       {
+        "kutip": "Cara Ikut",
+        "alat": "stabilo",
+        "label": "PENDUKUNG"
+       },
+       {
+        "kutip": "Jadwal dan Tempat",
+        "alat": "stabilo",
+        "label": "PENDUKUNG"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "dijelaskan di banyak bagian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: suku cadang",
+    "langkah": "C",
+    "ringkas": "Rincian biaya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah biaya suku cadang menjadi fokus brosur?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukan. Informasi itu benar, tetapi hanya pelengkap cara ikut.",
+      "tanda": [
+       {
+        "kutip": "Suku cadang baru dibayar sesuai harga toko.",
+        "alat": "garis",
+        "label": "RINCIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "hanya rincian biaya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: mengurangi sampah",
+    "langkah": "D",
+    "ringkas": "Ajakan di awal dan akhir",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah brosur mengajak warga memperbaiki barang supaya sampah berkurang?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Ajakan ini muncul di awal dan diulang di akhir.",
+      "tanda": [
+       {
+        "kutip": "Jangan buru-buru dibuang!",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       },
+       {
+        "kutip": "Satu barang yang diperbaiki berarti satu sampah berkurang.",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "ajakan utama brosur"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Benar, tetapi bukan fokus",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Opsi A dan C sesuai dengan isi brosur. Tetapi keduanya hanya rincian.",
+      "tulis": [
+       {
+        "teks": "✗ sesuai isi → fokus utama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ didukung banyak bagian → fokus utama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan D",
+    "narasi": "Jadi jawabannya B dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fokus utama teks. Tipsnya, baca judul, pembuka, dan kalimat ajakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan D",
+        "warna": "biru"
+       },
+       "Konsep: fokus utama teks",
+       {
+        "teks": "Tips: baca judul, pembuka, dan ajakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

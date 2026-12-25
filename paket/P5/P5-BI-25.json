@@ -1,0 +1,366 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-25",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 25,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Alur Kisah Putri Mandalika",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Putri Mandalika"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu, di Pulau Lombok, hiduplah seorang putri bernama Mandalika. Ia tidak hanya cantik, tetapi juga ramah dan peduli kepada rakyatnya. Kabar tentang kebaikannya tersebar ke banyak kerajaan. Para pangeran pun berdatangan untuk melamarnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mandalika menjadi gelisah. Jika ia memilih satu pangeran, pangeran lain mengancam akan mengangkat senjata. Ia membayangkan sawah terbakar, rumah hancur, dan anak-anak kehilangan orang tua. Berhari-hari ia bersemadi untuk memohon petunjuk."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah mendapat petunjuk, Mandalika mengundang semua pangeran dan rakyat ke Pantai Seger sebelum fajar. Ribuan orang datang sambil membawa obor. Para pangeran yakin sang putri akan menyebut nama calon suaminya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mandalika berdiri di atas batu karang dan memandang mereka dengan penuh kasih. “Aku tidak akan menjadi milik satu orang,” serunya. “Aku ingin menjadi milik kalian semua. Jangan ada darah yang tumpah karena aku.” Sesudah berkata demikian, ia terjun ke laut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"fajar\" width=\"900\" height=\"230\" fill=\"#FBD9B5\"/><circle id=\"matahari\" cx=\"710\" cy=\"230\" r=\"85\" fill=\"#F59E42\"/><rect id=\"laut\" y=\"230\" width=\"900\" height=\"190\" fill=\"#3B82A0\"/><path id=\"karang\" d=\"M190 370 L245 245 L310 215 L385 250 L450 370 Z\" fill=\"#57534E\"/><g id=\"putri\"><circle cx=\"312\" cy=\"98\" r=\"25\" fill=\"#8D5B3E\"/><path d=\"M312 125 L265 217 L360 217 Z\" fill=\"#B91C5C\"/><path d=\"M298 143 L245 105 M326 143 L382 105\" stroke=\"#8D5B3E\" stroke-width=\"11\" stroke-linecap=\"round\"/></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Orang-orang berteriak dan berlari untuk menolongnya. Mereka menyelam dan mencari di sela karang, tetapi sang putri tidak ditemukan. Tak lama kemudian, muncul cacing laut berwarna-warni dalam jumlah yang sangat banyak. Rakyat percaya bahwa cacing yang disebut nyale itu adalah jelmaan Mandalika. Para pangeran tertunduk malu dan membatalkan niat untuk berperang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hingga kini, untuk mengenang sang putri, masyarakat Sasak berkumpul di pantai setiap tahun dan menangkap nyale. Tradisi itu dinamakan Bau Nyale, yang dalam bahasa Sasak berarti menangkap nyale."
+   }
+  ],
+  "pertanyaan": "Bagan alur manakah yang sesuai dengan urutan peristiwa dalam cerita tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 450\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"a-m\"><rect x=\"10\" y=\"5\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"45\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Para pangeran melamar</text></g><path d=\"M260 69 L260 93 M249 82 L260 94 L271 82\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"a-s\"><rect x=\"10\" y=\"97\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"137\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika bersemadi</text></g><path d=\"M260 161 L260 185 M249 174 L260 186 L271 174\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"a-u\"><rect x=\"10\" y=\"189\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"229\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika mengundang ke pantai</text></g><path d=\"M260 253 L260 277 M249 266 L260 278 L271 266\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"a-t\"><rect x=\"10\" y=\"281\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika terjun ke laut</text></g><path d=\"M260 345 L260 369 M249 358 L260 370 L271 358\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"a-n\"><rect x=\"10\" y=\"373\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"413\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Nyale bermunculan</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 450\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"b-m\"><rect x=\"10\" y=\"5\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"45\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Para pangeran melamar</text></g><path d=\"M260 69 L260 93 M249 82 L260 94 L271 82\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"b-u\"><rect x=\"10\" y=\"97\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"137\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika mengundang ke pantai</text></g><path d=\"M260 161 L260 185 M249 174 L260 186 L271 174\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"b-s\"><rect x=\"10\" y=\"189\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"229\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika bersemadi</text></g><path d=\"M260 253 L260 277 M249 266 L260 278 L271 266\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"b-t\"><rect x=\"10\" y=\"281\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika terjun ke laut</text></g><path d=\"M260 345 L260 369 M249 358 L260 370 L271 358\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"b-n\"><rect x=\"10\" y=\"373\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"413\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Nyale bermunculan</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 450\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"c-s\"><rect x=\"10\" y=\"5\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"45\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika bersemadi</text></g><path d=\"M260 69 L260 93 M249 82 L260 94 L271 82\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"c-m\"><rect x=\"10\" y=\"97\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"137\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Para pangeran melamar</text></g><path d=\"M260 161 L260 185 M249 174 L260 186 L271 174\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"c-u\"><rect x=\"10\" y=\"189\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"229\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika mengundang ke pantai</text></g><path d=\"M260 253 L260 277 M249 266 L260 278 L271 266\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"c-t\"><rect x=\"10\" y=\"281\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika terjun ke laut</text></g><path d=\"M260 345 L260 369 M249 358 L260 370 L271 358\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"c-n\"><rect x=\"10\" y=\"373\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"413\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Nyale bermunculan</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 450\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"d-m\"><rect x=\"10\" y=\"5\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"45\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Para pangeran melamar</text></g><path d=\"M260 69 L260 93 M249 82 L260 94 L271 82\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"d-s\"><rect x=\"10\" y=\"97\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"137\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika bersemadi</text></g><path d=\"M260 161 L260 185 M249 174 L260 186 L271 174\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"d-u\"><rect x=\"10\" y=\"189\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"229\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika mengundang ke pantai</text></g><path d=\"M260 253 L260 277 M249 266 L260 278 L271 266\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"d-n\"><rect x=\"10\" y=\"281\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"321\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Nyale bermunculan</text></g><path d=\"M260 345 L260 369 M249 358 L260 370 L271 358\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><g id=\"d-t\"><rect x=\"10\" y=\"373\" width=\"500\" height=\"62\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"260\" y=\"413\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111827\">Mandalika terjun ke laut</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca dulu cerita dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari urutan peristiwa",
+    "langkah": "Pahami",
+    "ringkas": "Ikuti penanda waktu",
+    "narasi": "Kita cari lima peristiwa pokok dan urutannya.",
+    "butir": [
+     {
+      "narasi": "Awalnya para pangeran datang melamar. Karena takut terjadi perang, Mandalika lalu bersemadi.",
+      "tanda": [
+       {
+        "kutip": "Para pangeran pun berdatangan untuk melamarnya.",
+        "alat": "stabilo",
+        "label": "PERTAMA"
+       },
+       {
+        "kutip": "Berhari-hari ia bersemadi untuk memohon petunjuk.",
+        "alat": "stabilo",
+        "label": "KEDUA"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan kata setelah. Undangan ke pantai baru diberikan sesudah Mandalika mendapat petunjuk.",
+      "tanda": [
+       {
+        "kutip": "Setelah mendapat petunjuk",
+        "alat": "lingkar",
+        "label": "PENANDA WAKTU"
+       },
+       {
+        "kutip": "Mandalika mengundang semua pangeran dan rakyat ke Pantai Seger",
+        "alat": "stabilo",
+        "label": "KETIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Di pantai, ia terjun ke laut. Tak lama kemudian, barulah nyale muncul.",
+      "tanda": [
+       {
+        "kutip": "ia terjun ke laut",
+        "alat": "stabilo",
+        "label": "KEEMPAT"
+       },
+       {
+        "kutip": "Tak lama kemudian, muncul cacing laut",
+        "alat": "stabilo",
+        "label": "KELIMA"
+       }
+      ],
+      "tulis": [
+       "melamar → semadi → undangan → terjun → nyale"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Semua urutan cocok",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kelima kotak di opsi A sama urutannya dengan cerita?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Lamaran, semadi, undangan, terjun, lalu nyale. Semuanya cocok.",
+      "tanda": [
+       {
+        "svg": "a-m",
+        "alat": "lingkar",
+        "label": "AWAL"
+       },
+       {
+        "svg": "a-n",
+        "alat": "lingkar",
+        "label": "AKHIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A benar karena tidak ada peristiwa yang tertukar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "urutan sesuai cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Semadi dan undangan tertukar",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Di opsi B, apakah Mandalika mengundang dulu, baru bersemadi?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Teks menyebut undangan diberikan setelah ia mendapat petunjuk, dan petunjuk itu dicari dengan bersemadi.",
+      "tanda": [
+       {
+        "kutip": "Setelah mendapat petunjuk",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B salah karena dua peristiwa ini tertukar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "semadi sebelum undangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Sebab dan akibat terbalik",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Di opsi C, apakah semadi terjadi sebelum ada lamaran?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Mandalika bersemadi karena gelisah menghadapi banyak pelamar. Lamaran adalah sebabnya, jadi lamaran lebih dulu.",
+      "tanda": [
+       {
+        "kutip": "Para pangeran pun berdatangan untuk melamarnya.",
+        "alat": "stabilo",
+        "label": "SEBAB"
+       },
+       {
+        "kutip": "Mandalika menjadi gelisah.",
+        "alat": "stabilo",
+        "label": "AKIBAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C salah karena sebab dan akibatnya terbalik.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "lamaran sebelum semadi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Akhir cerita tertukar",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Di opsi D, apakah nyale muncul sebelum Mandalika terjun?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Nyale muncul sesudah Mandalika terjun dan dicari oleh orang-orang.",
+      "tanda": [
+       {
+        "kutip": "sang putri tidak ditemukan. Tak lama kemudian, muncul cacing laut",
+        "alat": "garis",
+        "label": "URUTAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D salah karena dua peristiwa terakhir tertukar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "terjun sebelum nyale"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan cek awal saja",
+    "narasi": "Opsi-opsi ini tampak mirip.",
+    "butir": [
+     {
+      "narasi": "Kesalahan yang sering terjadi adalah hanya mengecek kotak pertama. Opsi D benar di tiga kotak awal, tetapi salah di akhir.",
+      "tulis": [
+       {
+        "teks": "✗ cek kotak awal saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek semua kotak sampai akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Urutkan sampai akhir",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya urutan kronologis. Tipsnya, cari penanda waktu seperti setelah, sesudah, dan tak lama kemudian.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: kerangka kronologis",
+       {
+        "teks": "Tips: cari penanda waktu dan sebab-akibat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

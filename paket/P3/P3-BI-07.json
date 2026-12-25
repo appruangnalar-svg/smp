@@ -1,0 +1,228 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-07",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 7,
+ "subelemen": "Menyimpulkan tujuan penulis",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Pertumbuhan Kecambah dengan dan Tanpa Cahaya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pertumbuhan Kecambah dengan dan Tanpa Cahaya"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Laporan Percobaan Kelompok Biologi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tujuan: Mengetahui pengaruh cahaya terhadap pertumbuhan kecambah kacang hijau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: dua gelas plastik, kapas, air, penggaris, dan 20 biji kacang hijau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Langkah percobaan: Alasi kedua gelas dengan kapas basah. Letakkan 10 biji kacang hijau di setiap gelas. Gelas A diletakkan di dekat jendela yang terkena cahaya matahari. Gelas B ditutup kardus dan diletakkan di lemari yang gelap. Kedua gelas disiram air sebanyak 10 mililiter setiap pagi. Jumlah air dan suhu ruangan dibuat sama agar hanya cahaya yang berbeda. Tinggi kecambah diukur pada hari ketujuh, lalu hasilnya dirata-ratakan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil: Pada hari ketujuh, kecambah di Gelas A memiliki tinggi rata-rata 6 sentimeter. Batangnya tebal dan daunnya berwarna hijau. Kecambah di Gelas B memiliki tinggi rata-rata 11 sentimeter. Batangnya kurus, daunnya kecil, dan warnanya kuning pucat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 440' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><rect id='latar' x='0' y='0' width='900' height='440' fill='#ffffff' stroke='#999999' stroke-width='2'/><text id='judul-grafik' x='450' y='45' font-size='28' font-weight='bold' text-anchor='middle'>Tinggi Rata-rata Kecambah pada Hari Ketujuh</text><text id='satuan-grafik' x='450' y='80' font-size='24' text-anchor='middle'>(dalam sentimeter)</text><line id='garis-dasar' x1='100' y1='370' x2='820' y2='370' stroke='#333333' stroke-width='3'/><rect id='batang-a' x='220' y='250' width='160' height='120' fill='#4caf50'/><text id='nilai-a' x='300' y='238' font-size='28' font-weight='bold' text-anchor='middle'>6 cm</text><rect id='batang-b' x='520' y='150' width='160' height='220' fill='#d9cf5a'/><text id='nilai-b' x='600' y='138' font-size='28' font-weight='bold' text-anchor='middle'>11 cm</text><text id='label-a' x='300' y='405' font-size='24' text-anchor='middle'>Gelas A (ada cahaya)</text><text id='label-b' x='600' y='405' font-size='24' text-anchor='middle'>Gelas B (tanpa cahaya)</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembahasan: Kecambah tanpa cahaya tumbuh lebih tinggi karena batangnya memanjang lebih cepat. Namun, kecambah itu tampak lemah dan pucat karena klorofil, zat hijau daun, tidak terbentuk tanpa cahaya. Kecambah di Gelas A berwarna hijau karena terkena cahaya matahari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kesimpulan: Cahaya memengaruhi pertumbuhan kecambah. Kecambah yang mendapat cahaya tumbuh lebih pendek tetapi sehat, sedangkan kecambah tanpa cahaya tumbuh lebih tinggi tetapi pucat dan lemah. Karena itu, cahaya diperlukan agar kecambah tumbuh sehat."
+   }
+  ],
+  "pertanyaan": "Apa tujuan penulis menyusun laporan percobaan tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Memberi petunjuk cara menanam kacang hijau agar cepat dipanen."
+   },
+   {
+    "huruf": "B",
+    "teks": "Mengajak pembaca menanam kecambah di tempat gelap agar tumbuh lebih tinggi."
+   },
+   {
+    "huruf": "C",
+    "teks": "Menjelaskan pengaruh cahaya terhadap pertumbuhan kecambah melalui percobaan."
+   },
+   {
+    "huruf": "D",
+    "teks": "Membandingkan kandungan gizi kecambah dengan sayuran lain."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu laporan dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 8,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari tujuan",
+    "langkah": "Pahami",
+    "ringkas": "Ada bagian Tujuan!",
+    "narasi": "Yang ditanya adalah tujuan penulis menyusun laporan percobaan. Jadi kita cari bagian tujuan.",
+    "butir": [
+     {
+      "narasi": "Laporan percobaan punya bagian khusus bernama tujuan. Isinya: mengetahui pengaruh cahaya terhadap pertumbuhan kecambah kacang hijau.",
+      "tanda": [
+       {
+        "kutip": "Mengetahui pengaruh cahaya terhadap pertumbuhan kecambah kacang hijau.",
+        "alat": "stabilo",
+        "label": "TUJUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tujuan: pengaruh cahaya → pertumbuhan kecambah",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesimpulan di akhir laporan menguatkan hal itu. Isinya menjawab pengaruh cahaya terhadap kecambah.",
+      "tanda": [
+       {
+        "kutip": "Cahaya memengaruhi pertumbuhan kecambah.",
+        "alat": "garis",
+        "label": "KESIMPULAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Tujuan dan Kesimpulan saling cocok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Tujuan atau hasil?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, petunjuk menanam agar cepat dipanen. Langkah percobaan hanya cara melakukan percobaan, dan teks tidak membahas panen.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak membahas panen"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, mengajak menanam kecambah di tempat gelap. Teks tidak mengajak. Kecambah di tempat gelap malah pucat dan lemah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada ajakan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, menjelaskan pengaruh cahaya terhadap pertumbuhan kecambah melalui percobaan. Ini sama dengan bagian tujuan dan kesimpulan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "= Tujuan & Kesimpulan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, membandingkan kandungan gizi. Teks membandingkan tinggi dan warna kecambah, bukan gizi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "gizi tidak dibahas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hasil ≠ ajakan",
+    "narasi": "Opsi B paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kecambah di tempat gelap memang tumbuh lebih tinggi. Tapi penulis hanya melaporkan hasil, bukan mengajak.",
+      "tulis": [
+       {
+        "teks": "✗ hasil menarik (lebih tinggi) = ajakan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ laporan = melaporkan pengaruh, bukan mengajak",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuan laporan percobaan adalah menjelaskan pengaruh suatu faktor."
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Baca bagian Tujuan",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan tujuan penulis. Tipsnya, pada laporan percobaan, baca bagian tujuan dan kesimpulan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: tujuan penulis",
+       {
+        "teks": "Tips: baca bagian Tujuan & Kesimpulan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

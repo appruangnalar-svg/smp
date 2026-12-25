@@ -1,0 +1,237 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-05",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 5,
+ "subelemen": "Menjelaskan kelogisan hubungan sebab-akibat",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Menanam Kangkung Hidroponik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "MENANAM KANGKUNG HIDROPONIK"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hidroponik adalah cara menanam tanpa tanah. Akar tanaman direndam dalam air yang dicampur larutan nutrisi. Kangkung cocok ditanam dengan cara ini karena cepat tumbuh dan mudah dirawat. Cara ini dapat dilakukan di lahan sempit, misalnya di teras rumah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: 1. Wadah plastik berukuran sedang; 2. Spons atau rockwool; 3. Benih kangkung; 4. Nutrisi hidroponik; 5. Air bersih; 6. Gunting atau pisau kecil."
+   },
+   {
+    "tipe": "judul",
+    "teks": "LANGKAH MENANAM KANGKUNG HIDROPONIK"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "1. SEMAI BENIH. Potong spons menjadi kotak kecil, lalu buat lubang kecil di bagian atasnya. Letakkan satu benih kangkung di setiap lubang. Basahi spons dengan air bersih setiap hari agar benih tetap lembap dan mudah berkecambah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "2. SIMPAN DI TEMPAT TEDUH. Simpan semaian di tempat teduh selama 7 hari sampai muncul akar dan dua helai daun kecil."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "3. BUAT LARUTAN NUTRISI. Campurkan nutrisi hidroponik ke dalam air bersih sesuai petunjuk kemasan, lalu tuang ke dalam wadah. Larutan yang terlalu pekat dapat merusak akar kangkung."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "4. PINDAHKAN BIBIT. Masukkan spons beserta bibitnya ke dalam wadah. Pastikan hanya akar yang terendam larutan, sedangkan batang dan daun berada di atas permukaan agar tidak membusuk."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "5. BERI SINAR MATAHARI. Letakkan wadah di tempat yang terkena sinar matahari pagi selama 4 sampai 6 jam setiap hari. Sinar matahari membantu daun kangkung tumbuh subur dan hijau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "6. RAWAT DAN PANEN. Periksa wadah setiap 2 hari dan tambahkan air bersih jika larutan berkurang. Kangkung siap dipanen sekitar 3 minggu setelah dipindahkan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 520' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><g id='langkah-1'><rect x='20' y='20' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='95' r='36' fill='#2e7d32'/><text x='75' y='108' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>1</text><text x='130' y='85' font-size='30' font-weight='bold' fill='#1b3d1d'>SEMAI</text><text x='130' y='125' font-size='26' fill='#1b3d1d'>Satu benih per lubang</text></g><g id='langkah-2'><rect x='460' y='20' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='95' r='36' fill='#2e7d32'/><text x='515' y='108' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>2</text><text x='570' y='85' font-size='30' font-weight='bold' fill='#1b3d1d'>TEDUH</text><text x='570' y='125' font-size='26' fill='#1b3d1d'>Simpan selama 7 hari</text></g><g id='langkah-3'><rect x='20' y='190' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='265' r='36' fill='#2e7d32'/><text x='75' y='278' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>3</text><text x='130' y='255' font-size='30' font-weight='bold' fill='#1b3d1d'>LARUTAN</text><text x='130' y='295' font-size='26' fill='#1b3d1d'>Takar sesuai kemasan</text></g><g id='langkah-4'><rect x='460' y='190' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='265' r='36' fill='#2e7d32'/><text x='515' y='278' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>4</text><text x='570' y='255' font-size='30' font-weight='bold' fill='#1b3d1d'>PINDAHKAN</text><text x='570' y='295' font-size='26' fill='#1b3d1d'>Hanya akar terendam</text></g><g id='langkah-5'><rect x='20' y='360' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='435' r='36' fill='#2e7d32'/><text x='75' y='448' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>5</text><text x='130' y='425' font-size='30' font-weight='bold' fill='#1b3d1d'>MATAHARI</text><text x='130' y='465' font-size='26' fill='#1b3d1d'>4-6 jam setiap hari</text></g><g id='langkah-6'><rect x='460' y='360' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='435' r='36' fill='#2e7d32'/><text x='515' y='448' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>6</text><text x='570' y='425' font-size='30' font-weight='bold' fill='#1b3d1d'>PANEN</text><text x='570' y='465' font-size='26' fill='#1b3d1d'>Sekitar 3 minggu</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keterangan: Rockwool adalah bahan serat yang dapat menyimpan air dan dipakai sebagai media tanam."
+   }
+  ],
+  "pertanyaan": "Mengapa spons harus dibasahi dengan air bersih setiap hari saat menyemai benih?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Supaya benih tetap lembap dan mudah berkecambah."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar spons tidak perlu dipotong lagi saat benih dipindahkan."
+   },
+   {
+    "huruf": "C",
+    "teks": "Supaya larutan nutrisi tercampur merata."
+   },
+   {
+    "huruf": "D",
+    "teks": "Agar benih bisa langsung dipanen."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sebab-akibat",
+    "langkah": "Pahami",
+    "ringkas": "Kenapa spons dibasahi?",
+    "narasi": "Pertanyaan mengapa artinya kita mencari alasan atau sebab.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah alasan spons harus dibasahi dengan air bersih setiap hari.",
+      "tanda": [
+       {
+        "kutip": "spons harus dibasahi dengan air bersih setiap hari",
+        "alat": "lingkar",
+        "label": "MENCARI ALASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya ada di langkah pertama. Spons dibasahi agar benih tetap lembap dan mudah berkecambah.",
+      "tanda": [
+       {
+        "kutip": "Basahi spons dengan air bersih setiap hari agar benih tetap lembap dan mudah berkecambah.",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ],
+      "tulis": [
+       "spons dibasahi →",
+       {
+        "teks": "benih lembap, mudah berkecambah",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Ada buktinya?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, supaya benih tetap lembap dan mudah berkecambah. Sama persis dengan alasan di teks.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "= benih tetap lembap"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, agar spons tidak perlu dipotong. Teks tidak menyebut hal itu. Memotong spons adalah kegiatan tersendiri di awal langkah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, supaya larutan nutrisi tercampur merata. Larutan dibuat di langkah ketiga, bukan untuk membasahi spons. Alasannya tertukar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tertukar dengan langkah lain"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, agar benih langsung bisa dipanen. Ini bertentangan dengan teks. Panen baru dilakukan sekitar tiga minggu setelah bibit dipindahkan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       },
+       {
+        "kutip": "siap dipanen sekitar 3 minggu setelah dipindahkan",
+        "alat": "garis",
+        "label": "WAKTU PANEN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Alasan tertukar langkah lain",
+    "narasi": "Ini jebakan di soal sebab-akibat.",
+    "butir": [
+     {
+      "narasi": "Opsi C memakai larutan nutrisi dari langkah ketiga. Alasan harus diambil dari kalimat langkah yang ditanya.",
+      "tulis": [
+       {
+        "teks": "✗ alasan dari langkah lain",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ alasan di langkah yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Mengapa = cari sebab",
+    "narasi": "Jadi jawabannya A, supaya benih tetap lembap dan mudah berkecambah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan sebab dan akibat. Tipsnya, cari kata agar atau supaya, karena biasanya kalimat setelahnya berisi alasan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: hubungan sebab-akibat",
+       {
+        "teks": "Tips: cari 'agar', 'supaya'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

@@ -1,0 +1,497 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-13",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Aljabar",
+ "subelemen": "Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Mengisi Bak Air",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Mengisi Bak Air"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bak air di rumah Salsa di Jambi masih berisi sedikit air. Salsa membuka keran untuk menambah isinya. Air mengalir dengan debit tetap. Grafik berikut menunjukkan volume air di dalam bak sejak keran dibuka."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 480' font-family='Arial, Helvetica, sans-serif'><rect x='5' y='5' width='790' height='470' rx='16' fill='#F0F9FF'/><path d='M110 400.0 L110 40' stroke='#BAE6FD' stroke-width='2'/><text x='110' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>0</text><path d='M172 400.0 L172 40' stroke='#BAE6FD' stroke-width='2'/><text x='172' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>1</text><path d='M234 400.0 L234 40' stroke='#BAE6FD' stroke-width='2'/><text x='234' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>2</text><path d='M296 400.0 L296 40' stroke='#BAE6FD' stroke-width='2'/><text x='296' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>3</text><path d='M358 400.0 L358 40' stroke='#BAE6FD' stroke-width='2'/><text x='358' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>4</text><path d='M420 400.0 L420 40' stroke='#BAE6FD' stroke-width='2'/><text x='420' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>5</text><path d='M482 400.0 L482 40' stroke='#BAE6FD' stroke-width='2'/><text x='482' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>6</text><path d='M544 400.0 L544 40' stroke='#BAE6FD' stroke-width='2'/><text x='544' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>7</text><path d='M606 400.0 L606 40' stroke='#BAE6FD' stroke-width='2'/><text x='606' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>8</text><path d='M668 400.0 L668 40' stroke='#BAE6FD' stroke-width='2'/><text x='668' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>9</text><path d='M730 400.0 L730 40' stroke='#BAE6FD' stroke-width='2'/><text x='730' y='430' font-size='22' text-anchor='middle' fill='#0C4A6E'>10</text><path d='M110 400 L730 400' stroke='#BAE6FD' stroke-width='2'/><text x='100' y='408' font-size='22' text-anchor='end' fill='#0C4A6E'>0</text><path d='M110 364 L730 364' stroke='#BAE6FD' stroke-width='2'/><path d='M110 328 L730 328' stroke='#BAE6FD' stroke-width='2'/><text x='100' y='336' font-size='22' text-anchor='end' fill='#0C4A6E'>20</text><path d='M110 292 L730 292' stroke='#BAE6FD' stroke-width='2'/><path d='M110 256 L730 256' stroke='#BAE6FD' stroke-width='2'/><text x='100' y='264' font-size='22' text-anchor='end' fill='#0C4A6E'>40</text><path d='M110 220 L730 220' stroke='#BAE6FD' stroke-width='2'/><path d='M110 184 L730 184' stroke='#BAE6FD' stroke-width='2'/><text x='100' y='192' font-size='22' text-anchor='end' fill='#0C4A6E'>60</text><path d='M110 148 L730 148' stroke='#BAE6FD' stroke-width='2'/><path d='M110 112 L730 112' stroke='#BAE6FD' stroke-width='2'/><text x='100' y='120' font-size='22' text-anchor='end' fill='#0C4A6E'>80</text><path d='M110 76 L730 76' stroke='#BAE6FD' stroke-width='2'/><path d='M110 40 L730 40' stroke='#BAE6FD' stroke-width='2'/><text x='100' y='48' font-size='22' text-anchor='end' fill='#0C4A6E'>100</text><path d='M110 26 L110 400.0 L744 400.0' fill='none' stroke='#0C4A6E' stroke-width='4'/><path id='garis' d='M110 328 L730 40' stroke='#DC2626' stroke-width='6'/><circle cx='296' cy='241.6' r='10' fill='#1D4ED8'/><rect x='310' y='249.6' width='104' height='38' rx='8' fill='#ffffff'/><text id='titik-1' x='362' y='277.6' font-size='28' font-weight='700' text-anchor='middle' fill='#1D4ED8'>(3, 44)</text><circle cx='606' cy='97.6' r='10' fill='#1D4ED8'/><rect x='620' y='105.6' width='104' height='38' rx='8' fill='#ffffff'/><text id='titik-2' x='672' y='133.6' font-size='28' font-weight='700' text-anchor='middle' fill='#1D4ED8'>(8, 84)</text><text x='440' y='464' font-size='24' font-weight='700' text-anchor='middle' fill='#0C4A6E'>Lama keran dibuka (menit)</text><text x='34' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#0C4A6E' transform='rotate(-90 34 220)'>Volume air (liter)</text></svg>",
+    "lebar": 0.95
+   }
+  ],
+  "pertanyaan": "Jika x adalah lama keran dibuka dalam menit, rumus fungsi f(x) yang menyatakan volume air di dalam bak dalam liter adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "f(x) = 20x + 8"
+   },
+   {
+    "huruf": "B",
+    "teks": "f(x) = 8x + 20"
+   },
+   {
+    "huruf": "C",
+    "teks": "f(x) = 8x + 44"
+   },
+   {
+    "huruf": "D",
+    "teks": "f(x) = 40x + 20"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soal dan grafiknya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Baca grafiknya",
+    "langkah": "Pahami",
+    "ringkas": "Titik = (menit, liter)",
+    "narasi": "Kita baca dulu dua titik pada grafik.",
+    "butir": [
+     {
+      "narasi": "Titik pertama berarti setelah tiga menit, volume airnya empat puluh empat liter.",
+      "tanda": [
+       {
+        "svg": "titik-1",
+        "alat": "sorot",
+        "label": "3 MENIT"
+       }
+      ],
+      "tulis": [
+       "(x, f(x)) = (menit, liter)"
+      ]
+     },
+     {
+      "narasi": "Grafiknya garis lurus. Artinya volume bertambah sama banyak setiap menit.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "GARIS LURUS"
+       }
+      ],
+      "tulis": [
+       "garis lurus → tambah tetap"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari tambahan per menit",
+    "langkah": "Hitung",
+    "ringkas": "Bertambah berapa liter?",
+    "narasi": "Kita cari dulu air bertambah berapa liter setiap menit.",
+    "butir": [
+     {
+      "narasi": "Pada menit ketiga, volumenya empat puluh empat liter.",
+      "tulis": [
+       {
+        "teks": "3 menit → 44 liter",
+        "label": "Diketahui",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "titik-1"
+         },
+         {
+          "angka": "44",
+          "svg": "titik-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "44",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pada menit kedelapan, volumenya delapan puluh empat liter.",
+      "tulis": [
+       {
+        "teks": "8 menit → 84 liter",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "titik-2"
+         },
+         {
+          "angka": "84",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "84",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: tambahan air setiap menit.",
+      "tulis": [
+       {
+        "teks": "tambah per menit = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: volumenya naik dari empat puluh empat ke delapan puluh empat. Naiknya empat puluh liter.",
+      "tulis": [
+       {
+        "teks": "84 − 44 = 40",
+        "label": "① Naik air",
+        "dari": [
+         {
+          "angka": "84",
+          "hasil": "d4"
+         },
+         {
+          "angka": "44",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: selisih waktunya lima menit.",
+      "tulis": [
+       {
+        "teks": "8 − 3 = 5",
+        "label": "② Waktu",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: empat puluh dibagi lima sama dengan delapan liter setiap menit.",
+      "tulis": [
+       {
+        "teks": "40 : 5 = 8",
+        "label": "③ Per menit",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, air bertambah delapan liter setiap menit.",
+      "tulis": [
+       {
+        "teks": "tambah 8 liter per menit",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h3"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari isi mula-mula",
+    "langkah": "Hitung",
+    "ringkas": "Volume saat x = 0",
+    "narasi": "Sekarang kita cari isi bak sebelum keran dibuka.",
+    "butir": [
+     {
+      "narasi": "Air bertambah delapan liter setiap menit.",
+      "tulis": [
+       {
+        "teks": "tambah per menit = 8",
+        "label": "Diketahui",
+        "hasil": {
+         "angka": "8",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah tiga menit, volumenya empat puluh empat liter.",
+      "tulis": [
+       {
+        "teks": "3 menit → 44 liter",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "titik-1"
+         },
+         {
+          "angka": "44",
+          "svg": "titik-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "44",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: isi bak mula-mula.",
+      "tulis": [
+       {
+        "teks": "isi awal = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: selama tiga menit, air yang masuk delapan kali tiga, yaitu dua puluh empat liter.",
+      "tulis": [
+       {
+        "teks": "8 × 3 = 24",
+        "label": "① Air masuk",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: empat puluh empat dikurangi dua puluh empat sama dengan dua puluh liter.",
+      "tulis": [
+       {
+        "teks": "44 − 24 = 20",
+        "label": "② Isi awal",
+        "dari": [
+         {
+          "angka": "44",
+          "hasil": "d3"
+         },
+         {
+          "angka": "24",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cek dengan grafik. Garisnya memang mulai dari dua puluh pada sumbu tegak. Cocok.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "MULAI DARI 20"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, fungsinya f x sama dengan delapan x tambah dua puluh.",
+      "tulis": [
+       {
+        "teks": "f(x) = 8x + 20",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "20",
+          "hasil": "h2"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dua angkanya",
+    "narasi": "Kita cocokkan setiap opsi dengan hasil tadi.",
+    "butir": [
+     {
+      "narasi": "Opsi A menukar kedua angka. Yang bertambah setiap menit adalah delapan, bukan dua puluh.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "angkanya tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B cocok. Tambah delapan setiap menit, dan isi awalnya dua puluh.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "tambah 8, awal 20"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C memakai empat puluh empat sebagai isi awal. Padahal itu volume setelah tiga menit.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "44 itu setelah 3 menit"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D memakai empat puluh. Itu tambahan air selama lima menit, bukan satu menit.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "40 itu untuk 5 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Titik pertama bukan awal",
+    "narasi": "Awas, titik pertama bukan isi mula-mula.",
+    "butir": [
+     {
+      "narasi": "Isi mula-mula dibaca saat x sama dengan nol, yaitu di tempat garis memotong sumbu tegak.",
+      "tulis": [
+       {
+        "teks": "✗ titik pertama = isi awal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ isi awal = saat x = 0",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fungsi linear dari grafik. Tipsnya, cari kenaikan per satuan x, lalu lihat nilai saat x nol.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari grafik",
+       {
+        "teks": "Tips: naik per satuan + nilai saat x = 0",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

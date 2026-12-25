@@ -1,0 +1,720 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-21",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Kaca Jendela Masjid",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Andi tinggal di Makassar. Ia membantu pengurus masjid memesan kaca untuk sebuah jendela. Bentuk jendela adalah gabungan persegi panjang dan setengah lingkaran, seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 610\">\n<g id=\"persegi-panjang\"><rect x=\"110\" y=\"190\" width=\"300\" height=\"321\" fill=\"#BFDBFE\" stroke=\"#111\" stroke-width=\"6\"/></g>\n<g id=\"setengah-lingkaran\"><path d=\"M110,190 A150,150 0 0 1 410,190 Z\" fill=\"#93C5FD\" stroke=\"#111\" stroke-width=\"6\"/></g>\n<g id=\"tinggi-150\"><line x1=\"440\" y1=\"190\" x2=\"440\" y2=\"511\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"430\" y1=\"190\" x2=\"450\" y2=\"190\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"430\" y1=\"511\" x2=\"450\" y2=\"511\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"456\" y=\"360\" font-size=\"30\" font-weight=\"700\" fill=\"#111\">150 cm</text></g>\n<g id=\"lebar-140\"><line x1=\"110\" y1=\"550\" x2=\"410\" y2=\"550\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"110\" y1=\"540\" x2=\"110\" y2=\"560\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"410\" y1=\"540\" x2=\"410\" y2=\"560\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"260\" y=\"592\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">140 cm</text></g>\n</svg>",
+    "lebar": 0.5
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gunakan π = 22/7."
+   }
+  ],
+  "pertanyaan": "Berapa luas kaca jendela tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "21.000 cm²"
+   },
+   {
+    "huruf": "B",
+    "teks": "24.850 cm²"
+   },
+   {
+    "huruf": "C",
+    "teks": "28.700 cm²"
+   },
+   {
+    "huruf": "D",
+    "teks": "36.400 cm²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soal",
+    "langkah": "Pahami",
+    "ringkas": "Gabungan dua bangun",
+    "narasi": "Kita cari dulu data yang dipakai.",
+    "butir": [
+     {
+      "narasi": "Jendela terdiri dari persegi panjang dan setengah lingkaran.",
+      "tanda": [
+       {
+        "kutip": "gabungan persegi panjang dan setengah lingkaran",
+        "alat": "stabilo",
+        "label": "BENTUK JENDELA"
+       },
+       {
+        "svg": "lebar-140",
+        "alat": "lingkar",
+        "label": "LEBAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Lebarnya seratus empat puluh sentimeter, dan tinggi bagian persegi panjang seratus lima puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "tinggi-150",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Lebar jendela sama dengan diameter setengah lingkaran. Jadi luas kaca adalah luas persegi panjang ditambah luas setengah lingkaran.",
+      "tanda": [
+       {
+        "svg": "setengah-lingkaran",
+        "alat": "sorot",
+        "label": "DIAMETER SAMA LEBAR"
+       },
+       {
+        "kutip": "π = 22/7",
+        "alat": "lingkar",
+        "label": "NILAI π"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "lebar = diameter setengah lingkaran",
+        "warna": "biru"
+       },
+       "Luas kaca = luas persegi panjang + luas setengah lingkaran"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Luas persegi panjang",
+    "langkah": "Hitung",
+    "ringkas": "Panjang kali lebar",
+    "narasi": "Kita hitung luas persegi panjang dulu.",
+    "butir": [
+     {
+      "narasi": "Pertama, tulis lebarnya: seratus empat puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "persegi-panjang",
+        "alat": "sorot",
+        "label": "PERSEGI PANJANG"
+       },
+       {
+        "svg": "lebar-140",
+        "alat": "lingkar",
+        "label": "LEBAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "lebar = 140 cm",
+        "dari": [
+         {
+          "angka": "140",
+          "svg": "lebar-140"
+         }
+        ],
+        "hasil": {
+         "angka": "140",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tingginya seratus lima puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "tinggi-150",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tinggi = 150 cm",
+        "dari": [
+         {
+          "angka": "150",
+          "svg": "tinggi-150"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: luas persegi panjang.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L₁ = … cm² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas persegi panjang sama dengan panjang kali lebar.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L₁ = p × l"
+       }
+      ]
+     },
+     {
+      "narasi": "Tinggi kita pakai sebagai panjang. Seratus lima puluh kali seratus empat puluh sama dengan dua puluh satu ribu sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "① Luas",
+        "teks": "150 × 140 = 21.000 cm²",
+        "dari": [
+         {
+          "angka": "150",
+          "hasil": "d2"
+         },
+         {
+          "angka": "140",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "21.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas persegi panjang dua puluh satu ribu sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L₁ = 21.000 cm²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "21.000",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Luas setengah lingkaran",
+    "langkah": "Hitung",
+    "ringkas": "Setengah dari lingkaran",
+    "narasi": "Sekarang kita hitung setengah lingkaran.",
+    "butir": [
+     {
+      "narasi": "Lebar jendela adalah diameter setengah lingkaran, yaitu seratus empat puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "setengah-lingkaran",
+        "alat": "sorot",
+        "label": "SETENGAH LINGKARAN"
+       },
+       {
+        "svg": "lebar-140",
+        "alat": "lingkar",
+        "label": "DIAMETER"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "diameter = 140 cm",
+        "dari": [
+         {
+          "angka": "140",
+          "svg": "lebar-140"
+         }
+        ],
+        "hasil": {
+         "angka": "140",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai pi yang dipakai dua puluh dua per tujuh.",
+      "tanda": [
+       {
+        "kutip": "π = 22/7",
+        "alat": "lingkar",
+        "label": "NILAI π"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "π = 22/7",
+        "dari": [
+         {
+          "angka": "22/7",
+          "kutip": "π = 22/7"
+         }
+        ],
+        "hasil": {
+         "angka": "22/7",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: luas setengah lingkaran.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L₂ = … cm² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas setengah lingkaran sama dengan setengah kali pi kali jari-jari kali jari-jari.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L₂ = ½ × π × r × r"
+       }
+      ]
+     },
+     {
+      "narasi": "Jari-jari adalah setengah dari diameter. Seratus empat puluh dibagi dua sama dengan tujuh puluh sentimeter.",
+      "tulis": [
+       {
+        "label": "① Jari-jari",
+        "teks": "140 : 2 = 70 cm",
+        "dari": [
+         {
+          "angka": "140",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "70",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jari-jari dikali jari-jari. Tujuh puluh kali tujuh puluh sama dengan empat ribu sembilan ratus.",
+      "tulis": [
+       {
+        "label": "② r × r",
+        "teks": "70 × 70 = 4.900",
+        "dari": [
+         {
+          "angka": "70",
+          "hasil": "h1"
+         },
+         {
+          "angka": "70",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "4.900",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dengan pi. Dua puluh dua per tujuh dikali empat ribu sembilan ratus sama dengan lima belas ribu empat ratus.",
+      "tulis": [
+       {
+        "label": "③ Kali π",
+        "teks": "22/7 × 4.900 = 15.400",
+        "dari": [
+         {
+          "angka": "22/7",
+          "hasil": "d2"
+         },
+         {
+          "angka": "4.900",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "15.400",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Terakhir, ambil setengahnya. Lima belas ribu empat ratus dibagi dua sama dengan tujuh ribu tujuh ratus sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "④ Setengah",
+        "teks": "15.400 : 2 = 7.700 cm²",
+        "dari": [
+         {
+          "angka": "15.400",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "7.700",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas setengah lingkaran tujuh ribu tujuh ratus sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L₂ = 7.700 cm²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "7.700",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlahkan luasnya",
+    "langkah": "Hitung",
+    "ringkas": "Dua luas dijumlahkan",
+    "narasi": "Sekarang kita jumlahkan kedua luas tadi.",
+    "butir": [
+     {
+      "narasi": "Luas persegi panjang dua puluh satu ribu, dan luas setengah lingkaran tujuh ribu tujuh ratus.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "L₁ = 21.000",
+        "hasil": {
+         "angka": "21.000",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "L₂ = 7.700",
+        "hasil": {
+         "angka": "7.700",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: luas seluruh kaca jendela.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L = … cm² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahkan keduanya."
+     },
+     {
+      "narasi": "Dua puluh satu ribu ditambah tujuh ribu tujuh ratus sama dengan dua puluh delapan ribu tujuh ratus sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "21.000 + 7.700 = 28.700 cm²",
+        "dari": [
+         {
+          "angka": "21.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "7.700",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "28.700",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas kaca jendela dua puluh delapan ribu tujuh ratus sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L = 28.700 cm²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "28.700",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Sekarang kita cocokkan dengan setiap opsi.",
+    "butir": [
+     {
+      "narasi": "Hasil hitungan kita: dua puluh delapan ribu tujuh ratus sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "L = 28.700 cm²",
+        "hasil": {
+         "angka": "28.700",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A, dua puluh satu ribu, hanya luas persegi panjang. Luas setengah lingkaran lupa ditambahkan. Salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Lupa setengah lingkaran"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Opsi A",
+        "teks": "A: 21.000 = L₁ saja ✗",
+        "dari": [
+         {
+          "angka": "21.000",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua puluh empat ribu delapan ratus lima puluh."
+     },
+     {
+      "narasi": "Ini terjadi kalau luas setengah lingkaran dibagi dua lagi, jadi hanya tiga ribu delapan ratus lima puluh. Salah.",
+      "tulis": [
+       {
+        "label": "② Opsi B",
+        "teks": "B: 21.000 + 3.850 = 24.850 ✗",
+        "dari": [
+         {
+          "angka": "24.850",
+          "opsi": "B"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Dibagi dua dua kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh delapan ribu tujuh ratus sentimeter persegi. Sama persis dengan hasil hitungan kita. Benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "Sesuai hitungan ✓"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Opsi C",
+        "teks": "C: 28.700 = 28.700 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "28.700",
+          "opsi": "C"
+         },
+         {
+          "angka": "28.700",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga puluh enam ribu empat ratus, terjadi kalau memakai luas lingkaran penuh, yaitu lima belas ribu empat ratus.",
+      "tulis": [
+       {
+        "label": "④ Opsi D",
+        "teks": "D: 21.000 + 15.400 = 36.400 ✗",
+        "dari": [
+         {
+          "angka": "36.400",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal bentuknya hanya setengah lingkaran, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Memakai lingkaran penuh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Setengah atau penuh?",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahan pertama, memakai luas lingkaran penuh. Padahal bentuknya hanya setengah lingkaran.",
+      "tulis": [
+       {
+        "teks": "✗ π × r² penuh",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ½ × π × r²",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesalahan kedua, memakai lebar jendela sebagai jari-jari. Padahal lebar adalah diameter.",
+      "tulis": [
+       {
+        "teks": "✗ r = 140",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "140",
+          "svg": "lebar-140"
+         }
+        ]
+       },
+       {
+        "teks": "✓ r = 140 : 2 = 70",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "140",
+          "svg": "lebar-140"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kesalahan ketiga, lupa menjumlahkan luas kedua bagian.",
+      "tulis": [
+       {
+        "teks": "✗ hanya luas satu bagian",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ L = L₁ + L₂",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Persegi panjang + setengah lingkaran",
+    "narasi": "Jadi jawabannya C, dua puluh delapan ribu tujuh ratus sentimeter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, luas gabungan sama dengan jumlah luas tiap bagian. Tipsnya, cari jari-jari dari lebar, hitung tiap bagian, lalu jumlahkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: luas gabungan = jumlah luas bagian",
+       {
+        "teks": "Tips: lebar → r → ½πr² + p × l",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-13",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Aljabar – Relasi dan Fungsi",
+ "subelemen": "Rumus fungsi linear dari pasangan berurutan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Sewa Gedung per Jam",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Galih tinggal di Purwokerto. Ia sedang mencari gedung untuk acara reuni sekolah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pengelola gedung mencatat pasangan berurutan (lama sewa dalam jam, biaya sewa dalam rupiah) seperti berikut. Biaya sewa merupakan fungsi linear dari lama sewa."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "{(3, 1.100.000), (5, 1.500.000)}"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jika x menyatakan lama sewa dalam jam, rumus fungsi biaya sewa f(x) adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "f(x) = 200.000x + 1.100.000"
+   },
+   {
+    "huruf": "B",
+    "teks": "f(x) = 500.000x + 200.000"
+   },
+   {
+    "huruf": "C",
+    "teks": "f(x) = 400.000x − 100.000"
+   },
+   {
+    "huruf": "D",
+    "teks": "f(x) = 200.000x + 500.000"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua pasangan, satu rumus",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Setiap pasangan berurutan ditulis lama sewa dulu, baru biaya sewa. Jadi angka pertama adalah jam, angka kedua adalah rupiah.",
+      "tanda": [
+       {
+        "kutip": "(lama sewa dalam jam, biaya sewa dalam rupiah)",
+        "alat": "stabilo",
+        "label": "URUTAN PASANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya sewa adalah fungsi linear dari lama sewa.",
+      "tanda": [
+       {
+        "kutip": "fungsi linear dari lama sewa",
+        "alat": "garis",
+        "label": "FUNGSI LINEAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Artinya rumusnya berbentuk f dari x sama dengan a kali x ditambah b.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "f(x) = ax + b"
+       },
+       "a = tambah biaya tiap jam",
+       "b = biaya tetap"
+      ]
+     },
+     {
+      "narasi": "Ada dua pasangan berurutan. Dari dua pasangan inilah kita menyusun rumusnya.",
+      "tanda": [
+       {
+        "kutip": "{(3, 1.100.000), (5, 1.500.000)}",
+        "alat": "stabilo",
+        "label": "DUA DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah rumus f dari x. Kita harus mencari nilai a dan nilai b.",
+      "tanda": [
+       {
+        "kutip": "rumus fungsi biaya sewa f(x)",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari a dan b",
+    "langkah": "Hitung",
+    "ringkas": "Cari tambahan tiap jam",
+    "narasi": "Kita hitung dengan nalar.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Untuk tiga jam, biayanya satu juta seratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "x = 3 → f(x) = 1.100.000",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "(3,"
+         },
+         {
+          "angka": "1.100.000",
+          "kutip": "1.100.000)"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "1.100.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk lima jam, biayanya satu juta lima ratus ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "x = 5 → f(x) = 1.500.000",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "(5,"
+         },
+         {
+          "angka": "1.500.000",
+          "kutip": "1.500.000)"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1.500.000",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: rumus f dari x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "f(x) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari selisih lama sewa. Lima jam dikurangi tiga jam sama dengan dua jam.",
+      "tulis": [
+       {
+        "label": "① Selisih jam",
+        "teks": "5 − 3 = 2",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: cari selisih biaya."
+     },
+     {
+      "narasi": "Satu juta lima ratus ribu dikurangi satu juta seratus ribu sama dengan empat ratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "② Selisih biaya",
+        "teks": "1.500.000 − 1.100.000 = 400.000",
+        "dari": [
+         {
+          "angka": "1.500.000",
+          "hasil": "d4"
+         },
+         {
+          "angka": "1.100.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "400.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: biaya naik empat ratus ribu untuk dua jam."
+     },
+     {
+      "narasi": "Jadi tiap satu jam biayanya naik dua ratus ribu. Inilah nilai a.",
+      "tulis": [
+       {
+        "label": "③ Per jam",
+        "teks": "400.000 : 2 = 200.000",
+        "dari": [
+         {
+          "angka": "400.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "200.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: hitung biaya dari tarif jam untuk tiga jam. Dua ratus ribu kali tiga sama dengan enam ratus ribu.",
+      "tulis": [
+       {
+        "label": "④ Biaya jam",
+        "teks": "200.000 × 3 = 600.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "600.000",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: biaya tiga jam adalah satu juta seratus ribu."
+     },
+     {
+      "narasi": "Kurangi enam ratus ribu, sisanya lima ratus ribu. Itulah biaya tetap, yaitu nilai b.",
+      "tulis": [
+       {
+        "label": "⑤ Biaya tetap",
+        "teks": "1.100.000 − 600.000 = 500.000",
+        "dari": [
+         {
+          "angka": "1.100.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "600.000",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "500.000",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi f dari x sama dengan dua ratus ribu x ditambah lima ratus ribu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "f(x) = 200.000x + 500.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "500.000",
+          "hasil": "h5"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A. Ini muncul kalau biaya tiga jam dipakai sebagai biaya tetap."
+     },
+     {
+      "narasi": "Untuk tiga jam, rumus ini memberi satu juta tujuh ratus ribu, bukan satu juta seratus ribu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "f(3) = 1.700.000, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B. Ini muncul kalau nilai a dan nilai b tertukar."
+     },
+     {
+      "narasi": "Untuk tiga jam, rumus ini juga memberi satu juta tujuh ratus ribu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "a dan b tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C. Ini muncul kalau selisih biaya dipakai sebagai a tanpa dibagi selisih jam."
+     },
+     {
+      "narasi": "Cocok untuk tiga jam, tetapi lima jam menjadi satu juta sembilan ratus ribu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "f(5) = 1.900.000, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D. Tiga jam memberi satu juta seratus ribu, lima jam memberi satu juta lima ratus ribu. Kedua pasangan cocok.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "cocok untuk kedua data"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagi selisih, lalu cari b",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira biaya tetap sama dengan biaya tiga jam. Padahal biaya tiga jam sudah memuat tarif tiga jam sewa.",
+      "tulis": [
+       {
+        "teks": "✗ b = 1.100.000",
+        "dari": [
+         {
+          "angka": "1.100.000",
+          "kutip": "1.100.000)"
+         }
+        ],
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ b = 1.100.000 − 600.000 = 500.000",
+        "dari": [
+         {
+          "angka": "1.100.000",
+          "kutip": "1.100.000)"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa membagi selisih biaya dengan selisih jam. Selisih biaya itu untuk dua jam, bukan untuk satu jam.",
+      "tulis": [
+       {
+        "teks": "✗ a = 400.000",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ a = 400.000 : 2 = 200.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari a dulu, lalu b",
+    "narasi": "Jadi jawabannya D, f dari x sama dengan dua ratus ribu x ditambah lima ratus ribu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fungsi linear dari dua pasangan berurutan."
+     },
+     {
+      "narasi": "Tipsnya, cari a dulu, lalu cari b dari satu pasangan, dan cek dengan pasangan lainnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · f(x) = 200.000x + 500.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "opsi": "D"
+         },
+         {
+          "angka": "500.000",
+          "opsi": "D"
+         }
+        ],
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari pasangan berurutan",
+       {
+        "teks": "Tips: cari a dulu, lalu b, lalu cek",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

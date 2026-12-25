@@ -1,0 +1,273 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-27",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 27,
+ "subelemen": "Menentukan respons emosional berdasarkan konflik/peristiwa tokoh (pendapat tokoh pembaca)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Malahayati, Laksamana dari Aceh",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Malahayati, Laksamana dari Aceh"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#E0F2FE\"/><circle cx=\"480\" cy=\"55\" r=\"32\" fill=\"#FDE68A\"/><g id=\"laut\"><path d=\"M0,230 q35,-20 70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 v70 h-560z\" fill=\"#0EA5E9\"/><path d=\"M0,260 q35,-16 70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 v40 h-560z\" fill=\"#0369A1\"/></g><g id=\"kapal\"><path d=\"M90,215 h250 l-35,40 h-180z\" fill=\"#92400E\" stroke=\"#451A03\" stroke-width=\"4\"/><rect x=\"205\" y=\"70\" width=\"10\" height=\"145\" fill=\"#451A03\"/><path d=\"M215,80 L305,185 H215z\" fill=\"#FFFFFF\" stroke=\"#44403C\" stroke-width=\"3\"/><path d=\"M205,95 L140,185 H205z\" fill=\"#FEF3C7\" stroke=\"#44403C\" stroke-width=\"3\"/><path d=\"M215,70 h40 v22 h-40z\" fill=\"#B91C1C\"/></g><g id=\"rencong\"><path d=\"M410,200 q50,-60 90,-10 q-30,50 -90,10z\" fill=\"#D1D5DB\" stroke=\"#374151\" stroke-width=\"4\"/><rect x=\"380\" y=\"198\" width=\"38\" height=\"18\" rx=\"6\" fill=\"#78350F\" stroke=\"#451A03\" stroke-width=\"3\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keumalahayati lahir di Aceh pada abad keenam belas. Ia berasal dari keluarga bangsawan yang dekat dengan istana. Aceh saat itu adalah kerajaan maritim yang ramai disinggahi kapal dagang. Sejak muda, ia belajar ilmu perang dan kelautan di akademi militer milik Kesultanan Aceh. Di akademi itu, ia dikenal cerdas dan tangkas. Ia menikah dengan Laksamana Zainal Abidin, seorang panglima laut. Suatu hari, suaminya gugur dalam pertempuran melawan pasukan Portugis di Teluk Haru. Malahayati sangat sedih, tetapi ia tidak larut dalam duka."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ia menghadap Sultan Alauddin Riayat Syah dan meminta izin membentuk pasukan dari para janda prajurit yang gugur. Sultan menyetujui permintaan itu. Pasukan tersebut diberi nama Inong Balee. Anggotanya adalah perempuan yang tangguh dan setia pada negeri. Malahayati melatih mereka dengan tekun. Atas kecakapannya, ia dipercaya memimpin armada laut Aceh sebagai laksamana."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada tahun 1599, kapal-kapal Belanda yang dipimpin Cornelis de Houtman berlabuh di Aceh. Awalnya mereka disambut sebagai pedagang. Namun, mereka berbuat curang dan menyerang. Sebelum pertempuran, ia menyiapkan kapal dan pasukannya dengan cermat. Ia ingin menjaga pelabuhan Aceh tetap aman. Malahayati memimpin pasukannya melawan para penyerang. Dalam duel di atas kapal, ia menewaskan Cornelis de Houtman dengan rencongnya. Kemenangan itu membuat nama Malahayati harum di Aceh. Berabad-abad kemudian, pada tahun 2017, pemerintah menetapkan Malahayati sebagai Pahlawan Nasional."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah membaca cerita, Rafi berpendapat bahwa ia kagum pada keberanian Malahayati. Rafi merasa bahwa Malahayati mengubah dukanya menjadi tenaga untuk membela negeri. Sinta dan Tomi pun setuju dengan pendapat Rafi."
+   }
+  ],
+  "pertanyaan": "Alasan apa yang memperkuat Sinta dan Tomi setuju dengan pendapat Rafi? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Rafi kagum karena Malahayati larut dalam duka setelah suaminya gugur.",
+   "Rafi menghargai langkah Malahayati yang membentuk pasukan dari para janda prajurit.",
+   "Rafi menilai Malahayati melawan kapal Belanda tanpa sebab karena mereka datang dengan jujur."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu cerita, pendapat Rafi, dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pendapat Rafi",
+    "langkah": "Pahami",
+    "ringkas": "Duka jadi tenaga",
+    "narasi": "Kita pahami dulu pendapat Rafi.",
+    "butir": [
+     {
+      "narasi": "Rafi kagum karena Malahayati mengubah duka menjadi tenaga untuk membela negeri.",
+      "tanda": [
+       {
+        "kutip": "Rafi merasa bahwa Malahayati mengubah dukanya menjadi tenaga untuk membela negeri.",
+        "alat": "stabilo",
+        "label": "PENDAPAT RAFI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi alasan yang memperkuat harus menunjukkan bahwa Malahayati bangkit dari duka dan bertindak untuk negeri.",
+      "tulis": [
+       {
+        "teks": "duka → bangkit → membela negeri",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai teks dan mendukung pendapat Rafi. Kalau tidak sesuai teks, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai teks, mendukung Rafi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai teks",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Larut dalam duka?",
+    "narasi": "Pernyataan satu: Rafi kagum karena Malahayati larut dalam duka setelah suaminya gugur.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Malahayati larut dalam duka?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Teks menyebut ia sedih, tetapi tidak larut dalam duka. Pernyataan ini bertentangan dengan teks, jadi salah.",
+      "tanda": [
+       {
+        "kutip": "Malahayati sangat sedih, tetapi ia tidak larut dalam duka.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "ia tidak larut dalam duka"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Membentuk pasukan?",
+    "narasi": "Pernyataan dua: Rafi menghargai langkah Malahayati yang membentuk pasukan dari para janda prajurit.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Malahayati membentuk pasukan dari para janda prajurit?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Ia meminta izin membentuk pasukan dari para janda prajurit, dan itu bukti ia bangkit dari duka.",
+      "tanda": [
+       {
+        "kutip": "meminta izin membentuk pasukan dari para janda prajurit yang gugur",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "bangkit dari duka"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Belanda jujur?",
+    "narasi": "Pernyataan tiga: Rafi menilai Malahayati melawan kapal Belanda tanpa sebab karena mereka datang dengan jujur.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana sikap pihak Belanda saat berada di Aceh?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Mereka berbuat curang dan menyerang. Perlawanan Malahayati ada sebabnya, jadi pernyataan ini bertentangan dengan teks. Pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "kutip": "Namun, mereka berbuat curang dan menyerang.",
+        "alat": "lingkar",
+        "label": "BELANDA CURANG",
+        "warna": "merah"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Belanda curang dan menyerang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Alasan harus sesuai teks",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kalimatnya terdengar seperti pujian, tetapi mengubah fakta: Belanda curang dan menyerang. Alasan yang kuat harus sesuai fakta di teks.",
+      "tulis": [
+       {
+        "teks": "✗ pujian boleh mengubah fakta",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ alasan harus sesuai fakta teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan alasan dengan peristiwa",
+    "narasi": "Jadi jawabannya: salah, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya respons emosional terhadap tokoh. Tipsnya, cocokkan alasan yang diberikan dengan peristiwa dan sikap tokoh yang tertulis di cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · S",
+        "warna": "biru"
+       },
+       "Konsep: respons emosional pembaca",
+       {
+        "teks": "Tips: cocokkan alasan dengan peristiwa tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

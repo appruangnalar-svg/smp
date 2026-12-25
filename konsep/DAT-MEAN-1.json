@@ -1,0 +1,328 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-MEAN-1",
+ "materi": "DAT-MEAN",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Rata-rata",
+ "sub": "jumlah : banyak data",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Rata-rata (Mean)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rata-rata adalah nilai jika semua data dibuat sama rata."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "rata-rata = jumlah : banyak data"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 1: nilai kuis 5 siswa"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 80\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"80\" fill=\"#FFF8F0\"/><g id=\"d0\"><rect x=\"71\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"96\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text></g><g id=\"d1\"><rect x=\"128\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"153\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g><g id=\"d2\"><rect x=\"185\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"210\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"d3\"><rect x=\"242\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"267\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"d4\"><rect x=\"299\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"324\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></g></svg>",
+    "lebar": 0.86
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 2: Kelompok A ada 2 siswa dengan rata-rata 9. Kelompok B ada 8 siswa dengan rata-rata 7. Berapa rata-rata gabungannya?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Rata-rata",
+    "langkah": "Mulai",
+    "ringkas": "Dibuat sama rata",
+    "narasi": "Apa sebenarnya arti rata-rata? Yuk kita ratakan.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Yang lebih mengisi yang kurang",
+    "narasi": "Kita lihat nilai lima siswa.",
+    "butir": [
+     {
+      "narasi": "Nilainya berbeda-beda. Ada yang tinggi, ada yang rendah.",
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        6,
+        8,
+        7,
+        9,
+        5
+       ],
+       "nama": [
+        "Ani",
+        "Budi",
+        "Citra",
+        "Dodi",
+        "Eka"
+       ],
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Yang lebih mengisi yang kurang, sampai semuanya sama tinggi. Itulah rata-rata.",
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        6,
+        8,
+        7,
+        9,
+        5
+       ],
+       "nama": [
+        "Ani",
+        "Budi",
+        "Citra",
+        "Dodi",
+        "Eka"
+       ],
+       "rata": 7
+      }
+     },
+     {
+      "narasi": "Cara menghitungnya: jumlahkan semua, lalu bagi banyak datanya.",
+      "tanda": [
+       {
+        "kutip": "rata-rata = jumlah : banyak data",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Nilai 5 siswa",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Jumlahkan semua nilainya. Hasilnya tiga puluh lima.",
+      "tulis": [
+       {
+        "teks": "6 + 8 + 7 + 9 + 5 = 35",
+        "label": "① Jumlah",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "d0"
+         },
+         {
+          "angka": "5",
+          "svg": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "35",
+         "id": "a"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        6,
+        8,
+        7,
+        9,
+        5
+       ],
+       "nama": [
+        "Ani",
+        "Budi",
+        "Citra",
+        "Dodi",
+        "Eka"
+       ],
+       "sorot": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "total": "35"
+      }
+     },
+     {
+      "narasi": "Bagi dengan lima siswa. Rata-ratanya tujuh.",
+      "tulis": [
+       {
+        "teks": "35 : 5 = 7",
+        "label": "② Bagi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "35",
+          "hasil": "a"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        6,
+        8,
+        7,
+        9,
+        5
+       ],
+       "nama": [
+        "Ani",
+        "Budi",
+        "Citra",
+        "Dodi",
+        "Eka"
+       ],
+       "rata": 7,
+       "tunda": -5
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Gabungan",
+    "langkah": "Gabungan",
+    "ringkas": "Dua kelompok",
+    "narasi": "Bagaimana kalau dua kelompok digabung?",
+    "butir": [
+     {
+      "narasi": "Kelompok A, dua siswa kali sembilan, jumlahnya delapan belas.",
+      "tulis": [
+       {
+        "teks": "2 × 9 = 18",
+        "label": "① A",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 siswa"
+         },
+         {
+          "angka": "9",
+          "kutip": "rata-rata 9"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "p"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kelompok B, delapan siswa kali tujuh, jumlahnya lima puluh enam.",
+      "tulis": [
+       {
+        "teks": "8 × 7 = 56",
+        "label": "② B",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8 siswa"
+         },
+         {
+          "angka": "7",
+          "kutip": "rata-rata 7"
+         }
+        ],
+        "hasil": {
+         "angka": "56",
+         "id": "q"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Total nilainya tujuh puluh empat, dibagi sepuluh siswa, sama dengan tujuh koma empat.",
+      "tulis": [
+       {
+        "teks": "(18 + 56) : 10 = 7,4",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "p"
+         },
+         {
+          "angka": "56",
+          "hasil": "q"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan rata-ratakan rata-rata",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahan umum: sembilan tambah tujuh dibagi dua, hasilnya delapan. Itu salah, karena banyak siswanya berbeda.",
+      "tulis": [
+       {
+        "teks": "✗ (9 + 7) : 2 = 8",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 74 : 10 = 7,4",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Jumlah semua : banyak semua",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Untuk gabungan, cari dulu jumlah masing-masing. Lalu total semua dibagi banyak semua.",
+      "tulis": [
+       {
+        "teks": "jumlah = rata-rata × banyak",
+        "warna": "biru"
+       },
+       {
+        "teks": "gabungan = total : banyak semua",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

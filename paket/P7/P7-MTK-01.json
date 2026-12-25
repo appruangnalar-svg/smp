@@ -1,0 +1,302 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-01",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Letak Bentuk Akar pada Garis Bilangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan garis bilangan berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 190' font-family='Arial, Helvetica, sans-serif'><rect width='900' height='190' rx='16' fill='#F0F9FF'/><path d='M30 110 L872 110' stroke='#0C4A6E' stroke-width='4'/><path d='M872 98 L890 110 L872 122 Z' fill='#0C4A6E'/><path d='M50 100 L50 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-0' x='50' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>0</text><path d='M100 100 L100 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-1' x='100' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>1</text><path d='M150 100 L150 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-2' x='150' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>2</text><path d='M200 100 L200 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-3' x='200' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>3</text><path d='M250 100 L250 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-4' x='250' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>4</text><path d='M300 100 L300 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-5' x='300' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>5</text><path d='M350 100 L350 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-6' x='350' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>6</text><path d='M400 100 L400 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-7' x='400' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>7</text><path d='M450 100 L450 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-8' x='450' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>8</text><path d='M500 100 L500 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-9' x='500' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>9</text><path d='M550 100 L550 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-10' x='550' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>10</text><path d='M600 100 L600 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-11' x='600' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>11</text><path d='M650 100 L650 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-12' x='650' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>12</text><path d='M700 100 L700 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-13' x='700' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>13</text><path d='M750 100 L750 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-14' x='750' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>14</text><path d='M800 100 L800 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-15' x='800' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>15</text><path d='M850 100 L850 120' stroke='#0C4A6E' stroke-width='3'/><text id='n-16' x='850' y='156' text-anchor='middle' font-size='26' fill='#0C4A6E'>16</text><g id='titik-K'><circle cx='200' cy='110' r='11' fill='#DC2626'/><text x='200' y='78' text-anchor='middle' font-size='32' font-weight='700' fill='#B91C1C'>K</text></g><g id='titik-L'><circle cx='275' cy='110' r='11' fill='#DC2626'/><text x='275' y='78' text-anchor='middle' font-size='32' font-weight='700' fill='#B91C1C'>L</text></g><g id='titik-M'><circle cx='325' cy='110' r='11' fill='#DC2626'/><text x='325' y='78' text-anchor='middle' font-size='32' font-weight='700' fill='#B91C1C'>M</text></g><g id='titik-N'><circle cx='800' cy='110' r='11' fill='#DC2626'/><text x='800' y='78' text-anchor='middle' font-size='32' font-weight='700' fill='#B91C1C'>N</text></g></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Titik yang paling tepat menunjukkan letak √30 adalah titik ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "K"
+   },
+   {
+    "huruf": "B",
+    "teks": "L"
+   },
+   {
+    "huruf": "C",
+    "teks": "M"
+   },
+   {
+    "huruf": "D",
+    "teks": "N"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soal dan garis bilangannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti akar tiga puluh",
+    "langkah": "Pahami",
+    "ringkas": "Dikali dirinya = 30",
+    "narasi": "Kita pahami dulu yang dicari.",
+    "butir": [
+     {
+      "narasi": "Akar tiga puluh adalah bilangan positif yang jika dikalikan dengan dirinya sendiri hasilnya tiga puluh.",
+      "tanda": [
+       {
+        "kutip": "√30",
+        "alat": "lingkar",
+        "label": "DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "√30 × √30 = 30",
+        "label": "Arti",
+        "gaya": "rumus"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada bilangan bulat yang tepat. Jadi kita cari dua bilangan bulat yang mengapitnya.",
+      "tulis": [
+       "cari bilangan kuadrat terdekat dari 30"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari dua pengapit",
+    "langkah": "Hitung",
+    "ringkas": "Kuadrat di bawah dan di atas 30",
+    "narasi": "Kita coba bilangan bulat yang berdekatan.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, bilangan di dalam akar adalah tiga puluh. Yang ditanya letaknya.",
+      "tulis": [
+       {
+        "teks": "bilangan = 30",
+        "label": "Diketahui",
+        "dari": [
+         {
+          "angka": "30",
+          "kutip": "√30"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "√30 di antara … dan … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: lima dikali lima sama dengan dua puluh lima. Masih kurang dari tiga puluh.",
+      "tulis": [
+       {
+        "teks": "5 × 5 = 25",
+        "label": "① Bawah",
+        "hasil": {
+         "angka": "25",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: enam dikali enam sama dengan tiga puluh enam. Sudah lebih dari tiga puluh.",
+      "tulis": [
+       {
+        "teks": "6 × 6 = 36",
+        "label": "② Atas",
+        "hasil": {
+         "angka": "36",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tiga puluh berada di antara dua puluh lima dan tiga puluh enam.",
+      "tulis": [
+       {
+        "teks": "25 < 30 < 36",
+        "label": "③ Urutkan",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "36",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, akar tiga puluh berada di antara lima dan enam.",
+      "tulis": [
+       {
+        "teks": "5 < √30 < 6",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita lihat di garis bilangan. Letaknya kira-kira di tengah antara lima dan enam.",
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": 0,
+       "ke": 10,
+       "titik": [
+        5.5
+       ],
+       "tebal": [
+        5,
+        6
+       ],
+       "teks": "5 < √30 < 6"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Titik mana di antara 5 dan 6?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Titik K tepat di angka tiga. Tiga dikali tiga hanya sembilan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "3 × 3 = 9"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik L ada di antara empat dan lima."
+     },
+     {
+      "narasi": "Kuadratnya di antara enam belas dan dua puluh lima, masih kurang dari tiga puluh.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "kuadratnya kurang dari 25"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik M ada di antara lima dan enam. Cocok dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "di antara 5 dan 6"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik N di angka lima belas. Ini muncul kalau tiga puluh dibagi dua. Akar bukan dibagi dua.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "30 : 2, bukan akar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Akar bukan dibagi dua",
+    "narasi": "Ada satu kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Akar tiga puluh dikira setengah dari tiga puluh."
+     },
+     {
+      "narasi": "Padahal lima belas dikali lima belas sama dengan dua ratus dua puluh lima.",
+      "tulis": [
+       {
+        "teks": "✗ √30 = 30 : 2 = 15",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ √30 × √30 = 30",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C, titik M.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memperkirakan letak bentuk akar. Tipsnya, cari dua bilangan kuadrat yang mengapitnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: perkiraan bentuk akar",
+       {
+        "teks": "Tips: cari kuadrat di bawah dan di atasnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

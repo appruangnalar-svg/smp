@@ -1,0 +1,688 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-30",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Bola Pingpong Ruth",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth, seorang siswa SMP di Jayapura, mempunyai sebuah kotak yang hanya berisi bola pingpong putih dan oranye. Ia mengambil dua bola secara acak, satu per satu. Bola pertama tidak dikembalikan ke kotak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jika bola pertama berwarna oranye, peluang bola kedua berwarna oranye adalah 1/3. Jika bola pertama berwarna putih, peluang bola kedua berwarna oranye adalah 2/5."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, pilihlah pernyataan yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Banyak seluruh bola pingpong di dalam kotak mula-mula adalah 15 buah."
+   },
+   {
+    "huruf": "B",
+    "teks": "Banyak bola pingpong oranye di dalam kotak mula-mula adalah 6 buah."
+   },
+   {
+    "huruf": "C",
+    "teks": "Mula-mula, bola pingpong putih 4 buah lebih banyak daripada bola pingpong oranye."
+   },
+   {
+    "huruf": "D",
+    "teks": "Peluang bola pertama yang terambil berwarna oranye adalah 2/5."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami dua kejadian",
+    "langkah": "Pahami",
+    "ringkas": "Satu kotak, dua kejadian",
+    "narasi": "Kita cari dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Bola pertama tidak dikembalikan. Jadi saat bola kedua diambil, isi kotak sudah berkurang satu.",
+      "tanda": [
+       {
+        "kutip": "tidak dikembalikan",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Kejadian pertama, bola pertama oranye. Peluang bola kedua oranye adalah satu per tiga.",
+      "tanda": [
+       {
+        "kutip": "1/3",
+        "alat": "lingkar",
+        "label": "PERTAMA ORANYE"
+       }
+      ]
+     },
+     {
+      "narasi": "Kejadian kedua, bola pertama putih. Peluang bola kedua oranye adalah dua per lima.",
+      "tanda": [
+       {
+        "kutip": "bola kedua berwarna oranye adalah 2/5",
+        "alat": "garis",
+        "label": "PERTAMA PUTIH"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada kedua kejadian, sisa bola sama banyak. Bedanya, sisa bola oranye selisih satu.",
+      "tulis": [
+       "Kunci: selisihnya 1 bola oranye"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari sisa bola",
+    "langkah": "Hitung",
+    "ringkas": "Selisih peluang satu bola",
+    "narasi": "Kita bandingkan kedua peluang itu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis kedua peluang yang diketahui.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pertama oranye → 1/3",
+        "dari": [
+         {
+          "angka": "1/3",
+          "kutip": "1/3"
+         }
+        ],
+        "hasil": {
+         "angka": "1/3",
+         "id": "p1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "pertama putih → 2/5",
+        "dari": [
+         {
+          "angka": "2/5",
+          "kutip": "bola kedua berwarna oranye adalah 2/5"
+         }
+        ],
+        "hasil": {
+         "angka": "2/5",
+         "id": "p2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak bola yang tersisa setelah pengambilan pertama.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa bola = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Satu per tiga senilai dengan lima per lima belas.",
+      "tulis": [
+       {
+        "label": "① Samakan",
+        "teks": "1/3 = 5/15",
+        "dari": [
+         {
+          "angka": "1/3",
+          "hasil": "p1"
+         }
+        ],
+        "hasil": {
+         "angka": "5/15",
+         "id": "q1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Dua per lima senilai dengan enam per lima belas.",
+      "tulis": [
+       {
+        "label": "② Samakan",
+        "teks": "2/5 = 6/15",
+        "dari": [
+         {
+          "angka": "2/5",
+          "hasil": "p2"
+         }
+        ],
+        "hasil": {
+         "angka": "6/15",
+         "id": "q2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Selisih kedua peluang adalah satu per lima belas.",
+      "tulis": [
+       {
+        "label": "③ Selisih",
+        "teks": "6/15 − 5/15 = 1/15",
+        "dari": [
+         {
+          "angka": "6/15",
+          "hasil": "q2"
+         },
+         {
+          "angka": "5/15",
+          "hasil": "q1"
+         }
+        ],
+        "hasil": {
+         "angka": "1/15",
+         "id": "s1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Selisih itu berasal dari satu bola oranye."
+     },
+     {
+      "narasi": "Jika satu bola sama dengan satu per lima belas bagian, sisa bola ada lima belas.",
+      "tulis": [
+       {
+        "label": "④ Sisa bola",
+        "teks": "1 bola = 1/15 → sisa = 15",
+        "dari": [
+         {
+          "angka": "1/15",
+          "hasil": "s1"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "m1"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari banyak bola",
+    "langkah": "Hitung",
+    "ringkas": "Kembalikan bola pertama",
+    "narasi": "Sekarang kita cari isi kotak mula-mula.",
+    "butir": [
+     {
+      "narasi": "Kita pakai sisa bola lima belas dan peluang saat bola pertama putih.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisa = 15, peluang = 2/5",
+        "dari": [
+         {
+          "angka": "2/5",
+          "kutip": "bola kedua berwarna oranye adalah 2/5"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "15",
+          "id": "m2",
+          "kotak": false
+         },
+         {
+          "angka": "2/5",
+          "id": "p3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak bola mula-mula.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "isi kotak awal = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Sisa bola ditambah bola pertama menjadi enam belas.",
+      "tulis": [
+       {
+        "label": "① Seluruh",
+        "teks": "15 + 1 = 16",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "m2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "n1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Saat bola pertama putih, semua bola oranye masih di kotak. Dua per lima dari lima belas adalah enam.",
+      "tulis": [
+       {
+        "label": "② Oranye",
+        "teks": "2/5 × 15 = 6",
+        "dari": [
+         {
+          "angka": "2/5",
+          "hasil": "p3"
+         },
+         {
+          "angka": "15",
+          "hasil": "m2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "o1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Bola putih adalah seluruh bola dikurangi bola oranye.",
+      "tulis": [
+       {
+        "label": "③ Putih",
+        "teks": "16 − 6 = 10",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "n1"
+         },
+         {
+          "angka": "6",
+          "hasil": "o1"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "w1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi mula-mula ada enam bola oranye dan sepuluh bola putih.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "oranye 6, putih 10",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "o1"
+         },
+         {
+          "angka": "10",
+          "hasil": "w1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan A",
+    "langkah": "A",
+    "ringkas": "Seluruhnya enam belas bola",
+    "narasi": "Apakah isi kotak mula-mula lima belas bola?",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Lima belas adalah sisa bola setelah bola pertama diambil. Isi mula-mula ada satu lebih banyak.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Seluruh",
+        "teks": "15 + 1 = 16",
+        "hasil": {
+         "angka": "16",
+         "id": "a1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Enam belas tidak sama dengan lima belas. Jadi pernyataan A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "mula-mula 16 bola"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "16 ≠ 15",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "a1"
+         },
+         {
+          "angka": "15",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan B",
+    "langkah": "B",
+    "ringkas": "Cocok dengan dua kejadian",
+    "narasi": "Apakah bola oranye mula-mula ada enam? Kita uji kedua kejadian.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Jika bola pertama oranye, bola oranye tinggal lima.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Sisa oranye",
+        "teks": "6 − 1 = 5",
+        "dari": [
+         {
+          "angka": "6",
+          "opsi": "B"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "b1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima dari lima belas bola sama dengan satu per tiga. Cocok.",
+      "tulis": [
+       {
+        "label": "② Uji oranye",
+        "teks": "5/15 = 1/3",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "b1"
+         },
+         {
+          "angka": "1/3",
+          "kutip": "1/3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jika bola pertama putih, bola oranye tetap enam."
+     },
+     {
+      "narasi": "Enam dari lima belas sama dengan dua per lima, jadi pernyataan B benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "6/15 = 2/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "opsi": "B"
+         },
+         {
+          "angka": "2/5",
+          "kutip": "bola kedua berwarna oranye adalah 2/5"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "cocok dua kejadian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan C",
+    "langkah": "C",
+    "ringkas": "Selisihnya empat bola",
+    "narasi": "Apakah bola putih empat buah lebih banyak daripada bola oranye?",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Kita kurangkan bola putih dengan bola oranye. Sepuluh dikurangi enam sama dengan empat.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Selisih",
+        "teks": "10 − 6 = 4",
+        "hasil": {
+         "angka": "4",
+         "id": "c1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan. Jadi pernyataan C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "selisihnya 4 bola"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "4 = 4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "c1"
+         },
+         {
+          "angka": "4",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan D",
+    "langkah": "D",
+    "ringkas": "Peluang pertama tiga per delapan",
+    "narasi": "Berapa peluang bola pertama berwarna oranye?",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Saat bola pertama diambil, kotak masih penuh. Ada enam bola oranye dari enam belas bola, atau tiga per delapan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Peluang",
+        "teks": "6/16 = 3/8",
+        "hasil": {
+         "angka": "3/8",
+         "id": "d1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga per delapan tidak sama dengan dua per lima. Jadi pernyataan D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "peluangnya 3/8"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "3/8 ≠ 2/5",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3/8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2/5",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa bola pertama",
+    "narasi": "Kesalahan yang sering terjadi adalah melupakan bola pertama.",
+    "butir": [
+     {
+      "narasi": "Cara ini salah. Lima belas hanya sisa bola saat pengambilan kedua.",
+      "tulis": [
+       {
+        "teks": "✗ isi kotak awal = 15",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, tambahkan kembali bola pertama untuk mendapat isi kotak mula-mula.",
+      "tulis": [
+       {
+        "teks": "✓ isi kotak awal = 15 + 1 = 16",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bandingkan dua kejadian",
+    "narasi": "Jadi pernyataan yang benar adalah B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang pengambilan tanpa pengembalian. Tipsnya, bandingkan dua kejadian, lalu lihat selisihnya sebagai satu bola.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: selisih peluang = 1 bola",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

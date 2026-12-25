@@ -1,0 +1,492 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-12",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 12,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Belanja Buah di Pasar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Intan tinggal di Banjarmasin. Pada hari Minggu, keluarganya dan dua keluarga tetangga membeli jeruk dan rambutan di pasar buah. Banyak buah yang dibeli setiap keluarga ditunjukkan pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 800 400'><rect id='tabel' x='20' y='20' width='760' height='360' rx='12' fill='#fff' stroke='#1E1B4B' stroke-width='3'/><rect id='kepala-tabel' x='20' y='20' width='760' height='90' rx='12' fill='#BFDBFE' stroke='#1E1B4B' stroke-width='3'/><line x1='20' y1='200' x2='780' y2='200' stroke='#475569' stroke-width='2'/><line x1='20' y1='290' x2='780' y2='290' stroke='#475569' stroke-width='2'/><line x1='300' y1='20' x2='300' y2='380' stroke='#475569' stroke-width='2'/><line x1='550' y1='20' x2='550' y2='380' stroke='#475569' stroke-width='2'/><text x='160' y='75' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>Keluarga</text><text x='425' y='75' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>Jeruk (kg)</text><text x='665' y='75' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>Rambutan (kg)</text><g id='baris-intan'><rect x='22' y='112' width='756' height='86' fill='#fff' fill-opacity='0'/><text x='160' y='165' font-size='28' text-anchor='middle' fill='#1E1B4B'>Keluarga Intan</text><text id='jeruk-intan' x='425' y='165' font-size='28' text-anchor='middle' fill='#1E1B4B'>2</text><text id='rambutan-intan' x='665' y='165' font-size='28' text-anchor='middle' fill='#1E1B4B'>3</text></g><g id='baris-aldi'><rect x='22' y='202' width='756' height='86' fill='#fff' fill-opacity='0'/><text x='160' y='255' font-size='28' text-anchor='middle' fill='#1E1B4B'>Keluarga Aldi</text><text id='jeruk-aldi' x='425' y='255' font-size='28' text-anchor='middle' fill='#1E1B4B'>4</text><text id='rambutan-aldi' x='665' y='255' font-size='28' text-anchor='middle' fill='#1E1B4B'>1</text></g><g id='baris-sari'><rect x='22' y='292' width='756' height='86' fill='#fff' fill-opacity='0'/><text x='160' y='345' font-size='28' text-anchor='middle' fill='#1E1B4B'>Keluarga Sari</text><text id='jeruk-sari' x='425' y='345' font-size='28' text-anchor='middle' fill='#1E1B4B'>3</text><text id='rambutan-sari' x='665' y='345' font-size='28' text-anchor='middle' fill='#1E1B4B'>2</text></g><rect id='kolom-jeruk' x='300' y='20' width='250' height='360' fill='#fff' fill-opacity='0'/><rect id='kolom-rambutan' x='550' y='20' width='230' height='360' fill='#fff' fill-opacity='0'/></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Harga 1 kilogram jeruk disimbolkan dengan “x” dan harga 1 kilogram rambutan disimbolkan dengan “y”. Bentuk aljabar yang menyatakan total harga yang harus dibayar oleh ketiga keluarga tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "6x + 9y"
+   },
+   {
+    "huruf": "B",
+    "teks": "15xy"
+   },
+   {
+    "huruf": "C",
+    "teks": "9x + 6y"
+   },
+   {
+    "huruf": "D",
+    "teks": "6x + 4y"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami datanya",
+    "langkah": "Pahami",
+    "ringkas": "x jeruk, y rambutan",
+    "narasi": "Kita pahami dulu soal dan tabelnya.",
+    "butir": [
+     {
+      "narasi": "Harga satu kilogram jeruk adalah x. Harga satu kilogram rambutan adalah y.",
+      "tanda": [
+       {
+        "kutip": "disimbolkan dengan “x”",
+        "alat": "lingkar",
+        "label": "JERUK = x"
+       },
+       {
+        "kutip": "disimbolkan dengan “y”",
+        "alat": "lingkar",
+        "label": "RAMBUTAN = y"
+       }
+      ],
+      "tulis": [
+       "x = harga jeruk per kg",
+       "y = harga rambutan per kg"
+      ]
+     },
+     {
+      "narasi": "Tabel menunjukkan banyak jeruk dan rambutan yang dibeli tiga keluarga, dalam kilogram.",
+      "tanda": [
+       {
+        "svg": "baris-intan",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "baris-aldi",
+        "alat": "sorot"
+       },
+       {
+        "svg": "baris-sari",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah total harga untuk ketiga keluarga, bukan untuk satu keluarga saja.",
+      "tanda": [
+       {
+        "kutip": "ketiga keluarga tersebut",
+        "alat": "garis",
+        "label": "TOTAL 3 KELUARGA"
+       }
+      ],
+      "tulis": [
+       "Total = Intan + Aldi + Sari"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlahkan jeruk dan rambutan",
+    "langkah": "Hitung",
+    "ringkas": "Total jeruk, total rambutan",
+    "narasi": "Kita hitung dulu banyak jeruk dan banyak rambutan seluruhnya.",
+    "butir": [
+     {
+      "narasi": "Pertama, data dari tabel. Keluarga Intan membeli dua kilogram jeruk dan tiga kilogram rambutan.",
+      "tanda": [
+       {
+        "svg": "baris-intan",
+        "alat": "sorot",
+        "label": "INTAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Intan: 2 kg jeruk ; 3 kg rambutan",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "jeruk-intan"
+         },
+         {
+          "angka": "3",
+          "svg": "rambutan-intan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Keluarga Aldi membeli empat kilogram jeruk dan satu kilogram rambutan.",
+      "tanda": [
+       {
+        "svg": "baris-aldi",
+        "alat": "sorot",
+        "label": "ALDI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Aldi: 4 kg jeruk ; 1 kg rambutan",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "jeruk-aldi"
+         },
+         {
+          "angka": "1",
+          "svg": "rambutan-aldi"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Keluarga Sari membeli tiga kilogram jeruk dan dua kilogram rambutan.",
+      "tanda": [
+       {
+        "svg": "baris-sari",
+        "alat": "sorot",
+        "label": "SARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Sari: 3 kg jeruk ; 2 kg rambutan",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jeruk-sari"
+         },
+         {
+          "angka": "2",
+          "svg": "rambutan-sari"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah total harga yang dibayar ketiga keluarga.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "total harga = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan semua jeruk. Dua tambah empat tambah tiga sama dengan sembilan kilogram.",
+      "tanda": [
+       {
+        "svg": "kolom-jeruk",
+        "alat": "sorot",
+        "label": "JERUK"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Jeruk",
+        "teks": "2 + 4 + 3 = 9",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d5"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan semua rambutan. Tiga tambah satu tambah dua sama dengan enam kilogram.",
+      "tanda": [
+       {
+        "svg": "kolom-rambutan",
+        "alat": "sorot",
+        "label": "RAMBUTAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Rambutan",
+        "teks": "3 + 1 + 2 = 6",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1",
+          "hasil": "d4"
+         },
+         {
+          "angka": "2",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan kilogram jeruk harganya sembilan x, dan enam kilogram rambutan harganya enam y. Jadi totalnya sembilan x tambah enam y.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 9x + 6y",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Bandingkan hasilnya",
+    "narasi": "Sekarang kita cek setiap opsi dengan hasil tadi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam x ditambah sembilan y, menukar angkanya. Jeruk yang dibeli sembilan kilogram, bukan enam.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "angka x dan y tertukar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "A: 6x + 9y → terbalik",
+        "dari": [
+         {
+          "angka": "6x + 9y",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima belas x y, menggabungkan jeruk dan rambutan menjadi satu suku.",
+      "tulis": [
+       {
+        "teks": "B: 15xy → x dan y digabung",
+        "dari": [
+         {
+          "angka": "15xy",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal x dan y adalah dua hal yang berbeda, jadi tidak boleh digabung.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "suku beda jenis digabung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, sembilan x ditambah enam y, sama dengan hasil kita. Cocok.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "jumlah tiga keluarga"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "C: 9x + 6y = hasil kita",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9x + 6y",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam x ditambah empat y, hanya belanja keluarga Intan dan Aldi. Keluarga Sari terlupa.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Sari tidak dihitung"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "D: 6x + 4y = Intan + Aldi saja",
+        "dari": [
+         {
+          "angka": "6x + 4y",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan gabung x dan y",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menjumlahkan semua angka lalu menulis lima belas x y.",
+      "tulis": [
+       {
+        "teks": "✗ 9x + 6y = 15xy",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "15xy",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal x dan y adalah dua hal yang berbeda, jadi suku x dan suku y dibiarkan terpisah.",
+      "tulis": [
+       {
+        "teks": "✓ x dan y beda jenis, tetap 9x + 6y",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlahkan suku sejenis",
+    "narasi": "Jadi jawabannya C, sembilan x ditambah enam y.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memodelkan masalah dengan bentuk aljabar. Tipsnya, tulis belanja tiap keluarga dulu, lalu jumlahkan hanya suku yang sejenis.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 9x + 6y",
+        "warna": "biru"
+       },
+       "Konsep: model bentuk aljabar",
+       {
+        "teks": "Tips: jumlah suku sejenis saja",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

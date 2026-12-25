@@ -14,27 +14,81 @@
  "judul": "Hujan di Kampung",
  "lembar": {
   "blok": [
-   {"tipe": "judul", "teks": "Hujan di Kampung"},
-   {"tipe": "paragraf", "teks": "(puisi asli, karya Tim Ruang Nalar)"},
-   {"tipe": "paragraf", "teks": "Awan kelabu menutup langit kampung,"},
-   {"tipe": "paragraf", "teks": "angin membawa bau tanah basah."},
-   {"tipe": "paragraf", "teks": "Anak-anak berlarian di halaman,"},
-   {"tipe": "paragraf", "teks": "tertawa menadah air dari talang."},
-   {"tipe": "paragraf", "teks": "Ibu mengangkat jemuran dengan tergesa,"},
-   {"tipe": "paragraf", "teks": "ayah menutup pintu kandang bebek."},
-   {"tipe": "paragraf", "teks": "Parit kecil di tepi jalan meluap,"},
-   {"tipe": "paragraf", "teks": "mengalirkan daun dan perahu kertas."},
-   {"tipe": "paragraf", "teks": "Hujan menabuh atap seng sepanjang sore,"},
-   {"tipe": "paragraf", "teks": "menyanyikan lagu lama yang menghangatkan rumah."},
-   {"tipe": "paragraf", "teks": "Setelah reda, pelangi menggantung di atas sawah,"},
-   {"tipe": "paragraf", "teks": "dan kampung kembali segar seperti baru dilahirkan."}
+   {
+    "tipe": "judul",
+    "teks": "Hujan di Kampung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Awan kelabu menutup langit kampung,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "angin membawa bau tanah basah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anak-anak berlarian di halaman,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tertawa menadah air dari talang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu mengangkat jemuran dengan tergesa,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "ayah menutup pintu kandang bebek."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Parit kecil di tepi jalan meluap,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "mengalirkan daun dan perahu kertas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hujan menabuh atap seng sepanjang sore,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "menyanyikan lagu lama yang menghangatkan rumah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah reda, pelangi menggantung di atas sawah,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan kampung kembali segar seperti baru dilahirkan."
+   }
   ],
   "pertanyaan": "Manakah kosakata yang menggambarkan suasana saat hujan turun berdasarkan puisi tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
   "opsi": [
-   {"huruf": "A", "teks": "Bau tanah basah."},
-   {"huruf": "B", "teks": "Pelangi menggantung."},
-   {"huruf": "C", "teks": "Hujan menabuh atap seng."},
-   {"huruf": "D", "teks": "Kampung kembali segar."}
+   {
+    "huruf": "A",
+    "teks": "Bau tanah basah."
+   },
+   {
+    "huruf": "B",
+    "teks": "Pelangi menggantung."
+   },
+   {
+    "huruf": "C",
+    "teks": "Hujan menabuh atap seng."
+   },
+   {
+    "huruf": "D",
+    "teks": "Kampung kembali segar."
+   }
   ]
  },
  "bahas": {
@@ -46,7 +100,10 @@
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisinya dan pertanyaannya.",
     "butir": [
-     {"jeda": 5, "narasi": ""}
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
     ]
    },
    {
@@ -59,16 +116,28 @@
      {
       "narasi": "Yang ditanyakan adalah suasana saat hujan sedang turun. Jadi kita harus teliti membedakan waktunya.",
       "tanda": [
-       {"kutip": "suasana saat hujan turun", "alat": "lingkar", "label": "YANG DICARI"}
+       {
+        "kutip": "suasana saat hujan turun",
+        "alat": "lingkar",
+        "label": "YANG DICARI"
+       }
       ],
       "tulis": [
-       {"teks": "yang dicari = suasana SAAT hujan turun", "warna": "biru"}
+       {
+        "teks": "yang dicari = suasana SAAT hujan turun",
+        "warna": "biru"
+       }
       ]
      },
      {
-      "narasi": "Tanda saat hujan turun, misalnya bau tanah, bunyi air di atap, dan langit mendung. Hal yang muncul setelah reda tidak termasuk.",
+      "narasi": "Tanda saat hujan turun, misalnya bau tanah, bunyi air di atap, dan langit mendung.",
       "tulis": [
-       "tanda saat hujan: bau tanah, bunyi atap, langit mendung",
+       "tanda saat hujan: bau tanah, bunyi atap, langit mendung"
+      ]
+     },
+     {
+      "narasi": "Hal yang muncul setelah reda tidak termasuk.",
+      "tulis": [
        "bukan: yang muncul setelah hujan reda"
       ]
      }
@@ -84,29 +153,61 @@
      {
       "narasi": "Bau tanah basah dibawa angin pada bagian puisi saat hujan sedang turun, sebelum kata setelah reda. Ini tanda suasana hujan.",
       "tanda": [
-       {"kutip": "angin membawa bau tanah basah.", "alat": "stabilo", "label": "TANDA HUJAN"},
-       {"opsi": "A", "benar": true, "catatan": "bau tanah saat hujan"}
+       {
+        "kutip": "angin membawa bau tanah basah.",
+        "alat": "stabilo",
+        "label": "TANDA HUJAN"
+       },
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "bau tanah saat hujan"
+       }
       ]
      },
      {
       "narasi": "Pelangi baru muncul setelah hujan reda. Puisi sendiri menulis kata setelah reda.",
       "tanda": [
-       {"kutip": "Setelah reda, pelangi menggantung di atas sawah,", "alat": "stabilo", "label": "SETELAH REDA"},
-       {"opsi": "B", "benar": false, "catatan": "muncul sesudah hujan reda"}
+       {
+        "kutip": "Setelah reda, pelangi menggantung di atas sawah,",
+        "alat": "stabilo",
+        "label": "SETELAH REDA"
+       },
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "muncul sesudah hujan reda"
+       }
       ]
      },
      {
       "narasi": "Bunyi air hujan yang menabuh atap seng terdengar ketika hujan sedang turun.",
       "tanda": [
-       {"kutip": "Hujan menabuh atap seng sepanjang sore,", "alat": "stabilo", "label": "BUNYI HUJAN"},
-       {"opsi": "C", "benar": true, "catatan": "bunyi atap saat hujan"}
+       {
+        "kutip": "Hujan menabuh atap seng sepanjang sore,",
+        "alat": "stabilo",
+        "label": "BUNYI HUJAN"
+       },
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "bunyi atap saat hujan"
+       }
       ]
      },
      {
       "narasi": "Kampung kembali segar adalah keadaan sesudah hujan berhenti, bukan saat hujan turun.",
       "tanda": [
-       {"kutip": "dan kampung kembali segar seperti baru dilahirkan.", "alat": "stabilo", "label": "SESUDAH HUJAN"},
-       {"opsi": "D", "benar": false, "catatan": "keadaan sesudah hujan"}
+       {
+        "kutip": "dan kampung kembali segar seperti baru dilahirkan.",
+        "alat": "stabilo",
+        "label": "SESUDAH HUJAN"
+       },
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "keadaan sesudah hujan"
+       }
       ]
      }
     ]
@@ -119,10 +220,21 @@
     "narasi": "Ini jebakan di soal ini.",
     "butir": [
      {
-      "narasi": "Pelangi dan kampung yang segar memang berhubungan dengan hujan. Tetapi keduanya terjadi sesudah hujan reda, sedangkan soal menanyakan saat hujan turun.",
+      "narasi": "Pelangi dan kampung yang segar memang berhubungan dengan hujan.",
       "tulis": [
-       {"teks": "✗ semua yang berkaitan hujan = suasana hujan", "warna": "merah"},
-       {"teks": "✓ cek waktunya: saat atau sesudah?", "warna": "hijau"}
+       {
+        "teks": "✗ semua yang berkaitan hujan = suasana hujan",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Tetapi keduanya terjadi sesudah hujan reda, sedangkan soal menanyakan saat hujan turun.",
+      "tulis": [
+       {
+        "teks": "✓ cek waktunya: saat atau sesudah?",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -137,9 +249,15 @@
      {
       "narasi": "Konsepnya kosakata yang sesuai dengan latar. Tipsnya, tentukan dulu waktu yang ditanyakan, lalu pilih kata yang terjadi pada waktu itu.",
       "tulis": [
-       {"teks": "Jawaban: A, C", "warna": "biru"},
+       {
+        "teks": "Jawaban: A, C",
+        "warna": "biru"
+       },
        "Konsep: kosakata sesuai latar",
-       {"teks": "Tips: cek waktunya, saat atau sesudah", "warna": "hijau"}
+       {
+        "teks": "Tips: cek waktunya, saat atau sesudah",
+        "warna": "hijau"
+       }
       ]
      }
     ]

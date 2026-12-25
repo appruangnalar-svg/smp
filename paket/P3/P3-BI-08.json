@@ -1,0 +1,334 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-08",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 8,
+ "subelemen": "Menjelaskan hubungan logis dalam teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Pertumbuhan Kecambah dengan dan Tanpa Cahaya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pertumbuhan Kecambah dengan dan Tanpa Cahaya"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Laporan Percobaan Kelompok Biologi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tujuan: Mengetahui pengaruh cahaya terhadap pertumbuhan kecambah kacang hijau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: dua gelas plastik, kapas, air, penggaris, dan 20 biji kacang hijau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Langkah percobaan: Alasi kedua gelas dengan kapas basah. Letakkan 10 biji kacang hijau di setiap gelas. Gelas A diletakkan di dekat jendela yang terkena cahaya matahari. Gelas B ditutup kardus dan diletakkan di lemari yang gelap. Kedua gelas disiram air sebanyak 10 mililiter setiap pagi. Jumlah air dan suhu ruangan dibuat sama agar hanya cahaya yang berbeda. Tinggi kecambah diukur pada hari ketujuh, lalu hasilnya dirata-ratakan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil: Pada hari ketujuh, kecambah di Gelas A memiliki tinggi rata-rata 6 sentimeter. Batangnya tebal dan daunnya berwarna hijau. Kecambah di Gelas B memiliki tinggi rata-rata 11 sentimeter. Batangnya kurus, daunnya kecil, dan warnanya kuning pucat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 440' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><rect id='latar' x='0' y='0' width='900' height='440' fill='#ffffff' stroke='#999999' stroke-width='2'/><text id='judul-grafik' x='450' y='45' font-size='28' font-weight='bold' text-anchor='middle'>Tinggi Rata-rata Kecambah pada Hari Ketujuh</text><text id='satuan-grafik' x='450' y='80' font-size='24' text-anchor='middle'>(dalam sentimeter)</text><line id='garis-dasar' x1='100' y1='370' x2='820' y2='370' stroke='#333333' stroke-width='3'/><rect id='batang-a' x='220' y='250' width='160' height='120' fill='#4caf50'/><text id='nilai-a' x='300' y='238' font-size='28' font-weight='bold' text-anchor='middle'>6 cm</text><rect id='batang-b' x='520' y='150' width='160' height='220' fill='#d9cf5a'/><text id='nilai-b' x='600' y='138' font-size='28' font-weight='bold' text-anchor='middle'>11 cm</text><text id='label-a' x='300' y='405' font-size='24' text-anchor='middle'>Gelas A (ada cahaya)</text><text id='label-b' x='600' y='405' font-size='24' text-anchor='middle'>Gelas B (tanpa cahaya)</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembahasan: Kecambah tanpa cahaya tumbuh lebih tinggi karena batangnya memanjang lebih cepat. Namun, kecambah itu tampak lemah dan pucat karena klorofil, zat hijau daun, tidak terbentuk tanpa cahaya. Kecambah di Gelas A berwarna hijau karena terkena cahaya matahari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kesimpulan: Cahaya memengaruhi pertumbuhan kecambah. Kecambah yang mendapat cahaya tumbuh lebih pendek tetapi sehat, sedangkan kecambah tanpa cahaya tumbuh lebih tinggi tetapi pucat dan lemah. Karena itu, cahaya diperlukan agar kecambah tumbuh sehat."
+   }
+  ],
+  "pertanyaan": "Bagaimana hubungan sebab-akibat dan perbandingan dalam laporan percobaan tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Kecambah di Gelas B tampak pucat karena klorofil tidak terbentuk tanpa cahaya.",
+   "Kecambah di Gelas B lebih tinggi daripada kecambah di Gelas A, tetapi batangnya lebih kurus.",
+   "Kecambah di Gelas A lebih pendek daripada kecambah di Gelas B karena jumlah air dan suhu ruangan dibuat berbeda."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu laporan dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 8,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Sebab-akibat & perbandingan",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Soal ini menanyakan hubungan sebab dan akibat, serta perbandingan, dalam laporan. Jadi kita cari alasan dan pembandingnya di teks.",
+      "tanda": [
+       {
+        "kutip": "hubungan sebab-akibat dan perbandingan",
+        "alat": "stabilo",
+        "label": "SEBAB-AKIBAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "sebab → akibat, dan A dibanding B",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sebab dan akibatnya sesuai teks. Kalau sebabnya atau hasilnya bertentangan dengan teks, pernyataan salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sebab & akibat cocok dengan teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = ada yang bertentangan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Kenapa Gelas B pucat?",
+    "narasi": "Pernyataan satu: kecambah di Gelas B pucat karena klorofil tidak terbentuk tanpa cahaya.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah teks menyebut sebab kecambah pucat adalah klorofil yang tidak terbentuk tanpa cahaya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Gelas B ditaruh di tempat gelap. Pembahasan menyebut kecambah itu pucat karena klorofil tidak terbentuk tanpa cahaya.",
+      "tanda": [
+       {
+        "kutip": "Gelas B ditutup kardus dan diletakkan di lemari yang gelap.",
+        "alat": "stabilo",
+        "label": "TANPA CAHAYA"
+       },
+       {
+        "kutip": "tampak lemah dan pucat karena klorofil, zat hijau daun, tidak terbentuk tanpa cahaya",
+        "alat": "stabilo",
+        "label": "SEBAB-AKIBAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tanpa cahaya → klorofil tak terbentuk → pucat",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebab dan akibatnya sama dengan teks. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "tanpa cahaya → klorofil tak ada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Tinggi dan batang B?",
+    "narasi": "Pernyataan dua: kecambah di Gelas B lebih tinggi daripada Gelas A, tetapi batangnya lebih kurus.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah Gelas B lebih tinggi, dan apakah batangnya memang lebih kurus?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Grafik menunjukkan batang Gelas B lebih tinggi, sebelas sentimeter dibanding enam sentimeter. Hasil juga menyebut batang Gelas B kurus.",
+      "tanda": [
+       {
+        "svg": "batang-a",
+        "alat": "stabilo",
+        "label": "TINGGI A"
+       },
+       {
+        "svg": "batang-b",
+        "alat": "stabilo",
+        "label": "TINGGI B"
+       },
+       {
+        "kutip": "Batangnya kurus, daunnya kecil, dan warnanya kuning pucat.",
+        "alat": "stabilo",
+        "label": "BATANG B"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "B = 11 cm, A = 6 cm → B lebih tinggi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "batang B kurus (A tebal)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagian pernyataan cocok dengan teks. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "B lebih tinggi, batang kurus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Air dan suhu berbeda?",
+    "narasi": "Pernyataan tiga: Gelas A lebih pendek karena jumlah air dan suhu ruangan dibuat berbeda.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah air dan suhu dibuat berbeda, dan apakah itu penyebab perbedaan tinggi?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut air dan suhu justru dibuat sama. Satu-satunya hal yang berbeda adalah cahaya.",
+      "tanda": [
+       {
+        "kutip": "Kedua gelas disiram air sebanyak 10 mililiter setiap pagi.",
+        "alat": "stabilo",
+        "label": "AIR SAMA"
+       },
+       {
+        "kutip": "Jumlah air dan suhu ruangan dibuat sama agar hanya cahaya yang berbeda.",
+        "alat": "stabilo",
+        "label": "HANYA CAHAYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "air & suhu SAMA, bukan berbeda",
+        "warna": "merah"
+       },
+       "yang berbeda = cahaya"
+      ]
+     },
+     {
+      "narasi": "Sebab dalam pernyataan ini bertentangan dengan teks. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "air & suhu sama, cahaya beda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hasil benar, sebab salah",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Gelas A memang lebih pendek, jadi bagian awalnya benar. Tapi sebabnya salah. Kalau hasilnya benar, kita tetap harus mengecek sebabnya.",
+      "tulis": [
+       {
+        "teks": "✗ hasilnya cocok → seluruh kalimat benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek juga sebabnya di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek sebab, bukan hasil saja",
+    "narasi": "Jadi jawabannya: benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan sebab dan akibat dalam teks. Tipsnya, tandai kata karena, lalu cocokkan sebab dan akibatnya dengan isi teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
+       "Konsep: hubungan sebab-akibat",
+       {
+        "teks": "Tips: cari kata 'karena', cek sebabnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

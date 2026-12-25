@@ -1,0 +1,482 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-26",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Suhu Harian Dua Kota",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Suhu Harian Dua Kota"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rahmat dari Pontianak dan Daeng Rani dari Bone mencatat suhu siang hari di dua kota, yaitu Kota Pontianak dan Kota Watampone. Diagram batang berikut menunjukkan suhu siang hari kedua kota selama tujuh hari, dari Senin sampai Minggu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 590\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"590\" fill=\"#ffffff\"/><rect id=\"legenda-pontianak\" x=\"80\" y=\"14\" width=\"28\" height=\"28\" fill=\"#2b6cb0\"/><text id=\"teks-legenda-pontianak\" x=\"118\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kota Pontianak</text><rect id=\"legenda-watampone\" x=\"400\" y=\"14\" width=\"28\" height=\"28\" fill=\"#dd6b20\"/><text id=\"teks-legenda-watampone\" x=\"438\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kota Watampone</text><text id=\"judul-sumbu-y\" x=\"8\" y=\"84\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Suhu (°C)</text><line x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-0\" x=\"62\" y=\"529\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">0</text><line x1=\"70\" y1=\"420\" x2=\"880\" y2=\"420\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-10\" x=\"62\" y=\"429\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">10</text><line x1=\"70\" y1=\"320\" x2=\"880\" y2=\"320\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-20\" x=\"62\" y=\"329\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">20</text><line x1=\"70\" y1=\"220\" x2=\"880\" y2=\"220\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-30\" x=\"62\" y=\"229\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">30</text><line x1=\"70\" y1=\"120\" x2=\"880\" y2=\"120\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-40\" x=\"62\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">40</text><line id=\"sumbu-x\" x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><line id=\"garis-sumbu-y\" x1=\"70\" y1=\"120\" x2=\"70\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><g id=\"seri-pontianak\"><rect id=\"batang-pontianak-sen\" x=\"84\" y=\"210\" width=\"42\" height=\"310\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-sen\" x=\"105\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">31</text><rect id=\"batang-pontianak-sel\" x=\"198\" y=\"190\" width=\"42\" height=\"330\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-sel\" x=\"219\" y=\"182\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">33</text><rect id=\"batang-pontianak-rab\" x=\"312\" y=\"220\" width=\"42\" height=\"300\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-rab\" x=\"333\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">30</text><rect id=\"batang-pontianak-kam\" x=\"426\" y=\"180\" width=\"42\" height=\"340\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-kam\" x=\"447\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">34</text><rect id=\"batang-pontianak-jum\" x=\"540\" y=\"200\" width=\"42\" height=\"320\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-jum\" x=\"561\" y=\"192\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">32</text><rect id=\"batang-pontianak-sab\" x=\"654\" y=\"230\" width=\"42\" height=\"290\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-sab\" x=\"675\" y=\"222\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">29</text><rect id=\"batang-pontianak-min\" x=\"768\" y=\"240\" width=\"42\" height=\"280\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-min\" x=\"789\" y=\"232\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">28</text></g><g id=\"seri-watampone\"><rect id=\"batang-watampone-sen\" x=\"130\" y=\"240\" width=\"42\" height=\"280\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-sen\" x=\"151\" y=\"232\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">28</text><rect id=\"batang-watampone-sel\" x=\"244\" y=\"170\" width=\"42\" height=\"350\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-sel\" x=\"265\" y=\"162\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">35</text><rect id=\"batang-watampone-rab\" x=\"358\" y=\"220\" width=\"42\" height=\"300\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-rab\" x=\"379\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">30</text><rect id=\"batang-watampone-kam\" x=\"472\" y=\"180\" width=\"42\" height=\"340\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-kam\" x=\"493\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">34</text><rect id=\"batang-watampone-jum\" x=\"586\" y=\"210\" width=\"42\" height=\"310\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-jum\" x=\"607\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">31</text><rect id=\"batang-watampone-sab\" x=\"700\" y=\"190\" width=\"42\" height=\"330\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-sab\" x=\"721\" y=\"182\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">33</text><rect id=\"batang-watampone-min\" x=\"814\" y=\"260\" width=\"42\" height=\"260\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-min\" x=\"835\" y=\"252\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">26</text></g><text id=\"hari-sen\" x=\"128\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sen</text><text id=\"hari-sel\" x=\"242\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sel</text><text id=\"hari-rab\" x=\"356\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Rab</text><text id=\"hari-kam\" x=\"470\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kam</text><text id=\"hari-jum\" x=\"584\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Jum</text><text id=\"hari-sab\" x=\"698\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sab</text><text id=\"hari-min\" x=\"812\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Min</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Rahmat mengamati suhu Kota Pontianak. Jangkauan suhu Kota Pontianak selama satu minggu adalah ... °C.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5"
+   },
+   {
+    "huruf": "B",
+    "teks": "6"
+   },
+   {
+    "huruf": "C",
+    "teks": "31"
+   },
+   {
+    "huruf": "D",
+    "teks": "34"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diminta?",
+    "langkah": "Pahami",
+    "ringkas": "Jangkauan = selisih",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal meminta jangkauan suhu Kota Pontianak. Jadi kita hanya melihat batang biru, dan batang jingga milik Kota Watampone tidak dipakai.",
+      "tanda": [
+       {
+        "kutip": "Jangkauan suhu Kota Pontianak",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "seri-pontianak",
+        "alat": "sorot",
+        "label": "KOTA PONTIANAK"
+       },
+       {
+        "svg": "seri-watampone",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan adalah selisih data terbesar dan data terkecil. Jadi kita cari suhu tertinggi dan suhu terendah, lalu kita kurangkan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "Jangkauan = data terbesar − data terkecil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari tertinggi dan terendah",
+    "langkah": "Hitung",
+    "ringkas": "Tertinggi − terendah",
+    "narasi": "Kita periksa semua batang biru, satu per satu.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah jangkauan suhu Kota Pontianak.",
+      "tanda": [
+       {
+        "svg": "seri-pontianak",
+        "alat": "sorot",
+        "label": "CEK SEMUA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jangkauan = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Langkah satu: periksa semua tujuh batang biru. Suhu tertinggi adalah tiga puluh empat derajat Celsius, pada hari Kamis, dan tidak ada batang yang lebih tinggi.",
+      "tulis": [
+       {
+        "label": "① Tertinggi",
+        "teks": "tertinggi = 34",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "nilai-pontianak-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "34",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: suhu terendah adalah dua puluh delapan derajat Celsius, pada hari Minggu, dan tidak ada batang biru yang lebih rendah.",
+      "tulis": [
+       {
+        "label": "② Terendah",
+        "teks": "terendah = 28",
+        "dari": [
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "dua": true
+      }
+     },
+     {
+      "narasi": "Langkah tiga: kurangkan. Tiga puluh empat dikurangi dua puluh delapan sama dengan enam.",
+      "tulis": [
+       {
+        "label": "③ Selisih",
+        "teks": "34 − 28 = 6",
+        "dari": [
+         {
+          "angka": "34",
+          "hasil": "h1"
+         },
+         {
+          "angka": "28",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jadi jangkauan suhu Kota Pontianak adalah enam derajat Celsius.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jangkauan = 6 °C → B",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Asal opsi yang salah",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima. Ini muncul kalau suhu terendah dibaca dua puluh sembilan derajat, yaitu hari Sabtu."
+     },
+     {
+      "narasi": "Padahal hari Minggu lebih rendah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "terendah salah baca"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam, sama dengan hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "34 − 28"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga puluh satu. Ini rata-rata suhu, yaitu dua ratus tujuh belas dibagi tujuh. Rata-rata bukan jangkauan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "itu rata-rata"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga puluh empat. Ini baru suhu tertinggi, belum dikurangi suhu terendah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "baru suhu tertinggi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Selisih, bukan tertinggi",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menjawab dengan suhu tertinggi saja. Jangkauan adalah selisih, bukan nilai terbesar.",
+      "tulis": [
+       {
+        "teks": "✗ jangkauan = 34 (tertinggi)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "nilai-pontianak-kam"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 34 − 28 = 6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "nilai-pontianak-kam"
+         },
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, kurang teliti memeriksa semua batang. Hari Sabtu bukan yang terendah, karena hari Minggu lebih rendah.",
+      "tulis": [
+       {
+        "teks": "✗ terendah = 29 (Sabtu)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "29",
+          "svg": "nilai-pontianak-sab"
+         }
+        ]
+       },
+       {
+        "teks": "✓ terendah = 28 (Minggu)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Terbesar − terkecil",
+    "narasi": "Jadi jawabannya B, enam derajat Celsius.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jangkauan. Tipsnya, periksa semua data untuk mencari yang terbesar dan terkecil, lalu kurangkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 6 °C",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "6",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: jangkauan = terbesar − terkecil",
+       {
+        "teks": "Tips: periksa semua batang dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

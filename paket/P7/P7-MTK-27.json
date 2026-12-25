@@ -1,0 +1,1895 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-27",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Suhu Harian Dua Kota",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Suhu Harian Dua Kota"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rahmat dari Pontianak dan Daeng Rani dari Bone mencatat suhu siang hari di dua kota, yaitu Kota Pontianak dan Kota Watampone. Diagram batang berikut menunjukkan suhu siang hari kedua kota selama tujuh hari, dari Senin sampai Minggu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 590\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"590\" fill=\"#ffffff\"/><rect id=\"legenda-pontianak\" x=\"80\" y=\"14\" width=\"28\" height=\"28\" fill=\"#2b6cb0\"/><text id=\"teks-legenda-pontianak\" x=\"118\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kota Pontianak</text><rect id=\"legenda-watampone\" x=\"400\" y=\"14\" width=\"28\" height=\"28\" fill=\"#dd6b20\"/><text id=\"teks-legenda-watampone\" x=\"438\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kota Watampone</text><text id=\"judul-sumbu-y\" x=\"8\" y=\"84\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Suhu (°C)</text><line x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-0\" x=\"62\" y=\"529\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">0</text><line x1=\"70\" y1=\"420\" x2=\"880\" y2=\"420\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-10\" x=\"62\" y=\"429\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">10</text><line x1=\"70\" y1=\"320\" x2=\"880\" y2=\"320\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-20\" x=\"62\" y=\"329\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">20</text><line x1=\"70\" y1=\"220\" x2=\"880\" y2=\"220\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-30\" x=\"62\" y=\"229\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">30</text><line x1=\"70\" y1=\"120\" x2=\"880\" y2=\"120\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-40\" x=\"62\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">40</text><line id=\"sumbu-x\" x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><line id=\"garis-sumbu-y\" x1=\"70\" y1=\"120\" x2=\"70\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><g id=\"seri-pontianak\"><rect id=\"batang-pontianak-sen\" x=\"84\" y=\"210\" width=\"42\" height=\"310\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-sen\" x=\"105\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">31</text><rect id=\"batang-pontianak-sel\" x=\"198\" y=\"190\" width=\"42\" height=\"330\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-sel\" x=\"219\" y=\"182\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">33</text><rect id=\"batang-pontianak-rab\" x=\"312\" y=\"220\" width=\"42\" height=\"300\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-rab\" x=\"333\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">30</text><rect id=\"batang-pontianak-kam\" x=\"426\" y=\"180\" width=\"42\" height=\"340\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-kam\" x=\"447\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">34</text><rect id=\"batang-pontianak-jum\" x=\"540\" y=\"200\" width=\"42\" height=\"320\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-jum\" x=\"561\" y=\"192\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">32</text><rect id=\"batang-pontianak-sab\" x=\"654\" y=\"230\" width=\"42\" height=\"290\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-sab\" x=\"675\" y=\"222\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">29</text><rect id=\"batang-pontianak-min\" x=\"768\" y=\"240\" width=\"42\" height=\"280\" fill=\"#2b6cb0\"/><text id=\"nilai-pontianak-min\" x=\"789\" y=\"232\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">28</text></g><g id=\"seri-watampone\"><rect id=\"batang-watampone-sen\" x=\"130\" y=\"240\" width=\"42\" height=\"280\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-sen\" x=\"151\" y=\"232\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">28</text><rect id=\"batang-watampone-sel\" x=\"244\" y=\"170\" width=\"42\" height=\"350\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-sel\" x=\"265\" y=\"162\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">35</text><rect id=\"batang-watampone-rab\" x=\"358\" y=\"220\" width=\"42\" height=\"300\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-rab\" x=\"379\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">30</text><rect id=\"batang-watampone-kam\" x=\"472\" y=\"180\" width=\"42\" height=\"340\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-kam\" x=\"493\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">34</text><rect id=\"batang-watampone-jum\" x=\"586\" y=\"210\" width=\"42\" height=\"310\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-jum\" x=\"607\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">31</text><rect id=\"batang-watampone-sab\" x=\"700\" y=\"190\" width=\"42\" height=\"330\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-sab\" x=\"721\" y=\"182\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">33</text><rect id=\"batang-watampone-min\" x=\"814\" y=\"260\" width=\"42\" height=\"260\" fill=\"#dd6b20\"/><text id=\"nilai-watampone-min\" x=\"835\" y=\"252\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">26</text></g><text id=\"hari-sen\" x=\"128\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sen</text><text id=\"hari-sel\" x=\"242\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sel</text><text id=\"hari-rab\" x=\"356\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Rab</text><text id=\"hari-kam\" x=\"470\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kam</text><text id=\"hari-jum\" x=\"584\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Jum</text><text id=\"hari-sab\" x=\"698\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sab</text><text id=\"hari-min\" x=\"812\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Min</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Daeng Rani membandingkan suhu kedua kota. Suhu kota dikatakan lebih stabil jika jangkauan suhunya lebih kecil. Pilihlah semua pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rata-rata suhu harian Kota Pontianak sama dengan Kota Watampone."
+   },
+   {
+    "huruf": "B",
+    "teks": "Jangkauan suhu Kota Pontianak lebih besar daripada Kota Watampone."
+   },
+   {
+    "huruf": "C",
+    "teks": "Suhu Kota Pontianak lebih stabil daripada Kota Watampone."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika suhu Kota Pontianak hari Kamis turun menjadi 32 °C dan suhu hari lain tetap, jangkauannya menjadi 4 °C."
+   },
+   {
+    "huruf": "E",
+    "teks": "Karena suhu terendah Kota Watampone lebih rendah, rata-rata suhunya juga lebih rendah daripada Kota Pontianak."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca soal dan kelima pernyataannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang dibandingkan?",
+    "langkah": "Pahami",
+    "ringkas": "Jangkauan dan rata-rata",
+    "narasi": "Kita pahami dulu aturan dalam soal.",
+    "butir": [
+     {
+      "narasi": "Diagram ini memuat dua kota. Batang biru milik Kota Pontianak, dan batang jingga milik Kota Watampone.",
+      "tanda": [
+       {
+        "svg": "seri-pontianak",
+        "alat": "sorot",
+        "label": "PONTIANAK"
+       },
+       {
+        "svg": "seri-watampone",
+        "alat": "sorot",
+        "label": "WATAMPONE"
+       }
+      ]
+     },
+     {
+      "narasi": "Soal memberi aturan: kota lebih stabil jika jangkauan suhunya lebih kecil. Jadi kita perlu menghitung jangkauan kedua kota.",
+      "tanda": [
+       {
+        "kutip": "jika jangkauan suhunya lebih kecil",
+        "alat": "garis",
+        "label": "ATURAN STABIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita juga perlu rata-rata suhu. Rata-rata adalah jumlah data dibagi banyak data, dan datanya ada tujuh hari.",
+      "tanda": [
+       {
+        "kutip": "selama tujuh hari",
+        "alat": "lingkar",
+        "label": "BANYAK HARI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "rata-rata = jumlah data : banyak data"
+       },
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "jangkauan = data terbesar − data terkecil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata Kota Pontianak",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah : tujuh",
+    "narasi": "Pertama, kita cari rata-rata suhu Kota Pontianak.",
+    "butir": [
+     {
+      "narasi": "Ada tujuh hari pada diagram ini.",
+      "tanda": [
+       {
+        "svg": "seri-pontianak",
+        "alat": "sorot",
+        "label": "PONTIANAK"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Kota Pontianak: 7 hari",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "selama tujuh hari"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "tumbuh": true,
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah rata-rata suhu harian Kota Pontianak.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan Senin dan Selasa, yaitu tiga puluh satu dan tiga puluh tiga. Hasilnya enam puluh empat.",
+      "tulis": [
+       {
+        "label": "① Dua awal",
+        "teks": "31 + 33 = 64",
+        "dari": [
+         {
+          "angka": "31",
+          "svg": "nilai-pontianak-sen"
+         },
+         {
+          "angka": "33",
+          "svg": "nilai-pontianak-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "64",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": [
+        0,
+        1
+       ],
+       "total": "64",
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan Rabu dan Kamis, yaitu tiga puluh dan tiga puluh empat. Hasilnya enam puluh empat.",
+      "tulis": [
+       {
+        "label": "② Dua lanjut",
+        "teks": "30 + 34 = 64",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "nilai-pontianak-rab"
+         },
+         {
+          "angka": "34",
+          "svg": "nilai-pontianak-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "64",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1
+       ],
+       "sorot": [
+        2,
+        3
+       ],
+       "total": "64",
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan Jumat dan Sabtu, yaitu tiga puluh dua dan dua puluh sembilan. Hasilnya enam puluh satu.",
+      "tulis": [
+       {
+        "label": "③ Dua lagi",
+        "teks": "32 + 29 = 61",
+        "dari": [
+         {
+          "angka": "32",
+          "svg": "nilai-pontianak-jum"
+         },
+         {
+          "angka": "29",
+          "svg": "nilai-pontianak-sab"
+         }
+        ],
+        "hasil": {
+         "angka": "61",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "sorot": [
+        4,
+        5
+       ],
+       "total": "61",
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan ketiga hasil tadi. Hasilnya seratus delapan puluh sembilan.",
+      "tulis": [
+       {
+        "label": "④ Tiga hasil",
+        "teks": "64 + 64 + 61 = 189",
+        "dari": [
+         {
+          "angka": "64",
+          "hasil": "h1"
+         },
+         {
+          "angka": "64",
+          "hasil": "h2"
+         },
+         {
+          "angka": "61",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "189",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "total": "189",
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Langkah lima: tambahkan Minggu, yaitu dua puluh delapan. Hasilnya dua ratus tujuh belas.",
+      "tulis": [
+       {
+        "label": "⑤ Plus Minggu",
+        "teks": "189 + 28 = 217",
+        "dari": [
+         {
+          "angka": "189",
+          "hasil": "h4"
+         },
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ],
+        "hasil": {
+         "angka": "217",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "sorot": [
+        6
+       ],
+       "total": "217",
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Langkah enam: bagi dengan tujuh hari. Dua ratus tujuh belas dibagi tujuh sama dengan tiga puluh satu.",
+      "tulis": [
+       {
+        "label": "⑥ Bagi",
+        "teks": "217 : 7 = 31",
+        "dari": [
+         {
+          "angka": "217",
+          "hasil": "h5"
+         },
+         {
+          "angka": "7",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "31",
+         "id": "h6"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 31,
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata suhu Kota Pontianak adalah tiga puluh satu derajat Celsius.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata Kota Pontianak = 31",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "31",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 31,
+       "tunda": -5,
+       "judul": "Pontianak"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata Kota Watampone",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah : tujuh",
+    "narasi": "Kedua, kita cari rata-rata suhu Kota Watampone.",
+    "butir": [
+     {
+      "narasi": "Ada tujuh hari pada diagram ini.",
+      "tanda": [
+       {
+        "svg": "seri-watampone",
+        "alat": "sorot",
+        "label": "WATAMPONE"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Kota Watampone: 7 hari",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "selama tujuh hari"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "tumbuh": true,
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah rata-rata suhu harian Kota Watampone.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan Senin dan Selasa, yaitu dua puluh delapan dan tiga puluh lima. Hasilnya enam puluh tiga.",
+      "tulis": [
+       {
+        "label": "① Dua awal",
+        "teks": "28 + 35 = 63",
+        "dari": [
+         {
+          "angka": "28",
+          "svg": "nilai-watampone-sen"
+         },
+         {
+          "angka": "35",
+          "svg": "nilai-watampone-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "63",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": [
+        0,
+        1
+       ],
+       "total": "63",
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan Rabu dan Kamis, yaitu tiga puluh dan tiga puluh empat. Hasilnya enam puluh empat.",
+      "tulis": [
+       {
+        "label": "② Dua lanjut",
+        "teks": "30 + 34 = 64",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "nilai-watampone-rab"
+         },
+         {
+          "angka": "34",
+          "svg": "nilai-watampone-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "64",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1
+       ],
+       "sorot": [
+        2,
+        3
+       ],
+       "total": "64",
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan Jumat dan Sabtu, yaitu tiga puluh satu dan tiga puluh tiga. Hasilnya enam puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Dua lagi",
+        "teks": "31 + 33 = 64",
+        "dari": [
+         {
+          "angka": "31",
+          "svg": "nilai-watampone-jum"
+         },
+         {
+          "angka": "33",
+          "svg": "nilai-watampone-sab"
+         }
+        ],
+        "hasil": {
+         "angka": "64",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "sorot": [
+        4,
+        5
+       ],
+       "total": "64",
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan ketiga hasil tadi. Hasilnya seratus sembilan puluh satu.",
+      "tulis": [
+       {
+        "label": "④ Tiga hasil",
+        "teks": "63 + 64 + 64 = 191",
+        "dari": [
+         {
+          "angka": "63",
+          "hasil": "h1"
+         },
+         {
+          "angka": "64",
+          "hasil": "h2"
+         },
+         {
+          "angka": "64",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "191",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "total": "191",
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Langkah lima: tambahkan Minggu, yaitu dua puluh enam. Hasilnya dua ratus tujuh belas.",
+      "tulis": [
+       {
+        "label": "⑤ Plus Minggu",
+        "teks": "191 + 26 = 217",
+        "dari": [
+         {
+          "angka": "191",
+          "hasil": "h4"
+         },
+         {
+          "angka": "26",
+          "svg": "nilai-watampone-min"
+         }
+        ],
+        "hasil": {
+         "angka": "217",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "sorot": [
+        6
+       ],
+       "total": "217",
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Langkah enam: bagi dengan tujuh hari. Dua ratus tujuh belas dibagi tujuh sama dengan tiga puluh satu.",
+      "tulis": [
+       {
+        "label": "⑥ Bagi",
+        "teks": "217 : 7 = 31",
+        "dari": [
+         {
+          "angka": "217",
+          "hasil": "h5"
+         },
+         {
+          "angka": "7",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "31",
+         "id": "h6"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 31,
+       "judul": "Watampone"
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata suhu Kota Watampone adalah tiga puluh satu derajat Celsius.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata Kota Watampone = 31",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "31",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 31,
+       "tunda": -5,
+       "judul": "Watampone"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jangkauan kedua kota",
+    "langkah": "Hitung",
+    "ringkas": "Tertinggi − terendah",
+    "narasi": "Ketiga, kita cari jangkauan suhu kedua kota.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah jangkauan suhu tiap kota.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jangkauan = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak"
+      }
+     },
+     {
+      "narasi": "Kota Pontianak, langkah satu: periksa semua batang biru. Suhu tertinggi adalah tiga puluh empat derajat Celsius, pada hari Kamis. Tidak ada batang biru yang lebih tinggi.",
+      "tanda": [
+       {
+        "svg": "seri-pontianak",
+        "alat": "sorot",
+        "label": "CEK SEMUA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① P tertinggi",
+        "teks": "tertinggi = 34",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "nilai-pontianak-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "34",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: suhu terendah Kota Pontianak adalah dua puluh delapan derajat Celsius, pada hari Minggu. Tidak ada batang biru yang lebih rendah.",
+      "tulis": [
+       {
+        "label": "② P terendah",
+        "teks": "terendah = 28",
+        "dari": [
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "dua": true
+      }
+     },
+     {
+      "narasi": "Langkah tiga: kurangkan. Tiga puluh empat dikurangi dua puluh delapan sama dengan enam.",
+      "tulis": [
+       {
+        "label": "③ P selisih",
+        "teks": "34 − 28 = 6",
+        "dari": [
+         {
+          "angka": "34",
+          "hasil": "h1"
+         },
+         {
+          "angka": "28",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        31,
+        33,
+        30,
+        34,
+        32,
+        29,
+        28
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Pontianak",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Kota Watampone, langkah empat: periksa semua batang jingga. Suhu tertinggi adalah tiga puluh lima derajat Celsius, pada hari Selasa. Tidak ada batang jingga yang lebih tinggi.",
+      "tanda": [
+       {
+        "svg": "seri-watampone",
+        "alat": "sorot",
+        "label": "CEK SEMUA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ W tertinggi",
+        "teks": "tertinggi = 35",
+        "dari": [
+         {
+          "angka": "35",
+          "svg": "nilai-watampone-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "35",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Watampone",
+       "jangkauan": [
+        "maks"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah lima: suhu terendah Kota Watampone adalah dua puluh enam derajat Celsius, pada hari Minggu. Tidak ada batang jingga yang lebih rendah.",
+      "tulis": [
+       {
+        "label": "⑤ W terendah",
+        "teks": "terendah = 26",
+        "dari": [
+         {
+          "angka": "26",
+          "svg": "nilai-watampone-min"
+         }
+        ],
+        "hasil": {
+         "angka": "26",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Watampone",
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "dua": true
+      }
+     },
+     {
+      "narasi": "Langkah enam: kurangkan. Tiga puluh lima dikurangi dua puluh enam sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "⑥ W selisih",
+        "teks": "35 − 26 = 9",
+        "dari": [
+         {
+          "angka": "35",
+          "hasil": "h4"
+         },
+         {
+          "angka": "26",
+          "hasil": "h5"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h6"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Watampone",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jadi jangkauan Kota Pontianak enam dan Kota Watampone sembilan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jangkauan: Pontianak = 6 ; Watampone = 9",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h3"
+         },
+         {
+          "angka": "9",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        28,
+        35,
+        30,
+        34,
+        31,
+        33,
+        26
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Watampone",
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Rata-rata kedua kota",
+    "narasi": "Opsi A. Kita bandingkan rata-rata kedua kota.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: rata-rata suhu Kota Pontianak sama dengan Kota Watampone. Kita cocokkan dengan hasil hitungan tadi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "rata-rata P = rata-rata W ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti: rata-rata Kota Pontianak tiga puluh satu, dan rata-rata Kota Watampone juga tiga puluh satu.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "P = 31 ; W = 31"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya sama. Jadi pernyataan A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sama-sama 31"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "31 = 31 → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Bandingkan jangkauan",
+    "narasi": "Opsi B. Kita bandingkan jangkauan kedua kota.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: jangkauan suhu Kota Pontianak lebih besar daripada Kota Watampone. Kita lihat hasil hitungan jangkauan tadi.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "jangkauan P > jangkauan W ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti: jangkauan Kota Pontianak enam, sedangkan jangkauan Kota Watampone sembilan.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "P = 6 ; W = 9"
+       }
+      ]
+     },
+     {
+      "narasi": "Enam lebih kecil dari sembilan. Jadi pernyataan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "6 kurang dari 9"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "6 < 9 → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Kota lebih stabil",
+    "narasi": "Opsi C. Kita terapkan aturan kestabilan.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: suhu Kota Pontianak lebih stabil daripada Kota Watampone. Ingat aturan di soal.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "jika jangkauan suhunya lebih kecil",
+        "alat": "garis",
+        "label": "ATURAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "Pontianak lebih stabil ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti: stabil berarti jangkauan lebih kecil. Jangkauan Kota Pontianak enam, lebih kecil daripada Kota Watampone yang sembilan.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "6 < 9 → jangkauan P lebih kecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi Kota Pontianak lebih stabil. Pernyataan C benar. Karena rata-ratanya sama, perbandingan ini adil.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "jangkauan lebih kecil"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "lebih stabil → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Kamis turun",
+    "narasi": "Opsi D. Kita hitung jangkauan Kota Pontianak yang baru.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: kalau suhu hari Kamis turun jadi tiga puluh dua, jangkauan Kota Pontianak menjadi empat.",
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "jangkauan baru = 4 ?",
+        "dari": [
+         {
+          "angka": "4",
+          "opsi": "D"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita periksa dulu suhu tertinggi yang baru."
+     },
+     {
+      "narasi": "Langkah satu: Kamis kini tiga puluh dua. Hari Selasa tiga puluh tiga, lebih tinggi dari Kamis yang baru.",
+      "tanda": [
+       {
+        "svg": "seri-pontianak",
+        "alat": "sorot",
+        "label": "CEK SEMUA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Banding",
+        "teks": "32 < 33",
+        "dari": [
+         {
+          "angka": "32",
+          "opsi": "D"
+         },
+         {
+          "angka": "33",
+          "svg": "nilai-pontianak-sel"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hari selain Selasa paling tinggi tiga puluh dua, jadi tidak ada yang melebihi Selasa."
+     },
+     {
+      "narasi": "Suhu tertinggi yang baru adalah tiga puluh tiga.",
+      "tulis": [
+       {
+        "label": "② Tertinggi baru",
+        "teks": "tertinggi = 33",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "nilai-pontianak-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "33",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: suhu terendah tidak berubah, tetap dua puluh delapan derajat Celsius pada hari Minggu.",
+      "tulis": [
+       {
+        "label": "③ Terendah",
+        "teks": "terendah = 28",
+        "dari": [
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: kurangkan. Tiga puluh tiga dikurangi dua puluh delapan sama dengan lima.",
+      "tulis": [
+       {
+        "label": "④ Selisih",
+        "teks": "33 − 28 = 5",
+        "dari": [
+         {
+          "angka": "33",
+          "hasil": "h1"
+         },
+         {
+          "angka": "28",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan barunya lima, bukan empat. Pernyataan D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "jangkauan baru 5"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "5 ≠ 4 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h3"
+         },
+         {
+          "angka": "4",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi E",
+    "langkah": "E",
+    "ringkas": "Terendah dan rata-rata",
+    "narasi": "Opsi E. Kita uji alasan dalam pernyataan ini.",
+    "sasaran": {
+     "opsi": "E"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: karena suhu terendah Kota Watampone lebih rendah, rata-ratanya juga lebih rendah.",
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "terendah W lebih rendah → rata-rata juga ?"
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "E",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan ini punya dua bagian, jadi keduanya kita periksa."
+     },
+     {
+      "narasi": "Bukti pertama: suhu terendah Kota Watampone dua puluh enam, memang lebih rendah daripada Kota Pontianak yang dua puluh delapan.",
+      "tulis": [
+       {
+        "label": "① Terendah",
+        "teks": "26 < 28 → bagian pertama benar",
+        "dari": [
+         {
+          "angka": "26",
+          "svg": "nilai-watampone-min"
+         },
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti kedua: rata-rata kedua kota sama, yaitu tiga puluh satu. Jadi rata-rata Kota Watampone tidak lebih rendah.",
+      "tulis": [
+       {
+        "label": "② Rata-rata",
+        "teks": "31 = 31 → bagian kedua salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya tidak menjamin kesimpulan. Pernyataan E salah.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "benar": false,
+        "catatan": "rata-rata sama, 31"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kesimpulan tidak benar → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung, jangan menebak",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira suhu terendah yang lebih rendah berarti rata-rata lebih rendah. Rata-rata harus dihitung dari semua data.",
+      "tulis": [
+       {
+        "teks": "✗ terendah lebih rendah → rata-rata lebih rendah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hitung semua data: 31 = 31",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, saat suhu tertinggi turun, langsung memakainya sebagai suhu tertinggi baru. Hasilnya jangkauan yang salah.",
+      "tulis": [
+       {
+        "teks": "✗ 32 − 28 = 4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "32",
+          "opsi": "D"
+         },
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, periksa dulu semua batang. Hari Selasa tiga puluh tiga lebih tinggi, jadi jangkauan barunya lima.",
+      "tulis": [
+       {
+        "teks": "✓ 33 − 28 = 5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "nilai-pontianak-sel"
+         },
+         {
+          "angka": "28",
+          "svg": "nilai-pontianak-min"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jangkauan kecil = stabil",
+    "narasi": "Jadi jawabannya A dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jangkauan dan rata-rata. Tipsnya, hitung dulu rata-rata dan jangkauan, lalu terapkan aturan yang diberikan soal.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan C",
+        "warna": "biru"
+       },
+       "Konsep: jangkauan kecil = lebih stabil",
+       {
+        "teks": "Tips: hitung dulu, jangan menebak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

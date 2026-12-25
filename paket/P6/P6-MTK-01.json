@@ -1,0 +1,374 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-01",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Penjumlahan dan Pengurangan Akar Sejenis",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil dari bentuk berikut adalah ...."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "8√7 − 3√7 + √7"
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "6√7"
+   },
+   {
+    "huruf": "B",
+    "teks": "4√7"
+   },
+   {
+    "huruf": "C",
+    "teks": "12√7"
+   },
+   {
+    "huruf": "D",
+    "teks": "5√7"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bentuk akarnya",
+    "langkah": "Pahami",
+    "ringkas": "Akar sama, hitung depannya",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta hasil dari tiga suku bentuk akar. Perhatikan, ketiganya sama-sama akar tujuh.",
+      "tanda": [
+       {
+        "kutip": "8√7 − 3√7 + √7",
+        "alat": "sorot",
+        "label": "AKAR SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Akar yang sama disebut akar sejenis. Akar sejenis boleh dijumlahkan atau dikurangkan."
+     },
+     {
+      "narasi": "Yang dihitung hanya bilangan di depan akar, sedangkan akarnya tetap.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "a√x ± b√x = (a ± b)√x"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat suku terakhir. Akar tujuh itu tidak punya bilangan di depannya. Artinya bilangan depannya satu.",
+      "tanda": [
+       {
+        "kutip": "+ √7",
+        "alat": "lingkar",
+        "label": "DEPANNYA SATU"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung bilangan depannya",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi, lalu tambah",
+    "narasi": "Kita hitung selangkah demi selangkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui, yaitu bilangan di depan tiap akar."
+     },
+     {
+      "narasi": "Depan akar pertama delapan, depan akar kedua tiga, dan depan akar ketiga satu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "koefisien = 8 ; 3 ; 1",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8√7"
+         },
+         {
+          "angka": "3",
+          "kutip": "3√7"
+         },
+         {
+          "angka": "1",
+          "kutip": "+ √7"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa hasil bentuk akar itu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "nilai = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kerjakan dari kiri. Delapan dikurangi tiga sama dengan lima.",
+      "tulis": [
+       {
+        "label": "① Kurangi",
+        "teks": "8 − 3 = 5",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan bilangan depan yang terakhir. Lima ditambah satu sama dengan enam.",
+      "tulis": [
+       {
+        "label": "② Tambah",
+        "teks": "5 + 1 = 6",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "1",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Akarnya tetap akar tujuh. Jadi hasilnya enam akar tujuh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "hasil = 6√7 → A",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h2"
+         },
+         {
+          "angka": "7",
+          "kutip": "+ √7"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam akar tujuh, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "8 − 3 + 1 = 6"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat akar tujuh. Ini muncul kalau akar tujuh terakhir ikut dikurangkan. Padahal tandanya tambah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "+√7 itu tambah satu"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua belas akar tujuh. Ini muncul kalau semua bilangan depan dijumlahkan. Padahal yang tiga harus dikurangkan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "−3, bukan +3"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, lima akar tujuh. Ini muncul kalau akar tujuh terakhir dilupakan. Padahal ia bernilai satu akar tujuh.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "√7 sendiri = 1√7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu itu ada, akar tetap",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira akar tanpa bilangan di depan itu nol. Padahal bilangan depannya satu.",
+      "tulis": [
+       {
+        "teks": "✗ √7 = 0√7",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "+ √7"
+         }
+        ]
+       },
+       {
+        "teks": "✓ √7 = 1√7",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "+ √7"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, angka di dalam akar ikut dikurangkan. Padahal angka di dalam akar tetap sama.",
+      "tulis": [
+       {
+        "teks": "✗ 8√7 − 3√7 = 5√4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "8√7",
+          "kutip": "8√7"
+         },
+         {
+          "angka": "3√7",
+          "kutip": "3√7"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 8√7 − 3√7 = 5√7",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8√7",
+          "kutip": "8√7"
+         },
+         {
+          "angka": "3√7",
+          "kutip": "3√7"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung depan, akar tetap",
+    "narasi": "Jadi jawabannya A, enam akar tujuh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya operasi akar sejenis. Tipsnya, pastikan akarnya sama, hitung bilangan depannya saja, dan akarnya tetap.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 6√7",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "6√7",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: operasi akar sejenis",
+       {
+        "teks": "Tips: akar sama → hitung depannya saja",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

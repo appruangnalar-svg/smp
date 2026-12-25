@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-19",
  "paket": 2,
  "mapel": "Matematika",
@@ -22,7 +22,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 520 450'><rect width='520' height='450' fill='#F5F5F4'/><rect x='0' y='380' width='520' height='20' fill='#D9D2C3'/><line x1='0' y1='380' x2='520' y2='380' stroke='#7C4A2D' stroke-width='2'/><rect id=\"dinding\" x='360' y='20' width='50' height='360' fill='#E7D3C4' stroke='#7C4A2D' stroke-width='2'/><rect id=\"jendela\" x='368' y='40' width='34' height='52' fill='#9EC5D0' stroke='#7C4A2D' stroke-width='2'/><g id=\"tangga-3-9\"><line x1='240' y1='380' x2='360' y2='92' stroke='#7C4A2D' stroke-width='8'/><text x='285' y='236' font-size='26' font-weight='700' text-anchor='end' fill='#111'>3,9 m</text></g><polyline id=\"siku\" points='340,380 340,360 360,360' fill='none' stroke='#111' stroke-width='2'/><g id=\"jarak-1-5\"><line x1='240' y1='410' x2='360' y2='410' stroke='#111' stroke-width='2'/><line x1='240' y1='402' x2='240' y2='418' stroke='#111' stroke-width='2'/><line x1='360' y1='402' x2='360' y2='418' stroke='#111' stroke-width='2'/><text x='300' y='440' font-size='26' font-weight='700' text-anchor='middle' fill='#111'>1,5 m</text></g><g id=\"tinggi-t\"><line x1='430' y1='92' x2='430' y2='380' stroke='#111' stroke-width='2'/><line x1='422' y1='92' x2='438' y2='92' stroke='#111' stroke-width='2'/><line x1='422' y1='380' x2='438' y2='380' stroke='#111' stroke-width='2'/><text x='442' y='244' font-size='26' font-weight='700' text-anchor='start' fill='#111'>? m</text></g></svg>",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 520 450'><rect width='520' height='450' fill='#F5F5F4'/><rect x='0' y='380' width='520' height='20' fill='#D9D2C3'/><line x1='0' y1='380' x2='520' y2='380' stroke='#7C4A2D' stroke-width='2'/><rect id='dinding' x='360' y='20' width='50' height='360' fill='#E7D3C4' stroke='#7C4A2D' stroke-width='2'/><rect id='jendela' x='368' y='40' width='34' height='52' fill='#9EC5D0' stroke='#7C4A2D' stroke-width='2'/><g id='tangga-3-9'><line x1='240' y1='380' x2='360' y2='92' stroke='#7C4A2D' stroke-width='8'/><text x='285' y='236' font-size='26' font-weight='700' text-anchor='end' fill='#111'>3,9 m</text></g><polyline id='siku' points='340,380 340,360 360,360' fill='none' stroke='#111' stroke-width='2'/><g id='jarak-1-5'><line x1='240' y1='410' x2='360' y2='410' stroke='#111' stroke-width='2'/><line x1='240' y1='402' x2='240' y2='418' stroke='#111' stroke-width='2'/><line x1='360' y1='402' x2='360' y2='418' stroke='#111' stroke-width='2'/><text x='300' y='440' font-size='26' font-weight='700' text-anchor='middle' fill='#111'>1,5 m</text></g><g id='tinggi-t'><line x1='430' y1='92' x2='430' y2='380' stroke='#111' stroke-width='2'/><line x1='422' y1='92' x2='438' y2='92' stroke='#111' stroke-width='2'/><line x1='422' y1='380' x2='438' y2='380' stroke='#111' stroke-width='2'/><text x='442' y='244' font-size='26' font-weight='700' text-anchor='start' fill='#111'>? m</text></g></svg>",
     "lebar": 0.7
    },
    {
@@ -91,7 +91,10 @@
        }
       ],
       "tulis": [
-       "dinding ⊥ tanah → segitiga siku-siku"
+       {
+        "label": "Catatan",
+        "teks": "dinding ⊥ tanah → segitiga siku-siku"
+       }
       ]
      },
      {
@@ -109,8 +112,10 @@
        }
       ],
       "tulis": [
-       "tangga = 3,9 m (sisi miring)",
-       "jarak = 1,5 m (alas)"
+       {
+        "label": "Catatan",
+        "teks": "tangga = sisi miring ; jarak = alas"
+       }
       ]
      },
      {
@@ -120,12 +125,6 @@
         "svg": "tinggi-t",
         "alat": "lingkar",
         "label": "DITANYA"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "ditanya: tinggi t = ?",
-        "warna": "merah"
        }
       ]
      }
@@ -139,34 +138,179 @@
     "narasi": "Kita hitung tinggi ujung tangga.",
     "butir": [
      {
-      "narasi": "Tangga adalah sisi miring segitiga siku-siku. Kuadrat sisi miring sama dengan jumlah kuadrat dua sisi lainnya.",
+      "narasi": "Kita tulis dulu yang diketahui."
+     },
+     {
+      "narasi": "Panjang tangga tiga koma sembilan meter, dan jarak kaki tangga ke dinding satu koma lima meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tangga = 3,9 m ; jarak = 1,5 m",
+        "dari": [
+         {
+          "angka": "3,9",
+          "kutip": "3,9 m"
+         },
+         {
+          "angka": "1,5",
+          "kutip": "1,5 m"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3,9",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "1,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah tinggi jendela dari tanah.",
+      "tanda": [
+       {
+        "svg": "tinggi-t",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "tinggi jendela t = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tangga adalah sisi miring segitiga siku-siku, jadi kita pakai rumus Pythagoras.",
       "tanda": [
        {
         "svg": "tangga-3-9",
         "alat": "sorot",
         "label": "SISI MIRING"
        }
-      ],
-      "tulis": [
-       "miring² = alas² + tinggi²",
-       "3,9² = 1,5² + t²"
       ]
      },
      {
-      "narasi": "Tiga koma sembilan kuadrat adalah lima belas koma dua satu. Satu koma lima kuadrat adalah dua koma dua lima.",
+      "narasi": "Kuadrat sisi miring sama dengan jumlah kuadrat dua sisi lainnya.",
       "tulis": [
-       "15,21 = 2,25 + t²"
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "miring² = alas² + tinggi²"
+       }
       ]
      },
      {
-      "narasi": "Kurangkan kedua ruas. Lima belas koma dua satu dikurang dua koma dua lima sama dengan dua belas koma sembilan enam.",
+      "narasi": "Masukkan angkanya. Sisi miring tiga koma sembilan, alas satu koma lima, dan tingginya kita sebut t.",
       "tulis": [
-       "t² = 15,21 − 2,25",
-       "t² = 12,96"
+       {
+        "label": "① Ganti",
+        "teks": "3,9² = 1,5² + t²",
+        "dari": [
+         {
+          "angka": "3,9",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1,5",
+          "hasil": "d2"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Akar dari dua belas koma sembilan enam adalah tiga koma enam. Jadi bagian bawah jendela setinggi tiga koma enam meter.",
+      "narasi": "Tiga koma sembilan dikuadratkan hasilnya lima belas koma dua satu.",
+      "tulis": [
+       {
+        "label": "② Miring",
+        "teks": "3,9² = 15,21",
+        "dari": [
+         {
+          "angka": "3,9",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "15,21",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu koma lima dikuadratkan hasilnya dua koma dua lima.",
+      "tulis": [
+       {
+        "label": "③ Alas",
+        "teks": "1,5² = 2,25",
+        "dari": [
+         {
+          "angka": "1,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2,25",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pindahkan dua koma dua lima ke ruas kiri."
+     },
+     {
+      "narasi": "Lima belas koma dua satu dikurang dua koma dua lima sama dengan dua belas koma sembilan enam.",
+      "tulis": [
+       {
+        "label": "④ Kurang",
+        "teks": "t² = 15,21 − 2,25 = 12,96",
+        "dari": [
+         {
+          "angka": "15,21",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2,25",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "12,96",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Akar dari dua belas koma sembilan enam adalah tiga koma enam.",
+      "tulis": [
+       {
+        "label": "⑤ Akar",
+        "teks": "t = √12,96 = 3,6",
+        "dari": [
+         {
+          "angka": "12,96",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "3,6",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagian bawah jendela setinggi tiga koma enam meter.",
       "tanda": [
        {
         "svg": "tinggi-t",
@@ -176,12 +320,15 @@
       ],
       "tulis": [
        {
-        "teks": "t = √12,96 = 3,6 m",
-        "warna": "hijau"
-       },
-       {
-        "teks": "cepat: 1,5 : 3,9 = 5 : 13 → tripel 5-12-13, 12 × 0,3 = 3,6",
-        "warna": "biru"
+        "label": "Jadi",
+        "teks": "t = 3,6 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3,6",
+          "hasil": "h4"
+         }
+        ]
        }
       ]
      }
@@ -195,7 +342,10 @@
     "narasi": "Kita cocokkan hasil tiga koma enam meter dengan keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, dua koma empat meter, didapat dari tiga koma sembilan dikurang satu koma lima. Panjang sisi tidak boleh dikurangkan begitu saja.",
+      "narasi": "Opsi A, dua koma empat meter, didapat dari tiga koma sembilan dikurang satu koma lima."
+     },
+     {
+      "narasi": "Panjang sisi tidak boleh dikurangkan begitu saja.",
       "tanda": [
        {
         "opsi": "A",
@@ -205,7 +355,10 @@
       ]
      },
      {
-      "narasi": "Opsi B, empat koma dua meter, didapat kalau kuadratnya dijumlahkan. Hasilnya lebih panjang dari tangga, padahal tinggi tidak mungkin melebihi sisi miring.",
+      "narasi": "Opsi B, empat koma dua meter, didapat kalau kuadratnya dijumlahkan."
+     },
+     {
+      "narasi": "Hasilnya lebih panjang dari tangga, padahal tinggi tidak mungkin melebihi sisi miring.",
       "tanda": [
        {
         "opsi": "B",
@@ -215,7 +368,10 @@
       ]
      },
      {
-      "narasi": "Opsi C, lima koma empat meter, adalah jumlah panjang tangga dan jarak. Hasilnya juga lebih panjang dari tangga, jadi tidak mungkin.",
+      "narasi": "Opsi C, lima koma empat meter, adalah jumlah panjang tangga dan jarak."
+     },
+     {
+      "narasi": "Hasilnya juga lebih panjang dari tangga, jadi tidak mungkin.",
       "tanda": [
        {
         "opsi": "C",
@@ -248,7 +404,17 @@
       "tulis": [
        {
         "teks": "✗ 3,9 − 1,5 = 2,4 m",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3,9",
+          "kutip": "3,9 m"
+         },
+         {
+          "angka": "1,5",
+          "kutip": "1,5 m"
+         }
+        ]
        },
        {
         "teks": "✓ kurangkan kuadratnya: 15,21 − 2,25",

@@ -1,0 +1,239 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-18",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 18,
+ "subelemen": "Merefleksikan peristiwa dalam kehidupan sehari-hari",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Irama di Batang Kuantan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Irama di Batang Kuantan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi itu, aku berdiri di tepi Batang Kuantan, Kuantan Singingi. Air sungai berkilau diterpa matahari. Di depanku ada jalur milik kampung kami. Perahu panjang itu dibuat dari satu batang kayu dan akan dipakai pada lomba pacu jalur. Ini kali pertama aku, Rafi, menjadi anak pacu bersama puluhan pendayung lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku bangga karena tubuhku paling kuat. Saat latihan, aku mendayung sekuat tenaga. Namun, jalur malah oleng ke kiri dan ke kanan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Rafi, jangan terlalu cepat!” seru Pak Amran, tukang concang yang berdiri di bagian depan jalur. Aku kesal. Wajahku terasa panas karena ditegur di depan teman-teman. Dalam hati, kupikir teman-temanku yang terlalu lamban."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Pak Amran menghampiriku. “Dayung yang kuat itu bagus, Fi. Namun, jalur melaju karena dayung yang seirama,” katanya pelan. Aku malu dan hanya mengangguk. Malam harinya, aku terus teringat kata-katanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada hari lomba, tepian sungai dipenuhi penonton yang bersorak. Tabuhan gendang bersahutan di sepanjang sungai. Aku mengatur napas dan mendengarkan aba-aba. Kali ini aku mengikuti irama dayung temanku di depan. Jalur meluncur lurus dan cepat. Kami tiba di garis akhir sedikit di belakang jalur lawan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami memang belum menang pada lomba itu. Namun, aku tidak lagi merasa teman-temanku lamban. Aku memeluk mereka satu per satu. Dadaku terasa lapang, dan aku tersenyum lega."
+   }
+  ],
+  "pertanyaan": "Pelajaran dari peristiwa yang dialami Rafi dapat diterapkan dalam kehidupan sehari-hari ketika seorang siswa ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "mengerjakan tugas kelompok sendirian karena merasa paling mampu."
+   },
+   {
+    "huruf": "B",
+    "teks": "meminta anggota kelompok mengikuti caranya agar tugas cepat selesai."
+   },
+   {
+    "huruf": "C",
+    "teks": "menyesuaikan cara kerjanya dengan kelompok agar tugas selesai dengan baik."
+   },
+   {
+    "huruf": "D",
+    "teks": "berhenti ikut kerja kelompok karena merasa pendapatnya kurang dihargai."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Peristiwa yang dialami Rafi",
+    "langkah": "Pahami",
+    "ringkas": "Peristiwa → pelajaran",
+    "narasi": "Kita lihat apa yang Rafi alami, lalu kita cari pelajarannya untuk kehidupan sehari-hari.",
+    "butir": [
+     {
+      "narasi": "Di awal, Rafi mengandalkan kekuatannya sendiri dan menganggap temannya lamban.",
+      "tanda": [
+       {
+        "kutip": "Aku bangga karena tubuhku paling kuat",
+        "alat": "stabilo",
+        "label": "SIKAP AWAL"
+       },
+       {
+        "kutip": "Dalam hati, kupikir teman-temanku yang terlalu lamban",
+        "alat": "stabilo",
+        "label": "PIKIRAN RAFI"
+       }
+      ],
+      "tulis": [
+       "awal: andalkan kekuatan sendiri"
+      ]
+     },
+     {
+      "narasi": "Pada hari lomba, Rafi mengikuti irama temannya. Hasilnya, jalur meluncur lurus dan cepat.",
+      "tanda": [
+       {
+        "kutip": "Kali ini aku mengikuti irama dayung temanku di depan",
+        "alat": "stabilo",
+        "label": "SIKAP BARU"
+       },
+       {
+        "kutip": "Jalur meluncur lurus dan cepat",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "akhir: seirama dengan tim → jalur lancar",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Rafi pun berubah: ia tidak lagi menganggap temannya lamban. Pelajarannya, hasil bersama baik kalau kita mau menyesuaikan diri dengan kelompok.",
+      "tanda": [
+       {
+        "kutip": "aku tidak lagi merasa teman-temanku lamban",
+        "alat": "stabilo",
+        "label": "BERUBAH"
+       }
+      ],
+      "tulis": [
+       "pelajaran: sesuaikan diri dengan kelompok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocok dengan pelajaran Rafi?",
+    "narasi": "Kita cek keempat opsi dengan pelajaran tadi: menyesuaikan diri dengan kelompok.",
+    "butir": [
+     {
+      "narasi": "Opsi A, mengerjakan tugas kelompok sendirian karena merasa paling mampu. Ini seperti Rafi di awal, yang mengandalkan kekuatannya sendiri.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "sikap awal Rafi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, meminta kelompok mengikuti caranya. Ini mirip Rafi di awal yang menganggap temannya lamban, bukan sikap akhirnya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "sikap awal Rafi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, menyesuaikan cara kerja dengan kelompok agar tugas selesai baik."
+     },
+     {
+      "narasi": "Sesuai: Rafi mengikuti irama tim, dan jalur pun melaju lancar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "menyesuaikan diri dengan tim"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, berhenti ikut kerja kelompok karena pendapat kurang dihargai. Rafi tidak berhenti. Ia malu, lalu mau menyesuaikan diri.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tidak ada di cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pilih sikap akhir, bukan awal",
+    "narasi": "Hati-hati memilih pelajaran dari cerita.",
+    "butir": [
+     {
+      "narasi": "Opsi A dan B terdengar seperti Rafi, padahal itu sikapnya di awal. Pelajaran diambil dari perubahan Rafi, bukan dari kesalahannya.",
+      "tulis": [
+       {
+        "teks": "✗ memilih sikap tokoh di awal cerita",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pilih sikap setelah tokoh berubah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Perubahan tokoh → pelajaran",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan peristiwa cerita dalam kehidupan sehari-hari. Tipsnya, cari perubahan tokoh dan hasilnya, lalu cocokkan dengan keadaan nyata.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: refleksi cerita ke kehidupan nyata",
+       {
+        "teks": "Tips: perubahan tokoh + hasil = pelajaran",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

@@ -1,0 +1,506 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-17",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Sisi yang Berhadapan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan jaring-jaring balok berikut! Nomor pada gambar menunjukkan sisi balok."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 500\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"sisi-1\" x=\"100\" y=\"190\" width=\"170\" height=\"120\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><rect id=\"sisi-2\" x=\"270\" y=\"190\" width=\"110\" height=\"120\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><rect id=\"sisi-3\" x=\"380\" y=\"190\" width=\"170\" height=\"120\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><rect id=\"sisi-4\" x=\"550\" y=\"190\" width=\"110\" height=\"120\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><rect id=\"sisi-5\" x=\"270\" y=\"20\" width=\"110\" height=\"170\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><rect id=\"sisi-6\" x=\"550\" y=\"310\" width=\"110\" height=\"170\" fill=\"#eaf3ff\" stroke=\"#111111\" stroke-width=\"4\"/><text id=\"nomor-1\" x=\"185\" y=\"262\" font-size=\"36\" text-anchor=\"middle\">1</text><text id=\"nomor-2\" x=\"325\" y=\"262\" font-size=\"36\" text-anchor=\"middle\">2</text><text id=\"nomor-3\" x=\"465\" y=\"262\" font-size=\"36\" text-anchor=\"middle\">3</text><text id=\"nomor-4\" x=\"605\" y=\"262\" font-size=\"36\" text-anchor=\"middle\">4</text><text id=\"nomor-5\" x=\"325\" y=\"117\" font-size=\"36\" text-anchor=\"middle\">5</text><text id=\"nomor-6\" x=\"605\" y=\"407\" font-size=\"36\" text-anchor=\"middle\">6</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Jika jaring-jaring tersebut dilipat menjadi balok dan sisi nomor 5 menjadi tutup balok, maka sisi alas balok adalah sisi nomor ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "sisi nomor 2"
+   },
+   {
+    "huruf": "B",
+    "teks": "sisi nomor 3"
+   },
+   {
+    "huruf": "C",
+    "teks": "sisi nomor 4"
+   },
+   {
+    "huruf": "D",
+    "teks": "sisi nomor 6"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami jaring-jaringnya",
+    "langkah": "Pahami",
+    "ringkas": "Tutup dan alas berhadapan",
+    "narasi": "Kita pahami dulu gambarnya.",
+    "butir": [
+     {
+      "narasi": "Jaring-jaring ini memiliki enam sisi bernomor. Setiap nomor adalah satu sisi balok.",
+      "tanda": [
+       {
+        "kutip": "Nomor pada gambar menunjukkan sisi balok",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi lima menjadi tutup. Yang ditanya adalah sisi alas, yaitu sisi yang berhadapan dengan tutup.",
+      "tanda": [
+       {
+        "svg": "sisi-5",
+        "alat": "sorot",
+        "label": "TUTUP"
+       },
+       {
+        "kutip": "sisi alas balok",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       "ALAS = berhadapan dengan TUTUP"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari semua pasangan",
+    "langkah": "Lipat",
+    "ringkas": "Mulai dari empat sisi berderet",
+    "narasi": "Kita cari dulu semua pasangan sisi yang berhadapan.",
+    "butir": [
+     {
+      "narasi": "Perhatikan empat sisi yang berderet. Jika digulung, keempatnya menjadi dinding balok yang melingkar.",
+      "tanda": [
+       {
+        "svg": "sisi-1",
+        "alat": "sorot",
+        "label": "DINDING"
+       },
+       {
+        "svg": "sisi-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-4",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       "Empat sisi berderet = dinding"
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "balok",
+       "lipat": [
+        0,
+        0.85
+       ]
+      }
+     },
+     {
+      "narasi": "Pada satu putaran dinding, sisi yang selang satu sisi saling berhadapan. Jadi, sisi satu berhadapan dengan sisi tiga.",
+      "tanda": [
+       {
+        "svg": "sisi-1",
+        "alat": "sorot",
+        "label": "SELANG SATU"
+       },
+       {
+        "svg": "sisi-3",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Dinding",
+        "teks": "sisi 1 berhadapan sisi 3",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "nomor-1"
+         },
+         {
+          "angka": "3",
+          "svg": "nomor-3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "balok",
+       "lipat": [
+        0.85,
+        1
+       ],
+       "sorot": [
+        "1",
+        "3"
+       ]
+      }
+     },
+     {
+      "narasi": "Dengan cara yang sama, sisi dua berhadapan dengan sisi empat.",
+      "tanda": [
+       {
+        "svg": "sisi-2",
+        "alat": "sorot",
+        "label": "SELANG SATU"
+       },
+       {
+        "svg": "sisi-4",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Dinding",
+        "teks": "sisi 2 berhadapan sisi 4",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         },
+         {
+          "angka": "4",
+          "svg": "nomor-4"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "balok",
+       "lipat": [
+        1,
+        1
+       ],
+       "sorot": [
+        "2",
+        "4"
+       ]
+      }
+     },
+     {
+      "narasi": "Tinggal sisi lima dan sisi enam. Setiap sisi hanya punya satu lawan, jadi keduanya pasti berhadapan.",
+      "tanda": [
+       {
+        "svg": "sisi-5",
+        "alat": "sorot",
+        "label": "SISANYA"
+       },
+       {
+        "svg": "sisi-6",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Sisa",
+        "teks": "sisi 5 berhadapan sisi 6",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "nomor-5"
+         },
+         {
+          "angka": "6",
+          "svg": "nomor-6"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "balok",
+       "lipat": [
+        1,
+        1
+       ],
+       "sorot": [
+        "5",
+        "6"
+       ],
+       "pit": 0.55
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Menempel, bukan berhadapan",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "narasi": "Apakah sisi dua menjadi alas?",
+    "butir": [
+     {
+      "narasi": "Pada gambar, sisi dua menempel langsung dengan sisi lima. Sisi yang bersambung di satu rusuk pasti bersebelahan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-2",
+        "alat": "sorot",
+        "label": "MENEMPEL"
+       },
+       {
+        "svg": "sisi-5",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi A salah. Sisi dua bersebelahan dengan tutup, bukan berhadapan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "2 bersebelahan dengan 5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Sudah punya lawan",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "narasi": "Apakah sisi tiga menjadi alas?",
+    "butir": [
+     {
+      "narasi": "Sisi tiga ada di deretan dinding. Lawan sisi tiga sudah ketemu, yaitu sisi satu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-3",
+        "alat": "sorot",
+        "label": "LAWANNYA"
+       },
+       {
+        "svg": "sisi-1",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi B salah. Satu sisi hanya punya satu lawan, sehingga sisi tiga tidak mungkin berhadapan dengan sisi lima.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "3 lawannya 1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Dinding, bukan alas",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "narasi": "Apakah sisi empat menjadi alas?",
+    "butir": [
+     {
+      "narasi": "Sisi empat juga ada di deretan dinding. Lawan sisi empat sudah ketemu, yaitu sisi dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-4",
+        "alat": "sorot",
+        "label": "LAWANNYA"
+       },
+       {
+        "svg": "sisi-2",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi C salah. Sisi empat berdiri tegak sebagai dinding dan bersebelahan dengan tutup.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4 lawannya 2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Satu-satunya lawan sisi lima",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "narasi": "Apakah sisi enam menjadi alas?",
+    "butir": [
+     {
+      "narasi": "Sisi lima dan sisi enam adalah dua sisi yang tersisa setelah dua pasangan dinding ditemukan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-5",
+        "alat": "sorot",
+        "label": "TUTUP"
+       },
+       {
+        "svg": "sisi-6",
+        "alat": "sorot",
+        "label": "ALAS"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi D benar. Sisi lima dan sisi enam berhadapan, sehingga sisi enam menjadi alas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Pasangan yang tersisa"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lihat letak saja",
+    "narasi": "Kesalahan yang sering terjadi adalah menebak dari letak sisi pada gambar.",
+    "butir": [
+     {
+      "narasi": "Jangan memilih sisi yang menempel langsung dengan tutup, karena sisi itu bersebelahan.",
+      "tulis": [
+       {
+        "teks": "✗ sisi 5 berhadapan sisi 2",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "nomor-5"
+         },
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, pasangkan dulu sisi pada deretan dinding. Sisanya adalah pasangan tutup dan alas.",
+      "tulis": [
+       {
+        "teks": "✓ sisi 5 berhadapan sisi 6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "nomor-5"
+         },
+         {
+          "angka": "6",
+          "svg": "nomor-6"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Alasnya sisi enam",
+    "narasi": "Jadi jawabannya D, sisi nomor enam.",
+    "butir": [
+     {
+      "narasi": "Konsepnya melipat jaring-jaring balok. Tipsnya, pasangkan dulu sisi yang selang satu pada deretan dinding.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · sisi nomor 6",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "6",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: jaring-jaring balok",
+       {
+        "teks": "Tips: selang satu sisi = berhadapan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-07",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 7,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyimpulkan tujuan penulis dalam teks",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Daya Serap Tanah terhadap Air",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Laporan Percobaan: Daya Serap Tanah terhadap Air"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah hujan, ada halaman yang cepat kering, tetapi ada pula yang lama tergenang. Salah satu penyebabnya adalah perbedaan jenis tanah. Oleh karena itu, dilakukan percobaan untuk mengetahui daya serap tanah pasir, tanah liat, dan humus terhadap air. Dalam laporan ini, daya serap dilihat dari banyaknya air yang tertahan di dalam tanah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan yang digunakan adalah tiga botol bekas yang dipotong menjadi corong, kain kasa, gelas ukur, pengukur waktu, air, serta ketiga jenis tanah kering."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mulut setiap corong ditutup kain kasa, lalu corong diisi satu jenis tanah sebanyak 200 mL. Setiap corong dituangi 200 mL air. Waktu tetesan pertama dicatat. Setelah tetesan berhenti, air yang tertampung diukur."
+   },
+   {
+    "tipe": "svg",
+    "lebar": 1,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500' font-family='Arial, Helvetica, sans-serif' text-anchor='middle' fill='#222222'><rect x='0' y='0' width='900' height='500' fill='#ffffff'/><text id='judul-hasil' x='450' y='40' font-size='30' font-weight='bold'>Hasil Percobaan (tiap corong: 200 mL air)</text><rect id='kolom-pasir' x='15' y='65' width='280' height='420' rx='14' fill='#fdf3d8' stroke='#b7892b' stroke-width='3'/><rect id='kolom-liat' x='310' y='65' width='280' height='420' rx='14' fill='#f8e3da' stroke='#a9573a' stroke-width='3'/><rect id='kolom-humus' x='605' y='65' width='280' height='420' rx='14' fill='#e7efdc' stroke='#55732f' stroke-width='3'/><text x='155' y='112' font-size='32' font-weight='bold'>Tanah Pasir</text><text x='450' y='112' font-size='32' font-weight='bold'>Tanah Liat</text><text x='745' y='112' font-size='32' font-weight='bold'>Humus</text><text x='155' y='165' font-size='26'>Tetesan pertama</text><text x='450' y='165' font-size='26'>Tetesan pertama</text><text x='745' y='165' font-size='26'>Tetesan pertama</text><text id='waktu-pasir' x='155' y='207' font-size='34' font-weight='bold'>10 detik</text><text id='waktu-liat' x='450' y='207' font-size='34' font-weight='bold'>4 menit</text><text id='waktu-humus' x='745' y='207' font-size='34' font-weight='bold'>40 detik</text><text x='155' y='262' font-size='26'>Air tertampung</text><text x='450' y='262' font-size='26'>Air tertampung</text><text x='745' y='262' font-size='26'>Air tertampung</text><text id='tampung-pasir' x='155' y='304' font-size='34' font-weight='bold'>150 mL</text><text id='tampung-liat' x='450' y='304' font-size='34' font-weight='bold'>100 mL</text><text id='tampung-humus' x='745' y='304' font-size='34' font-weight='bold'>80 mL</text><text x='155' y='359' font-size='26'>Air tertahan</text><text x='450' y='359' font-size='26'>Air tertahan</text><text x='745' y='359' font-size='26'>Air tertahan</text><text id='tahan-pasir' x='155' y='401' font-size='34' font-weight='bold'>50 mL</text><text id='tahan-liat' x='450' y='401' font-size='34' font-weight='bold'>100 mL</text><text id='tahan-humus' x='745' y='401' font-size='34' font-weight='bold'>120 mL</text><rect id='batang-pasir' x='105' y='425' width='100' height='36' fill='#3b82c4'/><rect id='batang-liat' x='350' y='425' width='200' height='36' fill='#3b82c4'/><rect id='batang-humus' x='625' y='425' width='240' height='36' fill='#3b82c4'/></svg>"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Air paling cepat menetes dari tanah pasir karena butirannya besar sehingga celah antarbutirnya lebar. Sebaliknya, butiran tanah liat sangat halus dan rapat sehingga air bergerak lambat. Humus banyak mengandung bahan organik yang mampu mengikat air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di antara ketiga sampel, humus memiliki daya serap paling tinggi, sedangkan tanah pasir paling rendah. Hasil ini dapat menjadi pertimbangan saat memilih campuran tanah untuk tanaman dalam pot."
+   }
+  ],
+  "pertanyaan": "Apa tujuan utama penulis menyusun teks tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Mengajak pembaca mengganti semua tanah di halaman dengan humus agar air tidak tergenang."
+   },
+   {
+    "huruf": "B",
+    "teks": "Menginformasikan hasil percobaan tentang perbedaan kemampuan tiga jenis tanah dalam menahan air."
+   },
+   {
+    "huruf": "C",
+    "teks": "Menjelaskan proses terbentuknya tanah pasir, tanah liat, dan humus di alam."
+   },
+   {
+    "huruf": "D",
+    "teks": "Membuktikan bahwa humus merupakan tanah terbaik untuk semua jenis tanaman."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu teks dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari tujuan penulis",
+    "langkah": "Pahami",
+    "ringkas": "Lihat judul sampai simpulan",
+    "narasi": "Tujuan penulis bisa kita simpulkan dari isi seluruh teks.",
+    "butir": [
+     {
+      "narasi": "Judulnya menunjukkan bahwa ini laporan percobaan tentang daya serap tanah.",
+      "tanda": [
+       {
+        "kutip": "Laporan Percobaan: Daya Serap Tanah terhadap Air",
+        "alat": "stabilo",
+        "label": "JENIS TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Di paragraf pertama, penulis menyebut alasan percobaan, yaitu untuk mengetahui daya serap tiga jenis tanah.",
+      "tanda": [
+       {
+        "kutip": "dilakukan percobaan untuk mengetahui daya serap tanah pasir, tanah liat, dan humus terhadap air",
+        "alat": "garis",
+        "label": "POIN PENTING"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah itu ada alat, langkah, hasil, dan simpulan. Semuanya melaporkan apa yang dilakukan dan apa yang ditemukan.",
+      "tanda": [
+       {
+        "svg": "judul-hasil",
+        "alat": "sorot",
+        "label": "HASIL"
+       }
+      ],
+      "tulis": [
+       "Laporan: tujuan → cara → hasil → simpulan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Apakah teks mengajak mengganti?",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Apakah penulis mengajak kita mengganti semua tanah halaman dengan humus?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada ajakan seperti itu. Kalimat terakhir hanya menyebut hasil ini sebagai pertimbangan untuk tanaman dalam pot.",
+      "tanda": [
+       {
+        "kutip": "pertimbangan saat memilih campuran tanah untuk tanaman dalam pot",
+        "alat": "stabilo",
+        "label": "HANYA PERTIMBANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi A tidak tepat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "ajakan itu tidak ada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Cocokkan dengan seluruh teks",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Apakah penulis ingin menginformasikan hasil percobaan tentang kemampuan tanah menahan air?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menjelaskan bahwa daya serap dilihat dari air yang tertahan. Hasil tiga jenis tanah pun dibandingkan.",
+      "tanda": [
+       {
+        "kutip": "daya serap dilihat dari banyaknya air yang tertahan di dalam tanah",
+        "alat": "stabilo",
+        "label": "ARTI DAYA SERAP"
+       },
+       {
+        "svg": "tahan-humus",
+        "alat": "lingkar",
+        "label": "HASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini mencakup isi seluruh teks. Opsi B tepat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "mencakup seluruh isi laporan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Adakah proses terbentuk tanah?",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Apakah teks menjelaskan cara tanah terbentuk di alam?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks memang menyebut ukuran butiran dan bahan organik. Namun, itu untuk menjelaskan hasil, bukan proses terbentuknya tanah.",
+      "tanda": [
+       {
+        "kutip": "butirannya besar sehingga celah antarbutirnya lebar",
+        "alat": "garis",
+        "label": "PENJELAS HASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C tidak tepat.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "proses terbentuk tidak dibahas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Awas kata semua",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Apakah penulis membuktikan humus terbaik untuk semua tanaman?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Percobaan ini hanya mengukur air. Tidak ada tanaman yang diuji. Simpulannya pun hanya berlaku untuk ketiga sampel.",
+      "tanda": [
+       {
+        "kutip": "Di antara ketiga sampel",
+        "alat": "stabilo",
+        "label": "BATASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D terlalu mutlak, jadi tidak tepat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "terlalu mutlak, tanaman tak diuji"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kalimat akhir bukan tujuan",
+    "narasi": "Hati-hati dengan kalimat penutup.",
+    "butir": [
+     {
+      "narasi": "Saran di akhir teks hanya manfaat tambahan. Tujuan utama harus mencakup isi seluruh teks.",
+      "tulis": [
+       {
+        "teks": "✗ tujuan = satu kalimat penutup",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tujuan = mencakup seluruh isi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tujuannya melaporkan hasil",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Penulis ingin menginformasikan hasil percobaan. Tipsnya, lihat jenis teks dan tujuan percobaan, lalu hindari opsi yang terlalu mutlak.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: tujuan penulis",
+       {
+        "teks": "Tips: cek jenis teks + tujuan percobaan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

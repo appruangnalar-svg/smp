@@ -1,0 +1,776 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-02",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 2,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Kecepatan Mengisi Baterai",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kecepatan Mengisi Baterai"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria dari Manado dan Frans dari Kupang membandingkan kecepatan pengisian baterai empat merek ponsel. Infografis berikut menunjukkan kapasitas baterai dan laju pengisian tiap merek."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 364' xmlns='http://www.w3.org/2000/svg'><g id='tabel'><rect x='0' y='0' width='900' height='60' fill='#1b5e20'/><text x='100' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Merek</text><text x='370' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Kapasitas baterai</text><text x='720' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Laju pengisian</text><g id='hp-a'><rect id='nama-a' x='0' y='60' width='200' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-a' x='200' y='60' width='340' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='laju-a' x='540' y='60' width='360' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><text x='100' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Arga</text><text x='370' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>4.000 mAh</text><text x='720' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>2% per menit</text></g><g id='hp-b'><rect id='nama-b' x='0' y='136' width='200' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-b' x='200' y='136' width='340' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='laju-b' x='540' y='136' width='360' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><text x='100' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Bayu</text><text x='370' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>5.000 mAh</text><text x='720' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>3% per menit</text></g><g id='hp-c'><rect id='nama-c' x='0' y='212' width='200' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-c' x='200' y='212' width='340' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='laju-c' x='540' y='212' width='360' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><text x='100' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Cita</text><text x='370' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>3.000 mAh</text><text x='720' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>4% per menit</text></g><g id='hp-d'><rect id='nama-d' x='0' y='288' width='200' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-d' x='200' y='288' width='340' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='laju-d' x='540' y='288' width='360' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><text x='100' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Dara</text><text x='370' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>4.500 mAh</text><text x='720' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>5% per menit</text></g></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Laju pengisian adalah banyaknya persen baterai yang bertambah setiap menit. Laju itu dianggap tetap sampai baterai penuh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria mengisi setiap ponsel dari baterai 20% sampai baterai 80%."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ponsel milik Frans adalah salah satu dari keempat merek itu. Frans mengisi satu ponsel miliknya sampai penuh, yaitu 100%. Saat mulai diisi, baterainya tidak kurang dari 20% dan tidak lebih dari 40%. Waktu pengisiannya lebih dari 20 menit dan kurang dari 25 menit."
+   }
+  ],
+  "pertanyaan": "Pilih semua pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Maria membutuhkan 30 menit untuk mengisi ponsel Arga."
+   },
+   {
+    "huruf": "B",
+    "teks": "Maria membutuhkan waktu lebih lama untuk mengisi ponsel Bayu daripada ponsel Arga."
+   },
+   {
+    "huruf": "C",
+    "teks": "Maria mengisi ponsel Cita lebih cepat daripada ponsel Dara karena kapasitas baterai Cita lebih kecil."
+   },
+   {
+    "huruf": "D",
+    "teks": "Selisih waktu Maria mengisi ponsel Cita dan ponsel Dara adalah 3 menit."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu soal dan infografisnya dengan teliti.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari data Maria",
+    "langkah": "Pahami",
+    "ringkas": "Data Maria dan arti laju",
+    "narasi": "Kita cari dulu data yang dipakai Maria.",
+    "butir": [
+     {
+      "narasi": "Maria mengisi setiap ponsel dari baterai dua puluh persen sampai delapan puluh persen.",
+      "tanda": [
+       {
+        "kutip": "dari baterai 20% sampai baterai 80%",
+        "alat": "stabilo",
+        "label": "DATA MARIA"
+       }
+      ]
+     },
+     {
+      "narasi": "Keterangan tentang Frans tidak dipakai pada soal ini.",
+      "tanda": [
+       {
+        "kutip": "Frans mengisi satu ponsel miliknya sampai penuh, yaitu 100%.",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Laju pengisian berarti persen yang bertambah tiap menit. Jadi waktu didapat dengan membagi persen yang naik dengan laju.",
+      "tanda": [
+       {
+        "kutip": "banyaknya persen baterai yang bertambah setiap menit",
+        "alat": "garis",
+        "label": "ARTI LAJU"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "waktu = persen naik : laju"
+       }
+      ]
+     },
+     {
+      "narasi": "Kapasitas baterai tidak dipakai untuk menghitung waktu, karena laju sudah dalam persen.",
+      "tanda": [
+       {
+        "svg": "kapasitas-a",
+        "alat": "coret",
+        "label": "PENGECOH"
+       },
+       {
+        "svg": "kapasitas-b",
+        "alat": "coret"
+       },
+       {
+        "svg": "kapasitas-c",
+        "alat": "coret"
+       },
+       {
+        "svg": "kapasitas-d",
+        "alat": "coret"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Baterai naik berapa persen",
+    "langkah": "Hitung",
+    "ringkas": "Cari kenaikan baterai",
+    "narasi": "Kita cari dulu kenaikan baterai Maria.",
+    "butir": [
+     {
+      "narasi": "Diketahui baterai mulai dari dua puluh persen dan berhenti di delapan puluh persen. Ditanya: baterai naik berapa persen?",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "awal = 20 ; akhir = 80",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "baterai 20%"
+         },
+         {
+          "angka": "80",
+          "kutip": "baterai 80%"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "80",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "naik = … persen ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi delapan puluh dengan dua puluh. Hasilnya enam puluh.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "80 − 20 = 60",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "d2"
+         },
+         {
+          "angka": "20",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi setiap ponsel harus naik enam puluh persen.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik = 60 persen",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Waktu tiap ponsel",
+    "langkah": "Hitung",
+    "ringkas": "Bagi kenaikan dengan laju",
+    "narasi": "Sekarang kita hitung waktu untuk keempat ponsel.",
+    "butir": [
+     {
+      "narasi": "Diketahui baterai naik enam puluh persen.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik = 60",
+        "hasil": {
+         "angka": "60",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "LAJU TIAP MEREK"
+       }
+      ]
+     },
+     {
+      "narasi": "Laju Arga dua, Bayu tiga, Cita empat, dan Dara lima persen tiap menit. Ditanya: waktu tiap ponsel.",
+      "tulis": [
+       {
+        "teks": "laju A = 2 ; B = 3",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "laju-a"
+         },
+         {
+          "angka": "3",
+          "svg": "laju-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "laju C = 4 ; D = 5",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "laju-c"
+         },
+         {
+          "angka": "5",
+          "svg": "laju-d"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d5",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "waktu = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Arga: enam puluh dibagi dua sama dengan tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "① Arga",
+        "teks": "60 : 2 = 30",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayu: enam puluh dibagi tiga sama dengan dua puluh menit.",
+      "tulis": [
+       {
+        "label": "② Bayu",
+        "teks": "60 : 3 = 20",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cita: enam puluh dibagi empat sama dengan lima belas menit.",
+      "tulis": [
+       {
+        "label": "③ Cita",
+        "teks": "60 : 4 = 15",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dara: enam puluh dibagi lima sama dengan dua belas menit.",
+      "tulis": [
+       {
+        "label": "④ Dara",
+        "teks": "60 : 5 = 12",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d5"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi Arga tiga puluh menit, Bayu dua puluh menit, Cita lima belas menit, dan Dara dua belas menit.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "30 | 20 | 15 | 12 menit",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Cocokkan dengan Arga",
+    "narasi": "Kita cek opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi A: Maria butuh tiga puluh menit untuk mengisi ponsel Arga. Kita cocokkan dengan hitungan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "klaim: 30 menit",
+        "dari": [
+         {
+          "angka": "30",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya, laju Arga dua persen tiap menit.",
+      "tanda": [
+       {
+        "svg": "hp-a",
+        "alat": "sorot",
+        "label": "ARGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Baterai naik enam puluh persen, jadi enam puluh dibagi dua sama dengan tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "Arga: 60 : 2 = 30 menit",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "laju-a"
+         }
+        ]
+       },
+       {
+        "teks": "klaim 30 = hasil 30 → cocok",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "60 : 2 = 30 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Bayu lebih lama?",
+    "narasi": "Lanjut ke opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi B: Maria butuh waktu lebih lama untuk ponsel Bayu daripada ponsel Arga. Kita bandingkan keduanya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "klaim: waktu Bayu > waktu Arga ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, Bayu dua puluh menit dan Arga tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "Bayu = 20 menit ; Arga = 30 menit"
+       },
+       {
+        "teks": "20 < 30 → Bayu lebih cepat"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "hp-b",
+        "alat": "sorot",
+        "label": "BAYU"
+       },
+       {
+        "svg": "hp-a",
+        "alat": "sorot",
+        "label": "ARGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kapasitas Bayu memang lebih besar, tetapi lajunya juga lebih besar."
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Bayu lebih cepat 10 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Kapasitas bukan penentu",
+    "narasi": "Sekarang opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi C: Cita lebih cepat daripada Dara karena kapasitas Cita lebih kecil. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "klaim: Cita lebih cepat dari Dara ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, Cita lima belas menit dan Dara dua belas menit.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "Cita = 15 menit ; Dara = 12 menit"
+       },
+       {
+        "teks": "15 > 12 → Dara lebih cepat"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "laju-c",
+        "alat": "lingkar",
+        "label": "LAJU CITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Dara justru lebih cepat, sebab laju Dara lebih besar. Kapasitas tidak menentukan.",
+      "tanda": [
+       {
+        "svg": "laju-d",
+        "alat": "lingkar",
+        "label": "LAJU DARA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Dara lebih cepat; kapasitas pengecoh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Selisih Cita dan Dara",
+    "narasi": "Terakhir, opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi D: selisih waktu pengisian Cita dan Dara adalah tiga menit. Kita hitung selisihnya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "klaim: selisih = 3 menit",
+        "dari": [
+         {
+          "angka": "3",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, Cita lima belas menit dan Dara dua belas menit. Selisihnya tiga menit.",
+      "tanda": [
+       {
+        "svg": "hp-c",
+        "alat": "sorot",
+        "label": "CITA"
+       },
+       {
+        "svg": "hp-d",
+        "alat": "sorot",
+        "label": "DARA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "Cita = 15 ; Dara = 12"
+       },
+       {
+        "label": "Selisih",
+        "teks": "15 − 12 = 3"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "selisih tiga menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kapasitas dan batas awal",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira kapasitas besar membuat pengisian lebih lama. Padahal laju sudah dalam persen, jadi kapasitas tidak dipakai.",
+      "tulis": [
+       {
+        "teks": "✗ kapasitas besar → lebih lama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ waktu ditentukan persen naik dan laju",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memakai delapan puluh persen sebagai kenaikan. Padahal baterai mulai dari dua puluh persen, jadi hanya naik enam puluh persen.",
+      "tulis": [
+       {
+        "teks": "✗ 80 : 2 = 40 menit",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "80",
+          "kutip": "baterai 80%"
+         },
+         {
+          "angka": "2",
+          "svg": "laju-a"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 60 : 2 = 30 menit",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "laju-a"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Waktu = kenaikan : laju",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya laju perubahan. Tipsnya, cari dulu berapa persen baterai naik, lalu bagi dengan laju tiap menit.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: laju perubahan (% per menit)",
+       {
+        "teks": "Tips: bagi persen naik dengan laju",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-20",
  "paket": 1,
  "mapel": "Matematika",
@@ -18,7 +18,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 680 500'><rect width='680' height='500' fill='#fff'/><line x1='76' y1='30' x2='76' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='120' y1='30' x2='120' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='164' y1='30' x2='164' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='208' y1='30' x2='208' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='252' y1='30' x2='252' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='296' y1='30' x2='296' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='384' y1='30' x2='384' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='428' y1='30' x2='428' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='472' y1='30' x2='472' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='516' y1='30' x2='516' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='560' y1='30' x2='560' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='604' y1='30' x2='604' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='30' x2='604' y2='30' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='74' x2='604' y2='74' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='118' x2='604' y2='118' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='162' x2='604' y2='162' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='206' x2='604' y2='206' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='294' x2='604' y2='294' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='338' x2='604' y2='338' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='382' x2='604' y2='382' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='426' x2='604' y2='426' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='470' x2='604' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line id=\"sumbu-x\" x1='76' y1='250' x2='604' y2='250' stroke='#334155' stroke-width='3'/><line x1='340' y1='30' x2='340' y2='470' stroke='#334155' stroke-width='3'/><text x='612' y='242' font-size='22' font-weight='700' fill='#334155'>x</text><text x='350' y='24' font-size='22' font-weight='700' fill='#334155'>y</text><text x='76' y='274' font-size='22' text-anchor='middle' fill='#334155'>−6</text><text x='120' y='274' font-size='22' text-anchor='middle' fill='#334155'>−5</text><text x='164' y='274' font-size='22' text-anchor='middle' fill='#334155'>−4</text><text x='208' y='274' font-size='22' text-anchor='middle' fill='#334155'>−3</text><text x='252' y='274' font-size='22' text-anchor='middle' fill='#334155'>−2</text><text x='296' y='274' font-size='22' text-anchor='middle' fill='#334155'>−1</text><text x='384' y='274' font-size='22' text-anchor='middle' fill='#334155'>1</text><text x='428' y='274' font-size='22' text-anchor='middle' fill='#334155'>2</text><text x='472' y='274' font-size='22' text-anchor='middle' fill='#334155'>3</text><text x='516' y='274' font-size='22' text-anchor='middle' fill='#334155'>4</text><text x='560' y='274' font-size='22' text-anchor='middle' fill='#334155'>5</text><text x='604' y='274' font-size='22' text-anchor='middle' fill='#334155'>6</text><text x='332' y='36' font-size='22' text-anchor='end' fill='#334155'>5</text><text x='332' y='80' font-size='22' text-anchor='end' fill='#334155'>4</text><text x='332' y='124' font-size='22' text-anchor='end' fill='#334155'>3</text><text x='332' y='168' font-size='22' text-anchor='end' fill='#334155'>2</text><text x='332' y='212' font-size='22' text-anchor='end' fill='#334155'>1</text><text x='332' y='300' font-size='22' text-anchor='end' fill='#334155'>−1</text><text x='332' y='344' font-size='22' text-anchor='end' fill='#334155'>−2</text><text x='332' y='388' font-size='22' text-anchor='end' fill='#334155'>−3</text><text x='332' y='432' font-size='22' text-anchor='end' fill='#334155'>−4</text><text x='332' y='476' font-size='22' text-anchor='end' fill='#334155'>−5</text><g id=\"seg-abc\"><polygon points='120,74 296,162 120,206' fill='#FDBA74' fill-opacity='.45' stroke='#C2410C' stroke-width='3'/><circle cx='120' cy='74' r='6' fill='#C2410C'/><circle cx='296' cy='162' r='6' fill='#C2410C'/><circle cx='120' cy='206' r='6' fill='#C2410C'/><text x='106' y='72' font-size='24' font-weight='700' text-anchor='end' fill='#C2410C'>A</text><text x='300' y='144' font-size='24' font-weight='700' fill='#C2410C'>B</text><text x='106' y='214' font-size='24' font-weight='700' text-anchor='end' fill='#C2410C'>C</text></g><g id=\"seg-pqr\"><polygon points='120,294 296,382 120,426' fill='#93C5FD' fill-opacity='.45' stroke='#1D4ED8' stroke-width='3'/><circle cx='120' cy='294' r='6' fill='#1D4ED8'/><circle cx='296' cy='382' r='6' fill='#1D4ED8'/><circle cx='120' cy='426' r='6' fill='#1D4ED8'/><text x='106' y='300' font-size='24' font-weight='700' text-anchor='end' fill='#1D4ED8'>P</text><text x='300' y='414' font-size='24' font-weight='700' fill='#1D4ED8'>Q</text><text x='106' y='440' font-size='24' font-weight='700' text-anchor='end' fill='#1D4ED8'>R</text></g><rect id=\"sisi-pr\" x='108' y='294' width='24' height='132' fill='none'/><rect id=\"sisi-ac\" x='108' y='74' width='24' height='132' fill='none'/></svg>",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 680 500'><rect width='680' height='500' fill='#fff'/><line x1='76' y1='30' x2='76' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='120' y1='30' x2='120' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='164' y1='30' x2='164' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='208' y1='30' x2='208' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='252' y1='30' x2='252' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='296' y1='30' x2='296' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='384' y1='30' x2='384' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='428' y1='30' x2='428' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='472' y1='30' x2='472' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='516' y1='30' x2='516' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='560' y1='30' x2='560' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='604' y1='30' x2='604' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='30' x2='604' y2='30' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='74' x2='604' y2='74' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='118' x2='604' y2='118' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='162' x2='604' y2='162' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='206' x2='604' y2='206' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='294' x2='604' y2='294' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='338' x2='604' y2='338' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='382' x2='604' y2='382' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='426' x2='604' y2='426' stroke='#CBD5E1' stroke-width='1.5'/><line x1='76' y1='470' x2='604' y2='470' stroke='#CBD5E1' stroke-width='1.5'/><line id='sumbu-x' x1='76' y1='250' x2='604' y2='250' stroke='#334155' stroke-width='3'/><line x1='340' y1='30' x2='340' y2='470' stroke='#334155' stroke-width='3'/><text x='612' y='242' font-size='22' font-weight='700' fill='#334155'>x</text><text x='350' y='24' font-size='22' font-weight='700' fill='#334155'>y</text><text x='76' y='274' font-size='22' text-anchor='middle' fill='#334155'>−6</text><text x='120' y='274' font-size='22' text-anchor='middle' fill='#334155'>−5</text><text x='164' y='274' font-size='22' text-anchor='middle' fill='#334155'>−4</text><text x='208' y='274' font-size='22' text-anchor='middle' fill='#334155'>−3</text><text x='252' y='274' font-size='22' text-anchor='middle' fill='#334155'>−2</text><text x='296' y='274' font-size='22' text-anchor='middle' fill='#334155'>−1</text><text x='384' y='274' font-size='22' text-anchor='middle' fill='#334155'>1</text><text x='428' y='274' font-size='22' text-anchor='middle' fill='#334155'>2</text><text x='472' y='274' font-size='22' text-anchor='middle' fill='#334155'>3</text><text x='516' y='274' font-size='22' text-anchor='middle' fill='#334155'>4</text><text x='560' y='274' font-size='22' text-anchor='middle' fill='#334155'>5</text><text x='604' y='274' font-size='22' text-anchor='middle' fill='#334155'>6</text><text x='332' y='36' font-size='22' text-anchor='end' fill='#334155'>5</text><text x='332' y='80' font-size='22' text-anchor='end' fill='#334155'>4</text><text x='332' y='124' font-size='22' text-anchor='end' fill='#334155'>3</text><text x='332' y='168' font-size='22' text-anchor='end' fill='#334155'>2</text><text x='332' y='212' font-size='22' text-anchor='end' fill='#334155'>1</text><text x='332' y='300' font-size='22' text-anchor='end' fill='#334155'>−1</text><text x='332' y='344' font-size='22' text-anchor='end' fill='#334155'>−2</text><text x='332' y='388' font-size='22' text-anchor='end' fill='#334155'>−3</text><text x='332' y='432' font-size='22' text-anchor='end' fill='#334155'>−4</text><text x='332' y='476' font-size='22' text-anchor='end' fill='#334155'>−5</text><g id='seg-abc'><polygon points='120,74 296,162 120,206' fill='#FDBA74' fill-opacity='.45' stroke='#C2410C' stroke-width='3'/><circle id='titik-a' cx='120' cy='74' r='6' fill='#C2410C'/><circle id='titik-b' cx='296' cy='162' r='6' fill='#C2410C'/><circle id='titik-c' cx='120' cy='206' r='6' fill='#C2410C'/><text x='106' y='72' font-size='24' font-weight='700' text-anchor='end' fill='#C2410C'>A</text><text x='300' y='144' font-size='24' font-weight='700' fill='#C2410C'>B</text><text x='106' y='214' font-size='24' font-weight='700' text-anchor='end' fill='#C2410C'>C</text></g><g id='seg-pqr'><polygon points='120,294 296,382 120,426' fill='#93C5FD' fill-opacity='.45' stroke='#1D4ED8' stroke-width='3'/><circle id='titik-p' cx='120' cy='294' r='6' fill='#1D4ED8'/><circle id='titik-q' cx='296' cy='382' r='6' fill='#1D4ED8'/><circle id='titik-r' cx='120' cy='426' r='6' fill='#1D4ED8'/><text x='106' y='300' font-size='24' font-weight='700' text-anchor='end' fill='#1D4ED8'>P</text><text x='300' y='414' font-size='24' font-weight='700' fill='#1D4ED8'>Q</text><text x='106' y='440' font-size='24' font-weight='700' text-anchor='end' fill='#1D4ED8'>R</text></g><rect id='sisi-pr' x='108' y='294' width='24' height='132' fill='none'/><rect id='sisi-ac' x='108' y='74' width='24' height='132' fill='none'/></svg>",
     "lebar": 0.85
    },
    {
@@ -63,39 +63,28 @@
    },
    {
     "jenis": "baca",
-    "judul": "Baca koordinatnya",
+    "judul": "Tandai poin penting",
     "langkah": "Pahami",
-    "ringkas": "Catat titik-titiknya",
-    "narasi": "Kita catat dulu koordinat setiap titik pada gambar.",
+    "ringkas": "Cermin terhadap sumbu-x",
+    "narasi": "Kita tandai dulu poin pentingnya.",
     "butir": [
      {
-      "narasi": "Segitiga ABC: A di minus lima koma empat, B di minus satu koma dua, dan C di minus lima koma satu.",
+      "narasi": "Ada dua segitiga pada gambar, yaitu segitiga ABC dan segitiga PQR.",
       "tanda": [
        {
         "svg": "seg-abc",
         "alat": "sorot",
         "label": "SEGITIGA ABC"
-       }
-      ],
-      "tulis": [
-       "A(−5, 4) · B(−1, 2) · C(−5, 1)"
-      ]
-     },
-     {
-      "narasi": "Segitiga PQR: P di minus lima koma minus satu, Q di minus satu koma minus tiga, dan R di minus lima koma minus empat.",
-      "tanda": [
+       },
        {
         "svg": "seg-pqr",
         "alat": "sorot",
         "label": "SEGITIGA PQR"
        }
-      ],
-      "tulis": [
-       "P(−5, −1) · Q(−1, −3) · R(−5, −4)"
       ]
      },
      {
-      "narasi": "Pencerminan terhadap sumbu x: nilai x tetap, nilai y berubah tandanya.",
+      "narasi": "Segitiga ABC dicerminkan terhadap sumbu x. Artinya bangunnya dibalik ke seberang sumbu x.",
       "tanda": [
        {
         "kutip": "dicerminkan terhadap sumbu-x",
@@ -105,8 +94,18 @@
       ],
       "tulis": [
        {
-        "teks": "Cermin sumbu-x: (x, y) → (x, −y)",
+        "teks": "cermin sumbu-x = dibalik ke seberang sumbu-x",
         "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dibandingkan adalah bayangannya, yaitu segitiga A aksen B aksen C aksen, dengan segitiga PQR.",
+      "tanda": [
+       {
+        "kutip": "bayangannya adalah segitiga A'B'C'",
+        "alat": "stabilo",
+        "label": "BAYANGAN"
        }
       ]
      }
@@ -117,15 +116,288 @@
     "judul": "Cari bayangan ABC",
     "langkah": "Hitung",
     "ringkas": "Ubah tanda y",
-    "narasi": "Kita cerminkan setiap titik segitiga ABC.",
+    "narasi": "Kita cari dulu letak bayangan segitiga ABC.",
     "butir": [
      {
-      "narasi": "A aksen di minus lima koma minus empat. B aksen di minus satu koma minus dua. C aksen di minus lima koma minus satu.",
+      "narasi": "Kita tulis dulu yang diketahui dari gambar. Titik A ada di minus lima koma empat.",
       "tanda": [
        {
-        "svg": "seg-abc",
-        "alat": "sorot"
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "TITIK A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A(−5, 4)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "a1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "a2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
        },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Titik B ada di minus satu koma dua.",
+      "tanda": [
+       {
+        "svg": "titik-b",
+        "alat": "lingkar",
+        "label": "TITIK B"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "B(−1, 2)",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-b"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−1",
+          "id": "b1",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "b2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Titik C ada di minus lima koma satu.",
+      "tanda": [
+       {
+        "svg": "titik-c",
+        "alat": "lingkar",
+        "label": "TITIK C"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "C(−5, 1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-c"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "c1",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "c2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Yang ditanya: di mana letak bayangan ketiga titik itu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "A', B', C' = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Pada pencerminan terhadap sumbu x, nilai x tetap dan nilai y berubah tanda.",
+      "tanda": [
        {
         "svg": "sumbu-x",
         "alat": "sorot",
@@ -133,26 +405,822 @@
        }
       ],
       "tulis": [
-       "A' = (−5, −4)",
-       "B' = (−1, −2)",
-       "C' = (−5, −1)"
-      ]
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "(x, y) → (x, −y)"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       }
+      }
      },
      {
-      "narasi": "Sekarang bandingkan dengan titik-titik segitiga PQR. A aksen sama dengan R. C aksen sama dengan P.",
+      "narasi": "Langkah satu: titik A ada empat di atas sumbu x. Bayangannya empat di bawah, jadi y menjadi minus empat.",
+      "tulis": [
+       {
+        "label": "① Cermin A'",
+        "teks": "(−5, 4) → (−5, −4)",
+        "dari": [
+         {
+          "angka": "−5",
+          "hasil": "a1"
+         },
+         {
+          "angka": "4",
+          "hasil": "a2"
+         }
+        ],
+        "hasil": {
+         "angka": "−4",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "titik": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: titik B ada dua di atas sumbu x. Bayangannya dua di bawah, jadi y menjadi minus dua.",
+      "tulis": [
+       {
+        "label": "② Cermin B'",
+        "teks": "(−1, 2) → (−1, −2)",
+        "dari": [
+         {
+          "angka": "−1",
+          "hasil": "b1"
+         },
+         {
+          "angka": "2",
+          "hasil": "b2"
+         }
+        ],
+        "hasil": {
+         "angka": "−2",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "titik": [
+        "B"
+       ],
+       "sudah": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah tiga: titik C ada satu di atas sumbu x. Bayangannya satu di bawah, jadi y menjadi minus satu.",
+      "tulis": [
+       {
+        "label": "③ Cermin C'",
+        "teks": "(−5, 1) → (−5, −1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "hasil": "c1"
+         },
+         {
+          "angka": "1",
+          "hasil": "c2"
+         }
+        ],
+        "hasil": {
+         "angka": "−1",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "titik": [
+        "C"
+       ],
+       "sudah": [
+        "A",
+        "B"
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi bayangan A adalah minus lima koma minus empat. Bayangan B adalah minus satu koma minus dua. Bayangan C adalah minus lima koma minus satu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "A'(−5, −4) · B'(−1, −2) · C'(−5, −1)",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "penuh": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cocokkan dengan PQR",
+    "langkah": "Hitung",
+    "ringkas": "Bandingkan koordinatnya",
+    "narasi": "Sekarang kita cocokkan bayangan itu dengan titik-titik segitiga PQR.",
+    "butir": [
+     {
+      "narasi": "Titik P ada di minus lima koma minus satu.",
       "tanda": [
        {
-        "svg": "seg-pqr",
-        "alat": "sorot"
+        "svg": "titik-p",
+        "alat": "lingkar",
+        "label": "TITIK P"
        }
       ],
       "tulis": [
-       "A'(−5, −4) = R(−5, −4)",
-       "C'(−5, −1) = P(−5, −1)"
-      ]
+       {
+        "label": "Diketahui",
+        "teks": "P(−5, −1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "−1",
+          "svg": "titik-p"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "p1",
+          "kotak": false
+         },
+         {
+          "angka": "−1",
+          "id": "p2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
      },
      {
-      "narasi": "B aksen di minus satu koma minus dua, sedangkan Q di minus satu koma minus tiga. Jadi B aksen dan Q berbeda. Sisi A aksen C aksen sama dengan sisi PR.",
+      "narasi": "Titik Q ada di minus satu koma minus tiga.",
+      "tanda": [
+       {
+        "svg": "titik-q",
+        "alat": "lingkar",
+        "label": "TITIK Q"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Q(−1, −3)",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-q"
+         },
+         {
+          "angka": "−3",
+          "svg": "titik-q"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−1",
+          "id": "q1",
+          "kotak": false
+         },
+         {
+          "angka": "−3",
+          "id": "q2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Titik R ada di minus lima koma minus empat.",
+      "tanda": [
+       {
+        "svg": "titik-r",
+        "alat": "lingkar",
+        "label": "TITIK R"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "R(−5, −4)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "−4",
+          "svg": "titik-r"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "r1",
+          "kotak": false
+         },
+         {
+          "angka": "−4",
+          "id": "r2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Yang ditanya: titik bayangan mana yang sama dengan titik pada segitiga PQR?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "bayangan mana = titik PQR ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah satu: bandingkan A aksen dengan R. Koordinatnya sama persis.",
+      "tanda": [
+       {
+        "svg": "titik-r",
+        "alat": "lingkar",
+        "label": "TITIK R"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cek A'",
+        "teks": "R(−5, −4) = A'(−5, −4)",
+        "dari": [
+         {
+          "angka": "−5",
+          "hasil": "r1"
+         },
+         {
+          "angka": "−4",
+          "hasil": "r2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah dua: bandingkan C aksen dengan P. Koordinatnya juga sama persis.",
+      "tanda": [
+       {
+        "svg": "titik-p",
+        "alat": "lingkar",
+        "label": "TITIK P"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Cek C'",
+        "teks": "P(−5, −1) = C'(−5, −1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "hasil": "p1"
+         },
+         {
+          "angka": "−1",
+          "hasil": "p2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah tiga: bandingkan B aksen dengan Q. Nilai x sama, tetapi nilai y berbeda.",
+      "tanda": [
+       {
+        "svg": "titik-q",
+        "alat": "lingkar",
+        "label": "TITIK Q"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Cek B'",
+        "teks": "Q(−1, −3) ≠ B'(−1, −2)",
+        "dari": [
+         {
+          "angka": "−1",
+          "hasil": "q1"
+         },
+         {
+          "angka": "−3",
+          "hasil": "q2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Jadi A aksen berhimpit dengan R dan C aksen berhimpit dengan P. Maka sisi A aksen C aksen berhimpit dengan sisi PR.",
       "tanda": [
        {
         "svg": "sisi-pr",
@@ -161,12 +1229,61 @@
        }
       ],
       "tulis": [
-       "B'(−1, −2) ≠ Q(−1, −3)",
        {
-        "teks": "Sisi A'C' = sisi PR",
-        "warna": "biru"
+        "label": "Jadi",
+        "teks": "sisi A'C' = sisi PR",
+        "warna": "hijau"
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        4
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         4
+        ],
+        "B": [
+         -1,
+         2
+        ],
+        "C": [
+         -5,
+         1
+        ]
+       },
+       "lain": {
+        "P": [
+         -5,
+         -1
+        ],
+        "Q": [
+         -1,
+         -3
+        ],
+        "R": [
+         -5,
+         -4
+        ]
+       },
+       "ubah": {
+        "cermin": "x"
+       },
+       "penuh": true,
+       "jadi": true,
+       "pesan": "A′C′ = PR",
+       "pesanDi": [
+        1.3,
+        -3
+       ]
+      }
      }
     ]
    },
@@ -208,7 +1325,10 @@
       ]
      },
      {
-      "narasi": "Opsi D benar. Sisi A aksen C aksen dan sisi PR sama-sama dari minus lima koma minus empat sampai minus lima koma minus satu.",
+      "narasi": "Opsi D benar. Sisi A aksen C aksen berimpit dengan sisi PR."
+     },
+     {
+      "narasi": "Keduanya dari minus lima koma minus empat sampai minus lima koma minus satu.",
       "tanda": [
        {
         "opsi": "D",
@@ -227,12 +1347,17 @@
     "narasi": "Ada dua kesalahan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Kesalahan pertama: mencocokkan titik berdasarkan urutan huruf, yaitu A dengan P, B dengan Q, dan C dengan R. Padahal letak bayangan harus dihitung dulu.",
+      "narasi": "Kesalahan pertama: mencocokkan titik berdasarkan urutan huruf, yaitu A dengan P, B dengan Q, dan C dengan R.",
       "tulis": [
        {
         "teks": "✗ A↔P, B↔Q, C↔R (urutan huruf)",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal letak bayangan harus dihitung dulu.",
+      "tulis": [
        {
         "teks": "✓ hitung bayangan, lalu cocokkan koordinat",
         "warna": "hijau"

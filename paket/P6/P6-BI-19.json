@@ -1,0 +1,358 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "id": "P6-BI-19",
+ "nomor": 19,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyusun inferensi/kesimpulan berdasarkan unsur intrinsik dalam teks",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Maria Walanda Maramis, Pelita bagi Perempuan Minahasa",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Maria Walanda Maramis, Pelita bagi Perempuan Minahasa"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria Walanda Maramis lahir pada tahun 1872 di Kema, Minahasa, Sulawesi Utara. Ia menjadi yatim piatu ketika masih kecil, lalu diasuh oleh pamannya di Maumbi. Di sana, ia bersekolah dan belajar banyak hal baru. Meskipun hidup sederhana, Maria rajin belajar dan gemar membaca. Kegemarannya itu membuatnya sadar bahwa ilmu sangat berguna bagi hidup."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah dewasa, Maria melihat banyak perempuan di sekitarnya kurang mendapat pelajaran. Ia yakin perempuan yang terdidik mampu mengasuh anak dengan baik dan membantu keluarganya. Menurutnya, ibu yang berpengetahuan akan menjadi teladan pertama bagi anak-anaknya. Pada tahun 1917, ia mendirikan organisasi Percintaan Ibu Kepada Anak Turunannya (PIKAT) di Manado. Organisasi itu membekali para gadis dengan keterampilan rumah tangga, seperti memasak dan menjahit."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan Maria tidak selalu disambut baik. Sebagian tokoh masyarakat ragu dan menganggap perempuan cukup berada di rumah. Maria tidak marah dan tidak berhenti. Dengan sabar, ia menjelaskan tujuannya lewat tulisan di surat kabar dan pertemuan. Ia juga memperjuangkan hak perempuan untuk ikut memilih anggota Dewan Minahasa, karena ingin suara perempuan didengar dalam urusan daerah. Perjuangan itu membuahkan hasil pada tahun 1921."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria wafat pada tahun 1924 di Maumbi. Namanya kini dikenang sebagai pejuang pendidikan dan hak perempuan dari Minahasa. Atas jasa-jasanya, pemerintah menetapkannya sebagai Pahlawan Nasional pada tahun 1969."
+   }
+  ],
+  "pertanyaan": "Berdasarkan kutipan biografi tersebut, inferensi yang tepat tentang Maria Walanda Maramis adalah .... (Pilih dua jawaban!)",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Maria menganggap pendidikan perempuan bermanfaat juga bagi keluarganya."
+   },
+   {
+    "huruf": "B",
+    "teks": "Maria mendirikan PIKAT agar perempuan tidak perlu belajar hal lain selain urusan rumah."
+   },
+   {
+    "huruf": "C",
+    "teks": "Maria menghadapi penolakan dengan cara yang tenang dan terbuka, bukan dengan kemarahan."
+   },
+   {
+    "huruf": "D",
+    "teks": "Semua tokoh masyarakat di Minahasa menolak gagasan Maria."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca kutipan biografinya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa itu inferensi?",
+    "langkah": "Pahami",
+    "ringkas": "Simpulan dari bukti teks",
+    "narasi": "Inferensi adalah simpulan yang kita tarik dari petunjuk dalam teks.",
+    "butir": [
+     {
+      "narasi": "Perintahnya memilih dua inferensi tentang Maria. Jadi tiap opsi harus punya bukti yang kuat di teks.",
+      "tulis": [
+       "Inferensi = simpulan + bukti di teks"
+      ]
+     },
+     {
+      "narasi": "Kita kumpulkan dulu petunjuk tentang keyakinan dan cara Maria menghadapi orang lain.",
+      "tanda": [
+       {
+        "kutip": "Ia yakin perempuan yang terdidik mampu mengasuh anak dengan baik dan membantu keluarganya.",
+        "alat": "stabilo",
+        "label": "KEYAKINAN"
+       },
+       {
+        "kutip": "Dengan sabar, ia menjelaskan tujuannya lewat tulisan di surat kabar dan pertemuan.",
+        "alat": "stabilo",
+        "label": "CARA MARIA"
+       }
+      ],
+      "tulis": [
+       "Yakin: perempuan terdidik → bermanfaat bagi keluarga",
+       "Cara: sabar, lewat tulisan dan pertemuan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Sesuai keyakinan Maria",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A: apakah Maria menganggap pendidikan perempuan bermanfaat juga bagi keluarganya?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut Maria yakin perempuan terdidik mampu mengasuh anak dan membantu keluarganya. Simpulan itu sesuai.",
+      "tanda": [
+       {
+        "kutip": "Ia yakin perempuan yang terdidik mampu mengasuh anak dengan baik dan membantu keluarganya.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "terdidik → bantu keluarga"
+      ]
+     },
+     {
+      "narasi": "Simpulan ini punya bukti langsung. Opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Ada buktinya di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Bertentangan dengan teks",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B: apakah PIKAT didirikan agar perempuan tidak perlu belajar hal lain selain urusan rumah?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Keterampilan rumah tangga hanya salah satu isi PIKAT. Maria justru ingin perempuan mendapat pelajaran dan memperjuangkan hak memilih.",
+      "tanda": [
+       {
+        "kutip": "Organisasi itu membekali para gadis dengan keterampilan rumah tangga, seperti memasak dan menjahit.",
+        "alat": "coret",
+        "label": "BUKAN ALASAN"
+       },
+       {
+        "kutip": "Ia juga memperjuangkan hak perempuan untuk ikut memilih anggota Dewan Minahasa",
+        "alat": "stabilo",
+        "label": "BERTENTANGAN"
+       }
+      ],
+      "tulis": [
+       "PIKAT ≠ batas belajar"
+      ]
+     },
+     {
+      "narasi": "Simpulan ini bertentangan dengan cita-cita Maria. Opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Bertentangan dengan cita-cita Maria"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Sesuai cara Maria",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C: apakah Maria menghadapi penolakan dengan tenang dan terbuka, bukan dengan kemarahan?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut Maria tidak marah, menjelaskan dengan sabar, dan memakai tulisan serta pertemuan terbuka.",
+      "tanda": [
+       {
+        "kutip": "Maria tidak marah dan tidak berhenti.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "Dengan sabar, ia menjelaskan tujuannya lewat tulisan di surat kabar dan pertemuan.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "tidak marah + sabar = tenang"
+      ]
+     },
+     {
+      "narasi": "Simpulan ini kuat. Opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "Tidak marah, sabar menjelaskan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Terlalu mutlak",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D: apakah semua tokoh masyarakat di Minahasa menolak gagasan Maria?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks hanya menyebut sebagian tokoh masyarakat yang ragu. Kata semua terlalu mutlak.",
+      "tanda": [
+       {
+        "kutip": "Sebagian tokoh masyarakat ragu",
+        "alat": "stabilo",
+        "label": "SEBAGIAN SAJA"
+       }
+      ],
+      "tulis": [
+       "sebagian ≠ semua"
+      ]
+     },
+     {
+      "narasi": "Opsi ini berlebihan dari isi teks. Opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Terlalu mutlak: hanya sebagian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukti, bukan dugaan",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menarik simpulan yang berlawanan dengan isi teks, seperti pada opsi B.",
+      "tulis": [
+       {
+        "teks": "✗ PIKAT membatasi perempuan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Maria ingin perempuan terdidik",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, terpancing kata semua. Teks hanya menyebut sebagian tokoh masyarakat.",
+      "tulis": [
+       {
+        "teks": "✗ semua tokoh menolak",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sebagian tokoh ragu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Simpulan berbukti",
+    "narasi": "Jadi jawabannya A dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya inferensi dari keyakinan dan cara tokoh bersikap. Tipsnya, setiap simpulan harus ada buktinya, dan waspadai kata semua.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, C",
+        "warna": "biru"
+       },
+       "Konsep: inferensi dari bukti teks",
+       {
+        "teks": "Tips: cari bukti, waspadai kata semua",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

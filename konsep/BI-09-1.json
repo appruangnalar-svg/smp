@@ -1,0 +1,185 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-09-1",
+ "materi": "BI-09",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Kaitan dengan Kehidupan",
+ "sub": "isi teks jadi tindakan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kaitan dengan Kehidupan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pilih tindakan yang sejalan dengan isi teks, bukan yang sekadar terdengar baik."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Banyak alat elektronik tetap memakai listrik selama colokannya terpasang, walau alatnya sudah dimatikan. Listrik yang terpakai memang kecil, tetapi berjalan sepanjang hari. Mencabut colokan menghentikan pemborosan itu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Teks dan kehidupan",
+    "langkah": "Mulai",
+    "ringkas": "Dari teks ke kehidupan",
+    "narasi": "Sudah dimatikan, tapi listriknya masih jalan. Lalu kita harus bagaimana?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Isi teks → tindakan",
+    "narasi": "Ada dua langkah.",
+    "butir": [
+     {
+      "narasi": "Ambil dulu pengetahuan dari teks, lalu ubah menjadi tindakan nyata.",
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Colokan terpasang tetap memakai listrik",
+        "Mencabut colokan menghentikannya",
+        "Cabut colokan setelah dipakai"
+       ],
+       "panah": [
+        "solusinya",
+        "tindakan"
+       ],
+       "tanpaNomor": true
+      }
+     },
+     {
+      "narasi": "Kalimat inilah dasarnya. Setiap tindakan harus bisa ditunjuk dasarnya di teks.",
+      "tanda": [
+       {
+        "kutip": "Mencabut colokan menghentikan pemborosan itu",
+        "alat": "stabilo",
+        "label": "DASAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tindakan harus ada dasarnya",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Mana yang sejalan?",
+    "narasi": "Sekarang kita pilah tindakannya.",
+    "butir": [
+     {
+      "narasi": "Mencabut pengisi daya sejalan. Mematikan televisi lalu membiarkan colokannya tidak sejalan. Mencabut kipas saat bepergian, sejalan.",
+      "gerak": {
+       "bentuk": "pilah",
+       "kotak": [
+        "Tidak sejalan",
+        "Sejalan"
+       ],
+       "kartu": [
+        [
+         "Mencabut pengisi daya setelah dipakai",
+         1
+        ],
+        [
+         "Mematikan TV, colokannya dibiarkan",
+         0
+        ],
+        [
+         "Mencabut kipas saat bepergian",
+         1
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Kenapa televisi tidak sejalan? Karena menurut teks, listriknya tetap terpakai walau sudah dimatikan.",
+      "tanda": [
+       {
+        "kutip": "walau alatnya sudah dimatikan",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "dimatikan saja → tetap boros"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Baik, tapi tidak dibahas",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Mematikan keran air itu perbuatan baik. Tapi teks ini membahas colokan listrik, jadi bukan jawabannya.",
+      "tulis": [
+       {
+        "teks": "✗ mematikan keran air",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jangan menilai dari pendapat sendiri. Kembalikan selalu ke isi teks.",
+      "tulis": [
+       {
+        "teks": "✓ tunjuk kalimat dasarnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Tunjuk dasarnya",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Sebelum memilih, tunjuk kalimat di teks yang mendukung tindakan itu.",
+      "tulis": [
+       {
+        "teks": "isi teks → tindakan",
+        "warna": "biru"
+       },
+       {
+        "teks": "tidak ada dasarnya? jangan dipilih",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

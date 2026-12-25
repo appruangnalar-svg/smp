@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-11",
  "paket": 2,
  "mapel": "Matematika",
@@ -63,10 +63,10 @@
    },
    {
     "jenis": "baca",
-    "judul": "Catat data parkiran",
+    "judul": "Tandai poin penting",
     "langkah": "Pahami",
-    "ringkas": "Tulis dua persamaan!",
-    "narasi": "Kita baca dulu soal dan gambarnya dengan teliti.",
+    "ringkas": "Syarat dan data",
+    "narasi": "Kita tandai dulu poin pentingnya.",
     "butir": [
      {
       "narasi": "Parkiran hanya berisi motor dan mobil. Motor punya dua roda, mobil punya empat roda.",
@@ -76,11 +76,6 @@
         "alat": "garis",
         "label": "SYARAT"
        }
-      ],
-      "tulis": [
-       "m = banyak motor",
-       "c = banyak mobil",
-       "motor: 2 roda · mobil: 4 roda"
       ]
      },
      {
@@ -91,27 +86,15 @@
         "alat": "lingkar",
         "label": "JUMLAH KENDARAAN"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "m + c = 40",
-        "warna": "biru"
-       }
       ]
      },
      {
-      "narasi": "Papan kedua menunjukkan jumlah roda, yaitu seratus dua puluh delapan. Roda motor dua, roda mobil empat.",
+      "narasi": "Papan kedua menunjukkan jumlah roda, yaitu seratus dua puluh delapan.",
       "tanda": [
        {
         "svg": "papan-roda",
         "alat": "lingkar",
         "label": "JUMLAH RODA"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "2m + 4c = 128",
-        "warna": "biru"
        }
       ]
      },
@@ -123,12 +106,6 @@
         "alat": "garis",
         "label": "YANG DITANYA"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "Ditanya: c",
-        "warna": "merah"
-       }
       ]
      }
     ]
@@ -137,40 +114,192 @@
     "jenis": "hitung",
     "judul": "Cari banyak mobil",
     "langkah": "Hitung",
-    "ringkas": "Hilangkan m dulu",
-    "narasi": "Kita pakai cara eliminasi supaya m hilang.",
+    "ringkas": "Andaikan semua motor",
+    "narasi": "Kita hitung dengan cara nalar.",
     "butir": [
      {
-      "narasi": "Kalikan persamaan jumlah kendaraan dengan dua. Hasilnya dua m ditambah dua c sama dengan delapan puluh.",
-      "tulis": [
-       "m + c = 40",
-       "× 2 → 2m + 2c = 80"
-      ]
-     },
-     {
-      "narasi": "Kurangkan persamaan roda dengan hasil tadi. Dua m habis, tersisa dua c sama dengan empat puluh delapan.",
-      "tulis": [
-       "2m + 4c = 128",
-       "2m + 2c = 80  (−)",
-       "2c = 48"
-      ]
-     },
-     {
-      "narasi": "Bagi dua. Jadi banyak mobil ada dua puluh empat.",
+      "narasi": "Kita tulis dulu yang diketahui. Jumlah kendaraan ada empat puluh.",
       "tulis": [
        {
-        "teks": "c = 48 : 2 = 24",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "kendaraan = 40",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "papan-kendaraan"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Motornya empat puluh dikurang dua puluh empat, yaitu enam belas. Cek: tiga puluh dua ditambah sembilan puluh enam sama dengan seratus dua puluh delapan.",
+      "narasi": "Motor punya dua roda, mobil punya empat roda.",
       "tulis": [
-       "m = 40 − 24 = 16",
        {
-        "teks": "Cek: 2(16) + 4(24) = 32 + 96 = 128 ✓",
-        "warna": "hijau"
+        "teks": "motor 2 roda ; mobil 4 roda",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 roda"
+         },
+         {
+          "angka": "4",
+          "kutip": "4 roda"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah semua roda seratus dua puluh delapan.",
+      "tulis": [
+       {
+        "teks": "roda semua = 128",
+        "dari": [
+         {
+          "angka": "128",
+          "svg": "papan-roda"
+         }
+        ],
+        "hasil": {
+         "angka": "128",
+         "id": "d4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa banyak mobil?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "banyak mobil = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: andaikan semua kendaraan adalah motor. Empat puluh motor punya delapan puluh roda.",
+      "tulis": [
+       {
+        "label": "① Andai motor",
+        "teks": "40 × 2 = 80",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: roda sebenarnya lebih banyak. Kelebihannya seratus dua puluh delapan dikurang delapan puluh, yaitu empat puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Kelebihan",
+        "teks": "128 − 80 = 48",
+        "dari": [
+         {
+          "angka": "128",
+          "hasil": "d4"
+         },
+         {
+          "angka": "80",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "48",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: setiap mobil punya dua roda lebih banyak daripada motor.",
+      "tulis": [
+       {
+        "label": "③ Beda roda",
+        "teks": "4 − 2 = 2",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d3"
+         },
+         {
+          "angka": "2",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: tiap kelebihan dua roda berarti satu mobil. Jadi empat puluh delapan dibagi dua, hasilnya dua puluh empat.",
+      "tulis": [
+       {
+        "label": "④ Mobil",
+        "teks": "48 : 2 = 24",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi banyak mobil ada dua puluh empat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "mobil = 24 → opsi D",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "h4"
+         }
+        ]
        }
       ]
      }
@@ -204,7 +333,10 @@
       ]
      },
      {
-      "narasi": "Opsi C, dua puluh, muncul kalau mengira motor dan mobil sama banyak. Rodanya hanya seratus dua puluh, kurang dari seratus dua puluh delapan.",
+      "narasi": "Opsi C, dua puluh, muncul kalau mengira motor dan mobil sama banyak."
+     },
+     {
+      "narasi": "Rodanya hanya seratus dua puluh, kurang dari seratus dua puluh delapan.",
       "tanda": [
        {
         "opsi": "C",

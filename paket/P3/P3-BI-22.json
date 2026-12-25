@@ -1,0 +1,260 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-22",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 22,
+ "subelemen": "Menentukan kosakata yang sesuai dengan latar",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Pagi di Dapur Ibu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pagi di Dapur Ibu"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayam jantan berkokok, ibu sudah terjaga,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "api tungku menyala di dapur kecil."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Air dalam periuk mulai berdesis,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "uap nasi mengepul menyapa jendela."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pisau beradu dengan talenan, berirama,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "bawang diiris, harumnya memenuhi rumah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tangan ibu cekatan, tak pernah mengeluh,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "menyiapkan bekal untuk kami berangkat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Embun masih basah di rumput halaman,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "cahaya pagi mengintip dari celah dinding."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di meja, secangkir teh hangat menanti,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan doa ibu terselip di dalam bekal."
+   }
+  ],
+  "pertanyaan": "Manakah kosakata yang menggambarkan suasana dapur berdasarkan puisi tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Ayam jantan berkokok."
+   },
+   {
+    "huruf": "B",
+    "teks": "Api tungku menyala."
+   },
+   {
+    "huruf": "C",
+    "teks": "Embun masih basah di rumput."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pisau beradu dengan talenan."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ciri latar dapur",
+    "langkah": "Pahami",
+    "ringkas": "Dapur = tempat memasak",
+    "narasi": "Kita cari dulu ciri latar dapur.",
+    "butir": [
+     {
+      "narasi": "Dapur adalah ruangan tempat orang memasak. Kita cari kata yang menunjukkan alat, api, atau kegiatan memasak.",
+      "tanda": [
+       {
+        "kutip": "suasana dapur",
+        "alat": "lingkar",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "dapur = tempat memasak",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kosakata yang tepat harus berhubungan dengan memasak, bukan dengan waktu atau halaman rumah.",
+      "tulis": [
+       "tanda dapur: tungku, periuk, pisau, talenan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Tanda dapur atau waktu?",
+    "narasi": "Kita cek keempat opsi satu per satu.",
+    "butir": [
+     {
+      "narasi": "Ayam jantan berkokok menandakan hari sudah pagi. Itu tanda waktu, bukan tanda dapur.",
+      "tanda": [
+       {
+        "kutip": "Ayam jantan berkokok, ibu sudah terjaga,",
+        "alat": "garis",
+        "label": "TANDA WAKTU"
+       },
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tanda waktu, bukan dapur"
+       }
+      ]
+     },
+     {
+      "narasi": "Api tungku adalah alat memasak yang ada di dapur. Jadi kata ini cocok dengan latar dapur.",
+      "tanda": [
+       {
+        "kutip": "api tungku menyala di dapur kecil.",
+        "alat": "stabilo",
+        "label": "ALAT MASAK"
+       },
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "tungku = alat dapur"
+       }
+      ]
+     },
+     {
+      "narasi": "Embun basah di rumput halaman ada di luar rumah. Itu gambaran pagi hari, bukan dapur.",
+      "tanda": [
+       {
+        "kutip": "Embun masih basah di rumput halaman,",
+        "alat": "garis",
+        "label": "DI LUAR RUMAH"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "di halaman, bukan dapur"
+       }
+      ]
+     },
+     {
+      "narasi": "Pisau dan talenan dipakai untuk memotong bahan masakan. Kegiatan ini terjadi di dapur.",
+      "tanda": [
+       {
+        "kutip": "Pisau beradu dengan talenan, berirama,",
+        "alat": "stabilo",
+        "label": "ALAT MEMOTONG"
+       },
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "alat masak di dapur"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pagi ≠ dapur",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Ayam berkokok dan embun memang ada di puisi, dan keduanya terasa seperti pagi."
+     },
+     {
+      "narasi": "Tetapi soal menanyakan dapur, bukan waktu. Cocokkan dengan pertanyaan.",
+      "tulis": [
+       {
+        "teks": "✗ semua kata pagi = latar dapur",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari alat & kegiatan memasak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari tanda memasak",
+    "narasi": "Jadi jawabannya opsi B dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kosakata yang menunjukkan latar tempat. Tipsnya, baca pertanyaan dulu, lalu cari kata yang berhubungan langsung dengan tempat itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B, D",
+        "warna": "biru"
+       },
+       "Konsep: kosakata latar tempat",
+       {
+        "teks": "Tips: cocokkan kata dengan yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

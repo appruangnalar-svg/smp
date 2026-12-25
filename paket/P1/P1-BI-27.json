@@ -162,13 +162,18 @@
       ]
      },
      {
-      "narasi": "Ata Polo menyebarkan kabar bahwa Ata Bupu pembawa bencana. Padahal gagal panen berasal dari ilmu hitamnya sendiri. Jadi pernyataan dua: benar.",
+      "narasi": "Ata Polo menyebarkan kabar bahwa Ata Bupu pembawa bencana. Padahal gagal panen berasal dari ilmu hitamnya sendiri.",
       "tanda": [
        {
         "kutip": "Ia lalu menyebarkan kabar bahwa Ata Bupu pembawa bencana.",
         "alat": "stabilo",
         "label": "FITNAH"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: benar.",
+      "tanda": [
        {
         "jawab": 2,
         "label": "Benar",
@@ -222,12 +227,17 @@
     "narasi": "Pernyataan satu paling menjebak.",
     "butir": [
      {
-      "narasi": "Tokoh jahat sering dikira punya semua sifat buruk, misalnya pelit. Tetapi alasan harus cocok dengan perbuatan yang benar-benar tertulis di cerita.",
+      "narasi": "Tokoh jahat sering dikira punya semua sifat buruk, misalnya pelit.",
       "tulis": [
        {
         "teks": "✗ jahat → pasti pelit (tak ada di teks)",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Tetapi alasan harus cocok dengan perbuatan yang benar-benar tertulis di cerita.",
+      "tulis": [
        {
         "teks": "✓ pakai perbuatan yang tertulis",
         "warna": "hijau"

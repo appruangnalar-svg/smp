@@ -99,19 +99,22 @@
       ]
      },
      {
-      "narasi": "Dari teks kita dapat empat pengetahuan. Jejak tertinggal di jalan, dikenali lewat antena, memudar jika tidak dilewati, dan menguat jika banyak dilewati.",
+      "narasi": "Dari teks kita dapat empat pengetahuan."
+     },
+     {
+      "narasi": "Jejak tertinggal di jalan, dikenali lewat antena, memudar jika tidak dilewati, dan menguat jika banyak dilewati.",
+      "tulis": [
+       "jejak tertinggal di jalan",
+       "dikenali semut lewat antena",
+       "memudar jika tidak dilewati",
+       "makin kuat jika banyak dilewati"
+      ],
       "tanda": [
        {
         "kutip": "Zat itu tidak terlihat, tetapi dapat dikenali semut lain melalui antena mereka.",
         "alat": "stabilo",
         "label": "FAKTA JEJAK"
        }
-      ],
-      "tulis": [
-       "jejak tertinggal di jalan",
-       "dikenali semut lewat antena",
-       "memudar jika tidak dilewati",
-       "makin kuat jika banyak dilewati"
       ]
      }
     ]
@@ -261,12 +264,17 @@
     "narasi": "Pernyataan dua paling menjebak.",
     "butir": [
      {
-      "narasi": "Semut yang terlihat mudah dianggap sebagai pembawa petunjuk. Padahal menurut teks, petunjuk itu ada di jalan yang dilalui, jadi jejak dan makanan yang harus diatasi.",
+      "narasi": "Semut yang terlihat mudah dianggap sebagai pembawa petunjuk.",
       "tulis": [
        {
         "teks": "✗ singkirkan semut terdepan saja",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal menurut teks, petunjuk itu ada di jalan yang dilalui, jadi jejak dan makanan yang harus diatasi.",
+      "tulis": [
        {
         "teks": "✓ hapus jejak + jauhkan makanan",
         "warna": "hijau"

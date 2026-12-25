@@ -1,0 +1,260 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-JANGK-1",
+ "materi": "DAT-JANGK",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Jangkauan",
+ "sub": "seberapa tersebar datanya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jangkauan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jangkauan menunjukkan seberapa tersebar datanya."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "jangkauan = terbesar − terkecil"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: lama antre 5 pembeli, dalam menit."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 80\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"80\" fill=\"#FFF8F0\"/><g id=\"d0\"><rect x=\"71\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"96\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"d1\"><rect x=\"128\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"153\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></g><g id=\"d2\"><rect x=\"185\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"210\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"d3\"><rect x=\"242\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"267\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></g><g id=\"d4\"><rect x=\"299\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"324\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text></g></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Jangkauan",
+    "langkah": "Mulai",
+    "ringkas": "Terbesar dikurangi terkecil",
+    "narasi": "Antrean paling lama dan paling cepat, bedanya berapa?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Dari ujung ke ujung",
+    "narasi": "Kita letakkan di garis bilangan.",
+    "butir": [
+     {
+      "narasi": "Setiap titik adalah lama antre satu pembeli.",
+      "gerak": {
+       "bentuk": "sebar",
+       "data": [
+        [
+         7,
+         4,
+         9,
+         5,
+         6
+        ]
+       ],
+       "dari": 2,
+       "ke": 11
+      }
+     },
+     {
+      "narasi": "Jangkauan adalah jarak dari titik paling kiri ke titik paling kanan. Sembilan dikurangi empat, lima.",
+      "tanda": [
+       {
+        "kutip": "jangkauan = terbesar − terkecil",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "jangkauan = 9 − 4 = 5",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sebar",
+       "data": [
+        [
+         7,
+         4,
+         9,
+         5,
+         6
+        ]
+       ],
+       "dari": 2,
+       "ke": 11,
+       "rentang": true,
+       "diam": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Ada pembeli keenam",
+    "narasi": "Sekarang datanya bertambah.",
+    "butir": [
+     {
+      "narasi": "Data terbesar sembilan, dan data terkecil empat.",
+      "tulis": [
+       {
+        "teks": "terbesar = 9",
+        "label": "① Data",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "a"
+        }
+       },
+       {
+        "teks": "terkecil = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauannya lima menit.",
+      "tulis": [
+       {
+        "teks": "9 − 4 = 5 menit",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "a"
+         },
+         {
+          "angka": "4",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau datang pembeli keenam dengan antrean tujuh menit, jangkauannya tetap, karena tujuh ada di tengah.",
+      "tulis": [
+       {
+        "teks": "tambah 7 → tetap 5"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sebar",
+       "data": [
+        [
+         7,
+         4,
+         9,
+         5,
+         6,
+         7
+        ]
+       ],
+       "dari": 2,
+       "ke": 11,
+       "rentang": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan ujung daftar",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengurangkan data pertama dan terakhir di daftar. Tujuh dan enam bukan yang terbesar dan terkecil.",
+      "tanda": [
+       {
+        "svg": "d0",
+        "alat": "lingkar",
+        "label": "PERTAMA"
+       },
+       {
+        "svg": "d4",
+        "alat": "lingkar",
+        "label": "TERAKHIR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 7 − 6 = 1",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjawab dengan rentang. Jangkauan itu satu angka, bukan empat sampai sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ jangkauan = 4 sampai 9",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jangkauan = 5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Kecil = seragam",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Jangkauan kecil artinya datanya seragam. Jangkauan besar artinya datanya beragam.",
+      "tulis": [
+       {
+        "teks": "kecil → seragam",
+        "warna": "biru"
+       },
+       {
+        "teks": "besar → beragam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

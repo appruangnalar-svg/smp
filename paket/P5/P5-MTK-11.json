@@ -1,0 +1,556 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-11",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Koin di Celengan Kevin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Koin di Celengan Kevin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kevin tinggal di Ambon. Setiap pulang sekolah, ia memasukkan sisa uang jajannya ke celengan. Ia hanya menabung dua jenis koin seperti pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 340\"><rect width=\"900\" height=\"340\" rx=\"20\" fill=\"#f8fafc\"/><g id=\"koin-500\"><circle cx=\"290\" cy=\"145\" r=\"112\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"6\"/><circle cx=\"290\" cy=\"145\" r=\"96\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.5\" stroke-dasharray=\"6 6\"/><text x=\"290\" y=\"161\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"48\" font-weight=\"bold\" fill=\"#1f2937\">Rp500</text></g><g id=\"koin-1000\"><circle cx=\"610\" cy=\"145\" r=\"122\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"6\"/><circle cx=\"610\" cy=\"145\" r=\"106\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.5\" stroke-dasharray=\"6 6\"/><text x=\"610\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"42\" font-weight=\"bold\" fill=\"#1f2937\">Rp1.000</text></g><text x=\"450\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#334155\">Dua jenis koin di celengan Kevin</text></svg>",
+    "lebar": 0.75
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketika celengan dibuka, Kevin menghitung ada 48 keping koin. Nilai seluruh koin tersebut adalah Rp33.500,00."
+   }
+  ],
+  "pertanyaan": "Banyak koin Rp500 di celengan Kevin adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "19 keping"
+   },
+   {
+    "huruf": "B",
+    "teks": "24 keping"
+   },
+   {
+    "huruf": "C",
+    "teks": "29 keping"
+   },
+   {
+    "huruf": "D",
+    "teks": "67 keping"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Celengan Kevin",
+    "langkah": "Pahami",
+    "ringkas": "Dua jenis koin, dua syarat",
+    "narasi": "Kita cari informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Di celengan Kevin ada dua jenis koin, yaitu lima ratus rupiah dan seribu rupiah.",
+      "tanda": [
+       {
+        "svg": "koin-500",
+        "alat": "sorot",
+        "label": "JENIS SATU"
+       },
+       {
+        "svg": "koin-1000",
+        "alat": "sorot",
+        "label": "JENIS DUA"
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat pertama tentang banyak koin. Seluruhnya ada empat puluh delapan keping.",
+      "tanda": [
+       {
+        "kutip": "48 keping",
+        "alat": "stabilo",
+        "label": "BANYAK KOIN"
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat kedua tentang nilai uang. Semua koin itu bernilai tiga puluh tiga ribu lima ratus rupiah.",
+      "tanda": [
+       {
+        "kutip": "Rp33.500,00",
+        "alat": "stabilo",
+        "label": "NILAI TOTAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak koin lima ratus rupiah, bukan koin seribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "Banyak koin Rp500",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari banyak koin",
+    "langkah": "Hitung",
+    "ringkas": "Andaikan semua koin sama",
+    "narasi": "Kita pakai cara berandai-andai.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Ada empat puluh delapan koin dengan nilai total tiga puluh tiga ribu lima ratus rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "koin = 48 ; total = 33.500",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "48 keping"
+         },
+         {
+          "angka": "33.500",
+          "kutip": "Rp33.500,00"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "48",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "33.500",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai tiap koinnya lima ratus rupiah dan seribu rupiah, seperti pada gambar.",
+      "tulis": [
+       {
+        "teks": "nilai koin = 500 dan 1.000",
+        "dari": [
+         {
+          "angka": "500",
+          "svg": "koin-500"
+         },
+         {
+          "angka": "1.000",
+          "svg": "koin-1000"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "500",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1.000",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, ada berapa keping koin lima ratus rupiah?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "koin Rp500 = … keping ?",
+        "dari": [
+         {
+          "angka": "Rp500",
+          "svg": "koin-500"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Andaikan semua koin bernilai lima ratus rupiah. Nilainya menjadi dua puluh empat ribu rupiah.",
+      "tulis": [
+       {
+        "label": "① Andaikan",
+        "teks": "48 × 500 = 24.000",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "d1"
+         },
+         {
+          "angka": "500",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "24.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Nilai sebenarnya lebih besar. Kita cari selisihnya, yaitu sembilan ribu lima ratus rupiah.",
+      "tulis": [
+       {
+        "label": "② Kurang",
+        "teks": "33.500 − 24.000 = 9.500",
+        "dari": [
+         {
+          "angka": "33.500",
+          "hasil": "d2"
+         },
+         {
+          "angka": "24.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "9.500",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Setiap satu koin lima ratus diganti koin seribu, banyak koin tetap, tetapi nilainya naik lima ratus rupiah.",
+      "tulis": [
+       {
+        "label": "③ Sekali ganti",
+        "teks": "1.000 − 500 = 500",
+        "dari": [
+         {
+          "angka": "1.000",
+          "hasil": "d4"
+         },
+         {
+          "angka": "500",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "500",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat, kita cari berapa kali harus mengganti."
+     },
+     {
+      "narasi": "Sembilan ribu lima ratus dibagi lima ratus sama dengan sembilan belas. Jadi, ada sembilan belas koin seribu.",
+      "tulis": [
+       {
+        "label": "④ Koin 1.000",
+        "teks": "9.500 : 500 = 19",
+        "dari": [
+         {
+          "angka": "9.500",
+          "hasil": "h2"
+         },
+         {
+          "angka": "500",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "19",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima. Sisanya adalah koin lima ratus. Empat puluh delapan dikurangi sembilan belas sama dengan dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "⑤ Koin 500",
+        "teks": "48 − 19 = 29",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "d1"
+         },
+         {
+          "angka": "19",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "29",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, di celengan Kevin ada dua puluh sembilan keping koin lima ratus rupiah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "warna": "hijau",
+        "teks": "koin Rp500 = 29 keping",
+        "dari": [
+         {
+          "angka": "29",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kaitkan ke SPLDV",
+    "langkah": "Hitung",
+    "ringkas": "Ini disebut SPLDV",
+    "narasi": "Cara nalar tadi bisa dikaitkan dengan pelajaran di sekolah.",
+    "butir": [
+     {
+      "narasi": "Soal ini adalah sistem persamaan linear dua variabel."
+     },
+     {
+      "narasi": "Misalkan x banyak koin lima ratus dan y banyak koin seribu. Syarat banyak koin menjadi persamaan pertama.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "x + y = 48",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "48 keping"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat nilai uang menjadi persamaan kedua. Nilai dua puluh sembilan dan sembilan belas yang kita temukan memenuhi kedua persamaan ini.",
+      "tulis": [
+       {
+        "gaya": "rumus",
+        "teks": "500x + 1.000y = 33.500",
+        "dari": [
+         {
+          "angka": "500",
+          "svg": "koin-500"
+         },
+         {
+          "angka": "1.000",
+          "svg": "koin-1000"
+         },
+         {
+          "angka": "33.500",
+          "kutip": "Rp33.500,00"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, sembilan belas keping. Angka ini adalah banyak koin seribu rupiah, padahal yang ditanya koin lima ratus.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu banyak koin Rp1.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua puluh empat keping. Ini muncul kalau kedua jenis koin dianggap sama banyak."
+     },
+     {
+      "narasi": "Kalau begitu, nilainya tiga puluh enam ribu rupiah, tidak cocok.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "banyak koin belum tentu sama"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh sembilan keping."
+     },
+     {
+      "narasi": "Bersama sembilan belas koin seribu, banyak koinnya empat puluh delapan dan nilainya tiga puluh tiga ribu lima ratus rupiah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "cocok dengan kedua syarat"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam puluh tujuh keping. Ini muncul kalau nilai total langsung dibagi lima ratus."
+     },
+     {
+      "narasi": "Hasilnya bahkan lebih banyak daripada seluruh koin.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "koin Rp1.000 terlupakan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Periksa yang ditanya",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti di sembilan belas. Itu baru banyak koin seribu. Yang ditanya adalah koin lima ratus.",
+      "tulis": [
+       {
+        "warna": "merah",
+        "teks": "✗ koin Rp500 = 19 keping",
+        "dari": [
+         {
+          "angka": "Rp500",
+          "svg": "koin-500"
+         },
+         {
+          "angka": "19",
+          "opsi": "A"
+         }
+        ]
+       },
+       {
+        "warna": "hijau",
+        "teks": "✓ koin Rp500 = 29 keping",
+        "dari": [
+         {
+          "angka": "Rp500",
+          "svg": "koin-500"
+         },
+         {
+          "angka": "29",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membagi nilai total dengan lima ratus. Cara itu hanya benar kalau semua koin bernilai lima ratus.",
+      "tulis": [
+       {
+        "warna": "merah",
+        "teks": "✗ koin Rp500 = 33.500 : 500",
+        "dari": [
+         {
+          "angka": "Rp500",
+          "svg": "koin-500"
+         },
+         {
+          "angka": "33.500",
+          "kutip": "Rp33.500,00"
+         },
+         {
+          "angka": "500",
+          "svg": "koin-500"
+         }
+        ]
+       },
+       {
+        "warna": "hijau",
+        "teks": "✓ pakai dua syarat: banyak koin dan nilai total"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal ada dua jenis koin."
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Andaikan, lalu ganti",
+    "narasi": "Jadi jawabannya C, dua puluh sembilan keping.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sistem persamaan linear dua variabel."
+     },
+     {
+      "narasi": "Tipsnya, andaikan semua koin bernilai kecil, lalu cari berapa koin yang harus diganti dengan koin bernilai besar.",
+      "tulis": [
+       {
+        "warna": "biru",
+        "teks": "Jawaban: C · 29 keping",
+        "dari": [
+         {
+          "angka": "29",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: SPLDV dalam kehidupan sehari-hari",
+       {
+        "warna": "hijau",
+        "teks": "Tips: andaikan semua koin kecil, lalu ganti"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

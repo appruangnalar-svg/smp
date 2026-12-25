@@ -1,0 +1,321 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-04",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 4,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Informasi tersurat",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Membuat Telur Asin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membuat Telur Asin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Telur asin sering menjadi lauk untuk nasi hangat. Makanan ini dapat dibuat sendiri di rumah dengan bahan yang mudah ditemukan. Siapkan sepuluh butir telur bebek, 500 gram garam, 1,5 liter air, amplas halus, stoples kaca, dan kantong plastik bersih."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, pilih telur yang masih segar dan tidak retak. Caranya, masukkan telur ke dalam air. Telur segar akan tenggelam, sedangkan telur yang sudah lama akan mengapung. Kedua, cuci telur, lalu gosok cangkangnya perlahan dengan amplas halus. Langkah ini membuka pori-pori cangkang sehingga garam lebih mudah meresap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketiga, rebus air, lalu masukkan garam sambil diaduk sampai larut. Tunggu sampai larutan itu benar-benar dingin. Larutan yang masih panas dapat membuat cangkang telur retak. Keempat, susun telur di dalam stoples dan tuangkan larutan garam sampai semua telur terendam. Letakkan kantong plastik berisi air di atas telur agar telur tidak mengapung. Kelima, tutup stoples dan simpan di tempat yang teduh. Tulis tanggal mulai perendaman pada stoples agar kamu tidak lupa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lama perendaman memengaruhi rasa telur. Perhatikan tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 280' font-family='Arial, Helvetica, sans-serif'><g id='tabel'><rect x='0' y='0' width='430' height='70' fill='#B45309'/><text x='215' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Lama perendaman</text><rect x='430' y='0' width='470' height='70' fill='#B45309'/><text x='665' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Rasa telur</text><g id='r7'><g id='r7-1'><rect x='0' y='70' width='430' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='215' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>7 hari</text></g><g id='r7-2'><rect x='430' y='70' width='470' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='665' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>sedikit asin</text></g></g><g id='r10'><g id='r10-1'><rect x='0' y='140' width='430' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='215' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>10 hari</text></g><g id='r10-2'><rect x='430' y='140' width='470' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='665' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>asin sedang</text></g></g><g id='r14'><g id='r14-1'><rect x='0' y='210' width='430' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='215' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>14 hari</text></g><g id='r14-2'><rect x='430' y='210' width='470' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='665' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>sangat asin</text></g></g></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keenam, keluarkan telur, cuci bersih, lalu rebus dengan api kecil sampai matang. Jangan memakan telur asin yang masih mentah. Buang telur yang berbau busuk. Telur asin mengandung banyak garam, jadi makanlah secukupnya."
+   }
+  ],
+  "pertanyaan": "Manakah pernyataan yang sesuai dengan isi teks? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Telur yang mengapung dipilih karena masih segar."
+   },
+   {
+    "huruf": "B",
+    "teks": "Semua telur harus terendam larutan garam."
+   },
+   {
+    "huruf": "C",
+    "teks": "Telur yang direndam selama sepuluh hari rasanya asin sedang."
+   },
+   {
+    "huruf": "D",
+    "teks": "Larutan garam dituangkan ke stoples selagi masih panas."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu bacaan, tabel, dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari informasi tersurat",
+    "langkah": "Pahami",
+    "ringkas": "Jawabannya ada di teks",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta dua pernyataan yang sesuai dengan teks. Semua buktinya tertulis, jadi kita cocokkan satu per satu.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "CEK JUGA TABEL"
+       }
+      ],
+      "tulis": [
+       "cocokkan dengan kalimat dan tabel"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: telur mengapung",
+    "langkah": "A",
+    "ringkas": "Faktanya terbalik",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah telur yang mengapung itu telur segar?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Teks menyebut telur segar tenggelam, sedangkan telur yang sudah lama mengapung.",
+      "tanda": [
+       {
+        "kutip": "Telur segar akan tenggelam",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "telur yang sudah lama akan mengapung",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Faktanya dibalik. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "telur segar tenggelam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: semua terendam",
+    "langkah": "B",
+    "ringkas": "Lihat langkah keempat",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah semua telur harus terendam larutan garam?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Larutan garam dituangkan sampai semua telur terendam.",
+      "tanda": [
+       {
+        "kutip": "tuangkan larutan garam sampai semua telur terendam",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok dengan teks. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "langkah keempat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: sepuluh hari",
+    "langkah": "C",
+    "ringkas": "Baca tabelnya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah perendaman sepuluh hari menghasilkan rasa asin sedang?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita lihat tabel. Pada baris sepuluh hari, rasanya asin sedang.",
+      "tanda": [
+       {
+        "svg": "r10",
+        "alat": "sorot",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok dengan tabel. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "baris 10 hari di tabel"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: larutan panas",
+    "langkah": "D",
+    "ringkas": "Bertentangan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah larutan garam dituangkan selagi panas?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Kita harus menunggu sampai larutannya dingin, supaya cangkangnya tidak retak.",
+      "tanda": [
+       {
+        "kutip": "Tunggu sampai larutan itu benar-benar dingin.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Bertentangan dengan teks. Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tunggu sampai dingin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kata sama, arti terbalik",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Opsi A memakai kata yang ada di teks, tetapi pasangannya dibalik. Baca kalimatnya sampai selesai.",
+      "tulis": [
+       {
+        "teks": "✗ mengapung = segar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tenggelam = segar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan C",
+    "narasi": "Jadi jawabannya B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya informasi tersurat. Tipsnya, cek kalimat dan juga tabelnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: informasi tersurat",
+       {
+        "teks": "Tips: cek kalimat dan tabel",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

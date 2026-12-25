@@ -1,0 +1,334 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-05",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 5,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menjelaskan kelogisan hubungan sebab dan akibat dalam teks",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Membuat Lubang Biopori",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membuat Lubang Biopori"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lubang resapan biopori membantu air hujan meresap ke dalam tanah. Lubang ini juga mengurangi genangan air di sekitar rumah. Selain itu, sampah dapur dapat diolah menjadi kompos di dalamnya. Cara ini mudah dan murah. Siapa saja dapat melakukannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siapkan bor biopori, cangkul kecil, penutup berlubang, dan sampah organik, seperti sisa sayur dan daun kering. Pilih tempat yang tanahnya terbuka, misalnya di sekitar pohon atau di halaman yang sering tergenang. Jangan membuat lubang di tanah yang tertutup beton atau semen."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ikuti langkah berikut. Pertama, bersihkan permukaan tanah dari rumput dan batu dengan cangkul. Kedua, putar bor ke dalam tanah sampai lubang berdiameter sepuluh sentimeter dan sedalam sekitar seratus sentimeter. Ketiga, angkat bor dan keluarkan tanah yang menempel pada bor. Keempat, isi lubang dengan sampah organik sampai penuh. Kelima, pasang penutup berlubang di mulut lubang agar air tetap dapat masuk. Jika membuat lebih dari satu lubang, beri jarak antarlubang lima puluh sampai seratus sentimeter."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 620' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><g id='infografis'><text id='info-judul' x='450' y='48' font-size='32' font-weight='bold' text-anchor='middle' fill='#1b4d2e'>Langkah Membuat Lubang Biopori</text><g id='langkah-1'><rect x='40' y='70' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='109' r='28' fill='#2e7d32'/><text x='92' y='119' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>1</text><text x='140' y='119' font-size='27' fill='#111111'>Bersihkan tanah dari rumput dan batu</text></g><g id='langkah-2'><rect x='40' y='158' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='197' r='28' fill='#2e7d32'/><text x='92' y='207' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>2</text><text x='140' y='207' font-size='27' fill='#111111'>Bor tanah: diameter 10 cm, dalam sekitar 100 cm</text></g><g id='langkah-3'><rect x='40' y='246' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='285' r='28' fill='#2e7d32'/><text x='92' y='295' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>3</text><text x='140' y='295' font-size='27' fill='#111111'>Angkat bor dan keluarkan tanahnya</text></g><g id='langkah-4'><rect x='40' y='334' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='373' r='28' fill='#2e7d32'/><text x='92' y='383' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>4</text><text x='140' y='383' font-size='27' fill='#111111'>Isi lubang dengan sampah organik</text></g><g id='langkah-5'><rect x='40' y='422' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='461' r='28' fill='#2e7d32'/><text x='92' y='471' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>5</text><text x='140' y='471' font-size='27' fill='#111111'>Pasang penutup berlubang di mulut lubang</text></g><text id='catatan-jarak' x='40' y='560' font-size='26' fill='#111111'>Jarak antarlubang: 50–100 cm</text><text id='catatan-tambah' x='40' y='600' font-size='26' fill='#111111'>Tambah sampah organik bila sudah menyusut</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah organik perlu ditambah bila sudah menyusut. Sampah itu dimakan cacing dan makhluk tanah lain sehingga terbentuk pori-pori yang memudahkan air meresap. Beberapa bulan kemudian, sampah berubah menjadi kompos yang dapat diambil untuk pupuk tanaman. Kompos yang matang berwarna gelap dan berbau seperti tanah. Jangan memasukkan plastik atau kaleng karena keduanya tidak dapat terurai."
+   }
+  ],
+  "pertanyaan": "Manakah hubungan sebab dan akibat yang logis berdasarkan bacaan?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Lubang diisi sampah plastik sehingga air hujan lebih mudah meresap."
+   },
+   {
+    "huruf": "B",
+    "teks": "Lubang dibuat sedalam seratus sentimeter sehingga sampah di dalamnya cepat menjadi kompos."
+   },
+   {
+    "huruf": "C",
+    "teks": "Sampah organik dimakan cacing sehingga terbentuk pori-pori yang memudahkan air meresap."
+   },
+   {
+    "huruf": "D",
+    "teks": "Mulut lubang ditutup rapat sehingga air hujan tetap dapat masuk."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sebab dan akibat",
+    "langkah": "Pahami",
+    "ringkas": "Hubungan sebab akibat",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta hubungan sebab dan akibat yang logis menurut bacaan. Artinya, sebab dan akibatnya harus benar-benar dinyatakan di teks."
+     },
+     {
+      "narasi": "Kata penanda membantu kita. Kata karena menunjukkan sebab, sedangkan kata sehingga menunjukkan akibat.",
+      "tanda": [
+       {
+        "kutip": "karena keduanya tidak dapat terurai",
+        "alat": "stabilo",
+        "label": "PENANDA SEBAB"
+       }
+      ],
+      "tulis": [
+       "karena → sebab",
+       "sehingga → akibat",
+       "Cek: sebab dan akibat ada di teks?"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A berkata lubang diisi plastik sehingga air hujan lebih mudah meresap. Apakah teks berkata begitu?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks justru melarang plastik dimasukkan karena tidak dapat terurai. Hubungan pada opsi A berlawanan dengan teks.",
+      "tanda": [
+       {
+        "kutip": "Jangan memasukkan plastik atau kaleng karena keduanya tidak dapat terurai.",
+        "alat": "stabilo",
+        "label": "BERTENTANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A tidak logis menurut teks.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Teks melarang plastik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B berkata lubang yang sedalam seratus sentimeter membuat sampah cepat menjadi kompos. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut kedalaman lubang dan menyebut waktu menjadi kompos, tetapi tidak menghubungkan keduanya. Hubungan itu buatan sendiri.",
+      "tanda": [
+       {
+        "kutip": "sedalam sekitar seratus sentimeter",
+        "alat": "stabilo",
+        "label": "HANYA UKURAN"
+       },
+       {
+        "kutip": "Beberapa bulan kemudian, sampah berubah menjadi kompos",
+        "alat": "stabilo",
+        "label": "WAKTU KOMPOS"
+       }
+      ]
+     },
+     {
+      "narasi": "Hubungan itu tidak ada di teks.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Hubungan tidak ada di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C berkata sampah organik dimakan cacing sehingga terbentuk pori-pori yang memudahkan air meresap. Apakah ada di teks?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Bacaan menyatakan sebabnya, yaitu sampah dimakan makhluk tanah, dan akibatnya, yaitu terbentuk pori-pori yang memudahkan air meresap.",
+      "tanda": [
+       {
+        "kutip": "Sampah itu dimakan cacing dan makhluk tanah lain sehingga terbentuk pori-pori yang memudahkan air meresap.",
+        "alat": "stabilo",
+        "label": "SEBAB AKIBAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebab dan akibatnya sesuai teks, jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "Sebab akibat tertulis di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D berkata mulut lubang ditutup rapat sehingga air hujan tetap dapat masuk. Logiskah?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut penutup berlubang agar air tetap dapat masuk. Bila ditutup rapat, air justru terhalang.",
+      "tanda": [
+       {
+        "kutip": "pasang penutup berlubang di mulut lubang agar air tetap dapat masuk",
+        "alat": "stabilo",
+        "label": "BERTENTANGAN"
+       },
+       {
+        "svg": "langkah-5",
+        "alat": "sorot",
+        "label": "LANGKAH LIMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D tidak logis, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Penutup harus berlubang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hubungan buatan sendiri",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, dua hal memang ada di teks, tetapi hubungannya dibuat sendiri. Kedalaman dan kompos contohnya.",
+      "tulis": [
+       {
+        "teks": "✗ dalam → cepat kompos",
+        "warna": "merah"
+       },
+       "✓ cek: teks menghubungkannya?"
+      ]
+     },
+     {
+      "narasi": "Kedua, kata kunci diubah sedikit. Penutup berlubang berubah menjadi ditutup rapat, sehingga artinya berlawanan.",
+      "tulis": [
+       {
+        "teks": "✗ ditutup rapat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ penutup berlubang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sebab akibat harus tertulis",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan sebab akibat. Tipsnya, cari kata penanda, lalu pastikan keduanya benar-benar dihubungkan oleh teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: hubungan sebab akibat dalam teks",
+       {
+        "teks": "Tips: cari penanda karena, sehingga, agar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

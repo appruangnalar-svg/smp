@@ -1,0 +1,289 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-22",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 22,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Kabut di Lereng",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kabut di Lereng"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kabut turun pelan menyusuri lereng,\nmenutup pucuk cemara seperti selimut putih.\nEmbun menggantung di ujung daun teh,\ndingin menggigit jari para pemetik."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di jalan setapak, kaki-kaki melangkah hati-hati,\nbatu basah licin oleh sisa hujan.\nPuncak gunung bersembunyi di balik tirai awan,\nseakan ingin menguji sabar orang yang menanti."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Namun matahari mengintip dari celah bukit,\nkabut pun luruh menjadi cahaya yang hangat.\nYang bertahan di tanjakan hingga pagi\nakan melihat gunung membuka wajahnya."
+   }
+  ],
+  "pertanyaan": "Kosakata manakah yang sesuai dengan latar puisi tersebut karena menunjuk benda atau tempat yang benar-benar ada di sana? Pilihlah semua jawaban yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "lereng"
+   },
+   {
+    "huruf": "B",
+    "teks": "pantai"
+   },
+   {
+    "huruf": "C",
+    "teks": "daun teh"
+   },
+   {
+    "huruf": "D",
+    "teks": "selimut"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca puisinya dulu",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisinya pelan-pelan.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali latarnya",
+    "langkah": "Pahami",
+    "ringkas": "Lereng gunung berkabut",
+    "narasi": "Latar adalah tempat, waktu, dan suasana dalam teks.",
+    "butir": [
+     {
+      "narasi": "Kabut turun menyusuri lereng. Artinya, tempatnya di lereng gunung.",
+      "tanda": [
+       {
+        "kutip": "menyusuri lereng,",
+        "alat": "stabilo",
+        "label": "TEMPAT"
+       }
+      ],
+      "tulis": [
+       "Tempat: lereng gunung"
+      ]
+     },
+     {
+      "narasi": "Ada embun, dingin, dan matahari yang baru mengintip. Suasananya pagi yang dingin.",
+      "tanda": [
+       {
+        "kutip": "Embun menggantung",
+        "alat": "stabilo",
+        "label": "WAKTU"
+       }
+      ],
+      "tulis": [
+       "Waktu: pagi",
+       "Suasana: dingin, berkabut"
+      ]
+     },
+     {
+      "narasi": "Kita cari kata yang menunjuk benda atau tempat yang sungguh ada di latar itu."
+     },
+     {
+      "narasi": "Kata yang tidak ada di puisi atau hanya perumpamaan harus dicoret.",
+      "tulis": [
+       {
+        "teks": "Pilih yang nyata dan ada di teks",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Lereng ada di puisi",
+    "narasi": "Apakah lereng benar-benar ada di latar?",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Puisi menyebut kabut yang menyusuri lereng. Lereng adalah sisi gunung yang miring, jadi tempat yang nyata.",
+      "tanda": [
+       {
+        "kutip": "menyusuri lereng,",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "tempat nyata di gunung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Pantai tidak ada",
+    "narasi": "Sekarang, pantai.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Kata pantai tidak ditemukan di puisi. Latarnya gunung, bukan tepi laut.",
+      "tulis": [
+       "gunung ≠ pantai"
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Tanaman di kebun",
+    "narasi": "Berikutnya, daun teh.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Embun menggantung di ujung daun teh, dan para pemetik kedinginan. Daun teh adalah tanaman nyata di lereng itu.",
+      "tanda": [
+       {
+        "kutip": "ujung daun teh,",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "tanaman nyata di lereng"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Selimut hanya kiasan",
+    "narasi": "Kata selimut memang ada di puisi. Namun, apakah selimutnya nyata?",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Kabut menutup pucuk cemara seperti selimut. Kabutlah yang menutupi, dan selimut hanya pembanding.",
+      "tanda": [
+       {
+        "kutip": "seperti selimut putih.",
+        "alat": "lingkar",
+        "label": "KIASAN"
+       }
+      ],
+      "tulis": [
+       "selimut putih = kabut"
+      ]
+     },
+     {
+      "narasi": "Tidak ada selimut sungguhan di latar ini. Jadi, opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "hanya perumpamaan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas terkecoh",
+    "langkah": "Jebakan",
+    "ringkas": "Ada belum tentu nyata",
+    "narasi": "Ini kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan memilih kata hanya karena tertulis di puisi. Cek dulu, apakah kata itu menunjuk benda nyata atau hanya perumpamaan.",
+      "tulis": [
+       {
+        "teks": "✗ Ada katanya → pasti bagian latar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek: nyata atau kiasan?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pilih A dan C",
+    "narasi": "Jadi, jawabannya A dan C.",
+    "butir": [
+     {
+      "narasi": "Untuk soal latar, cari benda dan tempat yang sungguh hadir dalam suasana puisi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, C",
+        "warna": "hijau"
+       },
+       "Konsep: kosakata penanda latar",
+       "Tips: pisahkan benda nyata dan kiasan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

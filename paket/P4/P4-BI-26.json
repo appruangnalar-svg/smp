@@ -1,0 +1,275 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-26",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 26,
+ "subelemen": "Menentukan prediksi cerita berdasarkan rangkaian peristiwa (pengandaian)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Malahayati, Laksamana dari Aceh",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Malahayati, Laksamana dari Aceh"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#E0F2FE\"/><circle cx=\"480\" cy=\"55\" r=\"32\" fill=\"#FDE68A\"/><g id=\"laut\"><path d=\"M0,230 q35,-20 70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 v70 h-560z\" fill=\"#0EA5E9\"/><path d=\"M0,260 q35,-16 70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 v40 h-560z\" fill=\"#0369A1\"/></g><g id=\"kapal\"><path d=\"M90,215 h250 l-35,40 h-180z\" fill=\"#92400E\" stroke=\"#451A03\" stroke-width=\"4\"/><rect x=\"205\" y=\"70\" width=\"10\" height=\"145\" fill=\"#451A03\"/><path d=\"M215,80 L305,185 H215z\" fill=\"#FFFFFF\" stroke=\"#44403C\" stroke-width=\"3\"/><path d=\"M205,95 L140,185 H205z\" fill=\"#FEF3C7\" stroke=\"#44403C\" stroke-width=\"3\"/><path d=\"M215,70 h40 v22 h-40z\" fill=\"#B91C1C\"/></g><g id=\"rencong\"><path d=\"M410,200 q50,-60 90,-10 q-30,50 -90,10z\" fill=\"#D1D5DB\" stroke=\"#374151\" stroke-width=\"4\"/><rect x=\"380\" y=\"198\" width=\"38\" height=\"18\" rx=\"6\" fill=\"#78350F\" stroke=\"#451A03\" stroke-width=\"3\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keumalahayati lahir di Aceh pada abad keenam belas. Ia berasal dari keluarga bangsawan yang dekat dengan istana. Aceh saat itu adalah kerajaan maritim yang ramai disinggahi kapal dagang. Sejak muda, ia belajar ilmu perang dan kelautan di akademi militer milik Kesultanan Aceh. Di akademi itu, ia dikenal cerdas dan tangkas. Ia menikah dengan Laksamana Zainal Abidin, seorang panglima laut. Suatu hari, suaminya gugur dalam pertempuran melawan pasukan Portugis di Teluk Haru. Malahayati sangat sedih, tetapi ia tidak larut dalam duka."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ia menghadap Sultan Alauddin Riayat Syah dan meminta izin membentuk pasukan dari para janda prajurit yang gugur. Sultan menyetujui permintaan itu. Pasukan tersebut diberi nama Inong Balee. Anggotanya adalah perempuan yang tangguh dan setia pada negeri. Malahayati melatih mereka dengan tekun. Atas kecakapannya, ia dipercaya memimpin armada laut Aceh sebagai laksamana."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada tahun 1599, kapal-kapal Belanda yang dipimpin Cornelis de Houtman berlabuh di Aceh. Awalnya mereka disambut sebagai pedagang. Namun, mereka berbuat curang dan menyerang. Sebelum pertempuran, ia menyiapkan kapal dan pasukannya dengan cermat. Ia ingin menjaga pelabuhan Aceh tetap aman. Malahayati memimpin pasukannya melawan para penyerang. Dalam duel di atas kapal, ia menewaskan Cornelis de Houtman dengan rencongnya. Kemenangan itu membuat nama Malahayati harum di Aceh. Berabad-abad kemudian, pada tahun 2017, pemerintah menetapkan Malahayati sebagai Pahlawan Nasional."
+   }
+  ],
+  "pertanyaan": "Apa yang terjadi jika Sultan tidak menyetujui permintaan Malahayati? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Suami Malahayati tidak akan gugur di Teluk Haru.",
+   "Malahayati tetap merasa sedih atas gugurnya suaminya.",
+   "Malahayati tidak akan melatih para janda prajurit."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu ceritanya dan pertanyaan pengandaiannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pengandaian",
+    "langkah": "Pahami",
+    "ringkas": "Sebelum tetap, sesudah berubah",
+    "narasi": "Soal ini bertanya pengandaian. Kita tentukan dulu titik pengandaiannya.",
+    "butir": [
+     {
+      "narasi": "Titik pengandaiannya: Sultan menyetujui permintaan Malahayati. Sekarang kita andaikan Sultan tidak menyetujuinya.",
+      "tanda": [
+       {
+        "kutip": "Sultan menyetujui permintaan itu.",
+        "alat": "stabilo",
+        "label": "TITIK PENGANDAIAN"
+       }
+      ],
+      "tulis": [
+       "andai: Sultan TIDAK setuju"
+      ]
+     },
+     {
+      "narasi": "Aturannya: peristiwa sebelum titik itu tetap terjadi. Hanya peristiwa sesudahnya yang bisa berubah.",
+      "tulis": [
+       {
+        "teks": "SEBELUM titik = tetap terjadi",
+        "warna": "biru"
+       },
+       {
+        "teks": "SESUDAH titik = bisa berubah",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai pengandaian itu. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai pengandaian",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Suami gugur?",
+    "narasi": "Pernyataan satu: suami Malahayati tidak akan gugur di Teluk Haru.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah suaminya gugur sebelum atau sesudah permintaan kepada Sultan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelum. Suaminya sudah gugur sebelum Malahayati menghadap Sultan, dan pengandaian tidak mengubahnya. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "kutip": "Suatu hari, suaminya gugur dalam pertempuran melawan pasukan Portugis di Teluk Haru.",
+        "alat": "stabilo",
+        "label": "TERJADI LEBIH DULU"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "sudah terjadi sebelumnya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Tetap sedih?",
+    "narasi": "Pernyataan dua: Malahayati tetap merasa sedih atas gugurnya suaminya.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kesedihan itu muncul sebelum atau sesudah keputusan Sultan?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelum. Malahayati sudah sangat sedih sejak suaminya gugur. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "kutip": "Malahayati sangat sedih, tetapi ia tidak larut dalam duka.",
+        "alat": "stabilo",
+        "label": "TERJADI LEBIH DULU"
+       },
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "sedih sebelum keputusan Sultan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Melatih pasukan?",
+    "narasi": "Pernyataan tiga: Malahayati tidak akan melatih para janda prajurit.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah pelatihan itu bergantung pada persetujuan Sultan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Malahayati melatih pasukan yang dibentuk atas izin Sultan.",
+      "tanda": [
+       {
+        "kutip": "Malahayati melatih mereka dengan tekun.",
+        "alat": "stabilo",
+        "label": "TERJADI SESUDAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa izin, tidak ada pasukan dan tidak ada pelatihan, jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "tanpa izin, tak ada pelatihan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang lalu tetap terjadi",
+    "narasi": "Pernyataan satu dan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Sultan tidak setuju bukan berarti semuanya berubah. Gugurnya suami dan kesedihan Malahayati sudah terjadi sebelum permintaan itu.",
+      "tulis": [
+       {
+        "teks": "✗ tidak setuju → semua berubah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ yang sudah terjadi tetap terjadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tandai titik pengandaian",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan pengandaian. Tipsnya, tandai titik pengandaian, lalu pisahkan peristiwa sebelumnya yang tetap dan sesudahnya yang berubah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari pengandaian",
+       {
+        "teks": "Tips: sebelum titik tetap, sesudah berubah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

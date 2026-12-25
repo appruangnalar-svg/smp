@@ -1,0 +1,1336 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-24",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 24,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Mungkin",
+  "Tidak Mungkin",
+  "Mungkin"
+ ],
+ "judul": "Kolam Ikan Trapesium",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Intan di Banjarmasin dan Asep di Tasikmalaya sama-sama memelihara ikan di kolam. Kolam keduanya berbentuk prisma dengan penampang depan berbentuk trapesium, seperti pada gambar. Kedalaman kolam sama dengan tinggi trapesium."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 470\">\n<g id=\"kolam-intan\"><text x=\"215\" y=\"80\" font-size=\"28\" text-anchor=\"middle\" fill=\"#111\">Kolam Intan</text><polygon points=\"50,200 250,200 380,140 180,140\" fill=\"#E2E8F0\" stroke=\"#334155\" stroke-width=\"3\"/><polygon points=\"250,200 380,140 340,230 210,290\" fill=\"#94A3B8\" stroke=\"#334155\" stroke-width=\"3\"/></g>\n<g id=\"penampang-intan\"><polygon points=\"50,200 250,200 210,290 90,290\" fill=\"#CBD5E1\" stroke=\"#334155\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-intan\"><text id=\"sisi-intan\" x=\"215\" y=\"350\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Sisi sejajar 5 m dan 3 m</text><text id=\"dalam-intan\" x=\"215\" y=\"388\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Kedalaman 2 m</text><text id=\"panjang-intan\" x=\"215\" y=\"426\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Panjang kolam 10 m</text></g>\n<g id=\"kolam-asep\"><text x=\"685\" y=\"80\" font-size=\"28\" text-anchor=\"middle\" fill=\"#111\">Kolam Asep</text><polygon points=\"530,200 770,200 840,168 600,168\" fill=\"#DCFCE7\" stroke=\"#14532D\" stroke-width=\"3\"/><polygon points=\"770,200 840,168 800,258 730,290\" fill=\"#86EFAC\" stroke=\"#14532D\" stroke-width=\"3\"/></g>\n<g id=\"penampang-asep\"><polygon points=\"530,200 770,200 730,290 570,290\" fill=\"#BBF7D0\" stroke=\"#14532D\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-asep\"><text id=\"sisi-asep\" x=\"685\" y=\"350\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Sisi sejajar 6 m dan 4 m</text><text id=\"dalam-asep\" x=\"685\" y=\"388\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Kedalaman 2 m</text><text id=\"panjang-asep\" x=\"685\" y=\"426\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Panjang kolam 5 m</text></g>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap kolam dapat berisi air sampai penuh. Dinding dan dasar kolam dianggap sangat tipis, sehingga ukuran pada gambar adalah ukuran bagian dalam kolam."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Asep akan menguras kolamnya yang berisi air penuh. Seluruh air dipindahkan ke tandon sampai habis. Tersedia dua jenis tandon, yaitu tandon kecil berkapasitas 400 liter dan tandon besar berkapasitas 1.000 liter. Kedua jenis tandon dipakai paling sedikit satu buah dan semua tandon yang dipakai terisi penuh. Bagaimana kemungkinan banyak tandon yang dipakai Asep?"
+   }
+  ],
+  "pertanyaan": "Tentukan mungkin atau tidak mungkin setiap pernyataan berikut! Klik pada kolom yang sesuai.",
+  "pernyataan": [
+   "Asep memakai 40 tandon besar dan 25 tandon kecil.",
+   "Asep memakai 52 tandon, terdiri atas tandon kecil dan tandon besar.",
+   "Banyak tandon kecil yang dipakai Asep sama dengan 10 kali banyak tandon besar."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Ada 3 syarat!",
+    "narasi": "Soal ini punya banyak syarat. Kita tandai satu per satu.",
+    "butir": [
+     {
+      "narasi": "Soal ini hanya memakai kolam Asep. Kolam Intan tidak kita pakai.",
+      "tanda": [
+       {
+        "svg": "kolam-asep",
+        "alat": "sorot",
+        "label": "KOLAM ASEP"
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat pertama, seluruh air kolam dipindahkan sampai habis.",
+      "tanda": [
+       {
+        "kutip": "Seluruh air dipindahkan ke tandon sampai habis",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       }
+      ],
+      "tulis": [
+       "S1: air habis, tanpa sisa"
+      ]
+     },
+     {
+      "narasi": "Syarat kedua, semua tandon yang dipakai terisi penuh.",
+      "tanda": [
+       {
+        "kutip": "semua tandon yang dipakai terisi penuh",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       }
+      ],
+      "tulis": [
+       "S2: tiap tandon penuh"
+      ]
+     },
+     {
+      "narasi": "Syarat ketiga, tandon kecil dan tandon besar sama-sama dipakai, minimal satu.",
+      "tanda": [
+       {
+        "kutip": "Kedua jenis tandon dipakai paling sedikit satu buah",
+        "alat": "lingkar",
+        "label": "SYARAT 3"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "S3: tiap jenis ≥ 1 buah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "paling sedikit satu buah"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Mungkin berarti ada pembagian yang memenuhi semua syarat. Tidak mungkin berarti tidak ada satu pun.",
+      "tulis": [
+       {
+        "teks": "MUNGKIN = ada pembagian yang memenuhi semua syarat",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK MUNGKIN = tidak ada satu pun",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Luas penampang kolam",
+    "langkah": "Hitung",
+    "ringkas": "Luas trapesium dulu",
+    "narasi": "Pertama, kita hitung luas penampang kolam Asep, yaitu trapesium.",
+    "butir": [
+     {
+      "narasi": "Sisi sejajar trapesium enam meter dan empat meter. Tinggi trapesium sama dengan kedalaman kolam, yaitu dua meter.",
+      "tanda": [
+       {
+        "svg": "sisi-asep",
+        "alat": "lingkar",
+        "label": "SISI SEJAJAR"
+       },
+       {
+        "svg": "dalam-asep",
+        "alat": "lingkar",
+        "label": "KEDALAMAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi sejajar = 6 ; 4",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "sisi-asep"
+         },
+         {
+          "angka": "4",
+          "svg": "sisi-asep"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "tinggi = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "dalam-asep"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: berapa luas trapesium?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L trapesium = … ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep"
+      }
+     },
+     {
+      "narasi": "Rumus luas trapesium: setengah kali jumlah sisi sejajar kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = 1/2 × (a + b) × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep"
+      }
+     },
+     {
+      "narasi": "Langkah satu: masukkan angkanya. Sisi sejajar enam dan empat, tinggi dua.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "L = 1/2 × (6 + 4) × 2",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlah sisi sejajar. Enam ditambah empat sama dengan sepuluh.",
+      "tulis": [
+       {
+        "label": "② Jumlah sisi",
+        "teks": "6 + 4 = 10",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kali tinggi. Sepuluh kali dua sama dengan dua puluh.",
+      "tulis": [
+       {
+        "label": "③ Kali tinggi",
+        "teks": "10 × 2 = 20",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: kali setengah, artinya dibagi dua. Dua puluh dibagi dua sama dengan sepuluh.",
+      "tulis": [
+       {
+        "label": "④ Bagi dua",
+        "teks": "20 : 2 = 10",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas trapesium sepuluh meter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L trapesium = 10 m²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume kolam Asep",
+    "langkah": "Hitung",
+    "ringkas": "Volume prisma, lalu liter",
+    "narasi": "Sekarang kita hitung volume kolam Asep, lalu kita ubah ke liter.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, luas alas prisma sepuluh meter persegi. Panjang kolam lima meter, dan satu meter kubik sama dengan seribu liter.",
+      "tanda": [
+       {
+        "svg": "panjang-asep",
+        "alat": "lingkar",
+        "label": "PANJANG KOLAM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "L alas = 10 ; panjang = 5",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "panjang-asep"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "1 m³ = 1.000 liter",
+        "hasil": {
+         "angka": "1.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: berapa volume kolam Asep?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V kolam = … ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep"
+      }
+     },
+     {
+      "narasi": "Rumus volume prisma: luas alas kali tinggi prisma. Tinggi prisma di sini adalah panjang kolam.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = L alas × tinggi prisma"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep"
+      }
+     },
+     {
+      "narasi": "Langkah satu: sepuluh kali lima sama dengan lima puluh meter kubik.",
+      "tulis": [
+       {
+        "label": "① Volume",
+        "teks": "10 × 5 = 50",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ubah ke liter. Lima puluh kali seribu sama dengan lima puluh ribu liter.",
+      "tulis": [
+       {
+        "label": "② Ke liter",
+        "teks": "50 × 1.000 = 50.000",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h1"
+         },
+         {
+          "angka": "1.000",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "50.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kolam memuat lima puluh meter kubik, atau lima puluh ribu liter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V = 50 m³ = 50.000 liter",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h1"
+         },
+         {
+          "angka": "50.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 6,
+       "b": 4,
+       "t": 2,
+       "p": 5,
+       "nama": "Kolam Asep",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Samakan satuannya",
+    "langkah": "Hitung",
+    "ringkas": "Satuan: dua ratus liter",
+    "narasi": "Supaya mudah, kita ukur semuanya dengan satuan dua ratus liter.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, kolam memuat lima puluh ribu liter. Tandon kecil empat ratus liter, tandon besar seribu liter.",
+      "tanda": [
+       {
+        "kutip": "400 liter",
+        "alat": "stabilo",
+        "label": "TANDON KECIL"
+       },
+       {
+        "kutip": "1.000 liter",
+        "alat": "stabilo",
+        "label": "TANDON BESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kolam = 50.000 ; kecil = 400 ; besar = 1.000",
+        "dari": [
+         {
+          "angka": "400",
+          "kutip": "400 liter"
+         },
+         {
+          "angka": "1.000",
+          "kutip": "1.000 liter"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "50.000",
+          "id": "s1",
+          "kotak": false
+         },
+         {
+          "angka": "400",
+          "id": "s2",
+          "kotak": false
+         },
+         {
+          "angka": "1.000",
+          "id": "s3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: kalau satu satuan sama dengan dua ratus liter, tiap ukuran sama dengan berapa satuan?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "ukuran : 200 = … satuan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tandon kecil: empat ratus dibagi dua ratus sama dengan dua satuan.",
+      "tulis": [
+       {
+        "label": "① Tandon kecil",
+        "teks": "400 : 200 = 2",
+        "dari": [
+         {
+          "angka": "400",
+          "hasil": "s2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "k1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tandon besar: seribu dibagi dua ratus sama dengan lima satuan.",
+      "tulis": [
+       {
+        "label": "② Tandon besar",
+        "teks": "1.000 : 200 = 5",
+        "dari": [
+         {
+          "angka": "1.000",
+          "hasil": "s3"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "k2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi kolam: lima puluh ribu dibagi dua ratus sama dengan dua ratus lima puluh satuan.",
+      "tulis": [
+       {
+        "label": "③ Isi kolam",
+        "teks": "50.000 : 200 = 250",
+        "dari": [
+         {
+          "angka": "50.000",
+          "hasil": "s1"
+         }
+        ],
+        "hasil": {
+         "angka": "250",
+         "id": "k3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi dua kali banyak tandon kecil, ditambah lima kali banyak tandon besar, harus tepat dua ratus lima puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "2 × kecil + 5 × besar = 250",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "k1"
+         },
+         {
+          "angka": "5",
+          "hasil": "k2"
+         },
+         {
+          "angka": "250",
+          "hasil": "k3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Tepat habis?",
+    "narasi": "Pernyataan satu: Asep memakai empat puluh tandon besar dan dua puluh lima tandon kecil.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah banyak tandon itu tepat menghabiskan air kolam?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi: satu tandon kecil dua satuan, satu tandon besar lima satuan, dan isi kolam dua ratus lima puluh satuan.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "satuan: kecil = 2 ; besar = 5 ; kolam = 250",
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "250",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan satu memakai empat puluh tandon besar dan dua puluh lima tandon kecil.",
+      "tanda": [
+       {
+        "kutip": "40 tandon besar",
+        "alat": "stabilo",
+        "label": "TANDON BESAR"
+       },
+       {
+        "kutip": "25 tandon kecil",
+        "alat": "stabilo",
+        "label": "TANDON KECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "besar = 40 ; kecil = 25",
+        "dari": [
+         {
+          "angka": "40",
+          "kutip": "40 tandon besar"
+         },
+         {
+          "angka": "25",
+          "kutip": "25 tandon kecil"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "40",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "25",
+          "id": "d5",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "jumlah isi = 250 ?",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: empat puluh tandon besar. Empat puluh kali lima sama dengan dua ratus satuan.",
+      "tulis": [
+       {
+        "label": "① Tandon besar",
+        "teks": "40 × 5 = 200",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d4"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "200",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dua puluh lima tandon kecil. Dua puluh lima kali dua sama dengan lima puluh satuan.",
+      "tulis": [
+       {
+        "label": "② Tandon kecil",
+        "teks": "25 × 2 = 50",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "d5"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: dua ratus ditambah lima puluh sama dengan dua ratus lima puluh satuan.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "200 + 50 = 250",
+        "dari": [
+         {
+          "angka": "200",
+          "hasil": "h1"
+         },
+         {
+          "angka": "50",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "250",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahnya tepat sama dengan isi kolam. Air habis, semua tandon penuh, dan kedua jenis dipakai. Jadi pernyataan satu mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Mungkin",
+        "catatan": "air habis tepat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "250 = 250 → Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "h3"
+         },
+         {
+          "angka": "250",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Periksa semua kasus",
+    "narasi": "Pernyataan dua: Asep memakai lima puluh dua tandon, terdiri atas tandon kecil dan tandon besar.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Untuk menunjukkan tidak mungkin, semua kemungkinan pembagian dua jenis tandon harus gagal.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data ini masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "satuan: kecil = 2 ; besar = 5 ; kolam = 250",
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "250",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan dua memakai lima puluh dua tandon.",
+      "tanda": [
+       {
+        "kutip": "52 tandon",
+        "alat": "stabilo",
+        "label": "JUMLAH TANDON"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tandon = 52",
+        "dari": [
+         {
+          "angka": "52",
+          "kutip": "52 tandon"
+         }
+        ],
+        "hasil": {
+         "angka": "52",
+         "id": "d4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: adakah pembagian tandon kecil dan besar yang tepat menghabiskan air?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "ada pembagian yang pas ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Andaikan kelima puluh dua tandon itu semuanya tandon kecil. Isinya lima puluh dua kali dua, yaitu seratus empat satuan.",
+      "tulis": [
+       {
+        "label": "① Semua kecil",
+        "teks": "52 × 2 = 104",
+        "dari": [
+         {
+          "angka": "52",
+          "hasil": "d4"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "104",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal isi kolam dua ratus lima puluh. Kurangnya seratus empat puluh enam satuan.",
+      "tulis": [
+       {
+        "label": "② Kurang",
+        "teks": "250 − 104 = 146",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "d3"
+         },
+         {
+          "angka": "104",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "146",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Mengganti satu tandon kecil dengan satu tandon besar menambah tiga satuan.",
+      "tulis": [
+       {
+        "label": "③ Tiap tukar",
+        "teks": "5 − 2 = 3",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kekurangan seratus empat puluh enam harus habis dibagi tiga. Hasilnya empat puluh delapan sisa dua, tidak habis.",
+      "tulis": [
+       {
+        "label": "④ Banyak tukar",
+        "teks": "146 : 3 = 48 sisa 2",
+        "dari": [
+         {
+          "angka": "146",
+          "hasil": "h2"
+         },
+         {
+          "angka": "3",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "48",
+          "id": "h4"
+         },
+         {
+          "angka": "2",
+          "id": "h5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Berapa pun penggantiannya, jumlahnya tidak akan pas. Jadi pernyataan dua tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Mungkin",
+        "catatan": "kekurangan tak habis dibagi 3"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa 2 → Tidak Mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cari 1 contoh",
+    "narasi": "Pernyataan tiga: banyak tandon kecil sama dengan sepuluh kali banyak tandon besar.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Untuk menunjukkan mungkin, cukup tunjukkan satu pembagian yang memenuhi semua syarat.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data ini masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "satuan: kecil = 2 ; besar = 5 ; kolam = 250",
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "250",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan tiga bilang tandon kecil sepuluh kali tandon besar.",
+      "tanda": [
+       {
+        "kutip": "10 kali",
+        "alat": "stabilo",
+        "label": "SEPULUH KALI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kecil = 10 × besar",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "10 kali"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "d4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: adakah pembagian yang tepat menghabiskan air?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "ada pembagian yang pas ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu paket berisi satu tandon besar dan sepuluh tandon kecil."
+     },
+     {
+      "narasi": "Sepuluh tandon kecil sama dengan sepuluh kali dua, yaitu dua puluh satuan.",
+      "tulis": [
+       {
+        "label": "① Sepuluh kecil",
+        "teks": "10 × 2 = 20",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d4"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ditambah satu tandon besar lima satuan. Satu paket sama dengan dua puluh lima satuan.",
+      "tulis": [
+       {
+        "label": "② Satu paket",
+        "teks": "5 + 20 = 25",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "20",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi kolam dua ratus lima puluh dibagi dua puluh lima sama dengan sepuluh paket, tanpa sisa.",
+      "tulis": [
+       {
+        "label": "③ Banyak paket",
+        "teks": "250 : 25 = 10",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "d3"
+         },
+         {
+          "angka": "25",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sepuluh paket berarti sepuluh tandon besar. Tandon kecilnya sepuluh kali sepuluh sama dengan seratus.",
+      "tulis": [
+       {
+        "label": "④ Tandon kecil",
+        "teks": "10 × 10 = 100",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Air habis, semua tandon penuh, dan kedua jenis dipakai. Jadi pernyataan tiga mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Mungkin",
+        "catatan": "10 besar + 100 kecil pas"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "10 besar + 100 kecil → Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h3"
+         },
+         {
+          "angka": "100",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Isi harus tepat, bukan cukup",
+    "narasi": "Pernyataan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mengira lima puluh dua tandon pasti bisa, karena kapasitas tandon besarnya sudah melebihi isi kolam.",
+      "tulis": [
+       {
+        "teks": "✗ 52 × 1.000 > 50.000 → pasti bisa",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal isinya harus pas, bukan sekadar cukup.",
+      "tulis": [
+       {
+        "teks": "✓ jumlah isi harus tepat 250 satuan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlah isi harus tepat",
+    "narasi": "Jadi jawabannya: mungkin, tidak mungkin, mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume prisma trapesium dan pembagian habis."
+     },
+     {
+      "narasi": "Tipsnya, ubah semua ke satuan yang sama, lalu cek apakah jumlahnya tepat sama dengan isi kolam.",
+      "tulis": [
+       {
+        "teks": "Jawaban: M · TM · M",
+        "warna": "biru"
+       },
+       "Konsep: volume prisma + pembagian habis",
+       {
+        "teks": "Tips: pakai satuan 200 L, kolam = 250",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

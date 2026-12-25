@@ -1,0 +1,2122 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-27",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Penjualan Pempek Harian",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Penjualan Pempek Harian"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Arya dari Yogyakarta dan Siti dari Cirebon membantu mencatat penjualan pempek di dua toko, yaitu Toko Musi dan Toko Ampera. Diagram batang berikut menunjukkan banyak porsi pempek yang terjual setiap hari selama tujuh hari, dari Senin sampai Minggu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 590\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"590\" fill=\"#ffffff\"/><rect id=\"legenda-musi\" x=\"80\" y=\"14\" width=\"28\" height=\"28\" fill=\"#2b6cb0\"/><text id=\"teks-legenda-musi\" x=\"118\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Toko Musi</text><rect id=\"legenda-ampera\" x=\"330\" y=\"14\" width=\"28\" height=\"28\" fill=\"#dd6b20\"/><text id=\"teks-legenda-ampera\" x=\"368\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Toko Ampera</text><text id=\"judul-sumbu-y\" x=\"8\" y=\"84\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Porsi</text><line x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-0\" x=\"62\" y=\"529\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">0</text><line x1=\"70\" y1=\"420\" x2=\"880\" y2=\"420\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-20\" x=\"62\" y=\"429\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">20</text><line x1=\"70\" y1=\"320\" x2=\"880\" y2=\"320\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-40\" x=\"62\" y=\"329\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">40</text><line x1=\"70\" y1=\"220\" x2=\"880\" y2=\"220\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-60\" x=\"62\" y=\"229\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">60</text><line x1=\"70\" y1=\"120\" x2=\"880\" y2=\"120\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-80\" x=\"62\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">80</text><line id=\"sumbu-x\" x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><line id=\"garis-sumbu-y\" x1=\"70\" y1=\"120\" x2=\"70\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><g id=\"seri-musi\"><rect id=\"batang-musi-sen\" x=\"84\" y=\"245\" width=\"42\" height=\"275\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-sen\" x=\"105\" y=\"237\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">55</text><rect id=\"batang-musi-sel\" x=\"198\" y=\"320\" width=\"42\" height=\"200\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-sel\" x=\"219\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text><rect id=\"batang-musi-rab\" x=\"312\" y=\"220\" width=\"42\" height=\"300\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-rab\" x=\"333\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">60</text><rect id=\"batang-musi-kam\" x=\"426\" y=\"320\" width=\"42\" height=\"200\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-kam\" x=\"447\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text><rect id=\"batang-musi-jum\" x=\"540\" y=\"245\" width=\"42\" height=\"275\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-jum\" x=\"561\" y=\"237\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">55</text><rect id=\"batang-musi-sab\" x=\"654\" y=\"220\" width=\"42\" height=\"300\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-sab\" x=\"675\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">60</text><rect id=\"batang-musi-min\" x=\"768\" y=\"320\" width=\"42\" height=\"200\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-min\" x=\"789\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text></g><g id=\"seri-ampera\"><rect id=\"batang-ampera-sen\" x=\"130\" y=\"295\" width=\"42\" height=\"225\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-sen\" x=\"151\" y=\"287\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">45</text><rect id=\"batang-ampera-sel\" x=\"244\" y=\"220\" width=\"42\" height=\"300\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-sel\" x=\"265\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">60</text><rect id=\"batang-ampera-rab\" x=\"358\" y=\"270\" width=\"42\" height=\"250\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-rab\" x=\"379\" y=\"262\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">50</text><rect id=\"batang-ampera-kam\" x=\"472\" y=\"170\" width=\"42\" height=\"350\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-kam\" x=\"493\" y=\"162\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">70</text><rect id=\"batang-ampera-jum\" x=\"586\" y=\"320\" width=\"42\" height=\"200\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-jum\" x=\"607\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text><rect id=\"batang-ampera-sab\" x=\"700\" y=\"195\" width=\"42\" height=\"325\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-sab\" x=\"721\" y=\"187\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">65</text><rect id=\"batang-ampera-min\" x=\"814\" y=\"245\" width=\"42\" height=\"275\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-min\" x=\"835\" y=\"237\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">55</text></g><text id=\"hari-sen\" x=\"128\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sen</text><text id=\"hari-sel\" x=\"242\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sel</text><text id=\"hari-rab\" x=\"356\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Rab</text><text id=\"hari-kam\" x=\"470\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kam</text><text id=\"hari-jum\" x=\"584\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Jum</text><text id=\"hari-sab\" x=\"698\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sab</text><text id=\"hari-min\" x=\"812\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Min</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Siti membandingkan penjualan pempek di Toko Musi dan Toko Ampera selama satu minggu. Pilihlah semua pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rata-rata penjualan harian Toko Ampera lebih tinggi daripada Toko Musi."
+   },
+   {
+    "huruf": "B",
+    "teks": "Toko Musi menjual lebih banyak daripada Toko Ampera pada 4 dari 7 hari."
+   },
+   {
+    "huruf": "C",
+    "teks": "Selisih penjualan terbesar antara kedua toko terjadi pada hari Selasa."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika Toko Musi menjual 5 porsi lebih banyak setiap hari, rata-rata penjualan harian Toko Musi sama dengan Toko Ampera."
+   },
+   {
+    "huruf": "E",
+    "teks": "Jika semua data kedua toko digabung, rata-rata penjualan hariannya adalah 55 porsi."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca soal dan kelima pernyataannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang dibandingkan?",
+    "langkah": "Pahami",
+    "ringkas": "Rata-rata dan selisih",
+    "narasi": "Kita pahami dulu diagramnya.",
+    "butir": [
+     {
+      "narasi": "Diagram ini memuat dua toko. Batang biru milik Toko Musi, dan batang jingga milik Toko Ampera.",
+      "tanda": [
+       {
+        "svg": "seri-musi",
+        "alat": "sorot",
+        "label": "TOKO MUSI"
+       },
+       {
+        "svg": "seri-ampera",
+        "alat": "sorot",
+        "label": "TOKO AMPERA"
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk rata-rata, jumlahkan semua penjualan lalu bagi dengan banyak hari. Ada tujuh hari, dari Senin sampai Minggu.",
+      "tanda": [
+       {
+        "kutip": "selama tujuh hari",
+        "alat": "lingkar",
+        "label": "BANYAK HARI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "rata-rata = jumlah data : banyak data"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata Toko Musi",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah : tujuh",
+    "narasi": "Pertama, kita cari rata-rata Toko Musi.",
+    "butir": [
+     {
+      "narasi": "Ada tujuh hari pada diagram ini.",
+      "tanda": [
+       {
+        "svg": "seri-musi",
+        "alat": "sorot",
+        "label": "MUSI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Toko Musi: 7 hari",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "selama tujuh hari"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "tumbuh": true,
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah rata-rata penjualan harian Toko Musi.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan Senin dan Selasa, yaitu lima puluh lima dan empat puluh. Hasilnya sembilan puluh lima.",
+      "tulis": [
+       {
+        "label": "① Dua awal",
+        "teks": "55 + 40 = 95",
+        "dari": [
+         {
+          "angka": "55",
+          "svg": "nilai-musi-sen"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-musi-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "95",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": [
+        0,
+        1
+       ],
+       "total": "95",
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan Rabu dan Kamis, yaitu enam puluh dan empat puluh. Hasilnya seratus.",
+      "tulis": [
+       {
+        "label": "② Dua lanjut",
+        "teks": "60 + 40 = 100",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "nilai-musi-rab"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-musi-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1
+       ],
+       "sorot": [
+        2,
+        3
+       ],
+       "total": "100",
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan Jumat dan Sabtu, yaitu lima puluh lima dan enam puluh. Hasilnya seratus lima belas.",
+      "tulis": [
+       {
+        "label": "③ Dua lagi",
+        "teks": "55 + 60 = 115",
+        "dari": [
+         {
+          "angka": "55",
+          "svg": "nilai-musi-jum"
+         },
+         {
+          "angka": "60",
+          "svg": "nilai-musi-sab"
+         }
+        ],
+        "hasil": {
+         "angka": "115",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "sorot": [
+        4,
+        5
+       ],
+       "total": "115",
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan ketiga hasil tadi. Hasilnya tiga ratus sepuluh.",
+      "tulis": [
+       {
+        "label": "④ Tiga hasil",
+        "teks": "95 + 100 + 115 = 310",
+        "dari": [
+         {
+          "angka": "95",
+          "hasil": "h1"
+         },
+         {
+          "angka": "100",
+          "hasil": "h2"
+         },
+         {
+          "angka": "115",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "310",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "total": "310",
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Langkah lima: tambahkan Minggu, yaitu empat puluh. Hasilnya tiga ratus lima puluh.",
+      "tulis": [
+       {
+        "label": "⑤ Plus Minggu",
+        "teks": "310 + 40 = 350",
+        "dari": [
+         {
+          "angka": "310",
+          "hasil": "h4"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-musi-min"
+         }
+        ],
+        "hasil": {
+         "angka": "350",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "sorot": [
+        6
+       ],
+       "total": "350",
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Langkah enam: bagi dengan tujuh hari. Tiga ratus lima puluh dibagi tujuh sama dengan lima puluh.",
+      "tulis": [
+       {
+        "label": "⑥ Bagi",
+        "teks": "350 : 7 = 50",
+        "dari": [
+         {
+          "angka": "350",
+          "hasil": "h5"
+         },
+         {
+          "angka": "7",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h6"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 50,
+       "judul": "Toko Musi"
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata penjualan harian Toko Musi adalah lima puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata Toko Musi = 50",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 50,
+       "tunda": -5,
+       "judul": "Toko Musi"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rata-rata Toko Ampera",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah : tujuh",
+    "narasi": "Kedua, kita cari rata-rata Toko Ampera.",
+    "butir": [
+     {
+      "narasi": "Ada tujuh hari pada diagram ini.",
+      "tanda": [
+       {
+        "svg": "seri-ampera",
+        "alat": "sorot",
+        "label": "AMPERA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Toko Ampera: 7 hari",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "selama tujuh hari"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "tumbuh": true,
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Yang ditanya adalah rata-rata penjualan harian Toko Ampera.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan Senin dan Selasa, yaitu empat puluh lima dan enam puluh. Hasilnya seratus lima.",
+      "tulis": [
+       {
+        "label": "① Dua awal",
+        "teks": "45 + 60 = 105",
+        "dari": [
+         {
+          "angka": "45",
+          "svg": "nilai-ampera-sen"
+         },
+         {
+          "angka": "60",
+          "svg": "nilai-ampera-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "105",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": [
+        0,
+        1
+       ],
+       "total": "105",
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan Rabu dan Kamis, yaitu lima puluh dan tujuh puluh. Hasilnya seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "② Dua lanjut",
+        "teks": "50 + 70 = 120",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "nilai-ampera-rab"
+         },
+         {
+          "angka": "70",
+          "svg": "nilai-ampera-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1
+       ],
+       "sorot": [
+        2,
+        3
+       ],
+       "total": "120",
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan Jumat dan Sabtu, yaitu empat puluh dan enam puluh lima. Hasilnya seratus lima.",
+      "tulis": [
+       {
+        "label": "③ Dua lagi",
+        "teks": "40 + 65 = 105",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "nilai-ampera-jum"
+         },
+         {
+          "angka": "65",
+          "svg": "nilai-ampera-sab"
+         }
+        ],
+        "hasil": {
+         "angka": "105",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "sorot": [
+        4,
+        5
+       ],
+       "total": "105",
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan ketiga hasil tadi. Hasilnya tiga ratus tiga puluh.",
+      "tulis": [
+       {
+        "label": "④ Tiga hasil",
+        "teks": "105 + 120 + 105 = 330",
+        "dari": [
+         {
+          "angka": "105",
+          "hasil": "h1"
+         },
+         {
+          "angka": "120",
+          "hasil": "h2"
+         },
+         {
+          "angka": "105",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "330",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "total": "330",
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Langkah lima: tambahkan Minggu, yaitu lima puluh lima. Hasilnya tiga ratus delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "⑤ Plus Minggu",
+        "teks": "330 + 55 = 385",
+        "dari": [
+         {
+          "angka": "330",
+          "hasil": "h4"
+         },
+         {
+          "angka": "55",
+          "svg": "nilai-ampera-min"
+         }
+        ],
+        "hasil": {
+         "angka": "385",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "sorot": [
+        6
+       ],
+       "total": "385",
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Langkah enam: bagi dengan tujuh hari. Tiga ratus delapan puluh lima dibagi tujuh sama dengan lima puluh lima.",
+      "tulis": [
+       {
+        "label": "⑥ Bagi",
+        "teks": "385 : 7 = 55",
+        "dari": [
+         {
+          "angka": "385",
+          "hasil": "h5"
+         },
+         {
+          "angka": "7",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "h6"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 55,
+       "judul": "Toko Ampera"
+      }
+     },
+     {
+      "narasi": "Jadi rata-rata penjualan harian Toko Ampera adalah lima puluh lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata Toko Ampera = 55",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        45,
+        60,
+        50,
+        70,
+        40,
+        65,
+        55
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "rata": 55,
+       "tunda": -5,
+       "judul": "Toko Ampera"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Selisih tiap hari",
+    "langkah": "Hitung",
+    "ringkas": "Besar − kecil",
+    "narasi": "Ketiga, kita bandingkan kedua toko hari demi hari.",
+    "butir": [
+     {
+      "narasi": "Sekarang kita cari selisih penjualan kedua toko pada setiap hari. Selisih adalah nilai yang besar dikurangi nilai yang kecil.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "selisih tiap hari = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Senin: Toko Musi menjual lima puluh lima, Toko Ampera menjual empat puluh lima. Selisihnya sepuluh, dan Musi lebih banyak.",
+      "tulis": [
+       {
+        "label": "① Senin",
+        "teks": "55 − 45 = 10 → Musi",
+        "dari": [
+         {
+          "angka": "55",
+          "svg": "nilai-musi-sen"
+         },
+         {
+          "angka": "45",
+          "svg": "nilai-ampera-sen"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 0
+      }
+     },
+     {
+      "narasi": "Selasa: Toko Musi menjual empat puluh, Toko Ampera menjual enam puluh. Selisihnya dua puluh, dan Ampera lebih banyak.",
+      "tulis": [
+       {
+        "label": "② Selasa",
+        "teks": "60 − 40 = 20 → Ampera",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "nilai-ampera-sel"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-musi-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 1
+      }
+     },
+     {
+      "narasi": "Rabu: Toko Musi menjual enam puluh, Toko Ampera menjual lima puluh. Selisihnya sepuluh, dan Musi lebih banyak.",
+      "tulis": [
+       {
+        "label": "③ Rabu",
+        "teks": "60 − 50 = 10 → Musi",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "nilai-musi-rab"
+         },
+         {
+          "angka": "50",
+          "svg": "nilai-ampera-rab"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 2
+      }
+     },
+     {
+      "narasi": "Kamis: Toko Musi menjual empat puluh, Toko Ampera menjual tujuh puluh. Selisihnya tiga puluh, dan Ampera lebih banyak.",
+      "tulis": [
+       {
+        "label": "④ Kamis",
+        "teks": "70 − 40 = 30 → Ampera",
+        "dari": [
+         {
+          "angka": "70",
+          "svg": "nilai-ampera-kam"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-musi-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 3
+      }
+     },
+     {
+      "narasi": "Jumat: Toko Musi menjual lima puluh lima, Toko Ampera menjual empat puluh. Selisihnya lima belas, dan Musi lebih banyak.",
+      "tulis": [
+       {
+        "label": "⑤ Jumat",
+        "teks": "55 − 40 = 15 → Musi",
+        "dari": [
+         {
+          "angka": "55",
+          "svg": "nilai-musi-jum"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-ampera-jum"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 4
+      }
+     },
+     {
+      "narasi": "Sabtu: Toko Musi menjual enam puluh, Toko Ampera menjual enam puluh lima. Selisihnya lima, dan Ampera lebih banyak.",
+      "tulis": [
+       {
+        "label": "⑥ Sabtu",
+        "teks": "65 − 60 = 5 → Ampera",
+        "dari": [
+         {
+          "angka": "65",
+          "svg": "nilai-ampera-sab"
+         },
+         {
+          "angka": "60",
+          "svg": "nilai-musi-sab"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h6"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 5
+      }
+     },
+     {
+      "narasi": "Minggu: Toko Musi menjual empat puluh, Toko Ampera menjual lima puluh lima. Selisihnya lima belas, dan Ampera lebih banyak.",
+      "tulis": [
+       {
+        "label": "⑦ Minggu",
+        "teks": "55 − 40 = 15 → Ampera",
+        "dari": [
+         {
+          "angka": "55",
+          "svg": "nilai-ampera-min"
+         },
+         {
+          "angka": "40",
+          "svg": "nilai-musi-min"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h7"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 6
+      }
+     },
+     {
+      "narasi": "Selisih terbesar adalah tiga puluh, yaitu pada hari Kamis.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "selisih terbesar = 30 → Kamis",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "banding",
+       "data": [
+        [
+         55,
+         40,
+         60,
+         40,
+         55,
+         60,
+         40
+        ],
+        [
+         45,
+         60,
+         50,
+         70,
+         40,
+         65,
+         55
+        ]
+       ],
+       "seri": [
+        "Toko Musi",
+        "Toko Ampera"
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "sorot": 3,
+       "menang": 3
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Rata-rata Ampera",
+    "narasi": "Opsi A. Kita bandingkan rata-rata kedua toko.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: rata-rata penjualan harian Toko Ampera lebih tinggi daripada Toko Musi. Kita cocokkan dengan hasil hitungan tadi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "rata-rata Ampera > Musi ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti: rata-rata Toko Ampera lima puluh lima, sedangkan rata-rata Toko Musi lima puluh.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "Ampera = 55 ; Musi = 50"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh lima lebih besar dari lima puluh. Jadi pernyataan A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "55 lebih dari 50"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "55 > 50 → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Hari Musi unggul",
+    "narasi": "Opsi B. Kita hitung hari Toko Musi menjual lebih banyak.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: Toko Musi menjual lebih banyak pada empat dari tujuh hari. Kita lihat hasil selisih tadi.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "Musi unggul 4 dari 7 hari ?",
+        "dari": [
+         {
+          "angka": "4",
+          "opsi": "B"
+         },
+         {
+          "angka": "7",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti pertama: Toko Musi lebih banyak pada Senin, Rabu, dan Jumat. Itu tiga hari.",
+      "tanda": [
+       {
+        "svg": "hari-sen",
+        "alat": "sorot",
+        "label": "MUSI"
+       },
+       {
+        "svg": "hari-rab",
+        "alat": "sorot"
+       },
+       {
+        "svg": "hari-jum",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Musi",
+        "teks": "Musi unggul: Sen, Rab, Jum"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti kedua: sisanya, yaitu Selasa, Kamis, Sabtu, dan Minggu, Toko Ampera lebih banyak. Itu empat hari, jadi lengkap tujuh hari.",
+      "tanda": [
+       {
+        "svg": "hari-sel",
+        "alat": "sorot",
+        "label": "AMPERA"
+       },
+       {
+        "svg": "hari-kam",
+        "alat": "sorot"
+       },
+       {
+        "svg": "hari-sab",
+        "alat": "sorot"
+       },
+       {
+        "svg": "hari-min",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Ampera",
+        "teks": "Ampera unggul: Sel, Kam, Sab, Min"
+       }
+      ]
+     },
+     {
+      "narasi": "Toko Musi unggul tiga hari, bukan empat hari. Pernyataan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Musi hanya 3 hari"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Musi 3 hari, bukan 4 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Selisih terbesar",
+    "narasi": "Opsi C. Kita cek hari dengan selisih terbesar.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: selisih terbesar terjadi pada hari Selasa. Kita lihat semua selisih yang sudah dihitung.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Klaim",
+        "teks": "selisih terbesar = Selasa ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti: selisih hari Selasa dua puluh, tetapi selisih hari Kamis tiga puluh.",
+      "tulis": [
+       {
+        "label": "Bukti",
+        "teks": "Selasa = 20 ; Kamis = 30"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "hari-sel",
+        "alat": "sorot",
+        "label": "SELASA"
+       },
+       {
+        "svg": "hari-kam",
+        "alat": "sorot",
+        "label": "KAMIS"
+       }
+      ]
+     },
+     {
+      "narasi": "Hari lain tidak ada yang lebih besar dari tiga puluh."
+     },
+     {
+      "narasi": "Tiga puluh lebih besar dari dua puluh. Jadi pernyataan C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "terbesar hari Kamis"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "30 > 20 → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Tambah lima",
+    "narasi": "Opsi D. Kita lihat rata-rata Toko Musi setelah ditambah lima.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, rata-rata Toko Musi lima puluh dan rata-rata Toko Ampera lima puluh lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Musi = 50 ; Ampera = 55",
+        "hasil": [
+         {
+          "angka": "50",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "55",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Klaim: kalau Toko Musi menjual lima porsi lebih banyak setiap hari, rata-ratanya sama dengan Toko Ampera.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "Musi + 5 = Ampera ?",
+        "dari": [
+         {
+          "angka": "5",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: setiap hari naik lima, jadi rata-rata juga naik lima. Lima puluh ditambah lima sama dengan lima puluh lima.",
+      "tulis": [
+       {
+        "label": "① Rata-rata baru",
+        "teks": "50 + 5 = 55",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d1"
+         },
+         {
+          "angka": "5",
+          "opsi": "D"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan dengan rata-rata Toko Ampera. Keduanya sama, yaitu lima puluh lima.",
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "55 = 55 → sama",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "h1"
+         },
+         {
+          "angka": "55",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan D benar. Cara cepat: jumlah naik tiga puluh lima, dibagi tujuh hari, rata-rata naik lima.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "naik 5, jadi 55"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata baru = Ampera → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi E",
+    "langkah": "E",
+    "ringkas": "Rata-rata gabungan",
+    "narasi": "Opsi E. Kita gabungkan semua data kedua toko.",
+    "sasaran": {
+     "opsi": "E"
+    },
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, jumlah penjualan Toko Musi tiga ratus lima puluh dan Toko Ampera tiga ratus delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah Musi = 350 ; Ampera = 385",
+        "hasil": [
+         {
+          "angka": "350",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "385",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Klaim: kalau semua data digabung, rata-ratanya lima puluh lima porsi.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata gabungan = 55 ?",
+        "dari": [
+         {
+          "angka": "55",
+          "opsi": "E"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan penjualan kedua toko."
+     },
+     {
+      "narasi": "Tiga ratus lima puluh ditambah tiga ratus delapan puluh lima sama dengan tujuh ratus tiga puluh lima.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "350 + 385 = 735",
+        "dari": [
+         {
+          "angka": "350",
+          "hasil": "d1"
+         },
+         {
+          "angka": "385",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "735",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: hitung banyak data gabungan. Tujuh hari dikali dua toko sama dengan empat belas data.",
+      "tulis": [
+       {
+        "label": "② Banyak data",
+        "teks": "7 × 2 = 14",
+        "dari": [
+         {
+          "angka": "7",
+          "kutip": "selama tujuh hari"
+         },
+         {
+          "angka": "2",
+          "kutip": "di dua toko"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bagi jumlah dengan banyak data."
+     },
+     {
+      "narasi": "Tujuh ratus tiga puluh lima dibagi empat belas sama dengan lima puluh dua koma lima.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "735 : 14 = 52,5",
+        "dari": [
+         {
+          "angka": "735",
+          "hasil": "h1"
+         },
+         {
+          "angka": "14",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "52,5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh dua koma lima tidak sama dengan lima puluh lima. Pernyataan E salah.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "benar": false,
+        "catatan": "rata-rata 52,5"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "52,5 ≠ 55 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "52,5",
+          "hasil": "h3"
+         },
+         {
+          "angka": "55",
+          "opsi": "E"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung, jangan menebak",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menebak dari tinggi batang tanpa menghitung hari satu per satu. Hasil tebakan bisa meleset.",
+      "tulis": [
+       {
+        "teks": "✗ Musi unggul 4 hari (tebakan)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "opsi": "B"
+         }
+        ]
+       },
+       {
+        "teks": "✓ dihitung per hari: 3 hari",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memakai rata-rata satu toko sebagai rata-rata gabungan. Gabungan harus dibagi seluruh data.",
+      "tulis": [
+       {
+        "teks": "✗ rata-rata gabungan = 55",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "55",
+          "opsi": "E"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 735 : 14 = 52,5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlah : banyak data",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rata-rata dan selisih. Tipsnya, hitung setiap hal dengan teliti, jangan menebak dari bentuk batang.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: rata-rata = jumlah : banyak data",
+       {
+        "teks": "Tips: hitung per hari, jangan menebak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-SPLDV-1",
+ "materi": "ALJ-SPLDV",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "SPLDV",
+ "sub": "dua persamaan, dua yang dicari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sistem Persamaan (SPLDV)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "SPLDV adalah dua persamaan yang dipakai untuk mencari dua nilai sekaligus."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh:"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sari membeli 2 buku dan 1 pena seharga Rp11.000."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dodi membeli 1 buku dan 1 pena seharga Rp7.000."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berapa harga 3 buku dan 2 pena?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "SPLDV",
+    "langkah": "Mulai",
+    "ringkas": "Dua persamaan, dua jawaban",
+    "narasi": "Ada dua harga yang belum diketahui. Bagaimana mencarinya?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Bandingkan dua belanjaan",
+    "narasi": "Kita lihat isi belanjaannya.",
+    "butir": [
+     {
+      "narasi": "Sari membeli dua buku dan satu pena. Harganya sebelas ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "2 buku dan 1 pena seharga Rp11.000",
+        "alat": "stabilo",
+        "label": "SARI"
+       }
+      ],
+      "gerak": {
+       "bentuk": "belanja",
+       "baris": [
+        {
+         "isi": [
+          "buku",
+          "buku",
+          "pena"
+         ],
+         "harga": "Rp11.000"
+        },
+        {
+         "isi": [
+          "buku",
+          "pena"
+         ],
+         "harga": "Rp7.000"
+        }
+       ],
+       "sorot": 0
+      }
+     },
+     {
+      "narasi": "Dodi membeli satu buku dan satu pena. Harganya tujuh ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "1 buku dan 1 pena seharga Rp7.000",
+        "alat": "stabilo",
+        "label": "DODI"
+       }
+      ],
+      "gerak": {
+       "bentuk": "belanja",
+       "baris": [
+        {
+         "isi": [
+          "buku",
+          "buku",
+          "pena"
+         ],
+         "harga": "Rp11.000"
+        },
+        {
+         "isi": [
+          "buku",
+          "pena"
+         ],
+         "harga": "Rp7.000"
+        }
+       ],
+       "sorot": 1
+      }
+     },
+     {
+      "narasi": "Coret barang yang sama di keduanya. Yang tersisa hanya satu buku. Cara ini disebut eliminasi.",
+      "tulis": [
+       {
+        "teks": "eliminasi = hapus yang sama"
+       }
+      ],
+      "gerak": {
+       "bentuk": "belanja",
+       "baris": [
+        {
+         "isi": [
+          "buku",
+          "buku",
+          "pena"
+         ],
+         "harga": "Rp11.000"
+        },
+        {
+         "isi": [
+          "buku",
+          "pena"
+         ],
+         "harga": "Rp7.000"
+        }
+       ],
+       "coret": true,
+       "hasil": "sisa 1 buku = Rp4.000"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Tulis dengan b dan p",
+    "narasi": "Sekarang kita tulis dengan simbol.",
+    "butir": [
+     {
+      "narasi": "Misalkan b harga satu buku, dan p harga satu pena.",
+      "tulis": [
+       {
+        "teks": "2b + p = 11.000",
+        "label": "① Sari",
+        "dari": [
+         {
+          "angka": "11.000",
+          "kutip": "Rp11.000"
+         }
+        ],
+        "hasil": {
+         "angka": "11.000",
+         "id": "a"
+        }
+       },
+       {
+        "teks": "b + p = 7.000",
+        "label": "② Dodi",
+        "dari": [
+         {
+          "angka": "7.000",
+          "kutip": "Rp7.000"
+         }
+        ],
+        "hasil": {
+         "angka": "7.000",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangkan. Sebelas ribu dikurangi tujuh ribu sama dengan empat ribu. Itu harga satu buku.",
+      "tulis": [
+       {
+        "teks": "b = 11.000 − 7.000 = 4.000",
+        "label": "① − ②",
+        "dari": [
+         {
+          "angka": "11.000",
+          "hasil": "a"
+         },
+         {
+          "angka": "7.000",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "4.000",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Harga pena, tujuh ribu dikurangi empat ribu sama dengan tiga ribu.",
+      "tulis": [
+       {
+        "teks": "p = 7.000 − 4.000 = 3.000",
+        "label": "Pena",
+        "dari": [
+         {
+          "angka": "7.000",
+          "hasil": "b"
+         },
+         {
+          "angka": "4.000",
+          "hasil": "c"
+         }
+        ],
+        "hasil": {
+         "angka": "3.000",
+         "id": "d"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya tiga buku dan dua pena. Dua belas ribu tambah enam ribu, sama dengan delapan belas ribu.",
+      "tanda": [
+       {
+        "kutip": "3 buku dan 2 pena",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "12.000 + 6.000 = Rp18.000",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jawab yang ditanya",
+    "narasi": "Hati-hati, ini sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Sudah ketemu harga buku, lalu langsung memilih empat ribu. Padahal itu belum yang ditanya.",
+      "tulis": [
+       {
+        "teks": "✗ jawab Rp4.000",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Baca lagi pertanyaannya sebelum menjawab.",
+      "tanda": [
+       {
+        "kutip": "Berapa harga 3 buku dan 2 pena?",
+        "alat": "stabilo",
+        "label": "BACA LAGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✓ 3 buku + 2 pena = Rp18.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Misalkan → hapus → jawab",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Misalkan, tulis dua persamaan, hapus yang sama, lalu jawab yang ditanya.",
+      "tulis": [
+       {
+        "teks": "misalkan → 2 persamaan",
+        "warna": "biru"
+       },
+       {
+        "teks": "eliminasi → jawab yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

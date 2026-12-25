@@ -1,0 +1,232 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-14",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 14,
+ "subelemen": "Menyimpulkan isi atau substansi teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Brosur Museum Geologi Bandung",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Museum Geologi Bandung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menelusuri jejak bumi, dari batu hingga fosil."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 420\"><rect x=\"10\" y=\"10\" width=\"880\" height=\"400\" rx=\"14\" fill=\"#FFFBEB\" stroke=\"#78350F\" stroke-width=\"3\"/><g id=\"ruang-1\"><rect x=\"30\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#FDE68A\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"165\" y=\"100\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Batuan</text><text x=\"165\" y=\"130\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">dan Mineral</text></g><g id=\"ruang-2\"><rect x=\"315\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#BAE6FD\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"450\" y=\"100\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Gunung Api</text><text x=\"450\" y=\"130\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">dan Gempa</text></g><g id=\"ruang-3\"><rect x=\"600\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#BBF7D0\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"735\" y=\"115\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Fosil</text></g><g id=\"loket\"><rect x=\"30\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#E5E7EB\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"165\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Loket</text></g><g id=\"pintu-keluar\"><rect x=\"315\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#E5E7EB\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"450\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Pintu Keluar</text></g><g id=\"ruang-4\"><rect x=\"600\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#FBCFE8\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"735\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Sumber Daya</text></g><g id=\"nomor-1\"><circle cx=\"60\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"60\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">1</text></g><g id=\"nomor-2\"><circle cx=\"345\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"345\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">2</text></g><g id=\"nomor-3\"><circle cx=\"630\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"630\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">3</text></g><g id=\"nomor-4\"><circle cx=\"630\" cy=\"282\" r=\"22\" fill=\"#B45309\"/><text x=\"630\" y=\"290\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">4</text></g><path id=\"jalur\" d=\"M165,250 L165,164 L735,164 L735,252 M645,364 L572,364\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"5\" stroke-dasharray=\"12 8\"/><polygon points=\"312,152 312,176 328,164\" fill=\"#DC2626\"/><polygon points=\"597,152 597,176 613,164\" fill=\"#DC2626\"/><polygon points=\"722,250 748,250 735,268\" fill=\"#DC2626\"/><polygon points=\"574,351 574,377 556,364\" fill=\"#DC2626\"/><text id=\"label-jalur\" x=\"450\" y=\"229\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#DC2626\">Jalur kunjungan</text><rect id=\"semua-denah\" x=\"10\" y=\"10\" width=\"880\" height=\"400\" fill=\"none\"/></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Museum Geologi terletak di Jalan Diponegoro, Kota Bandung. Di sini pengunjung dapat mengenal bumi yang kita tempati melalui koleksi batuan, mineral, dan fosil. Penjelasan tiap koleksi disusun sederhana sehingga cocok untuk pelajar dan keluarga. Museum ini nyaman dikunjungi saat libur sekolah maupun akhir pekan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi Empat Ruang Pamer"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruang pertama adalah Ruang Batuan dan Mineral. Di sini pengunjung mengenal batuan beku, batuan sedimen, dan batuan malihan. Selanjutnya, Ruang Gunung Api dan Gempa menjelaskan mengapa gunung meletus dan bumi bergetar. Ruang Fosil memamerkan sisa makhluk hidup masa lampau yang membatu. Terakhir, Ruang Sumber Daya menunjukkan manfaat bahan tambang bagi kehidupan sehari-hari. Setiap ruang memiliki penjelasan singkat di dekat koleksi."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Tips Berkunjung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ikuti jalur kunjungan pada denah agar tidak ada ruang yang terlewat. Mulailah dari loket, lalu menuju ruang bernomor satu sampai ruang bernomor empat. Tersedia pemandu yang siap menjawab pertanyaan pengunjung. Pengunjung dimohon tidak menyentuh koleksi yang dilindungi kaca. Bawalah buku catatan untuk mencatat hal menarik."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Berkunjung!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Belajar tentang bumi tidak harus membosankan. Ajak teman dan keluarga untuk menemukan keajaiban di bawah kaki kita. Dengan memahami bumi, kita juga belajar menjaganya. Mari jadikan kunjungan berikutnya lebih bermakna."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi kunjungan: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Apa kesimpulan yang tepat dari bagian penutup brosur tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Museum Geologi adalah satu-satunya tempat di Bandung untuk belajar tentang bumi."
+   },
+   {
+    "huruf": "B",
+    "teks": "Mengenal bumi lewat museum dapat menumbuhkan sikap untuk menjaganya."
+   },
+   {
+    "huruf": "C",
+    "teks": "Belajar tentang bumi lebih cocok bagi pelajar yang sedang libur sekolah."
+   },
+   {
+    "huruf": "D",
+    "teks": "Semua koleksi boleh disentuh pengunjung agar belajar menjadi lebih menyenangkan."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu brosur dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari bagiannya",
+    "langkah": "Pahami",
+    "ringkas": "Baca bagian penutup",
+    "narasi": "Yang ditanya bagian penutup brosur. Kita baca bagian di bawah judul Ayo Berkunjung.",
+    "butir": [
+     {
+      "narasi": "Penutup menyebut belajar tentang bumi tidak harus membosankan, dan pembaca diajak membawa teman dan keluarga.",
+      "tanda": [
+       {
+        "kutip": "Belajar tentang bumi tidak harus membosankan.",
+        "alat": "garis",
+        "label": "BELAJAR MENYENANGKAN"
+       },
+       {
+        "kutip": "Ajak teman dan keluarga",
+        "alat": "garis",
+        "label": "SIAPA SAJA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalimat terakhir menghubungkan memahami bumi dengan menjaganya.",
+      "tanda": [
+       {
+        "kutip": "Dengan memahami bumi, kita juga belajar menjaganya.",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "memahami bumi → belajar menjaganya",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sesuai teks atau tidak?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, satu-satunya tempat di Bandung. Terlalu mutlak. Brosur tidak membandingkan dengan tempat lain.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "terlalu mutlak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, memahami bumi menumbuhkan sikap menjaganya. Cocok dengan kalimat terakhir penutup.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "sesuai kalimat penutup"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, lebih cocok bagi pelajar yang libur. Penutup tidak berkata begitu. Brosur mengajak teman dan keluarga juga.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, semua koleksi boleh disentuh. Bertentangan, karena pengunjung dimohon tidak menyentuh koleksi dilindungi kaca.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan terlalu mutlak",
+    "narasi": "Ini jebakan di soal kesimpulan.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih opsi yang memakai kata mutlak seperti satu-satunya atau semua. Kesimpulan harus sesuai isi teks, tidak berlebihan.",
+      "tulis": [
+       {
+        "teks": "✗ kata 'satu-satunya' / 'semua'",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan dengan kalimat di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan kalimat penutup",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan isi teks. Tipsnya, baca bagian yang ditanya, lalu pilih opsi yang tidak melebihi isi teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: menyimpulkan isi teks",
+       {
+        "teks": "Tips: waspadai kata mutlak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

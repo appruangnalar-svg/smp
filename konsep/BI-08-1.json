@@ -1,0 +1,224 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-08-1",
+ "materi": "BI-08",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Bahasa Kias",
+ "sub": "bukan arti sebenarnya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bahasa Kias"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bahasa kias memindahkan sifat suatu benda ke hal lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Personifikasi: benda bertingkah seperti manusia. Perumpamaan: memakai kata seperti atau bagai. Metafora: langsung menyamakan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Angin malam berbisik di sela daun bambu. Di teras, Ibu menungguku pulang. Suaranya lembut seperti kapas. Ibu adalah pelita di rumah kami."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Bahasa kias",
+    "langkah": "Mulai",
+    "ringkas": "Bukan arti sebenarnya",
+    "narasi": "Ibu adalah pelita. Apakah ibunya menyala? Tentu tidak.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Pindahkan sifatnya",
+    "narasi": "Kuncinya, cari sifat bendanya.",
+    "butir": [
+     {
+      "narasi": "Pelita itu menerangi. Kapas itu lembut. Berbisik itu suara yang pelan. Sifat itulah yang dipindahkan.",
+      "gerak": {
+       "bentuk": "cocok",
+       "judul": [
+        "kata kias",
+        "sifatnya"
+       ],
+       "kiri": [
+        "pelita",
+        "kapas",
+        "berbisik"
+       ],
+       "kanan": [
+        "menerangi",
+        "lembut",
+        "suaranya pelan"
+       ],
+       "pasang": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi Ibu adalah pelita berarti Ibu memberi terang, yaitu menjadi penuntun di keluarga.",
+      "tanda": [
+       {
+        "kutip": "Ibu adalah pelita",
+        "alat": "stabilo",
+        "label": "KIAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pelita → penuntun keluarga",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Sebut jenisnya",
+    "narasi": "Sekarang kita tentukan jenisnya.",
+    "butir": [
+     {
+      "narasi": "Angin berbisik. Yang bisa berbisik hanya manusia. Itu personifikasi.",
+      "tanda": [
+       {
+        "kutip": "Angin malam berbisik",
+        "alat": "stabilo",
+        "label": "①"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "angin berbisik → personifikasi"
+       }
+      ]
+     },
+     {
+      "narasi": "Lembut seperti kapas. Ada kata seperti. Itu perumpamaan.",
+      "tanda": [
+       {
+        "kutip": "lembut seperti kapas",
+        "alat": "stabilo",
+        "label": "②"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "seperti kapas → perumpamaan"
+       }
+      ]
+     },
+     {
+      "narasi": "Ibu adalah pelita. Langsung disamakan tanpa kata seperti. Itu metafora.",
+      "tanda": [
+       {
+        "kutip": "Ibu adalah pelita di rumah kami",
+        "alat": "stabilo",
+        "label": "③"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Ibu adalah pelita → metafora"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan diartikan apa adanya",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, diartikan apa adanya. Ibu bukan membawa lampu ke rumah.",
+      "tulis": [
+       {
+        "teks": "✗ Ibu membawa lampu",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, langsung menganggap sedih karena ada kata malam. Lihat gambaran di sekitarnya. Di sini suasananya hangat.",
+      "tanda": [
+       {
+        "kutip": "Ibu menungguku pulang",
+        "alat": "garis",
+        "label": "HANGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ malam = pasti sedih",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ lihat kalimat sekitarnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Benda → sifat → makna",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Lihat bendanya, ambil sifatnya, lalu pindahkan ke hal yang dibicarakan.",
+      "tulis": [
+       {
+        "teks": "benda → sifat → makna",
+        "warna": "biru"
+       },
+       {
+        "teks": "cek suasana sekitarnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

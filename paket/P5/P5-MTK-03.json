@@ -1,0 +1,822 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-03",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 3,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Mungkin",
+  "Tidak Mungkin",
+  "Tidak Mungkin"
+ ],
+ "judul": "Promo Sepatu Daring",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Promo Sepatu Daring"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Butet dari Medan dan Andi dari Makassar sama-sama mencari sepatu di empat toko daring. Keempat toko sedang mengadakan promo diskon bertingkat. Infografis berikut menunjukkan harga normal sepatu dan diskon di tiap toko."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 364' xmlns='http://www.w3.org/2000/svg'><g id='tabel'><rect x='0' y='0' width='900' height='60' fill='#1f4e79'/><text x='65' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Toko</text><text x='290' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Harga normal</text><text x='555' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Tahap 1</text><text x='780' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Tahap 2</text><g id='toko-a'><rect x='0' y='60' width='130' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><rect id='harga-a' x='130' y='60' width='320' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap1-a' x='450' y='60' width='210' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap2-a' x='660' y='60' width='240' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><text x='65' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Toko A</text><text x='290' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Rp250.000–Rp500.000</text><text x='555' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 20%</text><text x='780' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 10%</text></g><g id='toko-b'><rect x='0' y='136' width='130' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><rect id='harga-b' x='130' y='136' width='320' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap1-b' x='450' y='136' width='210' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap2-b' x='660' y='136' width='240' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><text x='65' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Toko B</text><text x='290' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Rp300.000–Rp600.000</text><text x='555' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 25%</text><text x='780' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Potong Rp20.000</text></g><g id='toko-c'><rect x='0' y='212' width='130' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><rect id='harga-c' x='130' y='212' width='320' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap1-c' x='450' y='212' width='210' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap2-c' x='660' y='212' width='240' height='76' fill='#eaf2fb' stroke='#8aa4bf' stroke-width='2'/><text x='65' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Toko C</text><text x='290' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Rp200.000–Rp450.000</text><text x='555' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 10%</text><text x='780' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 20%</text></g><g id='toko-d'><rect x='0' y='288' width='130' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><rect id='harga-d' x='130' y='288' width='320' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap1-d' x='450' y='288' width='210' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><rect id='tahap2-d' x='660' y='288' width='240' height='76' fill='#ffffff' stroke='#8aa4bf' stroke-width='2'/><text x='65' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Toko D</text><text x='290' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Rp350.000–Rp700.000</text><text x='555' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 30%</text><text x='780' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>Diskon 10%</text></g></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap toko menjual banyak sepatu. Harga normalnya dari harga terendah sampai harga tertinggi pada tabel. Diskon tahap 1 dihitung dari harga normal. Diskon atau potongan tahap 2 dihitung dari harga setelah tahap 1."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Butet memilih sepatu yang harga normalnya Rp400.000. Harga itu ada di keempat toko."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Andi sudah membeli satu pasang sepatu di salah satu toko. Ia hanya ingat bahwa harga yang ia bayar setelah diskon lebih dari Rp150.000 dan kurang dari Rp200.000."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap pernyataan berikut mungkin atau tidak mungkin benar!",
+  "pernyataan": [
+   "Andi membeli sepatu di Toko A.",
+   "Andi membeli sepatu di Toko B.",
+   "Andi membeli sepatu di Toko D."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu soal dan infografisnya dengan teliti.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami rentang Andi",
+    "langkah": "Pahami",
+    "ringkas": "Rentang harga bayar Andi",
+    "narasi": "Kita baca dulu informasi tentang Andi.",
+    "butir": [
+     {
+      "narasi": "Andi membayar setelah diskon lebih dari seratus lima puluh ribu dan kurang dari dua ratus ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "lebih dari Rp150.000",
+        "alat": "stabilo",
+        "label": "BATAS BAWAH"
+       },
+       {
+        "kutip": "kurang dari Rp200.000",
+        "alat": "stabilo",
+        "label": "BATAS ATAS"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "150.000 < bayar < 200.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "kutip": "lebih dari Rp150.000"
+         },
+         {
+          "angka": "200.000",
+          "kutip": "kurang dari Rp200.000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Informasi tentang Butet tidak dipakai pada soal ini.",
+      "tanda": [
+       {
+        "kutip": "Butet memilih sepatu yang harga normalnya Rp400.000",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Mungkin berarti ada minimal satu sepatu di toko itu yang harga bayarnya masuk rentang Andi.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "MUNGKIN = ada minimal 1 yang masuk rentang"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak Mungkin berarti tidak ada satu pun sepatu di toko itu yang masuk.",
+      "tulis": [
+       "TIDAK MUNGKIN = tidak ada satu pun yang masuk"
+      ]
+     },
+     {
+      "narasi": "Harga bayar paling rendah datang dari sepatu paling murah. Jadi untuk tiap toko, kita hitung harga bayar sepatu termurahnya.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "HARGA NORMAL"
+       }
+      ],
+      "tulis": [
+       "Cara: hitung bayar sepatu termurah tiap toko"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Toko A: ada yang cocok",
+    "narasi": "Kita cek pernyataan satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaim pernyataan satu: Andi membeli di Toko A. Kita cari harga bayar paling rendah di Toko A, dari sepatu termurahnya.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "toko-a",
+        "alat": "sorot",
+        "label": "TOKO A"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui sepatu termurah di Toko A dua ratus lima puluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "termurah = 250.000",
+        "dari": [
+         {
+          "angka": "250.000",
+          "svg": "harga-a"
+         }
+        ],
+        "hasil": {
+         "angka": "250.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diskonnya dua puluh persen, lalu sepuluh persen. Ditanya: berapa harga bayarnya?",
+      "tulis": [
+       {
+        "teks": "tahap 1 = 20% ; tahap 2 = 10%",
+        "dari": [
+         {
+          "angka": "20%",
+          "svg": "tahap1-a"
+         },
+         {
+          "angka": "10%",
+          "svg": "tahap2-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20%",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "10%",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "bayar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Diskon dua puluh persen berarti bayar seratus persen dikurangi dua puluh persen. Sisanya delapan puluh persen.",
+      "tulis": [
+       {
+        "label": "① Bayar 1",
+        "teks": "100% − 20% = 80%",
+        "dari": [
+         {
+          "angka": "20%",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "80%",
+         "id": "p1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayar delapan puluh persen dari dua ratus lima puluh ribu. Hasilnya dua ratus ribu.",
+      "tulis": [
+       {
+        "label": "② Harga 1",
+        "teks": "250.000 × 80% = 200.000",
+        "dari": [
+         {
+          "angka": "250.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "80%",
+          "hasil": "p1"
+         }
+        ],
+        "hasil": {
+         "angka": "200.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diskon sepuluh persen berarti bayar seratus persen dikurangi sepuluh persen. Sisanya sembilan puluh persen.",
+      "tulis": [
+       {
+        "label": "③ Bayar 2",
+        "teks": "100% − 10% = 90%",
+        "dari": [
+         {
+          "angka": "10%",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "90%",
+         "id": "p2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayar sembilan puluh persen dari dua ratus ribu. Hasilnya seratus delapan puluh ribu.",
+      "tulis": [
+       {
+        "label": "④ Harga 2",
+        "teks": "200.000 × 90% = 180.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "90%",
+          "hasil": "p2"
+         }
+        ],
+        "hasil": {
+         "angka": "180.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus delapan puluh ribu ada di antara seratus lima puluh ribu dan dua ratus ribu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "150.000 < 180.000 < 200.000 → Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "150.000",
+          "kutip": "lebih dari Rp150.000"
+         },
+         {
+          "angka": "180.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "200.000",
+          "kutip": "kurang dari Rp200.000"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi ada satu contoh yang cocok, dan pernyataan satu Mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Mungkin",
+        "catatan": "sepatu termurah, bayar 180.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Toko B: semua lebih mahal",
+    "narasi": "Kita cek pernyataan dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaim pernyataan dua: Andi membeli di Toko B. Kita cari harga bayar paling rendah di Toko B, dari sepatu termurahnya.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "toko-b",
+        "alat": "sorot",
+        "label": "TOKO B"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui sepatu termurah di Toko B tiga ratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "termurah = 300.000",
+        "dari": [
+         {
+          "angka": "300.000",
+          "svg": "harga-b"
+         }
+        ],
+        "hasil": {
+         "angka": "300.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diskonnya dua puluh lima persen, lalu potongan dua puluh ribu rupiah. Ditanya: berapa harga bayarnya?",
+      "tulis": [
+       {
+        "teks": "tahap 1 = 25% ; potongan = 20.000",
+        "dari": [
+         {
+          "angka": "25%",
+          "svg": "tahap1-b"
+         },
+         {
+          "angka": "20.000",
+          "svg": "tahap2-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "25%",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "20.000",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "bayar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Diskon dua puluh lima persen berarti bayar seratus persen dikurangi dua puluh lima persen. Sisanya tujuh puluh lima persen.",
+      "tulis": [
+       {
+        "label": "① Bayar 1",
+        "teks": "100% − 25% = 75%",
+        "dari": [
+         {
+          "angka": "25%",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "75%",
+         "id": "p1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayar tujuh puluh lima persen dari tiga ratus ribu. Hasilnya dua ratus dua puluh lima ribu.",
+      "tulis": [
+       {
+        "label": "② Harga 1",
+        "teks": "300.000 × 75% = 225.000",
+        "dari": [
+         {
+          "angka": "300.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "75%",
+          "hasil": "p1"
+         }
+        ],
+        "hasil": {
+         "angka": "225.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Potongan dua puluh ribu rupiah mengurangi harga baru."
+     },
+     {
+      "narasi": "Dua ratus dua puluh lima ribu dikurangi dua puluh ribu sama dengan dua ratus lima ribu.",
+      "tulis": [
+       {
+        "label": "③ Harga 2",
+        "teks": "225.000 − 20.000 = 205.000",
+        "dari": [
+         {
+          "angka": "225.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "20.000",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "205.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sepatu lain di Toko B lebih mahal, jadi harga bayarnya juga lebih tinggi dari dua ratus lima ribu.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "sepatu lain lebih mahal → bayar ≥ 205.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Semuanya di atas dua ratus ribu."
+     },
+     {
+      "narasi": "Tidak ada sepatu di Toko B yang dibayar kurang dari dua ratus ribu. Jadi pernyataan dua Tidak Mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Mungkin",
+        "catatan": "termurah saja 205.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "205.000 > 200.000 → Tidak Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "205.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "200.000",
+          "kutip": "kurang dari Rp200.000"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Toko D: semua lebih mahal",
+    "narasi": "Kita cek pernyataan tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaim pernyataan tiga: Andi membeli di Toko D. Kita cari harga bayar paling rendah di Toko D, dari sepatu termurahnya.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "toko-d",
+        "alat": "sorot",
+        "label": "TOKO D"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui sepatu termurah di Toko D tiga ratus lima puluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "termurah = 350.000",
+        "dari": [
+         {
+          "angka": "350.000",
+          "svg": "harga-d"
+         }
+        ],
+        "hasil": {
+         "angka": "350.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diskonnya tiga puluh persen, lalu sepuluh persen. Ditanya: berapa harga bayarnya?",
+      "tulis": [
+       {
+        "teks": "tahap 1 = 30% ; tahap 2 = 10%",
+        "dari": [
+         {
+          "angka": "30%",
+          "svg": "tahap1-d"
+         },
+         {
+          "angka": "10%",
+          "svg": "tahap2-d"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30%",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "10%",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "bayar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Diskon tiga puluh persen berarti bayar seratus persen dikurangi tiga puluh persen. Sisanya tujuh puluh persen.",
+      "tulis": [
+       {
+        "label": "① Bayar 1",
+        "teks": "100% − 30% = 70%",
+        "dari": [
+         {
+          "angka": "30%",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "70%",
+         "id": "p1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayar tujuh puluh persen dari tiga ratus lima puluh ribu. Hasilnya dua ratus empat puluh lima ribu.",
+      "tulis": [
+       {
+        "label": "② Harga 1",
+        "teks": "350.000 × 70% = 245.000",
+        "dari": [
+         {
+          "angka": "350.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "70%",
+          "hasil": "p1"
+         }
+        ],
+        "hasil": {
+         "angka": "245.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diskon sepuluh persen berarti bayar seratus persen dikurangi sepuluh persen. Sisanya sembilan puluh persen.",
+      "tulis": [
+       {
+        "label": "③ Bayar 2",
+        "teks": "100% − 10% = 90%",
+        "dari": [
+         {
+          "angka": "10%",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "90%",
+         "id": "p2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayar sembilan puluh persen dari dua ratus empat puluh lima ribu. Hasilnya dua ratus dua puluh ribu lima ratus.",
+      "tulis": [
+       {
+        "label": "④ Harga 2",
+        "teks": "245.000 × 90% = 220.500",
+        "dari": [
+         {
+          "angka": "245.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "90%",
+          "hasil": "p2"
+         }
+        ],
+        "hasil": {
+         "angka": "220.500",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sepatu lain di Toko D lebih mahal."
+     },
+     {
+      "narasi": "Jadi harga bayarnya juga lebih tinggi dari dua ratus dua puluh ribu lima ratus.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "sepatu lain lebih mahal → bayar ≥ 220.500"
+       }
+      ]
+     },
+     {
+      "narasi": "Semuanya di atas dua ratus ribu."
+     },
+     {
+      "narasi": "Harga bayar paling rendah di Toko D sudah di atas dua ratus ribu. Jadi pernyataan tiga Tidak Mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Mungkin",
+        "catatan": "termurah saja 220.500"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "220.500 > 200.000 → Tidak Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "220.500",
+          "hasil": "h2"
+         },
+         {
+          "angka": "200.000",
+          "kutip": "kurang dari Rp200.000"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Harga normal bukan harga bayar",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai harga normal sebagai harga bayar."
+     },
+     {
+      "narasi": "Dua ratus lima puluh ribu memang di atas dua ratus ribu, tetapi Andi membayar setelah diskon.",
+      "tulis": [
+       {
+        "teks": "✗ A: 250.000 > 200.000 → Tidak Mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "250.000",
+          "svg": "harga-a"
+         },
+         {
+          "angka": "200.000",
+          "kutip": "kurang dari Rp200.000"
+         }
+        ]
+       },
+       {
+        "teks": "✓ A: 250.000 → bayar 180.000 → Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "250.000",
+          "svg": "harga-a"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membuktikan Tidak Mungkin hanya dengan satu sepatu acak. Kita harus memakai sepatu termurah, karena harga bayarnya paling rendah.",
+      "tulis": [
+       {
+        "teks": "✗ cek satu sepatu acak",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek sepatu termurah saja sudah cukup",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung bayar sepatu termurah",
+    "narasi": "Jadi jawabannya: Mungkin, Tidak Mungkin, Tidak Mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya diskon bertingkat dan rentang harga. Tipsnya, hitung dulu harga bayar sepatu termurah di tiap toko.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Mungkin · Tidak Mungkin · Tidak Mungkin",
+        "warna": "biru"
+       },
+       "Konsep: diskon bertingkat dan rentang harga",
+       {
+        "teks": "Tips: cek bayar sepatu termurah dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

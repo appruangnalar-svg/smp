@@ -1,0 +1,331 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "id": "P6-BI-21",
+ "nomor": 21,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Merefleksikan pengetahuan baru dari teks dalam kehidupan sehari-hari",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Maria Walanda Maramis, Pelita bagi Perempuan Minahasa",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Maria Walanda Maramis, Pelita bagi Perempuan Minahasa"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria Walanda Maramis lahir pada tahun 1872 di Kema, Minahasa, Sulawesi Utara. Ia menjadi yatim piatu ketika masih kecil, lalu diasuh oleh pamannya di Maumbi. Di sana, ia bersekolah dan belajar banyak hal baru. Meskipun hidup sederhana, Maria rajin belajar dan gemar membaca. Kegemarannya itu membuatnya sadar bahwa ilmu sangat berguna bagi hidup."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah dewasa, Maria melihat banyak perempuan di sekitarnya kurang mendapat pelajaran. Ia yakin perempuan yang terdidik mampu mengasuh anak dengan baik dan membantu keluarganya. Menurutnya, ibu yang berpengetahuan akan menjadi teladan pertama bagi anak-anaknya. Pada tahun 1917, ia mendirikan organisasi Percintaan Ibu Kepada Anak Turunannya (PIKAT) di Manado. Organisasi itu membekali para gadis dengan keterampilan rumah tangga, seperti memasak dan menjahit."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan Maria tidak selalu disambut baik. Sebagian tokoh masyarakat ragu dan menganggap perempuan cukup berada di rumah. Maria tidak marah dan tidak berhenti. Dengan sabar, ia menjelaskan tujuannya lewat tulisan di surat kabar dan pertemuan. Ia juga memperjuangkan hak perempuan untuk ikut memilih anggota Dewan Minahasa, karena ingin suara perempuan didengar dalam urusan daerah. Perjuangan itu membuahkan hasil pada tahun 1921."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria wafat pada tahun 1924 di Maumbi. Namanya kini dikenang sebagai pejuang pendidikan dan hak perempuan dari Minahasa. Atas jasa-jasanya, pemerintah menetapkannya sebagai Pahlawan Nasional pada tahun 1969."
+   }
+  ],
+  "pertanyaan": "Tentukan setiap pernyataan berikut Benar atau Salah sebagai refleksi dari kutipan biografi tersebut dalam kehidupan sehari-hari!",
+  "pernyataan": [
+   "Cara Maria menjelaskan tujuannya dengan sabar dapat dicontoh saat gagasan kita ditolak teman dalam kerja kelompok.",
+   "Karena PIKAT mengajarkan memasak dan menjahit, kita sebaiknya hanya belajar keterampilan rumah tangga.",
+   "Perjuangan Maria baru membuahkan hasil pada tahun 1921, sehingga kita belajar bahwa upaya memperbaiki keadaan perlu kesabaran dan tidak selalu cepat berhasil."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca kutipan biografinya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Dari teks ke hidup kita",
+    "langkah": "Pahami",
+    "ringkas": "Pengetahuan baru, lalu terapkan",
+    "narasi": "Soal ini meminta kita mengaitkan pengetahuan baru dari teks dengan kehidupan sehari-hari.",
+    "butir": [
+     {
+      "narasi": "Kita catat dulu pengetahuan baru dari teks. Maria sabar menjelaskan gagasannya, mendirikan PIKAT, dan memperjuangkan hak memilih.",
+      "tanda": [
+       {
+        "kutip": "Dengan sabar, ia menjelaskan tujuannya lewat tulisan di surat kabar dan pertemuan.",
+        "alat": "stabilo",
+        "label": "CARA MARIA"
+       },
+       {
+        "kutip": "Perjuangan itu membuahkan hasil pada tahun 1921.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ],
+      "tulis": [
+       "Pengetahuan: Maria sabar dan gigih",
+       "Hasil datang setelah berjuang"
+      ]
+     },
+     {
+      "narasi": "Refleksi yang benar harus sesuai teks dan tidak berlebihan. Benar berarti sesuai teks. Salah berarti bertentangan atau terlalu mutlak.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai teks, wajar diterapkan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / terlalu mutlak",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Sabar saat ditolak",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan satu: apakah cara sabar Maria dapat dicontoh saat gagasan kita ditolak teman?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Maria tidak marah dan menjelaskan tujuannya dengan sabar. Sikap itu bisa kita terapkan saat gagasan ditolak dalam kerja kelompok.",
+      "tanda": [
+       {
+        "kutip": "Maria tidak marah dan tidak berhenti.",
+        "alat": "stabilo",
+        "label": "TEKS"
+       },
+       {
+        "kutip": "Dengan sabar, ia menjelaskan tujuannya",
+        "alat": "stabilo",
+        "label": "TEKS"
+       }
+      ],
+      "tulis": [
+       "sabar menjelaskan → bisa dicontoh"
+      ]
+     },
+     {
+      "narasi": "Refleksi ini sesuai teks dan wajar. Pernyataan satu Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "Sikap sabar dapat dicontoh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Terlalu mutlak",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan dua: apakah kita sebaiknya hanya belajar keterampilan rumah tangga?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "PIKAT memang mengajarkan keterampilan rumah tangga.",
+      "tulis": [
+       "rumah tangga = sebagian"
+      ],
+      "tanda": [
+       {
+        "kutip": "Organisasi itu membekali para gadis dengan keterampilan rumah tangga, seperti memasak dan menjahit.",
+        "alat": "stabilo",
+        "label": "SEBAGIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Namun, Maria juga menulis, berjuang soal hak memilih, dan ingin perempuan terdidik. Kata hanya terlalu mutlak.",
+      "tulis": [
+       "bukan satu-satunya"
+      ],
+      "tanda": [
+       {
+        "kutip": "Ia juga memperjuangkan hak perempuan untuk ikut memilih anggota Dewan Minahasa",
+        "alat": "stabilo",
+        "label": "JUGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesimpulan ini berlebihan dari teks. Pernyataan dua Salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Terlalu mutlak: kata hanya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Hasil perlu waktu",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan tiga: apakah perjuangan Maria mengajarkan bahwa perbaikan perlu kesabaran?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Maria mendirikan PIKAT dan terus menjelaskan gagasannya."
+     },
+     {
+      "narasi": "Hasil perjuangan hak memilih baru datang pada tahun seribu sembilan ratus dua puluh satu.",
+      "tulis": [
+       "berjuang dulu → hasil kemudian"
+      ],
+      "tanda": [
+       {
+        "kutip": "Pada tahun 1917, ia mendirikan organisasi",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Perjuangan itu membuahkan hasil pada tahun 1921.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi hasilnya tidak instan."
+     },
+     {
+      "narasi": "Pelajaran ini sesuai teks dan wajar. Pernyataan tiga Benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "Sesuai: hasil tidak instan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Wajar, bukan berlebihan",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengubah satu contoh menjadi aturan untuk semua hal. PIKAT hanya sebagian perjuangan Maria.",
+      "tulis": [
+       {
+        "teks": "✗ hanya belajar rumah tangga",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ belajar banyak hal",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menolak refleksi yang wajar hanya karena tidak tertulis persis. Refleksi boleh diterapkan asal sesuai teks.",
+      "tulis": [
+       {
+        "teks": "✗ harus tertulis persis",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sesuai teks, wajar diterapkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sesuai teks, tidak mutlak",
+    "narasi": "Jadi jawabannya: Benar, Salah, Benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya refleksi pengetahuan baru dalam kehidupan sehari-hari. Tipsnya, pilih penerapan yang sesuai teks, dan waspadai kata mutlak seperti hanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: refleksi pengetahuan baru",
+       {
+        "teks": "Tips: waspadai kata hanya dan semua",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

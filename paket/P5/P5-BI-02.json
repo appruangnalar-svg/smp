@@ -1,0 +1,391 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-02",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Menentukan bagian kerangka isi/informasi dalam teks (bagan alur)",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Menabung Sampah lewat Ponsel",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Menabung Sampah lewat Ponsel"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Warga Surabaya kini dapat menabung sampah lewat ponsel. Salah satu kelurahan di kota itu memakai bank sampah digital, yaitu bank sampah yang mencatat setoran warga melalui aplikasi, bukan buku tabungan kertas. Program itu dimulai agar warga lebih rajin memilah sampah dari rumah dan mengurangi tumpukan sampah di kampung. Dengan aplikasi itu, warga dapat memeriksa jumlah tabungannya kapan saja, tanpa menunggu petugas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya terdiri atas beberapa tahap. Mula-mula, warga mendaftar di aplikasi dan mendapat kode QR. Setelah itu, warga melakukan pemilahan di rumah, yaitu memisahkan sampah anorganik, seperti botol plastik dan kaleng, dari sampah lain. Berikutnya, warga membawa sampah terpilah ke petugas dan memindai kode QR. Petugas lalu menimbang sampah dan memasukkan beratnya ke aplikasi. Terakhir, berat itu diubah menjadi poin dan masuk ke saldo digital warga. Saldo dapat ditukar dengan pulsa atau bahan pangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah yang tidak laku dijual disebut residu. Residu tidak dihitung sebagai setoran dan dibuang ke tempat pembuangan akhir. Petugas menerima setoran setiap Sabtu pagi di balai kelurahan setempat. Ketua pengurus, Ratna Wulandari, menjelaskan manfaat aplikasi itu. “Warga tidak perlu membawa buku tabungan. Semua setoran tercatat otomatis,” ujarnya. Pengurus berencana menambah satu titik setor pada bulan depan. Ratna yakin kebiasaan memilah sampah akan menjadi budaya warga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anorganik: sampah yang bukan berasal dari makhluk hidup dan umumnya sulit terurai, misalnya botol plastik dan kaleng."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kode QR: kode berbentuk kotak yang dibaca dengan kamera ponsel."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Poin: angka yang menunjukkan nilai berat sampah yang disetor."
+   }
+  ],
+  "pertanyaan": "Bagan alur yang sesuai dengan cara kerja bank sampah digital dalam bacaan adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg viewBox=\"0 0 900 404\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"bagan-a\"><g id=\"a-daftar\"><rect x=\"70\" y=\"10\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"47\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Daftar dan dapat kode QR</text></g><line x1=\"450\" y1=\"66\" x2=\"450\" y2=\"86\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,82 462,82 450,92\" fill=\"#333333\"/><g id=\"a-setor\"><rect x=\"70\" y=\"92\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"129\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Setor sampah dan pindai kode QR</text></g><line x1=\"450\" y1=\"148\" x2=\"450\" y2=\"168\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,164 462,164 450,174\" fill=\"#333333\"/><g id=\"a-pilah\"><rect x=\"70\" y=\"174\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"211\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Memilah sampah di rumah</text></g><line x1=\"450\" y1=\"230\" x2=\"450\" y2=\"250\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,246 462,246 450,256\" fill=\"#333333\"/><g id=\"a-timbang\"><rect x=\"70\" y=\"256\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"293\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Petugas menimbang sampah</text></g><line x1=\"450\" y1=\"312\" x2=\"450\" y2=\"332\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,328 462,328 450,338\" fill=\"#333333\"/><g id=\"a-poin\"><rect x=\"70\" y=\"338\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"375\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Berat jadi poin di saldo digital</text></g></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg viewBox=\"0 0 900 404\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"bagan-b\"><g id=\"b-pilah\"><rect x=\"70\" y=\"10\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"47\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Memilah sampah di rumah</text></g><line x1=\"450\" y1=\"66\" x2=\"450\" y2=\"86\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,82 462,82 450,92\" fill=\"#333333\"/><g id=\"b-daftar\"><rect x=\"70\" y=\"92\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"129\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Daftar dan dapat kode QR</text></g><line x1=\"450\" y1=\"148\" x2=\"450\" y2=\"168\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,164 462,164 450,174\" fill=\"#333333\"/><g id=\"b-setor\"><rect x=\"70\" y=\"174\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"211\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Setor sampah dan pindai kode QR</text></g><line x1=\"450\" y1=\"230\" x2=\"450\" y2=\"250\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,246 462,246 450,256\" fill=\"#333333\"/><g id=\"b-timbang\"><rect x=\"70\" y=\"256\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"293\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Petugas menimbang sampah</text></g><line x1=\"450\" y1=\"312\" x2=\"450\" y2=\"332\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,328 462,328 450,338\" fill=\"#333333\"/><g id=\"b-poin\"><rect x=\"70\" y=\"338\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"375\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Berat jadi poin di saldo digital</text></g></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg viewBox=\"0 0 900 404\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"bagan-c\"><g id=\"c-daftar\"><rect x=\"70\" y=\"10\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"47\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Daftar dan dapat kode QR</text></g><line x1=\"450\" y1=\"66\" x2=\"450\" y2=\"86\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,82 462,82 450,92\" fill=\"#333333\"/><g id=\"c-pilah\"><rect x=\"70\" y=\"92\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"129\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Memilah sampah di rumah</text></g><line x1=\"450\" y1=\"148\" x2=\"450\" y2=\"168\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,164 462,164 450,174\" fill=\"#333333\"/><g id=\"c-setor\"><rect x=\"70\" y=\"174\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"211\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Setor sampah dan pindai kode QR</text></g><line x1=\"450\" y1=\"230\" x2=\"450\" y2=\"250\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,246 462,246 450,256\" fill=\"#333333\"/><g id=\"c-poin\"><rect x=\"70\" y=\"256\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"293\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Berat jadi poin di saldo digital</text></g><line x1=\"450\" y1=\"312\" x2=\"450\" y2=\"332\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,328 462,328 450,338\" fill=\"#333333\"/><g id=\"c-timbang\"><rect x=\"70\" y=\"338\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"375\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Petugas menimbang sampah</text></g></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg viewBox=\"0 0 900 404\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"bagan-d\"><g id=\"d-daftar\"><rect x=\"70\" y=\"10\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"47\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Daftar dan dapat kode QR</text></g><line x1=\"450\" y1=\"66\" x2=\"450\" y2=\"86\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,82 462,82 450,92\" fill=\"#333333\"/><g id=\"d-pilah\"><rect x=\"70\" y=\"92\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"129\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Memilah sampah di rumah</text></g><line x1=\"450\" y1=\"148\" x2=\"450\" y2=\"168\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,164 462,164 450,174\" fill=\"#333333\"/><g id=\"d-setor\"><rect x=\"70\" y=\"174\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"211\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Setor sampah dan pindai kode QR</text></g><line x1=\"450\" y1=\"230\" x2=\"450\" y2=\"250\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,246 462,246 450,256\" fill=\"#333333\"/><g id=\"d-timbang\"><rect x=\"70\" y=\"256\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"293\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Petugas menimbang sampah</text></g><line x1=\"450\" y1=\"312\" x2=\"450\" y2=\"332\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"438,328 462,328 450,338\" fill=\"#333333\"/><g id=\"d-poin\"><rect x=\"70\" y=\"338\" width=\"760\" height=\"56\" rx=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"450\" y=\"375\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111111\">Berat jadi poin di saldo digital</text></g></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari urutan tahap",
+    "langkah": "Pahami",
+    "ringkas": "Urutan tahap di bacaan",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta bagan alur yang urutannya sesuai dengan bacaan. Jadi yang kita cek adalah urutan tahap.",
+      "tanda": [
+       {
+        "kutip": "Cara kerjanya terdiri atas beberapa tahap.",
+        "alat": "stabilo",
+        "label": "TAHAP KERJA"
+       }
+      ],
+      "tulis": [
+       "Cek: urutan tahap di bagan = urutan di teks"
+      ]
+     },
+     {
+      "narasi": "Urutan di bacaan ditandai kata penunjuk. Mula-mula, setelah itu, berikutnya, lalu, dan terakhir. Kita catat lima tahapnya berurutan.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula, warga mendaftar di aplikasi dan mendapat kode QR.",
+        "alat": "stabilo",
+        "label": "TAHAP SATU"
+       },
+       {
+        "kutip": "Setelah itu, warga melakukan pemilahan di rumah",
+        "alat": "stabilo",
+        "label": "TAHAP DUA"
+       },
+       {
+        "kutip": "Berikutnya, warga membawa sampah terpilah ke petugas dan memindai kode QR.",
+        "alat": "stabilo",
+        "label": "TAHAP TIGA"
+       },
+       {
+        "kutip": "Petugas lalu menimbang sampah dan memasukkan beratnya ke aplikasi.",
+        "alat": "stabilo",
+        "label": "TAHAP EMPAT"
+       },
+       {
+        "kutip": "Terakhir, berat itu diubah menjadi poin dan masuk ke saldo digital warga.",
+        "alat": "stabilo",
+        "label": "TAHAP LIMA"
+       }
+      ],
+      "tulis": [
+       "① Daftar, dapat kode QR",
+       "② Memilah di rumah",
+       "③ Setor, pindai kode QR",
+       "④ Petugas menimbang",
+       "⑤ Berat jadi poin di saldo"
+      ]
+     },
+     {
+      "narasi": "Sekarang kita cocokkan urutan ini dengan setiap bagan."
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Bagan A",
+    "langkah": "A",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa bagan A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan A menaruh setor sampah sebelum memilah sampah. Apakah urutan itu sesuai dengan bacaan?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Bacaan menyebut pemilahan di rumah lebih dulu. Baru berikutnya, warga membawa sampah terpilah ke petugas.",
+      "tanda": [
+       {
+        "kutip": "Setelah itu, warga melakukan pemilahan di rumah",
+        "alat": "stabilo",
+        "label": "MEMILAH DULU"
+       },
+       {
+        "kutip": "Berikutnya, warga membawa sampah terpilah ke petugas dan memindai kode QR.",
+        "alat": "stabilo",
+        "label": "BARU SETOR"
+       },
+       {
+        "svg": "a-pilah",
+        "alat": "sorot",
+        "label": "URUTAN SALAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Setor sebelum memilah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Bagan B",
+    "langkah": "B",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa bagan B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan B memulai dengan memilah sampah, baru mendaftar. Apakah urutan itu sesuai?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Bacaan berkata mula-mula, warga mendaftar di aplikasi dan mendapat kode QR. Jadi pendaftaran justru tahap pertama.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula, warga mendaftar di aplikasi dan mendapat kode QR.",
+        "alat": "stabilo",
+        "label": "TAHAP PERTAMA"
+       },
+       {
+        "svg": "b-daftar",
+        "alat": "sorot",
+        "label": "URUTAN SALAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Daftar harus lebih dulu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Bagan C",
+    "langkah": "C",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa bagan C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan C menaruh poin sebelum penimbangan. Apakah urutan itu sesuai?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Petugas menimbang dan memasukkan berat ke aplikasi lebih dulu. Baru terakhir, berat itu diubah menjadi poin.",
+      "tanda": [
+       {
+        "kutip": "Petugas lalu menimbang sampah dan memasukkan beratnya ke aplikasi.",
+        "alat": "stabilo",
+        "label": "TIMBANG DULU"
+       },
+       {
+        "kutip": "Terakhir, berat itu diubah menjadi poin dan masuk ke saldo digital warga.",
+        "alat": "stabilo",
+        "label": "POIN TERAKHIR"
+       },
+       {
+        "svg": "c-poin",
+        "alat": "sorot",
+        "label": "URUTAN SALAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Poin muncul sebelum timbang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Bagan D",
+    "langkah": "D",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa bagan D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan D mengikuti lima tahap yang tadi kita catat. Mari kita cek apakah urutannya sama.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Daftar dan dapat kode QR, memilah di rumah, setor dan pindai, petugas menimbang, lalu berat menjadi poin.",
+      "tanda": [
+       {
+        "svg": "bagan-d",
+        "alat": "sorot",
+        "label": "URUTAN SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Semuanya sama dengan urutan bacaan."
+     },
+     {
+      "narasi": "Jadi bagan D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Urutan sama dengan teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Isi sama, urutan beda",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, semua bagan memakai kotak yang sama, jadi yang membedakan hanya urutan. Jangan hanya mencocokkan isi kotak.",
+      "tulis": [
+       {
+        "teks": "✗ cek isi kotak saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek urutan kotak",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, ada tahap yang saling bergantung. Berat harus ada sebelum poin, dan memilah harus ada sebelum setor.",
+      "tulis": [
+       "Timbang → poin",
+       "Pilah → setor"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan urutan dengan teks",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya bagan alur dan urutan tahap. Tipsnya, cari kata penunjuk urutan, lalu cocokkan dengan setiap bagan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: bagan alur dan urutan tahap",
+       {
+        "teks": "Tips: cari kata penunjuk urutan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

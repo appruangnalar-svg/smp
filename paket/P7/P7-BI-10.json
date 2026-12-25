@@ -1,0 +1,321 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-10",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 10,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Ide pokok dan ide pendukung",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Simpan Ponsel Saat Menyeberang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Simpan Ponsel Saat Menyeberang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teman-teman, siapa yang sering berjalan sambil menatap layar ponsel? Banyak yang melakukannya karena takut terlambat membalas kabar dari teman. Kebiasaan itu terlihat sepele. Namun, di jalan raya, membaca satu pesan saja dapat membahayakan keselamatan kita."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lihatlah Reno. Sepulang sekolah, ia menyeberang di luar zebra cross sambil membalas pesan. Penyuara telinga terpasang di kepalanya. Ia tidak melihat bahwa lampu pejalan kaki masih merah. Ia juga tidak mendengar klakson motor yang mendekat. Untung, pengendara motor itu sempat mengerem."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><rect width='900' height='460' rx='16' fill='#DBEAFE'/><rect x='40' y='90' width='130' height='120' fill='#FDE68A'/><rect x='58' y='110' width='30' height='30' fill='#ffffff'/><rect x='110' y='110' width='30' height='30' fill='#ffffff'/><rect x='190' y='120' width='130' height='90' fill='#FECACA'/><rect x='208' y='140' width='30' height='30' fill='#ffffff'/><rect x='260' y='140' width='30' height='30' fill='#ffffff'/><rect x='350' y='80' width='130' height='130' fill='#DDD6FE'/><rect x='368' y='100' width='30' height='30' fill='#ffffff'/><rect x='420' y='100' width='30' height='30' fill='#ffffff'/><rect x='560' y='110' width='130' height='100' fill='#BBF7D0'/><rect x='578' y='130' width='30' height='30' fill='#ffffff'/><rect x='630' y='130' width='30' height='30' fill='#ffffff'/><rect x='720' y='84' width='130' height='126' fill='#FED7AA'/><rect x='738' y='104' width='30' height='30' fill='#ffffff'/><rect x='790' y='104' width='30' height='30' fill='#ffffff'/><rect y='206' width='900' height='36' fill='#CBD5E1'/><rect y='242' width='900' height='176' fill='#64748B'/><rect y='418' width='900' height='42' fill='#CBD5E1'/><rect x='20' y='324' width='56' height='8' fill='#F8FAFC'/><rect x='130' y='324' width='56' height='8' fill='#F8FAFC'/><rect x='460' y='324' width='56' height='8' fill='#F8FAFC'/><rect x='820' y='324' width='56' height='8' fill='#F8FAFC'/><g id='g1-lampu'><rect x='206' y='150' width='10' height='92' fill='#475569'/><rect x='180' y='40' width='62' height='118' rx='12' fill='#1F2937'/><circle cx='211' cy='72' r='21' fill='#EF4444'/><circle cx='211' cy='126' r='21' fill='#14532D'/></g><g id='g1-reno'><g transform='translate(330 280) scale(0.95)'><rect x='-46' y='-6' width='34' height='74' rx='12' fill='#EA580C'/><rect x='-22' y='78' width='17' height='74' rx='7' fill='#1E3A8A'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#1E3A8A'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#FFFFFF'/><rect x='-9' y='-26' width='18' height='20' fill='#E7B58C'/><circle cx='0' cy='-52' r='34' fill='#E7B58C'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-7 -34 L9 -34' stroke='#7F1D1D' stroke-width='4' stroke-linecap='round'/></g><path d='M352 290 L384 262' stroke='#E7B58C' stroke-width='14' stroke-linecap='round'/></g><g id='g1-ponsel'><rect x='374' y='226' width='26' height='44' rx='5' fill='#111827'/><rect x='378' y='231' width='18' height='32' fill='#7DD3FC'/></g><g id='g1-telinga'><path d='M296 232 Q298 190 331 190 Q364 190 366 232' stroke='#DC2626' stroke-width='7' fill='none'/><rect x='288' y='222' width='15' height='26' rx='7' fill='#DC2626'/><rect x='359' y='222' width='15' height='26' rx='7' fill='#DC2626'/></g><g id='g1-motor' transform='translate(680 350)'><circle cx='-58' cy='30' r='27' fill='none' stroke='#111827' stroke-width='10'/><circle cx='58' cy='30' r='27' fill='none' stroke='#111827' stroke-width='10'/><path d='M-58 30 L-26 -8 L30 -8 L58 30 M-26 -8 L-44 -50 L-62 -52' stroke='#1D4ED8' stroke-width='14' fill='none' stroke-linejoin='round' stroke-linecap='round'/><rect x='-8' y='-28' width='66' height='16' rx='8' fill='#111827'/><path d='M22 -30 L10 -86' stroke='#F97316' stroke-width='34' stroke-linecap='round'/><path d='M8 -76 L-46 -50' stroke='#F97316' stroke-width='13' stroke-linecap='round'/><circle cx='4' cy='-116' r='26' fill='#DC2626'/><path d='M-22 -120 h26 v14 h-22 Z' fill='#BAE6FD'/></g><path d='M560 300 l-34 -12 M556 326 l-40 0 M560 352 l-34 12' stroke='#FACC15' stroke-width='7' stroke-linecap='round'/><path d='M748 398 l70 0 M758 408 l80 0' stroke='#1F2937' stroke-width='5'/><rect x='14' y='14' width='140' height='42' rx='10' fill='#ffffff'/><text x='84' y='44' text-anchor='middle' font-size='27' font-weight='700' fill='#1E1B4B'>Gambar 1</text></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ponsel membuat perhatian kita terbagi. Mata melihat layar, bukan jalan. Telinga mendengar musik, bukan klakson. Akibatnya, kita terlambat menyadari kendaraan yang datang. Padahal, kendaraan tidak dapat berhenti seketika. Pengendara tetap membutuhkan jarak untuk mengerem."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bandingkan dengan Tiara. Sebelum sampai di tepi jalan, ia menyimpan ponsel di dalam tas. Ia menunggu lampu pejalan kaki berwarna hijau. Setelah menengok ke kanan dan ke kiri, ia menyeberang di zebra cross. Kendaraan pun sudah berhenti."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><rect width='900' height='460' rx='16' fill='#DBEAFE'/><rect x='40' y='90' width='130' height='120' fill='#FDE68A'/><rect x='58' y='110' width='30' height='30' fill='#ffffff'/><rect x='110' y='110' width='30' height='30' fill='#ffffff'/><rect x='190' y='120' width='130' height='90' fill='#FECACA'/><rect x='208' y='140' width='30' height='30' fill='#ffffff'/><rect x='260' y='140' width='30' height='30' fill='#ffffff'/><rect x='350' y='80' width='130' height='130' fill='#DDD6FE'/><rect x='368' y='100' width='30' height='30' fill='#ffffff'/><rect x='420' y='100' width='30' height='30' fill='#ffffff'/><rect x='560' y='110' width='130' height='100' fill='#BBF7D0'/><rect x='578' y='130' width='30' height='30' fill='#ffffff'/><rect x='630' y='130' width='30' height='30' fill='#ffffff'/><rect x='720' y='84' width='130' height='126' fill='#FED7AA'/><rect x='738' y='104' width='30' height='30' fill='#ffffff'/><rect x='790' y='104' width='30' height='30' fill='#ffffff'/><rect y='206' width='900' height='36' fill='#CBD5E1'/><rect y='242' width='900' height='176' fill='#64748B'/><rect y='418' width='900' height='42' fill='#CBD5E1'/><g id='g2-zebra'><rect x='250' y='246' width='28' height='168' fill='#F8FAFC'/><rect x='296' y='246' width='28' height='168' fill='#F8FAFC'/><rect x='342' y='246' width='28' height='168' fill='#F8FAFC'/><rect x='388' y='246' width='28' height='168' fill='#F8FAFC'/><rect x='434' y='246' width='28' height='168' fill='#F8FAFC'/><rect x='480' y='246' width='28' height='168' fill='#F8FAFC'/></g><g id='g2-lampu'><rect x='206' y='150' width='10' height='92' fill='#475569'/><rect x='180' y='40' width='62' height='118' rx='12' fill='#1F2937'/><circle cx='211' cy='72' r='21' fill='#7F1D1D'/><circle cx='211' cy='126' r='21' fill='#22C55E'/></g><g id='g2-tiara'><g transform='translate(390 280) scale(0.95)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#E7B58C'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#E7B58C'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><path d='M-26 72 L26 72 L36 120 L-36 120 Z' fill='#1E3A8A'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#FFFFFF'/><rect x='-9' y='-26' width='18' height='20' fill='#E7B58C'/><circle cx='0' cy='-52' r='34' fill='#E7B58C'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><path d='M-37 -56 Q-46 -14 -30 -14 L-26 -48 Z M37 -56 Q46 -14 30 -14 L26 -48 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-10 -36 Q1 -26 12 -36' stroke='#7F1D1D' stroke-width='4' fill='none' stroke-linecap='round'/></g><path d='M366 284 L350 336 M414 284 L430 336' stroke='#E7B58C' stroke-width='13' stroke-linecap='round'/></g><g id='g2-tas'><path d='M368 268 L420 334' stroke='#7C3AED' stroke-width='8'/><rect x='404' y='326' width='50' height='42' rx='10' fill='#7C3AED'/></g><g id='g2-motor' transform='translate(720 350)'><circle cx='-58' cy='30' r='27' fill='none' stroke='#111827' stroke-width='10'/><circle cx='58' cy='30' r='27' fill='none' stroke='#111827' stroke-width='10'/><path d='M-58 30 L-26 -8 L30 -8 L58 30 M-26 -8 L-44 -50 L-62 -52' stroke='#1D4ED8' stroke-width='14' fill='none' stroke-linejoin='round' stroke-linecap='round'/><rect x='-8' y='-28' width='66' height='16' rx='8' fill='#111827'/><path d='M22 -30 L10 -86' stroke='#F97316' stroke-width='34' stroke-linecap='round'/><path d='M8 -76 L-46 -50' stroke='#F97316' stroke-width='13' stroke-linecap='round'/><circle cx='4' cy='-116' r='26' fill='#DC2626'/><path d='M-22 -120 h26 v14 h-22 Z' fill='#BAE6FD'/></g><rect x='14' y='14' width='140' height='42' rx='10' fill='#ffffff'/><text x='84' y='44' text-anchor='middle' font-size='27' font-weight='700' fill='#1E1B4B'>Gambar 2</text></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pesan masih bisa dibalas nanti, sedangkan keselamatan tidak bisa diulang. Ayo, simpan ponsel dan lepas penyuara telinga sebelum menyeberang. Ingatkan juga temanmu. Jadilah pejalan kaki yang waspada mulai hari ini!"
+   }
+  ],
+  "pertanyaan": "Ide pokok paragraf ketiga adalah ponsel membuat perhatian kita terbagi. Ide pendukung yang sesuai dengan ide pokok tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Tiara menunggu sampai lampu pejalan kaki berwarna hijau."
+   },
+   {
+    "huruf": "B",
+    "teks": "Mata tertuju pada layar sehingga jalan tidak diperhatikan."
+   },
+   {
+    "huruf": "C",
+    "teks": "Reno menyeberang jalan sepulang sekolah."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pengendara motor sempat mengerem sebelum menabrak Reno."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ide pokok dan pendukung",
+    "langkah": "Pahami",
+    "ringkas": "Pendukung menjelaskan ide pokok",
+    "narasi": "Kita lihat dulu paragraf yang diminta.",
+    "butir": [
+     {
+      "narasi": "Ide pokoknya, ponsel membuat perhatian kita terbagi. Ini kalimat pertama paragraf ketiga.",
+      "tanda": [
+       {
+        "kutip": "Ponsel membuat perhatian kita terbagi.",
+        "alat": "stabilo",
+        "label": "IDE POKOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Ide pendukung harus menjelaskan mengapa atau bagaimana perhatian itu terbagi.",
+      "tulis": [
+       "PENDUKUNG = menjelaskan ide pokok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: lampu hijau",
+    "langkah": "A",
+    "ringkas": "Itu cerita Tiara",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah menunggu lampu hijau menjelaskan perhatian yang terbagi?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Itu tindakan Tiara di paragraf keempat, dan justru contoh yang waspada.",
+      "tanda": [
+       {
+        "kutip": "Ia menunggu lampu pejalan kaki berwarna hijau.",
+        "alat": "garis",
+        "label": "PARAGRAF 4"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "paragraf lain, tentang Tiara"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: mata melihat layar",
+    "langkah": "B",
+    "ringkas": "Menjelaskan langsung",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah mata yang melihat layar menjelaskan perhatian yang terbagi?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Saat mata tertuju ke layar, jalan tidak diperhatikan. Itulah contoh perhatian yang terbagi.",
+      "tanda": [
+       {
+        "kutip": "Mata melihat layar, bukan jalan.",
+        "alat": "stabilo",
+        "label": "PENDUKUNG"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "menjelaskan ide pokok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: waktu kejadian",
+    "langkah": "C",
+    "ringkas": "Hanya keterangan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah waktu Reno menyeberang menjelaskan perhatian yang terbagi?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Sepulang sekolah hanya keterangan waktu pada cerita Reno.",
+      "tanda": [
+       {
+        "kutip": "Sepulang sekolah",
+        "alat": "garis",
+        "label": "KETERANGAN WAKTU"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "hanya keterangan waktu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: motor mengerem",
+    "langkah": "D",
+    "ringkas": "Akhir kejadian",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah pengendara yang mengerem menjelaskan perhatian yang terbagi?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Itu akhir kejadian Reno di paragraf kedua.",
+      "tanda": [
+       {
+        "kutip": "pengendara motor itu sempat mengerem",
+        "alat": "garis",
+        "label": "PARAGRAF 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "akhir kejadian, bukan penjelas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada di teks belum tentu pendukung",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Semua opsi memang ada di teks. Pilih yang menjelaskan ide pokok yang diminta.",
+      "tulis": [
+       {
+        "teks": "✗ ada di teks → pendukung",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ menjelaskan ide pokok → pendukung",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pokok dan ide pendukung. Tipsnya, tanyakan, apakah kalimat ini menjelaskan ide pokoknya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: ide pokok dan ide pendukung",
+       {
+        "teks": "Tips: tanya: menjelaskan ide pokok?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

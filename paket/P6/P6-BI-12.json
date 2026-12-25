@@ -1,0 +1,274 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-12",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 12,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Ketepatan ilustrasi dengan isi teks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Pikir Dulu, Cek Dulu, Baru Bagikan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pikir Dulu, Cek Dulu, Baru Bagikan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teman-teman, pernahkah kalian menerima pesan berantai bertuliskan SEGERA BAGIKAN? Pesan seperti itu sering memakai kata yang menakutkan. Kita pun tergoda untuk langsung meneruskannya kepada teman dan keluarga. Rasa ingin cepat memberi tahu memang wajar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 1: Situasi awal</text><g id='g1-anak'><circle cx='120' cy='190' r='38' fill='#f5d3a8' stroke='#333' stroke-width='4'/><path d='M120 228 L120 330 M120 250 L245 270 M120 330 L90 400 M120 330 L150 400' fill='none' stroke='#333' stroke-width='6'/><text x='120' y='440' font-size='26' text-anchor='middle'>pengirim</text></g><g id='g1-ponsel'><rect x='250' y='70' width='400' height='370' rx='30' fill='#333'/><rect x='270' y='95' width='360' height='320' rx='12' fill='#f6f6f6'/></g><g id='g1-judul'><text x='450' y='165' font-size='26' font-weight='bold' fill='#c62828' text-anchor='middle'>SEGERA BAGIKAN!</text></g><g id='g1-sumber'><text x='450' y='235' font-size='28' text-anchor='middle'>Sumber: tidak ada</text></g><g id='g1-kirim'><rect x='370' y='315' width='160' height='64' rx='14' fill='#2a9d4a'/><text x='450' y='358' font-size='30' fill='#fff' text-anchor='middle'>Kirim</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Padahal, tidak semua kabar di ponsel itu benar. Berita bohong atau hoaks dapat menyebar dalam hitungan menit. Satu orang yang meneruskan kabar palsu bisa membuat banyak orang ikut percaya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Akibatnya tidak ringan. Orang yang menerima kabar palsu bisa panik dan mengambil keputusan yang keliru. Orang-orang di sekitarnya pun bisa ikut resah. Selain itu, nama baik orang yang diberitakan dapat rusak. Kita yang meneruskannya pun ikut menyebarkan kebohongan, meskipun tidak bermaksud demikian."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 2: Akibatnya</text><g id='g2-pesan'><rect x='20' y='100' width='320' height='230' rx='16' fill='#f6f6f6' stroke='#333' stroke-width='4'/></g><g id='g2-judul'><text x='180' y='150' font-size='26' font-weight='bold' fill='#c62828' text-anchor='middle'>SEGERA BAGIKAN!</text></g><g id='g2-sumber'><text x='180' y='205' font-size='28' text-anchor='middle'>Sumber: tidak ada</text></g><g id='g2-hoaks'><rect x='70' y='235' width='220' height='70' fill='none' stroke='#c62828' stroke-width='6'/><text x='180' y='285' font-size='44' font-weight='bold' fill='#c62828' text-anchor='middle'>HOAKS</text></g><g id='g2-panah'><path d='M350 215 L430 215' stroke='#333' stroke-width='6' fill='none'/><polygon points='430,195 460,215 430,235' fill='#333'/></g><g id='g2-panik'><circle cx='530' cy='190' r='34' fill='#f5d3a8' stroke='#333' stroke-width='4'/><circle cx='518' cy='182' r='4' fill='#333'/><circle cx='542' cy='182' r='4' fill='#333'/><ellipse cx='530' cy='205' rx='9' ry='12' fill='#333'/><path d='M530 224 L530 300 M485 262 L575 262 M530 300 L500 355 M530 300 L560 355' fill='none' stroke='#333' stroke-width='6'/><path d='M572 160 q-8 14 0 20 q8 -6 0 -20' fill='#7ec8ff' stroke='#333' stroke-width='2'/><text x='530' y='400' font-size='28' text-anchor='middle'>panik</text></g><g id='g2-percaya'><circle cx='670' cy='190' r='34' fill='#f5d3a8' stroke='#333' stroke-width='4'/><circle cx='658' cy='182' r='4' fill='#333'/><circle cx='682' cy='182' r='4' fill='#333'/><path d='M656 200 Q670 218 684 200' fill='none' stroke='#333' stroke-width='4'/><path d='M670 224 L670 300 M625 262 L715 262 M670 300 L640 355 M670 300 L700 355' fill='none' stroke='#333' stroke-width='6'/><text x='670' y='400' font-size='28' text-anchor='middle'>percaya</text></g><g id='g2-meneruskan'><circle cx='810' cy='190' r='34' fill='#f5d3a8' stroke='#333' stroke-width='4'/><circle cx='798' cy='182' r='4' fill='#333'/><circle cx='822' cy='182' r='4' fill='#333'/><path d='M796 200 Q810 218 824 200' fill='none' stroke='#333' stroke-width='4'/><path d='M810 224 L810 300 M765 262 L855 262 M810 300 L780 355 M810 300 L840 355' fill='none' stroke='#333' stroke-width='6'/><rect x='850' y='240' width='34' height='54' rx='6' fill='#333'/><path d='M867 232 L867 205' stroke='#2a9d4a' stroke-width='5' fill='none'/><polygon points='857,215 867,198 877,215' fill='#2a9d4a'/><text x='810' y='400' font-size='28' text-anchor='middle'>meneruskan</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Karena itu, biasakan memeriksa kabar sebelum membagikannya. Periksa siapa yang menulis kabar itu dan dari mana sumbernya. Cari berita yang sama di beberapa media tepercaya. Lihat juga tanggalnya, sebab kabar lama sering diedarkan kembali seolah-olah baru. Waspadai pula foto atau video lama yang dipakai untuk kejadian yang berbeda. Jangan hanya membaca judulnya, tetapi bacalah isinya sampai selesai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jika kabar itu belum terbukti benar, lebih baik jangan diteruskan. Ajak juga teman dan keluarga untuk melakukan hal yang sama. Kebiasaan kecil ini tidak sulit dan tidak memakan waktu lama. Satu jempol yang berhati-hati dapat menghentikan satu kabar bohong. Ayo, pikir dulu, cek dulu, baru bagikan!"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap penilaian berikut tentang ketepatan ilustrasi dengan isi teks!",
+  "pernyataan": [
+   "Gambar 1 tepat untuk paragraf pertama karena menunjukkan pesan SEGERA BAGIKAN yang sumbernya jelas.",
+   "Gambar 2 tepat untuk paragraf kedua karena menunjukkan pesan palsu hanya sampai kepada satu orang.",
+   "Gambar 2 tepat untuk paragraf ketiga karena penerima pesan tampak panik dan ada yang ikut meneruskannya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Cocokkan gambar dan teks",
+    "narasi": "Pembahasan soal nomor dua belas. Baca setiap penilaiannya dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti Benar dan Salah",
+    "langkah": "Pahami",
+    "ringkas": "Gambar harus cocok teks",
+    "narasi": "Kita pahami dulu arti kedua pilihan.",
+    "butir": [
+     {
+      "narasi": "Benar berarti penilaiannya cocok dengan gambar dan teks. Salah berarti ada bagian yang tidak cocok.",
+      "tulis": [
+       "BENAR = cocok dengan gambar dan teks",
+       "SALAH = ada yang tidak cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Cek paragraf pertama",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "narasi": "Apakah Gambar satu menunjukkan pesan yang sumbernya jelas?",
+    "butir": [
+     {
+      "narasi": "Paragraf pertama membahas pesan berantai bertuliskan SEGERA BAGIKAN. Gambar satu memang menunjukkan pesan itu.",
+      "tanda": [
+       {
+        "kutip": "pernahkah kalian menerima pesan berantai bertuliskan SEGERA BAGIKAN?",
+        "alat": "stabilo",
+        "label": "ISI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Namun, pada Gambar satu sumber pesan tertulis tidak ada. Pernyataan menyebut sumbernya jelas, jadi pernyataan pertama salah.",
+      "tanda": [
+       {
+        "svg": "g1-sumber",
+        "alat": "sorot",
+        "label": "TIDAK ADA"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "sumber tidak jelas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Cek paragraf kedua",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "narasi": "Apakah pesan palsu hanya sampai kepada satu orang?",
+    "butir": [
+     {
+      "narasi": "Paragraf kedua menyebut kabar palsu dapat menyebar dengan cepat dan membuat banyak orang percaya.",
+      "tanda": [
+       {
+        "kutip": "Berita bohong atau hoaks dapat menyebar dalam hitungan menit.",
+        "alat": "stabilo",
+        "label": "ISI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada Gambar dua ada penerima yang panik dan penerima yang percaya.",
+      "tanda": [
+       {
+        "svg": "g2-panik",
+        "alat": "sorot",
+        "label": "PENERIMA"
+       },
+       {
+        "svg": "g2-percaya",
+        "alat": "sorot",
+        "label": "PENERIMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada juga penerima yang meneruskan pesan. Jadi penerimanya tiga orang, bukan satu. Pernyataan kedua salah.",
+      "tanda": [
+       {
+        "svg": "g2-meneruskan",
+        "alat": "sorot",
+        "label": "PENERIMA"
+       },
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "penerima lebih dari satu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cek paragraf ketiga",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "narasi": "Apakah Gambar dua sesuai dengan paragraf ketiga?",
+    "butir": [
+     {
+      "narasi": "Paragraf ketiga menyebut penerima kabar palsu bisa panik. Kita yang meneruskannya juga ikut menyebarkan kebohongan.",
+      "tanda": [
+       {
+        "kutip": "Orang yang menerima kabar palsu bisa panik dan mengambil keputusan yang keliru.",
+        "alat": "stabilo",
+        "label": "ISI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada Gambar dua ada penerima yang panik dan ada yang meneruskan pesan. Jadi pernyataan ketiga benar.",
+      "tanda": [
+       {
+        "svg": "g2-panik",
+        "alat": "sorot",
+        "label": "PANIK"
+       },
+       {
+        "svg": "g2-meneruskan",
+        "alat": "sorot",
+        "label": "MENERUSKAN"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "akibat tampak di gambar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Topik sama belum cocok",
+    "narasi": "Gambar dengan topik sama belum tentu tepat.",
+    "butir": [
+     {
+      "narasi": "Pernyataan pertama dan kedua menyebut hal yang benar tentang topik, tetapi detailnya tidak sesuai gambar. Periksa sumber dan jumlah penerima.",
+      "tulis": [
+       {
+        "teks": "✗ topik sama, pasti cocok",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan detail gambar dengan teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Salah, Benar",
+    "narasi": "Jadi jawabannya salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan ilustrasi. Tipsnya, cari setiap detail teks di dalam gambar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah, Salah, Benar",
+        "warna": "biru"
+       },
+       "Konsep: ketepatan ilustrasi dan teks",
+       {
+        "teks": "Tips: cocokkan detail satu per satu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

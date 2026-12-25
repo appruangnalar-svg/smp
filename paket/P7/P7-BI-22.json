@@ -1,0 +1,309 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-22",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 22,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Peron Nomor Dua",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peron Nomor Dua"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peron masih basah oleh sisa gerimis,\nbangku kayu memeluk koper-koper lelah.\nRel memanjang, dua garis yang tak pernah bertemu,\ntetapi selalu berjalan bersama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah merapikan kerah bajuku,\ntangannya kasar, suaranya dijaga tetap terang.\n“Jangan lupa makan,” katanya,\ndan kalimat pendek itu lebih panjang daripada gerbong."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peluit memotong percakapan.\nKereta menelan satu demi satu lambaian,\nsedangkan Ayah tetap berdiri,\nmengecil di jendela, membesar di dadaku."
+   }
+  ],
+  "pertanyaan": "Manakah kosakata yang menggambarkan latar tempat puisi tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "bangku kayu"
+   },
+   {
+    "huruf": "B",
+    "teks": "kerah baju"
+   },
+   {
+    "huruf": "C",
+    "teks": "lambaian"
+   },
+   {
+    "huruf": "D",
+    "teks": "rel"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisi dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali latar tempatnya",
+    "langkah": "Pahami",
+    "ringkas": "Di mana peristiwanya?",
+    "narasi": "Kita cari dulu tempatnya.",
+    "butir": [
+     {
+      "narasi": "Judul dan larik pertama menyebut peron. Jadi latarnya stasiun kereta.",
+      "tanda": [
+       {
+        "kutip": "Peron masih basah",
+        "alat": "stabilo",
+        "label": "LATAR"
+       }
+      ],
+      "tulis": [
+       "latar tempat = stasiun kereta"
+      ]
+     },
+     {
+      "narasi": "Kosakata latar tempat menunjuk benda yang menjadi bagian dari stasiun.",
+      "tulis": [
+       "cari benda di stasiun"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: bangku kayu",
+    "langkah": "A",
+    "ringkas": "Benda di peron",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah bangku kayu bagian dari stasiun?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Bangku kayu ada di peron, tempat orang meletakkan koper.",
+      "tanda": [
+       {
+        "kutip": "bangku kayu",
+        "alat": "stabilo",
+        "label": "BENDA DI PERON"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "benda di peron"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: kerah baju",
+    "langkah": "B",
+    "ringkas": "Bagian pakaian",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kerah baju menggambarkan stasiun?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Kerah baju adalah bagian pakaian tokoh aku, bukan tempatnya.",
+      "tanda": [
+       {
+        "kutip": "kerah bajuku",
+        "alat": "garis",
+        "label": "PAKAIAN TOKOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "pakaian, bukan tempat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: lambaian",
+    "langkah": "C",
+    "ringkas": "Gerakan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah lambaian menggambarkan tempat?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Lambaian adalah gerakan tangan orang.",
+      "tanda": [
+       {
+        "kutip": "lambaian",
+        "alat": "garis",
+        "label": "GERAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "gerakan, bukan tempat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: rel",
+    "langkah": "D",
+    "ringkas": "Jalur kereta",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rel bagian dari stasiun?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Rel adalah jalur kereta di stasiun.",
+      "tanda": [
+       {
+        "kutip": "Rel memanjang",
+        "alat": "stabilo",
+        "label": "BENDA DI STASIUN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "jalur kereta di stasiun"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada di puisi belum tentu latar",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Semua kata itu memang ada di puisi. Pilih yang menunjuk tempatnya, bukan pakaian atau gerakan.",
+      "tulis": [
+       {
+        "teks": "✗ ada di puisi → latar tempat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ menunjuk tempat → latar tempat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "A dan D",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kosakata latar tempat. Tipsnya, bayangkan kamu berdiri di sana, lalu sebutkan bendanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: kosakata latar tempat",
+       {
+        "teks": "Tips: bayangkan benda di tempat itu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

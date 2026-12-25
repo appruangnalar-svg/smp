@@ -120,9 +120,14 @@
       ]
      },
      {
-      "narasi": "Kikir artinya pelit. Jadi laut tak pernah pelit, artinya laut selalu memberi. Tetapi pemberian itu ada syaratnya, yaitu tahu kapan harus pulang.",
+      "narasi": "Kikir artinya pelit. Jadi laut tak pernah pelit, artinya laut selalu memberi.",
       "tulis": [
-       "tak pernah kikir → laut selalu memberi",
+       "tak pernah kikir → laut selalu memberi"
+      ]
+     },
+     {
+      "narasi": "Tetapi pemberian itu ada syaratnya, yaitu tahu kapan harus pulang.",
+      "tulis": [
        "tahu kapan pulang → tahu batas, tidak serakah",
        {
         "teks": "makna: laut murah hati, asal manusia tahu batas",
@@ -196,13 +201,18 @@
       ]
      },
      {
-      "narasi": "Tidak. Larik itu justru meminta nelayan tahu kapan pulang, bukan menunggu sampai penuh. Pernyataan ini bertentangan. Jadi pernyataan dua: tidak tepat.",
+      "narasi": "Tidak. Larik itu justru meminta nelayan tahu kapan pulang, bukan menunggu sampai penuh. Pernyataan ini bertentangan.",
       "tanda": [
        {
         "kutip": "asal kita tahu kapan harus pulang.",
         "alat": "garis",
         "label": "TAHU BATAS"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: tidak tepat.",
+      "tanda": [
        {
         "jawab": 2,
         "label": "Tidak Tepat",

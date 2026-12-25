@@ -1,0 +1,446 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-12",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 12,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Luas Rumput Taman",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yusuf tinggal di Gorontalo. Ia merancang taman berbentuk persegi panjang. Di dalam taman ada kolam yang juga berbentuk persegi panjang. Ukurannya ditunjukkan pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 430' font-family='Arial, Helvetica, sans-serif'><rect id='rumput' x='130' y='30' width='700' height='310' fill='#BBF7D0' stroke='#166534' stroke-width='5'/><path d='M180 80 q4 -14 -4 -24 M180 80 q8 -12 14 -20 M180 80 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><path d='M250 290 q4 -14 -4 -24 M250 290 q8 -12 14 -20 M250 290 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><path d='M330 70 q4 -14 -4 -24 M330 70 q8 -12 14 -20 M330 70 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><path d='M720 90 q4 -14 -4 -24 M720 90 q8 -12 14 -20 M720 90 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><path d='M770 250 q4 -14 -4 -24 M770 250 q8 -12 14 -20 M770 250 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><path d='M690 300 q4 -14 -4 -24 M690 300 q8 -12 14 -20 M690 300 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><path d='M190 200 q4 -14 -4 -24 M190 200 q8 -12 14 -20 M190 200 q-8 -8 -16 -14' stroke='#16A34A' stroke-width='3' fill='none'/><rect id='kolam' x='400' y='125' width='230' height='120' fill='#7DD3FC' stroke='#0369A1' stroke-width='5'/><text x='515' y='195' text-anchor='middle' font-size='30' font-weight='700' fill='#0C4A6E'>kolam</text><text id='kolam-p' x='515' y='112' text-anchor='middle' font-size='29' fill='#0C4A6E'>4 m</text><text id='kolam-l' x='386' y='196' text-anchor='end' font-size='29' fill='#0C4A6E'>2 m</text><path d='M130 368 L830 368 M130 356 l0 24 M830 356 l0 24' stroke='#334155' stroke-width='3'/><text id='taman-p' x='480' y='412' text-anchor='middle' font-size='32' font-weight='700' fill='#0F172A'>(2x + 3) m</text><path d='M102 30 L102 340 M90 30 l24 0 M90 340 l24 0' stroke='#334155' stroke-width='3'/><text id='taman-l' x='84' y='196' text-anchor='end' font-size='32' font-weight='700' fill='#0F172A'>5 m</text></svg>",
+    "lebar": 0.95
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Seluruh bagian taman di luar kolam akan ditanami rumput."
+   }
+  ],
+  "pertanyaan": "Bentuk aljabar yang menyatakan luas bagian yang ditanami rumput, dalam meter persegi, adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "10x − 5"
+   },
+   {
+    "huruf": "B",
+    "teks": "10x + 15"
+   },
+   {
+    "huruf": "C",
+    "teks": "10x + 23"
+   },
+   {
+    "huruf": "D",
+    "teks": "10x + 7"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Baca dulu soal dan gambarnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bagian mana yang dihitung?",
+    "langkah": "Pahami",
+    "ringkas": "Taman dikurangi kolam",
+    "narasi": "Kita lihat dulu gambarnya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya hanya bagian yang ditanami rumput, yaitu bagian taman di luar kolam.",
+      "tanda": [
+       {
+        "kutip": "di luar kolam akan ditanami rumput",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "rumput",
+        "alat": "sorot",
+        "label": "RUMPUT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas rumput sama dengan luas taman dikurangi luas kolam.",
+      "tanda": [
+       {
+        "svg": "kolam",
+        "alat": "lingkar",
+        "label": "DIKURANGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "L rumput = L taman − L kolam",
+        "label": "Rumus",
+        "gaya": "rumus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung luas taman",
+    "langkah": "Hitung",
+    "ringkas": "Lima dikali semua suku",
+    "narasi": "Kita mulai dari luas seluruh taman.",
+    "butir": [
+     {
+      "narasi": "Panjang taman dua x tambah tiga meter.",
+      "tulis": [
+       {
+        "teks": "panjang = 2x + 3",
+        "label": "Diketahui",
+        "dari": [
+         {
+          "angka": "2x + 3",
+          "svg": "taman-p"
+         }
+        ],
+        "hasil": {
+         "angka": "2x + 3",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lebarnya lima meter. Yang ditanya, luas taman.",
+      "tulis": [
+       {
+        "teks": "lebar = 5",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "taman-l"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "L taman = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: lebar dikali panjang. Panjangnya ditulis di dalam kurung.",
+      "tulis": [
+       {
+        "teks": "5 × (2x + 3)",
+        "label": "① Susun",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2x + 3",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: lima dikali dua x sama dengan sepuluh x.",
+      "tulis": [
+       {
+        "teks": "5 × 2x = 10x",
+        "label": "② Kali 2x",
+        "hasil": {
+         "angka": "10x",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: lima dikali tiga sama dengan lima belas. Jangan lupa suku ini.",
+      "tulis": [
+       {
+        "teks": "5 × 3 = 15",
+        "label": "③ Kali 3",
+        "hasil": {
+         "angka": "15",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, luas taman sepuluh x ditambah lima belas.",
+      "tulis": [
+       {
+        "teks": "L taman = 10x + 15",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "10x",
+          "hasil": "h1"
+         },
+         {
+          "angka": "15",
+          "hasil": "h2"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kurangi luas kolam",
+    "langkah": "Hitung",
+    "ringkas": "Rumput = taman − kolam",
+    "narasi": "Sekarang kita kurangi dengan kolam.",
+    "butir": [
+     {
+      "narasi": "Luas taman sepuluh x ditambah lima belas.",
+      "tulis": [
+       {
+        "teks": "L taman = 10x + 15",
+        "label": "Diketahui",
+        "hasil": {
+         "angka": "10x + 15",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kolam berukuran empat meter kali dua meter. Yang ditanya, luas rumput.",
+      "tulis": [
+       {
+        "teks": "kolam = 4 m dan 2 m",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "kolam-p"
+         },
+         {
+          "angka": "2",
+          "svg": "kolam-l"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "L rumput = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: empat dikali dua sama dengan delapan.",
+      "tulis": [
+       {
+        "teks": "4 × 2 = 8",
+        "label": "① Kolam",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: yang bisa dikurangkan hanya sesama bilangan. Lima belas dikurangi delapan sama dengan tujuh.",
+      "tulis": [
+       {
+        "teks": "15 − 8 = 7",
+        "label": "② Kurangi",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, luas rumput sepuluh x ditambah tujuh meter persegi.",
+      "tulis": [
+       {
+        "teks": "L rumput = 10x + 7",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "h2"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A muncul kalau lima hanya dikalikan dengan dua x. Tiganya tidak ikut dikalikan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "10x + 3 − 8"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B adalah luas seluruh taman. Luas kolamnya belum dikurangkan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "kolam belum dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C menambahkan luas kolam. Padahal kolam tidak ditanami rumput.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "kolam ditambahkan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D cocok dengan hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "10x + 15 − 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kalikan semua suku",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lima hanya dikalikan dengan suku pertama. Padahal semua suku di dalam kurung ikut dikalikan.",
+      "tulis": [
+       {
+        "teks": "✗ 5(2x + 3) = 10x + 3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 5(2x + 3) = 10x + 15",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, berhenti di luas taman. Cek lagi, yang ditanya hanya bagian rumputnya.",
+      "tulis": [
+       {
+        "teks": "✗ L rumput = L taman",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ L rumput = L taman − L kolam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "D",
+    "narasi": "Jadi jawabannya D, sepuluh x ditambah tujuh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya bentuk aljabar pada luas. Tipsnya, kalikan semua suku di dalam kurung, lalu kurangi luas kolam.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: bentuk aljabar pada luas",
+       {
+        "teks": "Tips: kali semua suku, lalu kurangi kolam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

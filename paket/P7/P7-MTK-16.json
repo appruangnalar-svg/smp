@@ -1,0 +1,414 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-16",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 16,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Sudut Segitiga Sama Kaki",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan gambar segitiga ABC berikut. Panjang AB sama dengan panjang AC."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 760\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" fill=\"#111111\"><path id=\"segitiga\" d=\"M240 680 L450 103 L660 680 Z\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"tanda-ab\" x1=\"330\" y1=\"386\" x2=\"360\" y2=\"397\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"tanda-ac\" x1=\"540\" y1=\"397\" x2=\"570\" y2=\"386\" stroke=\"#111111\" stroke-width=\"4\"/><path id=\"busur-a\" d=\"M419.2 187.6 A90 90 0 0 0 480.8 187.6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><path id=\"busur-b\" d=\"M320 680 A80 80 0 0 0 267.4 604.8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><text id=\"nilai-a\" x=\"450\" y=\"265\" text-anchor=\"middle\">40°</text><text id=\"nilai-b\" x=\"379\" y=\"588\" text-anchor=\"middle\">(2x+10)°</text><text id=\"titik-a\" x=\"450\" y=\"70\" text-anchor=\"middle\">A</text><text id=\"titik-b\" x=\"205\" y=\"708\" text-anchor=\"middle\">B</text><text id=\"titik-c\" x=\"695\" y=\"708\" text-anchor=\"middle\">C</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Nilai x adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "30"
+   },
+   {
+    "huruf": "B",
+    "teks": "35"
+   },
+   {
+    "huruf": "C",
+    "teks": "45"
+   },
+   {
+    "huruf": "D",
+    "teks": "65"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali segitiganya",
+    "langkah": "Pahami",
+    "ringkas": "Segitiga sama kaki",
+    "narasi": "Kita perhatikan gambarnya dulu.",
+    "butir": [
+     {
+      "narasi": "Panjang AB sama dengan panjang AC. Jadi segitiga ABC adalah segitiga sama kaki.",
+      "tanda": [
+       {
+        "kutip": "Panjang AB sama dengan panjang AC.",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut alasnya adalah sudut B dan sudut C."
+     },
+     {
+      "narasi": "Sudut A besarnya sudah diketahui. Sudut B memuat x.",
+      "tanda": [
+       {
+        "svg": "busur-a",
+        "alat": "lingkar",
+        "label": "DIKETAHUI"
+       },
+       {
+        "svg": "busur-b",
+        "alat": "lingkar",
+        "label": "MEMUAT X"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari adalah nilai x.",
+      "tanda": [
+       {
+        "kutip": "Nilai x adalah ....",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari nilai x",
+    "langkah": "Hitung",
+    "ringkas": "Sudut alas sama besar",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Sudut A besarnya empat puluh derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "∠A = 40°",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "nilai-a"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut B besarnya dua x ditambah sepuluh derajat.",
+      "tulis": [
+       {
+        "teks": "∠B = (2x+10)°",
+        "dari": [
+         {
+          "angka": "2x+10",
+          "svg": "nilai-b"
+         }
+        ],
+        "hasil": {
+         "angka": "2x+10",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah nilai x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Jumlah sudut dalam segitiga adalah seratus delapan puluh derajat."
+     },
+     {
+      "narasi": "Maka jumlah sudut B dan sudut C adalah seratus delapan puluh dikurangi empat puluh.",
+      "tulis": [
+       {
+        "label": "① Kurangi",
+        "teks": "∠B + ∠C = 180 − 40 = 140",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "140",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Karena AB sama dengan AC, sudut B sama dengan sudut C."
+     },
+     {
+      "narasi": "Jadi sudut B adalah seratus empat puluh dibagi dua.",
+      "tulis": [
+       {
+        "label": "② Bagi",
+        "teks": "∠B = 140 : 2 = 70",
+        "dari": [
+         {
+          "angka": "140",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "70",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Sudut B sama dengan tujuh puluh derajat. Maka dua x ditambah sepuluh sama dengan tujuh puluh.",
+      "tulis": [
+       {
+        "label": "③ Samakan",
+        "teks": "2x+10 = 70",
+        "dari": [
+         {
+          "angka": "2x+10",
+          "hasil": "d2"
+         },
+         {
+          "angka": "70",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Kedua ruas dikurangi sepuluh. Dua x sama dengan enam puluh.",
+      "tulis": [
+       {
+        "label": "④ Kurangi",
+        "teks": "2x = 70 − 10 = 60",
+        "dari": [
+         {
+          "angka": "70",
+          "hasil": "h2"
+         },
+         {
+          "angka": "10",
+          "svg": "nilai-b"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima. Kedua ruas dibagi dua. Kita dapat x sama dengan tiga puluh.",
+      "tulis": [
+       {
+        "label": "⑤ Bagi",
+        "teks": "x = 60 : 2 = 30",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h3"
+         },
+         {
+          "angka": "2",
+          "svg": "nilai-b"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilai x adalah tiga puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 30",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek semua pilihan, termasuk asal jawaban yang salah.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga puluh. Kita cek, dua kali tiga puluh ditambah sepuluh sama dengan tujuh puluh."
+     },
+     {
+      "narasi": "Itu sama dengan sudut B hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "2×30+10 = 70"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga puluh lima. Ini muncul kalau dua x langsung disamakan dengan tujuh puluh. Bilangan sepuluh terlupakan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "sepuluh terlupakan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat puluh lima. Ini muncul kalau sudut A dikira sudut alas."
+     },
+     {
+      "narasi": "Maka sudut B dihitung seratus delapan puluh dikurangi empat puluh dikurangi empat puluh, yaitu seratus.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "sudut A dikira alas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam puluh lima."
+     },
+     {
+      "narasi": "Ini muncul kalau sudut B dihitung seratus delapan puluh dikurangi empat puluh, yaitu seratus empat puluh."
+     },
+     {
+      "narasi": "Padahal itu jumlah dua sudut alas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tidak dibagi dua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagi dua sudut alas",
+    "narasi": "Ada kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Seratus empat puluh derajat adalah jumlah dua sudut alas. Jangan memakainya sebagai sudut B saja.",
+      "tulis": [
+       {
+        "teks": "✗ ∠B = 180 − 40 = 140",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "nilai-a"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, sudut B dan sudut C sama besar. Jadi hasilnya dibagi dua.",
+      "tulis": [
+       {
+        "teks": "✓ ∠B = 140 : 2 = 70",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Nilai x sudah ketemu",
+    "narasi": "Jadi jawabannya A, tiga puluh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sudut segitiga sama kaki. Tipsnya, ingat bahwa dua sudut alas selalu sama besar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 30",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "30",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: sudut segitiga sama kaki",
+       {
+        "teks": "Tips: sudut alas sama besar, jumlah tiga sudut 180°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

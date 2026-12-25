@@ -1,0 +1,226 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-PERTANYAAN-1",
+ "materi": "DAT-PERTANYAAN",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Pertanyaan Statistik",
+ "sub": "jawabannya beragam",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pertanyaan Statistik"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertanyaan statistik dijawab dengan mengumpulkan data, dan jawabannya beragam."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertanyaan yang baik jelas: siapa yang ditanya dan apa yang diukur."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: perbaiki pertanyaan ini supaya bisa diteliti."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "Apakah siswa rajin belajar?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Pertanyaan statistik",
+    "langkah": "Mulai",
+    "ringkas": "Tidak semua pertanyaan",
+    "narasi": "Berapa tinggi Monas? Apakah itu pertanyaan statistik?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Satu jawaban atau beragam?",
+    "narasi": "Kita pilah pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Tinggi Monas dan nama ketua kelas hanya punya satu jawaban. Lama tidur siswa dan makanan kesukaan, jawabannya beragam.",
+      "tanda": [
+       {
+        "kutip": "jawabannya beragam",
+        "alat": "stabilo",
+        "label": "CIRI"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pilah",
+       "kotak": [
+        "Satu jawaban",
+        "Beragam"
+       ],
+       "kartu": [
+        [
+         "Berapa tinggi Monas?",
+         0
+        ],
+        [
+         "Berapa jam siswa kelas 8 tidur?",
+         1
+        ],
+        [
+         "Siapa ketua kelas 8A?",
+         0
+        ],
+        [
+         "Apa makanan kesukaan siswa?",
+         1
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Yang beragam itulah pertanyaan statistik, karena harus mengumpulkan data dari banyak orang.",
+      "tanda": [
+       {
+        "kutip": "mengumpulkan data",
+        "alat": "stabilo",
+        "label": "CIRI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "beragam → pertanyaan statistik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Perbaiki pertanyaannya",
+    "narasi": "Sekarang kita perbaiki.",
+    "butir": [
+     {
+      "narasi": "Kata rajin tidak jelas ukurannya. Tiap orang bisa mengartikan berbeda.",
+      "tanda": [
+       {
+        "kutip": "Apakah siswa rajin belajar?",
+        "alat": "stabilo",
+        "label": "TIDAK JELAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "rajin = ?",
+        "label": "① Masalah"
+       }
+      ]
+     },
+     {
+      "narasi": "Tentukan siapa yang ditanya, misalnya siswa kelas delapan.",
+      "tanda": [
+       {
+        "kutip": "siapa yang ditanya",
+        "alat": "stabilo",
+        "label": "①"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "siswa kelas 8",
+        "label": "② Siapa"
+       }
+      ]
+     },
+     {
+      "narasi": "Tentukan apa yang diukur, misalnya lama belajar dalam menit.",
+      "tanda": [
+       {
+        "kutip": "apa yang diukur",
+        "alat": "stabilo",
+        "label": "②"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "menit belajar per hari",
+        "label": "③ Ukuran"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pertanyaannya: berapa menit siswa kelas delapan belajar setiap hari?",
+      "tulis": [
+       {
+        "teks": "Berapa menit siswa kelas 8",
+        "label": "Jadi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "belajar setiap hari?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada angkanya belum tentu",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Jangan tertipu kata berapa. Berapa jumlah hari dalam seminggu? Jawabannya pasti tujuh, jadi bukan pertanyaan statistik.",
+      "tulis": [
+       {
+        "teks": "✗ Berapa hari dalam seminggu?",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Berapa jam kamu tidur?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Beragam dan jelas",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Tanyakan: apakah jawabannya beragam, dan apakah ukurannya jelas?",
+      "tulis": [
+       {
+        "teks": "jawabannya beragam?",
+        "warna": "biru"
+       },
+       {
+        "teks": "siapa dan apa yang diukur?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

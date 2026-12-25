@@ -1,0 +1,409 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-12",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 12,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Biaya Parkir Motor dan Mobil",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nadia tinggal di Kendari. Hari ini ia memarkir sepeda motornya selama x jam. Ia juga memarkir mobil ayahnya selama y jam di tempat parkir yang sama. Tarif parkir tampak pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 270\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"tabel-tarif\" x=\"40\" y=\"20\" width=\"820\" height=\"230\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"3\"/><rect id=\"baris-kepala\" x=\"40\" y=\"20\" width=\"820\" height=\"70\" fill=\"#e6eef8\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"500\" y1=\"20\" x2=\"500\" y2=\"250\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"40\" y1=\"170\" x2=\"860\" y2=\"170\" stroke=\"#333\" stroke-width=\"3\"/><text id=\"kepala-jenis\" x=\"270\" y=\"67\" font-size=\"30\" font-weight=\"bold\" text-anchor=\"middle\">Jenis Kendaraan</text><text id=\"kepala-tarif\" x=\"680\" y=\"67\" font-size=\"30\" font-weight=\"bold\" text-anchor=\"middle\">Tarif per Jam</text><text id=\"jenis-motor\" x=\"270\" y=\"140\" font-size=\"30\" text-anchor=\"middle\">Sepeda motor</text><text id=\"tarif-motor\" x=\"680\" y=\"140\" font-size=\"30\" text-anchor=\"middle\">Rp2.000,00</text><text id=\"jenis-mobil\" x=\"270\" y=\"220\" font-size=\"30\" text-anchor=\"middle\">Mobil</text><text id=\"tarif-mobil\" x=\"680\" y=\"220\" font-size=\"30\" text-anchor=\"middle\">Rp4.000,00</text></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Bentuk aljabar yang menyatakan total biaya parkir Nadia, dalam rupiah, adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "4.000x + 2.000y"
+   },
+   {
+    "huruf": "B",
+    "teks": "2.000x + 4.000y"
+   },
+   {
+    "huruf": "C",
+    "teks": "6.000(x + y)"
+   },
+   {
+    "huruf": "D",
+    "teks": "6.000xy"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali datanya",
+    "langkah": "Pahami",
+    "ringkas": "Lama parkir dan tarif",
+    "narasi": "Kita lihat dulu apa yang diketahui dan apa yang ditanya.",
+    "butir": [
+     {
+      "narasi": "Nadia memarkir sepeda motor selama x jam. Lama parkir ditulis dengan huruf x karena belum diketahui.",
+      "tanda": [
+       {
+        "kutip": "memarkir sepeda motornya selama x jam",
+        "alat": "stabilo",
+        "label": "MOTOR X JAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia juga memarkir mobil selama y jam. Lama parkir mobil ditulis dengan huruf y.",
+      "tanda": [
+       {
+        "kutip": "memarkir mobil ayahnya selama y jam",
+        "alat": "stabilo",
+        "label": "MOBIL Y JAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tarif tiap kendaraan untuk satu jam ada di tabel.",
+      "tanda": [
+       {
+        "svg": "tabel-tarif",
+        "alat": "sorot",
+        "label": "TARIF PER JAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah bentuk aljabar untuk total biaya parkir.",
+      "tanda": [
+       {
+        "kutip": "total biaya parkir",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Susun bentuk aljabarnya",
+    "langkah": "Hitung",
+    "ringkas": "Biaya = tarif kali lama",
+    "narasi": "Kita susun biayanya satu per satu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Tarif motor dua ribu rupiah tiap jam.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "motor = 2.000 per jam",
+        "dari": [
+         {
+          "angka": "2.000",
+          "svg": "tarif-motor"
+         }
+        ],
+        "hasil": {
+         "angka": "2.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tarif mobil empat ribu rupiah tiap jam.",
+      "tulis": [
+       {
+        "teks": "mobil = 4.000 per jam",
+        "dari": [
+         {
+          "angka": "4.000",
+          "svg": "tarif-mobil"
+         }
+        ],
+        "hasil": {
+         "angka": "4.000",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lama parkir motor x jam, dan lama parkir mobil y jam.",
+      "tulis": [
+       {
+        "teks": "lama: motor x jam ; mobil y jam"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: bentuk aljabar untuk total biaya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "total biaya = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: biaya motor sama dengan tarif dikali lama parkir. Dua ribu dikali x sama dengan dua ribu x.",
+      "tulis": [
+       {
+        "label": "① Motor",
+        "teks": "2.000 × x = 2.000x",
+        "dari": [
+         {
+          "angka": "2.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2.000x",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: biaya mobil sama dengan empat ribu dikali y, yaitu empat ribu y.",
+      "tulis": [
+       {
+        "label": "② Mobil",
+        "teks": "4.000 × y = 4.000y",
+        "dari": [
+         {
+          "angka": "4.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "4.000y",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: total biaya adalah biaya motor ditambah biaya mobil.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "total = 2.000x + 4.000y",
+        "dari": [
+         {
+          "angka": "2.000x",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4.000y",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "2.000x + 4.000y",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi total biaya parkir Nadia adalah dua ribu x ditambah empat ribu y.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 2.000x + 4.000y → B",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2.000x + 4.000y",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A. Di sini tarif motor dan tarif mobil tertukar. Padahal motor dua ribu dan mobil empat ribu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tarif tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B sama dengan hasil kita. Motor dua ribu x, mobil empat ribu y, lalu dijumlahkan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "2.000x + 4.000y"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C. Di sini kedua tarif dijumlahkan lalu dikali seluruh jam parkir."
+     },
+     {
+      "narasi": "Padahal motor hanya x jam dengan tarif dua ribu, dan mobil hanya y jam dengan tarif empat ribu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tarif tiap jenis berbeda"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D. Di sini semuanya dikalikan menjadi satu suku. Padahal biaya motor dan biaya mobil harus ditambah, bukan dikali.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "seharusnya ditambah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tarif jangan tertukar",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menukar tarif motor dan mobil. Cocokkan dulu tiap huruf dengan kendaraannya.",
+      "tulis": [
+       {
+        "teks": "✗ 4.000x + 2.000y",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4.000",
+          "svg": "tarif-mobil"
+         },
+         {
+          "angka": "2.000",
+          "svg": "tarif-motor"
+         }
+        ]
+       },
+       {
+        "teks": "✓ motor 2.000x ; mobil 4.000y",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2.000",
+          "svg": "tarif-motor"
+         },
+         {
+          "angka": "4.000",
+          "svg": "tarif-mobil"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menggabungkan dua suku yang tidak sejenis. Suku dengan x dan suku dengan y tidak bisa dijumlahkan menjadi satu suku.",
+      "tulis": [
+       {
+        "teks": "✗ 2.000x + 4.000y = 6.000xy",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2.000",
+          "svg": "tarif-motor"
+         },
+         {
+          "angka": "4.000",
+          "svg": "tarif-mobil"
+         }
+        ]
+       },
+       {
+        "teks": "✓ tetap 2.000x + 4.000y",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2.000",
+          "svg": "tarif-motor"
+         },
+         {
+          "angka": "4.000",
+          "svg": "tarif-mobil"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tarif kali lama, lalu jumlah",
+    "narasi": "Jadi jawabannya B, dua ribu x ditambah empat ribu y.",
+    "butir": [
+     {
+      "narasi": "Konsepnya model bentuk aljabar dari situasi. Tipsnya, biaya tiap kendaraan sama dengan tarif dikali lama parkir, lalu jumlahkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 2.000x + 4.000y",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "2.000x + 4.000y",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: model bentuk aljabar dari situasi",
+       {
+        "teks": "Tips: biaya = tarif × lama, lalu jumlahkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

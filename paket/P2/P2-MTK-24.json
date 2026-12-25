@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-24",
  "paket": 2,
  "mapel": "Matematika",
@@ -8,8 +8,15 @@
  "subelemen": "Pengukuran",
  "level": "Penalaran",
  "bentuk": "Kategori",
- "labels": ["Mungkin", "Tidak Mungkin"],
- "kunci": ["Tidak Mungkin", "Tidak Mungkin", "Mungkin"],
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Tidak Mungkin",
+  "Tidak Mungkin",
+  "Mungkin"
+ ],
  "judul": "Cokelat Bola",
  "lembar": {
   "blok": [
@@ -19,7 +26,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 980 430\">\n<g id=\"tabung-siti\"><text x=\"130\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tabung Siti</text><path d=\"M70,120 L70,320 A60,18 0 0 0 190,320 L190,120 Z\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"130\" cy=\"120\" rx=\"60\" ry=\"18\" fill=\"#A9743F\" stroke=\"#4B2E12\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-siti\"><text x=\"130\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text><text x=\"130\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 25 cm</text></g>\n<g id=\"tabung-nisa\"><text x=\"390\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tabung Cut Nisa</text><path d=\"M330,80 L330,320 A60,18 0 0 0 450,320 L450,80 Z\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"390\" cy=\"80\" rx=\"60\" ry=\"18\" fill=\"#A9743F\" stroke=\"#4B2E12\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-nisa\"><text x=\"390\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text><text x=\"390\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 30 cm</text></g>\n<g id=\"bola-kecil\"><circle cx=\"620\" cy=\"296\" r=\"24\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"611\" cy=\"287\" rx=\"7\" ry=\"5\" fill=\"#C9955E\"/></g>\n<g id=\"ukuran-kecil\"><text x=\"620\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Bola kecil</text><text x=\"620\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 6 cm</text></g>\n<g id=\"bola-besar\"><circle cx=\"850\" cy=\"272\" r=\"48\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"832\" cy=\"254\" rx=\"14\" ry=\"9\" fill=\"#C9955E\"/></g>\n<g id=\"ukuran-besar\"><text x=\"850\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Bola besar</text><text x=\"850\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text></g>\n</svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 980 430\">\n<g id=\"tabung-siti\"><text x=\"130\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tabung Siti</text><path d=\"M70,120 L70,320 A60,18 0 0 0 190,320 L190,120 Z\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"130\" cy=\"120\" rx=\"60\" ry=\"18\" fill=\"#A9743F\" stroke=\"#4B2E12\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-siti\"><text id=\"diameter-siti\" x=\"130\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text><text id=\"tinggi-siti\" x=\"130\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 25 cm</text></g>\n<g id=\"tabung-nisa\"><text x=\"390\" y=\"40\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tabung Cut Nisa</text><path d=\"M330,80 L330,320 A60,18 0 0 0 450,320 L450,80 Z\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"390\" cy=\"80\" rx=\"60\" ry=\"18\" fill=\"#A9743F\" stroke=\"#4B2E12\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-nisa\"><text id=\"diameter-nisa\" x=\"390\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text><text id=\"tinggi-nisa\" x=\"390\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 30 cm</text></g>\n<g id=\"bola-kecil\"><circle cx=\"620\" cy=\"296\" r=\"24\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"611\" cy=\"287\" rx=\"7\" ry=\"5\" fill=\"#C9955E\"/></g>\n<g id=\"ukuran-kecil\"><text x=\"620\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Bola kecil</text><text id=\"diameter-kecil\" x=\"620\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 6 cm</text></g>\n<g id=\"bola-besar\"><circle cx=\"850\" cy=\"272\" r=\"48\" fill=\"#7A4A21\" stroke=\"#4B2E12\" stroke-width=\"3\"/><ellipse cx=\"832\" cy=\"254\" rx=\"14\" ry=\"9\" fill=\"#C9955E\"/></g>\n<g id=\"ukuran-besar\"><text x=\"850\" y=\"370\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Bola besar</text><text id=\"diameter-besar\" x=\"850\" y=\"406\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Diameter 12 cm</text></g>\n</svg>",
     "lebar": 1
    },
    {
@@ -47,7 +54,10 @@
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
     "butir": [
-     {"jeda": 6, "narasi": ""}
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
     ]
    },
    {
@@ -60,92 +70,808 @@
      {
       "narasi": "Soal ini hanya memakai tabung Cut Nisa. Tabung Siti tidak kita pakai.",
       "tanda": [
-       {"svg": "tabung-nisa", "alat": "sorot", "label": "TABUNG NISA"}
+       {
+        "svg": "tabung-nisa",
+        "alat": "sorot",
+        "label": "TABUNG NISA"
+       }
       ]
      },
      {
       "narasi": "Syarat pertama, seluruh cokelat di tabung habis dituang tanpa sisa.",
       "tanda": [
-       {"kutip": "seluruh cokelat cair dari tabungnya sampai habis", "alat": "garis", "label": "SYARAT 1"}
+       {
+        "kutip": "seluruh cokelat cair dari tabungnya sampai habis",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       }
       ],
-      "tulis": ["S1: cokelat habis, tanpa sisa"]
+      "tulis": [
+       "S1: cokelat habis, tanpa sisa"
+      ]
      },
      {
       "narasi": "Syarat kedua, semua cetakan terisi penuh. Jadi tidak ada cetakan yang setengah terisi.",
       "tanda": [
-       {"kutip": "semua cetakan terisi penuh", "alat": "garis", "label": "SYARAT 2"}
+       {
+        "kutip": "semua cetakan terisi penuh",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       }
       ],
-      "tulis": ["S2: tiap bola penuh"]
+      "tulis": [
+       "S2: tiap bola penuh"
+      ]
      },
      {
       "narasi": "Syarat ketiga, bola kecil dan bola besar sama-sama dipakai, minimal satu.",
       "tanda": [
-       {"kutip": "Kedua jenis cetakan dipakai paling sedikit satu kali", "alat": "lingkar", "label": "SYARAT 3"}
+       {
+        "kutip": "Kedua jenis cetakan dipakai paling sedikit satu kali",
+        "alat": "lingkar",
+        "label": "SYARAT 3"
+       }
       ],
       "tulis": [
-       {"teks": "S3: bola kecil ≥ 1 dan bola besar ≥ 1", "warna": "merah"}
+       {
+        "teks": "S3: tiap jenis ≥ 1 bola",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "paling sedikit satu kali"
+         }
+        ]
+       }
       ]
      },
      {
       "narasi": "Mungkin berarti ada pembagian yang memenuhi semua syarat. Tidak mungkin berarti tidak ada satu pun.",
       "tulis": [
-       {"teks": "MUNGKIN = ada pembagian yang memenuhi semua syarat", "warna": "hijau"},
-       {"teks": "TIDAK MUNGKIN = tidak ada satu pun", "warna": "merah"}
+       {
+        "teks": "MUNGKIN = ada pembagian yang memenuhi semua syarat",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK MUNGKIN = tidak ada satu pun",
+        "warna": "merah"
+       }
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung volumenya",
+    "judul": "Volume tabung Cut Nisa",
     "langkah": "Hitung",
-    "ringkas": "Tabung = 30 bola kecil",
-    "narasi": "Kita hitung volume tabung dan kedua jenis bola.",
+    "ringkas": "Isi tabung Cut Nisa",
+    "narasi": "Pertama, kita hitung isi tabung Cut Nisa.",
     "butir": [
      {
-      "narasi": "Tabung Cut Nisa berdiameter dua belas sentimeter, jadi jari-jarinya enam sentimeter. Tingginya tiga puluh sentimeter.",
+      "narasi": "Tabung Cut Nisa berdiameter dua belas sentimeter dan tingginya tiga puluh sentimeter. Pi tiga koma satu empat.",
       "tanda": [
-       {"svg": "ukuran-nisa", "alat": "lingkar", "label": "R DAN T"},
-       {"kutip": "Gunakan π = 3,14.", "alat": "lingkar", "label": "NILAI PI"}
+       {
+        "svg": "diameter-nisa",
+        "alat": "lingkar",
+        "label": "DIAMETER"
+       },
+       {
+        "svg": "tinggi-nisa",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
       ],
       "tulis": [
-       "Tabung: r = 12 : 2 = 6 cm",
-       "t = 30 cm · π = 3,14"
+       {
+        "label": "Diketahui",
+        "teks": "diameter = 12 ; tinggi = 30 ; π = 3,14",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "diameter-nisa"
+         },
+         {
+          "angka": "30",
+          "svg": "tinggi-nisa"
+         },
+         {
+          "angka": "3,14",
+          "kutip": "Gunakan π = 3,14."
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "30",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "3,14",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Volume tabung: tiga koma satu empat kali tiga puluh enam kali tiga puluh, sama dengan tiga ribu tiga ratus sembilan puluh satu koma dua sentimeter kubik.",
+      "narasi": "Yang ditanya: berapa isi tabung Cut Nisa?",
       "tulis": [
-       "V tabung = π × r² × t",
-       {"teks": "= 3,14 × 36 × 30 = 3.391,2 cm³", "warna": "biru"}
+       {
+        "label": "Ditanya",
+        "teks": "V tabung = … ?"
+       }
       ]
      },
      {
-      "narasi": "Bola kecil berjari-jari tiga sentimeter. Volumenya empat per tiga kali tiga koma satu empat kali dua puluh tujuh, yaitu seratus tiga belas koma nol empat sentimeter kubik.",
+      "narasi": "Rumus volume tabung: pi kali jari-jari kali jari-jari kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = π × r × r × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "tabung",
+       "r": 6,
+       "t": 30,
+       "satuan": "cm",
+       "nama": "Tabung Cut Nisa"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jari-jari sama dengan diameter dibagi dua. Dua belas dibagi dua sama dengan enam.",
+      "tulis": [
+       {
+        "label": "① Jari-jari",
+        "teks": "12 : 2 = 6",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "tabung",
+       "r": 6,
+       "t": 30,
+       "satuan": "cm",
+       "nama": "Tabung Cut Nisa"
+      }
+     },
+     {
+      "narasi": "Langkah dua: masukkan angkanya ke rumus. Pi tiga koma satu empat, jari-jari enam, tinggi tiga puluh.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "V = 3,14 × 6 × 6 × 30",
+        "dari": [
+         {
+          "angka": "3,14",
+          "hasil": "d3"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jari-jari kali jari-jari. Enam kali enam sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "③ Kuadrat",
+        "teks": "6 × 6 = 36",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: kalikan dengan pi."
+     },
+     {
+      "narasi": "Tiga koma satu empat kali tiga puluh enam sama dengan seratus tiga belas koma nol empat.",
+      "tulis": [
+       {
+        "label": "④ Luas alas",
+        "teks": "3,14 × 36 = 113,04",
+        "dari": [
+         {
+          "angka": "3,14",
+          "hasil": "d3"
+         },
+         {
+          "angka": "36",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "113,04",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: kalikan dengan tinggi. Seratus tiga belas koma nol empat kali tiga puluh sama dengan tiga ribu tiga ratus sembilan puluh satu koma dua sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "⑤ Volume",
+        "teks": "113,04 × 30 = 3.391,2",
+        "dari": [
+         {
+          "angka": "113,04",
+          "hasil": "h3"
+         },
+         {
+          "angka": "30",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3.391,2",
+         "id": "h4"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "tabung",
+       "r": 6,
+       "t": 30,
+       "satuan": "cm",
+       "nama": "Tabung Cut Nisa",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume bola kecil",
+    "langkah": "Hitung",
+    "ringkas": "Isi satu bola kecil",
+    "narasi": "Sekarang kita hitung isi satu bola kecil.",
+    "butir": [
+     {
+      "narasi": "Diameter bola kecil enam sentimeter. Pi tiga koma satu empat, sesuai soal.",
       "tanda": [
-       {"svg": "bola-kecil", "alat": "sorot", "label": "BOLA KECIL"}
+       {
+        "svg": "diameter-kecil",
+        "alat": "lingkar",
+        "label": "DIAMETER"
+       },
+       {
+        "kutip": "Gunakan π = 3,14.",
+        "alat": "lingkar",
+        "label": "NILAI PI"
+       }
       ],
       "tulis": [
-       "V bola = 4/3 × π × r³",
-       "Kecil: r = 3 → 4/3 × 3,14 × 27",
-       {"teks": "V kecil = 113,04 cm³", "warna": "biru"}
+       {
+        "label": "Diketahui",
+        "teks": "diameter = 6 ; π = 3,14",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "diameter-kecil"
+         },
+         {
+          "angka": "3,14",
+          "kutip": "Gunakan π = 3,14."
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "3,14",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Bola besar berjari-jari enam sentimeter. Volumenya empat per tiga kali tiga koma satu empat kali dua ratus enam belas, yaitu sembilan ratus empat koma tiga dua sentimeter kubik.",
+      "narasi": "Yang ditanya: berapa isi satu bola kecil?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V bola kecil = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus volume bola: empat per tiga kali pi kali jari-jari pangkat tiga.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = 4/3 × π × r³"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "bola",
+       "r": 3,
+       "satuan": "cm",
+       "nama": "Bola kecil"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jari-jari sama dengan diameter dibagi dua. Enam dibagi dua sama dengan tiga.",
+      "tulis": [
+       {
+        "label": "① Jari-jari",
+        "teks": "6 : 2 = 3",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "f1"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "bola",
+       "r": 3,
+       "satuan": "cm",
+       "nama": "Bola kecil"
+      }
+     },
+     {
+      "narasi": "Langkah dua: masukkan angkanya ke rumus. Pi diganti tiga koma satu empat, jari-jari diganti tiga.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "V = 4/3 × 3,14 × 3³",
+        "dari": [
+         {
+          "angka": "3,14",
+          "hasil": "e2"
+         },
+         {
+          "angka": "3",
+          "hasil": "f1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tiga pangkat tiga sama dengan tiga kali tiga kali tiga, yaitu dua puluh tujuh.",
+      "tulis": [
+       {
+        "label": "③ Pangkat",
+        "teks": "3³ = 27",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "f1"
+         }
+        ],
+        "hasil": {
+         "angka": "27",
+         "id": "f2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: dua puluh tujuh dibagi tiga sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "④ Bagi tiga",
+        "teks": "27 : 3 = 9",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "f2"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "f3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: empat kali sembilan sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "⑤ Kali empat",
+        "teks": "4 × 9 = 36",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "f3"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "f4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam: tiga puluh enam kali tiga koma satu empat sama dengan seratus tiga belas koma nol empat sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "⑥ Kali pi",
+        "teks": "36 × 3,14 = 113,04",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "f4"
+         },
+         {
+          "angka": "3,14",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "113,04",
+         "id": "f5"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume bola besar",
+    "langkah": "Hitung",
+    "ringkas": "Isi satu bola besar",
+    "narasi": "Sekarang kita hitung isi satu bola besar.",
+    "butir": [
+     {
+      "narasi": "Diameter bola besar dua belas sentimeter. Pi tiga koma satu empat, sesuai soal.",
       "tanda": [
-       {"svg": "bola-besar", "alat": "sorot", "label": "BOLA BESAR"}
+       {
+        "svg": "diameter-besar",
+        "alat": "lingkar",
+        "label": "DIAMETER"
+       },
+       {
+        "kutip": "Gunakan π = 3,14.",
+        "alat": "lingkar",
+        "label": "NILAI PI"
+       }
       ],
       "tulis": [
-       "Besar: r = 6 → 4/3 × 3,14 × 216",
-       {"teks": "V besar = 904,32 cm³", "warna": "biru"}
+       {
+        "label": "Diketahui",
+        "teks": "diameter = 12 ; π = 3,14",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "diameter-besar"
+         },
+         {
+          "angka": "3,14",
+          "kutip": "Gunakan π = 3,14."
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "3,14",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Satu bola besar sama dengan delapan bola kecil. Isi tabung sama dengan tiga puluh bola kecil. Pakai ini sebagai satuan supaya hitungan lebih mudah.",
+      "narasi": "Yang ditanya: berapa isi satu bola besar?",
       "tulis": [
-       {"teks": "1 besar = 904,32 : 113,04 = 8 kecil", "warna": "hijau"},
-       {"teks": "tabung = 3.391,2 : 113,04 = 30 kecil", "warna": "hijau"}
+       {
+        "label": "Ditanya",
+        "teks": "V bola besar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = 4/3 × π × r³"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "bola",
+       "r": 3,
+       "r2": 6,
+       "satuan": "cm",
+       "nama": "Bola besar"
+      }
+     },
+     {
+      "narasi": "Langkah satu: jari-jari sama dengan diameter dibagi dua. Dua belas dibagi dua sama dengan enam.",
+      "tulis": [
+       {
+        "label": "① Jari-jari",
+        "teks": "12 : 2 = 6",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "f1"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "bola",
+       "r": 3,
+       "r2": 6,
+       "satuan": "cm",
+       "nama": "Bola besar"
+      }
+     },
+     {
+      "narasi": "Langkah dua: masukkan angkanya ke rumus. Pi diganti tiga koma satu empat, jari-jari diganti enam.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "V = 4/3 × 3,14 × 6³",
+        "dari": [
+         {
+          "angka": "3,14",
+          "hasil": "e2"
+         },
+         {
+          "angka": "6",
+          "hasil": "f1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: enam pangkat tiga sama dengan enam kali enam kali enam, yaitu dua ratus enam belas.",
+      "tulis": [
+       {
+        "label": "③ Pangkat",
+        "teks": "6³ = 216",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "f1"
+         }
+        ],
+        "hasil": {
+         "angka": "216",
+         "id": "f2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: dua ratus enam belas dibagi tiga sama dengan tujuh puluh dua.",
+      "tulis": [
+       {
+        "label": "④ Bagi tiga",
+        "teks": "216 : 3 = 72",
+        "dari": [
+         {
+          "angka": "216",
+          "hasil": "f2"
+         }
+        ],
+        "hasil": {
+         "angka": "72",
+         "id": "f3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: empat kali tujuh puluh dua sama dengan dua ratus delapan puluh delapan.",
+      "tulis": [
+       {
+        "label": "⑤ Kali empat",
+        "teks": "4 × 72 = 288",
+        "dari": [
+         {
+          "angka": "72",
+          "hasil": "f3"
+         }
+        ],
+        "hasil": {
+         "angka": "288",
+         "id": "f4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam: dua ratus delapan puluh delapan kali tiga koma satu empat sama dengan sembilan ratus empat koma tiga dua sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "⑥ Kali pi",
+        "teks": "288 × 3,14 = 904,32",
+        "dari": [
+         {
+          "angka": "288",
+          "hasil": "f4"
+         },
+         {
+          "angka": "3,14",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "904,32",
+         "id": "f5"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Samakan satuannya",
+    "langkah": "Hitung",
+    "ringkas": "Satuan: bola kecil",
+    "narasi": "Supaya mudah, kita ukur semuanya dengan satuan bola kecil.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, isi tabung tiga ribu tiga ratus sembilan puluh satu koma dua."
+     },
+     {
+      "narasi": "Bola besar sembilan ratus empat koma tiga dua, bola kecil seratus tiga belas koma nol empat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tabung 3.391,2 ; besar 904,32 ; kecil 113,04",
+        "hasil": [
+         {
+          "angka": "3.391,2",
+          "id": "g1",
+          "kotak": false
+         },
+         {
+          "angka": "904,32",
+          "id": "g2",
+          "kotak": false
+         },
+         {
+          "angka": "113,04",
+          "id": "g3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: satu bola besar dan isi tabung, masing-masing sama dengan berapa bola kecil?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "besar dan tabung = … kecil ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: isi bola besar dibagi isi bola kecil. Hasilnya delapan.",
+      "tulis": [
+       {
+        "label": "① Besar",
+        "teks": "904,32 : 113,04 = 8",
+        "dari": [
+         {
+          "angka": "904,32",
+          "hasil": "g2"
+         },
+         {
+          "angka": "113,04",
+          "hasil": "g3"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "k1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: isi tabung dibagi isi bola kecil. Hasilnya tiga puluh.",
+      "tulis": [
+       {
+        "label": "② Tabung",
+        "teks": "3.391,2 : 113,04 = 30",
+        "dari": [
+         {
+          "angka": "3.391,2",
+          "hasil": "g1"
+         },
+         {
+          "angka": "113,04",
+          "hasil": "g3"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "k2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi satu bola besar sama dengan delapan bola kecil, dan tabung berisi tiga puluh bola kecil."
+     },
+     {
+      "narasi": "Syaratnya: delapan kali banyak bola besar, ditambah banyak bola kecil, harus tepat tiga puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "8 × besar + kecil = 30",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "k1"
+         },
+         {
+          "angka": "30",
+          "hasil": "k2"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -156,32 +882,163 @@
     "langkah": "P1",
     "ringkas": "Habis atau tidak?",
     "narasi": "Pernyataan satu: Cut Nisa membuat dua belas bola kecil dan dua bola besar.",
-    "sasaran": {"pernyataan": 1},
+    "sasaran": {
+     "pernyataan": 1
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah dua belas bola kecil dan dua bola besar tepat menghabiskan cokelat di tabung?",
       "tanda": [
-       {"pernyataan": 1, "alat": "sorot"}
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Dua belas bola kecil sama dengan seribu tiga ratus lima puluh enam koma empat delapan. Dua bola besar sama dengan seribu delapan ratus delapan koma enam empat.",
+      "narasi": "Dari hitungan tadi: tabung berisi tiga puluh bola kecil, dan satu bola besar sama dengan delapan bola kecil.",
       "tulis": [
-       "12 kecil: 12 × 113,04 = 1.356,48",
-       "2 besar: 2 × 904,32 = 1.808,64"
+       {
+        "label": "Diketahui",
+        "teks": "tabung = 30 kecil ; besar = 8 kecil",
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Jumlahnya tiga ribu seratus enam puluh lima koma satu dua. Isi tabung tiga ribu tiga ratus sembilan puluh satu koma dua, jadi masih tersisa dua ratus dua puluh enam koma nol delapan.",
-      "tulis": [
-       "jumlah = 1.356,48 + 1.808,64 = 3.165,12 cm³",
-       {"teks": "3.391,2 − 3.165,12 = 226,08 ≠ 0 ✗", "warna": "merah"}
-      ]
-     },
-     {
-      "narasi": "Cokelat tidak habis, melanggar syarat pertama. Jadi pernyataan satu tidak mungkin.",
+      "narasi": "Pernyataan satu memakai dua belas bola kecil dan dua bola besar.",
       "tanda": [
-       {"jawab": 1, "label": "Tidak Mungkin", "catatan": "cokelat masih bersisa"}
+       {
+        "kutip": "12 bola kecil",
+        "alat": "stabilo",
+        "label": "BOLA KECIL"
+       },
+       {
+        "kutip": "2 bola besar",
+        "alat": "stabilo",
+        "label": "BOLA BESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kecil = 12 ; besar = 2",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "12 bola kecil"
+         },
+         {
+          "angka": "2",
+          "kutip": "2 bola besar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "jumlah isi = 30 kecil ?",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua bola besar. Dua kali delapan sama dengan enam belas bola kecil.",
+      "tulis": [
+       {
+        "label": "① Dua besar",
+        "teks": "2 × 8 = 16",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d4"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambah dua belas bola kecil. Jumlahnya dua puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Jumlah",
+        "teks": "12 + 16 = 28",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d3"
+         },
+         {
+          "angka": "16",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh delapan tidak sama dengan tiga puluh. Cokelat bersisa, jadi syarat pertama dilanggar. Pernyataan satu: tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Mungkin",
+        "catatan": "cokelat masih bersisa"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "28 ≠ 30 → Tidak Mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "28",
+          "hasil": "h2"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -192,28 +1049,131 @@
     "langkah": "P2",
     "ringkas": "Empat bola besar?",
     "narasi": "Pernyataan dua: Cut Nisa membuat empat bola besar dan sisanya bola kecil.",
-    "sasaran": {"pernyataan": 2},
+    "sasaran": {
+     "pernyataan": 2
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah empat bola besar saja sudah muat di dalam tabung?",
       "tanda": [
-       {"pernyataan": 2, "alat": "sorot"}
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Empat bola besar sama dengan empat kali sembilan ratus empat koma tiga dua, yaitu tiga ribu enam ratus tujuh belas koma dua delapan sentimeter kubik.",
+      "narasi": "Data ini masih sama seperti tadi.",
       "tulis": [
-       "4 besar: 4 × 904,32 = 3.617,28 cm³",
-       "(atau 4 × 8 = 32 bola kecil)"
+       {
+        "label": "Diketahui",
+        "teks": "tabung = 30 kecil ; besar = 8 kecil",
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Isi tabung hanya tiga ribu tiga ratus sembilan puluh satu koma dua. Empat bola besar sudah melebihi isi tabung, berapa pun bola kecilnya. Pernyataan dua: tidak mungkin.",
+      "narasi": "Pernyataan dua memakai empat bola besar.",
       "tanda": [
-       {"jawab": 2, "label": "Tidak Mungkin", "catatan": "4 besar sudah kelebihan"}
+       {
+        "kutip": "4 bola besar",
+        "alat": "stabilo",
+        "label": "BOLA BESAR"
+       }
       ],
       "tulis": [
-       {"teks": "3.617,28 > 3.391,2 ✗", "warna": "merah"}
+       {
+        "teks": "besar = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 bola besar"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "4 besar ≤ 30 kecil ?",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d3"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Empat bola besar: empat kali delapan sama dengan tiga puluh dua bola kecil.",
+      "tulis": [
+       {
+        "label": "① Empat besar",
+        "teks": "4 × 8 = 32",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d3"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh dua lebih dari tiga puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "32 > 30 → Tidak Mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "32",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Empat bola besar saja sudah melebihi isi tabung, berapa pun bola kecilnya. Pernyataan dua: tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Mungkin",
+        "catatan": "empat besar sudah kelebihan"
+       }
       ]
      }
     ]
@@ -224,36 +1184,215 @@
     "langkah": "P3",
     "ringkas": "Cari 1 contoh",
     "narasi": "Pernyataan tiga: banyak bola kecil sama dengan dua kali banyak bola besar.",
-    "sasaran": {"pernyataan": 3},
+    "sasaran": {
+     "pernyataan": 3
+    },
     "butir": [
      {
       "narasi": "Untuk menunjukkan mungkin, cukup tunjukkan satu pembagian yang memenuhi semua syarat.",
       "tanda": [
-       {"pernyataan": 3, "alat": "sorot"}
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Kalau bola kecil dua kali bola besar, satu bola besar bersama dua bola kecil sama dengan sepuluh bola kecil. Tabung berisi tiga puluh bola kecil, jadi ada tiga paket seperti itu.",
+      "narasi": "Data ini masih sama seperti tadi.",
       "tulis": [
-       "1 besar + 2 kecil = 8 + 2 = 10 kecil",
-       "30 : 10 = 3 paket → 3 besar, 6 kecil"
+       {
+        "label": "Diketahui",
+        "teks": "tabung = 30 kecil ; besar = 8 kecil",
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Tiga bola besar sama dengan dua ribu tujuh ratus dua belas koma sembilan enam. Enam bola kecil sama dengan enam ratus tujuh puluh delapan koma dua empat.",
-      "tulis": [
-       "3 besar: 3 × 904,32 = 2.712,96",
-       "6 kecil: 6 × 113,04 = 678,24"
-      ]
-     },
-     {
-      "narasi": "Jumlahnya tepat tiga ribu tiga ratus sembilan puluh satu koma dua, sama dengan isi tabung. Cokelat habis, semua cetakan penuh, dan kedua jenis bola dipakai. Jadi pernyataan tiga mungkin.",
+      "narasi": "Pernyataan tiga bilang bola kecil dua kali bola besar.",
       "tanda": [
-       {"jawab": 3, "label": "Mungkin", "catatan": "3 besar + 6 kecil pas"}
+       {
+        "kutip": "dua kali banyak bola besar",
+        "alat": "stabilo",
+        "label": "DUA KALI"
+       }
       ],
       "tulis": [
-       {"teks": "2.712,96 + 678,24 = 3.391,2 ✓", "warna": "hijau"},
-       {"teks": "S1 ✓ · S2 ✓ · S3 ✓", "warna": "hijau"}
+       {
+        "teks": "kecil = 2 × besar",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "dua kali banyak bola besar"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: adakah banyak bola yang pas dengan isi tabung?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "ada pembagian yang pas ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita buat satu paket: satu bola besar dan dua bola kecil. Isinya delapan ditambah dua, yaitu sepuluh bola kecil.",
+      "tulis": [
+       {
+        "label": "① Satu paket",
+        "teks": "8 + 2 = 10",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh dibagi sepuluh sama dengan tiga paket.",
+      "tulis": [
+       {
+        "label": "② Paket",
+        "teks": "30 : 10 = 3",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga paket berarti tiga bola besar. Isinya tiga kali delapan, yaitu dua puluh empat bola kecil.",
+      "tulis": [
+       {
+        "label": "③ Besar",
+        "teks": "3 × 8 = 24",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h2"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bola kecilnya tiga kali dua, yaitu enam.",
+      "tulis": [
+       {
+        "label": "④ Kecil",
+        "teks": "3 × 2 = 6",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cek: dua puluh empat ditambah enam sama dengan tiga puluh. Pas dengan isi tabung.",
+      "tulis": [
+       {
+        "label": "⑤ Cek",
+        "teks": "24 + 6 = 30",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "h3"
+         },
+         {
+          "angka": "6",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cokelat habis, semua cetakan penuh, dan kedua jenis bola dipakai. Jadi pernyataan tiga mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Mungkin",
+        "catatan": "3 besar + 6 kecil pas"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "30 = 30 → Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h5"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -266,10 +1405,19 @@
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Jangan hanya melihat banyak bola. Bola besar isinya delapan kali bola kecil, jadi jumlah volume semuanya harus pas dengan isi tabung.",
+      "narasi": "Jangan hanya melihat banyak bola."
+     },
+     {
+      "narasi": "Bola besar isinya delapan kali bola kecil, jadi jumlah volume semuanya harus pas dengan isi tabung.",
       "tulis": [
-       {"teks": "✗ 1 besar dianggap sama dengan 1 kecil", "warna": "merah"},
-       {"teks": "✓ 1 besar = 8 kecil, total harus = 30 kecil", "warna": "hijau"}
+       {
+        "teks": "✗ 1 besar dianggap sama dengan 1 kecil",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 1 besar = 8 kecil, total harus = 30 kecil",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -282,11 +1430,20 @@
     "narasi": "Jadi jawabannya: tidak mungkin, tidak mungkin, mungkin.",
     "butir": [
      {
-      "narasi": "Konsepnya volume tabung dan volume bola. Tipsnya, ubah semuanya ke satuan bola kecil, lalu cek apakah jumlahnya tepat sama dengan isi tabung.",
+      "narasi": "Konsepnya volume tabung dan volume bola."
+     },
+     {
+      "narasi": "Tipsnya, ubah semuanya ke satuan bola kecil, lalu cek apakah jumlahnya tepat sama dengan isi tabung.",
       "tulis": [
-       {"teks": "Jawaban: TM · TM · M", "warna": "biru"},
+       {
+        "teks": "Jawaban: TM · TM · M",
+        "warna": "biru"
+       },
        "Konsep: volume tabung + volume bola",
-       {"teks": "Tips: pakai satuan bola kecil (tabung = 30)", "warna": "hijau"}
+       {
+        "teks": "Tips: pakai satuan bola kecil (tabung = 30)",
+        "warna": "hijau"
+       }
       ]
      }
     ]

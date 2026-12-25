@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-14",
  "paket": 2,
  "mapel": "Matematika",
@@ -18,16 +18,28 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 720 520'><rect width='720' height='520' rx='16' fill='#FEF9C3'/><text x='360' y='44' font-size='28' font-weight='700' text-anchor='middle' fill='#111'>Susunan Meja dan Kursi</text><g id=\"susunan\"><g id=\"tahap-1\"><rect x='260' y='100' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='78' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='174' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='115' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='334' y='115' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='142' font-size='26' font-weight='700' fill='#111'>Tahap 1</text></g><g id=\"tahap-2\"><rect x='260' y='250' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='330' y='250' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='228' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='228' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='324' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='324' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='265' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='404' y='265' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='292' font-size='26' font-weight='700' fill='#111'>Tahap 2</text></g><g id=\"tahap-3\"><rect x='260' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='330' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='400' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='415' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='415' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='415' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='474' y='415' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='442' font-size='26' font-weight='700' fill='#111'>Tahap 3</text></g></g></svg>",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 720 520'><rect width='720' height='520' rx='16' fill='#FEF9C3'/><text x='360' y='44' font-size='28' font-weight='700' text-anchor='middle' fill='#111'>Susunan Meja dan Kursi</text><g id='susunan'><g id='tahap-1'><rect x='260' y='100' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='78' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='174' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='115' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='334' y='115' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='142' font-size='26' font-weight='700' fill='#111'>Tahap 1</text></g><g id='tahap-2'><rect x='260' y='250' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='330' y='250' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='228' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='228' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='324' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='324' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='265' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='404' y='265' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='292' font-size='26' font-weight='700' fill='#111'>Tahap 2</text></g><g id='tahap-3'><rect x='260' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='330' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='400' y='400' width='70' height='70' fill='#FDE68A' stroke='#111' stroke-width='2'/><rect x='275' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='415' y='378' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='275' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='345' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='415' y='474' width='40' height='16' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='240' y='415' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><rect x='474' y='415' width='16' height='40' fill='#93C5FD' stroke='#111' stroke-width='2'/><text x='520' y='442' font-size='26' font-weight='700' fill='#111'>Tahap 3</text></g></g></svg>",
     "lebar": 0.8
    }
   ],
   "pertanyaan": "Fikri ingin membuat susunan dengan pola yang sama pada tahap ke-12. Berapa banyak kursi yang diperlukan?",
   "opsi": [
-   {"huruf": "A", "teks": "26 kursi"},
-   {"huruf": "B", "teks": "24 kursi"},
-   {"huruf": "C", "teks": "28 kursi"},
-   {"huruf": "D", "teks": "48 kursi"}
+   {
+    "huruf": "A",
+    "teks": "26 kursi"
+   },
+   {
+    "huruf": "B",
+    "teks": "24 kursi"
+   },
+   {
+    "huruf": "C",
+    "teks": "28 kursi"
+   },
+   {
+    "huruf": "D",
+    "teks": "48 kursi"
+   }
   ]
  },
  "bahas": {
@@ -39,7 +51,10 @@
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor empat belas. Baca dulu soalnya baik-baik.",
     "butir": [
-     {"jeda": 4, "narasi": ""}
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
     ]
    },
    {
@@ -52,19 +67,31 @@
      {
       "narasi": "Yang ditanya banyak kursi pada susunan tahap kedua belas.",
       "tanda": [
-       {"kutip": "tahap ke-12", "alat": "lingkar", "label": "TAHAP KE-12"}
+       {
+        "kutip": "tahap ke-12",
+        "alat": "lingkar",
+        "label": "TAHAP KE-12"
+       }
       ]
      },
      {
       "narasi": "Setiap meja punya satu kursi di atas dan satu kursi di bawah.",
       "tanda": [
-       {"kutip": "satu kursi di sisi atas dan satu kursi di sisi bawah", "alat": "garis", "label": "KURSI TIAP MEJA"}
+       {
+        "kutip": "satu kursi di sisi atas dan satu kursi di sisi bawah",
+        "alat": "garis",
+        "label": "KURSI TIAP MEJA"
+       }
       ]
      },
      {
       "narasi": "Ditambah satu kursi di ujung kiri dan satu kursi di ujung kanan susunan.",
       "tanda": [
-       {"kutip": "satu kursi di ujung kiri dan satu kursi di ujung kanan", "alat": "garis", "label": "KURSI UJUNG"}
+       {
+        "kutip": "satu kursi di ujung kiri dan satu kursi di ujung kanan",
+        "alat": "garis",
+        "label": "KURSI UJUNG"
+       }
       ]
      }
     ]
@@ -74,33 +101,218 @@
     "judul": "Cari polanya",
     "langkah": "Pola",
     "ringkas": "Kursi tahap n?",
-    "narasi": "Kita amati tiga tahap pertama.",
+    "narasi": "Kita cari polanya dari gambar.",
     "butir": [
      {
-      "narasi": "Tahap satu: satu meja. Kursinya dua di atas dan bawah, ditambah dua di ujung, jadi empat kursi.",
+      "narasi": "Kita tulis dulu yang diketahui dari gambar. Tahap satu punya empat kursi.",
       "tanda": [
-       {"svg": "tahap-1", "alat": "sorot", "label": "TAHAP 1"}
+       {
+        "svg": "tahap-1",
+        "alat": "sorot",
+        "label": "TAHAP 1"
+       }
       ],
-      "tulis": ["Tahap 1: 1 meja, 4 kursi"]
-     },
-     {
-      "narasi": "Tahap dua: dua meja, enam kursi. Tahap tiga: tiga meja, delapan kursi.",
-      "tanda": [
-       {"svg": "tahap-2", "alat": "sorot"},
-       {"svg": "tahap-3", "alat": "sorot", "label": "TAHAP 2, 3"}
-      ],
-      "tulis": ["Tahap 2: 2 meja, 6 kursi", "Tahap 3: 3 meja, 8 kursi"]
-     },
-     {
-      "narasi": "Tiap tahap menambah satu meja, jadi kursi bertambah dua. Di tahap n ada n meja, maka kursinya dua n tambah dua.",
       "tulis": [
-       {"teks": "Kursi tahap n = 2n + 2", "warna": "biru"}
+       {
+        "label": "Diketahui",
+        "teks": "tahap pertama: 4 kursi",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "tahap-1"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Untuk tahap kedua belas: dua kali dua belas, ditambah dua, hasilnya dua puluh enam kursi.",
+      "narasi": "Tahap dua punya enam kursi.",
+      "tanda": [
+       {
+        "svg": "tahap-2",
+        "alat": "sorot",
+        "label": "TAHAP 2"
+       }
+      ],
       "tulis": [
-       {"teks": "2 × 12 + 2 = 26", "warna": "hijau"}
+       {
+        "teks": "tahap kedua: 6 kursi",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "tahap-2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: banyak kursi pada tahap kedua belas.",
+      "tanda": [
+       {
+        "kutip": "tahap ke-12",
+        "alat": "lingkar",
+        "label": "TAHAP KE-12"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kursi tahap 12 = … ?",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap ke-12"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari tambahan kursi tiap tahap. Enam dikurangi empat, hasilnya dua. Tahap tiga punya delapan kursi, cocok.",
+      "tanda": [
+       {
+        "svg": "tahap-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "tahap-3",
+        "alat": "sorot",
+        "label": "TAMBAH DUA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Beda",
+        "teks": "6 − 4 = 2",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "4",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dari tahap satu ke tahap dua belas ada sebelas loncatan.",
+      "tulis": [
+       {
+        "label": "② Loncatan",
+        "teks": "12 − 1 = 11",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tiap loncatan menambah dua kursi. Dua kali sebelas, hasilnya dua puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Tambah",
+        "teks": "2 × 11 = 22",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "h1"
+         },
+         {
+          "angka": "11",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "22",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: tambahkan ke kursi tahap satu. Empat ditambah dua puluh dua, hasilnya dua puluh enam.",
+      "tulis": [
+       {
+        "label": "④ Kursi",
+        "teks": "4 + 22 = 26",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "22",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "26",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, tahap kedua belas butuh dua puluh enam kursi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kursi tahap 12 = 26",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "26",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, pola yang bertambah tetap seperti ini disebut barisan aritmetika. Suku ke n sama dengan dua n tambah dua.",
+      "tanda": [
+       {
+        "svg": "susunan",
+        "alat": "sorot",
+        "label": "BARISAN ARITMETIKA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "Un = 4 + (n − 1) × 2 = 2n + 2",
+        "gaya": "rumus"
+       }
       ]
      }
     ]
@@ -115,25 +327,41 @@
      {
       "narasi": "Opsi A, dua puluh enam kursi, sesuai hasil kita.",
       "tanda": [
-       {"opsi": "A", "benar": true, "catatan": "2 × 12 + 2 = 26"}
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "2 × 12 + 2 = 26"
+       }
       ]
      },
      {
       "narasi": "Opsi B, dua puluh empat kursi, muncul kalau hanya menghitung dua kali dua belas. Kursi ujung terlupa.",
       "tanda": [
-       {"opsi": "B", "benar": false, "catatan": "lupa kursi ujung"}
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "lupa kursi ujung"
+       }
       ]
      },
      {
       "narasi": "Opsi C, dua puluh delapan kursi, muncul kalau kursi ujung dihitung empat, padahal hanya dua.",
       "tanda": [
-       {"opsi": "C", "benar": false, "catatan": "ujung hanya 2"}
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "ujung hanya 2"
+       }
       ]
      },
      {
       "narasi": "Opsi D, empat puluh delapan kursi, muncul kalau mengira tiap meja punya empat kursi.",
       "tanda": [
-       {"opsi": "D", "benar": false, "catatan": "bukan 4 tiap meja"}
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "bukan 4 tiap meja"
+       }
       ]
      }
     ]
@@ -148,15 +376,39 @@
      {
       "narasi": "Pertama, mengira setiap meja punya empat kursi. Padahal meja yang disambung tidak punya kursi di sisi samping, kecuali di ujung.",
       "tulis": [
-       {"teks": "✗ 12 × 4 = 48", "warna": "merah"},
-       {"teks": "✓ 2 per meja + 2 di ujung", "warna": "hijau"}
+       {
+        "teks": "✗ 12 × 4 = 48",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap ke-12"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 2 × 12 + 2 = 26",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap ke-12"
+         }
+        ]
+       }
       ]
      },
      {
       "narasi": "Kedua, lupa menambah dua kursi di ujung.",
       "tulis": [
-       {"teks": "✗ 2n", "warna": "merah"},
-       {"teks": "✓ 2n + 2", "warna": "hijau"}
+       {
+        "teks": "✗ 2n",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2n + 2",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -165,15 +417,21 @@
     "jenis": "jawab",
     "judul": "Jawaban",
     "langkah": "Jawaban",
-    "ringkas": "Gambar tiga tahap dulu",
+    "ringkas": "Hitung tiga tahap dulu",
     "narasi": "Jadi jawabannya A, dua puluh enam kursi.",
     "butir": [
      {
-      "narasi": "Konsepnya pola bilangan dari susunan benda. Tipsnya, hitung tiga tahap pertama, lihat bedanya, lalu cari rumus tahap ke n.",
+      "narasi": "Konsepnya pola bilangan dari susunan benda. Tipsnya, hitung tahap awal, cari bedanya, lalu hitung tahap yang ditanya.",
       "tulis": [
-       {"teks": "Jawaban: A · 26 kursi", "warna": "biru"},
+       {
+        "teks": "Jawaban: A · 26 kursi",
+        "warna": "biru"
+       },
        "Konsep: pola bilangan",
-       {"teks": "Tips: 4, 6, 8 → beda 2 → 2n + 2", "warna": "hijau"}
+       {
+        "teks": "Tips: tahap awal → beda → tahap ke-n",
+        "warna": "hijau"
+       }
       ]
      }
     ]

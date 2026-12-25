@@ -1,0 +1,705 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-25",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 25,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Diagram Lingkaran Moda ke Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa mencatat cara teman sekelasnya di Serang berangkat ke sekolah. Hasilnya tampak pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 470\"><text id=\"judul-tabel\" x=\"450\" y=\"38\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Cara Siswa Berangkat ke Sekolah</text><rect x=\"20\" y=\"60\" width=\"860\" height=\"392\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"560\" y1=\"60\" x2=\"560\" y2=\"452\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"98\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Cara ke sekolah</text><text x=\"720\" y=\"98\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Banyak siswa</text><rect id=\"baris-jk\" x=\"20\" y=\"116\" width=\"860\" height=\"56\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"154\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Jalan kaki</text><text id=\"n-jk\" x=\"720\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">20</text><rect id=\"baris-sp\" x=\"20\" y=\"172\" width=\"860\" height=\"56\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"210\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda</text><text id=\"n-sp\" x=\"720\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">2</text><rect id=\"baris-mo\" x=\"20\" y=\"228\" width=\"860\" height=\"56\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"266\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda motor</text><text id=\"n-mo\" x=\"720\" y=\"266\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">8</text><rect id=\"baris-an\" x=\"20\" y=\"284\" width=\"860\" height=\"56\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"322\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Angkutan umum</text><text id=\"n-an\" x=\"720\" y=\"322\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">6</text><rect id=\"baris-mb\" x=\"20\" y=\"340\" width=\"860\" height=\"56\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"378\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Diantar mobil</text><text id=\"n-mb\" x=\"720\" y=\"378\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">4</text><rect id=\"baris-jml\" x=\"20\" y=\"396\" width=\"860\" height=\"56\" fill=\"#eef2f7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"434\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Jumlah</text><text id=\"n-jml\" x=\"720\" y=\"434\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">40</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa ingin membuat diagram lingkaran yang hanya menyajikan siswa yang tidak berjalan kaki. Besar tiap sektor dinyatakan dalam persen."
+   }
+  ],
+  "pertanyaan": "Diagram lingkaran yang sesuai dengan keinginan Anisa adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 430\"><g id=\"diagram-a\"><path id=\"a-s0\" d=\"M 400 215 L 400.0 110.0 A 105 105 0 0 1 400.0 320.0 Z\" fill=\"#9aa5b1\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"a-s1\" d=\"M 400 215 L 400.0 320.0 A 105 105 0 0 1 367.6 314.9 Z\" fill=\"#5aa469\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"a-s2\" d=\"M 400 215 L 367.6 314.9 A 105 105 0 0 1 295.0 215.0 Z\" fill=\"#3b82c4\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"a-s3\" d=\"M 400 215 L 295.0 215.0 A 105 105 0 0 1 338.3 130.1 Z\" fill=\"#e8a23a\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"a-s4\" d=\"M 400 215 L 338.3 130.1 A 105 105 0 0 1 400.0 110.0 Z\" fill=\"#8e6bbf\" stroke=\"#ffffff\" stroke-width=\"3\"/><text id=\"a-l0\" x=\"527.0\" y=\"223.0\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Jalan kaki 50%</text><text id=\"a-l1\" x=\"380.1\" y=\"348.4\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda 5%</text><text id=\"a-l2\" x=\"297.3\" y=\"297.6\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda motor 20%</text><text id=\"a-l3\" x=\"286.8\" y=\"165.3\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Angkutan umum 15%</text><text id=\"a-l4\" x=\"360.8\" y=\"102.2\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Diantar mobil 10%</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 430\"><g id=\"diagram-b\"><path id=\"b-s0\" d=\"M 400 215 L 400.0 110.0 A 105 105 0 0 1 499.9 182.6 Z\" fill=\"#5aa469\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"b-s1\" d=\"M 400 215 L 499.9 182.6 A 105 105 0 0 1 338.3 299.9 Z\" fill=\"#3b82c4\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"b-s2\" d=\"M 400 215 L 338.3 299.9 A 105 105 0 0 1 338.3 130.1 Z\" fill=\"#e8a23a\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"b-s3\" d=\"M 400 215 L 338.3 130.1 A 105 105 0 0 1 400.0 110.0 Z\" fill=\"#8e6bbf\" stroke=\"#ffffff\" stroke-width=\"3\"/><text id=\"b-l0\" x=\"474.6\" y=\"120.3\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda 20%</text><text id=\"b-l1\" x=\"474.6\" y=\"325.7\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda motor 40%</text><text id=\"b-l2\" x=\"273.0\" y=\"223.0\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Angkutan umum 30%</text><text id=\"b-l3\" x=\"360.8\" y=\"102.2\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Diantar mobil 10%</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 430\"><g id=\"diagram-c\"><path id=\"c-s0\" d=\"M 400 215 L 400.0 110.0 A 105 105 0 0 1 474.2 140.8 Z\" fill=\"#5aa469\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"c-s1\" d=\"M 400 215 L 474.2 140.8 A 105 105 0 0 1 325.8 289.2 Z\" fill=\"#3b82c4\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"c-s2\" d=\"M 400 215 L 325.8 289.2 A 105 105 0 0 1 400.0 110.0 Z\" fill=\"#e8a23a\" stroke=\"#ffffff\" stroke-width=\"3\"/><text id=\"c-l0\" x=\"448.6\" y=\"105.7\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda 12,5%</text><text id=\"c-l1\" x=\"489.8\" y=\"312.8\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda motor 50%</text><text id=\"c-l2\" x=\"282.7\" y=\"174.4\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Angkutan umum 37,5%</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 430\"><g id=\"diagram-d\"><path id=\"d-s0\" d=\"M 400 215 L 400.0 110.0 A 105 105 0 0 1 461.7 130.1 Z\" fill=\"#5aa469\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"d-s1\" d=\"M 400 215 L 461.7 130.1 A 105 105 0 0 1 400.0 320.0 Z\" fill=\"#3b82c4\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"d-s2\" d=\"M 400 215 L 400.0 320.0 A 105 105 0 0 1 300.1 182.6 Z\" fill=\"#e8a23a\" stroke=\"#ffffff\" stroke-width=\"3\"/><path id=\"d-s3\" d=\"M 400 215 L 300.1 182.6 A 105 105 0 0 1 400.0 110.0 Z\" fill=\"#8e6bbf\" stroke=\"#ffffff\" stroke-width=\"3\"/><text id=\"d-l0\" x=\"439.2\" y=\"102.2\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda 10%</text><text id=\"d-l1\" x=\"520.8\" y=\"262.2\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Sepeda motor 40%</text><text id=\"d-l2\" x=\"297.3\" y=\"297.6\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Angkutan umum 30%</text><text id=\"d-l3\" x=\"325.4\" y=\"120.3\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Diantar mobil 20%</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca soal dan tabelnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diminta",
+    "langkah": "Pahami",
+    "ringkas": "Pilih data, lalu persen",
+    "narasi": "Kita lihat dulu keinginan Anisa.",
+    "butir": [
+     {
+      "narasi": "Anisa mencatat cara teman sekelasnya berangkat ke sekolah. Ia hanya ingin menyajikan siswa yang tidak berjalan kaki.",
+      "tanda": [
+       {
+        "kutip": "hanya menyajikan siswa yang tidak berjalan kaki",
+        "alat": "stabilo",
+        "label": "DATA DIPILIH"
+       }
+      ]
+     },
+     {
+      "narasi": "Berarti baris jalan kaki tidak ikut digambar. Yang ikut hanya empat moda yang lain.",
+      "tanda": [
+       {
+        "svg": "baris-jk",
+        "alat": "coret",
+        "label": "TIDAK IKUT"
+       }
+      ]
+     },
+     {
+      "narasi": "Besar tiap sektor dinyatakan dalam persen. Dasar persennya adalah siswa yang disajikan, bukan semua siswa di kelas.",
+      "tanda": [
+       {
+        "kutip": "Besar tiap sektor dinyatakan dalam persen",
+        "alat": "garis",
+        "label": "PERSEN"
+       }
+      ],
+      "tulis": [
+       "Dasar persen = siswa yang disajikan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung persen",
+    "langkah": "Hitung",
+    "ringkas": "Persen dari siswa terpilih",
+    "narasi": "Kita hitung persen tiap moda dari siswa yang disajikan.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: jumlah seluruh siswa dan banyak siswa yang berjalan kaki.",
+      "tanda": [
+       {
+        "svg": "baris-jml",
+        "alat": "sorot"
+       },
+       {
+        "svg": "baris-jk",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah = 40 ; jalan kaki = 20",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "n-jml"
+         },
+         {
+          "angka": "20",
+          "svg": "n-jk"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "40",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: persen tiap moda dari siswa yang disajikan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "persen tiap moda = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Siswa yang tidak berjalan kaki: empat puluh dikurangi dua puluh sama dengan dua puluh.",
+      "tanda": [
+       {
+        "svg": "baris-jml",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Disajikan",
+        "teks": "40 − 20 = 20",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d1"
+         },
+         {
+          "angka": "20",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh siswa ini adalah seratus persen. Jadi satu siswa mewakili lima persen.",
+      "tulis": [
+       {
+        "label": "② Per siswa",
+        "teks": "100 : 20 = 5",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sepeda: dua siswa kali lima persen sama dengan sepuluh persen.",
+      "tanda": [
+       {
+        "svg": "baris-sp",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Sepeda",
+        "teks": "2 × 5 = 10",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "n-sp"
+         },
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sepeda motor: delapan siswa kali lima persen sama dengan empat puluh persen.",
+      "tanda": [
+       {
+        "svg": "baris-mo",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Motor",
+        "teks": "8 × 5 = 40",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "n-mo"
+         },
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Angkutan umum: enam siswa kali lima persen sama dengan tiga puluh persen.",
+      "tanda": [
+       {
+        "svg": "baris-an",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑤ Angkot",
+        "teks": "6 × 5 = 30",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "n-an"
+         },
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diantar mobil: empat siswa kali lima persen sama dengan dua puluh persen.",
+      "tanda": [
+       {
+        "svg": "baris-mb",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑥ Mobil",
+        "teks": "4 × 5 = 20",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "n-mb"
+         },
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi persennya sepuluh, empat puluh, tiga puluh, dan dua puluh. Jumlahnya seratus persen.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "10 % ; 40 % ; 30 % ; 20 %",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Jalan kaki masih ikut",
+    "narasi": "Kita cek opsi A.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: diagram A hanya menyajikan siswa yang tidak berjalan kaki. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram A masih punya sektor jalan kaki, besarnya lima puluh persen.",
+      "tulis": [
+       {
+        "teks": "sektor jalan kaki di A = 50 %",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "a-l0"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "a-l0",
+        "alat": "stabilo",
+        "label": "MASIH IKUT"
+       }
+      ]
+     },
+     {
+      "narasi": "Persen lainnya dihitung dari seluruh siswa, bukan dari siswa yang disajikan."
+     },
+     {
+      "narasi": "Diagram A memakai semua data tabel. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "jalan kaki masih ikut"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "A"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Dua sektor tertukar",
+    "narasi": "Sekarang opsi B.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: semua persen pada diagram B sudah sesuai hitungan tadi. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat moda sudah benar. Tetapi sepeda pada diagram B dua puluh persen, padahal hasil hitungan sepuluh persen.",
+      "tanda": [
+       {
+        "svg": "b-l0",
+        "alat": "stabilo",
+        "label": "SEPEDA SALAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Sepeda: seharusnya 10 % ; B = 20 %",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "20",
+          "svg": "b-l0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Diantar mobil pada diagram B sepuluh persen, padahal hasil hitungan dua puluh persen. Jadi sepeda dan mobil tertukar.",
+      "tanda": [
+       {
+        "svg": "b-l3",
+        "alat": "stabilo",
+        "label": "MOBIL SALAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Mobil: seharusnya 20 % ; B = 10 %",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "b-l3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua sektor tidak cocok, jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "sepeda dan mobil tertukar"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "B"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Satu moda hilang",
+    "narasi": "Lanjut ke opsi C.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: diagram C memuat semua moda yang tidak berjalan kaki. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram C hanya punya tiga sektor. Diantar mobil tidak ada, padahal siswa yang diantar mobil juga tidak berjalan kaki.",
+      "tanda": [
+       {
+        "svg": "diagram-c",
+        "alat": "sorot",
+        "label": "TANPA MOBIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Karena satu moda hilang, dasar persennya menjadi salah. Sepeda jadi dua belas koma lima persen, padahal seharusnya sepuluh persen.",
+      "tanda": [
+       {
+        "svg": "c-l0",
+        "alat": "stabilo",
+        "label": "SEPEDA SALAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Sepeda: seharusnya 10 % ; C = 12,5 %",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12,5",
+          "svg": "c-l0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Satu moda hilang dan persennya salah. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "diantar mobil hilang"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "C"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Semua sektor cocok",
+    "narasi": "Terakhir opsi D.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: semua sektor diagram D cocok dengan hitungan tadi. Kita cek satu per satu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Sepeda: hitungan tadi sepuluh persen. Sektor pada diagram D juga sepuluh persen. Cocok.",
+      "tulis": [
+       {
+        "teks": "D: sepeda 10 % → cocok ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "d-l0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sepeda motor: hitungan tadi empat puluh persen. Sektor pada diagram D juga empat puluh persen. Cocok.",
+      "tulis": [
+       {
+        "teks": "D: motor 40 % → cocok ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "d-l1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Angkutan umum: hitungan tadi tiga puluh persen. Sektor pada diagram D juga tiga puluh persen. Cocok.",
+      "tulis": [
+       {
+        "teks": "D: angkot 30 % → cocok ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "d-l2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Diantar mobil: hitungan tadi dua puluh persen. Sektor pada diagram D juga dua puluh persen. Cocok.",
+      "tulis": [
+       {
+        "teks": "D: mobil 20 % → cocok ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "svg": "d-l3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Empat sektor cocok, dan jalan kaki tidak ikut. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "semua persen cocok"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "D"
+    }
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek dasar dan sektor",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai semua data atau menghitung persen dari seluruh siswa. Padahal dasar persennya hanya siswa yang dipilih.",
+      "tulis": [
+       {
+        "teks": "✗ dasar persen = seluruh siswa",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ dasar persen = siswa yang disajikan",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya mencocokkan nama sektor. Opsi B tertukar dua sektornya, dan opsi C kehilangan satu moda.",
+      "tulis": [
+       {
+        "teks": "✗ hanya cek nama sektor",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "diagram-b",
+        "alat": "sorot",
+        "label": "SEKTOR TERTUKAR"
+       },
+       {
+        "svg": "diagram-c",
+        "alat": "sorot",
+        "label": "SEKTOR HILANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek nama dan persen tiap sektor.",
+      "tulis": [
+       {
+        "teks": "✓ cek nama dan persen tiap sektor",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pilih data, hitung persen",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyajikan sebagian data dari tabel ke diagram lingkaran."
+     },
+     {
+      "narasi": "Tipsnya, hitung persen dari data yang dipilih saja, lalu cek tiap sektor.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: menyajikan sebagian data ke diagram lingkaran",
+       "Tips: dasar persen = data yang dipilih"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

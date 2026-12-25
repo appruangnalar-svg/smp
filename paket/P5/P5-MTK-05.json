@@ -1,0 +1,415 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-05",
+ "paket": 5,
+ "nomor": 5,
+ "mapel": "Matematika",
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Penampang Gunung dan Palung",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Daeng Rani dari Bone menggambar penampang sebuah gunung dan sebuah palung laut. Ia menetapkan permukaan laut sebagai titik 0. Tempat di atas permukaan laut dinyatakan dengan bilangan positif, sedangkan tempat di bawahnya dengan bilangan negatif."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 580' font-family='Arial, Helvetica, sans-serif' font-size='28'><polygon points='380,280 900,280 900,330 780,380 700,531 540,531 430,310' fill='#cfe8fb'/><polygon id='gunung' points='0,280 90,250 220,139 380,280 430,310 540,531 700,531 780,380 900,330 900,580 0,580' fill='#d9c3a0' stroke='#6b4f2a' stroke-width='3'/><line id='muka-laut' x1='0' y1='280' x2='900' y2='280' stroke='#1565c0' stroke-width='4'/><line x1='220' y1='139' x2='410' y2='139' stroke='#333' stroke-width='2' stroke-dasharray='8 6'/><line x1='390' y1='147' x2='390' y2='272' stroke='#333' stroke-width='3'/><polygon points='390,139 383,155 397,155' fill='#333'/><polygon points='390,280 383,264 397,264' fill='#333'/><line x1='560' y1='288' x2='560' y2='523' stroke='#333' stroke-width='3'/><polygon points='560,280 553,296 567,296' fill='#333'/><polygon points='560,531 553,515 567,515' fill='#333'/><text id='tinggi-gunung' x='408' y='220' fill='#111'>2.350 m</text><text id='dalam-palung' x='578' y='420' fill='#111'>4.180 m</text><text x='880' y='264' text-anchor='end' fill='#0d47a1'>permukaan laut (0)</text><text x='220' y='120' text-anchor='middle' fill='#111'>puncak gunung</text><text id='palung' x='620' y='566' text-anchor='middle' fill='#111'>dasar palung</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Lambang bilangan bulat dalam satuan meter untuk posisi puncak gunung dan dasar palung, berturut-turut, adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2.350 dan −4.180"
+   },
+   {
+    "huruf": "B",
+    "teks": "−2.350 dan 4.180"
+   },
+   {
+    "huruf": "C",
+    "teks": "2.350 dan 4.180"
+   },
+   {
+    "huruf": "D",
+    "teks": "−2.350 dan −4.180"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Perhatikan teks dan gambarnya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami gambarnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari titik nolnya",
+    "narasi": "Kita cari dulu patokannya.",
+    "butir": [
+     {
+      "narasi": "Daeng Rani menetapkan permukaan laut sebagai titik nol. Semua posisi diukur dari sini.",
+      "tanda": [
+       {
+        "kutip": "permukaan laut sebagai titik 0",
+        "alat": "stabilo",
+        "label": "PATOKAN"
+       },
+       {
+        "svg": "muka-laut",
+        "alat": "sorot",
+        "label": "TITIK NOL"
+       }
+      ]
+     },
+     {
+      "narasi": "Tempat di atas permukaan laut bertanda positif. Tempat di bawahnya bertanda negatif.",
+      "tanda": [
+       {
+        "kutip": "di atas permukaan laut dinyatakan dengan bilangan positif",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "di bawahnya dengan bilangan negatif",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang diminta berurutan. Puncak gunung disebut lebih dulu, baru dasar palung.",
+      "tanda": [
+       {
+        "kutip": "berturut-turut",
+        "alat": "lingkar",
+        "label": "URUTAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Tentukan tandanya",
+    "langkah": "Hitung",
+    "ringkas": "Atas positif, bawah negatif",
+    "narasi": "Sekarang kita tulis lambang bilangannya.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, permukaan laut bernilai nol.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "laut = 0",
+        "dari": [
+         {
+          "angka": "0",
+          "kutip": "titik 0"
+         }
+        ],
+        "hasil": {
+         "angka": "0",
+         "id": "d0",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Puncak gunung berada dua ribu tiga ratus lima puluh meter di atas laut.",
+      "tanda": [
+       {
+        "svg": "tinggi-gunung",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "puncak: 2.350 m di atas laut",
+        "dari": [
+         {
+          "angka": "2.350",
+          "svg": "tinggi-gunung"
+         }
+        ],
+        "hasil": {
+         "angka": "2.350",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dasar palung berada empat ribu seratus delapan puluh meter di bawah laut.",
+      "tanda": [
+       {
+        "svg": "dalam-palung",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "dasar: 4.180 m di bawah laut",
+        "dari": [
+         {
+          "angka": "4.180",
+          "svg": "dalam-palung"
+         }
+        ],
+        "hasil": {
+         "angka": "4.180",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, lambang bilangan untuk kedua posisi itu.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "puncak = … ; dasar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Puncak gunung ada di atas titik nol, jadi bilangannya positif.",
+      "tanda": [
+       {
+        "svg": "tinggi-gunung",
+        "alat": "sorot",
+        "label": "DI ATAS"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Puncak",
+        "teks": "di atas 0 → positif: 2.350",
+        "dari": [
+         {
+          "angka": "0",
+          "hasil": "d0"
+         },
+         {
+          "angka": "2.350",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2.350",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Dasar palung ada di bawah titik nol, jadi bilangannya diberi tanda minus.",
+      "tanda": [
+       {
+        "svg": "dalam-palung",
+        "alat": "sorot",
+        "label": "DI BAWAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Palung",
+        "teks": "di bawah 0 → negatif: −4.180",
+        "dari": [
+         {
+          "angka": "0",
+          "hasil": "d0"
+         },
+         {
+          "angka": "4.180",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "−4.180",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, puncaknya positif dan dasar palungnya negatif.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "2.350 dan −4.180",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2.350",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−4.180",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Periksa tanda dan urutan",
+    "narasi": "Kita periksa tanda pada setiap opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A menulis puncak dengan bilangan positif dan dasar palung dengan bilangan negatif. Ini sesuai dengan patokan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "atas positif, bawah negatif"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B tandanya terbalik. Puncak dibuat negatif, padahal ada di atas laut."
+     },
+     {
+      "narasi": "Dasar palung dibuat positif, padahal ada di bawah laut.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tanda keduanya terbalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C membuat keduanya positif. Artinya dasar palung seolah berada di atas permukaan laut.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "palung harus negatif"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D membuat keduanya negatif. Artinya puncak gunung seolah berada di bawah permukaan laut.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "puncak harus positif"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kedalaman perlu tanda minus",
+    "narasi": "Ada satu kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Angka kedalaman di gambar tidak memakai tanda minus. Jangan langsung disalin sebagai bilangan positif.",
+      "tanda": [
+       {
+        "svg": "dalam-palung",
+        "alat": "lingkar",
+        "label": "TANPA MINUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ dasar palung = 4.180",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4.180",
+          "svg": "dalam-palung"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat arahnya. Karena berada di bawah permukaan laut, kita beri tanda minus.",
+      "tanda": [
+       {
+        "svg": "muka-laut",
+        "alat": "sorot",
+        "label": "PATOKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✓ dasar palung = −4.180",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4.180",
+          "svg": "dalam-palung"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lihat posisi dari laut",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya bilangan bulat untuk ketinggian dan kedalaman. Tipsnya, tentukan titik nol, lalu lihat posisinya di atas atau di bawah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 2.350 dan −4.180",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "2.350 dan −4.180",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: bilangan bulat positif dan negatif",
+       {
+        "teks": "Tips: di atas laut (+), di bawah laut (−)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

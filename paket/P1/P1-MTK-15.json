@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-15",
  "paket": 1,
  "mapel": "Matematika",
@@ -81,9 +81,6 @@
         "alat": "stabilo",
         "label": "PERSEDIAAN"
        }
-      ],
-      "tulis": [
-       "Persediaan: 200 gelas"
       ]
      },
      {
@@ -103,68 +100,151 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung kebutuhan",
+    "judul": "Cari polanya",
     "langkah": "Hitung",
     "ringkas": "Tahap n: n kali n",
     "narasi": "Kita cari polanya dulu, lalu hitung kebutuhan gelas.",
     "butir": [
      {
-      "narasi": "Tahap satu berisi satu gelas.",
+      "narasi": "Diketahui: tahap pertama hanya satu gelas.",
       "tanda": [
        {
         "svg": "tahap-1",
-        "alat": "sorot",
+        "alat": "lingkar",
         "label": "TAHAP 1"
        }
       ],
       "tulis": [
-       "Tahap 1: 1 gelas"
+       {
+        "label": "Diketahui",
+        "teks": "tahap pertama = 1 gelas",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "tahap-1"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "d1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Tahap dua berisi satu ditambah tiga, yaitu empat gelas. Tahap tiga berisi satu, tiga, lima, yaitu sembilan gelas.",
+      "narasi": "Yang ditanya: berapa gelas yang dibutuhkan pada tahap ke n?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "gelas tahap n = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tahap dua sama dengan tahap satu ditambah baris baru berisi tiga gelas. Jumlahnya empat gelas.",
       "tanda": [
        {
         "svg": "tahap-2",
-        "alat": "sorot"
-       },
-       {
-        "svg": "tahap-3",
         "alat": "sorot",
-        "label": "TAHAP 2, 3"
+        "label": "TAHAP 2"
        }
       ],
       "tulis": [
-       "Tahap 2: 1 + 3 = 4 gelas",
-       "Tahap 3: 1 + 3 + 5 = 9 gelas"
-      ]
-     },
-     {
-      "narasi": "Baris ke k berisi dua k dikurangi satu gelas. Tahap ke n punya n baris, jadi jumlahnya deret bilangan ganjil.",
-      "tulis": [
        {
-        "teks": "Baris ke-k: 2k − 1 gelas",
-        "warna": "biru"
-       },
-       "Tahap n: 1 + 3 + 5 + … + (2n − 1)"
-      ]
-     },
-     {
-      "narasi": "Jumlah deretnya adalah n dibagi dua, dikali jumlah suku pertama dan suku terakhir. Hasilnya n kali n.",
-      "tulis": [
-       "S = n/2 × (1 + (2n − 1)) = n × n",
-       {
-        "teks": "Tahap n: n × n gelas",
-        "warna": "biru"
+        "label": "① Tahap 2",
+        "teks": "1 + 3 = 4",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "svg": "t2-baris-2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
        }
       ]
      },
      {
-      "narasi": "Tahap empat belas butuh seratus sembilan puluh enam gelas. Tahap sepuluh butuh seratus gelas, dan tahap sembilan butuh delapan puluh satu gelas.",
+      "narasi": "Tahap tiga sama dengan tahap dua ditambah baris baru berisi lima gelas. Jumlahnya sembilan gelas.",
+      "tanda": [
+       {
+        "svg": "t3-baris-3",
+        "alat": "sorot",
+        "label": "BARIS BARU"
+       }
+      ],
       "tulis": [
-       "Tahap 14: 14 × 14 = 196",
-       "Tahap 10: 10 × 10 = 100",
-       "Tahap 9: 9 × 9 = 81"
+       {
+        "label": "② Tahap 3",
+        "teks": "4 + 5 = 9",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "svg": "t3-baris-3"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahnya satu, empat, sembilan. Itu satu kali satu, dua kali dua, dan tiga kali tiga.",
+      "tulis": [
+       {
+        "label": "③ Pola",
+        "teks": "1, 4, 9 = 1×1, 2×2, 3×3",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "9",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tahap ke n punya n baris. Baris paling atas dan paling bawah dipasangkan, jumlahnya dua n.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "tahap n = jumlah deret ganjil = n × n"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada setengah n pasangan, jadi totalnya n kali n."
+     },
+     {
+      "narasi": "Jadi tahap ke n berisi n kali n gelas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tahap n = n × n gelas",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -189,20 +269,158 @@
       ]
      },
      {
-      "narasi": "Kita cek pola di tahap tiga. Baris ketiga, yang paling bawah, berisi lima gelas. Itu sama dengan dua kali tiga dikurangi satu.",
+      "narasi": "Diketahui: tahapnya empat belas.",
       "tanda": [
        {
-        "svg": "t3-baris-3",
-        "alat": "sorot",
-        "label": "BARIS 3"
+        "kutip": "pada piramida tahap ke-14",
+        "alat": "stabilo",
+        "label": "TAHAP 14"
        }
       ],
       "tulis": [
-       "baris ke-3: 2 × 3 − 1 = 5 ✓"
+       {
+        "label": "Diketahui",
+        "teks": "tahap = 14",
+        "dari": [
+         {
+          "angka": "14",
+          "kutip": "pada piramida tahap ke-14"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "d1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Tahap empat belas punya empat belas baris, jadi baris bawahnya berisi dua puluh tujuh gelas, bukan dua puluh delapan. Pernyataan satu: salah.",
+      "narasi": "Baris paling atas selalu berisi satu gelas.",
+      "tanda": [
+       {
+        "svg": "t3-baris-1",
+        "alat": "lingkar",
+        "label": "BARIS ATAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "baris atas = 1",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "t3-baris-1"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap baris baru bertambah dua gelas.",
+      "tanda": [
+       {
+        "kutip": "dua gelas lebih banyak",
+        "alat": "garis",
+        "label": "NAIK DUA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tiap baris naik 2",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "dua gelas lebih banyak"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "baris bawah = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dari baris pertama ke baris keempat belas ada tiga belas kali naik."
+     },
+     {
+      "narasi": "Empat belas dikurangi satu sama dengan tiga belas.",
+      "tulis": [
+       {
+        "label": "① Banyak naik",
+        "teks": "14 − 1 = 13",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: setiap naik bertambah dua gelas. Tiga belas kali dua sama dengan dua puluh enam.",
+      "tulis": [
+       {
+        "label": "② Tambahan",
+        "teks": "13 × 2 = 26",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "26",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan gelas di baris paling atas. Satu ditambah dua puluh enam sama dengan dua puluh tujuh.",
+      "tulis": [
+       {
+        "label": "③ Baris bawah",
+        "teks": "1 + 26 = 27",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d2"
+         },
+         {
+          "angka": "26",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "27",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Baris bawah berisi dua puluh tujuh gelas, bukan dua puluh delapan. Pernyataan satu: salah.",
       "tanda": [
        {
         "jawab": 1,
@@ -212,8 +430,19 @@
       ],
       "tulis": [
        {
-        "teks": "baris ke-14: 2 × 14 − 1 = 27 (bukan 28)",
-        "warna": "merah"
+        "label": "Jadi",
+        "teks": "27 ≠ 28 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "h3"
+         },
+         {
+          "angka": "28",
+          "kutip": "28 gelas"
+         }
+        ]
        }
       ]
      }
@@ -230,7 +459,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: apakah persediaan cukup, dan berapa sisanya?",
+      "narasi": "Yang kita cek: apakah persediaan cukup untuk satu piramida tahap empat belas, dan berapa sisanya?",
       "tanda": [
        {
         "pernyataan": 2,
@@ -239,28 +468,143 @@
       ]
      },
      {
-      "narasi": "Tahap empat belas butuh seratus sembilan puluh enam gelas. Persediaan dua ratus, jadi cukup. Sisanya dua ratus dikurangi seratus sembilan puluh enam.",
+      "narasi": "Diketahui: tahapnya empat belas.",
       "tanda": [
        {
-        "kutip": "persediaan 200 gelas",
-        "alat": "stabilo"
+        "kutip": "Satu piramida tahap ke-14",
+        "alat": "stabilo",
+        "label": "TAHAP 14"
        }
       ],
       "tulis": [
-       "196 ≤ 200 → cukup",
        {
-        "teks": "200 − 196 = 4 ✓",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "tahap = 14",
+        "dari": [
+         {
+          "angka": "14",
+          "kutip": "Satu piramida tahap ke-14"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Sisanya empat gelas, sesuai pernyataan. Jadi pernyataan dua: benar.",
+      "narasi": "Persediaan Nabila dua ratus gelas.",
+      "tanda": [
+       {
+        "kutip": "persediaan 200 gelas",
+        "alat": "stabilo",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "persediaan = 200",
+        "dari": [
+         {
+          "angka": "200",
+          "kutip": "persediaan 200 gelas"
+         }
+        ],
+        "hasil": {
+         "angka": "200",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dari pola tadi, satu piramida tahap ke n berisi n kali n gelas.",
+      "tulis": [
+       {
+        "teks": "pola: tahap n = n × n"
+       },
+       {
+        "label": "Ditanya",
+        "teks": "sisa gelas = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hitung gelas untuk tahap empat belas. Empat belas kali empat belas sama dengan seratus sembilan puluh enam.",
+      "tulis": [
+       {
+        "label": "① Kebutuhan",
+        "teks": "14 × 14 = 196",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "d1"
+         },
+         {
+          "angka": "14",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "196",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kurangkan dari persediaan. Dua ratus dikurangi seratus sembilan puluh enam sama dengan empat.",
+      "tulis": [
+       {
+        "label": "② Sisa",
+        "teks": "200 − 196 = 4",
+        "dari": [
+         {
+          "angka": "200",
+          "hasil": "d2"
+         },
+         {
+          "angka": "196",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya tidak negatif, jadi persediaan cukup."
+     },
+     {
+      "narasi": "Sisanya empat gelas, sama dengan pernyataan. Jadi pernyataan dua: benar.",
       "tanda": [
        {
         "jawab": 2,
         "label": "Benar",
         "catatan": "cukup, sisa 4"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "4 = 4 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h2"
+         },
+         {
+          "angka": "4",
+          "kutip": "sebanyak 4"
+         }
+        ]
        }
       ]
      }
@@ -277,7 +621,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: berapa sisa gelas setelah dua piramida itu dibuat?",
+      "narasi": "Yang kita cek: setelah dua piramida itu dibuat, berapa gelas yang tersisa?",
       "tanda": [
        {
         "pernyataan": 3,
@@ -286,18 +630,175 @@
       ]
      },
      {
-      "narasi": "Piramida tahap sepuluh butuh seratus gelas, dan tahap sembilan butuh delapan puluh satu gelas. Jumlahnya seratus delapan puluh satu.",
-      "tulis": [
-       "Tahap 10: 100 gelas",
-       "Tahap 9: 81 gelas",
+      "narasi": "Diketahui: ada piramida tahap sepuluh dan piramida tahap sembilan.",
+      "tanda": [
        {
-        "teks": "100 + 81 = 181",
-        "warna": "biru"
+        "kutip": "tahap ke-10",
+        "alat": "stabilo",
+        "label": "TAHAP 10"
+       },
+       {
+        "kutip": "tahap ke-9",
+        "alat": "stabilo",
+        "label": "TAHAP 9"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tahap = 10 dan 9",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "tahap ke-10"
+         },
+         {
+          "angka": "9",
+          "kutip": "tahap ke-9"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Dua ratus dikurangi seratus delapan puluh satu, sisanya sembilan belas. Jadi pernyataan tiga: benar.",
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tanda": [
+       {
+        "kutip": "persediaan 200 gelas",
+        "alat": "stabilo",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "persediaan = 200",
+        "dari": [
+         {
+          "angka": "200",
+          "kutip": "persediaan 200 gelas"
+         }
+        ],
+        "hasil": {
+         "angka": "200",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "pola: tahap n = n × n"
+       },
+       {
+        "label": "Ditanya",
+        "teks": "sisa gelas = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: gelas untuk tahap sepuluh. Sepuluh kali sepuluh sama dengan seratus.",
+      "tulis": [
+       {
+        "label": "① Tahap 10",
+        "teks": "10 × 10 = 100",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: gelas untuk tahap sembilan. Sembilan kali sembilan sama dengan delapan puluh satu.",
+      "tulis": [
+       {
+        "label": "② Tahap 9",
+        "teks": "9 × 9 = 81",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d2"
+         },
+         {
+          "angka": "9",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "81",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan kedua kebutuhan. Seratus ditambah delapan puluh satu sama dengan seratus delapan puluh satu.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "100 + 81 = 181",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "h1"
+         },
+         {
+          "angka": "81",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "181",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: kurangkan dari persediaan. Dua ratus dikurangi seratus delapan puluh satu sama dengan sembilan belas.",
+      "tulis": [
+       {
+        "label": "④ Sisa",
+        "teks": "200 − 181 = 19",
+        "dari": [
+         {
+          "angka": "200",
+          "hasil": "d3"
+         },
+         {
+          "angka": "181",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "19",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya sembilan belas gelas, sama dengan pernyataan. Jadi pernyataan tiga: benar.",
       "tanda": [
        {
         "jawab": 3,
@@ -307,8 +808,19 @@
       ],
       "tulis": [
        {
-        "teks": "200 − 181 = 19 ✓",
-        "warna": "hijau"
+        "label": "Jadi",
+        "teks": "19 = 19 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "19",
+          "hasil": "h4"
+         },
+         {
+          "angka": "19",
+          "kutip": "sebanyak 19"
+         }
+        ]
        }
       ]
      }
@@ -318,31 +830,68 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Baris bawah: 2n − 1",
+    "ringkas": "Baris atas hanya satu",
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Pertama, mengira baris paling bawah berisi dua n gelas. Dua kali empat belas memang dua puluh delapan, tetapi harus dikurangi satu.",
+      "narasi": "Pertama, menganggap baris bawah sama dengan dua kali nomor tahap."
+     },
+     {
+      "narasi": "Dua kali empat belas memang dua puluh delapan. Padahal baris pertama berisi satu gelas, bukan dua.",
       "tulis": [
        {
-        "teks": "✗ baris ke-n = 2n",
-        "warna": "merah"
-       },
+        "teks": "✗ 14 × 2 = 28",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "14",
+          "kutip": "pada piramida tahap ke-14"
+         },
+         {
+          "angka": "2",
+          "kutip": "dua gelas lebih banyak"
+         },
+         {
+          "angka": "28",
+          "kutip": "28 gelas"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, mulai dari satu gelas di atas, lalu tambah dua sebanyak tiga belas kali. Hasilnya dua puluh tujuh.",
+      "tulis": [
        {
-        "teks": "✓ baris ke-n = 2n − 1",
+        "teks": "✓ baris bawah = 27",
         "warna": "hijau"
        }
       ]
      },
      {
-      "narasi": "Kedua, menganggap piramida tahap sepuluh dan tahap sembilan sebagai satu piramida tahap sembilan belas. Keduanya dua piramida terpisah.",
+      "narasi": "Kedua, menganggap piramida tahap sepuluh dan tahap sembilan menjadi satu piramida tahap sembilan belas.",
       "tulis": [
        {
         "teks": "✗ 10 + 9 = tahap 19",
-        "warna": "merah"
-       },
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "tahap ke-10"
+         },
+         {
+          "angka": "9",
+          "kutip": "tahap ke-9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, hitung tiap piramida sendiri, lalu jumlahkan kebutuhannya.",
+      "tulis": [
        {
-        "teks": "✓ hitung terpisah: 100 + 81",
+        "teks": "✓ hitung terpisah, lalu jumlahkan",
         "warna": "hijau"
        }
       ]

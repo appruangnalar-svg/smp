@@ -1,0 +1,760 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-30",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Toples Permen Yohanes",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes, seorang siswa SMP di Ende, mempunyai sebuah toples yang hanya berisi permen jahe dan permen asam. Jika satu permen diambil secara acak, peluang terambil permen jahe adalah 3/7."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes lalu mengambil 10 butir permen jahe untuk dibagikan kepada temannya. Permen itu tidak dikembalikan ke toples. Sekarang, peluang terambil permen jahe menjadi 1/4."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, pilihlah pernyataan yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Banyak seluruh permen di dalam toples mula-mula adalah 56 butir."
+   },
+   {
+    "huruf": "B",
+    "teks": "Selisih banyak permen asam dan permen jahe mula-mula adalah 10 butir."
+   },
+   {
+    "huruf": "C",
+    "teks": "Banyak permen jahe di dalam toples mula-mula adalah 18 butir."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika kemudian 12 butir permen asam juga dikeluarkan dari toples, peluang terambil permen jahe menjadi 2/5."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami toplesnya",
+    "langkah": "Pahami",
+    "ringkas": "Jahe berkurang, asam tetap",
+    "narasi": "Kita cari dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Peluang terambil permen jahe mula-mula adalah tiga per tujuh. Ini keadaan sebelum ada permen yang diambil.",
+      "tanda": [
+       {
+        "kutip": "3/7",
+        "alat": "lingkar",
+        "label": "PELUANG AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu sepuluh permen jahe diambil dan tidak dikembalikan. Jadi permen jahe berkurang, dan jumlah seluruh permen ikut berkurang.",
+      "tanda": [
+       {
+        "kutip": "mengambil 10 butir permen jahe",
+        "alat": "stabilo",
+        "label": "PERUBAHAN"
+       },
+       {
+        "kutip": "tidak dikembalikan",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah itu peluangnya menjadi satu per empat. Perhatikan, permen asam tidak diambil, sehingga banyaknya tetap.",
+      "tanda": [
+       {
+        "kutip": "1/4",
+        "alat": "lingkar",
+        "label": "PELUANG AKHIR"
+       }
+      ],
+      "tulis": [
+       "Kunci: permen asam TETAP"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Ubah jadi perbandingan",
+    "langkah": "Hitung",
+    "ringkas": "Samakan bagian permen asam",
+    "narasi": "Peluang kita ubah menjadi perbandingan permen jahe dan permen asam.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui: peluang awal, banyak permen jahe yang diambil, dan peluang akhir.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "peluang awal = 3/7",
+        "dari": [
+         {
+          "angka": "3/7",
+          "kutip": "3/7"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "7",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "jahe diambil = 10",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 butir permen jahe"
+         }
+        ]
+       },
+       {
+        "teks": "peluang akhir = 1/4",
+        "dari": [
+         {
+          "angka": "1/4",
+          "kutip": "1/4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak permen mula-mula.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "banyak permen awal = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Mula-mula, dari tujuh bagian ada tiga bagian jahe. Sisanya, empat bagian, adalah permen asam.",
+      "tulis": [
+       {
+        "label": "① Awal",
+        "teks": "asam = 7 − 3 = 4 → 3 : 4",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "d2"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "3 : 4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Di akhir, dari empat bagian ada satu bagian jahe. Sisanya, tiga bagian, adalah permen asam.",
+      "tulis": [
+       {
+        "label": "② Akhir",
+        "teks": "asam = 4 − 1 = 3 → 1 : 3",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d4"
+         },
+         {
+          "angka": "1",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "1 : 3",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Permen asam tetap, jadi bagiannya harus sama. Perbandingan awal kita kalikan tiga, menjadi sembilan banding dua belas.",
+      "tulis": [
+       {
+        "label": "③ Samakan",
+        "teks": "3 : 4 = 9 : 12",
+        "dari": [
+         {
+          "angka": "3 : 4",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "9 : 12",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Perbandingan akhir kita kalikan empat, menjadi empat banding dua belas. Sekarang bagian asam sudah sama.",
+      "tulis": [
+       {
+        "label": "④ Samakan",
+        "teks": "1 : 3 = 4 : 12",
+        "dari": [
+         {
+          "angka": "1 : 3",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "4 : 12",
+         "id": "h4"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari banyak permen",
+    "langkah": "Hitung",
+    "ringkas": "Satu bagian dua permen",
+    "narasi": "Sekarang kita cari nilai satu bagian.",
+    "butir": [
+     {
+      "narasi": "Bagian jahe turun dari sembilan menjadi empat. Selisihnya lima bagian.",
+      "tulis": [
+       {
+        "label": "① Turun",
+        "teks": "9 − 4 = 5 bagian",
+        "hasil": {
+         "angka": "5",
+         "id": "s1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima bagian itu adalah sepuluh permen jahe yang diambil. Jadi satu bagian bernilai dua permen.",
+      "tanda": [
+       {
+        "kutip": "mengambil 10 butir permen jahe",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Satu bagian",
+        "teks": "10 : 5 = 2",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 butir permen jahe"
+         },
+         {
+          "angka": "5",
+          "hasil": "s1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "s2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Permen jahe mula-mula sembilan bagian, yaitu delapan belas butir.",
+      "tulis": [
+       {
+        "label": "③ Jahe",
+        "teks": "9 × 2 = 18",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "s2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "s3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Permen asam dua belas bagian, yaitu dua puluh empat butir.",
+      "tulis": [
+       {
+        "label": "④ Asam",
+        "teks": "12 × 2 = 24",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "s2"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "s4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi mula-mula ada delapan belas permen jahe dan dua puluh empat permen asam.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jahe 18, asam 24",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "s3"
+         },
+         {
+          "angka": "24",
+          "hasil": "s4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan A",
+    "langkah": "A",
+    "ringkas": "Total bukan lima puluh enam",
+    "narasi": "Apakah seluruh permen mula-mula ada lima puluh enam butir?",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Kita jumlahkan permen jahe dan permen asam mula-mula. Delapan belas ditambah dua puluh empat sama dengan empat puluh dua.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Total",
+        "teks": "18 + 24 = 42",
+        "hasil": {
+         "angka": "42",
+         "id": "a1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh dua tidak sama dengan lima puluh enam. Jadi pernyataan A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "totalnya 42 butir"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "42 ≠ 56",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "a1"
+         },
+         {
+          "angka": "56",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan B",
+    "langkah": "B",
+    "ringkas": "Selisihnya enam butir",
+    "narasi": "Apakah selisih permen asam dan permen jahe mula-mula sepuluh butir?",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Kita kurangkan banyak permen asam dengan permen jahe. Dua puluh empat dikurangi delapan belas sama dengan enam.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Selisih",
+        "teks": "24 − 18 = 6",
+        "hasil": {
+         "angka": "6",
+         "id": "b1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisihnya enam, bukan sepuluh. Sepuluh adalah banyak permen jahe yang diambil. Jadi pernyataan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "selisihnya 6 butir"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "6 ≠ 10",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "b1"
+         },
+         {
+          "angka": "10",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan C",
+    "langkah": "C",
+    "ringkas": "Cocok dengan kedua peluang",
+    "narasi": "Apakah permen jahe mula-mula ada delapan belas butir? Kita cek ke kedua peluang.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Mula-mula ada delapan belas jahe dari empat puluh dua permen. Jika disederhanakan, hasilnya tiga per tujuh. Cocok.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Awal",
+        "teks": "18/42 = 3/7",
+        "dari": [
+         {
+          "angka": "18",
+          "opsi": "C"
+         },
+         {
+          "angka": "3/7",
+          "kutip": "3/7"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sepuluh permen jahe diambil, sehingga jahe tersisa delapan.",
+      "tulis": [
+       {
+        "label": "② Jahe",
+        "teks": "18 − 10 = 8",
+        "dari": [
+         {
+          "angka": "18",
+          "opsi": "C"
+         },
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 butir permen jahe"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "c1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seluruh permen juga berkurang sepuluh, sehingga tersisa tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "42 − 10 = 32",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 butir permen jahe"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "c2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan per tiga puluh dua sama dengan satu per empat. Cocok juga, jadi pernyataan C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "cocok dua peluang"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "8/32 = 1/4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "c1"
+         },
+         {
+          "angka": "32",
+          "hasil": "c2"
+         },
+         {
+          "angka": "1/4",
+          "kutip": "1/4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan D",
+    "langkah": "D",
+    "ringkas": "Sekarang asam yang berkurang",
+    "narasi": "Bagaimana peluang jahe jika kemudian permen asam yang dikeluarkan?",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Sebelum permen asam dikeluarkan, di toples ada delapan permen jahe dan dua puluh empat permen asam.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "CEK INI"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua belas permen asam keluar, tersisa dua belas.",
+      "tulis": [
+       {
+        "label": "① Asam",
+        "teks": "24 − 12 = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "opsi": "D"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "e1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Permen jahe tetap delapan. Jadi seluruh permen sekarang ada dua puluh butir.",
+      "tulis": [
+       {
+        "label": "② Total",
+        "teks": "8 + 12 = 20",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "e2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang terambil jahe adalah delapan per dua puluh, sama dengan dua per lima. Jadi pernyataan D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "8/20 = 2/5"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "8/20 = 2/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "e2"
+         },
+         {
+          "angka": "2/5",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Penyebut ikut berubah",
+    "narasi": "Kesalahan yang sering terjadi adalah menganggap jumlah seluruh permen tetap.",
+    "butir": [
+     {
+      "narasi": "Cara ini salah. Selisih kedua peluang tidak boleh langsung dipakai membagi sepuluh, karena penyebut kedua peluang itu berbeda jumlah permennya.",
+      "tulis": [
+       {
+        "teks": "✗ 10 : (3/7 − 1/4) = 56",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "mengambil 10 butir permen jahe"
+         },
+         {
+          "angka": "3/7",
+          "kutip": "3/7"
+         },
+         {
+          "angka": "1/4",
+          "kutip": "1/4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, pegang jumlah yang tidak berubah, yaitu permen asam. Samakan bagiannya, baru bandingkan bagian jahe.",
+      "tulis": [
+       {
+        "teks": "✓ asam tetap: 9 : 12 → 4 : 12",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pegang yang tetap",
+    "narasi": "Jadi pernyataan yang benar adalah C dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang setelah pengambilan tanpa pengembalian. Tipsnya, cari benda yang jumlahnya tetap, samakan bagiannya, lalu hitung nilai satu bagian.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: samakan bagian yang tetap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

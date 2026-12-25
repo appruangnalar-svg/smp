@@ -1,0 +1,407 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-29",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Buah Busuk dalam Peti",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Buah Busuk dalam Peti"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ujang dari Garut membeli satu peti buah untuk dijual. Isi peti ditunjukkan pada tabel berikut. Ujang mengambil satu buah dari peti secara acak."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 300\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\"><rect id=\"tabel\" x=\"20\" y=\"10\" width=\"860\" height=\"270\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"20\" y=\"10\" width=\"460\" height=\"54\" fill=\"#e8eef7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"46\" font-weight=\"bold\">Jenis buah</text><rect id=\"kepala-baik\" x=\"480\" y=\"10\" width=\"200\" height=\"54\" fill=\"#e8eef7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"500\" y=\"46\" font-weight=\"bold\">Baik</text><rect id=\"kepala-busuk\" x=\"680\" y=\"10\" width=\"200\" height=\"54\" fill=\"#e8eef7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"700\" y=\"46\" font-weight=\"bold\">Busuk</text><rect id=\"baris-jeruk\" x=\"20\" y=\"64\" width=\"460\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-baik-jeruk\" x=\"480\" y=\"64\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-busuk-jeruk\" x=\"680\" y=\"64\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"101\">Jeruk</text><text x=\"500\" y=\"101\">24</text><text x=\"700\" y=\"101\">6</text><rect id=\"baris-mangga\" x=\"20\" y=\"118\" width=\"460\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-baik-mangga\" x=\"480\" y=\"118\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-busuk-mangga\" x=\"680\" y=\"118\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"155\">Mangga</text><text x=\"500\" y=\"155\">16</text><text x=\"700\" y=\"155\">4</text><rect id=\"baris-pepaya\" x=\"20\" y=\"172\" width=\"460\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-baik-pepaya\" x=\"480\" y=\"172\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-busuk-pepaya\" x=\"680\" y=\"172\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"209\">Pepaya</text><text x=\"500\" y=\"209\">8</text><text x=\"700\" y=\"209\">2</text><rect id=\"baris-jumlah\" x=\"20\" y=\"226\" width=\"460\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-baik-jumlah\" x=\"480\" y=\"226\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"sel-busuk-jumlah\" x=\"680\" y=\"226\" width=\"200\" height=\"54\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"40\" y=\"263\" font-weight=\"bold\">Jumlah</text><text x=\"500\" y=\"263\" font-weight=\"bold\">48</text><text x=\"700\" y=\"263\" font-weight=\"bold\">12</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peluang terambilnya buah busuk adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "1/10"
+   },
+   {
+    "huruf": "B",
+    "teks": "1/4"
+   },
+   {
+    "huruf": "C",
+    "teks": "1/5"
+   },
+   {
+    "huruf": "D",
+    "teks": "4/5"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Satu buah diambil acak",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Ujang mengambil satu buah dari peti. Pengambilannya acak, jadi setiap buah punya kesempatan yang sama.",
+      "tanda": [
+       {
+        "kutip": "secara acak",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanyakan adalah peluang terambilnya buah busuk.",
+      "tanda": [
+       {
+        "kutip": "buah busuk",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Datanya ada pada tabel. Baris paling bawah memuat jumlah buah baik dan jumlah buah busuk.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang adalah perbandingan banyak kejadian yang kita cari dengan banyak seluruh hasil yang mungkin.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "peluang = banyak kejadian / banyak seluruh hasil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung peluangnya",
+    "langkah": "Hitung",
+    "ringkas": "Cari seluruh buah, lalu bagi",
+    "narasi": "Kita hitung bersama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Buah busuk ada dua belas, dan buah baik ada empat puluh delapan.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "buah busuk = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "sel-busuk-jumlah"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "buah baik = 48",
+        "dari": [
+         {
+          "angka": "48",
+          "svg": "sel-baik-jumlah"
+         }
+        ],
+        "hasil": {
+         "angka": "48",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa peluang terambil buah busuk?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "peluang busuk = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari banyak seluruh buah. Empat puluh delapan ditambah dua belas sama dengan enam puluh.",
+      "tulis": [
+       {
+        "label": "① Seluruh buah",
+        "teks": "48 + 12 = 60",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "d2"
+         },
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan buah busuk dengan seluruh buah. Hasilnya dua belas per enam puluh.",
+      "tulis": [
+       {
+        "label": "② Bandingkan",
+        "teks": "12/60",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "60",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "12/60",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bagi pembilang dan penyebut dengan dua belas. Hasilnya satu per lima.",
+      "tulis": [
+       {
+        "label": "③ Sederhanakan",
+        "teks": "12/60 = 1/5",
+        "dari": [
+         {
+          "angka": "12/60",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "1/5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluang terambil buah busuk adalah satu per lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "peluang busuk = 1/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1/5",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, satu per sepuluh."
+     },
+     {
+      "narasi": "Ini muncul kalau yang dihitung hanya jeruk busuk, yaitu enam per enam puluh."
+     },
+     {
+      "narasi": "Padahal buah busuk ada pada tiga jenis buah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya jeruk busuk"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, satu per empat."
+     },
+     {
+      "narasi": "Ini muncul kalau buah busuk dibandingkan dengan buah baik, yaitu dua belas per empat puluh delapan."
+     },
+     {
+      "narasi": "Padahal pembandingnya seluruh buah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "pembanding buah baik saja"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, satu per lima, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "12/60 = 1/5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, empat per lima. Ini peluang terambil buah baik, yaitu empat puluh delapan per enam puluh."
+     },
+     {
+      "narasi": "Padahal yang ditanya buah busuk.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu peluang buah baik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagi dengan seluruh buah",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, membandingkan buah busuk dengan buah baik. Peluang selalu membandingkan dengan seluruh buah.",
+      "tulis": [
+       {
+        "teks": "✗ 12 : 48 = 1/4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "sel-busuk-jumlah"
+         },
+         {
+          "angka": "48",
+          "svg": "sel-baik-jumlah"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 12 : 60 = 1/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "sel-busuk-jumlah"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya melihat satu jenis buah. Padahal buah busuk dihitung dari semua jenis.",
+      "tulis": [
+       {
+        "teks": "✗ jeruk saja: 6 dari 60",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "sel-busuk-jeruk"
+         }
+        ]
+       },
+       {
+        "teks": "✓ semua jenis: 12 dari 60",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "sel-busuk-jumlah"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Busuk dibagi seluruh buah",
+    "narasi": "Jadi jawabannya C, satu per lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang kejadian sederhana. Tipsnya, bagi banyak buah busuk dengan banyak seluruh buah, lalu sederhanakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 1/5",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "1/5",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: peluang = kejadian : seluruh hasil",
+       {
+        "teks": "Tips: busuk dibagi seluruh buah, sederhanakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

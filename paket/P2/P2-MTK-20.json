@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-20",
  "paket": 2,
  "mapel": "Matematika",
@@ -18,7 +18,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 480\">\n<rect width=\"640\" height=\"480\" fill=\"#fff\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"80\" x2=\"280\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"360\" y1=\"80\" x2=\"360\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"80\" x2=\"400\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"440\" y1=\"80\" x2=\"440\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"480\" y1=\"80\" x2=\"480\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"520\" y1=\"80\" x2=\"520\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"560\" y1=\"80\" x2=\"560\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"600\" y1=\"80\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"80\" x2=\"600\" y2=\"80\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"600\" y2=\"120\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"160\" x2=\"600\" y2=\"160\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"200\" x2=\"600\" y2=\"200\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"240\" x2=\"600\" y2=\"240\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"280\" x2=\"600\" y2=\"280\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"320\" x2=\"600\" y2=\"320\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"400\" x2=\"600\" y2=\"400\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"440\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"360\" x2=\"600\" y2=\"360\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"440\" stroke=\"#334155\" stroke-width=\"3\"/>\n<text x=\"40\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−7</text><text x=\"80\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−6</text><text x=\"120\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−5</text><text x=\"160\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−4</text><text x=\"200\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−3</text><text x=\"240\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−2</text><text x=\"280\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−1</text><text x=\"360\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">1</text><text x=\"400\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">2</text><text x=\"440\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">3</text><text x=\"480\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">4</text><text x=\"520\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">5</text><text x=\"560\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">6</text><text x=\"600\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">7</text><text x=\"312\" y=\"448\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−2</text><text x=\"312\" y=\"408\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−1</text><text x=\"312\" y=\"328\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">1</text><text x=\"312\" y=\"288\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">2</text><text x=\"312\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">3</text><text x=\"312\" y=\"208\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">4</text><text x=\"312\" y=\"168\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">5</text><text x=\"312\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">6</text><text x=\"312\" y=\"88\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">7</text>\n<circle id=\"titik-o\" cx=\"320\" cy=\"360\" r=\"9\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"336\" y=\"352\" font-size=\"22\" font-weight=\"700\" fill=\"#334155\">O</text>\n<g id=\"seg-abc\"><polygon points=\"400,320 560,320 400,200\" fill=\"#FDBA74\" fill-opacity=\".45\" stroke=\"#C2410C\" stroke-width=\"3\"/><circle cx=\"400\" cy=\"320\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"408\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">A</text><circle cx=\"560\" cy=\"320\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"566\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">B</text><circle cx=\"400\" cy=\"200\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"410\" y=\"194\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">C</text></g>\n<g id=\"seg-pqr\"><polygon points=\"280,120 160,280 280,280\" fill=\"#93C5FD\" fill-opacity=\".45\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><circle cx=\"280\" cy=\"120\" r=\"6\" fill=\"#C2410C\"/><text x=\"264\" y=\"116\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">P</text><circle cx=\"160\" cy=\"280\" r=\"6\" fill=\"#C2410C\"/><text x=\"142\" y=\"304\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">Q</text><circle cx=\"280\" cy=\"280\" r=\"6\" fill=\"#C2410C\"/><text x=\"268\" y=\"310\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">R</text></g>\n</svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 480\">\n<rect width=\"640\" height=\"480\" fill=\"#fff\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"80\" x2=\"280\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"360\" y1=\"80\" x2=\"360\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"80\" x2=\"400\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"440\" y1=\"80\" x2=\"440\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"480\" y1=\"80\" x2=\"480\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"520\" y1=\"80\" x2=\"520\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"560\" y1=\"80\" x2=\"560\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"600\" y1=\"80\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"80\" x2=\"600\" y2=\"80\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"600\" y2=\"120\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"160\" x2=\"600\" y2=\"160\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"200\" x2=\"600\" y2=\"200\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"240\" x2=\"600\" y2=\"240\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"280\" x2=\"600\" y2=\"280\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"320\" x2=\"600\" y2=\"320\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"400\" x2=\"600\" y2=\"400\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"440\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"360\" x2=\"600\" y2=\"360\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"440\" stroke=\"#334155\" stroke-width=\"3\"/>\n<text x=\"40\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−7</text><text x=\"80\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−6</text><text x=\"120\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−5</text><text x=\"160\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−4</text><text x=\"200\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−3</text><text x=\"240\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−2</text><text x=\"280\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−1</text><text x=\"360\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">1</text><text x=\"400\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">2</text><text x=\"440\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">3</text><text x=\"480\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">4</text><text x=\"520\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">5</text><text x=\"560\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">6</text><text x=\"600\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">7</text><text x=\"312\" y=\"448\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−2</text><text x=\"312\" y=\"408\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−1</text><text x=\"312\" y=\"328\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">1</text><text x=\"312\" y=\"288\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">2</text><text x=\"312\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">3</text><text x=\"312\" y=\"208\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">4</text><text x=\"312\" y=\"168\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">5</text><text x=\"312\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">6</text><text x=\"312\" y=\"88\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">7</text>\n<circle id=\"titik-o\" cx=\"320\" cy=\"360\" r=\"9\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"336\" y=\"352\" font-size=\"22\" font-weight=\"700\" fill=\"#334155\">O</text>\n<g id=\"seg-abc\"><polygon points=\"400,320 560,320 400,200\" fill=\"#FDBA74\" fill-opacity=\".45\" stroke=\"#C2410C\" stroke-width=\"3\"/><circle id=\"titik-a\" cx=\"400\" cy=\"320\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"408\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">A</text><circle id=\"titik-b\" cx=\"560\" cy=\"320\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"566\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">B</text><circle id=\"titik-c\" cx=\"400\" cy=\"200\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"410\" y=\"194\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">C</text></g>\n<g id=\"seg-pqr\"><polygon points=\"280,120 160,280 280,280\" fill=\"#93C5FD\" fill-opacity=\".45\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><circle id=\"titik-p\" cx=\"280\" cy=\"120\" r=\"6\" fill=\"#C2410C\"/><text x=\"264\" y=\"116\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">P</text><circle id=\"titik-q\" cx=\"160\" cy=\"280\" r=\"6\" fill=\"#C2410C\"/><text x=\"142\" y=\"304\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">Q</text><circle id=\"titik-r\" cx=\"280\" cy=\"280\" r=\"6\" fill=\"#C2410C\"/><text x=\"268\" y=\"310\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">R</text></g>\n</svg>",
     "lebar": 0.85
    },
    {
@@ -80,7 +80,13 @@
       "tulis": [
        {
         "teks": "rotasi 90° berlawanan jarum jam",
-        "warna": "biru"
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "90",
+          "kutip": "90°"
+         }
+        ]
        }
       ]
      },
@@ -99,7 +105,19 @@
        }
       ],
       "tulis": [
-       "pusat O(0, 0)"
+       {
+        "teks": "pusat O(0, 0)",
+        "dari": [
+         {
+          "angka": "0",
+          "kutip": "O(0, 0)"
+         },
+         {
+          "angka": "0",
+          "kutip": "O(0, 0)"
+         }
+        ]
+       }
       ]
      },
      {
@@ -112,7 +130,45 @@
        }
       ],
       "tulis": [
-       "A(2, 1) · B(6, 1) · C(2, 4)"
+       {
+        "teks": "A(2, 1)",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-a"
+         }
+        ]
+       },
+       {
+        "teks": "B(6, 1)",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-b"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-b"
+         }
+        ]
+       },
+       {
+        "teks": "C(2, 4)",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-c"
+         }
+        ]
+       }
       ]
      },
      {
@@ -125,43 +181,515 @@
        }
       ],
       "tulis": [
-       "P(−1, 6) · Q(−4, 2) · R(−1, 2)"
+       {
+        "teks": "P(−1, 6)",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "6",
+          "svg": "titik-p"
+         }
+        ]
+       },
+       {
+        "teks": "Q(−4, 2)",
+        "dari": [
+         {
+          "angka": "−4",
+          "svg": "titik-q"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-q"
+         }
+        ]
+       },
+       {
+        "teks": "R(−1, 2)",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-r"
+         }
+        ]
+       }
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Cari bayangan ABC",
+    "judul": "Putar tiap titik",
     "langkah": "Hitung",
     "ringkas": "Putar tiap titik",
-    "narasi": "Sekarang kita putar setiap titik segitiga ABC.",
+    "narasi": "Sekarang kita putar segitiga ABC.",
     "butir": [
      {
-      "narasi": "Rumus rotasi sembilan puluh derajat berlawanan jarum jam berpusat di O: titik x koma y menjadi minus y koma x.",
-      "tulis": [
-       {
-        "teks": "(x, y) → (−y, x)",
-        "warna": "biru"
-       }
-      ]
-     },
-     {
-      "narasi": "A menjadi minus satu koma dua. B menjadi minus satu koma enam. C menjadi minus empat koma dua.",
+      "narasi": "Yang diketahui: segitiga diputar sembilan puluh derajat, berlawanan dengan putaran jarum jam.",
       "tanda": [
        {
-        "svg": "seg-abc",
-        "alat": "sorot"
+        "kutip": "90° berlawanan arah putaran jarum jam",
+        "alat": "garis",
+        "label": "SYARAT"
        }
       ],
       "tulis": [
-       "A' = (−1, 2)",
-       "B' = (−1, 6)",
-       "C' = (−4, 2)"
-      ]
+       {
+        "label": "Diketahui",
+        "teks": "putar 90° berlawanan jarum jam",
+        "dari": [
+         {
+          "angka": "90",
+          "kutip": "90°"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "arah": true
+      }
      },
      {
-      "narasi": "Bandingkan dengan segitiga PQR. A aksen sama dengan R, B aksen sama dengan P, dan C aksen sama dengan Q.",
+      "narasi": "Pusat putarannya titik O, yaitu titik nol koma nol.",
+      "tanda": [
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "TITIK O"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pusat O = (0, 0)",
+        "dari": [
+         {
+          "angka": "0",
+          "kutip": "O(0, 0)"
+         },
+         {
+          "angka": "0",
+          "kutip": "O(0, 0)"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "pusat": true
+      }
+     },
+     {
+      "narasi": "Yang ditanya: koordinat bayangan segitiga A B C.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "A'B'C' = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       }
+      }
+     },
+     {
+      "narasi": "Aturan rotasi sembilan puluh derajat berlawanan jarum jam berpusat di O: titik x koma y menjadi minus y koma x.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "(x, y) → (−y, x)"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "arah": true
+      }
+     },
+     {
+      "narasi": "Langkah satu, titik A. Nilai x sama dengan dua dan y sama dengan satu, jadi A aksen sama dengan minus satu koma dua.",
+      "tanda": [
+       {
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "TITIK A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① A'",
+        "teks": "(2, 1) → (−1, 2)",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-a"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "titik": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua, titik B. Nilai x sama dengan enam dan y sama dengan satu, jadi B aksen sama dengan minus satu koma enam.",
+      "tanda": [
+       {
+        "svg": "titik-b",
+        "alat": "lingkar",
+        "label": "TITIK B"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② B'",
+        "teks": "(6, 1) → (−1, 6)",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-b"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-b"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "titik": [
+        "B"
+       ],
+       "sudah": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah tiga, titik C. Nilai x sama dengan dua dan y sama dengan empat, jadi C aksen sama dengan minus empat koma dua.",
+      "tanda": [
+       {
+        "svg": "titik-c",
+        "alat": "lingkar",
+        "label": "TITIK C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ C'",
+        "teks": "(2, 4) → (−4, 2)",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-c"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "titik": [
+        "C"
+       ],
+       "sudah": [
+        "A",
+        "B"
+       ]
+      }
+     },
+     {
+      "narasi": "Cocokkan dengan segitiga P Q R. A aksen sama dengan R, B aksen sama dengan P, dan C aksen sama dengan Q.",
       "tanda": [
        {
         "svg": "seg-pqr",
@@ -171,19 +699,112 @@
       ],
       "tulis": [
        {
-        "teks": "A' = R · B' = P · C' = Q",
-        "warna": "hijau"
+        "label": "④ Cocok",
+        "teks": "A' = R ; B' = P ; C' = Q"
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "penuh": true
+      }
      },
      {
-      "narasi": "Ketiga titik sudut bayangan sama dengan titik sudut PQR. Jadi kedua segitiga menempati tempat yang sama.",
+      "narasi": "Ketiga titik sudut bayangan sama dengan titik sudut PQR. Jadi kedua segitiga berhimpit.",
       "tulis": [
        {
-        "teks": "3 titik sudut sama → berhimpit",
+        "label": "Jadi",
+        "teks": "A'B'C' = PQR → berhimpit",
         "warna": "hijau"
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         2,
+         1
+        ],
+        "B": [
+         6,
+         1
+        ],
+        "C": [
+         2,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         -1,
+         6
+        ],
+        "Q": [
+         -4,
+         2
+        ],
+        "R": [
+         -1,
+         2
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "penuh": true,
+       "jadi": true,
+       "pesan": "berhimpit",
+       "pesanDi": [
+        -4.6,
+        5
+       ]
+      }
      }
     ]
    },
@@ -281,7 +902,7 @@
         "teks": "Jawaban: A · berhimpit",
         "warna": "biru"
        },
-       "Konsep: rotasi 90° berpusat di O",
+       "Konsep: rotasi berpusat di O",
        {
         "teks": "Tips: (x, y) → (−y, x), lalu cocokkan titik",
         "warna": "hijau"

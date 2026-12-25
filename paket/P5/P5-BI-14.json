@@ -1,0 +1,342 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-14",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 14,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Ekowisata Mangrove Teluk Lestari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ekowisata Mangrove Teluk Lestari"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selamat datang di Ekowisata Mangrove Teluk Lestari, Bali! Dahulu, sebagian pesisir ini gundul dan terkikis ombak. Warga desa lalu menanam bakau sedikit demi sedikit. Kini kawasan ini kembali hijau dan menjadi tempat belajar bagi pengunjung. Akar bakau membantu menahan lumpur dan meredam gelombang. Ikan kecil dan kepiting pun berlindung di sela-selanya."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi dan Belajar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mulailah dari Loket. Susuri jembatan kayu menuju Pos Belajar Akar. Di sana, pemandu dari desa mengenalkan jenis mangrove dan cara akarnya bernapas di lumpur. Lanjutkan ke Menara Pandang untuk mengamati burung air. Jarak jalan kaki dari Loket ke menara hanya sekitar empat ratus meter."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ikut Menanam"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dari Pos Belajar, berbeloklah ke Dermaga Kano. Peserta akan naik kano menuju Kebun Bibit. Di sana, setiap peserta menanam satu bibit bakau. Bibit itu dirawat bersama oleh kelompok warga. Kegiatan ini cocok untuk keluarga dan rombongan sekolah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 620' font-family='Arial, Helvetica, sans-serif'><rect id='peta-latar' x='0' y='0' width='900' height='620' fill='#eaf5ea'/><text id='judul-peta' x='40' y='48' text-anchor='start' font-size='30' font-weight='bold' fill='#1f2d24'>PETA KAWASAN</text><path id='jalur-loket-belajar' d='M150 430 L400 330' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-belajar-menara' d='M400 330 L400 130' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-belajar-dermaga' d='M400 330 L660 330' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-kano' d='M660 330 Q790 250 730 140' fill='none' stroke='#1565c0' stroke-width='10' stroke-dasharray='18 12'/><circle id='pos-loket' cx='150' cy='430' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-belajar' cx='400' cy='330' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-menara' cx='400' cy='130' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-dermaga' cx='660' cy='330' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-kebun' cx='730' cy='140' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><text id='nama-loket' x='150' y='478' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Loket</text><text id='nama-belajar' x='440' y='422' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Pos Belajar Akar</text><text id='nama-menara' x='400' y='92' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Menara Pandang</text><text id='nama-dermaga' x='660' y='382' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Dermaga Kano</text><text id='nama-kebun' x='730' y='100' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Kebun Bibit</text><text id='jarak-loket-belajar' x='250' y='356' text-anchor='middle' font-size='28' fill='#1f2d24'>150 m</text><text id='jarak-belajar-menara' x='420' y='230' text-anchor='start' font-size='28' fill='#1f2d24'>250 m</text><text id='jarak-belajar-dermaga' x='530' y='310' text-anchor='middle' font-size='28' fill='#1f2d24'>200 m</text><text id='jarak-kano' x='778' y='265' text-anchor='start' font-size='28' fill='#1f2d24'>300 m</text><rect id='legenda' x='30' y='505' width='840' height='90' rx='10' fill='#ffffff' stroke='#555555' stroke-width='2'/><path id='legenda-kayu' d='M55 550 L135 550' fill='none' stroke='#8a5a2b' stroke-width='10'/><text id='teks-kayu' x='155' y='560' text-anchor='start' font-size='28' fill='#1f2d24'>Jembatan kayu (jalan kaki)</text><path id='legenda-kano' d='M590 550 L680 550' fill='none' stroke='#1565c0' stroke-width='10' stroke-dasharray='18 12'/><text id='teks-kano' x='700' y='560' text-anchor='start' font-size='28' fill='#1f2d24'>Jalur kano</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "judul",
+    "teks": "Info Kunjungan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Buka setiap hari pukul 08.00–17.00 Wita. Jadwal kano mengikuti pasang surut air laut, jadi tanyakan dulu di Loket. Tiket masuk Rp20.000 per orang. Paket tanam bibit Rp35.000 per orang, sudah termasuk tiket masuk dan kano. Sebagian uang tiket dipakai untuk membeli bibit dan merawat jembatan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jaga Bersama"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bawalah botol minum sendiri. Jangan membuang sampah atau mematahkan ranting. Setiap kunjunganmu ikut menjaga pesisir kita. Ayo, datang dan tanam harapan!"
+   }
+  ],
+  "pertanyaan": "Simpulan yang tepat berdasarkan brosur tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Semua kegiatan di kawasan ini dapat dilakukan dengan berjalan kaki."
+   },
+   {
+    "huruf": "B",
+    "teks": "Pesisir Teluk Lestari sudah aman sehingga tidak perlu dirawat lagi."
+   },
+   {
+    "huruf": "C",
+    "teks": "Peserta dapat naik kano kapan saja selama kawasan wisata buka."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pelestarian mangrove di Teluk Lestari melibatkan warga dan pengunjung."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu brosur dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa itu simpulan?",
+    "langkah": "Pahami",
+    "ringkas": "Gabungkan beberapa bukti",
+    "narasi": "Kita pahami dulu yang diminta.",
+    "butir": [
+     {
+      "narasi": "Simpulan ditarik dari bukti di teks. Simpulan tidak boleh bertentangan dengan teks dan tidak boleh berlebihan.",
+      "tulis": [
+       "SIMPULAN = didukung bukti teks",
+       "Cek: bertentangan? berlebihan?"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: jalan kaki",
+    "langkah": "A",
+    "ringkas": "Ada rute kano",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah semua kegiatan bisa dilakukan dengan berjalan kaki?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk menanam bibit, peserta harus naik kano. Di peta, rutenya berupa garis putus-putus.",
+      "tanda": [
+       {
+        "kutip": "Peserta akan naik kano menuju Kebun Bibit.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "svg": "jalur-kano",
+        "alat": "sorot",
+        "label": "RUTE KANO"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A bertentangan dengan teks. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "menanam perlu kano"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: tak perlu dirawat",
+    "langkah": "B",
+    "ringkas": "Masih terus dirawat",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah pesisir ini tidak perlu dirawat lagi?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bibit masih dirawat warga. Pengunjung juga diajak ikut menjaga pesisir.",
+      "tanda": [
+       {
+        "kutip": "Bibit itu dirawat bersama oleh kelompok warga.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "ikut menjaga pesisir kita",
+        "alat": "stabilo",
+        "label": "MASIH DIJAGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kawasan yang kembali hijau tetap perlu dirawat. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "perawatan masih berjalan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: kano kapan saja",
+    "langkah": "C",
+    "ringkas": "Ikut pasang surut",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah kano bisa dinaiki kapan saja selama kawasan buka?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadwal kano mengikuti pasang surut air laut. Pengunjung perlu bertanya dulu di loket.",
+      "tanda": [
+       {
+        "kutip": "Jadwal kano mengikuti pasang surut air laut",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jam buka kawasan tidak sama dengan jadwal kano. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tergantung pasang surut"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: warga dan pengunjung",
+    "langkah": "D",
+    "ringkas": "Dua pihak terlibat",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah warga dan pengunjung sama-sama terlibat melestarikan mangrove?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Warga merawat bibit. Pengunjung menanam bibit, dan sebagian uang tiket dipakai membeli bibit.",
+      "tanda": [
+       {
+        "kutip": "dirawat bersama oleh kelompok warga",
+        "alat": "stabilo",
+        "label": "PERAN WARGA"
+       },
+       {
+        "kutip": "Sebagian uang tiket dipakai untuk membeli bibit",
+        "alat": "stabilo",
+        "label": "PERAN PENGUNJUNG"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua pihak punya peran. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "keduanya punya peran"
+       }
+      ],
+      "tulis": [
+       "Warga: menanam, merawat",
+       "Pengunjung: menanam, membayar tiket"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Waspadai kata mutlak",
+    "narasi": "Perhatikan kata yang terlalu mutlak.",
+    "butir": [
+     {
+      "narasi": "Kata semua dan kapan saja perlu dicek. Satu pengecualian saja sudah membuat pernyataannya salah.",
+      "tulis": [
+       {
+        "teks": "✗ Semua kegiatan jalan kaki",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Menanam bibit perlu naik kano",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jawabannya D",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan isi teks. Tipsnya, cari bukti untuk setiap bagian opsi sebelum memilih.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: menyimpulkan isi teks",
+       {
+        "teks": "Tips: setiap bagian opsi harus ada buktinya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

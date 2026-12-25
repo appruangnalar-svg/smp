@@ -1,0 +1,316 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-26",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 26,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Seandainya Cerita Berubah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Putri Mandalika"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu, di Pulau Lombok, hiduplah seorang putri bernama Mandalika. Ia tidak hanya cantik, tetapi juga ramah dan peduli kepada rakyatnya. Kabar tentang kebaikannya tersebar ke banyak kerajaan. Para pangeran pun berdatangan untuk melamarnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mandalika menjadi gelisah. Jika ia memilih satu pangeran, pangeran lain mengancam akan mengangkat senjata. Ia membayangkan sawah terbakar, rumah hancur, dan anak-anak kehilangan orang tua. Berhari-hari ia bersemadi untuk memohon petunjuk."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah mendapat petunjuk, Mandalika mengundang semua pangeran dan rakyat ke Pantai Seger sebelum fajar. Ribuan orang datang sambil membawa obor. Para pangeran yakin sang putri akan menyebut nama calon suaminya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mandalika berdiri di atas batu karang dan memandang mereka dengan penuh kasih. “Aku tidak akan menjadi milik satu orang,” serunya. “Aku ingin menjadi milik kalian semua. Jangan ada darah yang tumpah karena aku.” Sesudah berkata demikian, ia terjun ke laut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"fajar\" width=\"900\" height=\"230\" fill=\"#FBD9B5\"/><circle id=\"matahari\" cx=\"710\" cy=\"230\" r=\"85\" fill=\"#F59E42\"/><rect id=\"laut\" y=\"230\" width=\"900\" height=\"190\" fill=\"#3B82A0\"/><path id=\"karang\" d=\"M190 370 L245 245 L310 215 L385 250 L450 370 Z\" fill=\"#57534E\"/><g id=\"putri\"><circle cx=\"312\" cy=\"98\" r=\"25\" fill=\"#8D5B3E\"/><path d=\"M312 125 L265 217 L360 217 Z\" fill=\"#B91C5C\"/><path d=\"M298 143 L245 105 M326 143 L382 105\" stroke=\"#8D5B3E\" stroke-width=\"11\" stroke-linecap=\"round\"/></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Orang-orang berteriak dan berlari untuk menolongnya. Mereka menyelam dan mencari di sela karang, tetapi sang putri tidak ditemukan. Tak lama kemudian, muncul cacing laut berwarna-warni dalam jumlah yang sangat banyak. Rakyat percaya bahwa cacing yang disebut nyale itu adalah jelmaan Mandalika. Para pangeran tertunduk malu dan membatalkan niat untuk berperang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hingga kini, untuk mengenang sang putri, masyarakat Sasak berkumpul di pantai setiap tahun dan menangkap nyale. Tradisi itu dinamakan Bau Nyale, yang dalam bahasa Sasak berarti menangkap nyale."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap prediksi berikut berdasarkan rangkaian peristiwa dalam cerita!",
+  "pernyataan": [
+   "Seandainya para pangeran sejak awal berjanji menerima siapa pun pilihan Mandalika tanpa berperang, sang putri kemungkinan besar tetap terjun ke laut.",
+   "Seandainya Mandalika menyebut nama satu pangeran di Pantai Seger, semua kerajaan kemungkinan besar akan hidup damai karena urusan lamaran sudah selesai.",
+   "Seandainya tidak ada cacing laut yang muncul setelah Mandalika terjun, tradisi Bau Nyale untuk mengenang sang putri kemungkinan besar tidak terbentuk."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu cerita dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pengandaian",
+    "langkah": "Pahami",
+    "ringkas": "Ubah sebab, cek akibat",
+    "narasi": "Soal ini meminta kita memprediksi cerita jika satu peristiwa diubah.",
+    "butir": [
+     {
+      "narasi": "Benar berarti prediksinya didukung oleh rangkaian sebab akibat dalam teks. Salah berarti prediksinya bertentangan dengan rangkaian itu.",
+      "tulis": [
+       "BENAR = didukung sebab-akibat di teks",
+       "SALAH = bertentangan dengan sebab-akibat di teks"
+      ]
+     },
+     {
+      "narasi": "Kita pegang rantai utamanya. Ancaman perang membuat Mandalika terjun. Nyale yang muncul dipercaya sebagai dirinya, lalu lahirlah tradisi untuk mengenangnya.",
+      "tanda": [
+       {
+        "kutip": "pangeran lain mengancam akan mengangkat senjata",
+        "alat": "stabilo",
+        "label": "SEBAB"
+       }
+      ],
+      "tulis": [
+       "ancaman perang → terjun → nyale → tradisi"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "sebab terjun sudah hilang",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Jika para pangeran berjanji tidak berperang, apakah Mandalika masih punya alasan kuat untuk terjun?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasan Mandalika terjun adalah mencegah pertumpahan darah. Ini terlihat dari ucapannya sendiri.",
+      "tanda": [
+       {
+        "kutip": "Jangan ada darah yang tumpah karena aku.",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika ancaman perang hilang, sebab utamanya ikut hilang. Ia kemungkinan besar dapat memilih tanpa harus terjun.",
+      "tulis": [
+       "tanpa ancaman → tanpa alasan untuk terjun"
+      ]
+     },
+     {
+      "narasi": "Prediksi ini bertentangan dengan alasan tokoh. Jadi, pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "sebab terjun sudah hilang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "memilih satu memicu perang",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Jika satu nama disebut, apakah masalahnya benar-benar selesai dengan damai?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Para pangeran memang yakin satu nama akan disebut. Namun, itu hanya keyakinan mereka, bukan jaminan damai.",
+      "tanda": [
+       {
+        "kutip": "Para pangeran yakin sang putri akan menyebut nama calon suaminya.",
+        "alat": "garis",
+        "label": "KEYAKINAN TOKOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Justru memilih satu orang adalah pemicu perang, karena pangeran yang lain sudah mengancam.",
+      "tanda": [
+       {
+        "kutip": "Jika ia memilih satu pangeran, pangeran lain mengancam akan mengangkat senjata.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "pilih satu → yang lain menyerang"
+      ]
+     },
+     {
+      "narasi": "Menyebut satu nama kemungkinan besar memicu perang. Jadi, pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "memilih satu memicu perang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "tradisi bergantung pada nyale",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Jika tidak ada cacing laut yang muncul, apakah tradisi menangkap nyale masih punya dasar?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Rakyat menghubungkan nyale dengan Mandalika. Perhatikan, ini kepercayaan rakyat.",
+      "tanda": [
+       {
+        "kutip": "Rakyat percaya bahwa cacing yang disebut nyale itu adalah jelmaan Mandalika.",
+        "alat": "stabilo",
+        "label": "KEPERCAYAAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Tradisi itu dilakukan dengan menangkap nyale untuk mengenang sang putri.",
+      "tulis": [
+       "tanpa nyale → tanpa tradisi menangkap nyale"
+      ],
+      "tanda": [
+       {
+        "kutip": "untuk mengenang sang putri, masyarakat Sasak berkumpul di pantai setiap tahun dan menangkap nyale",
+        "alat": "stabilo",
+        "label": "AKIBAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa nyale, tidak ada yang ditangkap dan tidak ada yang dianggap jelmaannya."
+     },
+     {
+      "narasi": "Prediksi ini sejalan dengan rantai sebab akibat. Jadi, pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "tradisi bergantung pada nyale"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek pemicu konflik",
+    "narasi": "Hati-hati dengan akhir yang terdengar masuk akal.",
+    "butir": [
+     {
+      "narasi": "Menyebut satu nama terdengar seperti solusi. Padahal dalam cerita ini, tindakan itulah pemicu perang. Selalu cek syarat konflik di teks.",
+      "tulis": [
+       {
+        "teks": "✗ memilih satu = masalah selesai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ memilih satu = pemicu perang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Salah, Benar",
+    "narasi": "Jadi jawabannya salah, salah, dan benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan sebab akibat. Tipsnya, cari sebab yang diubah, lalu tanyakan apakah akibatnya masih bisa terjadi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah, Salah, Benar",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dan pengandaian",
+       {
+        "teks": "Tips: ubah sebab, cek akibat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

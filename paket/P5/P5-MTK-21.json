@@ -1,0 +1,452 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-21",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Lintasan Lari Stadion",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Gilang berlatih lari di sebuah stadion di Bandung. Lintasannya terdiri atas dua sisi lurus yang sejajar dan dua ujung berbentuk setengah lingkaran, seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 400\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><path id=\"lintasan\" d=\"M250,70 L650,70 A140,140 0 0 1 650,350 L250,350 A140,140 0 0 1 250,70 Z\" fill=\"#e8f1e4\"/><line id=\"lurus-atas\" x1=\"250\" y1=\"70\" x2=\"650\" y2=\"70\" stroke=\"#c0392b\" stroke-width=\"8\"/><line id=\"lurus-bawah\" x1=\"250\" y1=\"350\" x2=\"650\" y2=\"350\" stroke=\"#c0392b\" stroke-width=\"8\"/><path id=\"busur-kanan\" d=\"M650,70 A140,140 0 0 1 650,350\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"8\"/><path id=\"busur-kiri\" d=\"M250,350 A140,140 0 0 1 250,70\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"8\"/><line id=\"garis-diameter\" x1=\"250\" y1=\"70\" x2=\"250\" y2=\"350\" stroke=\"#333\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><text id=\"label-lurus\" x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#222\">100 m</text><text id=\"label-diameter\" x=\"268\" y=\"218\" font-size=\"28\" fill=\"#222\">70 m</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panjang setiap sisi lurus adalah 100 m. Diameter setiap ujung lintasan adalah 70 m. Gilang berlari dua putaran penuh mengikuti tepi lintasan. Jarak yang ditempuh Gilang adalah .... (Gunakan π = 22/7)"
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "620 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "840 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "1.280 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "1.680 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bangunnya",
+    "langkah": "Pahami",
+    "ringkas": "Keliling bangun gabungan",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Lintasan ini bangun gabungan. Ada dua sisi lurus dan dua ujung setengah lingkaran. Gilang berlari mengikuti tepi lintasan.",
+      "tanda": [
+       {
+        "svg": "lintasan",
+        "alat": "sorot",
+        "label": "BANGUN GABUNGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya jarak dua putaran. Jadi kita perlu panjang tepi lintasan untuk satu putaran, yaitu kelilingnya.",
+      "tanda": [
+       {
+        "kutip": "Gilang berlari dua putaran penuh mengikuti tepi lintasan",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua ujung setengah lingkaran, jika digabung, membentuk satu lingkaran penuh. Keliling lingkaran sama dengan pi kali diameter.",
+      "tanda": [
+       {
+        "svg": "busur-kiri",
+        "alat": "sorot",
+        "label": "SETENGAH"
+       },
+       {
+        "svg": "busur-kanan",
+        "alat": "sorot",
+        "label": "SETENGAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "K lingkaran = π × d"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung satu putaran",
+    "langkah": "Hitung",
+    "ringkas": "Lingkaran + dua sisi lurus",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Sisi lurus seratus meter dan diameter tujuh puluh meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "lurus = 100 m ; d = 70 m",
+        "dari": [
+         {
+          "angka": "100",
+          "svg": "label-lurus"
+         },
+         {
+          "angka": "70",
+          "svg": "label-diameter"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "70",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Gilang berlari dua putaran, dan pi dipakai dua puluh dua per tujuh.",
+      "tulis": [
+       {
+        "teks": "putaran = 2 ; π = 22/7",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "dua putaran penuh"
+         },
+         {
+          "angka": "22/7",
+          "kutip": "π = 22/7"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "22/7",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa jarak yang ditempuh Gilang?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: keliling dua ujung. Dua setengah lingkaran sama dengan satu lingkaran."
+     },
+     {
+      "narasi": "Dua puluh dua per tujuh kali tujuh puluh sama dengan dua ratus dua puluh.",
+      "tulis": [
+       {
+        "label": "① Ujung",
+        "teks": "22/7 × 70 = 220",
+        "dari": [
+         {
+          "angka": "22/7",
+          "hasil": "d4"
+         },
+         {
+          "angka": "70",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "220",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dua sisi lurus. Dua kali seratus sama dengan dua ratus.",
+      "tanda": [
+       {
+        "svg": "lurus-atas",
+        "alat": "sorot",
+        "label": "SISI LURUS"
+       },
+       {
+        "svg": "lurus-bawah",
+        "alat": "sorot",
+        "label": "SISI LURUS"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Lurus",
+        "teks": "2 × 100 = 200",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "lurus-atas"
+         },
+         {
+          "angka": "100",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "200",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan. Dua ratus ditambah dua ratus dua puluh sama dengan empat ratus dua puluh meter untuk satu putaran.",
+      "tulis": [
+       {
+        "label": "③ Satu putaran",
+        "teks": "200 + 220 = 420",
+        "dari": [
+         {
+          "angka": "200",
+          "hasil": "h2"
+         },
+         {
+          "angka": "220",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "420",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: Gilang berlari dua putaran. Dua kali empat ratus dua puluh sama dengan delapan ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "④ Dua putaran",
+        "teks": "2 × 420 = 840",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d3"
+         },
+         {
+          "angka": "420",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "840",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi jarak yang ditempuh Gilang adalah delapan ratus empat puluh meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jarak = 840 m → B",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "840",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam ratus dua puluh meter."
+     },
+     {
+      "narasi": "Ini muncul kalau hanya satu setengah lingkaran yang dihitung, sehingga satu putaran dianggap tiga ratus sepuluh meter."
+     },
+     {
+      "narasi": "Padahal ada dua ujung.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dua ujung, bukan satu"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, delapan ratus empat puluh meter, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "2 × 420 = 840"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seribu dua ratus delapan puluh meter. Ini muncul kalau tujuh puluh dianggap jari-jari."
+     },
+     {
+      "narasi": "Keliling lingkaran jadi empat ratus empat puluh, satu putaran enam ratus empat puluh meter.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "70 itu diameter, bukan jari-jari"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seribu enam ratus delapan puluh meter. Ini muncul kalau hasil dua putaran dikalikan dua lagi."
+     },
+     {
+      "narasi": "Padahal jumlah putaran hanya dipakai satu kali.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "dikali dua cukup sekali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Dua ujung, dua putaran",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya menghitung satu setengah lingkaran. Padahal lintasan punya dua ujung, jadi hasilnya satu lingkaran penuh.",
+      "tulis": [
+       {
+        "teks": "✗ satu ujung saja: 110",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ dua ujung: 220",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, berhenti di satu putaran. Padahal Gilang berlari dua putaran penuh.",
+      "tulis": [
+       {
+        "teks": "✗ satu putaran: 420",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ dua putaran: 2 × 420 = 840",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "dua putaran penuh"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lingkaran + lurus, kali putaran",
+    "narasi": "Jadi jawabannya B, delapan ratus empat puluh meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya keliling bangun gabungan."
+     },
+     {
+      "narasi": "Tipsnya, gabungkan dua setengah lingkaran menjadi satu lingkaran, tambahkan dua sisi lurus, lalu kalikan dengan jumlah putaran.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 840 m",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "840",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: keliling bangun gabungan",
+       {
+        "teks": "Tips: dua setengah lingkaran = satu lingkaran",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-11",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 11,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Membandingkan informasi",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Pikir Dulu, Cek Dulu, Baru Bagikan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pikir Dulu, Cek Dulu, Baru Bagikan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teman-teman, pernahkah kalian menerima pesan berantai bertuliskan SEGERA BAGIKAN? Pesan seperti itu sering memakai kata yang menakutkan. Kita pun tergoda untuk langsung meneruskannya kepada teman dan keluarga. Rasa ingin cepat memberi tahu memang wajar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 1: Situasi awal</text><g id='g1-anak'><circle cx='120' cy='190' r='38' fill='#f5d3a8' stroke='#333' stroke-width='4'/><path d='M120 228 L120 330 M120 250 L245 270 M120 330 L90 400 M120 330 L150 400' fill='none' stroke='#333' stroke-width='6'/><text x='120' y='440' font-size='26' text-anchor='middle'>pengirim</text></g><g id='g1-ponsel'><rect x='250' y='70' width='400' height='370' rx='30' fill='#333'/><rect x='270' y='95' width='360' height='320' rx='12' fill='#f6f6f6'/></g><g id='g1-judul'><text x='450' y='165' font-size='26' font-weight='bold' fill='#c62828' text-anchor='middle'>SEGERA BAGIKAN!</text></g><g id='g1-sumber'><text x='450' y='235' font-size='28' text-anchor='middle'>Sumber: tidak ada</text></g><g id='g1-kirim'><rect x='370' y='315' width='160' height='64' rx='14' fill='#2a9d4a'/><text x='450' y='358' font-size='30' fill='#fff' text-anchor='middle'>Kirim</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Padahal, tidak semua kabar di ponsel itu benar. Berita bohong atau hoaks dapat menyebar dalam hitungan menit. Satu orang yang meneruskan kabar palsu bisa membuat banyak orang ikut percaya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Akibatnya tidak ringan. Orang yang menerima kabar palsu bisa panik dan mengambil keputusan yang keliru. Orang-orang di sekitarnya pun bisa ikut resah. Selain itu, nama baik orang yang diberitakan dapat rusak. Kita yang meneruskannya pun ikut menyebarkan kebohongan, meskipun tidak bermaksud demikian."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 2: Akibatnya</text><g id='g2-pesan'><rect x='20' y='100' width='320' height='230' rx='16' fill='#f6f6f6' stroke='#333' stroke-width='4'/></g><g id='g2-judul'><text x='180' y='150' font-size='26' font-weight='bold' fill='#c62828' text-anchor='middle'>SEGERA BAGIKAN!</text></g><g id='g2-sumber'><text x='180' y='205' font-size='28' text-anchor='middle'>Sumber: tidak ada</text></g><g id='g2-hoaks'><rect x='70' y='235' width='220' height='70' fill='none' stroke='#c62828' stroke-width='6'/><text x='180' y='285' font-size='44' font-weight='bold' fill='#c62828' text-anchor='middle'>HOAKS</text></g><g id='g2-panah'><path d='M350 215 L430 215' stroke='#333' stroke-width='6' fill='none'/><polygon points='430,195 460,215 430,235' fill='#333'/></g><g id='g2-panik'><circle cx='530' cy='190' r='34' fill='#f5d3a8' stroke='#333' stroke-width='4'/><circle cx='518' cy='182' r='4' fill='#333'/><circle cx='542' cy='182' r='4' fill='#333'/><ellipse cx='530' cy='205' rx='9' ry='12' fill='#333'/><path d='M530 224 L530 300 M485 262 L575 262 M530 300 L500 355 M530 300 L560 355' fill='none' stroke='#333' stroke-width='6'/><path d='M572 160 q-8 14 0 20 q8 -6 0 -20' fill='#7ec8ff' stroke='#333' stroke-width='2'/><text x='530' y='400' font-size='28' text-anchor='middle'>panik</text></g><g id='g2-percaya'><circle cx='670' cy='190' r='34' fill='#f5d3a8' stroke='#333' stroke-width='4'/><circle cx='658' cy='182' r='4' fill='#333'/><circle cx='682' cy='182' r='4' fill='#333'/><path d='M656 200 Q670 218 684 200' fill='none' stroke='#333' stroke-width='4'/><path d='M670 224 L670 300 M625 262 L715 262 M670 300 L640 355 M670 300 L700 355' fill='none' stroke='#333' stroke-width='6'/><text x='670' y='400' font-size='28' text-anchor='middle'>percaya</text></g><g id='g2-meneruskan'><circle cx='810' cy='190' r='34' fill='#f5d3a8' stroke='#333' stroke-width='4'/><circle cx='798' cy='182' r='4' fill='#333'/><circle cx='822' cy='182' r='4' fill='#333'/><path d='M796 200 Q810 218 824 200' fill='none' stroke='#333' stroke-width='4'/><path d='M810 224 L810 300 M765 262 L855 262 M810 300 L780 355 M810 300 L840 355' fill='none' stroke='#333' stroke-width='6'/><rect x='850' y='240' width='34' height='54' rx='6' fill='#333'/><path d='M867 232 L867 205' stroke='#2a9d4a' stroke-width='5' fill='none'/><polygon points='857,215 867,198 877,215' fill='#2a9d4a'/><text x='810' y='400' font-size='28' text-anchor='middle'>meneruskan</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Karena itu, biasakan memeriksa kabar sebelum membagikannya. Periksa siapa yang menulis kabar itu dan dari mana sumbernya. Cari berita yang sama di beberapa media tepercaya. Lihat juga tanggalnya, sebab kabar lama sering diedarkan kembali seolah-olah baru. Waspadai pula foto atau video lama yang dipakai untuk kejadian yang berbeda. Jangan hanya membaca judulnya, tetapi bacalah isinya sampai selesai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jika kabar itu belum terbukti benar, lebih baik jangan diteruskan. Ajak juga teman dan keluarga untuk melakukan hal yang sama. Kebiasaan kecil ini tidak sulit dan tidak memakan waktu lama. Satu jempol yang berhati-hati dapat menghentikan satu kabar bohong. Ayo, pikir dulu, cek dulu, baru bagikan!"
+   }
+  ],
+  "pertanyaan": "Perbandingan yang tepat antara Gambar 1 dan Gambar 2 adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kedua gambar menunjukkan tulisan HOAKS pada pesan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Pada Gambar 1 sumber pesan sudah diperiksa, sedangkan pada Gambar 2 belum diperiksa."
+   },
+   {
+    "huruf": "C",
+    "teks": "Judul pesan pada Gambar 1 berbeda dengan judul pesan pada Gambar 2."
+   },
+   {
+    "huruf": "D",
+    "teks": "Judul pesannya sama, tetapi hanya Gambar 2 yang memperlihatkan penerima panik."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Amati kedua gambar",
+    "narasi": "Pembahasan soal nomor sebelas. Amati kedua gambarnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Persamaan dan perbedaan",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan bagian demi bagian",
+    "narasi": "Kita cari yang sama dan yang berbeda.",
+    "butir": [
+     {
+      "narasi": "Yang sama, judul pesan pada kedua gambar adalah SEGERA BAGIKAN. Sumbernya juga sama-sama tidak ada.",
+      "tanda": [
+       {
+        "svg": "g1-judul",
+        "alat": "sorot",
+        "label": "SAMA"
+       },
+       {
+        "svg": "g2-judul",
+        "alat": "sorot",
+        "label": "SAMA"
+       }
+      ],
+      "tulis": [
+       "Sama: judul pesan dan sumber tidak ada"
+      ]
+     },
+     {
+      "narasi": "Yang berbeda, Gambar dua memperlihatkan para penerima pesan. Ada yang panik, percaya, dan meneruskan.",
+      "tanda": [
+       {
+        "svg": "g2-panik",
+        "alat": "sorot",
+        "label": "PANIK"
+       },
+       {
+        "svg": "g2-meneruskan",
+        "alat": "sorot",
+        "label": "MENERUSKAN"
+       }
+      ],
+      "tulis": [
+       "Beda: ada penerima yang bereaksi",
+       "Gambar dua ada tulisan HOAKS"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "HOAKS hanya di akibat",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "narasi": "Apakah tulisan HOAKS ada di kedua gambar?",
+    "butir": [
+     {
+      "narasi": "Tidak. Tulisan HOAKS hanya tampak pada Gambar dua. Gambar satu belum memilikinya.",
+      "tanda": [
+       {
+        "svg": "g2-hoaks",
+        "alat": "sorot",
+        "label": "HANYA DI SINI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "bertentangan dengan gambar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Sumber tidak ada",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "narasi": "Apakah sumber pesan pada Gambar satu sudah diperiksa?",
+    "butir": [
+     {
+      "narasi": "Belum. Pada Gambar satu tertulis sumbernya tidak ada. Jadi pesan itu belum bisa dibuktikan benar.",
+      "tanda": [
+       {
+        "svg": "g1-sumber",
+        "alat": "sorot",
+        "label": "TIDAK ADA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "bertentangan dengan gambar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Judulnya sama",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "narasi": "Apakah judul pesan berbeda pada kedua gambar?",
+    "butir": [
+     {
+      "narasi": "Tidak. Judul pesan pada kedua gambar sama, yaitu SEGERA BAGIKAN.",
+      "tanda": [
+       {
+        "svg": "g1-judul",
+        "alat": "sorot",
+        "label": "SAMA"
+       },
+       {
+        "svg": "g2-judul",
+        "alat": "sorot",
+        "label": "SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "judulnya sama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Sama dan beda tepat",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "narasi": "Apakah persamaan dan perbedaannya tepat?",
+    "butir": [
+     {
+      "narasi": "Judul pesan sama pada kedua gambar. Itu persamaannya.",
+      "tanda": [
+       {
+        "svg": "g1-judul",
+        "alat": "sorot",
+        "label": "SAMA"
+       },
+       {
+        "svg": "g2-judul",
+        "alat": "sorot",
+        "label": "SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Hanya Gambar dua yang menunjukkan penerima panik dan ikut meneruskan. Dua bagian kalimatnya cocok, jadi opsi D benar.",
+      "tanda": [
+       {
+        "svg": "g2-panik",
+        "alat": "sorot",
+        "label": "PANIK"
+       },
+       {
+        "svg": "g2-meneruskan",
+        "alat": "sorot",
+        "label": "MENERUSKAN"
+       },
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "sama dan beda tepat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek dua bagian kalimat",
+    "narasi": "Kalimat perbandingan punya dua bagian.",
+    "butir": [
+     {
+      "narasi": "Jangan berhenti di bagian pertama. Persamaan dan perbedaannya harus cocok dengan kedua gambar.",
+      "tulis": [
+       {
+        "teks": "✗ cek satu gambar saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek kedua gambar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sama judul, beda reaksi",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membandingkan informasi. Tipsnya, daftar dulu yang sama, lalu yang berbeda.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: persamaan dan perbedaan",
+       {
+        "teks": "Tips: catat yang sama, lalu yang beda",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

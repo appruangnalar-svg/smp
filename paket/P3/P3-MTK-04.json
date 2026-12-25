@@ -1,0 +1,347 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-04",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Suhu Terendah Lima Kota",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Putri tinggal di Palu. Ia sedang belajar tentang cuaca di berbagai negara. Putri mencatat suhu terendah pada satu malam di bulan Januari di lima kota yang sedang bersalju. Hasil catatannya disajikan dalam tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 410\">\n<g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"760\" height=\"370\" rx=\"12\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<rect x=\"20\" y=\"20\" width=\"760\" height=\"60\" rx=\"12\" fill=\"#1E1B4B\"/>\n<text x=\"60\" y=\"60\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\">Kota</text>\n<text x=\"590\" y=\"60\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Suhu terendah (°C)</text>\n<g id=\"baris-moskow\"><rect x=\"20\" y=\"80\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"122\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Moskow</text></g><g id=\"suhu-moskow\"><text x=\"590\" y=\"122\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">−15</text></g>\n<g id=\"baris-oslo\"><rect x=\"20\" y=\"142\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"184\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Oslo</text></g><g id=\"suhu-oslo\"><text x=\"590\" y=\"184\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">−22</text></g>\n<g id=\"baris-ottawa\"><rect x=\"20\" y=\"204\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"246\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Ottawa</text></g><g id=\"suhu-ottawa\"><text x=\"590\" y=\"246\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">−18</text></g>\n<g id=\"baris-beijing\"><rect x=\"20\" y=\"266\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"308\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Beijing</text></g><g id=\"suhu-beijing\"><text x=\"590\" y=\"308\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">−9</text></g>\n<g id=\"baris-seoul\"><rect x=\"20\" y=\"328\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"370\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Seoul</text></g><g id=\"suhu-seoul\"><text x=\"590\" y=\"370\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">−12</text></g>\n<rect id=\"kol-suhu\" x=\"430\" y=\"80\" width=\"320\" height=\"310\" fill=\"none\"/></g>\n</svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Putri ingin menyusun kota-kota tersebut berdasarkan suhunya."
+   }
+  ],
+  "pertanyaan": "Putri menyusun kelima kota dari yang paling dingin sampai yang paling hangat. Urutan kota yang benar adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Oslo, Moskow, Ottawa, Seoul, Beijing"
+   },
+   {
+    "huruf": "B",
+    "teks": "Beijing, Seoul, Moskow, Ottawa, Oslo"
+   },
+   {
+    "huruf": "C",
+    "teks": "Oslo, Ottawa, Moskow, Seoul, Beijing"
+   },
+   {
+    "huruf": "D",
+    "teks": "Oslo, Ottawa, Seoul, Moskow, Beijing"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Urut dari terdingin",
+    "narasi": "Kita cari dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Kita diminta menyusun kota mulai dari yang paling dingin. Artinya, mulai dari suhu yang paling kecil.",
+      "tanda": [
+       {
+        "kutip": "dari yang paling dingin sampai yang paling hangat",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Urut dari TERKECIL ke terbesar",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan tabelnya. Semua suhu bertanda minus, artinya berada di bawah nol derajat Celsius.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "Semua suhu negatif (di bawah 0 °C)"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Urutkan suhunya",
+    "langkah": "Hitung",
+    "ringkas": "Makin ke kiri, makin kecil",
+    "narasi": "Kita urutkan suhunya satu per satu.",
+    "butir": [
+     {
+      "narasi": "Pada bilangan negatif, makin besar angka di belakang tanda minus, makin kecil nilainya, dan makin dingin suhunya.",
+      "tanda": [
+       {
+        "svg": "kol-suhu",
+        "alat": "sorot",
+        "label": "SEMUA NEGATIF"
+       }
+      ],
+      "tulis": [
+       "Negatif: angka makin besar → nilai makin kecil"
+      ]
+     },
+     {
+      "narasi": "Langkah satu: angka tanpa tanda minus yang terbesar adalah dua puluh dua, milik Oslo.",
+      "tulis": [
+       {
+        "label": "① Terdingin",
+        "teks": "−22 paling kecil → Oslo",
+        "dari": [
+         {
+          "angka": "−22",
+          "svg": "suhu-oslo"
+         }
+        ],
+        "hasil": {
+         "angka": "−22",
+         "id": "h1"
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "suhu-oslo",
+        "alat": "stabilo",
+        "label": "TERDINGIN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi suhu Oslo paling kecil, yaitu paling dingin."
+     },
+     {
+      "narasi": "Langkah dua: dua puluh dua lebih besar dari delapan belas, dan delapan belas lebih besar dari lima belas."
+     },
+     {
+      "narasi": "Jadi urutan nilainya minus dua puluh dua, minus delapan belas, lalu minus lima belas.",
+      "tulis": [
+       {
+        "label": "② Tiga pertama",
+        "teks": "−22 < −18 < −15",
+        "dari": [
+         {
+          "angka": "−22",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−18",
+          "svg": "suhu-ottawa"
+         },
+         {
+          "angka": "−15",
+          "svg": "suhu-moskow"
+         }
+        ],
+        "hasil": {
+         "angka": "−15",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: lima belas lebih besar dari dua belas, dan dua belas lebih besar dari sembilan."
+     },
+     {
+      "narasi": "Jadi urutan nilainya minus lima belas, minus dua belas, lalu minus sembilan.",
+      "tulis": [
+       {
+        "label": "③ Dua terakhir",
+        "teks": "−15 < −12 < −9",
+        "dari": [
+         {
+          "angka": "−15",
+          "hasil": "h2"
+         },
+         {
+          "angka": "−12",
+          "svg": "suhu-seoul"
+         },
+         {
+          "angka": "−9",
+          "svg": "suhu-beijing"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, urutan kota dari yang paling dingin adalah Oslo, Ottawa, Moskow, Seoul, lalu Beijing.",
+      "tanda": [
+       {
+        "svg": "kol-suhu",
+        "alat": "stabilo",
+        "label": "URUTAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Oslo, Ottawa, Moskow, Seoul, Beijing",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan urutan",
+    "narasi": "Sekarang kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A menaruh Moskow sebelum Ottawa. Padahal minus lima belas lebih besar dari minus delapan belas, jadi Moskow lebih hangat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "−15 > −18, Moskow lebih hangat"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B urutannya terbalik. Itu urutan dari yang paling hangat, bukan dari yang paling dingin.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "urutan terbalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C sama persis dengan hasil kita: Oslo, Ottawa, Moskow, Seoul, Beijing. Semua suhunya naik dari kecil ke besar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "−22 < −18 < −15 < −12 < −9"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D menaruh Seoul sebelum Moskow. Padahal minus dua belas lebih besar dari minus lima belas, jadi Seoul lebih hangat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "−12 > −15, Seoul lebih hangat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Angka besar, nilai kecil",
+    "narasi": "Ini kesalahan yang sering terjadi pada bilangan negatif.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mengira minus dua puluh dua lebih besar dari minus sembilan, karena dua puluh dua lebih besar dari sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ −22 > −9 (karena 22 > 9)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−22",
+          "svg": "suhu-oslo"
+         },
+         {
+          "angka": "−9",
+          "svg": "suhu-beijing"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, bayangkan garis bilangan. Makin ke kiri, nilainya makin kecil. Minus dua puluh dua lebih jauh di kiri.",
+      "tulis": [
+       {
+        "teks": "✓ −22 < −9 (lebih ke kiri dari nol)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−22",
+          "svg": "suhu-oslo"
+         },
+         {
+          "angka": "−9",
+          "svg": "suhu-beijing"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Negatif: makin kiri, makin kecil",
+    "narasi": "Jadi jawabannya C, yaitu Oslo, Ottawa, Moskow, Seoul, Beijing.",
+    "butir": [
+     {
+      "narasi": "Konsepnya mengurutkan bilangan bulat negatif. Tipsnya, makin ke kiri pada garis bilangan, makin kecil nilainya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · Oslo, Ottawa, Moskow, Seoul, Beijing",
+        "warna": "biru"
+       },
+       "Konsep: mengurutkan bilangan bulat negatif",
+       {
+        "teks": "Tips: makin ke kiri, makin kecil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

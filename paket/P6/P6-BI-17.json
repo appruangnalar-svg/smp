@@ -1,0 +1,316 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-17",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 17,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Lampu di Rumah Kosong",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Lampu di Rumah Kosong"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sudah tiga malam jendela rumah tua di ujung gang itu menyala. Padahal, setahu warga Lasem, rumah itu kosong sejak sepuluh tahun lalu. “Jangan lewat sana setelah magrib. Ada penunggunya,” bisik Pak Karto di pos ronda. Kabar itu cepat beredar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Damar mendengarnya dengan bulu kuduk berdiri. Namun, ia juga penasaran. Cahaya itu selalu muncul pukul tujuh dan padam pukul sembilan. “Masa hantu punya jadwal?” katanya kepada Tika."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam keempat, keduanya mendatangi rumah itu bersama Pak RT sambil membawa senter. Gang terasa lebih panjang dan gelap. Daun kering berderak di bawah sandal mereka. Dari celah jendela tercium bau lilin yang meleleh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak RT mengetuk pintu. Seorang nenek membukanya dengan canting di tangan. Di belakangnya terbentang kain batik yang baru separuh jadi. “Saya Sri, dulu tinggal di sini,” katanya. “Saya pulang untuk menyelesaikan batik peninggalan ibu saya. Listriknya belum menyala, jadi saya memakai lampu minyak.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Damar menurunkan senternya. Ruangan yang tadi ia bayangkan menyeramkan ternyata hangat dan penuh warna merah. Mbah Sri mempersilakan mereka duduk. Tika bertanya tentang nama motifnya, dan Damar mencatat jawabannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Esok malamnya jendela itu menyala lagi. Kali ini ada empat pasang sandal di depan pintu."
+   }
+  ],
+  "pertanyaan": "Seandainya Damar, Tika, dan Pak RT tidak mendatangi rumah itu, apa yang kemungkinan terjadi? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Mbah Sri berhenti menyelesaikan batik peninggalan ibunya."
+   },
+   {
+    "huruf": "B",
+    "teks": "Kabar tentang penunggu rumah itu terus beredar di antara warga."
+   },
+   {
+    "huruf": "C",
+    "teks": "Cahaya di jendela rumah itu tidak muncul lagi pada malam berikutnya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Damar dan Tika tidak mengetahui asal cahaya di rumah itu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu cerita dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bayangkan mereka tidak datang",
+    "langkah": "Pahami",
+    "ringkas": "Apa yang tetap, apa yang hilang",
+    "narasi": "Kata seandainya meminta kita membayangkan hal yang tidak terjadi.",
+    "butir": [
+     {
+      "narasi": "Yang hilang adalah pertemuan dengan Mbah Sri. Yang tetap adalah kegiatan membatiknya.",
+      "tanda": [
+       {
+        "kutip": "Pak RT mengetuk pintu.",
+        "alat": "stabilo",
+        "label": "INI TIDAK TERJADI"
+       }
+      ],
+      "tulis": [
+       "Hilang: penjelasan Mbah Sri",
+       "Tetap: Mbah Sri membatik"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: Mbah Sri berhenti",
+    "langkah": "A",
+    "ringkas": "Tidak bergantung tamu",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Mbah Sri akan berhenti membatik?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia sudah membatik sebelum tamu datang. Tujuannya memang menyelesaikan batik itu.",
+      "tanda": [
+       {
+        "kutip": "Saya pulang untuk menyelesaikan batik",
+        "alat": "stabilo",
+        "label": "TUJUANNYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kegiatannya tidak bergantung pada tamu. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak bergantung pada tamu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: kabar terus beredar",
+    "langkah": "B",
+    "ringkas": "Belum ada penjelasan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kabar itu terus beredar?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kabar itu beredar karena warga tidak tahu asal cahayanya. Tanpa kunjungan, tidak ada yang meluruskan.",
+      "tanda": [
+       {
+        "kutip": "Kabar itu cepat beredar.",
+        "alat": "stabilo",
+        "label": "KEADAAN AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini sesuai fakta cerita. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "tidak ada yang meluruskan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: cahaya hilang",
+    "langkah": "C",
+    "ringkas": "Lampu tetap dipakai",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah cahayanya tidak muncul lagi?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Cahaya itu berasal dari lampu minyak yang dipakai untuk membatik.",
+      "tanda": [
+       {
+        "kutip": "jadi saya memakai lampu minyak",
+        "alat": "stabilo",
+        "label": "ASAL CAHAYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Selama Mbah Sri membatik, cahayanya tetap ada. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "lampu tetap dipakai"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: tidak tahu asalnya",
+    "langkah": "D",
+    "ringkas": "Penjelasan hilang",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Damar dan Tika tetap tidak tahu?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Mereka baru tahu setelah Mbah Sri menjelaskan. Tanpa kunjungan, penjelasan itu tidak ada.",
+      "tanda": [
+       {
+        "kutip": "Namun, ia juga penasaran.",
+        "alat": "garis",
+        "label": "BELUM TAHU"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini benar. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "tidak mendapat penjelasan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pisahkan yang tetap",
+    "narasi": "Tidak semua hal berubah ketika satu peristiwa dihilangkan.",
+    "butir": [
+     {
+      "narasi": "Mbah Sri tetap membatik dan lampunya tetap menyala. Yang hilang hanya penjelasannya.",
+      "tulis": [
+       {
+        "teks": "✗ Satu peristiwa hilang → semua berubah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Pilah: apa yang bergantung padanya?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan D",
+    "narasi": "Jadi jawabannya B dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, pilah hal yang bergantung pada peristiwa itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan D",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari unsur cerita",
+       {
+        "teks": "Tips: pilah yang hilang dan yang tetap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

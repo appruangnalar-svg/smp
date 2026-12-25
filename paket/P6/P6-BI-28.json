@@ -1,0 +1,472 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-28",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 28,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Mengidentifikasi perubahan pada unsur intrinsik (pemahaman tokoh) dalam teks",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Lomba di Gang Melati",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Lomba di Gang Melati"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi itu, tanggal tujuh belas Agustus, Gang Melati di Solo dipenuhi umbul-umbul merah putih. Warga sibuk memasang tali untuk lomba Hari Kemerdekaan. Di halaman, kerupuk sudah bergantungan untuk lomba makan kerupuk. Aroma gorengan dari warung Bu Tini tercium sampai ke teras. Raka duduk di teras sambil memegang ponsel."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Raka, ikut balap karung, ya?\" ajak Pak Harjo, ketua RT."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Itu lomba anak kecil, Pak,\" jawab Raka malas. \"Saya di sini saja.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Harjo tidak memaksa. \"Tahun ini pesertanya kurang. Banyak anak pulang kampung,\" katanya pelan. Raka melirik halaman. Teman-teman sebayanya belum terlihat. Adiknya, Salsa, berdiri memegang karung kebesaran sambil kebingungan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 500\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"g1-latar\" x=\"0\" y=\"0\" width=\"900\" height=\"500\" fill=\"#e9f4ff\"/><rect x=\"0\" y=\"440\" width=\"900\" height=\"60\" fill=\"#b9d9a0\"/><text x=\"20\" y=\"36\" font-size=\"30\" font-weight=\"bold\" fill=\"#333333\">Ilustrasi 1</text><g id=\"g1-umbul\"><line x1=\"0\" y1=\"70\" x2=\"900\" y2=\"100\" stroke=\"#555555\" stroke-width=\"3\"/><polygon points=\"60,72 110,74 85,118\" fill=\"#d62828\"/><polygon points=\"170,76 220,78 195,122\" fill=\"#ffffff\" stroke=\"#999999\" stroke-width=\"2\"/><polygon points=\"280,80 330,82 305,126\" fill=\"#d62828\"/><polygon points=\"390,84 440,86 415,130\" fill=\"#ffffff\" stroke=\"#999999\" stroke-width=\"2\"/><polygon points=\"500,87 550,89 525,133\" fill=\"#d62828\"/><polygon points=\"610,91 660,93 635,137\" fill=\"#ffffff\" stroke=\"#999999\" stroke-width=\"2\"/><polygon points=\"720,94 770,96 745,140\" fill=\"#d62828\"/></g><rect id=\"g1-rumah\" x=\"0\" y=\"150\" width=\"420\" height=\"290\" fill=\"#f6e8cf\"/><rect x=\"0\" y=\"400\" width=\"420\" height=\"40\" fill=\"#c9a67a\"/><g id=\"g1-kursi\"><rect x=\"50\" y=\"330\" width=\"150\" height=\"16\" fill=\"#8a5a33\"/><rect x=\"50\" y=\"270\" width=\"14\" height=\"76\" fill=\"#8a5a33\"/><rect x=\"60\" y=\"346\" width=\"12\" height=\"54\" fill=\"#6e4526\"/><rect x=\"178\" y=\"346\" width=\"12\" height=\"54\" fill=\"#6e4526\"/></g><g id=\"g1-raka\"><rect x=\"95\" y=\"255\" width=\"70\" height=\"80\" rx=\"12\" fill=\"#2e7d5b\"/><rect x=\"98\" y=\"335\" width=\"24\" height=\"65\" fill=\"#333333\"/><rect x=\"134\" y=\"335\" width=\"24\" height=\"65\" fill=\"#333333\"/><circle cx=\"130\" cy=\"218\" r=\"36\" fill=\"#2b2b2b\"/><circle cx=\"130\" cy=\"226\" r=\"33\" fill=\"#f3c9a0\"/><g id=\"g1-wajah-datar\"><circle cx=\"118\" cy=\"222\" r=\"3\" fill=\"#222222\"/><circle cx=\"142\" cy=\"222\" r=\"3\" fill=\"#222222\"/><line x1=\"119\" y1=\"240\" x2=\"141\" y2=\"240\" stroke=\"#222222\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><line x1=\"160\" y1=\"280\" x2=\"205\" y2=\"290\" stroke=\"#f3c9a0\" stroke-width=\"14\" stroke-linecap=\"round\"/><g id=\"g1-ponsel\"><rect x=\"198\" y=\"262\" width=\"26\" height=\"44\" rx=\"4\" fill=\"#222222\"/><rect x=\"202\" y=\"268\" width=\"18\" height=\"30\" fill=\"#9ad0f5\"/></g></g><g id=\"g1-salsa\"><g id=\"g1-karung\"><rect x=\"600\" y=\"300\" width=\"100\" height=\"140\" rx=\"8\" fill=\"#c8a46a\"/><rect x=\"600\" y=\"300\" width=\"100\" height=\"14\" fill=\"#a8844a\"/></g><rect x=\"625\" y=\"268\" width=\"50\" height=\"40\" rx=\"10\" fill=\"#e0a030\"/><circle cx=\"650\" cy=\"246\" r=\"28\" fill=\"#2b2b2b\"/><circle cx=\"650\" cy=\"252\" r=\"26\" fill=\"#f3c9a0\"/><circle cx=\"641\" cy=\"250\" r=\"3\" fill=\"#222222\"/><circle cx=\"659\" cy=\"250\" r=\"3\" fill=\"#222222\"/><circle cx=\"650\" cy=\"263\" r=\"4\" fill=\"none\" stroke=\"#222222\" stroke-width=\"3\"/><line x1=\"628\" y1=\"285\" x2=\"606\" y2=\"305\" stroke=\"#f3c9a0\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"672\" y1=\"285\" x2=\"694\" y2=\"305\" stroke=\"#f3c9a0\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><text x=\"95\" y=\"480\" font-size=\"26\" fill=\"#333333\">Raka</text><text x=\"615\" y=\"480\" font-size=\"26\" fill=\"#333333\">Salsa</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Salsa mencoba melompat, lalu jatuh dan menangis. Raka bergegas turun dari teras dan meletakkan ponselnya di kursi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Kakak ikut, ya? Biar Salsa ada teman,\" isaknya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Raka terdiam sejenak. \"Baik, Kakak ikut,\" katanya sambil mengusap kepala adiknya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sejak itu, Raka tampak bersemangat. Ia membantu Pak Harjo merapikan garis start. Ia bahkan menata kursi untuk penonton. Ia juga mengajak teman-temannya yang baru datang untuk bergabung."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore harinya, Raka dan Salsa melompat berdampingan. Debu beterbangan di lapangan kecil itu. Penonton bersorak dan bertepuk tangan. Mereka tiba di garis finis paling akhir. Raka tertawa lebar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Yang penting ikut meramaikan, bukan menang,\" kata Pak Harjo sambil menepuk bahu Raka."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Tahun depan saya mau jadi panitia, Pak,\" jawab Raka."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 500\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"g2-latar\" x=\"0\" y=\"0\" width=\"900\" height=\"500\" fill=\"#e9f4ff\"/><rect x=\"0\" y=\"440\" width=\"900\" height=\"60\" fill=\"#b9d9a0\"/><text x=\"20\" y=\"36\" font-size=\"30\" font-weight=\"bold\" fill=\"#333333\">Ilustrasi 2</text><g id=\"g2-bendera\"><rect x=\"776\" y=\"110\" width=\"8\" height=\"330\" fill=\"#777777\"/><rect x=\"784\" y=\"112\" width=\"100\" height=\"32\" fill=\"#d62828\"/><rect x=\"784\" y=\"144\" width=\"100\" height=\"32\" fill=\"#ffffff\" stroke=\"#999999\" stroke-width=\"2\"/></g><g id=\"g2-garis-finis\"><rect x=\"640\" y=\"300\" width=\"8\" height=\"140\" fill=\"#555555\"/><rect x=\"706\" y=\"300\" width=\"8\" height=\"140\" fill=\"#555555\"/><line x1=\"644\" y1=\"320\" x2=\"710\" y2=\"320\" stroke=\"#f2c230\" stroke-width=\"8\"/></g><g id=\"g2-raka\"><g id=\"g2-karung-raka\"><rect x=\"470\" y=\"310\" width=\"100\" height=\"130\" rx=\"8\" fill=\"#c8a46a\"/><rect x=\"470\" y=\"310\" width=\"100\" height=\"14\" fill=\"#a8844a\"/></g><rect x=\"482\" y=\"248\" width=\"76\" height=\"68\" rx=\"12\" fill=\"#2e7d5b\"/><circle cx=\"520\" cy=\"206\" r=\"36\" fill=\"#2b2b2b\"/><circle cx=\"520\" cy=\"214\" r=\"33\" fill=\"#f3c9a0\"/><g id=\"g2-wajah-senyum\"><circle cx=\"508\" cy=\"210\" r=\"3\" fill=\"#222222\"/><circle cx=\"532\" cy=\"210\" r=\"3\" fill=\"#222222\"/><path d=\"M502 224 Q520 246 538 224\" fill=\"none\" stroke=\"#222222\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><line x1=\"484\" y1=\"264\" x2=\"456\" y2=\"226\" stroke=\"#f3c9a0\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"556\" y1=\"264\" x2=\"584\" y2=\"226\" stroke=\"#f3c9a0\" stroke-width=\"14\" stroke-linecap=\"round\"/></g><g id=\"g2-salsa\"><rect x=\"310\" y=\"335\" width=\"80\" height=\"105\" rx=\"8\" fill=\"#c8a46a\"/><rect x=\"310\" y=\"335\" width=\"80\" height=\"12\" fill=\"#a8844a\"/><rect x=\"322\" y=\"292\" width=\"56\" height=\"48\" rx=\"10\" fill=\"#e0a030\"/><circle cx=\"350\" cy=\"268\" r=\"26\" fill=\"#2b2b2b\"/><circle cx=\"350\" cy=\"274\" r=\"24\" fill=\"#f3c9a0\"/><circle cx=\"341\" cy=\"271\" r=\"3\" fill=\"#222222\"/><circle cx=\"359\" cy=\"271\" r=\"3\" fill=\"#222222\"/><path d=\"M340 284 Q350 296 360 284\" fill=\"none\" stroke=\"#222222\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><text x=\"490\" y=\"480\" font-size=\"26\" fill=\"#333333\">Raka</text><text x=\"320\" y=\"480\" font-size=\"26\" fill=\"#333333\">Salsa</text></svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Bagaimana perubahan sikap Raka dari awal sampai akhir cerita?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Dari takut menjadi marah kepada Pak Harjo."
+   },
+   {
+    "huruf": "B",
+    "teks": "Dari senang menjadi sedih karena kalah lomba balap karung."
+   },
+   {
+    "huruf": "C",
+    "teks": "Dari bersemangat menjadi bosan terhadap lomba di gang itu."
+   },
+   {
+    "huruf": "D",
+    "teks": "Dari enggan dan gengsi menjadi bersemangat membantu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu cerita dan pertanyaannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sikap awal dan akhir",
+    "langkah": "Pahami",
+    "ringkas": "Sikap Raka berubah",
+    "narasi": "Kita lihat dulu apa yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Soal ini bertanya tentang perubahan sikap Raka dari awal sampai akhir cerita.",
+      "tulis": [
+       "Cari: sikap awal → pemicu → sikap akhir"
+      ]
+     },
+     {
+      "narasi": "Jadi kita cari sikap awalnya, pemicunya, lalu sikap akhirnya."
+     },
+     {
+      "narasi": "Di awal, Raka enggan ikut lomba. Ia menganggap balap karung hanya lomba anak kecil.",
+      "tanda": [
+       {
+        "kutip": "Itu lomba anak kecil, Pak",
+        "alat": "stabilo",
+        "label": "SIKAP AWAL"
+       },
+       {
+        "kutip": "malas",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "Awal: enggan dan gengsi"
+      ]
+     },
+     {
+      "narasi": "Perubahan terjadi setelah Salsa jatuh dan menangis, lalu meminta kakaknya ikut.",
+      "tanda": [
+       {
+        "kutip": "Salsa mencoba melompat, lalu jatuh dan menangis.",
+        "alat": "stabilo",
+        "label": "PEMICU"
+       }
+      ],
+      "tulis": [
+       "Pemicu: adik jatuh dan meminta ditemani"
+      ]
+     },
+     {
+      "narasi": "Di akhir, Raka tampak bersemangat dan membantu merapikan garis start. Ia bahkan ingin menjadi panitia tahun depan.",
+      "tanda": [
+       {
+        "kutip": "Sejak itu, Raka tampak bersemangat.",
+        "alat": "stabilo",
+        "label": "SIKAP AKHIR"
+       },
+       {
+        "kutip": "Tahun depan saya mau jadi panitia",
+        "alat": "stabilo",
+        "label": "MAU MEMBANTU"
+       }
+      ],
+      "tulis": [
+       "Akhir: bersemangat dan mau membantu"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Takut lalu marah?",
+    "narasi": "Kita cek opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Raka awalnya takut, lalu marah kepada Pak Harjo. Kita cek apakah itu ada di cerita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: takut? marah?"
+      ]
+     },
+     {
+      "narasi": "Raka menolak karena malas dan gengsi, bukan takut. Pak Harjo juga tidak memaksa, jadi Raka tidak punya alasan marah.",
+      "tanda": [
+       {
+        "kutip": "Pak Harjo tidak memaksa.",
+        "alat": "stabilo",
+        "label": "TIDAK MEMAKSA"
+       },
+       {
+        "kutip": "jawab Raka malas",
+        "alat": "stabilo",
+        "label": "BUKAN TAKUT"
+       }
+      ],
+      "tulis": [
+       "Awal ✗ takut",
+       "Akhir ✗ marah"
+      ]
+     },
+     {
+      "narasi": "Tidak ada bagian cerita yang menunjukkan Raka takut atau marah. Opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi A → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Senang lalu sedih?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Raka awalnya senang, lalu sedih karena kalah lomba. Kita cek awal dan akhirnya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: awal senang? akhir sedih?"
+      ]
+     },
+     {
+      "narasi": "Di awal Raka tidak senang, ia malas ikut. Di akhir ia justru tertawa lebar, walaupun tiba paling akhir.",
+      "tanda": [
+       {
+        "kutip": "jawab Raka malas",
+        "alat": "stabilo",
+        "label": "BUKAN SENANG"
+       },
+       {
+        "kutip": "Raka tertawa lebar.",
+        "alat": "stabilo",
+        "label": "BUKAN SEDIH"
+       }
+      ],
+      "tulis": [
+       "Awal ✗ senang",
+       "Akhir ✗ sedih"
+      ]
+     },
+     {
+      "narasi": "Opsi B bertentangan dengan cerita, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi B → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Urutan terbalik",
+    "narasi": "Lanjut ke opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Raka awalnya bersemangat, lalu bosan terhadap lomba. Kita cek urutannya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: awal semangat? akhir bosan?"
+      ]
+     },
+     {
+      "narasi": "Bersemangat memang ada di cerita, tetapi di bagian akhir, bukan di awal. Di awal Raka justru malas.",
+      "tanda": [
+       {
+        "kutip": "Sejak itu, Raka tampak bersemangat.",
+        "alat": "stabilo",
+        "label": "AKHIR CERITA"
+       }
+      ],
+      "tulis": [
+       "Semangat = akhir, bukan awal"
+      ]
+     },
+     {
+      "narasi": "Di akhir Raka juga tidak bosan, ia ingin jadi panitia. Urutan pada opsi C terbalik, jadi salah.",
+      "tanda": [
+       {
+        "kutip": "Tahun depan saya mau jadi panitia",
+        "alat": "stabilo",
+        "label": "TIDAK BOSAN"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "urutan terbalik"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi C → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Enggan lalu semangat",
+    "narasi": "Terakhir opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Raka awalnya enggan dan gengsi, lalu bersemangat dan mau membantu. Kita cek keduanya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: awal cocok? akhir cocok?"
+      ]
+     },
+     {
+      "narasi": "Di awal, Raka menolak dengan alasan itu lomba anak kecil. Itu menunjukkan ia enggan dan gengsi.",
+      "tanda": [
+       {
+        "kutip": "Itu lomba anak kecil, Pak",
+        "alat": "stabilo",
+        "label": "ENGGAN, GENGSI"
+       }
+      ],
+      "tulis": [
+       "Awal ✓ enggan, gengsi"
+      ]
+     },
+     {
+      "narasi": "Di akhir, ia bersemangat dan membantu merapikan garis start. Awal dan akhir sama-sama cocok. Opsi D benar.",
+      "tanda": [
+       {
+        "kutip": "Ia membantu Pak Harjo merapikan garis start.",
+        "alat": "stabilo",
+        "label": "MAU MEMBANTU"
+       },
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "awal dan akhir cocok"
+       }
+      ],
+      "tulis": [
+       "Akhir ✓ semangat, membantu",
+       {
+        "label": "Jadi",
+        "teks": "opsi D → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Urutan perubahan",
+    "narasi": "Ada satu jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Opsi C memakai kata bersemangat, yang memang ada di cerita. Tetapi urutannya terbalik, karena semangat Raka muncul di akhir.",
+      "tulis": [
+       {
+        "teks": "✗ awal semangat → akhir bosan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ awal enggan → akhir semangat",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Cara amannya, cocokkan sikap awal dan sikap akhir sekaligus. Perhatikan juga arah perubahannya.",
+      "tulis": [
+       "Awal DAN akhir harus cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Enggan → semangat, membantu",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan sikap tokoh. Tipsnya, tandai sikap awal, cari pemicu di tengah, lalu tandai sikap akhir.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: perubahan sikap tokoh",
+       {
+        "teks": "Tips: awal → pemicu → akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

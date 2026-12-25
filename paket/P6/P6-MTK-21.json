@@ -1,0 +1,425 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-21",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Luas Kebun Sayur Ayu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ayu mempunyai kebun sayur di Mataram. Kebun itu berbentuk trapesium siku-siku dengan ukuran seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><polygon id=\"kebun\" points=\"150,150 430,150 670,330 150,330\" fill=\"#dcedc8\"/><line id=\"sisi-atas\" x1=\"150\" y1=\"150\" x2=\"430\" y2=\"150\" stroke=\"#2e7d32\" stroke-width=\"8\"/><line id=\"sisi-bawah\" x1=\"150\" y1=\"330\" x2=\"670\" y2=\"330\" stroke=\"#2e7d32\" stroke-width=\"8\"/><line id=\"sisi-tegak\" x1=\"150\" y1=\"150\" x2=\"150\" y2=\"330\" stroke=\"#2e7d32\" stroke-width=\"8\"/><line id=\"sisi-miring\" x1=\"430\" y1=\"150\" x2=\"670\" y2=\"330\" stroke=\"#2e7d32\" stroke-width=\"8\"/><path id=\"siku\" d=\"M150,300 L180,300 L180,330\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\"/><text id=\"label-atas\" x=\"290\" y=\"125\" font-size=\"28\" text-anchor=\"middle\" fill=\"#222\">14 m</text><text id=\"label-bawah\" x=\"410\" y=\"375\" font-size=\"28\" text-anchor=\"middle\" fill=\"#222\">26 m</text><text id=\"label-tinggi\" x=\"135\" y=\"250\" font-size=\"28\" text-anchor=\"end\" fill=\"#222\">9 m</text><text id=\"label-miring\" x=\"570\" y=\"215\" font-size=\"28\" fill=\"#222\">15 m</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Luas kebun sayur Ayu adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "126 m²"
+   },
+   {
+    "huruf": "B",
+    "teks": "180 m²"
+   },
+   {
+    "huruf": "C",
+    "teks": "300 m²"
+   },
+   {
+    "huruf": "D",
+    "teks": "360 m²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soal dan gambarnya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali trapesiumnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari sisi sejajar dan tinggi",
+    "narasi": "Kita lihat dulu bentuk kebunnya.",
+    "butir": [
+     {
+      "narasi": "Kebun Ayu berbentuk trapesium siku-siku. Dua sisinya sejajar, yaitu sisi atas dan sisi bawah.",
+      "tanda": [
+       {
+        "svg": "sisi-atas",
+        "alat": "sorot",
+        "label": "SEJAJAR"
+       },
+       {
+        "svg": "sisi-bawah",
+        "alat": "sorot",
+        "label": "SEJAJAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Tinggi trapesium adalah jarak tegak lurus antara dua sisi sejajar. Pada gambar, sisi tegak membentuk sudut siku-siku, jadi itulah tingginya.",
+      "tanda": [
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       },
+       {
+        "svg": "sisi-tegak",
+        "alat": "sorot",
+        "label": "TINGGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi miring bukan tinggi. Panjangnya tidak kita pakai untuk mencari luas.",
+      "tanda": [
+       {
+        "svg": "sisi-miring",
+        "alat": "sorot",
+        "label": "TIDAK DIPAKAI"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas trapesium sama dengan setengah kali jumlah sisi sejajar, kemudian dikali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = ½ × (a + b) × t"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung luas kebun",
+    "langkah": "Hitung",
+    "ringkas": "Jumlah sejajar, setengah, kali tinggi",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui dari gambar. Sisi sejajar empat belas meter dan dua puluh enam meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "a = 14 m ; b = 26 m",
+        "dari": [
+         {
+          "angka": "14",
+          "svg": "label-atas"
+         },
+         {
+          "angka": "26",
+          "svg": "label-bawah"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "14",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "26",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tingginya sembilan meter.",
+      "tulis": [
+       {
+        "teks": "t = 9 m",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "label-tinggi"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa luas kebun sayur Ayu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L = … m² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan dua sisi sejajar. Empat belas ditambah dua puluh enam sama dengan empat puluh.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "14 + 26 = 40",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "d1"
+         },
+         {
+          "angka": "26",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ambil setengahnya. Setengah dari empat puluh sama dengan dua puluh.",
+      "tulis": [
+       {
+        "label": "② Setengah",
+        "teks": "setengah dari 40 = 20",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kalikan dengan tinggi. Dua puluh kali sembilan sama dengan seratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "③ Kali tinggi",
+        "teks": "20 × 9 = 180",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h2"
+         },
+         {
+          "angka": "9",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "180",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas kebun sayur Ayu adalah seratus delapan puluh meter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L = 180 m² → B",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, seratus dua puluh enam meter persegi."
+     },
+     {
+      "narasi": "Ini muncul kalau hanya sisi pendek yang dipakai, yaitu empat belas kali sembilan."
+     },
+     {
+      "narasi": "Itu luas persegi panjang, bukan trapesium.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "bukan persegi panjang"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seratus delapan puluh meter persegi, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "20 × 9 = 180"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga ratus meter persegi."
+     },
+     {
+      "narasi": "Ini muncul kalau sisi miring dipakai sebagai tinggi, yaitu dua puluh kali lima belas."
+     },
+     {
+      "narasi": "Padahal sisi miring bukan tinggi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "15 bukan tinggi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga ratus enam puluh meter persegi."
+     },
+     {
+      "narasi": "Ini muncul kalau langkah setengah terlewat, yaitu empat puluh kali sembilan. Hasilnya dua kali lipat luas sebenarnya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "lupa setengah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tinggi bukan sisi miring",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai sisi miring sebagai tinggi. Tinggi harus tegak lurus dengan sisi sejajar.",
+      "tulis": [
+       {
+        "teks": "✗ tinggi = 15",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "label-miring"
+         }
+        ]
+       },
+       {
+        "teks": "✓ tinggi = 9",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "label-tinggi"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa mengambil setengah dari jumlah sisi sejajar. Hasilnya menjadi dua kali lebih besar.",
+      "tulis": [
+       {
+        "teks": "✗ 40 × 9 = 360",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "label-tinggi"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 20 × 9 = 180",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "label-tinggi"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Setengah jumlah sejajar kali tinggi",
+    "narasi": "Jadi jawabannya B, seratus delapan puluh meter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya luas trapesium. Tipsnya, cari dulu sisi yang tegak lurus dengan sisi sejajar, itulah tingginya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 180 m²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "180",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: luas trapesium",
+       {
+        "teks": "Tips: tinggi = sisi tegak lurus",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

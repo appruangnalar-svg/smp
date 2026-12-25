@@ -1,0 +1,366 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-05",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 5,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Label Diskon Sepatu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Paulus berbelanja di sebuah toko sepatu di Merauke. Ia melihat label diskon seperti berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "DISKON 3/8 dari harga awal"
+   }
+  ],
+  "pertanyaan": "Diskon pada label tersebut jika ditulis dalam bentuk persen adalah ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "0,375%"
+   },
+   {
+    "huruf": "B",
+    "teks": "3,75%"
+   },
+   {
+    "huruf": "C",
+    "teks": "62,5%"
+   },
+   {
+    "huruf": "D",
+    "teks": "37,5%"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Pecahan diubah jadi persen",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah diskon yang ditulis dalam bentuk persen.",
+      "tanda": [
+       {
+        "kutip": "dalam bentuk persen",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Di label, diskonnya berbentuk pecahan, yaitu tiga per delapan dari harga awal. Pecahan ini harus diubah menjadi persen.",
+      "tanda": [
+       {
+        "kutip": "DISKON 3/8 dari harga awal",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pecahan → persen",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Ubah ke persen",
+    "langkah": "Hitung",
+    "ringkas": "Kalikan seratus, bagi penyebut",
+    "narasi": "Sekarang kita ubah pecahannya.",
+    "butir": [
+     {
+      "narasi": "Pecahan tiga per delapan punya dua bagian. Angka atas disebut pembilang, yaitu tiga. Angka bawah disebut penyebut, yaitu delapan.",
+      "tanda": [
+       {
+        "kutip": "3/8",
+        "alat": "lingkar",
+        "label": "PECAHAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pembilang = 3 ; penyebut = 8",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3/8"
+         },
+         {
+          "angka": "8",
+          "kutip": "3/8"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: diskon itu sama dengan berapa persen?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "diskon = … % ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Persen artinya per seratus. Jadi pembilang kita kalikan dengan seratus. Tiga dikali seratus sama dengan tiga ratus.",
+      "tulis": [
+       {
+        "label": "① Kali",
+        "teks": "3 × 100 = 300",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "300",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu bagi hasilnya dengan penyebut. Tiga ratus dibagi delapan sama dengan tiga puluh tujuh koma lima.",
+      "tulis": [
+       {
+        "label": "② Bagi",
+        "teks": "300 : 8 = 37,5",
+        "dari": [
+         {
+          "angka": "300",
+          "hasil": "h1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "37,5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi diskonnya sama dengan tiga puluh tujuh koma lima persen.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "diskon = 37,5%",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "37,5",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek angka & koma",
+    "narasi": "Kita cek keempat opsi satu per satu.",
+    "butir": [
+     {
+      "narasi": "Opsi A, nol koma tiga tujuh lima persen. Ini hasil tiga dibagi delapan, tetapi belum dikali seratus.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "lupa dikali 100"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi A",
+        "teks": "0,375% ≠ 37,5%",
+        "dari": [
+         {
+          "angka": "0,375%",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga koma tujuh lima persen. Komanya kurang bergeser satu tempat. Seharusnya tiga puluh tujuh koma lima.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "koma salah tempat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi B",
+        "teks": "3,75% ≠ 37,5%",
+        "dari": [
+         {
+          "angka": "3,75%",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam puluh dua koma lima persen. Itu nilai lima per delapan, yaitu sisa harga. Bukan besar diskonnya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "itu 5/8, bukan 3/8"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi C",
+        "teks": "62,5% ≠ 37,5%",
+        "dari": [
+         {
+          "angka": "62,5%",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga puluh tujuh koma lima persen. Sama dengan hasil hitungan kita. Ini sesuai.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "= 3/8 × 100%"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi D",
+        "teks": "37,5% = 37,5%",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "37,5%",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa kali seratus",
+    "narasi": "Ada dua jebakan di sini.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya membagi tiga dengan delapan lalu menulis persen. Padahal pembilang harus dikali seratus dulu.",
+      "tulis": [
+       {
+        "teks": "✗ 3 : 8 = 0,375 → 0,375%",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 300 : 8 = 37,5%",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tertukar dengan sisanya. Lima per delapan adalah bagian harga yang dibayar, bukan diskonnya.",
+      "tulis": [
+       {
+        "teks": "✗ 5/8 = 62,5% (sisa harga)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ diskon = 3/8 = 37,5%",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kali seratus, bagi penyebut",
+    "narasi": "Jadi jawabannya D, tiga puluh tujuh koma lima persen.",
+    "butir": [
+     {
+      "narasi": "Konsepnya mengubah pecahan menjadi persen. Tipsnya, kalikan pembilang dengan seratus, lalu bagi dengan penyebut.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 37,5%",
+        "warna": "biru"
+       },
+       "Konsep: pecahan ke persen",
+       {
+        "teks": "Tips: pembilang × 100, lalu bagi penyebut",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

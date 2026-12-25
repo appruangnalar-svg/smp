@@ -1,0 +1,328 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-03",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 3,
+ "subelemen": "Menilai ketepatan penggunaan bahasa dalam teks (pendapat tokoh pembaca)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tidak Tepat",
+  "Tidak Tepat",
+  "Tepat"
+ ],
+ "judul": "Printer 3D untuk Kaki Palsu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Printer 3D untuk Kaki Palsu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#FFF7ED\"/><rect x=\"150\" y=\"40\" width=\"14\" height=\"230\" fill=\"#475569\"/><rect x=\"436\" y=\"40\" width=\"14\" height=\"230\" fill=\"#475569\"/><rect x=\"150\" y=\"40\" width=\"300\" height=\"14\" fill=\"#475569\"/><rect x=\"230\" y=\"54\" width=\"140\" height=\"22\" rx=\"6\" fill=\"#F97316\"/><rect x=\"291\" y=\"76\" width=\"18\" height=\"34\" fill=\"#334155\"/><polygon points=\"291,110 309,110 300,128\" fill=\"#334155\"/><rect x=\"190\" y=\"258\" width=\"220\" height=\"14\" fill=\"#94A3B8\"/><rect x=\"250\" y=\"226\" width=\"100\" height=\"32\" fill=\"#FDBA74\" stroke=\"#C2410C\" stroke-width=\"2\"/><rect x=\"262\" y=\"196\" width=\"76\" height=\"30\" fill=\"#FDBA74\" stroke=\"#C2410C\" stroke-width=\"2\"/><rect x=\"274\" y=\"166\" width=\"52\" height=\"30\" fill=\"#FDBA74\" stroke=\"#C2410C\" stroke-width=\"2\"/><text x=\"300\" y=\"322\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#431407\">Printer mencetak lapis demi lapis</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di Yogyakarta, sekelompok mahasiswa dan dokter membuat kaki palsu dengan printer 3D. Kaki palsu itu ditujukan bagi warga yang kehilangan sebagian tungkainya. Banyak dari mereka sulit membeli produk buatan pabrik yang harganya mahal. Pembuatan dengan printer 3D lebih cepat dan dapat disesuaikan dengan bentuk tubuh pemakai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Proses ini memakai beberapa istilah penting. Pertama, soket, yaitu bagian kaki palsu yang membungkus sisa tungkai. Kedua, filamen, yaitu benang plastik yang dilelehkan printer, bahan baku pencetakan, atau bahan penyusun objek lapis demi lapis. Ketiga, pemindai, yaitu alat yang merekam bentuk sisa tungkai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teknologi cetak tiga dimensi sudah dikenal sejak tahun 1980-an. Kini alat itu semakin murah dan mudah dipakai di berbagai bidang, termasuk kesehatan. Sekolah, bengkel, dan rumah sakit pun mulai memanfaatkannya untuk membuat berbagai perangkat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembuatan kaki palsu berlangsung dalam beberapa tahap. Mula-mula, petugas memindai sisa tungkai pasien. Kemudian, mahasiswa membuat desain digital kaki palsu di komputer. Setelah itu, printer mencetak soket lapis demi lapis. Terakhir, dokter mencoba soket itu pada pasien. Biaya pembuatan dapat ditekan karena bahan cetaknya murah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil cetakan ringan dan dapat diubah bentuknya bila kurang pas. Kaki palsu cetak juga mudah diperbaiki karena desainnya tersimpan di komputer. Dengan begitu, pemakai merasa lebih nyaman saat berjalan. Para pembuatnya berharap teknologi ini dapat menjangkau lebih banyak warga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Pasien: orang yang menerima perawatan dari dokter."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Wahyu dan Sinta membaca berita tentang kaki palsu cetak. Wahyu menilai bahwa semua istilah teknis dalam berita itu dijelaskan dalam glosarium. Sinta menilai bahwa istilah soket dalam berita itu tidak dijelaskan di mana pun. Keduanya sepakat bahwa berita itu bermanfaat."
+   }
+  ],
+  "pertanyaan": "Periksa pendapat Wahyu dan Sinta dengan isi teks! Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan!",
+  "pernyataan": [
+   "Pendapat Wahyu sesuai dengan isi teks, sebab semua istilah teknis dijelaskan dalam glosarium.",
+   "Pendapat Sinta sesuai dengan isi teks, sebab istilah soket tidak dijelaskan di mana pun.",
+   "Istilah pasien dijelaskan dalam glosarium, sedangkan istilah filamen dijelaskan dalam kalimat penjelas."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Periksa pendapat tokoh",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Yang diperiksa adalah pendapat Wahyu dan Sinta tentang cara teks menjelaskan istilah.",
+      "tanda": [
+       {
+        "kutip": "semua istilah teknis dalam berita itu dijelaskan dalam glosarium",
+        "alat": "stabilo",
+        "label": "PENDAPAT WAHYU"
+       },
+       {
+        "kutip": "istilah soket dalam berita itu tidak dijelaskan di mana pun",
+        "alat": "stabilo",
+        "label": "PENDAPAT SINTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tepat kalau pernyataan sesuai dengan isi teks. Tidak tepat kalau tidak sesuai.",
+      "tulis": [
+       {
+        "teks": "TEPAT = sesuai isi teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK TEPAT = tidak sesuai teks",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Pendapat tokoh harus dicek ke teks, bukan langsung dipercaya."
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Semua di glosarium?",
+    "narasi": "Pernyataan satu: pendapat Wahyu sesuai isi teks, sebab semua istilah teknis dijelaskan dalam glosarium.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa istilah yang dijelaskan oleh glosarium?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Glosarium di akhir teks hanya memuat satu istilah, yaitu pasien. Istilah teknis lain dijelaskan lewat kalimat penjelas.",
+      "tanda": [
+       {
+        "kutip": "Glosarium: Pasien: orang yang menerima perawatan dari dokter.",
+        "alat": "stabilo",
+        "label": "HANYA SATU"
+       },
+       {
+        "kutip": "filamen, yaitu",
+        "alat": "lingkar",
+        "label": "BUKAN GLOSARIUM"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "glosarium = satu istilah saja",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kata semua tidak benar. Pernyataan satu: tidak tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Tepat",
+        "catatan": "glosarium hanya satu istilah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Soket tak dijelaskan?",
+    "narasi": "Pernyataan dua: pendapat Sinta sesuai isi teks, sebab istilah soket tidak dijelaskan di mana pun.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah soket benar tidak dijelaskan?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Soket dijelaskan langsung dengan kata yaitu, yakni bagian kaki palsu yang membungkus sisa tungkai.",
+      "tanda": [
+       {
+        "kutip": "soket, yaitu bagian kaki palsu yang membungkus sisa tungkai",
+        "alat": "stabilo",
+        "label": "ADA PENJELASAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "soket → dijelaskan dengan 'yaitu'",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Pendapat Sinta bertentangan dengan teks. Pernyataan dua: tidak tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Tepat",
+        "catatan": "soket dijelaskan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cara menjelaskan sesuai?",
+    "narasi": "Pernyataan tiga: pasien dijelaskan dalam glosarium, sedangkan filamen dalam kalimat penjelas.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah cara menjelaskan kedua istilah itu sesuai dengan teks?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Pasien dijelaskan di glosarium. Filamen dijelaskan dalam kalimat dengan kata yaitu. Jadi keduanya sesuai dengan teks.",
+      "tanda": [
+       {
+        "kutip": "Glosarium: Pasien: orang yang menerima perawatan dari dokter.",
+        "alat": "stabilo",
+        "label": "GLOSARIUM"
+       },
+       {
+        "kutip": "filamen, yaitu benang plastik yang dilelehkan printer",
+        "alat": "stabilo",
+        "label": "KALIMAT PENJELAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pasien → glosarium",
+        "warna": "biru"
+       },
+       {
+        "teks": "filamen → 'yaitu'",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan itu sesuai dengan teks. Pernyataan tiga: tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tepat",
+        "catatan": "pasien: glosarium; filamen: yaitu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pendapat tokoh bisa keliru",
+    "narasi": "Dua pendapat tokoh sama-sama menjebak.",
+    "butir": [
+     {
+      "narasi": "Wahyu memakai kata semua, dan Sinta memakai kata tidak di mana pun."
+     },
+     {
+      "narasi": "Kata mutlak seperti ini harus dibuktikan, dan di teks keduanya tidak terbukti.",
+      "tulis": [
+       {
+        "teks": "✗ percaya kata mutlak tokoh",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek istilah satu per satu di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek pendapat ke teks",
+    "narasi": "Jadi jawabannya: tidak tepat, tidak tepat, tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan penggunaan bahasa. Tipsnya, waspadai kata mutlak, lalu cari bukti nyata di teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: TT · TT · T",
+        "warna": "biru"
+       },
+       "Konsep: menilai penggunaan bahasa",
+       {
+        "teks": "Tips: curigai kata mutlak, cari bukti",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

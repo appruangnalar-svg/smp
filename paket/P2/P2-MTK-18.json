@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-18",
  "paket": 2,
  "mapel": "Matematika",
@@ -93,22 +93,30 @@
       ]
      },
      {
-      "narasi": "Titik A ada di garis p. Titik B dan titik C ada di garis q. Sisi AB dan sisi AC adalah garis potong bagi garis p dan q.",
+      "narasi": "Titik A ada di garis p. Titik B dan titik C ada di garis q.",
       "tanda": [
        {
         "svg": "segitiga",
         "alat": "sorot",
         "label": "SEGITIGA ABC"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Sisi AB dan sisi AC adalah garis potong bagi garis p dan q.",
       "tulis": [
        "A di p; B dan C di q"
       ]
      },
      {
-      "narasi": "Ingat dua sifat. Pada dua garis sejajar, sudut dalam berseberangan sama besar. Jumlah ketiga sudut dalam segitiga adalah seratus delapan puluh derajat.",
+      "narasi": "Ingat dua sifat. Pada dua garis sejajar, sudut dalam berseberangan sama besar.",
       "tulis": [
-       "dalam berseberangan → sama besar",
+       "dalam berseberangan → sama besar"
+      ]
+     },
+     {
+      "narasi": "Jumlah ketiga sudut dalam segitiga adalah seratus delapan puluh derajat.",
+      "tulis": [
        "jumlah sudut segitiga = 180°"
       ]
      }
@@ -122,49 +130,53 @@
     "narasi": "Kita pindahkan dua sudut yang diketahui ke dalam segitiga.",
     "butir": [
      {
-      "narasi": "Sudut empat puluh tujuh derajat di titik A berseberangan dengan sudut B dalam segitiga, dengan garis potong AB. Jadi sudut B juga empat puluh tujuh derajat.",
+      "narasi": "Kita tulis dulu yang diketahui dari gambar.",
       "tanda": [
        {
         "svg": "sudut-47",
-        "alat": "lingkar",
-        "label": "DIKETAHUI"
+        "alat": "sorot",
+        "label": "SUDUT KIRI"
        },
-       {
-        "svg": "bantu-b",
-        "alat": "lingkar",
-        "label": "SUDUT B"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "∠B = 47° (dalam berseberangan)",
-        "warna": "hijau"
-       }
-      ]
-     },
-     {
-      "narasi": "Sudut enam puluh delapan derajat di titik A berseberangan dengan sudut C dalam segitiga, dengan garis potong AC. Jadi sudut C juga enam puluh delapan derajat.",
-      "tanda": [
        {
         "svg": "sudut-68",
-        "alat": "lingkar",
-        "label": "DIKETAHUI"
-       },
-       {
-        "svg": "bantu-c",
-        "alat": "lingkar",
-        "label": "SUDUT C"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "∠C = 68° (dalam berseberangan)",
-        "warna": "hijau"
+        "alat": "sorot",
+        "label": "SUDUT KANAN"
        }
       ]
      },
      {
-      "narasi": "Sekarang pakai jumlah sudut segitiga. Sudut x ditambah empat puluh tujuh ditambah enam puluh delapan sama dengan seratus delapan puluh. Jadi x sama dengan enam puluh lima.",
+      "narasi": "Sudut di kiri empat puluh tujuh derajat, dan sudut di kanan enam puluh delapan derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kiri = 47° ; kanan = 68°",
+        "dari": [
+         {
+          "angka": "47",
+          "svg": "sudut-47"
+         },
+         {
+          "angka": "68",
+          "svg": "sudut-68"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "47",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "68",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah besar sudut x di titik A.",
       "tanda": [
        {
         "svg": "sudut-x",
@@ -173,13 +185,172 @@
        }
       ],
       "tulis": [
-       "x + 47 + 68 = 180",
-       "x + 115 = 180",
        {
-        "teks": "x = 65°",
-        "warna": "biru"
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita pakai jumlah ketiga sudut segitiga, yaitu seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "segitiga",
+        "alat": "sorot",
+        "label": "SEGITIGA ABC"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "jumlah sudut segitiga = 180°"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut kiri berseberangan dengan sudut B dalam segitiga, dengan garis potong AB.",
+      "tanda": [
+       {
+        "svg": "sudut-47",
+        "alat": "sorot",
+        "label": "DIKETAHUI"
        },
-       "cek lurus di A: 47 + 65 + 68 = 180 ✓"
+       {
+        "svg": "bantu-b",
+        "alat": "sorot",
+        "label": "SUDUT B"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sudut B sama besar, yaitu empat puluh tujuh derajat.",
+      "tulis": [
+       {
+        "label": "① Sudut B",
+        "teks": "∠B = 47°",
+        "dari": [
+         {
+          "angka": "47",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "47",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut kanan berseberangan dengan sudut C dalam segitiga, dengan garis potong AC.",
+      "tanda": [
+       {
+        "svg": "sudut-68",
+        "alat": "sorot",
+        "label": "DIKETAHUI"
+       },
+       {
+        "svg": "bantu-c",
+        "alat": "sorot",
+        "label": "SUDUT C"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sudut C sama besar, yaitu enam puluh delapan derajat.",
+      "tulis": [
+       {
+        "label": "② Sudut C",
+        "teks": "∠C = 68°",
+        "dari": [
+         {
+          "angka": "68",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "68",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahkan dulu dua sudut yang sudah ada. Empat puluh tujuh ditambah enam puluh delapan sama dengan seratus lima belas.",
+      "tanda": [
+       {
+        "svg": "bantu-b",
+        "alat": "sorot",
+        "label": "SUDUT B"
+       },
+       {
+        "svg": "bantu-c",
+        "alat": "sorot",
+        "label": "SUDUT C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "47 + 68 = 115",
+        "dari": [
+         {
+          "angka": "47",
+          "hasil": "h1"
+         },
+         {
+          "angka": "68",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "115",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya adalah sudut x. Seratus delapan puluh dikurang seratus lima belas sama dengan enam puluh lima.",
+      "tanda": [
+       {
+        "svg": "sudut-x",
+        "alat": "sorot",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Sisa",
+        "teks": "180 − 115 = 65",
+        "dari": [
+         {
+          "angka": "115",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "65",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi besar sudut x adalah enam puluh lima derajat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 65°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "h4"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -192,7 +363,10 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, seratus lima belas, adalah hasil menjumlahkan empat puluh tujuh dan enam puluh delapan. Itu belum dikurangkan dari seratus delapan puluh.",
+      "narasi": "Opsi A, seratus lima belas, adalah hasil menjumlahkan empat puluh tujuh dan enam puluh delapan."
+     },
+     {
+      "narasi": "Itu belum dikurangkan dari seratus delapan puluh.",
       "tanda": [
        {
         "opsi": "A",
@@ -202,7 +376,10 @@
       ]
      },
      {
-      "narasi": "Opsi B, enam puluh lima, sesuai hasil kita. Sudut x adalah sisa dari seratus delapan puluh setelah dikurangi dua sudut lainnya.",
+      "narasi": "Opsi B, enam puluh lima, sesuai hasil kita."
+     },
+     {
+      "narasi": "Sudut x adalah sisa dari seratus delapan puluh setelah dikurangi dua sudut lainnya.",
       "tanda": [
        {
         "opsi": "B",
@@ -246,9 +423,23 @@
        {
         "teks": "✗ x = 180 − 68 = 112",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, jumlahkan dulu kedua sudut yang diketahui.",
+      "tulis": [
        {
-        "teks": "✓ x = 180 − 47 − 68 = 65",
+        "teks": "✓ 47 + 68 = 115",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Baru kurangkan hasilnya dari seratus delapan puluh.",
+      "tulis": [
+       {
+        "teks": "✓ 180 − 115 = 65",
         "warna": "hijau"
        }
       ]
@@ -263,7 +454,10 @@
     "narasi": "Jadi jawabannya B, enam puluh lima.",
     "butir": [
      {
-      "narasi": "Konsepnya sudut dalam berseberangan dan jumlah sudut segitiga. Tipsnya, pindahkan sudut dari garis sejajar ke dalam segitiga, lalu kurangkan dari seratus delapan puluh.",
+      "narasi": "Konsepnya sudut dalam berseberangan dan jumlah sudut segitiga."
+     },
+     {
+      "narasi": "Tipsnya, pindahkan sudut dari garis sejajar ke dalam segitiga, lalu kurangkan dari seratus delapan puluh.",
       "tulis": [
        {
         "teks": "Jawaban: B · x = 65",

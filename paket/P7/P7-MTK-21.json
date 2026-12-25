@@ -1,0 +1,371 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-21",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 21,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Luas Hiasan Dinding Rizal",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Rizal membuat hiasan dinding di rumahnya di Samarinda. Hiasan itu berbentuk belah ketupat dengan ukuran seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><polygon id=\"hiasan\" points=\"450,119 630,215 450,311 270,215\" fill=\"#ffe0b2\" stroke=\"#e65100\" stroke-width=\"6\"/><line id=\"sisi-atas-kanan\" x1=\"450\" y1=\"119\" x2=\"630\" y2=\"215\" stroke=\"#e65100\" stroke-width=\"10\"/><line id=\"diagonal-datar\" x1=\"270\" y1=\"215\" x2=\"630\" y2=\"215\" stroke=\"#333\" stroke-width=\"4\" stroke-dasharray=\"12 8\"/><line id=\"diagonal-tegak\" x1=\"450\" y1=\"119\" x2=\"450\" y2=\"311\" stroke=\"#333\" stroke-width=\"4\" stroke-dasharray=\"12 8\"/><path id=\"siku\" d=\"M466,215 L466,231 L450,231\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\"/><text id=\"label-datar\" x=\"385\" y=\"248\" font-size=\"28\" text-anchor=\"middle\" fill=\"#222\">30 cm</text><text id=\"label-tegak\" x=\"458\" y=\"256\" font-size=\"28\" fill=\"#222\">16 cm</text><text id=\"label-sisi\" x=\"548\" y=\"148\" font-size=\"28\" fill=\"#222\">17 cm</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Luas hiasan dinding Rizal adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "68 cm²"
+   },
+   {
+    "huruf": "B",
+    "teks": "120 cm²"
+   },
+   {
+    "huruf": "C",
+    "teks": "136 cm²"
+   },
+   {
+    "huruf": "D",
+    "teks": "240 cm²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu soal dan gambarnya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali belah ketupatnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari dua diagonal",
+    "narasi": "Kita lihat dulu bentuk hiasan dinding Rizal.",
+    "butir": [
+     {
+      "narasi": "Hiasan ini berbentuk belah ketupat. Dua garis putus-putus di dalamnya adalah diagonal.",
+      "tanda": [
+       {
+        "svg": "diagonal-datar",
+        "alat": "sorot",
+        "label": "DIAGONAL"
+       },
+       {
+        "svg": "diagonal-tegak",
+        "alat": "sorot",
+        "label": "DIAGONAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua diagonal berpotongan tegak lurus. Karena itu luas belah ketupat bisa dihitung dari kedua diagonalnya.",
+      "tanda": [
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "TEGAK LURUS"
+       }
+      ]
+     },
+     {
+      "narasi": "Panjang sisi miring bukan diagonal. Ukuran itu tidak kita pakai untuk mencari luas.",
+      "tanda": [
+       {
+        "svg": "sisi-atas-kanan",
+        "alat": "sorot",
+        "label": "TIDAK DIPAKAI"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas belah ketupat sama dengan setengah kali diagonal pertama kali diagonal kedua.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = ½ × d₁ × d₂"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung luas hiasan",
+    "langkah": "Hitung",
+    "ringkas": "Kali diagonal, lalu setengah",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui dari gambar. Diagonal pertama tiga puluh sentimeter dan diagonal kedua enam belas sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "d₁ = 30 cm ; d₂ = 16 cm",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "label-datar"
+         },
+         {
+          "angka": "16",
+          "svg": "label-tegak"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa luas hiasan dinding Rizal?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L = … cm² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kalikan kedua diagonal. Tiga puluh kali enam belas sama dengan empat ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "① Kali",
+        "teks": "30 × 16 = 480",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "16",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "480",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ambil setengahnya. Setengah dari empat ratus delapan puluh sama dengan dua ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "② Setengah",
+        "teks": "setengah dari 480 = 240",
+        "dari": [
+         {
+          "angka": "480",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas hiasan dinding Rizal adalah dua ratus empat puluh sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L = 240 cm² → D",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam puluh delapan sentimeter persegi."
+     },
+     {
+      "narasi": "Ini muncul kalau yang dihitung keliling, yaitu empat kali tujuh belas. Padahal yang ditanya luas.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "keliling, bukan luas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seratus dua puluh sentimeter persegi. Ini muncul kalau hasil kali diagonal dibagi dua dua kali."
+     },
+     {
+      "narasi": "Padahal setengah cukup dipakai satu kali.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "setengah dipakai dua kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seratus tiga puluh enam sentimeter persegi."
+     },
+     {
+      "narasi": "Ini muncul kalau sisi miring dianggap diagonal, yaitu setengah kali enam belas kali tujuh belas."
+     },
+     {
+      "narasi": "Padahal sisi miring bukan diagonal.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "17 bukan diagonal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua ratus empat puluh sentimeter persegi, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "480 ÷ 2 = 240"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Diagonal, bukan sisi",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai panjang sisi sebagai diagonal. Rumus luas hanya memakai kedua diagonal.",
+      "tulis": [
+       {
+        "teks": "✗ ½ × 16 × 17 = 136",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "16",
+          "svg": "label-tegak"
+         },
+         {
+          "angka": "17",
+          "svg": "label-sisi"
+         }
+        ]
+       },
+       {
+        "teks": "✓ yang dipakai: dua diagonal",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa mengambil setengah. Hasil kali diagonal masih dua kali luas sebenarnya.",
+      "tulis": [
+       {
+        "teks": "✗ berhenti di 30 × 16 = 480",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "label-datar"
+         },
+         {
+          "angka": "16",
+          "svg": "label-tegak"
+         }
+        ]
+       },
+       {
+        "teks": "✓ lanjut: setengah dari 480 = 240",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Setengah kali kedua diagonal",
+    "narasi": "Jadi jawabannya D, dua ratus empat puluh sentimeter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya luas belah ketupat. Tipsnya, cari dulu dua diagonal yang berpotongan tegak lurus, abaikan panjang sisinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 240 cm²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "240",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: luas belah ketupat",
+       {
+        "teks": "Tips: pakai diagonal, bukan sisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

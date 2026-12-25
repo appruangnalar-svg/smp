@@ -1,0 +1,264 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-23",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 23,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tidak Tepat",
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "judul": "Kabut di Lereng",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kabut di Lereng"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kabut turun pelan menyusuri lereng,\nmenutup pucuk cemara seperti selimut putih.\nEmbun menggantung di ujung daun teh,\ndingin menggigit jari para pemetik."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di jalan setapak, kaki-kaki melangkah hati-hati,\nbatu basah licin oleh sisa hujan.\nPuncak gunung bersembunyi di balik tirai awan,\nseakan ingin menguji sabar orang yang menanti."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Namun matahari mengintip dari celah bukit,\nkabut pun luruh menjadi cahaya yang hangat.\nYang bertahan di tanjakan hingga pagi\nakan melihat gunung membuka wajahnya."
+   }
+  ],
+  "pertanyaan": "Tentukan Tepat atau Tidak Tepat penjelasan makna larik puisi berikut!",
+  "pernyataan": [
+   "Larik “menutup pucuk cemara seperti selimut putih” berarti kabut membuat pucuk cemara terasa hangat.",
+   "Larik “Puncak gunung bersembunyi di balik tirai awan” berarti puncak gunung tertutup awan sehingga tidak terlihat.",
+   "Larik “seakan ingin menguji sabar orang yang menanti” berarti gunung sengaja menghukum orang yang datang karena tidak ingin dikunjungi."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca puisi dan setiap pernyataannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami bahasa kias",
+    "langkah": "Pahami",
+    "ringkas": "Jangan artikan mentah-mentah",
+    "narasi": "Soal ini menanyakan makna larik yang memakai bahasa kias.",
+    "butir": [
+     {
+      "narasi": "Tepat berarti penjelasannya sesuai dengan maksud larik dan larik di sekitarnya. Tidak Tepat berarti maksudnya melenceng.",
+      "tulis": [
+       "TEPAT = sesuai larik dan konteks",
+       "TIDAK TEPAT = melenceng dari konteks"
+      ]
+     },
+     {
+      "narasi": "Bahasa kias tidak selalu bermakna sebenarnya. Kita perlu membaca larik sebelum dan sesudahnya.",
+      "tulis": [
+       "Cara: cari yang dibandingkan + cek larik sekitar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Selimut berarti hangat?",
+    "narasi": "Apakah kabut membuat pucuk cemara hangat?",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Kabut dibandingkan dengan selimut putih karena sama-sama menutupi. Yang dipinjam adalah sifat menutup dan warna putih.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "seperti selimut putih.",
+        "alat": "stabilo",
+        "label": "PEMBANDING"
+       }
+      ]
+     },
+     {
+      "narasi": "Puisi justru menyebut dingin yang menggigit jari para pemetik. Jadi, kabut tidak membuat hangat.",
+      "tanda": [
+       {
+        "kutip": "dingin menggigit jari",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "selimut putih = kabut yang menutupi, bukan hangat"
+      ]
+     },
+     {
+      "narasi": "Pernyataan pertama Tidak Tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Tepat",
+        "catatan": "yang dipinjam: menutupi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Puncak di balik tirai",
+    "narasi": "Apa maksud tirai awan?",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Tirai menutup sesuatu di baliknya. Awan dibayangkan seperti tirai yang menutupi puncak gunung.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "balik tirai awan,",
+        "alat": "stabilo",
+        "label": "KIASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Puncak digambarkan bersembunyi, artinya tidak tampak. Maknanya sesuai dengan penjelasan pada pernyataan.",
+      "tulis": [
+       "tirai awan = awan yang menutupi puncak"
+      ]
+     },
+     {
+      "narasi": "Pernyataan kedua Tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tepat",
+        "catatan": "puncak tertutup awan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Gunung menghukum?",
+    "narasi": "Apakah gunung sungguh bermaksud menghukum?",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Gunung digambarkan seperti manusia yang ingin menguji. Ini personifikasi, ditandai kata seakan.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "seakan ingin menguji sabar orang yang menanti.",
+        "alat": "stabilo",
+        "label": "PERSONIFIKASI"
+       }
+      ]
+     },
+     {
+      "narasi": "Maksudnya, menanti puncak yang tertutup itu membutuhkan kesabaran. Puisi tidak menyebut hukuman atau gunung yang tidak ingin dikunjungi.",
+      "tulis": [
+       "menguji sabar ≠ menghukum"
+      ]
+     },
+     {
+      "narasi": "Pernyataan ketiga Tidak Tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Tepat",
+        "catatan": "hanya menguji kesabaran"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas makna harfiah",
+    "langkah": "Jebakan",
+    "ringkas": "Cek larik sekitarnya",
+    "narasi": "Jebakannya ada pada kata yang terasa akrab.",
+    "butir": [
+     {
+      "narasi": "Kata selimut mudah dikaitkan dengan hangat, dan kata menguji mudah dikaitkan dengan hukuman. Padahal, konteks puisinya berbeda.",
+      "tulis": [
+       {
+        "teks": "✗ Mengartikan kata dari kesan umumnya",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cocokkan dengan larik sekitarnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sudah terjawab semua",
+    "narasi": "Jadi, jawabannya Tidak Tepat, Tepat, dan Tidak Tepat.",
+    "butir": [
+     {
+      "narasi": "Cari dulu apa yang sebenarnya dibicarakan, lalu cocokkan dengan suasananya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak Tepat, Tepat, Tidak Tepat",
+        "warna": "hijau"
+       },
+       "Konsep: perumpamaan, kiasan, personifikasi",
+       "Tips: tanya “ini sebenarnya apa?”"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

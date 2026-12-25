@@ -1,0 +1,238 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-VOL-BOLA-1",
+ "materi": "GEO-VOL-BOLA",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Volume Bola",
+ "sub": "bola dan setengah bola",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Volume Bola"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "setengah bola = 2/3 × π × r³"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "bola = 4/3 × π × r³"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "r³ artinya r × r × r."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: sebuah bola berdiameter 6 cm. Berapa volumenya? (π = 3,14)"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Volume bola",
+    "langkah": "Mulai",
+    "ringkas": "Dari kerucut ke bola",
+    "narasi": "Bola tidak punya alas. Bagaimana menghitung isinya?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "2 kerucut = setengah bola",
+    "narasi": "Kita pakai kerucut dan air.",
+    "butir": [
+     {
+      "narasi": "Kerucut ini jari-jarinya sama dengan bola, tingginya juga sama. Dua kerucut air pas mengisi setengah bola.",
+      "tulis": [
+       {
+        "teks": "setengah bola = 2 kerucut"
+       }
+      ],
+      "gerak": {
+       "bentuk": "tuang"
+      }
+     },
+     {
+      "narasi": "Volume satu kerucut sepertiga pi r pangkat tiga. Dua kerucut jadi dua pertiga. Bola utuh empat pertiga.",
+      "tanda": [
+       {
+        "kutip": "bola = 4/3 × π × r³",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kerucut = 1/3 × π × r³"
+       },
+       {
+        "teks": "bola = 4/3 × π × r³",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Bola berdiameter 6 cm",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Diameternya enam, jadi jari-jarinya tiga sentimeter.",
+      "tulis": [
+       {
+        "teks": "r = 6 : 2 = 3",
+        "label": "① Jari-jari",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "diameter 6 cm"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "a"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "mangkuk",
+       "r": [
+        3
+       ],
+       "satuan": "cm",
+       "nama": "Setengah bola"
+      }
+     },
+     {
+      "narasi": "Tiga pangkat tiga sama dengan dua puluh tujuh.",
+      "tulis": [
+       {
+        "teks": "3³ = 27",
+        "label": "② Pangkat",
+        "hasil": {
+         "angka": "27",
+         "id": "p"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat pertiga kali dua puluh tujuh sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "teks": "4/3 × 27 = 36",
+        "label": "③ Kalikan",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "p"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh enam kali tiga koma empat belas, sama dengan seratus tiga belas koma nol empat sentimeter kubik.",
+      "tulis": [
+       {
+        "teks": "36 × 3,14 = 113,04 cm³",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "b"
+         },
+         {
+          "angka": "3,14",
+          "kutip": "3,14"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "r³, dan bukan diameter",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai diameter sebagai jari-jari. Hasilnya jadi delapan kali lebih besar.",
+      "tanda": [
+       {
+        "kutip": "berdiameter 6 cm",
+        "alat": "stabilo",
+        "label": "DIAMETER"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 4/3 × π × 6³",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, r pangkat tiga dihitung r kali tiga, atau r pangkat dua.",
+      "tulis": [
+       {
+        "teks": "✗ 3³ = 9",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 3³ = 3 × 3 × 3 = 27",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "4/3 × π × r³",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cari jari-jarinya dulu, pangkatkan tiga, lalu kalikan empat pertiga pi.",
+      "tulis": [
+       {
+        "teks": "diameter : 2 = r",
+        "warna": "biru"
+       },
+       {
+        "teks": "bola = 4/3 × π × r³",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

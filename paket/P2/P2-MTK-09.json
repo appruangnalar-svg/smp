@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-09",
  "paket": 2,
  "mapel": "Matematika",
@@ -121,7 +121,7 @@
       ]
      },
      {
-      "narasi": "Cara membaca titik: angka pertama adalah x, ke kanan kalau positif dan ke kiri kalau negatif. Angka kedua adalah y, ke atas kalau positif dan ke bawah kalau negatif.",
+      "narasi": "Cara membaca titik: angka pertama adalah x, ke kanan kalau positif dan ke kiri kalau negatif.",
       "tanda": [
        {
         "svg": "sumbu-x",
@@ -132,9 +132,13 @@
         "alat": "sorot",
         "label": "DUA SUMBU"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Angka kedua adalah y, ke atas kalau positif dan ke bawah kalau negatif.",
       "tulis": [
        {
+        "label": "Catatan",
         "teks": "(x, y): x kanan(+)/kiri(−), y atas(+)/bawah(−)",
         "warna": "biru"
        }
@@ -171,7 +175,19 @@
        }
       ],
       "tulis": [
-       "x = −3 → kiri 3 · y = 6 → atas 6"
+       {
+        "teks": "x = −3 → kiri 3 · y = 6 → atas 6",
+        "dari": [
+         {
+          "angka": "−3",
+          "pernyataan": 1
+         },
+         {
+          "angka": "6",
+          "pernyataan": 1
+         }
+        ]
+       }
       ]
      },
      {
@@ -201,6 +217,13 @@
         "jawab": 1,
         "label": "Lapak kosong",
         "catatan": "lapak putus-putus"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "lapak putus-putus → Lapak kosong",
+        "warna": "biru"
        }
       ]
      }
@@ -235,7 +258,19 @@
        }
       ],
       "tulis": [
-       "x = 3 → kanan 3 · y = −6 → bawah 6"
+       {
+        "teks": "x = 3 → kanan 3 · y = −6 → bawah 6",
+        "dari": [
+         {
+          "angka": "3",
+          "pernyataan": 2
+         },
+         {
+          "angka": "−6",
+          "pernyataan": 2
+         }
+        ]
+       }
       ]
      },
      {
@@ -265,6 +300,13 @@
         "jawab": 2,
         "label": "Lapak terisi",
         "catatan": "lapak Ikan"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "lapak berwarna Ikan → Lapak terisi",
+        "warna": "biru"
        }
       ]
      }
@@ -299,7 +341,19 @@
        }
       ],
       "tulis": [
-       "x = −6 → kiri 6 · y = −3 → bawah 3"
+       {
+        "teks": "x = −6 → kiri 6 · y = −3 → bawah 3",
+        "dari": [
+         {
+          "angka": "−6",
+          "pernyataan": 3
+         },
+         {
+          "angka": "−3",
+          "pernyataan": 3
+         }
+        ]
+       }
       ]
      },
      {
@@ -330,6 +384,13 @@
         "label": "Lapak terisi",
         "catatan": "lapak Pakaian"
        }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "lapak berwarna Pakaian → Lapak terisi",
+        "warna": "biru"
+       }
       ]
      }
     ]
@@ -342,7 +403,10 @@
     "narasi": "Ada dua jebakan di soal ini.",
     "butir": [
      {
-      "narasi": "Pertama, x dan y tertukar. Titik minus tiga koma enam bisa salah dibaca sebagai enam ke kanan lalu tiga ke bawah, dan itu jatuh di lapak yang terisi.",
+      "narasi": "Pertama, x dan y tertukar."
+     },
+     {
+      "narasi": "Titik minus tiga koma enam bisa salah dibaca sebagai enam ke kanan, lalu tiga ke bawah.",
       "tulis": [
        {
         "teks": "✗ (−3, 6) dibaca x = 6, y = −3 → terisi",
@@ -355,7 +419,13 @@
       ]
      },
      {
-      "narasi": "Kedua, tanda minus terlewat. Titik tiga koma minus enam bisa salah dibaca menjadi tiga koma enam, yaitu lapak kosong di kanan atas.",
+      "narasi": "Titik yang salah itu jatuh di lapak yang terisi."
+     },
+     {
+      "narasi": "Kedua, tanda minus terlewat."
+     },
+     {
+      "narasi": "Titik tiga koma minus enam bisa salah dibaca menjadi tiga koma enam, yaitu lapak kosong di kanan atas.",
       "tulis": [
        {
         "teks": "✗ (3, −6) dibaca (3, 6) → kosong",

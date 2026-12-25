@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-02",
  "paket": 2,
  "mapel": "Matematika",
@@ -29,7 +29,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"semua\" width=\"900\" height=\"520\" rx=\"22\" fill=\"#EEF2FF\"/><g id=\"peta\"><rect x=\"20\" y=\"20\" width=\"860\" height=\"300\" rx=\"18\" fill=\"#F0FDF4\" stroke=\"#BBF7D0\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"195\" rx=\"70\" ry=\"26\" fill=\"#BFDBFE\"/><g id=\"rute-A\"><polyline points=\"70,285 135,240 210,250 285,190\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"285\" r=\"22\" fill=\"#DC2626\"/><text x=\"70\" y=\"295\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text></g><g id=\"rute-B\"><polyline points=\"330,60 420,120 520,90 610,150 710,110\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"60\" r=\"22\" fill=\"#1D4ED8\"/><text x=\"330\" y=\"70\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">B</text></g><g id=\"rute-C\"><polyline points=\"330,290 440,250 540,290 650,240 760,285 820,235\" fill=\"none\" stroke=\"#15803D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"290\" r=\"22\" fill=\"#15803D\"/><text x=\"330\" y=\"300\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">C</text></g><g id=\"rute-D\"><polyline points=\"60,70 110,130 170,80 230,140 295,92\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"70\" r=\"22\" fill=\"#EA580C\"/><text x=\"60\" y=\"80\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">D</text></g></g><g id=\"skala\"><rect x=\"20\" y=\"335\" width=\"860\" height=\"50\" rx=\"12\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><text x=\"450\" y=\"370\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\" text-anchor=\"middle\">Skala 1 : 50.000 (panjang diukur pada peta)</text></g><g id=\"panjang-A\"><rect x=\"20\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"435\" r=\"14\" fill=\"#DC2626\"/><text x=\"74\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute A</text><text x=\"40\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">7 cm</text></g><g id=\"panjang-B\"><rect x=\"235\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"265\" cy=\"435\" r=\"14\" fill=\"#1D4ED8\"/><text x=\"289\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute B</text><text x=\"255\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12 cm</text></g><g id=\"panjang-C\"><rect x=\"450\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"435\" r=\"14\" fill=\"#15803D\"/><text x=\"504\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute C</text><text x=\"470\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">15 cm</text></g><g id=\"panjang-D\"><rect x=\"665\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"695\" cy=\"435\" r=\"14\" fill=\"#EA580C\"/><text x=\"719\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute D</text><text x=\"685\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">9 cm</text></g></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"semua\" width=\"900\" height=\"520\" rx=\"22\" fill=\"#EEF2FF\"/><g id=\"peta\"><rect x=\"20\" y=\"20\" width=\"860\" height=\"300\" rx=\"18\" fill=\"#F0FDF4\" stroke=\"#BBF7D0\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"195\" rx=\"70\" ry=\"26\" fill=\"#BFDBFE\"/><g id=\"rute-A\"><polyline points=\"70,285 135,240 210,250 285,190\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"285\" r=\"22\" fill=\"#DC2626\"/><text x=\"70\" y=\"295\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text></g><g id=\"rute-B\"><polyline points=\"330,60 420,120 520,90 610,150 710,110\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"60\" r=\"22\" fill=\"#1D4ED8\"/><text x=\"330\" y=\"70\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">B</text></g><g id=\"rute-C\"><polyline points=\"330,290 440,250 540,290 650,240 760,285 820,235\" fill=\"none\" stroke=\"#15803D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"290\" r=\"22\" fill=\"#15803D\"/><text x=\"330\" y=\"300\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">C</text></g><g id=\"rute-D\"><polyline points=\"60,70 110,130 170,80 230,140 295,92\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"70\" r=\"22\" fill=\"#EA580C\"/><text x=\"60\" y=\"80\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">D</text></g></g><g id=\"skala\"><rect x=\"20\" y=\"335\" width=\"860\" height=\"50\" rx=\"12\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><text id=\"teks-skala\" x=\"450\" y=\"370\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\" text-anchor=\"middle\">Skala 1 : 50.000 (panjang diukur pada peta)</text></g><g id=\"panjang-A\"><rect x=\"20\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"435\" r=\"14\" fill=\"#DC2626\"/><text x=\"74\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute A</text><text id=\"cm-a\" x=\"40\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">7 cm</text></g><g id=\"panjang-B\"><rect x=\"235\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"265\" cy=\"435\" r=\"14\" fill=\"#1D4ED8\"/><text x=\"289\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute B</text><text id=\"cm-b\" x=\"255\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12 cm</text></g><g id=\"panjang-C\"><rect x=\"450\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"435\" r=\"14\" fill=\"#15803D\"/><text x=\"504\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute C</text><text id=\"cm-c\" x=\"470\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">15 cm</text></g><g id=\"panjang-D\"><rect x=\"665\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"695\" cy=\"435\" r=\"14\" fill=\"#EA580C\"/><text x=\"719\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute D</text><text id=\"cm-d\" x=\"685\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">9 cm</text></g></svg>",
     "lebar": 1
    }
   ],
@@ -86,13 +86,19 @@
       ],
       "tulis": [
        {
-        "teks": "Syarat: jarak sebenarnya < 5 km",
-        "warna": "biru"
+        "teks": "Syarat: jarak < 5 km",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "kurang dari 5 km"
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Skalanya satu banding lima puluh ribu. Artinya satu sentimeter di peta sama dengan lima puluh ribu sentimeter sebenarnya.",
+      "narasi": "Skalanya satu banding lima puluh ribu. Artinya satu sentimeter di peta mewakili lima puluh ribu sentimeter sebenarnya.",
       "tanda": [
        {
         "kutip": "skala 1 : 50.000",
@@ -105,22 +111,19 @@
        }
       ],
       "tulis": [
-       "Skala 1 : 50.000",
-       "1 cm di peta = 50.000 cm sebenarnya"
-      ]
-     },
-     {
-      "narasi": "Lima puluh ribu sentimeter sama dengan lima ratus meter, atau nol koma lima kilometer. Jadi satu sentimeter di peta mewakili setengah kilometer.",
-      "tulis": [
-       "50.000 cm = 500 m = 0,5 km",
        {
-        "teks": "1 cm di peta = 0,5 km",
-        "warna": "biru"
+        "teks": "Skala 1 : 50.000",
+        "dari": [
+         {
+          "angka": "50.000",
+          "kutip": "skala 1 : 50.000"
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Panjang tiap rute di peta ada di sini. Kita ubah ke jarak sebenarnya.",
+      "narasi": "Panjang tiap rute di peta ada di sini.",
       "tanda": [
        {
         "svg": "panjang-A",
@@ -139,9 +142,6 @@
         "alat": "sorot",
         "label": "PANJANG PETA"
        }
-      ],
-      "tulis": [
-       "jarak sebenarnya = panjang peta × 0,5 km"
       ]
      },
      {
@@ -157,14 +157,91 @@
     ]
    },
    {
+    "jenis": "hitung",
+    "judul": "Ubah skala ke kilometer",
+    "langkah": "Hitung",
+    "ringkas": "Satu cm di peta = berapa km?",
+    "narasi": "Kita ubah skala dulu. Hasilnya dipakai untuk semua opsi.",
+    "butir": [
+     {
+      "narasi": "Skalanya satu banding lima puluh ribu. Jadi satu sentimeter di peta sama dengan lima puluh ribu sentimeter sebenarnya.",
+      "tanda": [
+       {
+        "svg": "teks-skala",
+        "alat": "lingkar",
+        "label": "SKALA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "1 cm peta = 50.000 cm",
+        "dari": [
+         {
+          "angka": "50.000",
+          "kutip": "skala 1 : 50.000"
+         }
+        ],
+        "hasil": {
+         "angka": "50.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: satu sentimeter di peta mewakili berapa kilometer?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "1 cm peta = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu kilometer sama dengan seratus ribu sentimeter. Jadi lima puluh ribu dibagi seratus ribu, hasilnya nol koma lima kilometer.",
+      "tulis": [
+       {
+        "label": "① Ke km",
+        "teks": "50.000 : 100.000 = 0,5",
+        "dari": [
+         {
+          "angka": "50.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "0,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi satu sentimeter di peta mewakili nol koma lima kilometer, atau setengah kilometer.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "1 cm peta = 0,5 km",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "0,5",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
     "jenis": "pernyataan",
     "judul": "Rute A",
     "langkah": "A",
     "ringkas": "Cek jaraknya",
     "narasi": "Opsi A: rute A.",
-    "sasaran": {
-     "opsi": "A"
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah jarak sebenarnya rute A kurang dari lima kilometer?",
@@ -173,13 +250,10 @@
         "opsi": "A",
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: jarak rute A < 5 km?"
       ]
      },
      {
-      "narasi": "Panjang rute A di peta tujuh sentimeter. Tiap sentimeter mewakili nol koma lima kilometer, jadi jaraknya tiga koma lima kilometer.",
+      "narasi": "Panjang rute A di peta tujuh sentimeter. Satu sentimeter mewakili nol koma lima kilometer.",
       "tanda": [
        {
         "svg": "panjang-A",
@@ -188,10 +262,59 @@
        }
       ],
       "tulis": [
-       "7 × 0,5 = ...",
        {
-        "teks": "jarak A = 3,5 km",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "panjang A = 7 cm ; 1 cm = 0,5 km",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "cm-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "7",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "0,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: jarak sebenarnya rute A.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak A = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh kali nol koma lima sama dengan tiga koma lima kilometer.",
+      "tulis": [
+       {
+        "label": "① Jarak",
+        "teks": "7 × 0,5 = 3,5",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "d1"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3,5",
+         "id": "h1"
+        }
        }
       ]
      },
@@ -206,8 +329,19 @@
       ],
       "tulis": [
        {
-        "teks": "✓ 3,5 km < 5 km",
-        "warna": "hijau"
+        "label": "Jadi",
+        "teks": "3,5 < 5 → dipilih",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3,5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "kutip": "kurang dari 5 km"
+         }
+        ]
        }
       ]
      }
@@ -219,9 +353,6 @@
     "langkah": "B",
     "ringkas": "Cek jaraknya",
     "narasi": "Opsi B: rute B.",
-    "sasaran": {
-     "opsi": "B"
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah jarak sebenarnya rute B kurang dari lima kilometer?",
@@ -230,13 +361,10 @@
         "opsi": "B",
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: jarak rute B < 5 km?"
       ]
      },
      {
-      "narasi": "Panjang rute B di peta dua belas sentimeter. Dua belas kali nol koma lima sama dengan enam kilometer.",
+      "narasi": "Panjang rute B di peta dua belas sentimeter. Satu sentimeter mewakili nol koma lima kilometer.",
       "tanda": [
        {
         "svg": "panjang-B",
@@ -245,10 +373,59 @@
        }
       ],
       "tulis": [
-       "12 × 0,5 = ...",
        {
-        "teks": "jarak B = 6 km",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "panjang B = 12 cm ; 1 cm = 0,5 km",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "cm-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "0,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: jarak sebenarnya rute B.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak B = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua belas kali nol koma lima sama dengan enam kilometer.",
+      "tulis": [
+       {
+        "label": "① Jarak",
+        "teks": "12 × 0,5 = 6",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
        }
       ]
      },
@@ -263,8 +440,19 @@
       ],
       "tulis": [
        {
-        "teks": "✗ 6 km > 5 km",
-        "warna": "merah"
+        "label": "Jadi",
+        "teks": "6 > 5 → tidak dipilih",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "kutip": "kurang dari 5 km"
+         }
+        ]
        }
       ]
      }
@@ -276,9 +464,6 @@
     "langkah": "C",
     "ringkas": "Cek jaraknya",
     "narasi": "Opsi C: rute C.",
-    "sasaran": {
-     "opsi": "C"
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah jarak sebenarnya rute C kurang dari lima kilometer?",
@@ -287,13 +472,10 @@
         "opsi": "C",
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: jarak rute C < 5 km?"
       ]
      },
      {
-      "narasi": "Panjang rute C di peta lima belas sentimeter. Lima belas kali nol koma lima sama dengan tujuh koma lima kilometer.",
+      "narasi": "Panjang rute C di peta lima belas sentimeter. Satu sentimeter mewakili nol koma lima kilometer.",
       "tanda": [
        {
         "svg": "panjang-C",
@@ -302,10 +484,59 @@
        }
       ],
       "tulis": [
-       "15 × 0,5 = ...",
        {
-        "teks": "jarak C = 7,5 km",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "panjang C = 15 cm ; 1 cm = 0,5 km",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "cm-c"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "15",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "0,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: jarak sebenarnya rute C.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak C = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima belas kali nol koma lima sama dengan tujuh koma lima kilometer.",
+      "tulis": [
+       {
+        "label": "① Jarak",
+        "teks": "15 × 0,5 = 7,5",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d1"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "7,5",
+         "id": "h1"
+        }
        }
       ]
      },
@@ -320,8 +551,19 @@
       ],
       "tulis": [
        {
-        "teks": "✗ 7,5 km > 5 km",
-        "warna": "merah"
+        "label": "Jadi",
+        "teks": "7,5 > 5 → tidak dipilih",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "7,5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "kutip": "kurang dari 5 km"
+         }
+        ]
        }
       ]
      }
@@ -333,9 +575,6 @@
     "langkah": "D",
     "ringkas": "Cek jaraknya",
     "narasi": "Opsi D: rute D.",
-    "sasaran": {
-     "opsi": "D"
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah jarak sebenarnya rute D kurang dari lima kilometer?",
@@ -344,13 +583,10 @@
         "opsi": "D",
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: jarak rute D < 5 km?"
       ]
      },
      {
-      "narasi": "Panjang rute D di peta sembilan sentimeter. Sembilan kali nol koma lima sama dengan empat koma lima kilometer.",
+      "narasi": "Panjang rute D di peta sembilan sentimeter. Satu sentimeter mewakili nol koma lima kilometer.",
       "tanda": [
        {
         "svg": "panjang-D",
@@ -359,10 +595,59 @@
        }
       ],
       "tulis": [
-       "9 × 0,5 = ...",
        {
-        "teks": "jarak D = 4,5 km",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "panjang D = 9 cm ; 1 cm = 0,5 km",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "cm-d"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "9",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "0,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: jarak sebenarnya rute D.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak D = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan kali nol koma lima sama dengan empat koma lima kilometer.",
+      "tulis": [
+       {
+        "label": "① Jarak",
+        "teks": "9 × 0,5 = 4,5",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d1"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "4,5",
+         "id": "h1"
+        }
        }
       ]
      },
@@ -377,8 +662,19 @@
       ],
       "tulis": [
        {
-        "teks": "✓ 4,5 km < 5 km",
-        "warna": "hijau"
+        "label": "Jadi",
+        "teks": "4,5 < 5 → dipilih",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4,5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "kutip": "kurang dari 5 km"
+         }
+        ]
        }
       ]
      }
@@ -427,7 +723,10 @@
     "narasi": "Jadi jawabannya rute A dan rute D.",
     "butir": [
      {
-      "narasi": "Konsepnya skala peta. Tipsnya, pada skala satu banding lima puluh ribu, satu sentimeter sama dengan setengah kilometer, jadi cukup bagi panjang peta dengan dua.",
+      "narasi": "Konsepnya skala peta. Tipsnya, pada skala satu banding lima puluh ribu, satu sentimeter sama dengan setengah kilometer."
+     },
+     {
+      "narasi": "Jadi cukup bagi panjang peta dengan dua.",
       "tulis": [
        {
         "teks": "Jawaban: A dan D",

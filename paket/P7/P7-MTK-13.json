@@ -1,0 +1,496 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-13",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Aljabar – Relasi dan Fungsi",
+ "subelemen": "Rumus fungsi linear dari pasangan berurutan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Honor Fotografer per Jam",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Maria tinggal di Manado. Ia memesan jasa fotografer untuk acara ulang tahun neneknya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Studio foto mencatat pasangan berurutan (lama pemotretan dalam jam, honor fotografer dalam rupiah) seperti berikut. Honor fotografer merupakan fungsi linear dari lama pemotretan."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "{(2, 500.000), (5, 950.000)}"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jika x menyatakan lama pemotretan dalam jam, rumus fungsi honor fotografer f(x) adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "f(x) = 200.000x + 150.000"
+   },
+   {
+    "huruf": "B",
+    "teks": "f(x) = 150.000x + 200.000"
+   },
+   {
+    "huruf": "C",
+    "teks": "f(x) = 450.000x − 400.000"
+   },
+   {
+    "huruf": "D",
+    "teks": "f(x) = 150.000x + 500.000"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua pasangan, satu rumus",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Setiap pasangan berurutan ditulis lama pemotretan dulu, baru honor. Jadi angka pertama adalah jam, angka kedua adalah rupiah.",
+      "tanda": [
+       {
+        "kutip": "(lama pemotretan dalam jam, honor fotografer dalam rupiah)",
+        "alat": "stabilo",
+        "label": "URUTAN PASANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Honor fotografer adalah fungsi linear dari lama pemotretan.",
+      "tanda": [
+       {
+        "kutip": "fungsi linear dari lama pemotretan",
+        "alat": "garis",
+        "label": "FUNGSI LINEAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Artinya rumusnya berbentuk f dari x sama dengan a kali x ditambah b.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "f(x) = ax + b"
+       },
+       "a = honor tambahan tiap jam",
+       "b = honor tetap"
+      ]
+     },
+     {
+      "narasi": "Ada dua pasangan berurutan. Dari dua pasangan inilah kita menyusun rumusnya.",
+      "tanda": [
+       {
+        "kutip": "{(2, 500.000), (5, 950.000)}",
+        "alat": "stabilo",
+        "label": "DUA DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah rumus f dari x. Kita harus mencari nilai a dan nilai b.",
+      "tanda": [
+       {
+        "kutip": "rumus fungsi honor fotografer f(x)",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari a dan b",
+    "langkah": "Hitung",
+    "ringkas": "Cari tambahan tiap jam",
+    "narasi": "Kita hitung dengan nalar.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Untuk dua jam, honornya lima ratus ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "x = 2 → f(x) = 500.000",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "(2,"
+         },
+         {
+          "angka": "500.000",
+          "kutip": "500.000)"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "500.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk lima jam, honornya sembilan ratus lima puluh ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "x = 5 → f(x) = 950.000",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "(5,"
+         },
+         {
+          "angka": "950.000",
+          "kutip": "950.000)"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "950.000",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: rumus f dari x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "f(x) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari selisih lama pemotretan. Lima jam dikurangi dua jam sama dengan tiga jam.",
+      "tulis": [
+       {
+        "label": "① Selisih jam",
+        "teks": "5 − 2 = 3",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d3"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: cari selisih honor."
+     },
+     {
+      "narasi": "Sembilan ratus lima puluh ribu dikurangi lima ratus ribu sama dengan empat ratus lima puluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "② Selisih honor",
+        "teks": "950.000 − 500.000 = 450.000",
+        "dari": [
+         {
+          "angka": "950.000",
+          "hasil": "d4"
+         },
+         {
+          "angka": "500.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "450.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: honor naik empat ratus lima puluh ribu untuk tiga jam.",
+      "tulis": [
+       {
+        "label": "③ Per jam",
+        "teks": "450.000 : 3 = 150.000",
+        "dari": [
+         {
+          "angka": "450.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "3",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "150.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tiap satu jam honornya naik seratus lima puluh ribu. Inilah nilai a."
+     },
+     {
+      "narasi": "Langkah empat: hitung honor dari tarif jam untuk dua jam."
+     },
+     {
+      "narasi": "Seratus lima puluh ribu kali dua sama dengan tiga ratus ribu.",
+      "tulis": [
+       {
+        "label": "④ Honor jam",
+        "teks": "150.000 × 2 = 300.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "300.000",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: honor dua jam adalah lima ratus ribu. Kurangi tiga ratus ribu, sisanya dua ratus ribu.",
+      "tulis": [
+       {
+        "label": "⑤ Honor tetap",
+        "teks": "500.000 − 300.000 = 200.000",
+        "dari": [
+         {
+          "angka": "500.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "300.000",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "200.000",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Itulah honor tetap, yaitu nilai b."
+     },
+     {
+      "narasi": "Jadi f dari x sama dengan seratus lima puluh ribu x ditambah dua ratus ribu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "f(x) = 150.000x + 200.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "200.000",
+          "hasil": "h5"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A. Ini muncul kalau nilai a dan nilai b tertukar."
+     },
+     {
+      "narasi": "Untuk dua jam, rumus ini memberi lima ratus lima puluh ribu, bukan lima ratus ribu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "f(2) = 550.000, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B. Dua jam memberi lima ratus ribu, lima jam memberi sembilan ratus lima puluh ribu. Kedua pasangan cocok.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "cocok untuk kedua data"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C. Ini muncul kalau selisih honor dipakai sebagai a tanpa dibagi selisih jam."
+     },
+     {
+      "narasi": "Cocok untuk dua jam, tetapi lima jam menjadi satu juta delapan ratus lima puluh ribu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "f(5) = 1.850.000, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D. Ini muncul kalau honor dua jam dipakai sebagai honor tetap."
+     },
+     {
+      "narasi": "Untuk dua jam, rumus ini memberi delapan ratus ribu, bukan lima ratus ribu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "f(2) = 800.000, salah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagi selisih, lalu cari b",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira honor tetap sama dengan honor dua jam. Padahal honor itu sudah memuat tarif dua jam.",
+      "tulis": [
+       {
+        "teks": "✗ b = 500.000",
+        "dari": [
+         {
+          "angka": "500.000",
+          "kutip": "500.000)"
+         }
+        ],
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ b = 500.000 − 300.000 = 200.000",
+        "dari": [
+         {
+          "angka": "500.000",
+          "kutip": "500.000)"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa membagi selisih honor dengan selisih jam. Selisih honor itu untuk tiga jam, bukan untuk satu jam.",
+      "tulis": [
+       {
+        "teks": "✗ a = 450.000",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ a = 450.000 : 3 = 150.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari a dulu, lalu b",
+    "narasi": "Jadi jawabannya B, f dari x sama dengan seratus lima puluh ribu x ditambah dua ratus ribu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fungsi linear dari dua pasangan berurutan."
+     },
+     {
+      "narasi": "Tipsnya, cari a dulu, lalu cari b dari satu pasangan, dan cek dengan pasangan lainnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · f(x) = 150.000x + 200.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "opsi": "B"
+         },
+         {
+          "angka": "200.000",
+          "opsi": "B"
+         }
+        ],
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari pasangan berurutan",
+       {
+        "teks": "Tips: cari a dulu, lalu b, lalu cek",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

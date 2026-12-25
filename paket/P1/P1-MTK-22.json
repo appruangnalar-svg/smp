@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-22",
  "paket": 1,
  "mapel": "Matematika",
@@ -106,25 +106,111 @@
         "alat": "garis",
         "label": "YANG DITANYA"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "Ditanya: luas segitiga tiang",
-        "warna": "merah"
-       }
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung",
+    "judul": "Cari tinggi tiang",
     "langkah": "Hitung",
-    "ringkas": "Skala → tinggi → luas",
-    "narasi": "Kita hitung langkah demi langkah.",
+    "ringkas": "Skala → tinggi tiang",
+    "narasi": "Luasnya perlu tinggi tiang, jadi kita cari tinggi tiang dulu.",
     "butir": [
      {
-      "narasi": "Cari skala dari bayangan. Dua belas dibagi dua sama dengan enam. Jadi segitiga tiang enam kali lebih besar.",
+      "narasi": "Kita tulis dulu yang diketahui. Bayangan Putri panjangnya dua meter.",
+      "tanda": [
+       {
+        "svg": "bayangan-putri",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "bayangan Putri = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "Putri 2 m"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bayangan tiang bendera panjangnya dua belas meter.",
+      "tanda": [
+       {
+        "svg": "bayangan-tiang",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "bayangan tiang = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "bendera 12 m"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tinggi Putri satu setengah meter.",
+      "tanda": [
+       {
+        "svg": "putri",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tinggi Putri = 1,5",
+        "dari": [
+         {
+          "angka": "1,5",
+          "kutip": "Putri 1,5 m"
+         }
+        ],
+        "hasil": {
+         "angka": "1,5",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari dulu adalah tinggi tiang bendera.",
+      "tanda": [
+       {
+        "svg": "tiang",
+        "alat": "sorot",
+        "label": "TINGGI TIANG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "tinggi tiang = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari skalanya. Bayangan tiang dibagi bayangan Putri, yaitu dua belas dibagi dua. Hasilnya enam.",
       "tanda": [
        {
         "svg": "bayangan-putri",
@@ -133,15 +219,32 @@
        {
         "svg": "bayangan-tiang",
         "alat": "sorot",
-        "label": "SKALA ENAM"
+        "label": "SKALA"
        }
       ],
       "tulis": [
-       "skala = 12 : 2 = 6"
+       {
+        "label": "① Skala",
+        "teks": "12 : 2 = 6",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
       ]
      },
      {
-      "narasi": "Tinggi tiang sama dengan tinggi Putri dikali enam. Satu setengah kali enam sama dengan sembilan meter.",
+      "narasi": "Langkah dua: kalikan tinggi Putri dengan skala. Satu setengah kali enam sama dengan sembilan.",
       "tanda": [
        {
         "svg": "putri",
@@ -155,28 +258,202 @@
       ],
       "tulis": [
        {
-        "teks": "tinggi tiang = 1,5 × 6 = 9 m",
-        "warna": "biru"
+        "label": "② Tinggi",
+        "teks": "1,5 × 6 = 9",
+        "dari": [
+         {
+          "angka": "1,5",
+          "hasil": "d3"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h2"
+        }
        }
       ]
      },
      {
-      "narasi": "Segitiga tiang siku-siku. Alasnya bayangan, dua belas meter, tingginya sembilan meter. Luasnya setengah kali dua belas kali sembilan, sama dengan lima puluh empat meter persegi.",
-      "tanda": [
+      "narasi": "Jadi, tinggi tiang bendera adalah sembilan meter.",
+      "tulis": [
        {
-        "svg": "tiang",
-        "alat": "sorot"
-       },
+        "label": "Jadi",
+        "teks": "tinggi tiang = 9 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung luas",
+    "langkah": "Hitung",
+    "ringkas": "Rumus → luas segitiga",
+    "narasi": "Sekarang kita hitung luas segitiga tiang.",
+    "butir": [
+     {
+      "narasi": "Alas segitiga tiang adalah bayangannya, dua belas meter.",
+      "tanda": [
        {
         "svg": "bayangan-tiang",
         "alat": "sorot",
-        "label": "ALAS DAN TINGGI"
+        "label": "ALAS"
        }
       ],
       "tulis": [
        {
-        "teks": "L = ½ × 12 × 9 = 54 m²",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "alas = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "bendera 12 m"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tingginya adalah tinggi tiang, sembilan meter, hasil langkah tadi.",
+      "tanda": [
+       {
+        "svg": "tiang",
+        "alat": "sorot",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tinggi = 9",
+        "hasil": {
+         "angka": "9",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah luas segitiga tiang.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "luas = … m² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus luas segitiga: setengah kali alas kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = ½ × alas × tinggi"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: ganti alas dengan dua belas dan tinggi dengan sembilan.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "L = ½ × 12 × 9",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "9",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "g1",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "g2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kalikan alas dengan tinggi. Dua belas kali sembilan sama dengan seratus delapan.",
+      "tulis": [
+       {
+        "label": "② Kalikan",
+        "teks": "12 × 9 = 108",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "g1"
+         },
+         {
+          "angka": "9",
+          "hasil": "g2"
+         }
+        ],
+        "hasil": {
+         "angka": "108",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bagi dua, sebab ada setengah pada rumus. Seratus delapan dibagi dua sama dengan lima puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Bagi dua",
+        "teks": "108 : 2 = 54",
+        "dari": [
+         {
+          "angka": "108",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "54",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, luas segitiga tiang bendera adalah lima puluh empat meter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "luas = 54 m²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "54",
+          "hasil": "h2"
+         }
+        ]
        }
       ]
      }
@@ -190,53 +467,100 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, sembilan. Ini luas segitiga Putri, setengah kali dua kali satu setengah, sama dengan satu setengah, lalu hanya dikali skala enam. Padahal luas harus dikali skala kuadrat.",
+      "narasi": "Opsi A, sembilan. Itu tinggi tiang dalam meter, bukan luas. Luas memakai satuan meter persegi.",
       "tanda": [
        {
         "opsi": "A",
         "benar": false,
-        "catatan": "luas × skala, bukan kuadrat"
+        "catatan": "itu tinggi tiang, bukan luas"
        }
       ],
       "tulis": [
-       "L Putri = ½ × 2 × 1,5 = 1,5 m²",
-       "1,5 × 6 = 9 (salah)"
+       {
+        "teks": "9 = tinggi tiang, bukan luas",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "opsi": "A"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Opsi B, lima puluh empat meter persegi, sesuai hasil hitungan kita.",
+      "narasi": "Opsi B, lima puluh empat meter persegi, sama dengan hasil hitungan kita. Opsi ini benar.",
       "tanda": [
        {
         "opsi": "B",
         "benar": true,
-        "catatan": "½ × 12 × 9 = 54"
+        "catatan": "sesuai hitungan kita"
        }
       ],
       "tulis": [
-       "cek: 1,5 × 6² = 1,5 × 36 = 54"
+       {
+        "teks": "54 = hasil hitungan kita",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "54",
+          "opsi": "B"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Opsi C, sembilan puluh enam. Ini berasal dari tinggi enam belas meter, hasil perbandingan yang dibalik. Perbandingan yang benar adalah satu setengah banding dua, bukan dua banding satu setengah.",
+      "narasi": "Opsi C, sembilan puluh enam. Ini muncul kalau perbandingan dibalik, sehingga tinggi tiang dianggap enam belas meter.",
+      "tulis": [
+       {
+        "teks": "96 = dari tinggi 16 (rasio dibalik)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "96",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Itu tidak mungkin, sebab tiang lebih pendek daripada bayangannya.",
       "tanda": [
        {
         "opsi": "C",
         "benar": false,
-        "catatan": "perbandingan dibalik: tinggi 16"
+        "catatan": "rasio dibalik, tinggi 16"
        }
-      ],
-      "tulis": [
-       "✗ 12 × 2 : 1,5 = 16",
-       "✗ ½ × 12 × 16 = 96"
       ]
      },
      {
-      "narasi": "Opsi D, seratus delapan. Ini dua belas kali sembilan. Lupa dikali setengah.",
+      "narasi": "Opsi D, seratus delapan. Ini alas kali tinggi saja, dua belas kali sembilan.",
+      "tulis": [
+       {
+        "teks": "12 × 9 = 108, lupa : 2",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "bendera 12 m"
+         },
+         {
+          "angka": "108",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lupa dibagi dua, jadi itu luas persegi panjang.",
       "tanda": [
        {
         "opsi": "D",
         "benar": false,
-        "catatan": "lupa ×½: 12 × 9"
+        "catatan": "lupa dibagi dua"
        }
       ]
      }
@@ -246,22 +570,43 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Luas ≠ dikali skala",
+    "ringkas": "Cek satuan dan setengah",
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Skala panjang sama dengan enam, tetapi luas bukan enam kali lipat. Luas berubah menjadi tiga puluh enam kali lipat. Jangan lupa juga setengah pada luas segitiga.",
+      "narasi": "Jebakan pertama: berhenti di sembilan. Itu hanya tinggi tiang, satuannya meter. Yang ditanya luas, satuannya meter persegi.",
       "tulis": [
        {
-        "teks": "✗ luas besar = luas kecil × 6",
+        "teks": "✗ 9 m = tinggi, bukan luas",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jebakan kedua: lupa membagi dua. Alas kali tinggi baru luas persegi panjang, bukan segitiga.",
+      "tulis": [
+       {
+        "teks": "✗ 12 × 9 = 108 (lupa : 2)",
         "warna": "merah"
        },
        {
-        "teks": "✓ luas besar = luas kecil × 6² = 1,5 × 36 = 54",
+        "teks": "✓ L segitiga = ½ × alas × tinggi",
         "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jebakan ketiga: kalau memakai luas, luas tidak dikali skala biasa."
+     },
+     {
+      "narasi": "Panjang membesar enam kali, maka luas membesar enam kali enam, yaitu tiga puluh enam kali.",
+      "tulis": [
+       {
+        "teks": "✗ luas × 6",
+        "warna": "merah"
        },
        {
-        "teks": "✓ L segitiga = ½ × alas × tinggi",
+        "teks": "✓ luas × 6 × 6 = luas × 36",
         "warna": "hijau"
        }
       ]
@@ -280,7 +625,13 @@
       "tulis": [
        {
         "teks": "Jawaban: B · 54 m²",
-        "warna": "biru"
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "54",
+          "opsi": "B"
+         }
+        ]
        },
        "Konsep: kesebangunan segitiga (bayangan)",
        {

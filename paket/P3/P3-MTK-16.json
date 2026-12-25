@@ -1,0 +1,392 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-16",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 16,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Sudut Berpenyiku",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Sudut POR adalah sudut siku-siku. Sinar OQ berada di dalam sudut tersebut seperti gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 300\">\n<defs><marker id=\"ps\" markerWidth=\"12\" markerHeight=\"12\" refX=\"6\" refY=\"6\" orient=\"auto-start-reverse\"><path d=\"M0,0 L12,6 L0,12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/></marker></defs>\n<line id=\"garis-op\" x1=\"140\" y1=\"250\" x2=\"600\" y2=\"250\" stroke=\"#111\" stroke-width=\"4\" marker-end=\"url(#ps)\"/>\n<line id=\"garis-or\" x1=\"140\" y1=\"250\" x2=\"140\" y2=\"40\" stroke=\"#111\" stroke-width=\"4\" marker-end=\"url(#ps)\"/>\n<line id=\"garis-oq\" x1=\"140\" y1=\"250\" x2=\"479.2\" y2=\"38\" stroke=\"#111\" stroke-width=\"4\" marker-end=\"url(#ps)\"/>\n<path id=\"siku\" d=\"M164,250 L164,226 L140,226\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/>\n<text x=\"104\" y=\"282\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">O</text>\n<text x=\"584\" y=\"288\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">P</text>\n<text x=\"490\" y=\"54\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">Q</text>\n<text x=\"158\" y=\"54\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">R</text>\n<g id=\"sudut-poq\"><path d=\"M240,250 A100,100 0 0 0 224.8,197\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3\"/><text x=\"262\" y=\"232\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(3x − 40)°</text></g>\n<g id=\"sudut-qor\"><path d=\"M224.8,197 A100,100 0 0 0 140,150\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"3\"/><text x=\"160\" y=\"125\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(2x + 10)°</text></g>\n</svg>",
+    "lebar": 0.75
+   }
+  ],
+  "pertanyaan": "Nilai x yang tepat adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "58°"
+   },
+   {
+    "huruf": "B",
+    "teks": "50°"
+   },
+   {
+    "huruf": "C",
+    "teks": "42°"
+   },
+   {
+    "huruf": "D",
+    "teks": "24°"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali sudutnya",
+    "langkah": "Pahami",
+    "ringkas": "Siku-siku = 90°",
+    "narasi": "Kita kenali dulu hubungan kedua sudut.",
+    "butir": [
+     {
+      "narasi": "Sudut P O R adalah sudut siku-siku. Besarnya sembilan puluh derajat.",
+      "tanda": [
+       {
+        "kutip": "sudut siku-siku",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       },
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SUDUT SIKU"
+       }
+      ],
+      "tulis": [
+       "sudut siku-siku = 90°"
+      ]
+     },
+     {
+      "narasi": "Sinar O Q membagi sudut siku-siku menjadi dua sudut. Dua sudut seperti ini disebut berpenyiku, dan jumlahnya sembilan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-poq",
+        "alat": "sorot",
+        "label": "BERPENYIKU"
+       },
+       {
+        "svg": "sudut-qor",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "berpenyiku: jumlah = 90°",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung x",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan sama dengan 90°",
+    "narasi": "Kita susun persamaannya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui dari gambar. Sudut P O Q adalah tiga x kurang empat puluh.",
+      "tanda": [
+       {
+        "svg": "sudut-poq",
+        "alat": "lingkar",
+        "label": "SUDUT POQ"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "∠POQ = 3x − 40",
+        "dari": [
+         {
+          "angka": "3x − 40",
+          "svg": "sudut-poq"
+         }
+        ],
+        "hasil": {
+         "angka": "3x − 40",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut Q O R adalah dua x tambah sepuluh.",
+      "tanda": [
+       {
+        "svg": "sudut-qor",
+        "alat": "lingkar",
+        "label": "SUDUT QOR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "∠QOR = 2x + 10",
+        "dari": [
+         {
+          "angka": "2x + 10",
+          "svg": "sudut-qor"
+         }
+        ],
+        "hasil": {
+         "angka": "2x + 10",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa nilai x?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut P O R siku-siku, jadi kedua sudut ini berpenyiku. Jumlahnya sembilan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-poq",
+        "alat": "sorot",
+        "label": "BERPENYIKU"
+       },
+       {
+        "svg": "sudut-qor",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "teks": "∠POQ + ∠QOR = 90°",
+        "gaya": "rumus",
+        "hasil": {
+         "angka": "90",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan kedua sudut. Tiga x kurang empat puluh dan dua x tambah sepuluh, jumlahnya sembilan puluh.",
+      "tulis": [
+       {
+        "label": "① Jumlahkan",
+        "teks": "(3x − 40) + (2x + 10) = 90",
+        "dari": [
+         {
+          "angka": "3x − 40",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2x + 10",
+          "hasil": "d2"
+         },
+         {
+          "angka": "90",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: gabungkan suku sejenis. Tiga x tambah dua x menjadi lima x, dan angkanya menjadi minus tiga puluh.",
+      "tulis": [
+       {
+        "label": "② Gabung",
+        "teks": "5x − 30 = 90"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: pindahkan minus tiga puluh ke kanan menjadi tambah tiga puluh."
+     },
+     {
+      "narasi": "Sembilan puluh tambah tiga puluh sama dengan seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "③ Pindah",
+        "teks": "90 + 30 = 120",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: bagi lima. Seratus dua puluh dibagi lima sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "④ Nilai x",
+        "teks": "120 : 5 = 24",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi x sama dengan dua puluh empat."
+     },
+     {
+      "narasi": "Cek: sudutnya tiga puluh dua dan lima puluh delapan derajat, jumlahnya sembilan puluh. Cocok.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 24 → 32° + 58° = 90° ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima puluh delapan, adalah besar sudut yang kedua. Padahal yang ditanyakan nilai x.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu besar sudut, bukan x"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima puluh, muncul kalau kedua sudut dianggap sama besar. Padahal keduanya berpenyiku, bukan bertolak belakang.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "dianggap sama besar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat puluh dua, muncul kalau jumlahnya dianggap seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "dianggap jumlah 180°"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua puluh empat, sesuai hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "120 : 5 = 24"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan berjumlah 180°",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, menganggap kedua sudut berjumlah seratus delapan puluh derajat. Itu hanya untuk sudut berpelurus. Sudut berpenyiku berjumlah sembilan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "✗ jumlah = 180° (berpelurus)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ berpenyiku: jumlah = 90°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Berpenyiku = 90°",
+    "narasi": "Jadi jawabannya D, dua puluh empat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sudut berpenyiku. Tipsnya, setelah dapat x, masukkan lagi ke kedua sudut dan pastikan jumlahnya sembilan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · x = 24",
+        "warna": "biru"
+       },
+       "Konsep: sudut berpenyiku (90°)",
+       {
+        "teks": "Tips: cek ulang jumlahnya 90°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

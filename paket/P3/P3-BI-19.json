@@ -1,0 +1,355 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-19",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 19,
+ "subelemen": "Menyusun inferensi berdasarkan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Bima dan Suara yang Kembali",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bima dan Suara yang Kembali"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di sebuah gua di tepi hutan, hidup sekoloni kelelawar pemakan serangga. Siang hari mereka tidur bergelantungan terbalik di dinding gua. Saat senja tiba, mereka terbang keluar untuk mencari makan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima, kelelawar yang paling muda, tampak murung. “Aku iri pada burung hantu,” keluhnya. “Matanya besar dan tajam. Mataku kecil. Pasti aku tidak bisa terbang dengan baik di tempat gelap.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bu Laras, kelelawar tertua di koloni itu, tersenyum. “Mata kecil bukan masalah, Bima. Kita punya cara lain untuk mengenali sekitar,” katanya sabar. “Keluarkan suara melengking yang terlalu tinggi untuk telinga manusia, lalu dengarkan baik-baik.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima menurut. Suaranya menabrak sebatang pohon dan memantul kembali ke telinganya. “Semakin dekat bendanya, semakin cepat pantulan itu kembali,” jelas Bu Laras. “Dari situ kita tahu jarak dan bentuk benda. Cara ini disebut ekolokasi.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Beberapa saat kemudian, Bima menangkap pantulan kecil yang bergerak cepat di depannya. Ia melesat dan menyambar seekor nyamuk. “Aku berhasil!” serunya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Bagus,” kata Bu Laras. “Tetapi kemampuan ini harus terus dilatih.” Bima pun berlatih setiap senja. Bu Laras mengawasinya dari jauh dan sesekali memberi petunjuk. Lama-kelamaan, ia makin cepat menghindari ranting dan menangkap mangsa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kini Bima tidak lagi iri pada burung hantu. Ia sadar bahwa setiap makhluk memiliki kelebihan sendiri. Dengan percaya diri, ia terbang di tengah gelap malam."
+   }
+  ],
+  "pertanyaan": "Apa kesimpulan yang tepat berdasarkan cerita tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Bima tidak lagi iri pada burung hantu karena menyadari kelebihan yang ia miliki sendiri."
+   },
+   {
+    "huruf": "B",
+    "teks": "Bima berhenti terbang pada malam hari karena yakin matanya terlalu kecil."
+   },
+   {
+    "huruf": "C",
+    "teks": "Bima belajar ekolokasi dari seekor burung hantu yang bermata besar dan tajam."
+   },
+   {
+    "huruf": "D",
+    "teks": "Bimbingan Bu Laras yang sabar membantu Bima menemukan dan mengasah kemampuannya."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kesimpulan dari cerita",
+    "langkah": "Pahami",
+    "ringkas": "Kesimpulan butuh bukti",
+    "narasi": "Kita cari dulu bukti tentang sikap Bima dan peran Bu Laras.",
+    "butir": [
+     {
+      "narasi": "Kesimpulan yang tepat harus didukung bukti di cerita. Jadi kita cari perubahan sikap Bima dan cara Bu Laras membimbingnya.",
+      "tulis": [
+       {
+        "teks": "KESIMPULAN = didukung bukti di teks",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal cerita, Bima iri pada burung hantu. Bu Laras menjelaskan bahwa mata kecil bukan masalah.",
+      "tanda": [
+       {
+        "kutip": "Aku iri pada burung hantu",
+        "alat": "stabilo",
+        "label": "AWAL: IRI"
+       },
+       {
+        "kutip": "Mata kecil bukan masalah, Bima.",
+        "alat": "garis",
+        "label": "KATA BU LARAS"
+       }
+      ],
+      "tulis": [
+       "awal: Bima iri dan ragu",
+       "Bu Laras: mata kecil bukan masalah"
+      ]
+     },
+     {
+      "narasi": "Di akhir cerita, Bima tidak lagi iri dan terbang dengan percaya diri.",
+      "tanda": [
+       {
+        "kutip": "Kini Bima tidak lagi iri pada burung hantu.",
+        "alat": "stabilo",
+        "label": "AKHIR: TIDAK IRI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "akhir: Bima percaya diri",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Tidak iri lagi?",
+    "narasi": "Opsi A: Bima tidak lagi iri karena menyadari kelebihannya sendiri.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah di akhir cerita Bima sadar akan kelebihannya?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di akhir cerita, Bima tidak lagi iri. Ia sadar setiap makhluk memiliki kelebihan sendiri.",
+      "tanda": [
+       {
+        "kutip": "Ia sadar bahwa setiap makhluk memiliki kelebihan sendiri.",
+        "alat": "stabilo",
+        "label": "SADAR KELEBIHAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan ini sesuai dengan akhir cerita. Jadi opsi A: benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "iri hilang, sadar kelebihan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Berhenti terbang?",
+    "narasi": "Opsi B: Bima berhenti terbang pada malam hari karena matanya kecil.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa yang dilakukan Bima setelah dibimbing Bu Laras?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bima justru berlatih setiap senja dan terbang di tengah gelap malam. Ini bertentangan dengan opsi B.",
+      "tanda": [
+       {
+        "kutip": "Bima pun berlatih setiap senja.",
+        "alat": "stabilo",
+        "label": "BERTENTANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Cerita menyatakan sebaliknya. Jadi opsi B: salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Bima terus berlatih terbang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Guru burung hantu?",
+    "narasi": "Opsi C: Bima belajar ekolokasi dari seekor burung hantu.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: siapa yang mengajari Bima ekolokasi?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang mengajari Bima adalah Bu Laras, sesama kelelawar. Burung hantu hanya disebut saat Bima merasa iri. Tokohnya tertukar.",
+      "tanda": [
+       {
+        "kutip": "Bu Laras, kelelawar tertua di koloni itu",
+        "alat": "stabilo",
+        "label": "GURU BIMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada burung hantu yang mengajari Bima. Jadi opsi C: salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "gurunya Bu Laras"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Bimbingan Bu Laras?",
+    "narasi": "Opsi D: bimbingan Bu Laras membantu Bima menemukan dan mengasah kemampuannya.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana cara Bu Laras membimbing Bima?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bu Laras berbicara dengan sabar, mengawasi dari jauh, dan memberi petunjuk. Dari situ Bima menemukan dan mengasah kemampuannya.",
+      "tanda": [
+       {
+        "kutip": "katanya sabar",
+        "alat": "stabilo",
+        "label": "BU LARAS SABAR"
+       },
+       {
+        "kutip": "Bu Laras mengawasinya dari jauh dan sesekali memberi petunjuk.",
+        "alat": "stabilo",
+        "label": "BIMBINGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Bimbingan itu terbukti membantu Bima. Jadi opsi D: benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "bimbingan sabar menolong Bima"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tokoh tertukar",
+    "narasi": "Opsi C paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Burung hantu memang disebut dalam cerita, tetapi hanya sebagai hewan yang membuat Bima iri. Selalu cek siapa yang melakukan apa.",
+      "tulis": [
+       {
+        "teks": "✗ burung hantu mengajari Bima",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Bu Laras yang mengajari Bima",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kesimpulan dari sikap & peran",
+    "narasi": "Jadi jawabannya opsi A dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan berdasarkan unsur cerita. Tipsnya, bandingkan sikap tokoh di awal dan di akhir, lalu cek peran tokoh lain.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: inferensi dari unsur cerita",
+       {
+        "teks": "Tips: bandingkan awal & akhir cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

@@ -1,0 +1,252 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-SEGIBANYAK-1",
+ "materi": "GEO-SEGIBANYAK",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Luas dan Keliling",
+ "sub": "dari potongan jadi rumus",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Luas dan Keliling"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keliling = jumlah semua sisi. Luas = daerah di dalamnya."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "segitiga = ½ × a × t"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "trapesium = ½ × (a + b) × t"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: taman berbentuk trapesium. Berapa luas dan kelilingnya?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 212\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"212\" fill=\"#FFF8F0\"/><path d=\"M60 170 L330 170 L240 50 L60 50 Z\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M60 154 h16 v16\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3\"/><text id=\"b\" x=\"150\" y=\"38\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#0F766E\">6 m</text><text id=\"a\" x=\"195\" y=\"198\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">9 m</text><text id=\"t\" x=\"50\" y=\"118\" font-size=\"20\" font-weight=\"800\" text-anchor=\"end\" fill=\"#DC2626\">4 m</text><text id=\"m\" x=\"298\" y=\"104\" font-size=\"20\" font-weight=\"800\" text-anchor=\"start\" fill=\"#7C3AED\">5 m</text></svg>",
+    "lebar": 0.84
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Luas dan keliling",
+    "langkah": "Mulai",
+    "ringkas": "Tidak perlu menghafal",
+    "narasi": "Dari mana asalnya setengah di rumus segitiga?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Potong dan gabung",
+    "narasi": "Kita bongkar bangunnya.",
+    "butir": [
+     {
+      "narasi": "Jajargenjang. Potong ujungnya, pindahkan ke sisi lain. Jadi persegi panjang. Luasnya alas kali tinggi.",
+      "tulis": [
+       {
+        "teks": "jajargenjang = a × t"
+       }
+      ],
+      "gerak": {
+       "bentuk": "potong",
+       "model": "jajargenjang",
+       "a": 6,
+       "t": 3,
+       "geser": 1.6
+      }
+     },
+     {
+      "narasi": "Dua segitiga yang sama membentuk satu jajargenjang. Jadi satu segitiga setengahnya.",
+      "tanda": [
+       {
+        "kutip": "segitiga = ½ × a × t",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "segitiga = ½ × a × t"
+       }
+      ],
+      "gerak": {
+       "bentuk": "potong",
+       "model": "segitiga",
+       "a": 5,
+       "t": 3,
+       "geser": 1.8
+      }
+     },
+     {
+      "narasi": "Dua trapesium juga begitu. Alasnya jadi a tambah b.",
+      "tanda": [
+       {
+        "kutip": "trapesium = ½ × (a + b) × t",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "trapesium = ½ × (a + b) × t"
+       }
+      ],
+      "gerak": {
+       "bentuk": "potong",
+       "model": "trapesium",
+       "a": 5,
+       "b": 2.6,
+       "t": 2.6,
+       "geser": 1.1
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Taman trapesium",
+    "narasi": "Sekarang kita hitung tamannya.",
+    "butir": [
+     {
+      "narasi": "Sisi sejajarnya sembilan dan enam meter. Tingginya empat meter.",
+      "tulis": [
+       {
+        "teks": "a = 9, b = 6, t = 4",
+        "label": "① Data",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "a"
+         },
+         {
+          "angka": "6",
+          "svg": "b"
+         },
+         {
+          "angka": "4",
+          "svg": "t"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Setengah kali lima belas kali empat, sama dengan tiga puluh meter persegi.",
+      "tulis": [
+       {
+        "teks": "½ × (9 + 6) × 4 = 30 m²",
+        "label": "② Luas",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kelilingnya jumlah semua sisi. Sembilan tambah lima tambah enam tambah empat, sama dengan dua puluh empat meter.",
+      "tulis": [
+       {
+        "teks": "9 + 5 + 6 + 4 = 24 m",
+        "label": "③ Keliling",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "m"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tinggi harus tegak lurus",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai sisi miring sebagai tinggi. Lima meter itu miring, bukan tinggi.",
+      "tanda": [
+       {
+        "svg": "m",
+        "alat": "lingkar",
+        "label": "MIRING"
+       },
+       {
+        "svg": "t",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ t = 5 m",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ t = 4 m",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, luas dan keliling tertukar. Pagar memakai keliling. Rumput memakai luas.",
+      "tulis": [
+       {
+        "teks": "pagar → keliling",
+        "warna": "biru"
+       },
+       {
+        "teks": "rumput → luas",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Tinggi tegak lurus alas",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Tinggi selalu tegak lurus alas. Luas satuannya persegi, keliling satuan panjang biasa.",
+      "tulis": [
+       {
+        "teks": "luas → m², keliling → m",
+        "warna": "biru"
+       },
+       {
+        "teks": "tinggi tegak lurus alas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

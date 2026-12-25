@@ -1,0 +1,430 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-12",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 12,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Isi Paket Kue Bazar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh tinggal di Madiun. Untuk bazar sekolah, ia menyusun n paket kue yang isinya sama. Selain paket, ia menyiapkan kue contoh untuk dicicipi pembeli. Isi paket dan kue contoh tampak pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 350\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"tabel-isi\" x=\"40\" y=\"20\" width=\"820\" height=\"310\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"3\"/><rect id=\"baris-kepala\" x=\"40\" y=\"20\" width=\"820\" height=\"70\" fill=\"#e6eef8\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"600\" y1=\"20\" x2=\"600\" y2=\"330\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"40\" y1=\"170\" x2=\"860\" y2=\"170\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"40\" y1=\"250\" x2=\"860\" y2=\"250\" stroke=\"#333\" stroke-width=\"3\"/><text id=\"kepala-jenis\" x=\"320\" y=\"67\" font-size=\"30\" font-weight=\"bold\" text-anchor=\"middle\">Jenis Kue</text><text id=\"kepala-banyak\" x=\"730\" y=\"67\" font-size=\"30\" font-weight=\"bold\" text-anchor=\"middle\">Banyak (buah)</text><text id=\"sel-lapis\" x=\"60\" y=\"140\" font-size=\"28\">Kue lapis, tiap paket</text><text id=\"jml-lapis\" x=\"730\" y=\"140\" font-size=\"30\" text-anchor=\"middle\">3</text><text id=\"sel-onde\" x=\"60\" y=\"220\" font-size=\"28\">Onde-onde, tiap paket</text><text id=\"jml-onde\" x=\"730\" y=\"220\" font-size=\"30\" text-anchor=\"middle\">2</text><text id=\"sel-contoh\" x=\"60\" y=\"300\" font-size=\"28\">Kue contoh, di luar paket</text><text id=\"jml-contoh\" x=\"730\" y=\"300\" font-size=\"30\" text-anchor=\"middle\">4</text></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Bentuk aljabar yang menyatakan banyak seluruh kue yang disiapkan Teguh adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5n + 4"
+   },
+   {
+    "huruf": "B",
+    "teks": "9n"
+   },
+   {
+    "huruf": "C",
+    "teks": "5(n + 4)"
+   },
+   {
+    "huruf": "D",
+    "teks": "3n + 6"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali datanya",
+    "langkah": "Pahami",
+    "ringkas": "Isi paket dan kue contoh",
+    "narasi": "Kita lihat dulu apa yang diketahui dan apa yang ditanya.",
+    "butir": [
+     {
+      "narasi": "Teguh menyusun n paket kue. Banyak paketnya ditulis dengan huruf n karena belum diketahui.",
+      "tanda": [
+       {
+        "kutip": "menyusun n paket kue yang isinya sama",
+        "alat": "stabilo",
+        "label": "N PAKET"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia juga menyiapkan kue contoh. Kue contoh ini berada di luar paket.",
+      "tanda": [
+       {
+        "kutip": "kue contoh untuk dicicipi pembeli",
+        "alat": "stabilo",
+        "label": "DI LUAR PAKET"
+       }
+      ]
+     },
+     {
+      "narasi": "Isi satu paket dan banyak kue contoh ada di tabel.",
+      "tanda": [
+       {
+        "svg": "tabel-isi",
+        "alat": "sorot",
+        "label": "ISI PAKET"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah bentuk aljabar untuk banyak seluruh kue.",
+      "tanda": [
+       {
+        "kutip": "banyak seluruh kue",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Susun bentuk aljabarnya",
+    "langkah": "Hitung",
+    "ringkas": "Isi paket dulu, baru semua",
+    "narasi": "Kita susun banyak kue satu per satu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Tiap paket berisi tiga kue lapis.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "lapis = 3 per paket",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jml-lapis"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiap paket juga berisi dua onde-onde.",
+      "tulis": [
+       {
+        "teks": "onde-onde = 2 per paket",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "jml-onde"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kue contoh ada empat buah, di luar paket.",
+      "tulis": [
+       {
+        "teks": "kue contoh = 4 buah",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "jml-contoh"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: bentuk aljabar untuk banyak seluruh kue.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "seluruh kue = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari isi satu paket. Tiga ditambah dua sama dengan lima kue.",
+      "tulis": [
+       {
+        "label": "① Satu paket",
+        "teks": "3 + 2 = 5",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ada n paket, jadi kue dalam paket sama dengan lima kali n, yaitu lima n.",
+      "tulis": [
+       {
+        "label": "② Semua paket",
+        "teks": "5 × n = 5n",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "5n",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kue contoh ditambahkan satu kali saja.",
+      "tulis": [
+       {
+        "label": "③ Tambah contoh",
+        "teks": "seluruh = 5n + 4",
+        "dari": [
+         {
+          "angka": "5n",
+          "hasil": "h2"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "5n + 4",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi banyak seluruh kue adalah lima n ditambah empat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "seluruh = 5n + 4 → A",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5n + 4",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A sama dengan hasil kita. Lima kue tiap paket dikali n, lalu ditambah empat kue contoh.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "5n + 4"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B. Di sini kue contoh ikut dikali n, jadi dihitung seperti isi paket."
+     },
+     {
+      "narasi": "Padahal kue contoh hanya empat buah, satu kali saja.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "contoh ikut dikali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C. Di sini empat ditambahkan ke n, lalu dikali lima."
+     },
+     {
+      "narasi": "Artinya seolah ada empat paket lagi, padahal empat itu kue, bukan paket.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "empat bukan paket"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D. Di sini hanya kue lapis yang dikali n, sedangkan onde-onde tidak."
+     },
+     {
+      "narasi": "Padahal onde-onde ada dua di tiap paket, jadi juga dikali n.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "onde-onde lupa dikali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Mana yang dikali n?",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengalikan semua isi paket dengan n. Kue lapis dan onde-onde sama-sama ada di tiap paket.",
+      "tulis": [
+       {
+        "teks": "✗ 3n + 2 + 4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jml-lapis"
+         },
+         {
+          "angka": "2",
+          "svg": "jml-onde"
+         },
+         {
+          "angka": "4",
+          "svg": "jml-contoh"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 3n + 2n + 4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jml-lapis"
+         },
+         {
+          "angka": "2",
+          "svg": "jml-onde"
+         },
+         {
+          "angka": "4",
+          "svg": "jml-contoh"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, ikut mengalikan kue contoh dengan n. Kue contoh tidak ada di dalam paket.",
+      "tulis": [
+       {
+        "teks": "✗ 4 × n = 4n",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "jml-contoh"
+         }
+        ]
+       },
+       {
+        "teks": "✓ kue contoh tetap 4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "jml-contoh"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Isi paket kali n, tambah contoh",
+    "narasi": "Jadi jawabannya A, lima n ditambah empat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya model bentuk aljabar dari situasi. Tipsnya, kalikan isi satu paket dengan n, lalu tambahkan yang di luar paket.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 5n + 4",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "5n + 4",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: model bentuk aljabar dari situasi",
+       {
+        "teks": "Tips: isi paket × n, lalu + yang di luar paket",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

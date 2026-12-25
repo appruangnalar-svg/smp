@@ -1,0 +1,370 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-PEL-TUNGGAL-1",
+ "materi": "PEL-TUNGGAL",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Peluang",
+ "sub": "yang dicari : semua",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peluang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peluang membandingkan banyak kejadian yang dicari dengan banyak semua kemungkinan."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "P = yang dicari : semua"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: sebuah kantong berisi 8 kelereng. Satu diambil tanpa melihat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 114\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"114\" fill=\"#FFF8F0\"/><circle cx=\"38\" cy=\"48\" r=\"20\" fill=\"#EF4444\"/><circle cx=\"87\" cy=\"48\" r=\"20\" fill=\"#EF4444\"/><circle cx=\"136\" cy=\"48\" r=\"20\" fill=\"#EF4444\"/><circle cx=\"185\" cy=\"48\" r=\"20\" fill=\"#3B82F6\"/><circle cx=\"234\" cy=\"48\" r=\"20\" fill=\"#3B82F6\"/><circle cx=\"283\" cy=\"48\" r=\"20\" fill=\"#3B82F6\"/><circle cx=\"332\" cy=\"48\" r=\"20\" fill=\"#3B82F6\"/><circle cx=\"381\" cy=\"48\" r=\"20\" fill=\"#3B82F6\"/><text id=\"n-merah\" x=\"87\" y=\"98\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#B91C1C\">3 merah</text><text id=\"n-biru\" x=\"283\" y=\"98\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">5 biru</text></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Peluang",
+    "langkah": "Mulai",
+    "ringkas": "Yang dicari dibagi semua",
+    "narasi": "Seberapa besar kemungkinan sesuatu terjadi? Itulah peluang.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Yang dicari : semua",
+    "narasi": "Kita lihat isi kantong ini.",
+    "butir": [
+     {
+      "narasi": "Ada tiga kelereng merah dan lima biru. Satu kelereng akan diambil tanpa melihat.",
+      "gerak": {
+       "bentuk": "peluang",
+       "bola": [
+        [
+         "merah",
+         3,
+         "#EF4444"
+        ],
+        [
+         "biru",
+         5,
+         "#3B82F6"
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Hitung dulu semuanya. Ada delapan kelereng, jadi ada delapan kemungkinan.",
+      "tulis": [
+       {
+        "teks": "semua = 3 + 5 = 8",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "n-merah"
+         },
+         {
+          "angka": "5",
+          "svg": "n-biru"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "peluang",
+       "bola": [
+        [
+         "merah",
+         3,
+         "#EF4444"
+        ],
+        [
+         "biru",
+         5,
+         "#3B82F6"
+        ]
+       ],
+       "hitung": "semua"
+      }
+     },
+     {
+      "narasi": "Peluang adalah banyak yang dicari, dibagi banyak semua kemungkinan.",
+      "tanda": [
+       {
+        "kutip": "P = yang dicari : semua",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "P = yang dicari : semua",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Peluang merah dan bukan merah",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Berapa peluang terambil merah? Yang merah ada tiga.",
+      "tulis": [
+       {
+        "teks": "merah = 3",
+        "label": "① Dicari",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "n-merah"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "a"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "peluang",
+       "bola": [
+        [
+         "merah",
+         3,
+         "#EF4444"
+        ],
+        [
+         "biru",
+         5,
+         "#3B82F6"
+        ]
+       ],
+       "hitung": "merah"
+      }
+     },
+     {
+      "narasi": "Jadi peluangnya tiga dari delapan.",
+      "tulis": [
+       {
+        "teks": "P(merah) = 3/8",
+        "label": "② Bagi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "a"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau bukan merah? Sisanya, yaitu lima dari delapan. Bisa juga satu dikurangi tiga per delapan.",
+      "tulis": [
+       {
+        "teks": "P(bukan merah) = 1 − 3/8 = 5/8",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "peluang",
+       "bola": [
+        [
+         "merah",
+         3,
+         "#EF4444"
+        ],
+        [
+         "biru",
+         5,
+         "#3B82F6"
+        ]
+       ],
+       "bukan": "merah"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Diambil",
+    "langkah": "Diambil",
+    "ringkas": "Tidak dikembalikan",
+    "narasi": "Bagaimana kalau kelerengnya tidak dikembalikan?",
+    "butir": [
+     {
+      "narasi": "Satu kelereng merah diambil dan tidak dikembalikan.",
+      "gerak": {
+       "bentuk": "peluang",
+       "bola": [
+        [
+         "merah",
+         3,
+         "#EF4444"
+        ],
+        [
+         "biru",
+         5,
+         "#3B82F6"
+        ]
+       ],
+       "ambil": "merah"
+      }
+     },
+     {
+      "narasi": "Sekarang merahnya tinggal dua, dan semuanya tinggal tujuh.",
+      "tulis": [
+       {
+        "teks": "merah = 3 − 1 = 2",
+        "hasil": {
+         "angka": "2",
+         "id": "b"
+        }
+       },
+       {
+        "teks": "semua = 8 − 1 = 7",
+        "hasil": {
+         "angka": "7",
+         "id": "c"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "peluang",
+       "bola": [
+        [
+         "merah",
+         3,
+         "#EF4444"
+        ],
+        [
+         "biru",
+         5,
+         "#3B82F6"
+        ]
+       ],
+       "hilang": "merah",
+       "hitung": "merah"
+      }
+     },
+     {
+      "narasi": "Jadi peluang merah berikutnya dua dari tujuh.",
+      "tulis": [
+       {
+        "teks": "P(merah) = 2/7",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "b"
+         },
+         {
+          "angka": "7",
+          "hasil": "c"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pembaginya harus semua",
+    "narasi": "Hati-hati dengan dua jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, membandingkan merah dengan biru. Tiga per lima itu salah, karena pembaginya harus semua kelereng.",
+      "tanda": [
+       {
+        "svg": "n-biru",
+        "alat": "lingkar",
+        "label": "BUKAN SEMUA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ P(merah) = 3/5",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "n-biru"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, setelah diambil, yang dikurangi hanya merahnya. Ingat, jumlah semuanya juga berkurang.",
+      "tulis": [
+       {
+        "teks": "✗ 2/8",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2/7",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Nilainya 0 sampai 1",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Peluang adalah yang dicari dibagi semua. Nilainya selalu antara nol dan satu.",
+      "tanda": [
+       {
+        "kutip": "P = yang dicari : semua",
+        "alat": "sorot",
+        "label": "INGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "P = yang dicari : semua",
+        "warna": "biru"
+       },
+       {
+        "teks": "0 ≤ P ≤ 1",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

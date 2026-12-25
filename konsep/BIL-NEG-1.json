@@ -1,0 +1,238 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-NEG-1",
+ "materi": "BIL-NEG",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Bilangan Negatif",
+ "sub": "posisi di garis bilangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bilangan Negatif"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di garis bilangan, makin ke kanan makin besar."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "a − (−b) = a + b"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tanda sama dikali hasilnya positif. Tanda beda dikali hasilnya negatif."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: suhu puncak gunung pada pagi hari −3°C, siang hari 4°C. Berapa selisihnya?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Bilangan negatif",
+    "langkah": "Mulai",
+    "ringkas": "Lihat garis bilangan",
+    "narasi": "Mana lebih besar, negatif lima atau negatif dua?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Makin ke kanan makin besar",
+    "narasi": "Kita lihat di garis bilangan.",
+    "butir": [
+     {
+      "narasi": "Negatif dua ada di kanan negatif lima. Jadi negatif dua lebih besar.",
+      "tanda": [
+       {
+        "kutip": "makin ke kanan makin besar",
+        "alat": "stabilo",
+        "label": "KUNCI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "−5 < −2",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": -6,
+       "ke": 6,
+       "titik": [
+        -5,
+        -2
+       ]
+      }
+     },
+     {
+      "narasi": "Ditambah, loncat ke kanan. Negatif tiga tambah lima sama dengan dua.",
+      "tulis": [
+       {
+        "teks": "−3 + 5 = 2"
+       }
+      ],
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": -6,
+       "ke": 6,
+       "mulai": -3,
+       "lompat": [
+        5
+       ],
+       "teks": "−3 + 5 = 2"
+      }
+     },
+     {
+      "narasi": "Dikurang, loncat ke kiri. Dua dikurangi enam sama dengan negatif empat.",
+      "tulis": [
+       {
+        "teks": "2 − 6 = −4"
+       }
+      ],
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": -6,
+       "ke": 6,
+       "mulai": 2,
+       "lompat": [
+        -6
+       ],
+       "teks": "2 − 6 = −4"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Selisih suhu",
+    "narasi": "Sekarang soal suhu.",
+    "butir": [
+     {
+      "narasi": "Selisih adalah suhu tinggi dikurangi suhu rendah. Empat dikurangi negatif tiga.",
+      "tulis": [
+       {
+        "teks": "4 − (−3)",
+        "label": "① Tulis",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4°C"
+         },
+         {
+          "angka": "−3",
+          "kutip": "−3°C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Mengurangi bilangan negatif sama dengan menambah. Jadi empat tambah tiga.",
+      "tanda": [
+       {
+        "kutip": "a − (−b) = a + b",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "4 + 3 = 7",
+        "label": "② Ubah"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek di garis bilangan. Dari negatif tiga ke empat memang tujuh langkah.",
+      "tulis": [
+       {
+        "teks": "selisih = 7°C",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "loncat",
+       "dari": -6,
+       "ke": 6,
+       "mulai": -3,
+       "lompat": [
+        7
+       ],
+       "teks": "−3 ke 4 = 7 langkah"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tanda minus dobel",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira negatif lima lebih besar karena lima lebih dari dua.",
+      "tulis": [
+       {
+        "teks": "✗ −5 > −2",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa tanda. Empat dikurangi negatif tiga bukan satu.",
+      "tulis": [
+       {
+        "teks": "✗ 4 − (−3) = 1",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 4 − (−3) = 7",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Minus ketemu minus jadi plus",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Dikurangi negatif jadi ditambah. Negatif kali negatif jadi positif.",
+      "tulis": [
+       {
+        "teks": "a − (−b) = a + b",
+        "warna": "biru"
+       },
+       {
+        "teks": "(−) × (−) = (+)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

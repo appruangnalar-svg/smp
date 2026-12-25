@@ -235,14 +235,17 @@
       ]
      },
      {
-      "narasi": "Di kelas, naik per kilometer ini disebut gradien. Jadi fungsinya: f x sama dengan dua ribu lima ratus x tambah lima ribu.",
+      "narasi": "Di kelas, naik per kilometer ini disebut gradien.",
       "tanda": [
        {
         "svg": "garis",
         "alat": "sorot",
         "label": "FUNGSI LINEAR"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Jadi fungsinya: f x sama dengan dua ribu lima ratus x tambah lima ribu.",
       "tulis": [
        {
         "label": "Catatan",
@@ -384,12 +387,7 @@
           "kotak": false
          }
         ]
-       }
-      ]
-     },
-     {
-      "narasi": "Ditanya: berapa kilometer jaraknya?",
-      "tulis": [
+       },
        {
         "label": "Ditanya",
         "teks": "jarak = … km ?"
@@ -397,7 +395,10 @@
       ]
      },
      {
-      "narasi": "Langkah satu: kurangi dulu tarif awal. Dua puluh dua ribu lima ratus dikurangi lima ribu, sisanya tujuh belas ribu lima ratus.",
+      "narasi": "Langkah satu: kurangi dulu tarif awal."
+     },
+     {
+      "narasi": "Dua puluh dua ribu lima ratus dikurangi lima ribu, sisanya tujuh belas ribu lima ratus.",
       "tulis": [
        {
         "label": "① Sisa",
@@ -420,7 +421,10 @@
       ]
      },
      {
-      "narasi": "Langkah dua: sisa itu untuk jaraknya. Tiap kilometer dua ribu lima ratus, jadi bagi dengan dua ribu lima ratus. Hasilnya tujuh.",
+      "narasi": "Langkah dua: sisa itu untuk jaraknya."
+     },
+     {
+      "narasi": "Tiap kilometer dua ribu lima ratus, jadi bagi dengan dua ribu lima ratus. Hasilnya tujuh.",
       "tulis": [
        {
         "label": "② Jarak",
@@ -497,12 +501,7 @@
          "id": "d1",
          "kotak": false
         }
-       }
-      ]
-     },
-     {
-      "narasi": "Ditanya: kalau jarak bertambah empat kilometer, naiknya berapa?",
-      "tulis": [
+       },
        {
         "label": "Ditanya",
         "teks": "naik untuk 4 km = … ?",

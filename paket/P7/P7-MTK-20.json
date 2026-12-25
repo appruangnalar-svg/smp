@@ -1,0 +1,1089 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-20",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 20,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Dilatasi Trapesium Faktor ½ Berpusat di O",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Trapesium ABCD digambar pada bidang Kartesius berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 780 640\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"780\" height=\"640\" fill=\"#ffffff\"/><line x1=\"50\" y1=\"590\" x2=\"50\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"105\" y1=\"590\" x2=\"105\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"160\" y1=\"590\" x2=\"160\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"215\" y1=\"590\" x2=\"215\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"270\" y1=\"590\" x2=\"270\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"325\" y1=\"590\" x2=\"325\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"380\" y1=\"590\" x2=\"380\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"435\" y1=\"590\" x2=\"435\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"490\" y1=\"590\" x2=\"490\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"545\" y1=\"590\" x2=\"545\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"600\" y1=\"590\" x2=\"600\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"655\" y1=\"590\" x2=\"655\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"710\" y1=\"590\" x2=\"710\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"590\" x2=\"710\" y2=\"590\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"535\" x2=\"710\" y2=\"535\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"480\" x2=\"710\" y2=\"480\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"425\" x2=\"710\" y2=\"425\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"370\" x2=\"710\" y2=\"370\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"315\" x2=\"710\" y2=\"315\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"260\" x2=\"710\" y2=\"260\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"205\" x2=\"710\" y2=\"205\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"150\" x2=\"710\" y2=\"150\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"95\" x2=\"710\" y2=\"95\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"40\" x2=\"710\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line id=\"sumbu-x\" x1=\"30\" y1=\"480\" x2=\"730\" y2=\"480\" stroke=\"#222\" stroke-width=\"3\"/><line id=\"sumbu-y\" x1=\"160\" y1=\"20\" x2=\"160\" y2=\"610\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"744,480 726,472 726,488\" fill=\"#222\"/><polygon points=\"160,6 152,24 168,24\" fill=\"#222\"/><text x=\"740\" y=\"466\" font-size=\"28\" font-style=\"italic\" fill=\"#222\">x</text><text x=\"174\" y=\"26\" font-size=\"28\" font-style=\"italic\" fill=\"#222\">y</text><text x=\"50\" y=\"514\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">−2</text><text x=\"270\" y=\"514\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">2</text><text x=\"380\" y=\"514\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">4</text><text x=\"490\" y=\"514\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">6</text><text x=\"600\" y=\"514\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">8</text><text x=\"710\" y=\"514\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">10</text><text x=\"150\" y=\"599\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">−2</text><text x=\"150\" y=\"379\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">2</text><text x=\"150\" y=\"269\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">4</text><text x=\"150\" y=\"159\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">6</text><text x=\"150\" y=\"49\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">8</text><polygon id=\"trapesium-abcd\" points=\"270,370 600,370 490,150 380,150\" fill=\"#cfe3fb\" fill-opacity=\"0.6\" stroke=\"none\"/><line id=\"sisi-ab\" x1=\"270\" y1=\"370\" x2=\"600\" y2=\"370\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><line id=\"sisi-bc\" x1=\"600\" y1=\"370\" x2=\"490\" y2=\"150\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><line id=\"sisi-cd\" x1=\"490\" y1=\"150\" x2=\"380\" y2=\"150\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><line id=\"sisi-da\" x1=\"380\" y1=\"150\" x2=\"270\" y2=\"370\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><circle id=\"titik-a\" cx=\"270\" cy=\"370\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-b\" cx=\"600\" cy=\"370\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-c\" cx=\"490\" cy=\"150\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-d\" cx=\"380\" cy=\"150\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-o\" cx=\"160\" cy=\"480\" r=\"7\" fill=\"#c0392b\"/><text x=\"172\" y=\"468\" font-size=\"28\" font-weight=\"bold\" fill=\"#c0392b\">O</text><text x=\"234\" y=\"402\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">A</text><text x=\"614\" y=\"402\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">B</text><text x=\"504\" y=\"140\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">C</text><text x=\"346\" y=\"140\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">D</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Trapesium ABCD didilatasi dengan pusat O(0, 0) dan faktor skala ½ sehingga menjadi trapesium A′B′C′D′."
+   }
+  ],
+  "pertanyaan": "Pernyataan yang benar tentang kedua trapesium tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Panjang sisi A′B′ sama dengan panjang sisi AB, yaitu 6 satuan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Titik O, A′, dan A terletak pada satu garis lurus, dan A′ berada di tengah ruas OA."
+   },
+   {
+    "huruf": "C",
+    "teks": "Luas trapesium A′B′C′D′ adalah ½ dari luas trapesium ABCD."
+   },
+   {
+    "huruf": "D",
+    "teks": "Titik C′ berada di (12, 12)."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa itu dilatasi?",
+    "langkah": "Pahami",
+    "ringkas": "Mengecil setengah",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Trapesium didilatasi dengan pusat O dan faktor setengah. Faktor kurang dari satu berarti bangun mengecil.",
+      "tanda": [
+       {
+        "kutip": "didilatasi dengan pusat O(0, 0) dan faktor skala ½",
+        "alat": "stabilo",
+        "label": "DILATASI"
+       },
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "PUSAT O"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: pernyataan mana yang benar tentang trapesium asal dan bayangannya.",
+      "tanda": [
+       {
+        "kutip": "Pernyataan yang benar",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap titik bergerak mendekati O sampai jaraknya tinggal setengah."
+     },
+     {
+      "narasi": "Panjang sisi menjadi setengah, dan bayangan segaris dengan O dan titik asal.",
+      "tulis": [
+       {
+        "label": "Sifat",
+        "teks": "koordinat dikali faktor"
+       },
+       "panjang dikali faktor",
+       "luas dikali faktor, lalu dikali faktor lagi",
+       "O, bayangan, asal segaris"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari bayangan titik",
+    "langkah": "Hitung",
+    "ringkas": "Koordinat jadi setengah",
+    "narasi": "Kita cari dulu bayangan tiga titik trapesium.",
+    "butir": [
+     {
+      "narasi": "Kita baca titik A, B, dan C dari gambar: A di dua, dua; B di delapan, dua; C di enam, enam.",
+      "tanda": [
+       {
+        "svg": "trapesium-abcd",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = (2, 2)",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "ax",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "ay",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "B = (8, 2)",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "titik-b"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "bx",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "by",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "C = (6, 6)",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "cx",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "cy",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        11
+       ],
+       "y": [
+        -1,
+        7.5
+       ],
+       "asal": {
+        "A": [
+         2,
+         2
+        ],
+        "B": [
+         8,
+         2
+        ],
+        "C": [
+         6,
+         6
+        ],
+        "D": [
+         4,
+         6
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Yang ditanya: letak A aksen, B aksen, dan C aksen.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "A′, B′, C′ = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        11
+       ],
+       "y": [
+        -1,
+        7.5
+       ],
+       "asal": {
+        "A": [
+         2,
+         2
+        ],
+        "B": [
+         8,
+         2
+        ],
+        "C": [
+         6,
+         6
+        ],
+        "D": [
+         4,
+         6
+        ]
+       },
+       "ubah": {
+        "skala": 0.5
+       },
+       "pusat": true
+      }
+     },
+     {
+      "narasi": "Langkah satu: titik A. Dilatasi faktor setengah membuat x dan y sama-sama menjadi setengahnya. Jadi A di dua, dua menjadi A aksen di satu, satu.",
+      "tanda": [
+       {
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "TITIK A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① A′",
+        "teks": "(2, 2) × ½ = (1, 1)",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "ax"
+         },
+         {
+          "angka": "2",
+          "hasil": "ay"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "a1"
+         },
+         {
+          "angka": "1",
+          "id": "a2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        11
+       ],
+       "y": [
+        -1,
+        7.5
+       ],
+       "asal": {
+        "A": [
+         2,
+         2
+        ],
+        "B": [
+         8,
+         2
+        ],
+        "C": [
+         6,
+         6
+        ],
+        "D": [
+         4,
+         6
+        ]
+       },
+       "ubah": {
+        "skala": 0.5
+       },
+       "titik": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: titik B. Setengah dari delapan adalah empat, dan setengah dari dua adalah satu. Jadi B aksen di empat, satu.",
+      "tanda": [
+       {
+        "svg": "titik-b",
+        "alat": "lingkar",
+        "label": "TITIK B"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② B′",
+        "teks": "(8, 2) × ½ = (4, 1)",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "bx"
+         },
+         {
+          "angka": "2",
+          "hasil": "by"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "b1"
+         },
+         {
+          "angka": "1",
+          "id": "b2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        11
+       ],
+       "y": [
+        -1,
+        7.5
+       ],
+       "asal": {
+        "A": [
+         2,
+         2
+        ],
+        "B": [
+         8,
+         2
+        ],
+        "C": [
+         6,
+         6
+        ],
+        "D": [
+         4,
+         6
+        ]
+       },
+       "ubah": {
+        "skala": 0.5
+       },
+       "titik": [
+        "B"
+       ],
+       "sudah": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah tiga: titik C. Setengah dari enam adalah tiga, untuk x maupun y. Jadi C aksen di tiga, tiga.",
+      "tanda": [
+       {
+        "svg": "titik-c",
+        "alat": "lingkar",
+        "label": "TITIK C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ C′",
+        "teks": "(6, 6) × ½ = (3, 3)",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "cx"
+         },
+         {
+          "angka": "6",
+          "hasil": "cy"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "c1"
+         },
+         {
+          "angka": "3",
+          "id": "c2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        11
+       ],
+       "y": [
+        -1,
+        7.5
+       ],
+       "asal": {
+        "A": [
+         2,
+         2
+        ],
+        "B": [
+         8,
+         2
+        ],
+        "C": [
+         6,
+         6
+        ],
+        "D": [
+         4,
+         6
+        ]
+       },
+       "ubah": {
+        "skala": 0.5
+       },
+       "titik": [
+        "C"
+       ],
+       "sudah": [
+        "A",
+        "B"
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi A aksen di satu, satu. B aksen di empat, satu. C aksen di tiga, tiga.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "A′(1, 1) ; B′(4, 1) ; C′(3, 3)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "a1"
+         },
+         {
+          "angka": "4",
+          "hasil": "b1"
+         },
+         {
+          "angka": "3",
+          "hasil": "c1"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -2,
+        11
+       ],
+       "y": [
+        -1,
+        7.5
+       ],
+       "asal": {
+        "A": [
+         2,
+         2
+        ],
+        "B": [
+         8,
+         2
+        ],
+        "C": [
+         6,
+         6
+        ],
+        "D": [
+         4,
+         6
+        ]
+       },
+       "ubah": {
+        "skala": 0.5
+       },
+       "penuh": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Panjang sisi",
+    "narasi": "Kita mulai dari opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A bilang sisi A aksen B aksen sama panjang dengan sisi A B, yaitu enam satuan. Kita cek panjangnya.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi A B mendatar, dari x dua sampai x delapan. Panjangnya delapan dikurangi dua, yaitu enam satuan.",
+      "tanda": [
+       {
+        "svg": "sisi-ab",
+        "alat": "stabilo",
+        "label": "SISI AB"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① AB",
+        "teks": "8 − 2 = 6",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "titik-b"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "a1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dilatasi faktor setengah membuat panjang menjadi setengahnya. Jadi panjang A aksen B aksen adalah tiga satuan.",
+      "tulis": [
+       {
+        "label": "② A′B′",
+        "teks": "6 × ½ = 3",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "a1"
+         },
+         {
+          "angka": "½",
+          "kutip": "faktor skala ½"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "a2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga tidak sama dengan enam. Panjang A aksen B aksen hanya setengah dari A B.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "coret",
+        "label": "PANJANG SAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Banding",
+        "teks": "3 ≠ 6",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "a2"
+         },
+         {
+          "angka": "6",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Panjang sisi berubah, jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "panjang menjadi setengah"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi A → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Segaris dan di tengah",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B punya dua klaim. O, A aksen, dan A segaris, dan A aksen berada di tengah ruas O A.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "A berada di dua, dua. Dilatasi faktor setengah memberi A aksen di satu, satu.",
+      "tanda": [
+       {
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "TITIK A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① A′",
+        "teks": "(2, 2) × ½ = (1, 1)",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "b1"
+         },
+         {
+          "angka": "1",
+          "id": "b2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang cari titik tengah ruas O A. Nol ditambah dua, dibagi dua, sama dengan satu, dan y juga begitu.",
+      "tanda": [
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "PUSAT O"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Tengah OA",
+        "teks": "(0 + 2) ÷ 2 = 1",
+        "dari": [
+         {
+          "angka": "0",
+          "svg": "titik-o"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "b3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Titik tengah itu sama dengan A aksen, untuk x maupun y.",
+      "tulis": [
+       {
+        "label": "③ Banding",
+        "teks": "1 = 1 → A′ di tengah OA",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "b3"
+         },
+         {
+          "angka": "1",
+          "hasil": "b1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Maka O, A aksen, dan A segaris, dan jarak O ke A dua kali jarak O ke A aksen. Opsi B benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi B → Benar",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "segaris, di tengah ruas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Luas bayangan",
+    "narasi": "Berikutnya opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C bilang luas bayangan adalah setengah dari luas trapesium semula.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dilatasi memperkecil panjang dan tinggi, masing-masing menjadi setengah. Luas dihitung dari panjang kali tinggi, jadi luas menjadi setengah kali setengah.",
+      "tulis": [
+       {
+        "label": "① Skala luas",
+        "teks": "½ × ½ = ¼",
+        "dari": [
+         {
+          "angka": "½",
+          "kutip": "faktor skala ½"
+         },
+         {
+          "angka": "½",
+          "kutip": "faktor skala ½"
+         }
+        ],
+        "hasil": {
+         "angka": "¼",
+         "id": "c1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setengah kali setengah sama dengan seperempat, bukan setengah. Jadi luas bayangan seperempat luas semula.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "coret",
+        "label": "LUAS SALAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "¼ ≠ ½",
+        "dari": [
+         {
+          "angka": "¼",
+          "hasil": "c1"
+         },
+         {
+          "angka": "½",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Luas bayangan seperempat, bukan setengah. Opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "luas menjadi seperempat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi C → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Titik C aksen",
+    "narasi": "Terakhir, opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D bilang titik C aksen berada di dua belas, dua belas. Kita cek dengan faktor setengah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "C berada di enam, enam. Setengah dari enam adalah tiga, jadi C aksen di tiga, tiga.",
+      "tanda": [
+       {
+        "svg": "titik-c",
+        "alat": "lingkar",
+        "label": "TITIK C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① C′",
+        "teks": "(6, 6) × ½ = (3, 3)",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1"
+         },
+         {
+          "angka": "3",
+          "id": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D mengalikan koordinat dengan dua, padahal faktornya setengah. Faktor kurang dari satu mendekatkan titik ke O.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "coret",
+        "label": "FAKTOR SALAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "(3, 3) ≠ (12, 12)",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         },
+         {
+          "angka": "12",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "C aksen berada di tiga, tiga. Opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "dikali setengah, bukan dua"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi D → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Faktor dan luas",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, koordinat dikali dua padahal faktornya setengah. Faktor setengah memperkecil bangun.",
+      "tulis": [
+       {
+        "teks": "✗ (6, 6) → (12, 12)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         }
+        ]
+       },
+       {
+        "teks": "✓ (6, 6) → (3, 3)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "6",
+          "svg": "titik-c"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira luas ikut menjadi setengah. Luas berubah menurut faktor kali faktor.",
+      "tulis": [
+       {
+        "teks": "✗ luas × ½",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "½",
+          "kutip": "faktor skala ½"
+         }
+        ]
+       },
+       {
+        "teks": "✓ luas × ½ × ½ = ¼",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "½",
+          "kutip": "faktor skala ½"
+         },
+         {
+          "angka": "½",
+          "kutip": "faktor skala ½"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Opsi B benar",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya dilatasi berpusat di O dengan faktor setengah. Tipsnya, koordinat dikali setengah, panjang menjadi setengah, dan luas menjadi seperempat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · O, A′, A segaris",
+        "warna": "biru"
+       },
+       "Konsep: dilatasi ½ berpusat di O",
+       {
+        "teks": "Tips: (x, y) → (½x, ½y), luas × ¼",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

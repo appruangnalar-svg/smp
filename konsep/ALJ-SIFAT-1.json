@@ -1,0 +1,218 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-SIFAT-1",
+ "materi": "ALJ-SIFAT",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Sifat Operasi Hitung",
+ "sub": "tukar, kelompok, sebar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sifat Operasi Hitung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Komutatif: urutannya boleh ditukar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Asosiatif: pengelompokannya boleh diubah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Distributif: dikalikan ke semua suku di dalam kurung."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "a × (b + c) = a × b + a × c"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: hitung 4 × 98 dengan cepat, lalu uraikan 3(2x − 5)."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Sifat operasi",
+    "langkah": "Mulai",
+    "ringkas": "Menghitung lebih cepat",
+    "narasi": "Empat kali sembilan puluh delapan, tanpa kalkulator. Bisa cepat.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Sebar ke semua suku",
+    "narasi": "Kita mulai dari yang mudah.",
+    "butir": [
+     {
+      "narasi": "Komutatif artinya boleh ditukar. Asosiatif artinya boleh dikelompokkan ulang. Berlaku untuk tambah dan kali.",
+      "tanda": [
+       {
+        "kutip": "urutannya boleh ditukar",
+        "alat": "stabilo",
+        "label": "KOMUTATIF"
+       },
+       {
+        "kutip": "pengelompokannya boleh diubah",
+        "alat": "stabilo",
+        "label": "ASOSIATIF"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3 + 5 = 5 + 3"
+       },
+       {
+        "teks": "(2 × 5) × 7 = 2 × (5 × 7)"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang distributif. Tiga baris, tiap baris ada empat tambah dua kotak.",
+      "gerak": {
+       "bentuk": "luas",
+       "a": 3,
+       "b": 4,
+       "c": 2
+      }
+     },
+     {
+      "narasi": "Kalau dipisah, jadi tiga kali empat dan tiga kali dua. Jumlahnya tetap delapan belas.",
+      "tulis": [
+       {
+        "teks": "3 × (4 + 2) = 12 + 6",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "luas",
+       "a": 3,
+       "b": 4,
+       "c": 2,
+       "pisah": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "4 × 98 dan 3(2x − 5)",
+    "narasi": "Sekarang kita pakai.",
+    "butir": [
+     {
+      "narasi": "Sembilan puluh delapan sama dengan seratus dikurangi dua.",
+      "tulis": [
+       {
+        "teks": "4 × 98 = 4 × (100 − 2)",
+        "label": "① Ubah",
+        "dari": [
+         {
+          "angka": "98",
+          "kutip": "4 × 98"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sebar empatnya. Empat ratus dikurangi delapan, sama dengan tiga ratus sembilan puluh dua.",
+      "tulis": [
+       {
+        "teks": "400 − 8 = 392",
+        "label": "② Sebar",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk bentuk aljabar sama saja. Tiga dikali dua x, dan tiga dikali lima.",
+      "tulis": [
+       {
+        "teks": "3(2x − 5) = 6x − 15",
+        "label": "③ Aljabar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3(2x − 5)",
+          "kutip": "3(2x − 5)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan cuma suku pertama",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya suku pertama yang dikalikan. Limanya terlewat.",
+      "tanda": [
+       {
+        "kutip": "ke semua suku",
+        "alat": "stabilo",
+        "label": "SEMUA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 3(2x − 5) = 6x − 5",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, pengurangan dan pembagian tidak boleh ditukar.",
+      "tulis": [
+       {
+        "teks": "✗ 7 − 3 = 3 − 7",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Tukar hanya + dan ×",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Tambah dan kali boleh ditukar. Kurang dan bagi tidak. Kalau menyebar, kalikan ke semua suku.",
+      "tulis": [
+       {
+        "teks": "+ dan × boleh ditukar",
+        "warna": "biru"
+       },
+       {
+        "teks": "sebar ke semua suku",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

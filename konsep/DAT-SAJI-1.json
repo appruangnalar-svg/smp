@@ -1,0 +1,305 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-SAJI-1",
+ "materi": "DAT-SAJI",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Membaca Diagram",
+ "sub": "lihat total dan sumbunya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membaca Diagram"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Satu lingkaran penuh = 360° = seluruh data."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "banyak data = sudut : 360° × total"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: diagram cara 40 siswa berangkat ke sekolah. Berapa siswa yang naik sepeda?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"220\" fill=\"#FFF8F0\"/><path d=\"M120 110 L120.0 18.0 A92 92 0 0 1 174.1 184.4 Z\" fill=\"#3B82F6\" stroke=\"#fff\" stroke-width=\"3\"/><text id=\"d0\" x=\"175\" y=\"99\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\">144°</text><rect x=\"246\" y=\"40\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#3B82F6\"/><text id=\"n0\" x=\"278\" y=\"58\" font-size=\"19\" font-weight=\"800\" text-anchor=\"start\" fill=\"#1E1B4B\">Jalan kaki</text><path d=\"M120 110 L174.1 184.4 A92 92 0 0 1 45.6 164.1 Z\" fill=\"#F97316\" stroke=\"#fff\" stroke-width=\"3\"/><text id=\"d1\" x=\"111\" y=\"174\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\">90°</text><rect x=\"246\" y=\"80\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#F97316\"/><text id=\"n1\" x=\"278\" y=\"98\" font-size=\"19\" font-weight=\"800\" text-anchor=\"start\" fill=\"#1E1B4B\">Sepeda</text><path d=\"M120 110 L45.6 164.1 A92 92 0 0 1 45.6 55.9 Z\" fill=\"#10B981\" stroke=\"#fff\" stroke-width=\"3\"/><text id=\"d2\" x=\"62\" y=\"117\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\">72°</text><rect x=\"246\" y=\"120\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#10B981\"/><text id=\"n2\" x=\"278\" y=\"138\" font-size=\"19\" font-weight=\"800\" text-anchor=\"start\" fill=\"#1E1B4B\">Motor</text><path d=\"M120 110 L45.6 55.9 A92 92 0 0 1 120.0 18.0 Z\" fill=\"#A855F7\" stroke=\"#fff\" stroke-width=\"3\"/><text id=\"d3\" x=\"94\" y=\"65\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\">54°</text><rect x=\"246\" y=\"160\" width=\"22\" height=\"22\" rx=\"5\" fill=\"#A855F7\"/><text id=\"n3\" x=\"278\" y=\"178\" font-size=\"19\" font-weight=\"800\" text-anchor=\"start\" fill=\"#1E1B4B\">Angkot</text></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Diagram",
+    "langkah": "Mulai",
+    "ringkas": "Diagram bisa mengecoh",
+    "narasi": "Diagram memudahkan kita membaca data. Tapi kadang juga mengecoh.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "360° = semua data",
+    "narasi": "Kita mulai dari diagram lingkaran.",
+    "butir": [
+     {
+      "narasi": "Satu lingkaran penuh mewakili semua siswa, yaitu tiga ratus enam puluh derajat.",
+      "tulis": [
+       {
+        "teks": "360° = 40 siswa",
+        "dari": [
+         {
+          "angka": "40",
+          "kutip": "cara 40 siswa"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "pai",
+       "data": [
+        [
+         "Jalan kaki",
+         144
+        ],
+        [
+         "Sepeda",
+         90
+        ],
+        [
+         "Motor",
+         72
+        ],
+        [
+         "Angkot",
+         54
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Makin besar sudutnya, makin banyak siswanya. Yang terbanyak jalan kaki.",
+      "gerak": {
+       "bentuk": "pai",
+       "data": [
+        [
+         "Jalan kaki",
+         144
+        ],
+        [
+         "Sepeda",
+         90
+        ],
+        [
+         "Motor",
+         72
+        ],
+        [
+         "Angkot",
+         54
+        ]
+       ],
+       "sorot": 0,
+       "teks": "paling banyak"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Siswa naik sepeda",
+    "narasi": "Sekarang kita hitung yang naik sepeda.",
+    "butir": [
+     {
+      "narasi": "Sudut untuk sepeda sembilan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "sepeda = 90°",
+        "label": "① Sudut",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "90",
+         "id": "a"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "pai",
+       "data": [
+        [
+         "Jalan kaki",
+         144
+        ],
+        [
+         "Sepeda",
+         90
+        ],
+        [
+         "Motor",
+         72
+        ],
+        [
+         "Angkot",
+         54
+        ]
+       ],
+       "sorot": 1
+      }
+     },
+     {
+      "narasi": "Sembilan puluh dibagi tiga ratus enam puluh sama dengan seperempat.",
+      "tulis": [
+       {
+        "teks": "90 : 360 = 1/4",
+        "label": "② Bagian",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "a"
+         }
+        ],
+        "hasil": {
+         "angka": "1/4",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seperempat dari empat puluh siswa adalah sepuluh siswa.",
+      "tulis": [
+       {
+        "teks": "1/4 × 40 = 10 siswa",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1/4",
+          "hasil": "b"
+         },
+         {
+          "angka": "40",
+          "kutip": "cara 40 siswa"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek awal sumbunya",
+    "narasi": "Sekarang jebakan pada diagram batang.",
+    "butir": [
+     {
+      "narasi": "Penjualan bulan Maret tampak tiga kali Januari. Padahal lihat, sumbunya mulai dari sembilan puluh empat.",
+      "gerak": {
+       "bentuk": "sumbu",
+       "data": [
+        96,
+        98,
+        100
+       ],
+       "nama": [
+        "Januari",
+        "Februari",
+        "Maret"
+       ],
+       "mulai": 94
+      }
+     },
+     {
+      "narasi": "Kalau sumbunya dimulai dari nol, ternyata hampir sama. Bedanya hanya empat.",
+      "tulis": [
+       {
+        "teks": "100 − 96 = 4",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sumbu",
+       "data": [
+        96,
+        98,
+        100
+       ],
+       "nama": [
+        "Januari",
+        "Februari",
+        "Maret"
+       ],
+       "mulai": 94,
+       "nol": true
+      }
+     },
+     {
+      "narasi": "Satu lagi. Sembilan puluh derajat bukan sembilan puluh siswa. Derajat harus diubah dulu.",
+      "tanda": [
+       {
+        "svg": "d1",
+        "alat": "lingkar",
+        "label": "DERAJAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 90° = 90 siswa",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "d1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Judul, sumbu, satuan",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Sebelum menjawab, cek awal sumbu, satuan, dan jumlah seluruh datanya.",
+      "tulis": [
+       {
+        "teks": "cek awal sumbu dan satuan",
+        "warna": "biru"
+       },
+       {
+        "teks": "360° = seluruh data",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

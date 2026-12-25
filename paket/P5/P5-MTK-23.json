@@ -1,0 +1,844 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-23",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 23,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Lilin Aromaterapi Limas",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Hendra dari Bengkulu dan Salsa dari Jambi membuat lilin aromaterapi berbentuk limas. Mereka memakai dua jenis cetakan seperti pada gambar. Alas kedua cetakan berbentuk persegi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"limas-kecil\"><polygon points=\"130,300 270,300 310,250 220,60\" fill=\"#fde9c8\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"220\" y1=\"60\" x2=\"130\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"220\" y1=\"60\" x2=\"270\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><path d=\"M130 300 L170 250 L310 250 M170 250 L220 60\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/></g><line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"275\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text id=\"nama-kecil\" x=\"220\" y=\"40\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Cetakan kecil</text><g id=\"limas-besar\"><polygon points=\"500,300 760,300 800,250 650,60\" fill=\"#fde9c8\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"650\" y1=\"60\" x2=\"500\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"650\" y1=\"60\" x2=\"760\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><path d=\"M500 300 L540 250 L800 250 M540 250 L650 60\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/></g><line x1=\"650\" y1=\"60\" x2=\"650\" y2=\"275\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text id=\"nama-besar\" x=\"650\" y=\"40\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Cetakan besar</text><text id=\"alas-kecil\" x=\"220\" y=\"345\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">sisi alas 6 cm</text><text id=\"tinggi-kecil\" x=\"220\" y=\"390\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">tinggi 10 cm</text><text id=\"alas-besar\" x=\"650\" y=\"345\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">sisi alas 12 cm</text><text id=\"tinggi-besar\" x=\"650\" y=\"390\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">tinggi 10 cm</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tersedia 3 liter cairan lilin. Setiap cetakan diisi sampai penuh dan boleh dipakai berulang. Satu kali pengisian penuh menghasilkan satu lilin. Tidak ada cairan yang tumpah atau menyusut."
+   }
+  ],
+  "pertanyaan": "Hendra menghitung volume lilin dan kebutuhan cairannya. Pernyataan manakah yang benar? Pilih semua jawaban yang benar.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Volume satu lilin besar adalah dua kali volume satu lilin kecil."
+   },
+   {
+    "huruf": "B",
+    "teks": "Volume satu lilin besar adalah 480 cm³."
+   },
+   {
+    "huruf": "C",
+    "teks": "Seluruh cairan lilin yang tersedia tepat habis untuk membuat 25 lilin kecil."
+   },
+   {
+    "huruf": "D",
+    "teks": "Cairan lilin yang tersedia cukup untuk membuat 7 lilin besar."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali datanya",
+    "langkah": "Pahami",
+    "ringkas": "Dua cetakan limas",
+    "narasi": "Kita pahami dulu soalnya.",
+    "butir": [
+     {
+      "narasi": "Ada dua cetakan limas beralas persegi. Tingginya sama, tetapi panjang sisi alasnya berbeda.",
+      "tanda": [
+       {
+        "svg": "limas-kecil",
+        "alat": "sorot",
+        "label": "CETAKAN KECIL"
+       },
+       {
+        "svg": "limas-besar",
+        "alat": "sorot",
+        "label": "CETAKAN BESAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Cairan yang tersedia tiga liter. Setiap cetakan diisi sampai penuh.",
+      "tanda": [
+       {
+        "kutip": "3 liter cairan lilin",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "diisi sampai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawaban yang benar boleh lebih dari satu. Jadi, semua opsi harus kita cek.",
+      "tanda": [
+       {
+        "kutip": "Pilih semua jawaban yang benar.",
+        "alat": "garis",
+        "label": "PERHATIKAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume limas kecil",
+    "langkah": "Hitung",
+    "ringkas": "Volume cetakan kecil",
+    "narasi": "Kita cari volume cetakan kecil.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, sisi alas enam sentimeter dan tinggi sepuluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "alas-kecil",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "tinggi-kecil",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi = 6 ; tinggi = 10",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "alas-kecil"
+         },
+         {
+          "angka": "10",
+          "svg": "tinggi-kecil"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "s",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "t",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu cetakan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume kecil = … cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil"
+      }
+     },
+     {
+      "narasi": "Volume limas adalah sepertiga dikali luas alas dikali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅓ × luas alas × tinggi"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil"
+      }
+     },
+     {
+      "narasi": "Alasnya persegi. Luas alasnya enam dikali enam, yaitu tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "① Alas",
+        "teks": "6 × 6 = 36",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "s"
+         },
+         {
+          "angka": "6",
+          "hasil": "s"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas alas dikali tinggi menghasilkan tiga ratus enam puluh.",
+      "tulis": [
+       {
+        "label": "② Kali",
+        "teks": "36 × 10 = 360",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "a"
+         },
+         {
+          "angka": "10",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "360",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dibagi tiga. Volume cetakan kecil adalah seratus dua puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "360 : 3 = 120",
+        "dari": [
+         {
+          "angka": "360",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume satu cetakan kecil adalah seratus dua puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V kecil = 120 cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume limas besar",
+    "langkah": "Hitung",
+    "ringkas": "Volume cetakan besar",
+    "narasi": "Kita cari volume cetakan besar.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, sisi alas dua belas sentimeter dan tinggi sepuluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "alas-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "tinggi-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi = 12 ; tinggi = 10",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "10",
+          "svg": "tinggi-besar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "s",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "t",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu cetakan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume besar = … cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar"
+      }
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅓ × luas alas × tinggi"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar"
+      }
+     },
+     {
+      "narasi": "Alasnya persegi. Luas alasnya dua belas dikali dua belas, yaitu seratus empat puluh empat.",
+      "tulis": [
+       {
+        "label": "① Alas",
+        "teks": "12 × 12 = 144",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "s"
+         },
+         {
+          "angka": "12",
+          "hasil": "s"
+         }
+        ],
+        "hasil": {
+         "angka": "144",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas alas dikali tinggi menghasilkan seribu empat ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "② Kali",
+        "teks": "144 × 10 = 1.440",
+        "dari": [
+         {
+          "angka": "144",
+          "hasil": "a"
+         },
+         {
+          "angka": "10",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "1.440",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dibagi tiga. Volume cetakan besar adalah empat ratus delapan puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "1.440 : 3 = 480",
+        "dari": [
+         {
+          "angka": "1.440",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "480",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume satu cetakan besar adalah empat ratus delapan puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V besar = 480 cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "480",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua kali lipat?",
+    "langkah": "A",
+    "ringkas": "Cek opsi A",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah volume lilin besar hanya dua kali volume lilin kecil?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi volume besar dengan volume kecil. Hasilnya empat.",
+      "tulis": [
+       {
+        "label": "① Banding",
+        "teks": "480 : 120 = 4",
+        "hasil": {
+         "angka": "4",
+         "id": "p"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi alasnya memang dua kali, tetapi luas alasnya menjadi empat kali. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "volumenya 4 kali"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "4 kali, bukan 2 kali",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "p"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Volume lilin besar",
+    "langkah": "B",
+    "ringkas": "Cek opsi B",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah volume lilin besar empat ratus delapan puluh sentimeter kubik?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, sepertiga dari seribu empat ratus empat puluh adalah empat ratus delapan puluh.",
+      "tanda": [
+       {
+        "svg": "limas-besar",
+        "alat": "sorot",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cek",
+        "teks": "1.440 : 3 = 480",
+        "hasil": {
+         "angka": "480",
+         "id": "p"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok. Opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "V = 480 cm³"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V besar = 480 cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "480",
+          "hasil": "p"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua puluh lima lilin kecil",
+    "langkah": "C",
+    "ringkas": "Cek opsi C",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah cairannya pas untuk dua puluh lima lilin kecil?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Ubah dulu liter ke sentimeter kubik. Satu liter sama dengan seribu sentimeter kubik.",
+      "tanda": [
+       {
+        "kutip": "3 liter",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Ubah",
+        "teks": "3 × 1.000 = 3.000 cm³",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "3.000",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh lima lilin kecil membutuhkan dua puluh lima dikali seratus dua puluh, yaitu tiga ribu sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "② Butuh",
+        "teks": "25 × 120 = 3.000",
+        "dari": [
+         {
+          "angka": "25",
+          "opsi": "C"
+         }
+        ],
+        "hasil": {
+         "angka": "3.000",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kebutuhannya sama persis dengan persediaan. Opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "tepat habis"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "3.000 = 3.000, tepat habis",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3.000",
+          "hasil": "b"
+         },
+         {
+          "angka": "3.000",
+          "hasil": "c"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Tujuh lilin besar",
+    "langkah": "D",
+    "ringkas": "Cek opsi D",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Cukupkah cairannya untuk tujuh lilin besar?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh lilin besar membutuhkan tiga ribu tiga ratus enam puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "① Butuh",
+        "teks": "7 × 480 = 3.360",
+        "dari": [
+         {
+          "angka": "7",
+          "opsi": "D"
+         }
+        ],
+        "hasil": {
+         "angka": "3.360",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Persediaan hanya tiga ribu sentimeter kubik. Cairannya kurang, jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "cairan kurang"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "3.360 > 3.000, kurang",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3.360",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sepertiga dan satuan",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengalikan sepertiga. Itu rumus untuk prisma, bukan limas.",
+      "tulis": [
+       {
+        "teks": "✗ V = 12 × 12 × 10",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "12",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "10",
+          "svg": "tinggi-besar"
+         }
+        ]
+       },
+       {
+        "teks": "✓ V = ⅓ × 12 × 12 × 10",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "12",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "10",
+          "svg": "tinggi-besar"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira sisi dua kali berarti volume dua kali. Padahal sisi alas dipakai dua kali dalam perkalian.",
+      "tulis": [
+       {
+        "teks": "✗ sisi 2 kali → volume 2 kali",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sisi 2 kali → volume 4 kali",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan C",
+    "narasi": "Jadi jawabannya B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume limas. Tipsnya, hitung volume tiap cetakan dulu, samakan satuan, lalu bandingkan.",
+      "tulis": [
+       "Jawaban: B dan C",
+       "Konsep: volume limas persegi",
+       {
+        "teks": "Tips: ⅓ × luas alas × tinggi, 1 liter = 1.000 cm³",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

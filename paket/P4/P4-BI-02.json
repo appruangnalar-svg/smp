@@ -1,0 +1,244 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-02",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "subelemen": "Menentukan bagian kerangka isi/informasi dalam teks (bagan alur)",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Panel Surya di Atap Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Panel Surya di Atap Sekolah"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#EEF2FF\"/><circle cx=\"500\" cy=\"62\" r=\"30\" fill=\"#FBBF24\"/><path d=\"M500,16 v14 M500,94 v14 M454,62 h14 M532,62 h14\" stroke=\"#FBBF24\" stroke-width=\"5\"/><rect x=\"90\" y=\"190\" width=\"420\" height=\"110\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"3\"/><path d=\"M70,190 L150,120 H450 L530,190 Z\" fill=\"#CBD5E1\" stroke=\"#64748B\" stroke-width=\"3\"/><path d=\"M175,176 L200,138 H280 L270,176 Z\" fill=\"#1E3A8A\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><path d=\"M290,176 L300,138 H380 L390,176 Z\" fill=\"#1E3A8A\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><rect x=\"130\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"275\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"420\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"40\" fill=\"#BBF7D0\"/><text x=\"300\" y=\"334\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panel surya di atap</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kupang, ibu kota Nusa Tenggara Timur, dikenal memiliki musim kemarau yang panjang dan banyak hari cerah. Kondisi ini mendorong sejumlah sekolah memasang panel surya di atap gedung. Listrik dari panel itu dipakai untuk lampu, kipas angin, dan komputer di ruang belajar. Pemasangan dilakukan oleh teknisi bersama pihak sekolah. Dengan cara ini, sekolah dapat menghemat biaya listrik setiap bulan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panel surya bekerja dengan bantuan beberapa komponen. Komponen utamanya adalah sel fotovoltaik, yaitu lapisan bahan penangkap cahaya matahari. Listrik yang dihasilkan masih berupa arus searah. Karena itu, dibutuhkan inverter, yaitu alat pengubah arus searah menjadi arus bolak-balik atau penyesuai listrik untuk peralatan sekolah. Kelebihan listrik pada siang hari disimpan dalam baterai litium, yaitu penyimpan listrik cadangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan mengubah cahaya menjadi listrik sudah lama ada. Salah satu penemunya adalah Edmond Becquerel, ilmuwan asal Prancis yang menemukan efek fotovoltaik pada tahun 1839."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, sel fotovoltaik menangkap cahaya matahari. Kemudian, sel itu menghasilkan arus searah. Setelah itu, inverter mengubah arus searah menjadi arus bolak-balik. Terakhir, listrik dialirkan ke lampu dan komputer di kelas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perawatan panel tidak sulit. Petugas sekolah membersihkan debu dari permukaan panel secara berkala agar cahaya tetap terserap dengan baik. Sekolah juga mengajak siswa mengamati cara kerja panel dalam pelajaran IPA. Dengan begitu, siswa memahami manfaat cahaya matahari sebagai sumber listrik sejak dini."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Arus searah: aliran listrik yang bergerak ke satu arah saja."
+   }
+  ],
+  "pertanyaan": "Bagaimana bagan yang menggambarkan cara kerja panel surya di atap sekolah?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PANEL SURYA</text><g id=\"a-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menangkap</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cahaya</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">matahari</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"284\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghasilkan</text><text x=\"284\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Inverter ubah</text><text x=\"478\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text><text x=\"478\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menjadi</text><text x=\"478\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">bolak-balik</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Listrik</text><text x=\"672\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">dialirkan ke</text><text x=\"672\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lampu dan</text><text x=\"672\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">komputer</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PANEL SURYA</text><g id=\"b-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menangkap</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cahaya</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">matahari</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Inverter ubah</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menjadi</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">bolak-balik</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"478\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghasilkan</text><text x=\"478\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Listrik</text><text x=\"672\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">dialirkan ke</text><text x=\"672\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lampu dan</text><text x=\"672\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">komputer</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PANEL SURYA</text><g id=\"c-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Inverter</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menangkap</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cahaya</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">matahari</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"284\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghasilkan</text><text x=\"284\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel mengubah</text><text x=\"478\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text><text x=\"478\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menjadi</text><text x=\"478\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">bolak-balik</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Listrik</text><text x=\"672\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">dialirkan ke</text><text x=\"672\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lampu dan</text><text x=\"672\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">komputer</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA PANEL SURYA</text><g id=\"d-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menangkap</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">cahaya</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">matahari</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sel</text><text x=\"284\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menghasilkan</text><text x=\"284\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">arus searah</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Listrik</text><text x=\"478\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">disimpan</text><text x=\"478\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">di baterai</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Listrik</text><text x=\"672\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">dialirkan ke</text><text x=\"672\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lampu dan</text><text x=\"672\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">komputer</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari paragraf cara kerja",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata urutan",
+    "narasi": "Kita cari paragraf yang menjelaskan cara kerja panel surya.",
+    "butir": [
+     {
+      "narasi": "Cara kerjanya ada di paragraf keempat. Perhatikan kata penanda urutan: mula-mula, kemudian, setelah itu, dan terakhir.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula,",
+        "alat": "lingkar"
+       },
+       {
+        "kutip": "Terakhir,",
+        "alat": "lingkar",
+        "label": "PENANDA URUTAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Pertama, sel fotovoltaik menangkap cahaya matahari. Kedua, sel itu menghasilkan arus searah.",
+      "tanda": [
+       {
+        "kutip": "sel fotovoltaik menangkap cahaya matahari",
+        "alat": "stabilo",
+        "label": "LANGKAH 1"
+       },
+       {
+        "kutip": "sel itu menghasilkan arus searah",
+        "alat": "stabilo",
+        "label": "LANGKAH 2"
+       }
+      ],
+      "tulis": [
+       "1. sel menangkap cahaya matahari",
+       "2. sel menghasilkan arus searah"
+      ]
+     },
+     {
+      "narasi": "Ketiga, inverter mengubah arus searah menjadi arus bolak-balik. Keempat, listrik dialirkan ke lampu dan komputer.",
+      "tanda": [
+       {
+        "kutip": "inverter mengubah arus searah menjadi arus bolak-balik",
+        "alat": "stabilo",
+        "label": "LANGKAH 3"
+       },
+       {
+        "kutip": "listrik dialirkan ke lampu dan komputer di kelas",
+        "alat": "stabilo",
+        "label": "LANGKAH 4"
+       }
+      ],
+      "tulis": [
+       "3. inverter ubah arus searah → bolak-balik",
+       "4. listrik dialirkan ke lampu & komputer"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap bagan",
+    "langkah": "Opsi",
+    "ringkas": "Urutan & isi kotak",
+    "narasi": "Kita cocokkan setiap bagan dengan urutan dari teks.",
+    "butir": [
+     {
+      "narasi": "Bagan A urutan dan isi kotaknya sama dengan teks.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sesuai urutan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan B menukar langkah kedua dan ketiga. Inverter mengubah arus sebelum arus searah dihasilkan, padahal arus harus ada dulu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "langkah 2 dan 3 tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan C salah pelaku. Inverter disebut menangkap cahaya, padahal itu tugas sel. Sel disebut mengubah arus, padahal itu tugas inverter.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "pelaku tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan D tidak memuat langkah inverter."
+     },
+     {
+      "narasi": "Penyimpanan di baterai juga bukan tahap tetap, sebab teks hanya menyebut kelebihan listrik yang disimpan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "inverter hilang, baterai keliru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek pelaku tiap kotak",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya mencocokkan urutan jenis langkah. Bagan C urutannya benar, tetapi pelaku di dua kotaknya tertukar.",
+      "tulis": [
+       {
+        "teks": "✗ cek urutan langkah saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek urutan DAN pelaku tiap kotak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari kata penanda urutan",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyusun kerangka urutan dari teks. Tipsnya, lingkari kata penanda urutan, lalu nomori setiap langkah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: kerangka urutan proses",
+       {
+        "teks": "Tips: lingkari 'mula-mula', 'setelah itu', 'terakhir'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

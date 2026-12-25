@@ -1,0 +1,400 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-01",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Pangkat Nol dan Pangkat Negatif",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nilai dari bentuk berikut adalah ...."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "2⁻³ + 4⁰"
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "−7"
+   },
+   {
+    "huruf": "B",
+    "teks": "9/8"
+   },
+   {
+    "huruf": "C",
+    "teks": "1/8"
+   },
+   {
+    "huruf": "D",
+    "teks": "7/6"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bentuknya",
+    "langkah": "Pahami",
+    "ringkas": "Pangkat minus dan pangkat nol",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta nilai dari dua bilangan berpangkat yang dijumlah. Yang satu berpangkat minus tiga, yang lain berpangkat nol.",
+      "tanda": [
+       {
+        "kutip": "2⁻³ + 4⁰",
+        "alat": "sorot",
+        "label": "DUA PANGKAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat dua sifat. Bilangan yang bukan nol, jika dipangkatkan nol, hasilnya satu. Pangkat minus berarti kebalikan dari bilangan berpangkat positif.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "a⁰ = 1  (a ≠ 0)"
+       },
+       {
+        "gaya": "rumus",
+        "teks": "a⁻ⁿ = 1/aⁿ"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung tiap bagian",
+    "langkah": "Hitung",
+    "ringkas": "Ubah, lalu jumlahkan",
+    "narasi": "Kita hitung satu per satu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Ada dua bilangan berpangkat: dua pangkat minus tiga dan empat pangkat nol.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "bentuk = 2⁻³ + 4⁰",
+        "dari": [
+         {
+          "angka": "2⁻³",
+          "kutip": "2⁻³"
+         },
+         {
+          "angka": "4⁰",
+          "kutip": "4⁰"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2⁻³",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4⁰",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa nilai jumlah keduanya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "nilai = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: pangkat minus dibalik. Dua pangkat minus tiga sama dengan satu per dua pangkat tiga.",
+      "tulis": [
+       {
+        "label": "① Balik",
+        "teks": "2⁻³ = 1/2³",
+        "dari": [
+         {
+          "angka": "2⁻³",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "1/2³",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dua pangkat tiga adalah delapan. Jadi hasilnya satu per delapan.",
+      "tulis": [
+       {
+        "label": "② Hitung",
+        "teks": "1/2³ = 1/8",
+        "dari": [
+         {
+          "angka": "1/2³",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "1/8",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: empat pangkat nol sama dengan satu.",
+      "tulis": [
+       {
+        "label": "③ Pangkat nol",
+        "teks": "4⁰ = 1",
+        "dari": [
+         {
+          "angka": "4⁰",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: samakan penyebutnya. Satu sama dengan delapan per delapan.",
+      "tulis": [
+       {
+        "label": "④ Samakan",
+        "teks": "1 = 8/8",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "8/8",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: jumlahkan. Satu per delapan ditambah delapan per delapan sama dengan sembilan per delapan.",
+      "tulis": [
+       {
+        "label": "⑤ Jumlah",
+        "teks": "1/8 + 8/8 = 9/8",
+        "dari": [
+         {
+          "angka": "1/8",
+          "hasil": "h2"
+         },
+         {
+          "angka": "8/8",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "9/8",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilainya sembilan per delapan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "nilai = 9/8",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9/8",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, minus tujuh. Ini muncul kalau dua pangkat minus tiga dianggap minus delapan."
+     },
+     {
+      "narasi": "Padahal pangkat minus tidak membuat hasilnya negatif.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "2⁻³ bukan −8"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sembilan per delapan, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "1/8 + 1 = 9/8"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, satu per delapan. Ini muncul kalau empat pangkat nol dianggap nol. Padahal hasilnya satu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4⁰ = 1, bukan 0"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tujuh per enam. Ini muncul kalau dua pangkat tiga dihitung dua kali tiga."
+     },
+     {
+      "narasi": "Padahal dua pangkat tiga berarti dua dikali dua dikali dua.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "2³ = 8, bukan 2 × 3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Nol bukan nol, minus bukan negatif",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira bilangan berpangkat nol hasilnya nol. Padahal hasilnya selalu satu.",
+      "tulis": [
+       {
+        "teks": "✗ 4⁰ = 0",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4⁰",
+          "kutip": "4⁰"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 4⁰ = 1",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4⁰",
+          "kutip": "4⁰"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira pangkat minus membuat hasilnya negatif. Pangkat minus berarti kebalikan, bukan tanda minus pada hasil.",
+      "tulis": [
+       {
+        "teks": "✗ 2⁻³ = −8",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2⁻³",
+          "kutip": "2⁻³"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 2⁻³ = 1/2³ = 1/8",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2⁻³",
+          "kutip": "2⁻³"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Ubah pangkat, lalu jumlahkan",
+    "narasi": "Jadi jawabannya B, sembilan per delapan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pangkat nol dan pangkat negatif. Tipsnya, pangkat nol hasilnya satu, pangkat minus dibalik, lalu jumlahkan dengan penyebut yang sama.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 9/8",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "9/8",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: pangkat nol dan pangkat negatif",
+       {
+        "teks": "Tips: a⁰ = 1, a⁻ⁿ = 1/aⁿ, samakan penyebut",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

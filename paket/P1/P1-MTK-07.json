@@ -59,7 +59,7 @@
     "narasi": "Kita ingat dulu syarat fungsi.",
     "butir": [
      {
-      "narasi": "Panah menunjukkan kegiatan yang dipilih setiap siswa. Siswa ada di himpunan A, jadi yang kita periksa adalah panah dari anggota A.",
+      "narasi": "Panah menunjukkan kegiatan yang dipilih setiap siswa.",
       "tanda": [
        {
         "kutip": "Panah menunjukkan kegiatan yang dipilih setiap siswa.",
@@ -79,7 +79,10 @@
         "alat": "sorot",
         "label": "CEK ANGGOTA A"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Siswa ada di himpunan A, jadi yang kita periksa adalah panah dari anggota A.",
       "tulis": [
        {
         "teks": "FUNGSI = tiap anggota A tepat 1 panah",
@@ -255,19 +258,24 @@
       ]
      },
      {
-      "narasi": "Ani ke Voli, Budi ke Tari, dan Dedi ke Voli, masing-masing satu panah. Tapi Citra punya dua panah, ke Musik dan ke Catur.",
+      "narasi": "Ani ke Voli, Budi ke Tari, dan Dedi ke Voli, masing-masing satu panah.",
+      "tulis": [
+       "Ani→Voli · Budi→Tari · Dedi→Voli"
+      ]
+     },
+     {
+      "narasi": "Tapi Citra punya dua panah, ke Musik dan ke Catur.",
+      "tulis": [
+       {
+        "teks": "Citra→Musik dan Citra→Catur ✗",
+        "warna": "merah"
+       }
+      ],
       "tanda": [
        {
         "svg": "d3-citra",
         "alat": "lingkar",
         "label": "2 PANAH",
-        "warna": "merah"
-       }
-      ],
-      "tulis": [
-       "Ani→Voli · Budi→Tari · Dedi→Voli",
-       {
-        "teks": "Citra→Musik dan Citra→Catur ✗",
         "warna": "merah"
        }
       ]

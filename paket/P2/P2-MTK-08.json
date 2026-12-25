@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-08",
  "paket": 2,
  "mapel": "Matematika",
@@ -104,12 +104,12 @@
    {
     "jenis": "hitung",
     "judul": "Baca grafiknya",
-    "langkah": "Grafik",
+    "langkah": "Hitung",
     "ringkas": "Cari tabungan awal dan kenaikan",
     "narasi": "Sekarang kita baca grafiknya.",
     "butir": [
      {
-      "narasi": "Pada minggu nol, tabungannya seratus lima puluh ribu rupiah. Itu tabungan awal Teguh.",
+      "narasi": "Kita tulis dulu yang diketahui dari grafik. Pada minggu nol, tabungannya seratus lima puluh ribu rupiah. Itu tabungan awal.",
       "tanda": [
        {
         "svg": "titik-0",
@@ -118,11 +118,25 @@
        }
       ],
       "tulis": [
-       "Minggu 0: 150.000"
+       {
+        "label": "Diketahui",
+        "teks": "0 minggu → 150.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "150.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Pada minggu kedua, tabungannya dua ratus sepuluh ribu rupiah. Dalam dua minggu, tabungan naik enam puluh ribu rupiah.",
+      "narasi": "Pada minggu kedua, tabungannya dua ratus sepuluh ribu rupiah.",
       "tanda": [
        {
         "svg": "titik-2",
@@ -131,46 +145,123 @@
        }
       ],
       "tulis": [
-       "Minggu 2: 210.000",
-       "210.000 − 150.000 = 60.000"
+       {
+        "teks": "2 minggu → 210.000",
+        "dari": [
+         {
+          "angka": "210.000",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "210.000",
+         "id": "d2",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Enam puluh ribu dibagi dua minggu, hasilnya tiga puluh ribu rupiah per minggu.",
+      "narasi": "Yang ditanya: tabungan naik berapa setiap satu minggu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik per minggu = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dari minggu nol ke minggu kedua, tabungan naik dari seratus lima puluh ribu ke dua ratus sepuluh ribu.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "210.000 − 150.000 = 60.000",
+        "dari": [
+         {
+          "angka": "210.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "150.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "60.000",
+         "id": "h1"
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-2",
+        "maju": "maju 2 minggu",
+        "naik": "naik 60.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Naiknya enam puluh ribu."
+     },
+     {
+      "narasi": "Langkah dua: itu untuk dua minggu. Untuk satu minggu, bagi dua. Hasilnya tiga puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Per minggu",
+        "teks": "60.000 : 2 = 30.000",
+        "dari": [
+         {
+          "angka": "60.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "30.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, tabungan naik tiga puluh ribu rupiah setiap minggu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 30.000 per minggu",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, naik per minggu ini disebut gradien.",
       "tanda": [
        {
         "svg": "garis",
         "alat": "sorot",
-        "label": "NAIK TETAP"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "60.000 : 2 = 30.000 per minggu",
-        "warna": "biru"
+        "label": "FUNGSI LINEAR"
        }
       ]
      },
      {
-      "narasi": "Rumusnya: tabungan sama dengan seratus lima puluh ribu ditambah tiga puluh ribu kali banyak minggu.",
+      "narasi": "Jadi fungsinya: f x sama dengan tiga puluh ribu x tambah seratus lima puluh ribu.",
       "tulis": [
        {
-        "teks": "Tabungan = 150.000 + 30.000 × minggu",
-        "warna": "hijau"
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "30.000 = gradien → f(x) = 30.000x + 150.000"
        }
-      ]
-     },
-     {
-      "narasi": "Kita cek rumusnya di minggu keempat. Seratus lima puluh ribu ditambah seratus dua puluh ribu sama dengan dua ratus tujuh puluh ribu. Cocok dengan titik di grafik.",
-      "tanda": [
-       {
-        "svg": "titik-4",
-        "alat": "lingkar",
-        "label": "CEK 270.000"
-       }
-      ],
-      "tulis": [
-       "150.000 + 30.000 × 4 = 270.000 ✓"
       ]
      }
     ]
@@ -186,7 +277,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: apakah kenaikan tiap minggu memang tiga puluh ribu rupiah?",
+      "narasi": "Yang kita cek: apakah tabungan naik tiga puluh ribu rupiah setiap minggu?",
       "tanda": [
        {
         "pernyataan": 1,
@@ -195,33 +286,54 @@
       ]
      },
      {
-      "narasi": "Dari grafik, dalam dua minggu tabungan naik dari seratus lima puluh ribu menjadi dua ratus sepuluh ribu. Naik enam puluh ribu, jadi tiga puluh ribu tiap minggu.",
-      "tanda": [
-       {
-        "svg": "titik-0",
-        "alat": "lingkar",
-        "label": "AWAL"
-       },
-       {
-        "svg": "titik-2",
-        "alat": "lingkar",
-        "label": "MINGGU 2"
-       }
-      ],
+      "narasi": "Dari langkah tadi, kita tahu tabungan naik tiga puluh ribu rupiah setiap minggu.",
       "tulis": [
        {
-        "teks": "(210.000 − 150.000) : 2 = 30.000 ✓",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "naik per minggu = 30.000",
+        "hasil": {
+         "angka": "30.000",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan satu: benar.",
+      "narasi": "Pernyataan bilang naiknya tiga puluh ribu per minggu. Benarkah?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik per minggu = 30.000 ?",
+        "dari": [
+         {
+          "angka": "30.000",
+          "kutip": "Rp30.000,00"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan. Jadi pernyataan satu: benar.",
       "tanda": [
        {
         "jawab": 1,
         "label": "Benar",
         "catatan": "naik 30.000 per minggu"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 30.000 per minggu → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30.000",
+          "hasil": "d1"
+         }
+        ]
        }
       ]
      }
@@ -238,7 +350,7 @@
     },
     "butir": [
      {
-      "narasi": "Yang kita cek: berapa tabungan Teguh pada minggu kesepuluh menurut rumus?",
+      "narasi": "Yang kita cek: berapa tabungan Teguh pada minggu kesepuluh?",
       "tanda": [
        {
         "pernyataan": 2,
@@ -247,29 +359,128 @@
       ]
      },
      {
-      "narasi": "Teguh terus menabung dengan cara yang sama, jadi rumusnya tetap berlaku. Tiga puluh ribu kali sepuluh sama dengan tiga ratus ribu. Ditambah tabungan awal, hasilnya empat ratus lima puluh ribu.",
+      "narasi": "Diketahui: tabungan awal seratus lima puluh ribu, dan naik tiga puluh ribu tiap minggu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "awal = 150.000 ; naik per minggu = 30.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "150.000",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "30.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Teguh terus menabung dengan cara yang sama.",
       "tanda": [
        {
         "kutip": "Teguh akan terus menabung dengan cara yang sama setiap minggu.",
         "alat": "stabilo",
         "label": "POLA SAMA"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Ditanya: berapa tabungan pada minggu kesepuluh?",
       "tulis": [
-       "30.000 × 10 = 300.000",
        {
-        "teks": "150.000 + 300.000 = 450.000 ✓",
-        "warna": "hijau"
+        "label": "Ditanya",
+        "teks": "tabungan minggu ke-10 = … ?",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "minggu ke-10"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "d3",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan dua: benar.",
+      "narasi": "Langkah satu: hitung kenaikan selama sepuluh minggu. Tiga puluh ribu kali sepuluh sama dengan tiga ratus ribu.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "30.000 × 10 = 300.000",
+        "dari": [
+         {
+          "angka": "30.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "10",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "300.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan tabungan awal. Seratus lima puluh ribu ditambah tiga ratus ribu sama dengan empat ratus lima puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Total",
+        "teks": "150.000 + 300.000 = 450.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "300.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "450.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan. Jadi pernyataan dua: benar.",
       "tanda": [
        {
         "jawab": 2,
         "label": "Benar",
         "catatan": "hasilnya 450.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tabungan = 450.000 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "450.000",
+          "hasil": "h2"
+         }
+        ]
        }
       ]
      }
@@ -295,7 +506,7 @@
       ]
      },
      {
-      "narasi": "Tiga puluh ribu kali dua belas sama dengan tiga ratus enam puluh ribu. Ditambah tabungan awal, hasilnya lima ratus sepuluh ribu rupiah.",
+      "narasi": "Data ini masih sama seperti tadi.",
       "tanda": [
        {
         "svg": "garis",
@@ -304,30 +515,121 @@
        }
       ],
       "tulis": [
-       "30.000 × 12 = 360.000",
-       "150.000 + 360.000 = 510.000"
-      ]
-     },
-     {
-      "narasi": "Lima ratus sepuluh ribu tidak sama dengan enam ratus ribu. Enam ratus ribu baru tercapai pada minggu kelima belas.",
-      "tulis": [
        {
-        "teks": "510.000 ≠ 600.000 ✗",
-        "warna": "merah"
+        "label": "Diketahui",
+        "teks": "awal = 150.000 ; naik per minggu = 30.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "150.000",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "30.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
        },
        {
-        "teks": "(600.000 − 150.000) : 30.000 = 15 minggu",
-        "warna": "biru"
+        "label": "Ditanya",
+        "teks": "tabungan minggu ke-12 = … ?",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "minggu ke-12"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d3",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Jadi pernyataan tiga: salah.",
+      "narasi": "Langkah satu: hitung kenaikan selama dua belas minggu."
+     },
+     {
+      "narasi": "Tiga puluh ribu kali dua belas sama dengan tiga ratus enam puluh ribu.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "30.000 × 12 = 360.000",
+        "dari": [
+         {
+          "angka": "30.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "12",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "360.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan tabungan awal."
+     },
+     {
+      "narasi": "Seratus lima puluh ribu ditambah tiga ratus enam puluh ribu sama dengan lima ratus sepuluh ribu.",
+      "tulis": [
+       {
+        "label": "② Total",
+        "teks": "150.000 + 360.000 = 510.000",
+        "dari": [
+         {
+          "angka": "150.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "360.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "510.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima ratus sepuluh ribu tidak sama dengan enam ratus ribu. Jadi pernyataan tiga: salah.",
       "tanda": [
        {
         "jawab": 3,
         "label": "Salah",
         "catatan": "minggu ke-12: 510.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "510.000 ≠ 600.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "510.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "600.000",
+          "kutip": "Rp600.000,00"
+         }
+        ]
        }
       ]
      }
@@ -350,10 +652,19 @@
       ]
      },
      {
-      "narasi": "Yang benar, kurangi dulu tabungan awal, baru bagi dengan kenaikan per minggu.",
+      "narasi": "Yang benar, kurangi dulu tabungan awal.",
       "tulis": [
        {
-        "teks": "✓ (600.000 − 150.000) : 30.000 = 15 minggu",
+        "teks": "✓ 600.000 − 150.000 = 450.000",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Baru bagi dengan kenaikan per minggu. Enam ratus ribu baru tercapai pada minggu kelima belas.",
+      "tulis": [
+       {
+        "teks": "✓ 450.000 : 30.000 = 15 minggu",
         "warna": "hijau"
        }
       ]
@@ -364,11 +675,11 @@
     "jenis": "jawab",
     "judul": "Jawaban",
     "langkah": "Jawaban",
-    "ringkas": "Cari rumusnya dulu",
+    "ringkas": "Cari awal dan kenaikan",
     "narasi": "Jadi jawabannya: benar, benar, salah.",
     "butir": [
      {
-      "narasi": "Konsepnya fungsi linear dari grafik. Tipsnya, cari titik awal dan kenaikan tiap minggu, lalu tulis rumusnya.",
+      "narasi": "Konsepnya fungsi linear dari grafik. Tipsnya, cari tabungan awal dan kenaikan tiap minggu, lalu hitung langkah demi langkah.",
       "tulis": [
        {
         "teks": "Jawaban: B · B · S",

@@ -1,0 +1,927 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-24",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 24,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Tidak Mungkin",
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "judul": "Lilin Aromaterapi Limas",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Hendra dari Bengkulu dan Salsa dari Jambi membuat lilin aromaterapi berbentuk limas. Mereka memakai dua jenis cetakan seperti pada gambar. Alas kedua cetakan berbentuk persegi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"limas-kecil\"><polygon points=\"130,300 270,300 310,250 220,60\" fill=\"#fde9c8\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"220\" y1=\"60\" x2=\"130\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"220\" y1=\"60\" x2=\"270\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><path d=\"M130 300 L170 250 L310 250 M170 250 L220 60\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/></g><line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"275\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text id=\"nama-kecil\" x=\"220\" y=\"40\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Cetakan kecil</text><g id=\"limas-besar\"><polygon points=\"500,300 760,300 800,250 650,60\" fill=\"#fde9c8\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"650\" y1=\"60\" x2=\"500\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><line x1=\"650\" y1=\"60\" x2=\"760\" y2=\"300\" stroke=\"#92400e\" stroke-width=\"3\"/><path d=\"M500 300 L540 250 L800 250 M540 250 L650 60\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/></g><line x1=\"650\" y1=\"60\" x2=\"650\" y2=\"275\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text id=\"nama-besar\" x=\"650\" y=\"40\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Cetakan besar</text><text id=\"alas-kecil\" x=\"220\" y=\"345\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">sisi alas 6 cm</text><text id=\"tinggi-kecil\" x=\"220\" y=\"390\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">tinggi 10 cm</text><text id=\"alas-besar\" x=\"650\" y=\"345\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">sisi alas 12 cm</text><text id=\"tinggi-besar\" x=\"650\" y=\"390\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">tinggi 10 cm</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tersedia 3 liter cairan lilin. Setiap cetakan diisi sampai penuh dan boleh dipakai berulang. Satu kali pengisian penuh menghasilkan satu lilin. Tidak ada cairan yang tumpah atau menyusut."
+   }
+  ],
+  "pertanyaan": "Salsa ingin menghabiskan semua cairan lilin. Ia boleh memakai satu jenis cetakan atau keduanya. Tentukan Mungkin atau Tidak Mungkin untuk setiap pernyataan berikut!",
+  "pernyataan": [
+   "Semua cairan habis dan banyak lilin kecil yang dibuat adalah bilangan genap.",
+   "Semua cairan habis menjadi tepat 16 lilin.",
+   "Semua cairan habis dan banyak lilin besar dua kali banyak lilin kecil."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Arti kedua label",
+    "narasi": "Kita pahami dulu arti kedua label.",
+    "butir": [
+     {
+      "narasi": "Mungkin berarti ada minimal satu cara yang memenuhi semua syarat. Tidak mungkin berarti semua cara gagal.",
+      "tulis": [
+       "MUNGKIN = ada minimal 1 cara",
+       "TIDAK MUNGKIN = semua cara gagal"
+      ]
+     },
+     {
+      "narasi": "Semua cairan harus habis, dan setiap cetakan harus terisi penuh. Jadi banyak lilin berupa bilangan cacah.",
+      "tanda": [
+       {
+        "kutip": "menghabiskan semua cairan lilin",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "diisi sampai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume limas kecil",
+    "langkah": "Hitung",
+    "ringkas": "Volume cetakan kecil",
+    "narasi": "Kita cari volume cetakan kecil.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, sisi alas enam sentimeter dan tinggi sepuluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "alas-kecil",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "tinggi-kecil",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi = 6 ; tinggi = 10",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "alas-kecil"
+         },
+         {
+          "angka": "10",
+          "svg": "tinggi-kecil"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "s",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "t",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu cetakan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume kecil = … cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil"
+      }
+     },
+     {
+      "narasi": "Volume limas adalah sepertiga dikali luas alas dikali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅓ × luas alas × tinggi"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil"
+      }
+     },
+     {
+      "narasi": "Alasnya persegi. Luas alasnya enam dikali enam, yaitu tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "① Alas",
+        "teks": "6 × 6 = 36",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "s"
+         },
+         {
+          "angka": "6",
+          "hasil": "s"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas alas dikali tinggi menghasilkan tiga ratus enam puluh.",
+      "tulis": [
+       {
+        "label": "② Kali",
+        "teks": "36 × 10 = 360",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "a"
+         },
+         {
+          "angka": "10",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "360",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dibagi tiga. Volume cetakan kecil adalah seratus dua puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "360 : 3 = 120",
+        "dari": [
+         {
+          "angka": "360",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume satu cetakan kecil adalah seratus dua puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V kecil = 120 cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan kecil",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume limas besar",
+    "langkah": "Hitung",
+    "ringkas": "Volume cetakan besar",
+    "narasi": "Kita cari volume cetakan besar.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, sisi alas dua belas sentimeter dan tinggi sepuluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "alas-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "tinggi-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi = 12 ; tinggi = 10",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "10",
+          "svg": "tinggi-besar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "s",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "t",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar"
+      }
+     },
+     {
+      "narasi": "Yang ditanya, volume satu cetakan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume besar = … cm³ ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar"
+      }
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = ⅓ × luas alas × tinggi"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar"
+      }
+     },
+     {
+      "narasi": "Alasnya persegi. Luas alasnya dua belas dikali dua belas, yaitu seratus empat puluh empat.",
+      "tulis": [
+       {
+        "label": "① Alas",
+        "teks": "12 × 12 = 144",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "s"
+         },
+         {
+          "angka": "12",
+          "hasil": "s"
+         }
+        ],
+        "hasil": {
+         "angka": "144",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas alas dikali tinggi menghasilkan seribu empat ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "② Kali",
+        "teks": "144 × 10 = 1.440",
+        "dari": [
+         {
+          "angka": "144",
+          "hasil": "a"
+         },
+         {
+          "angka": "10",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "1.440",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dibagi tiga. Volume cetakan besar adalah empat ratus delapan puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "1.440 : 3 = 480",
+        "dari": [
+         {
+          "angka": "1.440",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "480",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume satu cetakan besar adalah empat ratus delapan puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V besar = 480 cm³",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "480",
+          "hasil": "v"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 12,
+       "t": 10,
+       "satuan": "cm",
+       "nama": "Cetakan besar",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Sederhanakan",
+    "langkah": "Hitung",
+    "ringkas": "Satu besar, empat kecil",
+    "narasi": "Sekarang kita sederhanakan persediaannya.",
+    "butir": [
+     {
+      "narasi": "Tiga liter sama dengan tiga ribu sentimeter kubik.",
+      "tanda": [
+       {
+        "kutip": "3 liter",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Ubah",
+        "teks": "3 × 1.000 = 3.000",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "3.000",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Persediaan itu setara dengan dua puluh lima lilin kecil.",
+      "tulis": [
+       {
+        "label": "② Setara",
+        "teks": "3.000 : 120 = 25",
+        "dari": [
+         {
+          "angka": "3.000",
+          "hasil": "c"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "n"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu lilin besar setara dengan empat lilin kecil.",
+      "tulis": [
+       {
+        "label": "③ Banding",
+        "teks": "480 : 120 = 4",
+        "hasil": {
+         "angka": "4",
+         "id": "r"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Artinya, lilin kecil ditambah empat kali lilin besar harus sama dengan dua puluh lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kecil + 4 × besar = 25",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "r"
+         },
+         {
+          "angka": "25",
+          "hasil": "n"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Daftar semua kasus",
+    "langkah": "Kasus",
+    "ringkas": "Tujuh kemungkinan saja",
+    "narasi": "Kita daftar semua kemungkinan.",
+    "butir": [
+     {
+      "narasi": "Lilin besar paling banyak enam, karena tujuh lilin besar setara dua puluh delapan lilin kecil. Itu sudah melebihi persediaan.",
+      "tulis": [
+       {
+        "label": "① Batas",
+        "teks": "7 × 4 = 28 > 25"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar nol, lilin kecilnya dua puluh lima. Setiap tambah satu lilin besar, lilin kecil berkurang empat.",
+      "tulis": [
+       {
+        "teks": "besar 0 → kecil 25"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar satu, lilin kecilnya dua puluh satu.",
+      "tulis": [
+       {
+        "teks": "besar 1 → kecil 21"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar dua, lilin kecilnya tujuh belas.",
+      "tulis": [
+       {
+        "teks": "besar 2 → kecil 17"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar tiga, lilin kecilnya tiga belas.",
+      "tulis": [
+       {
+        "teks": "besar 3 → kecil 13"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar empat, lilin kecilnya sembilan.",
+      "tulis": [
+       {
+        "teks": "besar 4 → kecil 9"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar lima, lilin kecilnya lima.",
+      "tulis": [
+       {
+        "teks": "besar 5 → kecil 5"
+       }
+      ]
+     },
+     {
+      "narasi": "Jika lilin besar enam, lilin kecilnya satu.",
+      "tulis": [
+       {
+        "teks": "besar 6 → kecil 1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Lilin kecil genap?",
+    "langkah": "P1",
+    "ringkas": "Cek pernyataan satu",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Adakah cara dengan banyak lilin kecil genap?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat semua kasus. Banyak lilin kecilnya selalu ganjil.",
+      "tulis": [
+       {
+        "label": "① Cek",
+        "teks": "kecil: 25, 21, 17, 13, 9, 5, 1"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya, empat kali lilin besar selalu genap. Dua puluh lima dikurangi bilangan genap pasti ganjil.",
+      "tulis": [
+       {
+        "label": "② Alasan",
+        "teks": "25 − genap = ganjil"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada satu pun yang genap. Pernyataan satu tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Mungkin",
+        "catatan": "lilin kecil selalu ganjil"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tidak ada yang genap",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Tepat enam belas lilin?",
+    "langkah": "P2",
+    "ringkas": "Cek pernyataan dua",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah semua cairan menjadi tepat enam belas lilin?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari daftar, ambil tiga lilin besar dan tiga belas lilin kecil. Jumlahnya enam belas.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "13 + 3 = 16",
+        "dari": [
+         {
+          "angka": "16",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cek isinya. Tiga belas lilin kecil memakai seribu lima ratus enam puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "② Kecil",
+        "teks": "13 × 120 = 1.560",
+        "hasil": {
+         "angka": "1.560",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga lilin besar memakai seribu empat ratus empat puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "③ Besar",
+        "teks": "3 × 480 = 1.440",
+        "hasil": {
+         "angka": "1.440",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya tiga ribu sentimeter kubik, tepat habis.",
+      "tulis": [
+       {
+        "label": "④ Total",
+        "teks": "1.560 + 1.440 = 3.000",
+        "dari": [
+         {
+          "angka": "1.560",
+          "hasil": "k"
+         },
+         {
+          "angka": "1.440",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Semua syarat terpenuhi. Pernyataan dua mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Mungkin",
+        "catatan": "13 kecil, 3 besar"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "13 kecil dan 3 besar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Besar dua kali kecil?",
+    "langkah": "P3",
+    "ringkas": "Cek pernyataan tiga",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah lilin besar sebanyak dua kali lilin kecil?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Misalkan lilin kecil ada satu kelompok. Maka lilin besar ada dua kelompok yang sama banyak.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "besar = 2 × kecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu paket berisi satu lilin kecil dan dua lilin besar. Dua lilin besar setara delapan lilin kecil.",
+      "tulis": [
+       {
+        "label": "① Tukar",
+        "teks": "2 × 4 = 8",
+        "hasil": {
+         "angka": "8",
+         "id": "x"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi satu paket setara sembilan lilin kecil.",
+      "tulis": [
+       {
+        "label": "② Paket",
+        "teks": "1 + 8 = 9",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "x"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "y"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang dua puluh lima dibagi sembilan. Hasilnya dua, masih bersisa tujuh.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "25 : 9 = 2 sisa 7",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "y"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak paket tidak bisa bulat. Pernyataan tiga tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Mungkin",
+        "catatan": "25 bukan kelipatan 9"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "25 bukan kelipatan 9",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "y"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek semua syarat",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menganggap tidak mungkin hanya karena satu percobaan gagal. Semua kasus harus diperiksa.",
+      "tulis": [
+       {
+        "teks": "✗ coba 1 kasus lalu menyerah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ periksa semua 7 kasus",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya melihat totalnya habis, tetapi lupa syarat tambahan pada pernyataan.",
+      "tulis": [
+       {
+        "teks": "✗ cukup cairan habis",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ habis dan syarat terpenuhi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tidak, mungkin, tidak",
+    "narasi": "Jadi jawabannya tidak mungkin, mungkin, tidak mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume limas dan pembagian isi. Tipsnya, nyatakan semua dalam lilin kecil, lalu daftar semua kasus.",
+      "tulis": [
+       "Jawaban: Tidak Mungkin, Mungkin, Tidak Mungkin",
+       "Konsep: volume limas dan pembagian isi",
+       {
+        "teks": "Tips: 1 besar = 4 kecil, daftar kasusnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

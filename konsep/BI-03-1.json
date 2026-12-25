@@ -1,0 +1,214 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-03-1",
+ "materi": "BI-03",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Informasi Tersurat",
+ "sub": "jawabannya tertulis di teks",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Informasi Tersurat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tersurat artinya tertulis jelas di teks. Cocokkan kata kunci pertanyaan dengan kalimatnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dulu sabut kelapa di Desa Muara dibuang begitu saja. Kini warga mengolahnya menjadi keset. Sabut dijemur dua hari, lalu dipintal dengan alat kayu. Keset sabut berguna untuk membersihkan alas kaki karena seratnya kasar. Satu keset dijual Rp25.000."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertanyaan: Apa kegunaan keset sabut?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Informasi tersurat",
+    "langkah": "Mulai",
+    "ringkas": "Tidak perlu ditebak",
+    "narasi": "Jawabannya sudah tertulis. Tinggal tahu cara mencarinya.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Cocokkan kata kunci",
+    "narasi": "Caranya tiga langkah.",
+    "butir": [
+     {
+      "narasi": "Baca pertanyaannya dulu, temukan kata kuncinya, lalu cari kalimat yang memuat kata itu.",
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Baca pertanyaan",
+        "Temukan kata kunci",
+        "Cari kalimatnya"
+       ]
+      }
+     },
+     {
+      "narasi": "Kata di teks boleh berbeda asal artinya sama. Kegunaan sama dengan berguna untuk, manfaat, atau fungsi.",
+      "tulis": [
+       {
+        "teks": "kegunaan = berguna untuk = fungsi",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Apa kegunaan keset?",
+    "narasi": "Sekarang kita kerjakan.",
+    "butir": [
+     {
+      "narasi": "Kata kuncinya kegunaan keset.",
+      "tanda": [
+       {
+        "kutip": "kegunaan keset sabut",
+        "alat": "lingkar",
+        "label": "KUNCI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kegunaan",
+        "label": "Kunci"
+       }
+      ]
+     },
+     {
+      "narasi": "Di teks ada kalimat keset sabut berguna untuk.",
+      "tanda": [
+       {
+        "kutip": "Keset sabut berguna untuk",
+        "alat": "stabilo",
+        "label": "COCOK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "berguna untuk …",
+        "label": "Di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Lanjutannya adalah jawabannya: membersihkan alas kaki.",
+      "tanda": [
+       {
+        "kutip": "membersihkan alas kaki",
+        "alat": "garis",
+        "label": "JAWAB"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "membersihkan alas kaki",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Benar, tapi bukan jawabannya",
+    "narasi": "Ini jebakan yang paling sering.",
+    "butir": [
+     {
+      "narasi": "Semua kartu ini ada di teks. Tapi hanya satu yang menjawab pertanyaan kegunaan.",
+      "gerak": {
+       "bentuk": "pilah",
+       "kotak": [
+        "Menjawab hal lain",
+        "Menjawab kegunaan"
+       ],
+       "kartu": [
+        [
+         "dijemur dua hari",
+         0
+        ],
+        [
+         "membersihkan alas kaki",
+         1
+        ],
+        [
+         "dijual Rp25.000",
+         0
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Dijemur dua hari menjawab cara membuat. Harga menjawab pertanyaan berapa. Benar isinya, salah sasarannya.",
+      "tanda": [
+       {
+        "kutip": "dijemur dua hari",
+        "alat": "stabilo",
+        "label": "CARA"
+       },
+       {
+        "kutip": "dijual Rp25.000",
+        "alat": "stabilo",
+        "label": "HARGA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ ada di teks = pasti jawaban",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Cek dua kali",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Tanyakan dua hal: apakah ada di teks, dan apakah menjawab pertanyaannya?",
+      "tulis": [
+       {
+        "teks": "ada di teks?",
+        "warna": "biru"
+       },
+       {
+        "teks": "menjawab pertanyaan?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

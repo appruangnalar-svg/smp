@@ -1,0 +1,334 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-21",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 21,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Merefleksikan pengetahuan baru dari teks dalam kehidupan sehari-hari",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Pengetahuan Baru dari Fabel Tukik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tala dan Gori di Pantai Malam"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam itu pasir pantai bergetar pelan. Dari dua sarang yang berdekatan, tukik-tukik kecil naik ke permukaan. Tala keluar dari sarang di bawah pohon ketapang. Pasir di sarangnya sejuk. Gori keluar dari sarang di tempat terbuka. Pasir di sarangnya hangat karena disinari matahari sepanjang hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Ayo, kita berlomba ke laut!\" seru Gori. \"Aku pasti sampai lebih dulu. Aku tidak perlu bertanya kepada siapa pun.\" Tanpa menoleh, ia merayap ke arah cahaya terang di belakang pantai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tala tidak ikut berlari. Ia diam dan memperhatikan sekelilingnya. \"Tunggu, Gori,\" katanya. \"Cahaya itu datang dari darat. Di sebelah sana permukaan air berkilau karena memantulkan cahaya bulan. Laut pasti ke arah sana.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Kepiting yang kebetulan lewat membenarkan. \"Cahaya terang itu lampu penginapan. Tukik sering tersesat karena mengejarnya. Kalian menetas pada malam hari sebab pasir di siang hari terlalu panas dan banyak pemangsa berkeliaran.\" Ia menambahkan, \"Panas pasir juga memengaruhi kalian. Sarang yang hangat menghasilkan lebih banyak tukik betina, sedangkan sarang yang sejuk menghasilkan lebih banyak tukik jantan. Pasir yang terlalu panas bahkan membuat telur tidak menetas.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gori terdiam. Ia malu, lalu berbalik arah. \"Maaf, tadi aku terlalu yakin pada diriku sendiri,\" katanya. Keduanya merayap bersama menuju ombak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketika ombak pertama menyapu tubuh mereka, Tala tersenyum. \"Memperhatikan dulu tidak membuat kita lambat,\" katanya. \"Justru kita selamat.\""
+   }
+  ],
+  "pertanyaan": "Tentukan benar atau salah setiap pernyataan berikut tentang penerapan pengetahuan dari fabel tersebut dalam kehidupan sehari-hari!",
+  "pernyataan": [
+   "Pemilik penginapan di tepi pantai dapat membantu tukik dengan meredupkan lampu yang menyorot ke pantai saat tukik menetas.",
+   "Penangkar penyu perlu menjaga suhu pasir sarang agar tidak terlalu panas, sebab suhu dapat menggagalkan penetasan dan memengaruhi jumlah tukik jantan dan betina.",
+   "Tukik lebih baik dilepas pada siang hari, sebab pada saat itu pasir dan pemangsa tidak membahayakan tukik."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti Benar dan Salah",
+    "langkah": "Pahami",
+    "ringkas": "Terapkan pengetahuan baru",
+    "narasi": "Soal ini meminta kita menerapkan pengetahuan dari cerita.",
+    "butir": [
+     {
+      "narasi": "Cerita ini memuat pengetahuan baru: tukik bisa tersesat oleh lampu, dan suhu pasir memengaruhi penetasan serta jenis tukik.",
+      "tanda": [
+       {
+        "kutip": "Cahaya terang itu lampu penginapan.",
+        "alat": "stabilo",
+        "label": "LAMPU"
+       },
+       {
+        "kutip": "Panas pasir juga memengaruhi kalian.",
+        "alat": "stabilo",
+        "label": "SUHU PASIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Benar berarti penerapan itu sejalan dengan pengetahuan di cerita. Salah berarti bertentangan atau tidak didukung cerita.",
+      "tulis": [
+       "BENAR = sejalan dengan fakta di cerita",
+       "SALAH = bertentangan / tidak didukung"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Lampu penginapan",
+    "narasi": "Kita mulai dari pernyataan satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: meredupkan lampu yang menyorot ke pantai dapat membantu tukik. Kita cari pengetahuan yang mendasarinya.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Pak Kepiting menyebut cahaya terang dari penginapan membuat tukik sering tersesat. Tukik menetas pada malam hari.",
+      "tanda": [
+       {
+        "kutip": "Tukik sering tersesat karena mengejarnya.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "Kalian menetas pada malam hari",
+        "alat": "stabilo",
+        "label": "MENETAS MALAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau lampu diredupkan, tukik lebih mudah melihat kilau laut. Penerapan ini sejalan dengan cerita.",
+      "tanda": [
+       {
+        "kutip": "permukaan air berkilau karena memantulkan cahaya bulan",
+        "alat": "stabilo",
+        "label": "ARAH LAUT"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "Sejalan dengan fakta lampu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Suhu pasir sarang",
+    "narasi": "Sekarang pernyataan dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: suhu pasir sarang perlu dijaga agar tidak terlalu panas, karena memengaruhi penetasan dan jumlah jantan serta betina.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua hal yang harus dibuktikan."
+     },
+     {
+      "narasi": "Hal pertama: pasir yang terlalu panas membuat telur tidak menetas.",
+      "tanda": [
+       {
+        "kutip": "Pasir yang terlalu panas bahkan membuat telur tidak menetas.",
+        "alat": "stabilo",
+        "label": "PENETASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Hal kedua: sarang hangat menghasilkan lebih banyak betina, sarang sejuk lebih banyak jantan. Jadi suhu memengaruhi jumlah keduanya.",
+      "tanda": [
+       {
+        "kutip": "Sarang yang hangat menghasilkan lebih banyak tukik betina",
+        "alat": "stabilo",
+        "label": "SARANG HANGAT"
+       },
+       {
+        "kutip": "sarang yang sejuk menghasilkan lebih banyak tukik jantan",
+        "alat": "stabilo",
+        "label": "SARANG SEJUK"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: benar, karena kedua hal itu ada di cerita.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "Dua alasan didukung teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Dilepas siang hari?",
+    "narasi": "Terakhir pernyataan tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: tukik lebih baik dilepas pada siang hari karena pasir dan pemangsa tidak membahayakan. Kita cek apa kata cerita.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Cerita menyebut pasir di siang hari terlalu panas dan banyak pemangsa berkeliaran. Itu justru alasan tukik menetas pada malam hari.",
+      "tanda": [
+       {
+        "kutip": "pasir di siang hari terlalu panas dan banyak pemangsa berkeliaran",
+        "alat": "stabilo",
+        "label": "SIANG BERBAHAYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan ini bertentangan dengan cerita.",
+      "tanda": [
+       {
+        "kutip": "Kalian menetas pada malam hari",
+        "alat": "garis",
+        "label": "PILIHAN ALAMI"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Siang panas, banyak pemangsa"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Penerapan harus sejalan",
+    "narasi": "Dua jebakan pada soal penerapan.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira kalimat yang terdengar baik pasti benar. Pernyataan tiga terdengar menolong, tetapi bertentangan dengan cerita.",
+      "tulis": [
+       {
+        "teks": "✗ terdengar menolong → benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan dengan fakta cerita",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengabaikan bagian kalimat. Pernyataan dua punya dua alasan, dan keduanya harus didukung cerita.",
+      "tulis": [
+       {
+        "teks": "✗ cek satu alasan saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek semua bagian kalimat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Benar, Salah",
+    "narasi": "Jadi jawabannya benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan pengetahuan dari teks. Tipsnya, tanyakan apakah penerapan itu sejalan dengan fakta yang ditulis cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Benar · Salah",
+        "warna": "biru"
+       },
+       "Konsep: refleksi pengetahuan dari teks",
+       {
+        "teks": "Tips: cocokkan penerapan dengan fakta cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

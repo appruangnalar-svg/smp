@@ -1,0 +1,780 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-25",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 25,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Diagram Suhu Siang Gorontalo",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yusuf mencatat suhu pagi dan suhu siang di kotanya, Gorontalo, selama enam hari. Hasilnya tampak pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 300\"><text id=\"judul-tabel\" x=\"450\" y=\"38\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Suhu Harian Kota Gorontalo (°C)</text><rect x=\"20\" y=\"60\" width=\"860\" height=\"210\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"130\" x2=\"880\" y2=\"130\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"200\" x2=\"880\" y2=\"200\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"270\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-sen\" x=\"220\" y=\"60\" width=\"110\" height=\"210\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-sel\" x=\"330\" y=\"60\" width=\"110\" height=\"210\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-rab\" x=\"440\" y=\"60\" width=\"110\" height=\"210\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-kam\" x=\"550\" y=\"60\" width=\"110\" height=\"210\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-jum\" x=\"660\" y=\"60\" width=\"110\" height=\"210\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-sab\" x=\"770\" y=\"60\" width=\"110\" height=\"210\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"baris-pagi\" x=\"20\" y=\"130\" width=\"860\" height=\"70\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"baris-siang\" x=\"20\" y=\"200\" width=\"860\" height=\"70\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"30\" y=\"105\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Hari</text><text x=\"30\" y=\"175\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Suhu pagi</text><text x=\"30\" y=\"245\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Suhu siang</text><text x=\"275\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Senin</text><text id=\"p-sen\" x=\"275\" y=\"175\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">24</text><text id=\"s-sen\" x=\"275\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">31</text><text x=\"385\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Selasa</text><text id=\"p-sel\" x=\"385\" y=\"175\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">25</text><text id=\"s-sel\" x=\"385\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">33</text><text x=\"495\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Rabu</text><text id=\"p-rab\" x=\"495\" y=\"175\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">24</text><text id=\"s-rab\" x=\"495\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">32</text><text x=\"605\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Kamis</text><text id=\"p-kam\" x=\"605\" y=\"175\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">26</text><text id=\"s-kam\" x=\"605\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">34</text><text x=\"715\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Jumat</text><text id=\"p-jum\" x=\"715\" y=\"175\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">25</text><text id=\"s-jum\" x=\"715\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">33</text><text x=\"825\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Sabtu</text><text id=\"p-sab\" x=\"825\" y=\"175\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">26</text><text id=\"s-sab\" x=\"825\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">35</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Yusuf ingin membuat diagram garis yang hanya menyajikan suhu siang pada hari-hari ketika suhu siang tepat 8°C lebih tinggi daripada suhu pagi."
+   }
+  ],
+  "pertanyaan": "Diagram garis yang sesuai dengan keinginan Yusuf adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 420\"><g id=\"diagram-a\"><text id=\"judul-a\" x=\"300\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Suhu pagi (°C)</text><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"343\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">22</text><line x1=\"100\" y1=\"315\" x2=\"500\" y2=\"315\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"295\" x2=\"500\" y2=\"295\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"303\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">24</text><line x1=\"100\" y1=\"275\" x2=\"500\" y2=\"275\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"255\" x2=\"500\" y2=\"255\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"263\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">26</text><line x1=\"100\" y1=\"235\" x2=\"500\" y2=\"235\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"215\" x2=\"500\" y2=\"215\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"223\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">28</text><line x1=\"100\" y1=\"195\" x2=\"500\" y2=\"195\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"183\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">30</text><line x1=\"100\" y1=\"155\" x2=\"500\" y2=\"155\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"135\" x2=\"500\" y2=\"135\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"143\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">32</text><line x1=\"100\" y1=\"115\" x2=\"500\" y2=\"115\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"95\" x2=\"500\" y2=\"95\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"103\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">34</text><line x1=\"100\" y1=\"75\" x2=\"500\" y2=\"75\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"55\" x2=\"500\" y2=\"55\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"63\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">36</text><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><polyline points=\"140,275 240,295 340,255 440,275\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"4\"/><circle id=\"a-t0\" cx=\"140\" cy=\"275\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"a-x0\" x=\"140\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Selasa</text><circle id=\"a-t1\" cx=\"240\" cy=\"295\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"a-x1\" x=\"240\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Rabu</text><circle id=\"a-t2\" cx=\"340\" cy=\"255\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"a-x2\" x=\"340\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Kamis</text><circle id=\"a-t3\" cx=\"440\" cy=\"275\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"a-x3\" x=\"440\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Jumat</text><text x=\"300\" y=\"408\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Hari</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 420\"><g id=\"diagram-b\"><text id=\"judul-b\" x=\"300\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Suhu siang (°C)</text><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"343\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">22</text><line x1=\"100\" y1=\"315\" x2=\"500\" y2=\"315\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"295\" x2=\"500\" y2=\"295\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"303\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">24</text><line x1=\"100\" y1=\"275\" x2=\"500\" y2=\"275\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"255\" x2=\"500\" y2=\"255\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"263\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">26</text><line x1=\"100\" y1=\"235\" x2=\"500\" y2=\"235\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"215\" x2=\"500\" y2=\"215\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"223\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">28</text><line x1=\"100\" y1=\"195\" x2=\"500\" y2=\"195\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"183\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">30</text><line x1=\"100\" y1=\"155\" x2=\"500\" y2=\"155\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"135\" x2=\"500\" y2=\"135\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"143\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">32</text><line x1=\"100\" y1=\"115\" x2=\"500\" y2=\"115\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"95\" x2=\"500\" y2=\"95\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"103\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">34</text><line x1=\"100\" y1=\"75\" x2=\"500\" y2=\"75\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"55\" x2=\"500\" y2=\"55\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"63\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">36</text><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><polyline points=\"140,155 240,115 340,135 440,95\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"4\"/><circle id=\"b-t0\" cx=\"140\" cy=\"155\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"b-x0\" x=\"140\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Senin</text><circle id=\"b-t1\" cx=\"240\" cy=\"115\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"b-x1\" x=\"240\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Selasa</text><circle id=\"b-t2\" cx=\"340\" cy=\"135\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"b-x2\" x=\"340\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Rabu</text><circle id=\"b-t3\" cx=\"440\" cy=\"95\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"b-x3\" x=\"440\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Kamis</text><text x=\"300\" y=\"408\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Hari</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 420\"><g id=\"diagram-c\"><text id=\"judul-c\" x=\"300\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Suhu siang (°C)</text><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"343\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">22</text><line x1=\"100\" y1=\"315\" x2=\"500\" y2=\"315\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"295\" x2=\"500\" y2=\"295\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"303\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">24</text><line x1=\"100\" y1=\"275\" x2=\"500\" y2=\"275\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"255\" x2=\"500\" y2=\"255\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"263\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">26</text><line x1=\"100\" y1=\"235\" x2=\"500\" y2=\"235\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"215\" x2=\"500\" y2=\"215\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"223\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">28</text><line x1=\"100\" y1=\"195\" x2=\"500\" y2=\"195\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"183\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">30</text><line x1=\"100\" y1=\"155\" x2=\"500\" y2=\"155\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"135\" x2=\"500\" y2=\"135\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"143\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">32</text><line x1=\"100\" y1=\"115\" x2=\"500\" y2=\"115\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"95\" x2=\"500\" y2=\"95\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"103\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">34</text><line x1=\"100\" y1=\"75\" x2=\"500\" y2=\"75\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"55\" x2=\"500\" y2=\"55\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"63\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">36</text><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><polyline points=\"140,115 240,95 340,135 440,115\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"4\"/><circle id=\"c-t0\" cx=\"140\" cy=\"115\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"c-x0\" x=\"140\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Selasa</text><circle id=\"c-t1\" cx=\"240\" cy=\"95\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"c-x1\" x=\"240\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Rabu</text><circle id=\"c-t2\" cx=\"340\" cy=\"135\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"c-x2\" x=\"340\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Kamis</text><circle id=\"c-t3\" cx=\"440\" cy=\"115\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"c-x3\" x=\"440\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Jumat</text><text x=\"300\" y=\"408\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Hari</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 420\"><g id=\"diagram-d\"><text id=\"judul-d\" x=\"300\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Suhu siang (°C)</text><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"343\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">22</text><line x1=\"100\" y1=\"315\" x2=\"500\" y2=\"315\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"295\" x2=\"500\" y2=\"295\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"303\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">24</text><line x1=\"100\" y1=\"275\" x2=\"500\" y2=\"275\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"255\" x2=\"500\" y2=\"255\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"263\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">26</text><line x1=\"100\" y1=\"235\" x2=\"500\" y2=\"235\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"215\" x2=\"500\" y2=\"215\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"223\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">28</text><line x1=\"100\" y1=\"195\" x2=\"500\" y2=\"195\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"183\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">30</text><line x1=\"100\" y1=\"155\" x2=\"500\" y2=\"155\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"135\" x2=\"500\" y2=\"135\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"143\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">32</text><line x1=\"100\" y1=\"115\" x2=\"500\" y2=\"115\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"95\" x2=\"500\" y2=\"95\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"103\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">34</text><line x1=\"100\" y1=\"75\" x2=\"500\" y2=\"75\" stroke=\"#dddddd\" stroke-width=\"1\"/><line x1=\"100\" y1=\"55\" x2=\"500\" y2=\"55\" stroke=\"#dddddd\" stroke-width=\"1\"/><text x=\"90\" y=\"63\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">36</text><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"100\" y1=\"335\" x2=\"500\" y2=\"335\" stroke=\"#333\" stroke-width=\"2\"/><polyline points=\"140,115 240,135 340,95 440,115\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"4\"/><circle id=\"d-t0\" cx=\"140\" cy=\"115\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"d-x0\" x=\"140\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Selasa</text><circle id=\"d-t1\" cx=\"240\" cy=\"135\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"d-x1\" x=\"240\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Rabu</text><circle id=\"d-t2\" cx=\"340\" cy=\"95\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"d-x2\" x=\"340\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Kamis</text><circle id=\"d-t3\" cx=\"440\" cy=\"115\" r=\"8\" fill=\"#1f5fa8\"/><text id=\"d-x3\" x=\"440\" y=\"368\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Jumat</text><text x=\"300\" y=\"408\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">Hari</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca soal dan tabelnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diminta",
+    "langkah": "Pahami",
+    "ringkas": "Pilih data, lalu hari",
+    "narasi": "Kita lihat dulu keinginan Yusuf.",
+    "butir": [
+     {
+      "narasi": "Yusuf mencatat suhu pagi dan suhu siang di Gorontalo. Ia hanya ingin menyajikan suhu siang pada diagram, bukan suhu pagi.",
+      "tanda": [
+       {
+        "kutip": "hanya menyajikan suhu siang",
+        "alat": "stabilo",
+        "label": "DATA DIPLOT"
+       }
+      ]
+     },
+     {
+      "narasi": "Tetapi tidak semua hari ikut digambar. Hanya hari ketika suhu siang lebih tinggi delapan derajat daripada suhu pagi.",
+      "tanda": [
+       {
+        "kutip": "tepat 8°C lebih tinggi daripada suhu pagi",
+        "alat": "garis",
+        "label": "SYARAT HARI"
+       }
+      ],
+      "tulis": [
+       "Diagram = suhu siang saja",
+       "Hari = yang selisihnya sesuai syarat"
+      ]
+     },
+     {
+      "narasi": "Rencananya ada dua tahap. Pertama, cari hari yang memenuhi syarat. Kedua, gambar suhu siang pada hari-hari itu.",
+      "tanda": [
+       {
+        "svg": "baris-pagi",
+        "alat": "sorot",
+        "label": "PAGI"
+       },
+       {
+        "svg": "baris-siang",
+        "alat": "sorot",
+        "label": "SIANG"
+       }
+      ],
+      "tulis": [
+       "Rencana: ① cari hari ② gambar siang"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari hari yang pas",
+    "langkah": "Hitung",
+    "ringkas": "Selisih siang dan pagi",
+    "narasi": "Kita hitung selisih suhu siang dan pagi tiap hari.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: selisih suhu yang diminta adalah delapan derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "selisih syarat = 8",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8°C"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: hari mana saja yang selisihnya pas?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "hari yang selisihnya pas = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Senin. Suhu siang tiga puluh satu, suhu pagi dua puluh empat. Selisihnya tujuh, belum delapan.",
+      "tanda": [
+       {
+        "svg": "kol-sen",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Senin",
+        "teks": "31 − 24 = 7",
+        "dari": [
+         {
+          "angka": "31",
+          "svg": "s-sen"
+         },
+         {
+          "angka": "24",
+          "svg": "p-sen"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selasa. Tiga puluh tiga dikurangi dua puluh lima sama dengan delapan. Pas.",
+      "tanda": [
+       {
+        "svg": "kol-sel",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Selasa",
+        "teks": "33 − 25 = 8",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "s-sel"
+         },
+         {
+          "angka": "25",
+          "svg": "p-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rabu. Tiga puluh dua dikurangi dua puluh empat sama dengan delapan. Pas.",
+      "tanda": [
+       {
+        "svg": "kol-rab",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Rabu",
+        "teks": "32 − 24 = 8",
+        "dari": [
+         {
+          "angka": "32",
+          "svg": "s-rab"
+         },
+         {
+          "angka": "24",
+          "svg": "p-rab"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kamis. Tiga puluh empat dikurangi dua puluh enam sama dengan delapan. Pas.",
+      "tanda": [
+       {
+        "svg": "kol-kam",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Kamis",
+        "teks": "34 − 26 = 8",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "s-kam"
+         },
+         {
+          "angka": "26",
+          "svg": "p-kam"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumat. Tiga puluh tiga dikurangi dua puluh lima sama dengan delapan. Pas.",
+      "tanda": [
+       {
+        "svg": "kol-jum",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑤ Jumat",
+        "teks": "33 − 25 = 8",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "s-jum"
+         },
+         {
+          "angka": "25",
+          "svg": "p-jum"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sabtu. Tiga puluh lima dikurangi dua puluh enam sama dengan sembilan. Terlalu besar.",
+      "tanda": [
+       {
+        "svg": "kol-sab",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑥ Sabtu",
+        "teks": "35 − 26 = 9",
+        "dari": [
+         {
+          "angka": "35",
+          "svg": "s-sab"
+         },
+         {
+          "angka": "26",
+          "svg": "p-sab"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi hari yang memenuhi syarat adalah Selasa, Rabu, Kamis, dan Jumat. Empat hari yang berurutan.",
+      "tanda": [
+       {
+        "svg": "kol-sel",
+        "alat": "sorot",
+        "label": "HARI TERPILIH"
+       },
+       {
+        "svg": "kol-rab",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kol-kam",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kol-jum",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "selisih 8 → Sel, Rab, Kam, Jum",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Data yang digambar",
+    "langkah": "Data",
+    "ringkas": "Suhu siang hari terpilih",
+    "narasi": "Sekarang kita tulis suhu siang pada hari-hari terpilih.",
+    "butir": [
+     {
+      "narasi": "Selasa tiga puluh tiga, Rabu tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "Titik",
+        "teks": "Sel = 33 ; Rab = 32",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "s-sel"
+         },
+         {
+          "angka": "32",
+          "svg": "s-rab"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kamis tiga puluh empat, Jumat tiga puluh tiga. Diagram yang benar harus punya empat titik ini, urut dari Selasa.",
+      "tulis": [
+       {
+        "label": "Titik",
+        "teks": "Kam = 34 ; Jum = 33",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "s-kam"
+         },
+         {
+          "angka": "33",
+          "svg": "s-jum"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Memakai suhu pagi",
+    "narasi": "Kita cek opsi A.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: titik-titik diagram A sama dengan suhu siang Selasa sampai Jumat. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat judul diagram A. Tertulis suhu pagi, bukan suhu siang.",
+      "tanda": [
+       {
+        "svg": "judul-a",
+        "alat": "stabilo",
+        "label": "SUHU PAGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik pertamanya dua puluh lima, padahal suhu siang Selasa tiga puluh tiga.",
+      "tulis": [
+       {
+        "teks": "Selasa siang = 33 ; titik A = 25",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "s-sel"
+         },
+         {
+          "angka": "25",
+          "svg": "a-t0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram A memakai data suhu pagi. Jadi opsi A salah, walaupun bentuk garisnya mirip.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "memakai suhu pagi"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "A"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Harinya bergeser",
+    "narasi": "Sekarang opsi B.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: hari yang digambar pada diagram B adalah Selasa sampai Jumat. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Sumbu hari diagram B berisi Senin sampai Kamis. Senin ikut digambar, padahal selisihnya belum pas. Jumat justru tidak ada.",
+      "tanda": [
+       {
+        "svg": "b-x0",
+        "alat": "stabilo",
+        "label": "SENIN IKUT"
+       },
+       {
+        "svg": "b-x3",
+        "alat": "stabilo",
+        "label": "BERHENTI KAMIS"
+       }
+      ],
+      "tulis": [
+       "B = Senin sampai Kamis",
+       "Harus = Selasa sampai Jumat"
+      ]
+     },
+     {
+      "narasi": "Hari pada diagram B bergeser satu hari. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hari tidak sesuai"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "B"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Dua nilai tertukar",
+    "narasi": "Lanjut ke opsi C.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: opsi C sudah benar. Harinya Selasa sampai Jumat dan datanya suhu siang. Sekarang kita cek nilai tiap titik.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Rabu, tabel menunjukkan tiga puluh dua. Titik Rabu pada diagram C justru tiga puluh empat.",
+      "tulis": [
+       {
+        "teks": "Rabu: tabel 32 ; diagram C 34",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "32",
+          "svg": "s-rab"
+         },
+         {
+          "angka": "34",
+          "svg": "c-t1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kamis, tabel menunjukkan tiga puluh empat. Titik Kamis pada diagram C malah tiga puluh dua.",
+      "tulis": [
+       {
+        "teks": "Kamis: tabel 34 ; diagram C 32",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "s-kam"
+         },
+         {
+          "angka": "32",
+          "svg": "c-t2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilai Rabu dan Kamis tertukar."
+     },
+     {
+      "narasi": "Dua titik salah, jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Rabu dan Kamis tertukar"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "C"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Empat titik cocok",
+    "narasi": "Terakhir opsi D.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: opsi D menyajikan suhu siang Selasa sampai Jumat dengan nilai yang tepat. Kita cek empat titiknya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Selasa, tabel tiga puluh tiga. Titik pertama diagram D juga tiga puluh tiga. Cocok.",
+      "tulis": [
+       {
+        "teks": "Selasa: tabel 33 ; titik D 33 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "s-sel"
+         },
+         {
+          "angka": "33",
+          "svg": "d-t0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Rabu, tabel tiga puluh dua. Titik kedua juga tiga puluh dua. Cocok.",
+      "tulis": [
+       {
+        "teks": "Rabu: tabel 32 ; titik D 32 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "32",
+          "svg": "s-rab"
+         },
+         {
+          "angka": "32",
+          "svg": "d-t1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kamis, tabel tiga puluh empat. Titik ketiga juga tiga puluh empat. Cocok.",
+      "tulis": [
+       {
+        "teks": "Kamis: tabel 34 ; titik D 34 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "34",
+          "svg": "s-kam"
+         },
+         {
+          "angka": "34",
+          "svg": "d-t2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jumat, tabel tiga puluh tiga. Titik keempat juga tiga puluh tiga. Cocok.",
+      "tulis": [
+       {
+        "teks": "Jumat: tabel 33 ; titik D 33 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "33",
+          "svg": "s-jum"
+         },
+         {
+          "angka": "33",
+          "svg": "d-t3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Semua titik cocok, dan judulnya suhu siang. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "empat titik cocok semua"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "D"
+    }
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek hari dan angka",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengambil empat hari pertama begitu saja. Padahal hari harus dipilih dengan menghitung selisih dulu.",
+      "tulis": [
+       {
+        "teks": "✗ ambil empat hari pertama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hitung selisih dulu, baru pilih hari",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya melihat bentuk garis. Diagram A dan D naik turunnya sama, tetapi isinya beda.",
+      "tulis": [
+       {
+        "teks": "✗ hanya melihat bentuk garis",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "diagram-a",
+        "alat": "sorot",
+        "label": "BENTUK MIRIP"
+       },
+       {
+        "svg": "diagram-d",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek judul, hari, dan nilai tiap titik.",
+      "tulis": [
+       {
+        "teks": "✓ cek judul, hari, dan nilai titik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pilih hari, cek titik",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyajikan sebagian data dari tabel ke diagram garis."
+     },
+     {
+      "narasi": "Tipsnya, tentukan dulu data dan harinya, lalu cek titik satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: menyajikan sebagian data tabel ke diagram",
+       {
+        "teks": "Tips: pilih data dan hari, lalu cek titik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

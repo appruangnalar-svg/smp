@@ -1,0 +1,321 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-05-1",
+ "materi": "BI-05",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Ide Pokok",
+ "sub": "memayungi semua kalimat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ide Pokok"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ide pokok adalah hal utama yang dibahas dalam paragraf. Kalimat lain menjelaskannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 1"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(1) Kebun sekolah membawa banyak manfaat bagi siswa. (2) Siswa belajar menanam dan merawat sayur sendiri. (3) Hasil panennya dimasak di kantin sehingga jajanan menjadi lebih sehat. (4) Sisa daunnya diolah menjadi pupuk kompos."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks 2"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(1) Angkutan kota berhenti di sembarang tempat. (2) Pedagang menggelar dagangan sampai ke badan jalan. (3) Pembeli memarkir motor di depan kios. (4) Itulah sebabnya jalan di depan pasar selalu macet pada pagi hari."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Ide pokok",
+    "langkah": "Mulai",
+    "ringkas": "Yang memayungi semuanya",
+    "narasi": "Satu paragraf, banyak kalimat. Yang mana ide pokoknya?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Seperti payung",
+    "narasi": "Bayangkan sebuah payung.",
+    "butir": [
+     {
+      "narasi": "Setiap kalimat membahas satu hal kecil. Ide pokok adalah payung yang menutupi semuanya.",
+      "tanda": [
+       {
+        "kutip": "hal utama yang dibahas",
+        "alat": "stabilo",
+        "label": "ARTI"
+       }
+      ],
+      "gerak": {
+       "bentuk": "payung",
+       "atap": "Manfaat kebun sekolah",
+       "tiang": [
+        "Siswa belajar menanam sayur",
+        "Jajanan kantin jadi lebih sehat",
+        "Sisa daun jadi pupuk kompos"
+       ],
+       "nomor": [
+        2,
+        3,
+        4
+       ],
+       "teks": "semua kalimat tertutup"
+      }
+     },
+     {
+      "narasi": "Kalimat yang memuat ide pokok disebut kalimat utama. Letaknya sering di awal atau di akhir paragraf.",
+      "tulis": [
+       {
+        "teks": "awal atau akhir paragraf",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Teks 1",
+    "langkah": "Teks 1",
+    "ringkas": "Ide pokok di awal",
+    "narasi": "Kita baca teks pertama.",
+    "butir": [
+     {
+      "narasi": "Kalimat dua tentang belajar menanam. Kalimat tiga tentang jajanan sehat. Kalimat empat tentang pupuk.",
+      "tanda": [
+       {
+        "kutip": "Siswa belajar menanam dan merawat sayur",
+        "alat": "stabilo",
+        "label": "2"
+       },
+       {
+        "kutip": "jajanan menjadi lebih sehat",
+        "alat": "stabilo",
+        "label": "3"
+       },
+       {
+        "kutip": "diolah menjadi pupuk kompos",
+        "alat": "stabilo",
+        "label": "4"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2: belajar menanam"
+       },
+       {
+        "teks": "3: jajanan sehat"
+       },
+       {
+        "teks": "4: pupuk kompos"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanyakan, ketiganya contoh dari apa? Ketiganya adalah manfaat kebun sekolah.",
+      "tulis": [
+       {
+        "teks": "ketiganya contoh dari apa?",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu tertulis di kalimat pertama. Jadi ide pokoknya manfaat kebun sekolah.",
+      "tanda": [
+       {
+        "kutip": "Kebun sekolah membawa banyak manfaat bagi siswa.",
+        "alat": "garis",
+        "label": "UTAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "ide pokok: manfaat kebun sekolah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Teks 2",
+    "langkah": "Teks 2",
+    "ringkas": "Ide pokok di akhir",
+    "narasi": "Sekarang teks kedua. Hati-hati, letaknya berbeda.",
+    "butir": [
+     {
+      "narasi": "Kalimat satu sampai tiga menyebut angkutan, pedagang, dan motor. Semuanya penyebab.",
+      "tanda": [
+       {
+        "kutip": "Angkutan kota berhenti di sembarang tempat.",
+        "alat": "stabilo",
+        "label": "1"
+       },
+       {
+        "kutip": "Pedagang menggelar dagangan",
+        "alat": "stabilo",
+        "label": "2"
+       },
+       {
+        "kutip": "Pembeli memarkir motor",
+        "alat": "stabilo",
+        "label": "3"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "1, 2, 3 → penyebab"
+       }
+      ]
+     },
+     {
+      "narasi": "Penyebab apa? Jawabannya di kalimat terakhir, jalan di depan pasar macet.",
+      "tanda": [
+       {
+        "kutip": "jalan di depan pasar selalu macet pada pagi hari.",
+        "alat": "garis",
+        "label": "UTAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "ide pokok: penyebab kemacetan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "di depan pasar",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kata itulah sebabnya, jadi, atau dengan demikian sering menandai kalimat utama di akhir.",
+      "tanda": [
+       {
+        "kutip": "Itulah sebabnya",
+        "alat": "stabilo",
+        "label": "TANDA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tanda: itulah sebabnya, jadi",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Terlalu sempit, terlalu luas",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, terlalu sempit. Jajanan sehat memang ada di teks, tapi hanya menutupi satu kalimat. Yang lain kehujanan.",
+      "tulis": [
+       {
+        "teks": "✗ jajanan kantin yang sehat",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "payung",
+       "atap": "Jajanan kantin yang sehat",
+       "tiang": [
+        "Siswa belajar menanam sayur",
+        "Jajanan kantin jadi lebih sehat",
+        "Sisa daun jadi pupuk kompos"
+       ],
+       "nomor": [
+        2,
+        3,
+        4
+       ],
+       "kena": [
+        1
+       ],
+       "baik": false,
+       "teks": "terlalu sempit"
+      }
+     },
+     {
+      "narasi": "Kedua, terlalu luas. Kegiatan di sekolah bisa berarti upacara atau olahraga. Itu tidak dibahas di teks.",
+      "tulis": [
+       {
+        "teks": "✗ kegiatan di sekolah",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "payung",
+       "atap": "Kegiatan di sekolah",
+       "tiang": [
+        "Menanam",
+        "Jajanan",
+        "Pupuk"
+       ],
+       "nomor": [
+        2,
+        3,
+        4
+       ],
+       "hantu": [
+        "Upacara?",
+        "Olahraga?"
+       ],
+       "baik": false,
+       "teks": "terlalu luas"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Pas menutupi semua",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cari yang pas. Menutupi semua kalimat, tidak kurang dan tidak lebih.",
+      "tulis": [
+       {
+        "teks": "contoh dari apa?",
+        "warna": "biru"
+       },
+       {
+        "teks": "pas: semua kalimat tertutup",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

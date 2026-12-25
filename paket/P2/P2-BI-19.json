@@ -7,160 +7,348 @@
  "subelemen": "Menyusun inferensi berdasarkan unsur intrinsik",
  "level": "Pemahaman Inferensial",
  "bentuk": "MCMA",
- "kunci": ["A", "D"],
+ "kunci": [
+  "A",
+  "D"
+ ],
  "judul": "Rudy dan Pesawat dari Parepare",
  "lembar": {
   "blok": [
-   {"tipe": "judul", "teks": "Rudy dan Pesawat dari Parepare"},
-   {"tipe": "paragraf", "teks": "Bacharuddin Jusuf Habibie lahir di Parepare, Sulawesi Selatan, pada 25 Juni 1936. Keluarganya memanggilnya Rudy. Ayahnya, Alwi Abdul Jalil Habibie, adalah seorang ahli pertanian. Ibunya, R.A. Tuti Marini Puspowardojo, berasal dari Yogyakarta."},
-   {"tipe": "paragraf", "teks": "Sejak kecil, Rudy gemar membaca dan senang berkuda. Setiap ada pesawat melintas di langit Parepare, ia berhenti bermain. Ia menengadah sampai suara mesinnya menghilang."},
-   {"tipe": "paragraf", "teks": "“Ayah, bagaimana pesawat bisa terbang?” tanya Rudy suatu sore. Ayahnya tidak langsung menjawab. Ia mengambil selembar kertas dan mengajak Rudy melipatnya menjadi pesawat-pesawatan."},
-   {"tipe": "paragraf", "teks": "“Kalau ingin tahu, coba dulu, lalu amati,” kata Ayah dengan sabar. Rudy menerbangkan kertas itu berkali-kali. Setiap kali jatuh, ia memperbaiki lipatannya tanpa mengeluh. Kakaknya justru cepat bosan dan memilih bermain di halaman."},
-   {"tipe": "paragraf", "teks": "Ayah Rudy lebih suka mengajak anak-anaknya mencoba sendiri daripada langsung memberi jawaban. Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh."},
-   {"tipe": "paragraf", "teks": "Pada usia empat belas tahun, Rudy kehilangan ayahnya. Keluarga mereka lalu pindah ke Bandung. Rudy belajar semakin giat dan tidak melupakan cita-citanya."},
-   {"tipe": "paragraf", "teks": "Cita-cita itu akhirnya terwujud. Rudy belajar teknik penerbangan di Jerman dan menjadi ahli pesawat terbang. Pada 10 Agustus 1995, pesawat N250 rancangan IPTN yang digagasnya terbang perdana di Bandung. Tanggal itu kini diperingati sebagai Hari Kebangkitan Teknologi Nasional."},
-   {"tipe": "paragraf", "teks": "Dari langit Parepare, perjalanan panjang Habibie dimulai."}
+   {
+    "tipe": "judul",
+    "teks": "Rudy dan Pesawat dari Parepare"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bacharuddin Jusuf Habibie lahir di Parepare, Sulawesi Selatan, pada 25 Juni 1936. Keluarganya memanggilnya Rudy. Ayahnya, Alwi Abdul Jalil Habibie, adalah seorang ahli pertanian. Ibunya, R.A. Tuti Marini Puspowardojo, berasal dari Yogyakarta."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sejak kecil, Rudy gemar membaca dan senang berkuda. Setiap ada pesawat melintas di langit Parepare, ia berhenti bermain. Ia menengadah sampai suara mesinnya menghilang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Ayah, bagaimana pesawat bisa terbang?” tanya Rudy suatu sore. Ayahnya tidak langsung menjawab. Ia mengambil selembar kertas dan mengajak Rudy melipatnya menjadi pesawat-pesawatan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Kalau ingin tahu, coba dulu, lalu amati,” kata Ayah dengan sabar. Rudy menerbangkan kertas itu berkali-kali. Setiap kali jatuh, ia memperbaiki lipatannya tanpa mengeluh. Kakaknya justru cepat bosan dan memilih bermain di halaman."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah Rudy lebih suka mengajak anak-anaknya mencoba sendiri daripada langsung memberi jawaban. Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada usia empat belas tahun, Rudy kehilangan ayahnya. Keluarga mereka lalu pindah ke Bandung. Rudy belajar semakin giat dan tidak melupakan cita-citanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cita-cita itu akhirnya terwujud. Rudy belajar teknik penerbangan di Jerman dan menjadi ahli pesawat terbang. Pada 10 Agustus 1995, pesawat N250 rancangan IPTN yang digagasnya terbang perdana di Bandung. Tanggal itu kini diperingati sebagai Hari Kebangkitan Teknologi Nasional."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dari langit Parepare, perjalanan panjang Habibie dimulai."
+   }
   ],
   "pertanyaan": "Apa kesimpulan yang tepat berdasarkan cerita tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
   "opsi": [
-   {"huruf": "A", "teks": "Rasa ingin tahu dan kegigihan Rudy sejak kecil menjadi bekal untuk menjadi ahli pesawat terbang."},
-   {"huruf": "B", "teks": "Rudy melupakan cita-citanya tentang pesawat setelah ayahnya meninggal dan keluarganya pindah ke Bandung."},
-   {"huruf": "C", "teks": "Kakak Rudy menjadi ahli pesawat terbang karena sering menerbangkan kertas bersama ayahnya."},
-   {"huruf": "D", "teks": "Cara ayah yang mengajak anak mencoba sendiri membantu Rudy menjadi pribadi yang gemar mencari tahu."}
+   {
+    "huruf": "A",
+    "teks": "Rasa ingin tahu dan kegigihan Rudy sejak kecil menjadi bekal untuk menjadi ahli pesawat terbang."
+   },
+   {
+    "huruf": "B",
+    "teks": "Rudy melupakan cita-citanya tentang pesawat setelah ayahnya meninggal dan keluarganya pindah ke Bandung."
+   },
+   {
+    "huruf": "C",
+    "teks": "Kakak Rudy menjadi ahli pesawat terbang karena sering menerbangkan kertas bersama ayahnya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Cara ayah yang mengajak anak mencoba sendiri membantu Rudy menjadi pribadi yang gemar mencari tahu."
+   }
   ]
  },
  "bahas": {
   "adegan": [
    {
-    "jenis": "buka", "judul": "Soal nomor 19", "langkah": "Soal", "ringkas": "Baca dulu, ya!",
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu ceritanya dan pertanyaannya.",
-    "butir": [{"jeda": 7, "narasi": ""}]
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
    },
    {
-    "jenis": "baca", "judul": "Kesimpulan dari cerita", "langkah": "Pahami", "ringkas": "Kesimpulan butuh bukti",
+    "jenis": "baca",
+    "judul": "Kesimpulan dari cerita",
+    "langkah": "Pahami",
+    "ringkas": "Kesimpulan butuh bukti",
     "narasi": "Kita cari dulu bukti tentang Rudy dan ayahnya.",
     "butir": [
      {
       "narasi": "Kesimpulan yang tepat harus didukung bukti di cerita. Jadi kita cari sikap Rudy dan cara ayahnya mendidik.",
-      "tulis": [{"teks": "KESIMPULAN = didukung bukti di teks", "warna": "biru"}]
+      "tulis": [
+       {
+        "teks": "KESIMPULAN = didukung bukti di teks",
+        "warna": "biru"
+       }
+      ]
      },
      {
       "narasi": "Rudy gigih memperbaiki pesawat kertasnya. Ayahnya lebih suka mengajak anak mencoba sendiri.",
       "tanda": [
-       {"kutip": "ia memperbaiki lipatannya tanpa mengeluh", "alat": "stabilo", "label": "RUDY GIGIH"},
-       {"kutip": "lebih suka mengajak anak-anaknya mencoba sendiri", "alat": "garis", "label": "CARA AYAH"}
+       {
+        "kutip": "ia memperbaiki lipatannya tanpa mengeluh",
+        "alat": "stabilo",
+        "label": "RUDY GIGIH"
+       },
+       {
+        "kutip": "lebih suka mengajak anak-anaknya mencoba sendiri",
+        "alat": "garis",
+        "label": "CARA AYAH"
+       }
       ],
-      "tulis": ["Rudy: gigih, ingin tahu", "Ayah: mengajak mencoba sendiri"]
+      "tulis": [
+       "Rudy: gigih, ingin tahu",
+       "Ayah: mengajak mencoba sendiri"
+      ]
      },
      {
       "narasi": "Setelah ayahnya wafat, Rudy belajar semakin giat dan akhirnya menjadi ahli pesawat.",
-      "tanda": [{"kutip": "Rudy belajar semakin giat dan tidak melupakan cita-citanya", "alat": "stabilo", "label": "CITA-CITA TETAP"}],
-      "tulis": [{"teks": "akhir: Rudy jadi ahli pesawat", "warna": "biru"}]
+      "tanda": [
+       {
+        "kutip": "Rudy belajar semakin giat dan tidak melupakan cita-citanya",
+        "alat": "stabilo",
+        "label": "CITA-CITA TETAP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "akhir: Rudy jadi ahli pesawat",
+        "warna": "biru"
+       }
+      ]
      }
     ]
    },
    {
-    "jenis": "pernyataan", "judul": "Opsi A", "langkah": "A", "ringkas": "Bekal jadi ahli?",
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Bekal jadi ahli?",
     "narasi": "Opsi A: rasa ingin tahu dan kegigihan Rudy menjadi bekal ahli pesawat.",
-    "sasaran": {"opsi": "A"},
+    "sasaran": {
+     "opsi": "A"
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah sifat Rudy sejak kecil sejalan dengan hasil akhirnya?",
-      "tanda": [{"opsi": "A", "alat": "sorot"}]
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Rudy bertanya tentang pesawat dan terus mencoba tanpa mengeluh. Pada akhirnya ia menjadi ahli pesawat terbang.",
       "tanda": [
-       {"kutip": "tanpa mengeluh", "alat": "stabilo", "label": "GIGIH"},
-       {"kutip": "menjadi ahli pesawat terbang", "alat": "stabilo", "label": "HASIL AKHIR"}
+       {
+        "kutip": "tanpa mengeluh",
+        "alat": "stabilo",
+        "label": "GIGIH"
+       },
+       {
+        "kutip": "menjadi ahli pesawat terbang",
+        "alat": "stabilo",
+        "label": "HASIL AKHIR"
+       }
       ]
      },
      {
       "narasi": "Sifat masa kecil itu sejalan dengan hasil akhirnya. Jadi opsi A: benar.",
-      "tanda": [{"opsi": "A", "benar": true, "catatan": "sifat sejalan hasil akhir"}]
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sifat sejalan hasil akhir"
+       }
+      ]
      }
     ]
    },
    {
-    "jenis": "pernyataan", "judul": "Opsi B", "langkah": "B", "ringkas": "Cita-cita dilupakan?",
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Cita-cita dilupakan?",
     "narasi": "Opsi B: Rudy melupakan cita-citanya setelah ayahnya meninggal.",
-    "sasaran": {"opsi": "B"},
+    "sasaran": {
+     "opsi": "B"
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: bagaimana sikap Rudy setelah ayahnya wafat?",
-      "tanda": [{"opsi": "B", "alat": "sorot"}]
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Setelah pindah ke Bandung, Rudy justru belajar semakin giat. Ia tidak melupakan cita-citanya. Ini bertentangan dengan opsi B.",
-      "tanda": [{"kutip": "tidak melupakan cita-citanya", "alat": "stabilo", "label": "BERTENTANGAN"}]
+      "tanda": [
+       {
+        "kutip": "tidak melupakan cita-citanya",
+        "alat": "stabilo",
+        "label": "BERTENTANGAN"
+       }
+      ]
      },
      {
       "narasi": "Cerita menyatakan sebaliknya. Jadi opsi B: salah.",
-      "tanda": [{"opsi": "B", "benar": false, "catatan": "cita-cita tidak dilupakan"}]
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "cita-cita tidak dilupakan"
+       }
+      ]
      }
     ]
    },
    {
-    "jenis": "pernyataan", "judul": "Opsi C", "langkah": "C", "ringkas": "Kakak jadi ahli?",
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Kakak jadi ahli?",
     "narasi": "Opsi C: kakak Rudy menjadi ahli pesawat terbang.",
-    "sasaran": {"opsi": "C"},
+    "sasaran": {
+     "opsi": "C"
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: siapa yang tekun menerbangkan kertas, Rudy atau kakaknya?",
-      "tanda": [{"opsi": "C", "alat": "sorot"}]
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Kakak Rudy cepat bosan dan memilih bermain. Yang tekun mencoba dan akhirnya menjadi ahli adalah Rudy. Tokohnya tertukar.",
-      "tanda": [{"kutip": "Kakaknya justru cepat bosan dan memilih bermain di halaman.", "alat": "stabilo", "label": "KAKAK BOSAN"}]
+      "tanda": [
+       {
+        "kutip": "Kakaknya justru cepat bosan dan memilih bermain di halaman.",
+        "alat": "stabilo",
+        "label": "KAKAK BOSAN"
+       }
+      ]
      },
      {
       "narasi": "Tidak ada bukti kakaknya menjadi ahli pesawat. Jadi opsi C: salah.",
-      "tanda": [{"opsi": "C", "benar": false, "catatan": "tokoh tertukar"}]
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tokoh tertukar"
+       }
+      ]
      }
     ]
    },
    {
-    "jenis": "pernyataan", "judul": "Opsi D", "langkah": "D", "ringkas": "Cara ayah mendidik?",
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Cara ayah mendidik?",
     "narasi": "Opsi D: cara ayah membantu Rudy menjadi pribadi yang gemar mencari tahu.",
-    "sasaran": {"opsi": "D"},
+    "sasaran": {
+     "opsi": "D"
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apa akibat cara ayah mendidik anak-anaknya?",
-      "tanda": [{"opsi": "D", "alat": "sorot"}]
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Ayah lebih suka mengajak anak mencoba sendiri. Teks menyebut kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh.",
-      "tanda": [{"kutip": "Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh.", "alat": "stabilo", "label": "AKIBAT CARA AYAH"}]
+      "tanda": [
+       {
+        "kutip": "Kebiasaan itu membuat rasa ingin tahu Rudy terus tumbuh.",
+        "alat": "stabilo",
+        "label": "AKIBAT CARA AYAH"
+       }
+      ]
      },
      {
       "narasi": "Cara ayah terbukti berpengaruh pada Rudy. Jadi opsi D: benar.",
-      "tanda": [{"opsi": "D", "benar": true, "catatan": "cara ayah menumbuhkan rasa ingin tahu"}]
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "cara ayah menumbuhkan rasa ingin tahu"
+       }
+      ]
      }
     ]
    },
    {
-    "jenis": "jebakan", "judul": "Awas jebakan", "langkah": "Jebakan", "ringkas": "Tokoh tertukar",
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tokoh tertukar",
     "narasi": "Opsi C paling menjebak.",
     "butir": [
      {
       "narasi": "Opsi C memakai kejadian yang benar, yaitu menerbangkan kertas. Tetapi pelakunya ditukar. Selalu cek siapa yang melakukan apa.",
       "tulis": [
-       {"teks": "✗ kakak tekun jadi ahli pesawat", "warna": "merah"},
-       {"teks": "✓ Rudy yang tekun jadi ahli pesawat", "warna": "hijau"}
+       {
+        "teks": "✗ kakak tekun jadi ahli pesawat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Rudy yang tekun jadi ahli pesawat",
+        "warna": "hijau"
+       }
       ]
      }
     ]
    },
    {
-    "jenis": "jawab", "judul": "Jawaban", "langkah": "Jawaban", "ringkas": "Kesimpulan dari sifat & akibat",
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kesimpulan dari sifat & akibat",
     "narasi": "Jadi jawabannya opsi A dan opsi D.",
     "butir": [
      {
       "narasi": "Konsepnya menyimpulkan berdasarkan unsur cerita. Tipsnya, cocokkan setiap kesimpulan dengan bukti tentang sifat tokoh dan akhir ceritanya.",
       "tulis": [
-       {"teks": "Jawaban: A dan D", "warna": "biru"},
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
        "Konsep: inferensi dari unsur cerita",
-       {"teks": "Tips: cek tokoh, sifat, dan akhir cerita", "warna": "hijau"}
+       {
+        "teks": "Tips: cek tokoh, sifat, dan akhir cerita",
+        "warna": "hijau"
+       }
       ]
      }
     ]

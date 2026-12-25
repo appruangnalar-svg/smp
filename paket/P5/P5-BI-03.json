@@ -1,0 +1,308 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-03",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 3,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Menilai ketepatan penggunaan bahasa dalam teks (pendapat tokoh pembaca)",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tepat",
+  "Tidak Tepat",
+  "Tepat"
+ ],
+ "judul": "Menabung Sampah lewat Ponsel",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Menabung Sampah lewat Ponsel"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Warga Surabaya kini dapat menabung sampah lewat ponsel. Salah satu kelurahan di kota itu memakai bank sampah digital, yaitu bank sampah yang mencatat setoran warga melalui aplikasi, bukan buku tabungan kertas. Program itu dimulai agar warga lebih rajin memilah sampah dari rumah dan mengurangi tumpukan sampah di kampung. Dengan aplikasi itu, warga dapat memeriksa jumlah tabungannya kapan saja, tanpa menunggu petugas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya terdiri atas beberapa tahap. Mula-mula, warga mendaftar di aplikasi dan mendapat kode QR. Setelah itu, warga melakukan pemilahan di rumah, yaitu memisahkan sampah anorganik, seperti botol plastik dan kaleng, dari sampah lain. Berikutnya, warga membawa sampah terpilah ke petugas dan memindai kode QR. Petugas lalu menimbang sampah dan memasukkan beratnya ke aplikasi. Terakhir, berat itu diubah menjadi poin dan masuk ke saldo digital warga. Saldo dapat ditukar dengan pulsa atau bahan pangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah yang tidak laku dijual disebut residu. Residu tidak dihitung sebagai setoran dan dibuang ke tempat pembuangan akhir. Petugas menerima setoran setiap Sabtu pagi di balai kelurahan setempat. Ketua pengurus, Ratna Wulandari, menjelaskan manfaat aplikasi itu. “Warga tidak perlu membawa buku tabungan. Semua setoran tercatat otomatis,” ujarnya. Pengurus berencana menambah satu titik setor pada bulan depan. Ratna yakin kebiasaan memilah sampah akan menjadi budaya warga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anorganik: sampah yang bukan berasal dari makhluk hidup dan umumnya sulit terurai, misalnya botol plastik dan kaleng."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kode QR: kode berbentuk kotak yang dibaca dengan kamera ponsel."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Poin: angka yang menunjukkan nilai berat sampah yang disetor."
+   }
+  ],
+  "pertanyaan": "Tiga siswa memberi pendapat tentang penggunaan bahasa dalam bacaan. Tentukan apakah pendapat setiap siswa Tepat atau Tidak Tepat!",
+  "pernyataan": [
+   "Dimas menilai tanda petik pada kalimat Ratna Wulandari sudah tepat karena kalimat itu ucapan langsung yang ditandai kata “ujarnya”.",
+   "Sari menilai kata “berencana” tepat dipakai karena menunjukkan bahwa penambahan titik setor sudah terlaksana.",
+   "Rafi menilai kata “yakin” pada kalimat terakhir paragraf ketiga tepat dipakai karena menunjukkan keyakinan Ratna Wulandari, bukan fakta yang sudah terbukti."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami penilaian",
+    "langkah": "Pahami",
+    "ringkas": "Tepat atau tidak tepat",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta kita menilai pendapat tiga siswa tentang bahasa dalam bacaan.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "TIGA PENDAPAT"
+       },
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       },
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita tentukan apakah tiap pendapat tepat atau tidak tepat."
+     },
+     {
+      "narasi": "Tepat berarti pendapat siswa sesuai dengan isi dan bahasa bacaan.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "TEPAT = sesuai isi dan bahasa teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak tepat berarti pendapat itu bertentangan atau memaknai kata dengan keliru.",
+      "tulis": [
+       "TIDAK TEPAT = bertentangan / salah memaknai kata"
+      ]
+     },
+     {
+      "narasi": "Ingat juga bedanya fakta, rencana, dan keyakinan. Pembedaan itu sering menjadi kunci penilaian bahasa.",
+      "tulis": [
+       "Fakta = sudah terjadi, bisa dicek",
+       "Rencana = belum terjadi",
+       "Keyakinan = pendapat tokoh"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pendapat Dimas",
+    "langkah": "P1",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Pendapat pertama, dari Dimas.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: kalimat Ratna Wulandari memang ucapan langsung, jadi tanda petik dan kata ujarnya tepat. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dalam bacaan, kalimat itu diapit tanda petik dan diikuti kata ujarnya. Itu ciri ucapan langsung.",
+      "tanda": [
+       {
+        "kutip": "Semua setoran tercatat otomatis,” ujarnya",
+        "alat": "stabilo",
+        "label": "UCAPAN LANGSUNG"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Dimas tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tepat",
+        "catatan": "Ucapan langsung bertanda petik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pendapat Sari",
+    "langkah": "P2",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Pendapat kedua, dari Sari.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: kata berencana menunjukkan penambahan titik setor sudah terlaksana. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek kalimatnya. Kata berencana berarti belum dilakukan, dan keterangan pada bulan depan menunjuk waktu yang akan datang.",
+      "tanda": [
+       {
+        "kutip": "Pengurus berencana menambah satu titik setor pada bulan depan.",
+        "alat": "stabilo",
+        "label": "RENCANA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Sari tidak tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Tepat",
+        "catatan": "Rencana belum terlaksana"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pendapat Rafi",
+    "langkah": "P3",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Pendapat ketiga, dari Rafi.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: kalimat terakhir paragraf ketiga memuat keyakinan tokoh, bukan fakta yang terbukti. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalimat itu memakai kata yakin dan akan menjadi. Isinya harapan Ratna tentang masa depan, yang belum bisa dibuktikan sekarang.",
+      "tanda": [
+       {
+        "kutip": "Ratna yakin kebiasaan memilah sampah akan menjadi budaya warga.",
+        "alat": "stabilo",
+        "label": "KEYAKINAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Rafi tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tepat",
+        "catatan": "Keyakinan tokoh, belum terbukti"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Rencana bukan fakta",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira rencana sama dengan fakta. Kata berencana berarti belum terjadi.",
+      "tulis": [
+       {
+        "teks": "✗ berencana = sudah terjadi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ berencana = belum terjadi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mencampur fakta dengan keyakinan. Fakta bisa dicek, sedangkan keyakinan hanya pendapat tokoh.",
+      "tulis": [
+       "Fakta: bisa dicek",
+       "Keyakinan: pendapat tokoh"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek ucapan, rencana, keyakinan",
+    "narasi": "Jadi jawabannya: tepat, tidak tepat, tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan bahasa. Tipsnya, perhatikan kata penanda ucapan, rencana, dan keyakinan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tepat · Tidak Tepat · Tepat",
+        "warna": "biru"
+       },
+       "Konsep: ketepatan penggunaan bahasa",
+       {
+        "teks": "Tips: lihat kata penanda tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

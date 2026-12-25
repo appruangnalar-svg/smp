@@ -1,0 +1,498 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-17",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Rusuk yang Berimpit",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan jaring-jaring limas segitiga berikut! Keempat segitiga pada jaring-jaring sama sisi. Garis putus-putus adalah garis lipatan. Nomor pada gambar menunjukkan rusuk di tepi jaring-jaring."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 450\" font-family=\"Arial, Helvetica, sans-serif\"><polygon id=\"segitiga-1\" points=\"125,380 385,380 255,155\" fill=\"#eaf3ff\"/><polygon id=\"segitiga-2\" points=\"255,155 515,155 385,380\" fill=\"#eaf3ff\"/><polygon id=\"segitiga-3\" points=\"385,380 645,380 515,155\" fill=\"#eaf3ff\"/><polygon id=\"segitiga-4\" points=\"515,155 775,155 645,380\" fill=\"#eaf3ff\"/><line id=\"lipat-1\" x1=\"255\" y1=\"155\" x2=\"385\" y2=\"380\" stroke=\"#333333\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line id=\"lipat-2\" x1=\"385\" y1=\"380\" x2=\"515\" y2=\"155\" stroke=\"#333333\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line id=\"lipat-3\" x1=\"515\" y1=\"155\" x2=\"645\" y2=\"380\" stroke=\"#333333\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line id=\"rusuk-1\" x1=\"125\" y1=\"380\" x2=\"255\" y2=\"155\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"rusuk-2\" x1=\"255\" y1=\"155\" x2=\"515\" y2=\"155\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"rusuk-3\" x1=\"515\" y1=\"155\" x2=\"775\" y2=\"155\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"rusuk-4\" x1=\"775\" y1=\"155\" x2=\"645\" y2=\"380\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"rusuk-5\" x1=\"645\" y1=\"380\" x2=\"385\" y2=\"380\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"rusuk-6\" x1=\"385\" y1=\"380\" x2=\"125\" y2=\"380\" stroke=\"#111111\" stroke-width=\"4\"/><circle id=\"titik-bawah\" cx=\"385\" cy=\"380\" r=\"16\" fill=\"none\"/><circle id=\"titik-atas\" cx=\"515\" cy=\"155\" r=\"16\" fill=\"none\"/><text id=\"nomor-1\" x=\"155\" y=\"260\" font-size=\"32\" text-anchor=\"middle\">1</text><text id=\"nomor-2\" x=\"385\" y=\"135\" font-size=\"32\" text-anchor=\"middle\">2</text><text id=\"nomor-3\" x=\"645\" y=\"135\" font-size=\"32\" text-anchor=\"middle\">3</text><text id=\"nomor-4\" x=\"745\" y=\"298\" font-size=\"32\" text-anchor=\"middle\">4</text><text id=\"nomor-5\" x=\"515\" y=\"422\" font-size=\"32\" text-anchor=\"middle\">5</text><text id=\"nomor-6\" x=\"255\" y=\"422\" font-size=\"32\" text-anchor=\"middle\">6</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Jika jaring-jaring tersebut dilipat menjadi limas segitiga, pasangan rusuk yang akan berimpit adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "rusuk 1 dan rusuk 6"
+   },
+   {
+    "huruf": "B",
+    "teks": "rusuk 2 dan rusuk 5"
+   },
+   {
+    "huruf": "C",
+    "teks": "rusuk 3 dan rusuk 4"
+   },
+   {
+    "huruf": "D",
+    "teks": "rusuk 1 dan rusuk 4"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami jaring-jaringnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari rusuk yang menempel",
+    "narasi": "Kita pahami dulu gambarnya.",
+    "butir": [
+     {
+      "narasi": "Jaring-jaring ini terdiri dari empat segitiga sama sisi. Garis putus-putus adalah tempat melipat.",
+      "tanda": [
+       {
+        "kutip": "Keempat segitiga pada jaring-jaring sama sisi",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "svg": "lipat-1",
+        "alat": "sorot",
+        "label": "LIPATAN"
+       },
+       {
+        "svg": "lipat-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lipat-3",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah pasangan rusuk yang akan berimpit. Berimpit artinya menempel menjadi satu rusuk setelah dilipat.",
+      "tanda": [
+       {
+        "kutip": "pasangan rusuk yang akan berimpit",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       "BERIMPIT = menempel jadi satu rusuk"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari semua pasangan",
+    "langkah": "Lipat",
+    "ringkas": "Mulai dari titik penuh",
+    "narasi": "Kita cari semua pasangannya. Caranya, lihat titik tempat tiga segitiga bertemu.",
+    "butir": [
+     {
+      "narasi": "Setiap titik sudut limas segitiga dikelilingi tepat tiga segitiga. Jadi, jika tiga segitiga sudah bertemu di satu titik, dua rusuk tepi di titik itu pasti menempel.",
+      "tulis": [
+       "Satu titik sudut limas = tiga segitiga"
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "limas-segitiga",
+       "lipat": [
+        0,
+        0.55
+       ]
+      }
+     },
+     {
+      "narasi": "Lihat titik di bagian bawah. Di sana sudah bertemu tiga segitiga. Akibatnya, rusuk lima menempel dengan rusuk enam.",
+      "tanda": [
+       {
+        "svg": "titik-bawah",
+        "alat": "lingkar",
+        "label": "TIGA SEGITIGA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Bawah",
+        "teks": "rusuk 5 berimpit rusuk 6",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "nomor-5"
+         },
+         {
+          "angka": "6",
+          "svg": "nomor-6"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "limas-segitiga",
+       "lipat": [
+        0.35,
+        1
+       ],
+       "rusuk": [
+        "5",
+        "6"
+       ],
+       "kata": "rusuk ",
+       "yaw": 2.2,
+       "pit": 0.35
+      }
+     },
+     {
+      "narasi": "Sekarang titik di bagian atas. Di sana juga bertemu tiga segitiga. Akibatnya, rusuk dua menempel dengan rusuk tiga.",
+      "tanda": [
+       {
+        "svg": "titik-atas",
+        "alat": "lingkar",
+        "label": "TIGA SEGITIGA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Atas",
+        "teks": "rusuk 2 berimpit rusuk 3",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         },
+         {
+          "angka": "3",
+          "svg": "nomor-3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "limas-segitiga",
+       "lipat": [
+        0.35,
+        1
+       ],
+       "rusuk": [
+        "2",
+        "3"
+       ],
+       "kata": "rusuk ",
+       "yaw": 2.2,
+       "pit": 0.6
+      }
+     },
+     {
+      "narasi": "Setiap rusuk tepi punya tepat satu pasangan. Yang belum berpasangan tinggal rusuk satu dan rusuk empat. Jadi, keduanya pasti berimpit.",
+      "tanda": [
+       {
+        "svg": "rusuk-1",
+        "alat": "sorot",
+        "label": "SISANYA"
+       },
+       {
+        "svg": "rusuk-4",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Sisa",
+        "teks": "rusuk 1 berimpit rusuk 4",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "nomor-1"
+         },
+         {
+          "angka": "4",
+          "svg": "nomor-4"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "limas-segitiga",
+       "lipat": [
+        0.35,
+        1
+       ],
+       "rusuk": [
+        "1",
+        "4"
+       ],
+       "kata": "rusuk ",
+       "yaw": 2.9,
+       "pit": 0.3
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Bertemu di satu titik",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "narasi": "Apakah rusuk satu dan rusuk enam berimpit?",
+    "butir": [
+     {
+      "narasi": "Keduanya bertemu di pojok kiri bawah. Namun, rusuk enam sudah berpasangan dengan rusuk lima.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-6",
+        "alat": "sorot",
+        "label": "CEK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi A salah. Bertemu di satu titik belum tentu berimpit.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "6 berpasangan dengan 5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Sejajar, tidak menempel",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "narasi": "Apakah rusuk dua dan rusuk lima berimpit?",
+    "butir": [
+     {
+      "narasi": "Pada gambar, keduanya sejajar dan tampak berhadapan. Namun, rusuk dua berpasangan dengan rusuk tiga.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-5",
+        "alat": "sorot",
+        "label": "CEK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi B salah. Setelah dilipat, rusuk dua dan rusuk lima bahkan tidak bertemu sama sekali.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "2 berpasangan dengan 3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Hanya bertemu ujungnya",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "narasi": "Apakah rusuk tiga dan rusuk empat berimpit?",
+    "butir": [
+     {
+      "narasi": "Keduanya bertemu di pojok kanan atas. Namun, rusuk tiga sudah berpasangan dengan rusuk dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-4",
+        "alat": "sorot",
+        "label": "CEK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "3 berpasangan dengan 2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Ujung jauh bisa menempel",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "narasi": "Apakah rusuk satu dan rusuk empat berimpit?",
+    "butir": [
+     {
+      "narasi": "Letaknya berjauhan, di ujung kiri dan ujung kanan. Namun, hanya dua rusuk ini yang tersisa setelah pasangan lain ditemukan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "rusuk-4",
+        "alat": "sorot",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi D benar. Saat jaring-jaring digulung menjadi limas, kedua ujungnya bertemu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Pasangan yang tersisa"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lihat jarak saja",
+    "narasi": "Kesalahan yang sering terjadi adalah menebak hanya dari letak rusuk pada gambar.",
+    "butir": [
+     {
+      "narasi": "Jangan mengira rusuk yang berhadapan pada gambar akan menempel.",
+      "tulis": [
+       {
+        "teks": "✗ rusuk 2 berimpit rusuk 5",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         },
+         {
+          "angka": "5",
+          "svg": "nomor-5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, mulai dari titik tempat tiga segitiga bertemu. Pasangkan rusuk tepi di titik itu, lalu periksa sisanya.",
+      "tulis": [
+       {
+        "teks": "✓ rusuk 2 berimpit rusuk 3",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "nomor-2"
+         },
+         {
+          "angka": "3",
+          "svg": "nomor-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kedua ujung bertemu",
+    "narasi": "Jadi jawabannya D, rusuk satu dan rusuk empat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya melipat jaring-jaring limas segitiga. Tipsnya, cari dulu titik yang sudah dikelilingi tiga segitiga.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · rusuk 1 dan rusuk 4",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "1",
+          "opsi": "D"
+         },
+         {
+          "angka": "4",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: jaring-jaring limas segitiga",
+       {
+        "teks": "Tips: mulai dari titik dengan tiga segitiga",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

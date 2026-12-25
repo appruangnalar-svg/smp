@@ -1,0 +1,269 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-27",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 27,
+ "subelemen": "Menentukan respons emosional berdasarkan konflik/peristiwa tokoh (pendapat tokoh pembaca)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Si Pahit Lidah dan Sawah yang Membatu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Si Pahit Lidah dan Sawah yang Membatu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#FEF9C3\"/><rect y=\"230\" width=\"560\" height=\"70\" fill=\"#A16207\"/><g id=\"pondok\"><rect x=\"40\" y=\"150\" width=\"110\" height=\"80\" fill=\"#D6B47A\" stroke=\"#78350F\" stroke-width=\"4\"/><path d=\"M28,150 L95,95 L162,150z\" fill=\"#65A30D\" stroke=\"#3F6212\" stroke-width=\"4\"/><rect x=\"82\" y=\"180\" width=\"26\" height=\"50\" fill=\"#78350F\"/></g><g id=\"batu-batu\"><ellipse cx=\"240\" cy=\"215\" rx=\"34\" ry=\"22\" fill=\"#9CA3AF\" stroke=\"#374151\" stroke-width=\"4\"/><ellipse cx=\"305\" cy=\"222\" rx=\"28\" ry=\"18\" fill=\"#D1D5DB\" stroke=\"#374151\" stroke-width=\"4\"/><ellipse cx=\"270\" cy=\"190\" rx=\"24\" ry=\"16\" fill=\"#9CA3AF\" stroke=\"#374151\" stroke-width=\"4\"/></g><g id=\"padi-hijau\"><path d=\"M400,230 v-70 M430,230 v-85 M460,230 v-75 M490,230 v-80\" stroke=\"#15803D\" stroke-width=\"6\"/><ellipse cx=\"400\" cy=\"152\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"430\" cy=\"135\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"460\" cy=\"145\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"490\" cy=\"140\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu kala, di Sumatra Selatan, hiduplah seorang pemuda sakti bernama Serunting. Orang menjulukinya Si Pahit Lidah karena setiap ucapannya selalu menjadi kenyataan. Meski begitu, ia jarang berbicara kasar. Pada suatu siang yang terik, ia tiba di sebuah dusun setelah berjalan jauh. Dusun itu sepi karena para penduduk sedang bekerja. Perutnya sangat lapar. Ia melihat seorang petani sedang beristirahat di pondok dekat sawahnya yang menguning. \"Bolehkah saya meminta sedikit nasi, Pak?\" tanya Serunting dengan sopan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Petani itu menggeleng. \"Pergi sana! Nasi ini bukan untuk orang asing,\" katanya dengan ketus. Padahal, bakul nasinya masih penuh. Serunting terkejut dan sakit hati. Dalam amarahnya, ia berseru, \"Sawah ini lebih pantas menjadi batu!\" Seketika padi yang menguning itu berubah menjadi hamparan batu keras. Petani itu terduduk lemas. Ia menangis karena sawahnya satu-satunya telah rusak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melihat petani menangis, amarah Serunting mereda. Ia menyesal telah berkata tanpa berpikir. Ia berjanji tidak akan mengutuk lagi. Ia juga menjaga ucapannya agar hanya berisi kebaikan. Sejak hari itu, ia membantu petani mengolah tanah di samping sawah yang membatu. Hari demi hari, ia bekerja tanpa mengeluh. Dengan hati bersih, ia berdoa agar tanah itu subur. Beberapa bulan kemudian, padi hijau tumbuh di sana. Petani itu pun meminta maaf atas sikap kasarnya. Si Pahit Lidah tersenyum dan memaafkannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah membaca cerita, Gita berpendapat bahwa ia kecewa pada sikap Serunting yang mengutuk sawah karena marah. Gita merasa bahwa amarah membuat orang bertindak tanpa berpikir. Hadi dan Indah pun setuju dengan pendapat Gita."
+   }
+  ],
+  "pertanyaan": "Alasan apa yang memperkuat Hadi dan Indah setuju dengan pendapat Gita? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Gita menyesalkan Serunting yang mengutuk sawah itu sebelum petani menolak memberinya nasi.",
+   "Gita menilai Serunting tidak menyesal setelah sawah petani menjadi batu.",
+   "Gita menyayangkan Serunting yang berkata dalam amarah sehingga sawah petani berubah menjadi batu."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu cerita, pendapat Gita, dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pendapat Gita",
+    "langkah": "Pahami",
+    "ringkas": "Amarah tanpa berpikir",
+    "narasi": "Kita pahami dulu pendapat Gita.",
+    "butir": [
+     {
+      "narasi": "Gita kecewa karena Serunting mengutuk sawah saat marah, tanpa berpikir lebih dulu.",
+      "tanda": [
+       {
+        "kutip": "Gita merasa bahwa amarah membuat orang bertindak tanpa berpikir.",
+        "alat": "stabilo",
+        "label": "PENDAPAT GITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi alasan yang memperkuat harus menunjukkan bahwa Serunting bertindak karena amarah dan akibatnya buruk.",
+      "tulis": [
+       {
+        "teks": "marah → tanpa berpikir → akibat buruk",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai teks dan mendukung pendapat Gita. Kalau tidak sesuai teks, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai teks, mendukung Gita",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai teks",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Sebelum menolak?",
+    "narasi": "Pernyataan satu: Gita menyesalkan Serunting yang mengutuk sawah itu sebelum petani menolak memberinya nasi.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kutukan terjadi sebelum atau sesudah petani menolak?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sesudah. Petani menggeleng dan berkata ketus lebih dulu, baru Serunting marah. Pernyataan ini bertentangan dengan cerita, jadi salah.",
+      "tanda": [
+       {
+        "kutip": "Petani itu menggeleng.",
+        "alat": "lingkar",
+        "label": "MENOLAK DULU",
+        "warna": "merah"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "kutukan sesudah penolakan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Tidak menyesal?",
+    "narasi": "Pernyataan dua: Gita menilai Serunting tidak menyesal setelah sawah petani menjadi batu.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: bagaimana perasaan Serunting setelah sawah menjadi batu?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia menyesal telah berkata tanpa berpikir. Pernyataan ini bertentangan dengan teks. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "kutip": "Ia menyesal telah berkata tanpa berpikir.",
+        "alat": "lingkar",
+        "label": "IA MENYESAL",
+        "warna": "merah"
+       },
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Serunting menyesal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Marah, sawah rusak?",
+    "narasi": "Pernyataan tiga: Gita menyayangkan Serunting yang berkata dalam amarah sehingga sawah petani berubah menjadi batu.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah bukti Serunting berkata dalam amarah dan sawah rusak?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Dalam amarahnya, Serunting berseru dan sawah menjadi batu, sesuai pendapat Gita. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "kutip": "Dalam amarahnya, ia berseru, \"Sawah ini lebih pantas menjadi batu!\"",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "marah menyebabkan sawah rusak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sesal ≠ tidak menyesal",
+    "narasi": "Pernyataan dua paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Gita kecewa pada tindakan awal Serunting, tetapi cerita tetap menyebut Serunting menyesal. Jangan tertukar antara sikap awal dan sikap akhirnya.",
+      "tulis": [
+       {
+        "teks": "✗ kecewa → berarti tokoh tidak menyesal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kecewa pada tindakan, tokoh tetap menyesal",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan alasan dengan peristiwa",
+    "narasi": "Jadi jawabannya: salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya respons emosional terhadap tokoh. Tipsnya, cocokkan alasan yang diberikan dengan urutan peristiwa dan perasaan tokoh yang tertulis di cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · S · B",
+        "warna": "biru"
+       },
+       "Konsep: respons emosional pembaca",
+       {
+        "teks": "Tips: cocokkan alasan dengan peristiwa tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

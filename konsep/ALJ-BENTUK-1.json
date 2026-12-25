@@ -1,0 +1,307 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-BENTUK-1",
+ "materi": "ALJ-BENTUK",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Bentuk Aljabar",
+ "sub": "suku sejenis",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bentuk Aljabar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Suku sejenis adalah suku yang variabel dan pangkatnya sama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hanya suku sejenis yang boleh dijumlah atau dikurang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: sederhanakan bentuk berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 86\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"86\" fill=\"#FFF8F0\"/><g id=\"s1\"><text x=\"70\" y=\"56\" font-size=\"38\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">3x</text></g><text x=\"118\" y=\"56\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">+</text><g id=\"s2\"><text x=\"163\" y=\"56\" font-size=\"38\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#047857\">2y</text></g><text x=\"211\" y=\"56\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">+</text><g id=\"s3\"><text x=\"256\" y=\"56\" font-size=\"38\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">2x</text></g><g id=\"s4\"><text x=\"332\" y=\"56\" font-size=\"38\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#047857\">− y</text></g></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Bentuk aljabar",
+    "langkah": "Mulai",
+    "ringkas": "Kumpulkan yang sejenis",
+    "narasi": "Tiga x tambah dua y, bisa digabung tidak? Yuk kita lihat.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Suku, koefisien, variabel",
+    "narasi": "Kenali dulu bagian-bagiannya.",
+    "butir": [
+     {
+      "narasi": "Tiga x adalah satu suku. Tiga disebut koefisien, dan x disebut variabel.",
+      "tanda": [
+       {
+        "svg": "s1",
+        "alat": "lingkar",
+        "label": "SUKU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3x → koefisien 3, variabel x",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "s1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga x artinya ada tiga buah x. Dua y artinya ada dua buah y.",
+      "gerak": {
+       "bentuk": "ubin",
+       "suku": [
+        [
+         "x",
+         3
+        ],
+        [
+         "y",
+         2
+        ],
+        [
+         "x",
+         2
+        ],
+        [
+         "y",
+         -1
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Suku sejenis punya variabel dan pangkat yang sama. Hanya yang sejenis yang boleh digabung.",
+      "tanda": [
+       {
+        "kutip": "variabel dan pangkatnya sama",
+        "alat": "stabilo",
+        "label": "SEJENIS"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "3x + 2y + 2x − y",
+    "narasi": "Sekarang kita sederhanakan.",
+    "butir": [
+     {
+      "narasi": "Kumpulkan yang sejenis. Semua x di atas, semua y di bawah.",
+      "tulis": [
+       {
+        "teks": "3x + 2x + 2y − y",
+        "label": "① Kumpulkan",
+        "dari": [
+         {
+          "angka": "3x",
+          "svg": "s1"
+         },
+         {
+          "angka": "2x",
+          "svg": "s3"
+         },
+         {
+          "angka": "2y",
+          "svg": "s2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "ubin",
+       "suku": [
+        [
+         "x",
+         3
+        ],
+        [
+         "y",
+         2
+        ],
+        [
+         "x",
+         2
+        ],
+        [
+         "y",
+         -1
+        ]
+       ],
+       "kumpul": true
+      }
+     },
+     {
+      "narasi": "Satu y dan satu minus y saling menghapus.",
+      "tulis": [
+       {
+        "teks": "2y − y = y",
+        "label": "② Hapus"
+       }
+      ],
+      "gerak": {
+       "bentuk": "ubin",
+       "suku": [
+        [
+         "x",
+         3
+        ],
+        [
+         "y",
+         2
+        ],
+        [
+         "x",
+         2
+        ],
+        [
+         "y",
+         -1
+        ]
+       ],
+       "sudah": true,
+       "coret": true
+      }
+     },
+     {
+      "narasi": "Tersisa lima x dan satu y.",
+      "tulis": [
+       {
+        "teks": "3x + 2x = 5x",
+        "label": "③ Jumlah",
+        "hasil": {
+         "angka": "5x",
+         "id": "b"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "ubin",
+       "suku": [
+        [
+         "x",
+         3
+        ],
+        [
+         "y",
+         2
+        ],
+        [
+         "x",
+         2
+        ],
+        [
+         "y",
+         -1
+        ]
+       ],
+       "sudah": true,
+       "hasil": "5x + y"
+      }
+     },
+     {
+      "narasi": "Jadi hasilnya lima x tambah y. Berhenti di sini, karena x dan y tidak sejenis.",
+      "tulis": [
+       {
+        "teks": "5x + y",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5x",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan gabung x dan y",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, menggabungkan yang tidak sejenis. Lima x tambah y bukan enam x y.",
+      "tulis": [
+       {
+        "teks": "✗ 5x + y = 6xy",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tanda minus di depan kurung. Semua tanda di dalam kurung harus dibalik.",
+      "tulis": [
+       {
+        "teks": "✗ −(2x − 3) = −2x − 3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ −(2x − 3) = −2x + 3",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Sejenis dulu, baru hitung",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Kumpulkan suku sejenis, lalu hitung koefisiennya. Variabelnya tetap.",
+      "tulis": [
+       {
+        "teks": "kumpulkan → hitung koefisien",
+        "warna": "biru"
+       },
+       {
+        "teks": "variabel tetap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-BARIS-1",
+ "materi": "ALJ-BARIS",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Barisan Aritmetika",
+ "sub": "Uₙ = a + (n − 1) × b",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Barisan Aritmetika"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Barisan aritmetika adalah barisan yang selisihnya selalu sama."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "Uₙ = a + (n − 1) × b"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "a = suku pertama, b = beda (selisih)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: berapa batang korek pada pola ke-10?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 112\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"112\" fill=\"#FFF8F0\"/><line x1=\"40\" y1=\"64\" x2=\"40\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"40\" y1=\"34\" x2=\"70\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"40\" y1=\"64\" x2=\"70\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"70\" y1=\"34\" x2=\"70\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"130\" y1=\"34\" x2=\"160\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"130\" y1=\"64\" x2=\"160\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"160\" y1=\"34\" x2=\"160\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"160\" y1=\"34\" x2=\"190\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"160\" y1=\"64\" x2=\"190\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"190\" y1=\"34\" x2=\"190\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"255\" y1=\"64\" x2=\"255\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"255\" y1=\"34\" x2=\"285\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"255\" y1=\"64\" x2=\"285\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"285\" y1=\"34\" x2=\"285\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"285\" y1=\"34\" x2=\"315\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"285\" y1=\"64\" x2=\"315\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"315\" y1=\"34\" x2=\"315\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"315\" y1=\"34\" x2=\"345\" y2=\"34\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"315\" y1=\"64\" x2=\"345\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><line x1=\"345\" y1=\"34\" x2=\"345\" y2=\"64\" stroke=\"#B45309\" stroke-width=\"5\" stroke-linecap=\"round\" /><text id=\"u1\" x=\"55\" y=\"96\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text id=\"u2\" x=\"160\" y=\"96\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text><text id=\"u3\" x=\"300\" y=\"96\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text><text x=\"380\" y=\"56\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">…</text></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Barisan aritmetika",
+    "langkah": "Mulai",
+    "ringkas": "Selisihnya selalu sama",
+    "narasi": "Berapa batang korek di pola kesepuluh? Tidak perlu digambar semua.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Beda dan suku pertama",
+    "narasi": "Kita lihat polanya.",
+    "butir": [
+     {
+      "narasi": "Pola pertama empat batang, lalu tujuh, lalu sepuluh, lalu tiga belas.",
+      "gerak": {
+       "bentuk": "pola",
+       "n": 4
+      }
+     },
+     {
+      "narasi": "Setiap persegi baru hanya perlu tiga batang lagi. Jadi bedanya tiga.",
+      "tulis": [
+       {
+        "teks": "7 − 4 = 3",
+        "label": "Beda",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "u2"
+         },
+         {
+          "angka": "4",
+          "svg": "u1"
+         }
+        ]
+       },
+       {
+        "teks": "10 − 7 = 3",
+        "label": "Beda",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "u3"
+         },
+         {
+          "angka": "7",
+          "svg": "u2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "pola",
+       "n": 4,
+       "tambah": true
+      }
+     },
+     {
+      "narasi": "Sampai pola kedua, tambah tiga satu kali. Sampai pola ketiga, dua kali. Jadi selalu n dikurangi satu kali.",
+      "tulis": [
+       {
+        "teks": "pola ke-3 = 4 + 2 × 3 = 10"
+       }
+      ]
+     },
+     {
+      "narasi": "Itulah rumusnya: suku pertama, tambah n kurang satu, kali beda.",
+      "tanda": [
+       {
+        "kutip": "Uₙ = a + (n − 1) × b",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Uₙ = a + (n − 1) × b",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Pola ke-10",
+    "narasi": "Sekarang kita cari pola kesepuluh.",
+    "butir": [
+     {
+      "narasi": "Suku pertamanya empat, dan bedanya tiga.",
+      "tanda": [
+       {
+        "svg": "u1",
+        "alat": "lingkar",
+        "label": "a"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "a = 4, b = 3",
+        "label": "① Data",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "u1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "a"
+         },
+         {
+          "angka": "3",
+          "id": "b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk pola kesepuluh, n dikurangi satu sama dengan sembilan.",
+      "tulis": [
+       {
+        "teks": "n − 1 = 10 − 1 = 9",
+        "label": "② Langkah",
+        "hasil": {
+         "angka": "9",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kali dikerjakan dulu. Sembilan kali tiga sama dengan dua puluh tujuh.",
+      "tulis": [
+       {
+        "teks": "9 × 3 = 27",
+        "label": "③ Kali",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "c"
+         },
+         {
+          "angka": "3",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "27",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu empat tambah dua puluh tujuh sama dengan tiga puluh satu.",
+      "tulis": [
+       {
+        "teks": "4 + 27 = 31",
+        "label": "④ Tambah",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "a"
+         },
+         {
+          "angka": "27",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "31",
+         "id": "d"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pola kesepuluh memakai tiga puluh satu batang.",
+      "tulis": [
+       {
+        "teks": "U₁₀ = 31 batang",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "31",
+          "hasil": "d"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "n − 1, bukan n",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahan umum: memakai sepuluh, bukan sembilan. Hasilnya jadi tiga puluh empat.",
+      "tulis": [
+       {
+        "teks": "✗ 4 + 10 × 3 = 34",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Cek dengan pola pertama. Kalau rumusnya benar, hasilnya harus empat.",
+      "tanda": [
+       {
+        "svg": "u1",
+        "alat": "lingkar",
+        "label": "CEK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✓ U₁ = 4 + 0 × 3 = 4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "u1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Suku pertama + (n − 1) beda",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cari suku pertama dan bedanya, lalu tambahkan beda sebanyak n kurang satu kali.",
+      "tanda": [
+       {
+        "kutip": "Uₙ = a + (n − 1) × b",
+        "alat": "sorot",
+        "label": "INGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "b = U₂ − U₁",
+        "warna": "biru"
+       },
+       {
+        "teks": "Uₙ = a + (n − 1) × b",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

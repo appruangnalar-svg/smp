@@ -1,0 +1,333 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-14",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 14,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Bengkel Sabtu: Perbaiki, Jangan Buang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bengkel Sabtu: Perbaiki, Jangan Buang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kipas angin mati? Mainan patah? Jangan buru-buru dibuang! Bengkel Sabtu adalah tempat warga Kampung Melati memperbaiki barang rusak bersama relawan. Di sini, barang lama mendapat kesempatan kedua dan kita belajar memperbaikinya sendiri. Belum pernah memegang obeng? Tidak masalah! Relawan akan membimbingmu selangkah demi selangkah."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Cara Ikut"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Daftarkan barangmu di meja depan. Relawan akan memeriksa kerusakannya, lalu kamu memperbaikinya bersama mereka. Alat dipinjamkan gratis. Suku cadang baru dibayar sesuai harga toko. Setiap orang boleh membawa paling banyak dua barang."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jadwal dan Tempat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bengkel dibuka setiap Sabtu pukul 08.00–12.00 WIB di Balai RW 05. Anak di bawah 13 tahun perlu didampingi orang dewasa. Televisi tabung dan microwave tidak diterima karena berbahaya jika dibuka."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Barang yang Sering Datang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selama tiga bulan terakhir, hampir separuh barang yang dibawa warga adalah elektronik kecil, seperti kipas angin dan setrika. Mainan berada di urutan kedua."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 440' font-family='Arial, Helvetica, sans-serif'><rect id='semua-diagram' width='900' height='440' rx='16' fill='#F8FAFC'/><text id='judul-diagram' x='450' y='44' text-anchor='middle' font-size='30' font-weight='700' fill='#0F172A'>Jenis Barang yang Dibawa Warga</text><path id='juring-elektronik' d='M230 250 L230.0 85.0 A165 165 0 0 1 281.0 406.9 Z' fill='#1D4ED8' stroke='#ffffff' stroke-width='4'/><text x='334' y='243' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>45%</text><g id='ket-elektronik'><rect x='500' y='130' width='36' height='36' rx='7' fill='#1D4ED8'/><text x='554' y='159' font-size='31' fill='#0F172A'>Elektronik kecil</text></g><path id='juring-mainan' d='M230 250 L281.0 406.9 A165 165 0 0 1 73.1 301.0 Z' fill='#EA580C' stroke='#ffffff' stroke-width='4'/><text x='182' y='354' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>25%</text><g id='ket-mainan'><rect x='500' y='204' width='36' height='36' rx='7' fill='#EA580C'/><text x='554' y='233' font-size='31' fill='#0F172A'>Mainan</text></g><path id='juring-pakaian' d='M230 250 L73.1 301.0 A165 165 0 0 1 133.0 116.5 Z' fill='#15803D' stroke='#ffffff' stroke-width='4'/><text x='130' y='227' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>20%</text><g id='ket-pakaian'><rect x='500' y='278' width='36' height='36' rx='7' fill='#15803D'/><text x='554' y='307' font-size='31' fill='#0F172A'>Pakaian</text></g><path id='juring-sepeda' d='M230 250 L133.0 116.5 A165 165 0 0 1 230.0 85.0 Z' fill='#7C3AED' stroke='#ffffff' stroke-width='4'/><text x='197' y='160' text-anchor='middle' font-size='29' font-weight='700' fill='#ffffff'>10%</text><g id='ket-sepeda'><rect x='500' y='352' width='36' height='36' rx='7' fill='#7C3AED'/><text x='554' y='381' font-size='31' fill='#0F172A'>Sepeda</text></g></svg>",
+    "lebar": 0.95
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Datang!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Satu barang yang diperbaiki berarti satu sampah berkurang. Punya keahlian menjahit atau menyolder? Bergabunglah menjadi relawan. Ajak juga keluarga dan tetanggamu. Ayo, bawa barang rusakmu Sabtu ini!"
+   }
+  ],
+  "pertanyaan": "Simpulan yang tepat berdasarkan brosur tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Warga dapat memperbaiki barang sambil belajar dari relawan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Semua layanan, termasuk suku cadang baru, tidak dipungut biaya."
+   },
+   {
+    "huruf": "C",
+    "teks": "Pemilik barang cukup menunggu di rumah sampai relawan selesai memperbaikinya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Setiap jenis barang elektronik boleh dibawa ke Bengkel Sabtu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu brosur dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Menarik simpulan",
+    "langkah": "Pahami",
+    "ringkas": "Didukung bukti, tidak berlebihan",
+    "narasi": "Kita ingat dulu syarat simpulan.",
+    "butir": [
+     {
+      "narasi": "Simpulan harus didukung isi brosur. Simpulan tidak boleh bertentangan dan tidak boleh berlebihan.",
+      "tulis": [
+       "cek: ada bukti?",
+       "cek: bertentangan? berlebihan?"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: sambil belajar",
+    "langkah": "A",
+    "ringkas": "Gabungkan dua bukti",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah warga dapat memperbaiki barang sambil belajar dari relawan?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Pembuka menyebut kita belajar memperbaikinya sendiri. Bagian cara ikut menyebut perbaikan dilakukan bersama relawan.",
+      "tanda": [
+       {
+        "kutip": "kita belajar memperbaikinya sendiri",
+        "alat": "stabilo",
+        "label": "BUKTI 1"
+       },
+       {
+        "kutip": "kamu memperbaikinya bersama mereka",
+        "alat": "stabilo",
+        "label": "BUKTI 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua bukti ini mendukung. Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "didukung dua bagian"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: semuanya gratis",
+    "langkah": "B",
+    "ringkas": "Tidak semuanya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah semuanya tidak dipungut biaya?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Yang gratis hanya pinjaman alat. Suku cadang baru tetap dibayar.",
+      "tanda": [
+       {
+        "kutip": "Alat dipinjamkan gratis.",
+        "alat": "stabilo",
+        "label": "GRATIS"
+       },
+       {
+        "kutip": "Suku cadang baru dibayar sesuai harga toko.",
+        "alat": "stabilo",
+        "label": "DIBAYAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "suku cadang baru dibayar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: cukup menunggu",
+    "langkah": "C",
+    "ringkas": "Pemilik ikut bekerja",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah pemilik barang cukup menunggu di rumah?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Pemilik barang ikut memperbaiki bersama relawan.",
+      "tanda": [
+       {
+        "kutip": "lalu kamu memperbaikinya bersama mereka",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "pemilik ikut memperbaiki"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: semua elektronik",
+    "langkah": "D",
+    "ringkas": "Ada pengecualian",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah semua barang elektronik boleh dibawa?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Televisi tabung dan microwave tidak diterima, karena berbahaya jika dibuka.",
+      "tanda": [
+       {
+        "kutip": "Televisi tabung dan microwave tidak diterima",
+        "alat": "stabilo",
+        "label": "PENGECUALIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "ada yang tidak diterima"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kata semua",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Opsi B dan D memakai kata semua dan setiap. Cari pengecualiannya di dalam teks.",
+      "tulis": [
+       {
+        "teks": "✗ semua barang elektronik diterima",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ada yang tidak diterima",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "A",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menarik simpulan. Tipsnya, gabungkan beberapa bukti dan waspadai kata semua.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: simpulan berdasarkan teks",
+       {
+        "teks": "Tips: waspadai kata semua dan setiap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

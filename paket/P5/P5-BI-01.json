@@ -1,0 +1,413 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-01",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Mengidentifikasi makna penggunaan istilah bidang tertentu dalam teks",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Menabung Sampah lewat Ponsel",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Menabung Sampah lewat Ponsel"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Warga Surabaya kini dapat menabung sampah lewat ponsel. Salah satu kelurahan di kota itu memakai bank sampah digital, yaitu bank sampah yang mencatat setoran warga melalui aplikasi, bukan buku tabungan kertas. Program itu dimulai agar warga lebih rajin memilah sampah dari rumah dan mengurangi tumpukan sampah di kampung. Dengan aplikasi itu, warga dapat memeriksa jumlah tabungannya kapan saja, tanpa menunggu petugas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya terdiri atas beberapa tahap. Mula-mula, warga mendaftar di aplikasi dan mendapat kode QR. Setelah itu, warga melakukan pemilahan di rumah, yaitu memisahkan sampah anorganik, seperti botol plastik dan kaleng, dari sampah lain. Berikutnya, warga membawa sampah terpilah ke petugas dan memindai kode QR. Petugas lalu menimbang sampah dan memasukkan beratnya ke aplikasi. Terakhir, berat itu diubah menjadi poin dan masuk ke saldo digital warga. Saldo dapat ditukar dengan pulsa atau bahan pangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah yang tidak laku dijual disebut residu. Residu tidak dihitung sebagai setoran dan dibuang ke tempat pembuangan akhir. Petugas menerima setoran setiap Sabtu pagi di balai kelurahan setempat. Ketua pengurus, Ratna Wulandari, menjelaskan manfaat aplikasi itu. “Warga tidak perlu membawa buku tabungan. Semua setoran tercatat otomatis,” ujarnya. Pengurus berencana menambah satu titik setor pada bulan depan. Ratna yakin kebiasaan memilah sampah akan menjadi budaya warga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anorganik: sampah yang bukan berasal dari makhluk hidup dan umumnya sulit terurai, misalnya botol plastik dan kaleng."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kode QR: kode berbentuk kotak yang dibaca dengan kamera ponsel."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Poin: angka yang menunjukkan nilai berat sampah yang disetor."
+   }
+  ],
+  "pertanyaan": "Pilihlah tiga pernyataan yang sesuai dengan makna istilah dalam bacaan!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Bank sampah digital: bank sampah yang mencatat setoran warga lewat aplikasi."
+   },
+   {
+    "huruf": "B",
+    "teks": "Pemilahan: kegiatan memisahkan sampah anorganik dari sampah lain."
+   },
+   {
+    "huruf": "C",
+    "teks": "Residu: sampah anorganik yang dihitung sebagai setoran warga."
+   },
+   {
+    "huruf": "D",
+    "teks": "Saldo digital: tempat poin warga tercatat dan dapat ditukar dengan pulsa atau bahan pangan."
+   },
+   {
+    "huruf": "E",
+    "teks": "Kode QR: alat yang dipakai petugas untuk menimbang sampah."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari makna istilah",
+    "langkah": "Pahami",
+    "ringkas": "Makna istilah dalam teks",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta kita memilih tiga pernyataan yang sesuai dengan makna istilah dalam bacaan.",
+      "tanda": [
+       {
+        "kutip": "Glosarium",
+        "alat": "stabilo",
+        "label": "GLOSARIUM"
+       }
+      ],
+      "tulis": [
+       "Tugas: pilih tiga makna istilah yang cocok dengan teks"
+      ]
+     },
+     {
+      "narasi": "Makna istilah kita cari di kalimat penjelas bacaan dan di glosarium. Pernyataan yang tidak cocok dengan penjelasan itu salah.",
+      "tanda": [
+       {
+        "kutip": "Anorganik: sampah yang bukan berasal dari makhluk hidup dan umumnya sulit terurai, misalnya botol plastik dan kaleng.",
+        "alat": "stabilo",
+        "label": "PENJELASAN ISTILAH"
+       }
+      ],
+      "tulis": [
+       "Cek: cocok dengan penjelasan teks?",
+       "✓ cocok → benar",
+       "✗ tertukar / bertentangan → salah"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: bank sampah digital berarti pencatatan setoran lewat aplikasi. Apakah teks berkata begitu?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya ada di kalimat pertama."
+     },
+     {
+      "narasi": "Bank sampah digital dijelaskan sebagai bank sampah yang mencatat setoran warga melalui aplikasi, bukan buku tabungan kertas.",
+      "tanda": [
+       {
+        "kutip": "bank sampah digital, yaitu bank sampah yang mencatat setoran warga melalui aplikasi, bukan buku tabungan kertas",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok dengan teks, jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Sesuai kalimat penjelas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: pemilahan berarti memisahkan sampah anorganik dari sampah lain. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menjelaskan pemilahan dengan kata yaitu, lalu menyebut memisahkan sampah anorganik, seperti botol plastik dan kaleng, dari sampah lain.",
+      "tanda": [
+       {
+        "kutip": "pemilahan di rumah, yaitu memisahkan sampah anorganik, seperti botol plastik dan kaleng, dari sampah lain",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok, jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Sama dengan penjelasan teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: residu adalah sampah anorganik yang dihitung sebagai setoran warga. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks berkata sebaliknya. Residu adalah sampah yang tidak laku dijual, dan residu tidak dihitung sebagai setoran.",
+      "tanda": [
+       {
+        "kutip": "Sampah yang tidak laku dijual disebut residu.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "Residu tidak dihitung sebagai setoran",
+        "alat": "stabilo",
+        "label": "BERTENTANGAN"
+       }
+      ],
+      "tulis": [
+       "Opsi C: residu = setoran ✗",
+       "Teks: residu = tidak laku dijual, tidak dihitung"
+      ]
+     },
+     {
+      "narasi": "Opsi C bertentangan dengan teks, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Bertentangan dengan teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: saldo digital adalah tempat poin warga tercatat, dan dapat ditukar dengan pulsa atau bahan pangan. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut berat sampah diubah menjadi poin dan masuk ke saldo digital."
+     },
+     {
+      "narasi": "Kalimat berikutnya menyebut saldo dapat ditukar dengan pulsa atau bahan pangan.",
+      "tanda": [
+       {
+        "kutip": "berat itu diubah menjadi poin dan masuk ke saldo digital warga. Saldo dapat ditukar dengan pulsa atau bahan pangan",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok, jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Poin masuk saldo, bisa ditukar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi E",
+    "langkah": "E",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi E.",
+    "sasaran": {
+     "opsi": "E"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: kode QR adalah alat yang dipakai petugas untuk menimbang sampah. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "E",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang menimbang sampah adalah petugas, bukan kode QR. Glosarium menjelaskan bahwa kode QR dibaca dengan kamera ponsel.",
+      "tanda": [
+       {
+        "kutip": "Petugas lalu menimbang sampah",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "Kode QR: kode berbentuk kotak yang dibaca dengan kamera ponsel.",
+        "alat": "stabilo",
+        "label": "ARTI KODE QR"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua hal tertukar, jadi opsi E salah.",
+      "tanda": [
+       {
+        "opsi": "E",
+        "benar": false,
+        "catatan": "Tertukar: QR bukan timbangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Istilah benar, makna salah",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, istilahnya benar ada di teks, tetapi maknanya dibalik. Residu pada opsi C contohnya.",
+      "tulis": [
+       {
+        "teks": "✗ residu = setoran",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ residu = tidak laku dijual, tidak dihitung",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, dua hal yang dekat di teks saling tertukar. Petugas yang menimbang, sedangkan kode QR hanya dibaca.",
+      "tulis": [
+       {
+        "teks": "✗ kode QR = alat timbang",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ petugas = penimbang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan penjelasan teks",
+    "narasi": "Jadi jawabannya A, B, dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya makna istilah bidang dalam teks. Tipsnya, cocokkan setiap opsi dengan kalimat penjelas istilah itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, D",
+        "warna": "biru"
+       },
+       "Konsep: makna istilah bidang dalam teks",
+       {
+        "teks": "Tips: cocokkan opsi dengan kalimat penjelas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

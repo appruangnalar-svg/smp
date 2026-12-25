@@ -1,0 +1,215 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-11-1",
+ "materi": "BI-11",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Tanggapan terhadap Cerita",
+ "sub": "alasan harus ada buktinya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tanggapan terhadap Cerita"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Suka atau kagum itu boleh berbeda. Tapi alasannya harus cocok dengan isi cerita."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di lomba lari sekolah, Lani memimpin sampai tikungan terakhir. Tiba-tiba Sari, lawannya, terjatuh. Lani berbalik dan memapah Sari sampai ke garis akhir. Mereka tiba paling belakang, tetapi semua penonton berdiri dan bertepuk tangan."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Tanggapan",
+    "langkah": "Mulai",
+    "ringkas": "Kenapa kamu kagum?",
+    "narasi": "Lani tidak menang. Tapi semua orang bertepuk tangan. Kenapa?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Alasan + bukti",
+    "narasi": "Alasan yang baik punya bukti.",
+    "butir": [
+     {
+      "narasi": "Pasangkan alasan dengan tindakan tokoh di cerita.",
+      "gerak": {
+       "bentuk": "cocok",
+       "judul": [
+        "alasan kagum",
+        "bukti di cerita"
+       ],
+       "kiri": [
+        "Lani suka menolong",
+        "Lani tidak egois"
+       ],
+       "kanan": [
+        "memapah Sari ke garis akhir",
+        "berbalik walau sedang memimpin"
+       ],
+       "pasang": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "teks": "ada buktinya"
+      }
+     },
+     {
+      "narasi": "Perasaan setiap pembaca boleh berbeda. Yang dinilai adalah kecocokan alasannya.",
+      "tanda": [
+       {
+        "kutip": "alasannya harus cocok dengan isi cerita",
+        "alat": "stabilo",
+        "label": "KUNCI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "perasaan bebas, alasan harus cocok",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Mengapa kagum pada Lani?",
+    "narasi": "Sekarang kita cari buktinya.",
+    "butir": [
+     {
+      "narasi": "Lani sedang memimpin lomba, tapi ia berbalik dan memapah lawannya.",
+      "tanda": [
+       {
+        "kutip": "Lani memimpin",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Lani berbalik dan memapah Sari",
+        "alat": "garis",
+        "label": "TINDAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tanggapannya, saya kagum pada Lani karena ia mendahulukan menolong lawannya daripada menang.",
+      "tulis": [
+       {
+        "teks": "kagum karena mendahulukan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "menolong daripada menang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Terdengar bagus, tapi salah",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kagum karena Lani pantang menyerah sampai menjadi juara. Terdengar bagus, tapi Lani tidak juara.",
+      "tanda": [
+       {
+        "kutip": "Mereka tiba paling belakang",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ kagum karena jadi juara",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "cocok",
+       "judul": [
+        "alasan",
+        "cerita"
+       ],
+       "kiri": [
+        "menjadi juara"
+       ],
+       "kanan": [
+        "tiba paling belakang"
+       ],
+       "salah": [
+        [
+         0,
+         0
+        ]
+       ],
+       "baik": false,
+       "teks": "bertentangan"
+      }
+     },
+     {
+      "narasi": "Kagum karena Lani rajin berlatih setiap hari juga salah. Itu tidak disebutkan di cerita.",
+      "tulis": [
+       {
+        "teks": "✗ kagum karena rajin berlatih",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Rasa + alasan + bukti",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Sebutkan perasaanmu, alasannya, lalu tunjuk buktinya di cerita.",
+      "tulis": [
+       {
+        "teks": "rasa → alasan → bukti",
+        "warna": "biru"
+       },
+       {
+        "teks": "tidak ada buktinya? jangan dipilih",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

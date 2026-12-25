@@ -1,0 +1,292 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-05",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 5,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Tebal Sehelai Benang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Arya tinggal di Yogyakarta. Ia mengukur tebal sehelai benang batik dengan alat ukur digital. Hasilnya 0,00045 meter. Arya akan menulis hasil itu dalam notasi ilmiah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Notasi ilmiah berbentuk a × 10ⁿ, dengan 1 ≤ a < 10 dan n bilangan bulat."
+   }
+  ],
+  "pertanyaan": "Tebal benang itu dalam notasi ilmiah adalah … meter.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "4,5 × 10⁴"
+   },
+   {
+    "huruf": "B",
+    "teks": "45 × 10⁻⁵"
+   },
+   {
+    "huruf": "C",
+    "teks": "4,5 × 10⁻³"
+   },
+   {
+    "huruf": "D",
+    "teks": "4,5 × 10⁻⁴"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Syarat notasi ilmiah",
+    "langkah": "Pahami",
+    "ringkas": "Satu angka sebelum koma",
+    "narasi": "Kita lihat dulu syaratnya.",
+    "butir": [
+     {
+      "narasi": "Bilangan yang akan diubah adalah nol koma nol nol nol empat lima.",
+      "tanda": [
+       {
+        "kutip": "0,00045",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Bilangan di depan harus dari satu sampai kurang dari sepuluh.",
+      "tanda": [
+       {
+        "kutip": "1 ≤ a < 10",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi hanya ada satu angka sebelum koma, dan angka itu bukan nol.",
+      "tulis": [
+       "a: satu angka sebelum koma, bukan 0"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Geser komanya",
+    "langkah": "Hitung",
+    "ringkas": "Hitung langkah gesernya",
+    "narasi": "Sekarang kita geser komanya.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, tebalnya nol koma nol nol nol empat lima meter. Yang ditanya, notasi ilmiahnya.",
+      "tulis": [
+       {
+        "teks": "tebal = 0,00045",
+        "label": "Diketahui",
+        "dari": [
+         {
+          "angka": "0,00045",
+          "kutip": "0,00045"
+         }
+        ],
+        "hasil": {
+         "angka": "0,00045",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "a × 10ⁿ = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Geser koma ke kanan sampai berada di antara empat dan lima. Ada empat langkah.",
+      "gerak": {
+       "bentuk": "koma",
+       "angka": "000045",
+       "awal": 1,
+       "geser": 4,
+       "teks": "4,5 × 10⁻⁴"
+      }
+     },
+     {
+      "narasi": "Langkah satu: setelah koma digeser, bilangan depannya menjadi empat koma lima.",
+      "tulis": [
+       {
+        "teks": "a = 4,5",
+        "label": "① Depan",
+        "hasil": {
+         "angka": "4,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: koma bergeser empat langkah ke kanan karena bilangannya kecil. Jadi pangkatnya negatif empat.",
+      "tulis": [
+       {
+        "teks": "n = −4",
+        "label": "② Pangkat",
+        "hasil": {
+         "angka": "−4",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, tebal benang itu empat koma lima kali sepuluh pangkat negatif empat meter.",
+      "tulis": [
+       {
+        "teks": "0,00045 = 4,5 × 10⁻⁴",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "0,00045",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4,5",
+          "hasil": "h1"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek a dan pangkatnya",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A pangkatnya positif empat. Nilainya empat puluh lima ribu, jauh terlalu besar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "nilainya 45.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B nilainya memang sama. Tetapi empat puluh lima tidak kurang dari sepuluh, jadi bukan notasi ilmiah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "45 tidak kurang dari 10"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C hanya menghitung banyak nol di belakang koma, yaitu tiga. Padahal koma bergeser empat langkah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "sama dengan 0,0045"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D tepat. Bilangan depannya empat koma lima dan pangkatnya negatif empat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "koma geser 4 langkah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung langkah, bukan nolnya",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, yang dihitung hanya nol di belakang koma. Yang benar, hitung langkah komanya.",
+      "tulis": [
+       {
+        "teks": "✗ 3 nol → 10⁻³",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 4 langkah → 10⁻⁴",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, berhenti setelah nilainya sama. Bilangan depannya juga harus kurang dari sepuluh.",
+      "tulis": [
+       {
+        "teks": "✗ 45 × 10⁻⁵",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 4,5 × 10⁻⁴",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "D",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya notasi ilmiah untuk bilangan kecil. Tipsnya, geser koma ke kanan berarti pangkatnya negatif.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: notasi ilmiah",
+       {
+        "teks": "Tips: geser ke kanan → pangkat negatif",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

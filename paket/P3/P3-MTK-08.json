@@ -1,0 +1,677 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-08",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Air Tandon Yohanes",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes adalah siswa SMP di Ende. Ia memantau air di tandon rumahnya. Tandon itu sudah berisi air sejak awal pengamatan. Setiap jam, air yang terpakai jumlahnya sama. Grafik berikut menunjukkan volume air dalam tandon pada beberapa jam pertama."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 720 580\">\n<rect id=\"grafik\" width=\"720\" height=\"580\" rx=\"16\" fill=\"#EFF8FF\"/>\n<line x1=\"255\" y1=\"20\" x2=\"255\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"335\" y1=\"20\" x2=\"335\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"415\" y1=\"20\" x2=\"415\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"495\" y1=\"20\" x2=\"495\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"575\" y1=\"20\" x2=\"575\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"655\" y1=\"20\" x2=\"655\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"380\" x2=\"670\" y2=\"380\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"330\" x2=\"670\" y2=\"330\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"280\" x2=\"670\" y2=\"280\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"230\" x2=\"670\" y2=\"230\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"130\" x2=\"670\" y2=\"130\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"80\" x2=\"670\" y2=\"80\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"470\" x2=\"175\" y2=\"16\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#pa)\"/>\n<line x1=\"175\" y1=\"470\" x2=\"697\" y2=\"470\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#pa)\"/>\n<defs><marker id=\"pa\" markerWidth=\"12\" markerHeight=\"12\" refX=\"6\" refY=\"6\" orient=\"auto\"><path d=\"M0,0 L12,6 L0,12 z\" fill=\"#1E1B4B\"/></marker></defs>\n<text x=\"161\" y=\"89\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">800</text><text x=\"161\" y=\"139\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">750</text><text x=\"161\" y=\"189\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">700</text><text x=\"161\" y=\"239\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">650</text><text x=\"161\" y=\"289\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">600</text><text x=\"161\" y=\"339\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">550</text><text x=\"161\" y=\"389\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">500</text><text x=\"161\" y=\"490\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">0</text>\n<text x=\"255\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><text x=\"335\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><text x=\"415\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><text x=\"495\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text x=\"575\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><text x=\"655\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text>\n<path d=\"M167,440 l16,-10 M167,456 l16,-10\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<line id=\"garis\" x1=\"175\" y1=\"80\" x2=\"655\" y2=\"380\" stroke=\"#1E1B4B\" stroke-width=\"5\"/>\n<g id=\"titik-0\"><circle cx=\"175\" cy=\"80\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-2\"><circle cx=\"335\" cy=\"180\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-4\"><circle cx=\"495\" cy=\"280\" r=\"9\" fill=\"#DC2626\"/></g>\n<text x=\"430\" y=\"560\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Jam ke-</text>\n<text x=\"28\" y=\"250\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\" transform=\"rotate(-90 28 250)\">Volume Air (Liter)</text>\n</svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selama pengamatan, tandon tidak diisi lagi dan air terus terpakai dengan cara yang sama setiap jam."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Volume air dalam tandon berkurang 40 liter setiap jam.",
+   "Pada jam ke-10, volume air dalam tandon tersisa 300 liter.",
+   "Tandon kosong tepat setelah 16 jam pemakaian."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Air berkurang tetap tiap jam",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Setiap jam, air yang terpakai jumlahnya sama. Artinya, volume air turun tetap, dan grafiknya berupa garis lurus yang menurun.",
+      "tanda": [
+       {
+        "kutip": "Setiap jam, air yang terpakai jumlahnya sama.",
+        "alat": "garis",
+        "label": "TURUN TETAP"
+       }
+      ],
+      "tulis": [
+       "Turun tetap tiap jam → garis lurus menurun"
+      ]
+     },
+     {
+      "narasi": "Tandon tidak diisi lagi, dan air terus terpakai dengan cara yang sama.",
+      "tanda": [
+       {
+        "kutip": "Selama pengamatan, tandon tidak diisi lagi dan air terus terpakai dengan cara yang sama setiap jam.",
+        "alat": "stabilo",
+        "label": "POLA SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pola dari grafik berlaku terus untuk jam-jam berikutnya."
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai hasil hitungan dari grafik. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai hitungan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Baca grafiknya",
+    "langkah": "Hitung",
+    "ringkas": "Cari isi awal dan penurunan",
+    "narasi": "Sekarang kita baca grafiknya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui dari grafik. Pada jam nol, volume air delapan ratus liter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "0 jam → 800",
+        "dari": [
+         {
+          "angka": "800",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "800",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "AWAL 800"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu isi tandon di awal pengamatan."
+     },
+     {
+      "narasi": "Pada jam kedua, volume air tujuh ratus liter.",
+      "tanda": [
+       {
+        "svg": "titik-2",
+        "alat": "lingkar",
+        "label": "JAM 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2 jam → 700",
+        "dari": [
+         {
+          "angka": "700",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "700",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: air turun berapa liter setiap satu jam?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "turun per jam = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dari jam nol ke jam kedua, air turun dari delapan ratus ke tujuh ratus liter. Turunnya seratus liter.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-2",
+        "maju": "maju 2 jam",
+        "naik": "turun 100"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Turun",
+        "teks": "800 − 700 = 100",
+        "dari": [
+         {
+          "angka": "800",
+          "hasil": "d1"
+         },
+         {
+          "angka": "700",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: itu untuk dua jam. Untuk satu jam, bagi dua. Hasilnya lima puluh liter.",
+      "tulis": [
+       {
+        "label": "② Per jam",
+        "teks": "100 : 2 = 50",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, air turun lima puluh liter setiap jam.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "turun 50 liter per jam",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, turun per jam ini disebut gradien, nilainya negatif karena grafik menurun.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "FUNGSI LINEAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi fungsinya: f x sama dengan minus lima puluh x tambah delapan ratus.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "−50 = gradien → f(x) = −50x + 800"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Cek penurunan per jam",
+    "narasi": "Pernyataan satu: volume air dalam tandon berkurang empat puluh liter setiap jam.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah air berkurang empat puluh liter setiap jam?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari langkah tadi, kita tahu air turun lima puluh liter setiap jam.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "turun per jam = 50",
+        "hasil": {
+         "angka": "50",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan bilang turunnya empat puluh liter per jam. Benarkah?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "turun per jam = 40 ?",
+        "dari": [
+         {
+          "angka": "40",
+          "kutip": "40 liter"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh tidak sama dengan empat puluh. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "turunnya 50, bukan 40"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "50 ≠ 40 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d1"
+         },
+         {
+          "angka": "40",
+          "kutip": "40 liter"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Hitung jam kesepuluh",
+    "narasi": "Pernyataan dua: pada jam kesepuluh, volume air dalam tandon tersisa tiga ratus liter.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa liter air yang tersisa pada jam kesepuluh?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: isi awal delapan ratus liter, dan turun lima puluh liter tiap jam. Air terus terpakai dengan cara yang sama.",
+      "tanda": [
+       {
+        "kutip": "Selama pengamatan, tandon tidak diisi lagi dan air terus terpakai dengan cara yang sama setiap jam.",
+        "alat": "stabilo",
+        "label": "POLA SAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "awal = 800 ; turun per jam = 50",
+        "dari": [
+         {
+          "angka": "800",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "800",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "50",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "sisa air jam ke-10 = … ?",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "jam ke-10"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hitung air yang terpakai selama sepuluh jam. Lima puluh kali sepuluh sama dengan lima ratus liter.",
+      "tulis": [
+       {
+        "label": "① Terpakai",
+        "teks": "50 × 10 = 500",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d2"
+         },
+         {
+          "angka": "10",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "500",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kurangi dari isi awal. Delapan ratus dikurangi lima ratus, sisanya tiga ratus liter.",
+      "tulis": [
+       {
+        "label": "② Sisa",
+        "teks": "800 − 500 = 300",
+        "dari": [
+         {
+          "angka": "800",
+          "hasil": "d1"
+         },
+         {
+          "angka": "500",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "300",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "sisa 300 liter"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa = 300 liter → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "300",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Kapan tandon kosong?",
+    "narasi": "Pernyataan tiga: tandon kosong tepat setelah enam belas jam pemakaian.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: setelah berapa jam air di tandon habis? Apakah tepat enam belas jam?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: isi awal delapan ratus liter, dan turun lima puluh liter tiap jam.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "POLA SAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "awal = 800 ; turun per jam = 50",
+        "dari": [
+         {
+          "angka": "800",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "800",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "50",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "habis setelah = … jam ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: tandon kosong kalau seluruh air sudah terpakai. Delapan ratus dibagi lima puluh sama dengan enam belas jam.",
+      "tulis": [
+       {
+        "label": "① Jam habis",
+        "teks": "800 : 50 = 16",
+        "dari": [
+         {
+          "angka": "800",
+          "hasil": "d1"
+         },
+         {
+          "angka": "50",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kita cek balik. Lima puluh kali enam belas sama dengan delapan ratus, tepat menghabiskan isi tandon.",
+      "tulis": [
+       {
+        "label": "② Cek",
+        "teks": "50 × 16 = 800",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d2"
+         },
+         {
+          "angka": "16",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "800",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "kosong di jam ke-16"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "habis setelah 16 jam → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Turun dua jam, bukan satu",
+    "narasi": "Ini jebakan paling sering di soal ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memakai angka seratus sebagai penurunan tiap jam. Padahal seratus itu penurunan selama dua jam.",
+      "tulis": [
+       {
+        "teks": "✗ 800 : 100 = 8 jam",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, bagi dulu penurunan dengan banyak jamnya.",
+      "tulis": [
+       {
+        "teks": "✓ 100 : 2 = 50 per jam",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Baru hitung kapan air habis.",
+      "tulis": [
+       {
+        "teks": "✓ 800 : 50 = 16 jam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari awal dan penurunan",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fungsi linear dari grafik. Tipsnya, cari isi awal dan penurunan tiap jam, lalu hitung langkah demi langkah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari grafik",
+       {
+        "teks": "Tips: isi awal + penurunan per jam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

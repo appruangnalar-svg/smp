@@ -1,0 +1,323 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "id": "P6-BI-20",
+ "nomor": 20,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyimpulkan perbedaan unsur intrinsik (watak tokoh) dalam teks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Maria Walanda Maramis, Pelita bagi Perempuan Minahasa",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Maria Walanda Maramis, Pelita bagi Perempuan Minahasa"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria Walanda Maramis lahir pada tahun 1872 di Kema, Minahasa, Sulawesi Utara. Ia menjadi yatim piatu ketika masih kecil, lalu diasuh oleh pamannya di Maumbi. Di sana, ia bersekolah dan belajar banyak hal baru. Meskipun hidup sederhana, Maria rajin belajar dan gemar membaca. Kegemarannya itu membuatnya sadar bahwa ilmu sangat berguna bagi hidup."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah dewasa, Maria melihat banyak perempuan di sekitarnya kurang mendapat pelajaran. Ia yakin perempuan yang terdidik mampu mengasuh anak dengan baik dan membantu keluarganya. Menurutnya, ibu yang berpengetahuan akan menjadi teladan pertama bagi anak-anaknya. Pada tahun 1917, ia mendirikan organisasi Percintaan Ibu Kepada Anak Turunannya (PIKAT) di Manado. Organisasi itu membekali para gadis dengan keterampilan rumah tangga, seperti memasak dan menjahit."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan Maria tidak selalu disambut baik. Sebagian tokoh masyarakat ragu dan menganggap perempuan cukup berada di rumah. Maria tidak marah dan tidak berhenti. Dengan sabar, ia menjelaskan tujuannya lewat tulisan di surat kabar dan pertemuan. Ia juga memperjuangkan hak perempuan untuk ikut memilih anggota Dewan Minahasa, karena ingin suara perempuan didengar dalam urusan daerah. Perjuangan itu membuahkan hasil pada tahun 1921."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria wafat pada tahun 1924 di Maumbi. Namanya kini dikenang sebagai pejuang pendidikan dan hak perempuan dari Minahasa. Atas jasa-jasanya, pemerintah menetapkannya sebagai Pahlawan Nasional pada tahun 1969."
+   }
+  ],
+  "pertanyaan": "Tentukan setiap pernyataan berikut Benar atau Salah berdasarkan kutipan biografi tersebut!",
+  "pernyataan": [
+   "Maria menanggapi keraguan dengan sabar, sedangkan sebagian tokoh masyarakat bersikap ragu terhadap gagasannya.",
+   "Maria marah dan berhenti ketika gagasannya ditolak, sedangkan sebagian tokoh masyarakat tetap gigih memperjuangkannya.",
+   "Maria dan sebagian tokoh masyarakat sama-sama yakin bahwa perempuan perlu mendapat pelajaran."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca kutipan biografinya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bandingkan dua pihak",
+    "langkah": "Pahami",
+    "ringkas": "Watak Maria dan tokoh masyarakat",
+    "narasi": "Soal ini meminta kita membandingkan watak dua pihak dalam kutipan.",
+    "butir": [
+     {
+      "narasi": "Pihak pertama adalah Maria. Ia tidak marah, tidak berhenti, dan menjelaskan dengan sabar.",
+      "tanda": [
+       {
+        "kutip": "Maria tidak marah dan tidak berhenti.",
+        "alat": "stabilo",
+        "label": "MARIA"
+       },
+       {
+        "kutip": "Dengan sabar, ia menjelaskan tujuannya",
+        "alat": "stabilo",
+        "label": "MARIA"
+       }
+      ]
+     },
+     {
+      "narasi": "Pihak kedua adalah sebagian tokoh masyarakat. Mereka ragu dan menganggap perempuan cukup di rumah.",
+      "tanda": [
+       {
+        "kutip": "Sebagian tokoh masyarakat ragu dan menganggap perempuan cukup berada di rumah.",
+        "alat": "stabilo",
+        "label": "TOKOH MASYARAKAT"
+       }
+      ],
+      "tulis": [
+       "Maria: sabar, gigih",
+       "Tokoh masyarakat: ragu"
+      ]
+     },
+     {
+      "narasi": "Ingat arti kolom. Benar berarti sesuai isi teks. Salah berarti bertentangan atau tidak ada di teks.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tidak ada di teks",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Watak keduanya sesuai",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan satu: apakah Maria sabar, sedangkan sebagian tokoh masyarakat ragu?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Maria menjelaskan tujuannya dengan sabar. Sebagian tokoh masyarakat ragu. Keduanya cocok dengan teks.",
+      "tanda": [
+       {
+        "kutip": "Dengan sabar, ia menjelaskan tujuannya",
+        "alat": "stabilo",
+        "label": "MARIA"
+       },
+       {
+        "kutip": "Sebagian tokoh masyarakat ragu",
+        "alat": "stabilo",
+        "label": "TOKOH MASYARAKAT"
+       }
+      ],
+      "tulis": [
+       "Maria sabar ≠ tokoh ragu"
+      ]
+     },
+     {
+      "narasi": "Kedua sifat sesuai dengan teks. Pernyataan satu Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "Sesuai: Maria sabar, mereka ragu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Sifat tertukar",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan dua: apakah Maria marah dan berhenti, sedangkan tokoh masyarakat gigih?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut Maria tidak marah dan tidak berhenti. Tokoh masyarakat justru ragu. Sifatnya tertukar.",
+      "tanda": [
+       {
+        "kutip": "Maria tidak marah dan tidak berhenti.",
+        "alat": "coret",
+        "label": "BERTENTANGAN"
+       }
+      ],
+      "tulis": [
+       "Maria gigih, tokoh ragu"
+      ]
+     },
+     {
+      "narasi": "Pernyataan ini berlawanan dengan teks. Pernyataan dua Salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Bertentangan: Maria tidak berhenti"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Pendapat berbeda",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan tiga: apakah keduanya sama-sama yakin perempuan perlu mendapat pelajaran?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Maria yakin perempuan perlu terdidik. Namun, sebagian tokoh masyarakat menganggap perempuan cukup di rumah. Pendapat mereka berbeda.",
+      "tanda": [
+       {
+        "kutip": "Ia yakin perempuan yang terdidik mampu mengasuh anak dengan baik dan membantu keluarganya.",
+        "alat": "stabilo",
+        "label": "MARIA"
+       },
+       {
+        "kutip": "menganggap perempuan cukup berada di rumah",
+        "alat": "coret",
+        "label": "BERBEDA"
+       }
+      ],
+      "tulis": [
+       "Maria: perlu belajar",
+       "Tokoh: cukup di rumah"
+      ]
+     },
+     {
+      "narasi": "Keduanya tidak sama. Pernyataan tiga Salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Bertentangan: pendapat berbeda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Awas tertukar dan disamakan",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menukar sifat dua pihak. Cek siapa yang sabar dan siapa yang ragu.",
+      "tulis": [
+       {
+        "teks": "✗ Maria ragu, tokoh sabar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Maria sabar, tokoh ragu",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menyamakan dua pihak padahal teks membedakannya. Perhatikan kata sedangkan dan namun.",
+      "tulis": [
+       {
+        "teks": "✗ keduanya sama-sama yakin",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Maria yakin, tokoh ragu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bandingkan sifat tiap pihak",
+    "narasi": "Jadi jawabannya: Benar, Salah, Salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbedaan watak tokoh. Tipsnya, tulis sifat tiap pihak, lalu cocokkan dengan pernyataan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Salah",
+        "warna": "biru"
+       },
+       "Konsep: perbedaan watak tokoh",
+       {
+        "teks": "Tips: tulis sifat tiap pihak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

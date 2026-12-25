@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-10",
  "paket": 1,
  "mapel": "Matematika",
@@ -61,8 +61,18 @@
     "judul": "Lihat tandanya",
     "langkah": "Pahami",
     "ringkas": "≤ artinya titik penuh",
-    "narasi": "Kita lihat dulu tanda pertidaksamaannya.",
+    "narasi": "Kita pahami dulu soalnya.",
     "butir": [
+     {
+      "narasi": "Kita diminta mencari penyelesaian pertidaksamaan ini, lalu mencocokkannya dengan garis bilangan.",
+      "tanda": [
+       {
+        "kutip": "6x − 4 ≤ 2x + 12",
+        "alat": "stabilo",
+        "label": "PERTIDAKSAMAAN"
+       }
+      ]
+     },
      {
       "narasi": "Tandanya kurang dari sama dengan. Artinya batasnya ikut menjadi penyelesaian, jadi titiknya penuh.",
       "tanda": [
@@ -93,41 +103,90 @@
     "narasi": "Sekarang kita selesaikan pertidaksamaannya.",
     "butir": [
      {
-      "narasi": "Kumpulkan x di ruas kiri. Kurangi kedua ruas dengan dua x.",
-      "tanda": [
-       {
-        "kutip": "6x − 4 ≤ 2x + 12",
-        "alat": "sorot",
-        "label": "SELESAIKAN"
-       }
-      ],
-      "tulis": [
-       "6x − 4 ≤ 2x + 12",
-       "6x − 2x − 4 ≤ 12"
-      ]
-     },
-     {
-      "narasi": "Tambahkan empat ke kedua ruas. Empat x kurang dari sama dengan enam belas.",
-      "tulis": [
-       "4x ≤ 12 + 4",
-       "4x ≤ 16"
-      ]
-     },
-     {
-      "narasi": "Bagi kedua ruas dengan empat. Karena empat positif, tandanya tidak berubah. Hasilnya x kurang dari sama dengan empat.",
+      "narasi": "Yang diketahui adalah pertidaksamaan dari soal. Ruas kiri dan ruas kanan sama-sama memuat x.",
       "tulis": [
        {
-        "teks": "x ≤ 4",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "6x − 4 ≤ 2x + 12",
+        "dari": [
+         {
+          "angka": "6x − 4",
+          "kutip": "6x − 4"
+         },
+         {
+          "angka": "2x + 12",
+          "kutip": "2x + 12"
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Jadi titik di empat penuh, dan arsirannya ke kiri, ke arah bilangan yang lebih kecil.",
+      "narasi": "Yang ditanya adalah batas nilai x.",
       "tulis": [
        {
-        "teks": "● di 4, arsir ke KIRI",
-        "warna": "hijau"
+        "label": "Ditanya",
+        "teks": "x ≤ … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kumpulkan x di ruas kiri. Kurangi kedua ruas dengan dua x.",
+      "tulis": [
+       {
+        "label": "① Kurang 2x",
+        "teks": "6x − 2x − 4 ≤ 12 → 4x − 4 ≤ 12"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan empat ke kedua ruas. Ruas kanan menjadi enam belas.",
+      "tulis": [
+       {
+        "label": "② Tambah 4",
+        "teks": "4x ≤ 12 + 4 = 16",
+        "hasil": {
+         "angka": "16",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bagi kedua ruas dengan empat. Karena empat positif, tanda tidak berubah. Hasilnya empat.",
+      "tulis": [
+       {
+        "label": "③ Bagi 4",
+        "teks": "x ≤ 16 : 4 = 4",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi x kurang dari sama dengan empat."
+     },
+     {
+      "narasi": "Titik di empat penuh, dan arsirannya ke kiri, ke arah bilangan yang lebih kecil.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x ≤ 4 → ● di 4, arsir KIRI",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h3"
+         }
+        ]
        }
       ]
      }

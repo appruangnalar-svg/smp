@@ -1,0 +1,856 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-15",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 15,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Ubin Teras Berwarna",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Sekar dari Surakarta dan Bima dari Bima membantu memasang ubin pada teras sebuah balai warga. Semua ubin berbentuk persegi dengan ukuran sama. Setiap pola terdiri dari satu baris ubin merah di bagian atas dan satu baris ubin kuning di bawahnya. Kedua baris diletakkan rata di tengah. Pola tersebut bertambah besar tahap demi tahap seperti gambar di bawah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 640 400'><rect width='640' height='400' rx='16' fill='#ECFDF5'/><text x='320' y='44' font-size='28' font-weight='700' text-anchor='middle' fill='#111'>Pola Ubin Teras</text><g id='susunan'><g id='tahap-1'><g id='merah-1'><rect x='260' y='70' width='40' height='40' fill='#F87171' stroke='#111' stroke-width='2'/></g><g id='kuning-1'><rect x='220' y='110' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='260' y='110' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='300' y='110' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/></g><text x='450' y='118' font-size='26' font-weight='700' fill='#111'>Tahap 1</text></g><g id='tahap-2'><g id='merah-2'><rect x='240' y='180' width='40' height='40' fill='#F87171' stroke='#111' stroke-width='2'/><rect x='280' y='180' width='40' height='40' fill='#F87171' stroke='#111' stroke-width='2'/></g><g id='kuning-2'><rect x='180' y='220' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='220' y='220' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='260' y='220' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='300' y='220' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='340' y='220' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/></g><text x='450' y='228' font-size='26' font-weight='700' fill='#111'>Tahap 2</text></g><g id='tahap-3'><g id='merah-3'><rect x='220' y='290' width='40' height='40' fill='#F87171' stroke='#111' stroke-width='2'/><rect x='260' y='290' width='40' height='40' fill='#F87171' stroke='#111' stroke-width='2'/><rect x='300' y='290' width='40' height='40' fill='#F87171' stroke='#111' stroke-width='2'/></g><g id='kuning-3'><rect x='140' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='180' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='220' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='260' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='300' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='340' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/><rect x='380' y='330' width='40' height='40' fill='#FDE047' stroke='#111' stroke-width='2'/></g><text x='450' y='338' font-size='26' font-weight='700' fill='#111'>Tahap 3</text></g></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima akan memasang pola tahap 1 sampai tahap 10, masing-masing sebagai satu bagian teras yang terpisah. Semua bagian itu dikerjakan sekaligus. Persediaan ubin yang ada hanya 50 ubin merah dan 100 ubin kuning. Apakah persediaan tersebut cukup?"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Diperlukan tambahan 5 ubin merah.",
+   "Ubin kuning yang diperlukan seluruhnya adalah 110.",
+   "Total tambahan ubin merah dan kuning yang diperlukan adalah 25."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Sepuluh bagian sekaligus",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Bima memasang pola tahap satu sampai sepuluh, dan semuanya dikerjakan sekaligus. Jadi ada sepuluh bagian terpisah.",
+      "tanda": [
+       {
+        "kutip": "tahap 1 sampai tahap 10",
+        "alat": "garis",
+        "label": "10 BAGIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Persediaannya lima puluh ubin merah dan seratus ubin kuning.",
+      "tanda": [
+       {
+        "kutip": "50 ubin merah dan 100 ubin kuning",
+        "alat": "stabilo",
+        "label": "PERSEDIAAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai hasil hitungan. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai hitungan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung ubin merah",
+    "langkah": "Merah",
+    "ringkas": "Jumlahkan merah 10 tahap",
+    "narasi": "Kita hitung dulu ubin merah seluruhnya.",
+    "butir": [
+     {
+      "narasi": "Ubin merah di tahap satu ada satu, di tahap dua ada dua, di tahap tiga ada tiga.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pertama: 1 merah",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "merah-1"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "merah-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "merah-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "merah-3",
+        "alat": "sorot",
+        "label": "UBIN MERAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tahap n punya n ubin merah."
+     },
+     {
+      "narasi": "Tahap terakhir adalah tahap sepuluh, jadi punya sepuluh ubin merah.",
+      "tanda": [
+       {
+        "kutip": "tahap 1 sampai tahap 10",
+        "alat": "stabilo",
+        "label": "TAHAP TERAKHIR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "terakhir: 10 merah",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "tahap 1 sampai tahap 10"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: banyak ubin merah untuk semua bagian.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "merah seluruhnya = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: pasangkan merah pertama dengan merah terakhir. Satu ditambah sepuluh, hasilnya sebelas.",
+      "tulis": [
+       {
+        "label": "① Pasangan",
+        "teks": "1 + 10 = 11",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ada sepuluh tahap, jadi pasangannya ada lima.",
+      "tulis": [
+       {
+        "label": "② Pasang",
+        "teks": "10 : 2 = 5",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: lima pasangan, masing-masing sebelas. Hasilnya lima puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Merah",
+        "teks": "5 × 11 = 55",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h2"
+         },
+         {
+          "angka": "11",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, seluruh bagian butuh lima puluh lima ubin merah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "merah seluruhnya = 55",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, menjumlahkan bilangan berurutan seperti ini disebut deret. Cara cepatnya, n kali n tambah satu, dibagi dua.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "n(n + 1) : 2 = 10 × 11 : 2 = 55",
+        "gaya": "rumus",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung ubin kuning",
+    "langkah": "Kuning",
+    "ringkas": "Dua kali merah, tambah satu",
+    "narasi": "Sekarang kita hitung ubin kuning seluruhnya.",
+    "butir": [
+     {
+      "narasi": "Kita lihat dulu polanya. Tahap satu: satu merah dan tiga kuning.",
+      "tanda": [
+       {
+        "svg": "merah-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kuning-1",
+        "alat": "sorot",
+        "label": "TAHAP 1"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pertama: 1 merah → 3 kuning",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "merah-1"
+         },
+         {
+          "angka": "3",
+          "svg": "kuning-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tahap dua: dua merah dan lima kuning. Kuningnya dua kali merah, ditambah satu.",
+      "tanda": [
+       {
+        "svg": "merah-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kuning-2",
+        "alat": "sorot",
+        "label": "TAHAP 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kedua: 2 merah → 5 kuning",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "merah-2"
+         },
+         {
+          "angka": "5",
+          "svg": "kuning-2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, merah seluruhnya lima puluh lima, dan ada sepuluh bagian.",
+      "tulis": [
+       {
+        "teks": "merah = 55 ; bagian = 10",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "tahap 1 sampai tahap 10"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "55",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: banyak ubin kuning untuk semua bagian.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kuning seluruhnya = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kuning dua kali merah. Dua kali lima puluh lima, hasilnya seratus sepuluh.",
+      "tulis": [
+       {
+        "label": "① Dua kali",
+        "teks": "2 × 55 = 110",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "110",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tiap bagian masih kurang satu ubin kuning. Ada sepuluh bagian, jadi tambah sepuluh. Hasilnya seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "② Tambah satu",
+        "teks": "110 + 10 = 120",
+        "dari": [
+         {
+          "angka": "110",
+          "hasil": "h1"
+         },
+         {
+          "angka": "10",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, seluruh bagian butuh seratus dua puluh ubin kuning.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kuning seluruhnya = 120",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Tambahan berapa merah?",
+    "narasi": "Pernyataan satu: diperlukan tambahan lima ubin merah.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa ubin merah yang kurang dari persediaan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ubin merah yang dibutuhkan lima puluh lima, persediaan lima puluh.",
+      "tanda": [
+       {
+        "kutip": "50 ubin merah",
+        "alat": "stabilo",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "butuh = 55 ; ada = 50",
+        "dari": [
+         {
+          "angka": "50",
+          "kutip": "50 ubin merah"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "55",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "50",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kurang = … merah ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi kebutuhan dengan persediaan. Lima puluh lima dikurangi lima puluh, hasilnya lima.",
+      "tulis": [
+       {
+        "label": "① Kurang",
+        "teks": "55 − 50 = 5",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "d1"
+         },
+         {
+          "angka": "50",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangnya lima, sesuai dengan pernyataan. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "55 − 50 = 5"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "5 = 5 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Berapa kuning seluruhnya?",
+    "narasi": "Pernyataan dua: ubin kuning yang diperlukan seluruhnya adalah seratus sepuluh.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa ubin kuning yang diperlukan untuk sepuluh bagian?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, kebutuhan ubin kuning seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kuning seluruhnya = 120",
+        "hasil": {
+         "angka": "120",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kuning = 110 ?",
+        "dari": [
+         {
+          "angka": "110",
+          "pernyataan": 2
+         }
+        ],
+        "hasil": {
+         "angka": "110",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bandingkan keduanya. Seratus dua puluh dikurangi seratus sepuluh, selisihnya sepuluh.",
+      "tulis": [
+       {
+        "label": "① Selisih",
+        "teks": "120 − 110 = 10",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d1"
+         },
+         {
+          "angka": "110",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih sepuluh itu tambah satu di tiap bagian yang terlupa. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "kuning ada 120"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "120 ≠ 110 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d1"
+         },
+         {
+          "angka": "110",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Total tambahan?",
+    "narasi": "Pernyataan tiga: total tambahan ubin merah dan kuning adalah dua puluh lima.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jumlah tambahan ubin merah dan kuning?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Merah kurang lima. Ubin kuning dibutuhkan seratus dua puluh, persediaan seratus.",
+      "tanda": [
+       {
+        "kutip": "100 ubin kuning",
+        "alat": "stabilo",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "merah kurang = 5",
+        "hasil": {
+         "angka": "5",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "kuning: butuh = 120 ; ada = 100",
+        "dari": [
+         {
+          "angka": "100",
+          "kutip": "100 ubin kuning"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "120",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "100",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "total tambahan = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kuning yang kurang. Seratus dua puluh dikurangi seratus, hasilnya dua puluh.",
+      "tulis": [
+       {
+        "label": "① Kuning",
+        "teks": "120 − 100 = 20",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d2"
+         },
+         {
+          "angka": "100",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan dengan merah yang kurang. Lima ditambah dua puluh, hasilnya dua puluh lima.",
+      "tulis": [
+       {
+        "label": "② Total",
+        "teks": "5 + 20 = 25",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "20",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya dua puluh lima, sesuai dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "5 + 20 = 25"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "25 = 25 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "h2"
+         },
+         {
+          "angka": "25",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa tambah satu",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa tambah satu pada baris kuning di setiap bagian, sehingga kebutuhan kuning terlalu sedikit.",
+      "tulis": [
+       {
+        "teks": "✗ kuning = 2 × 55 = 110",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kuning = 110 + 10 = 120",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya menghitung tahap kesepuluh. Padahal semua tahap dari satu sampai sepuluh dipasang.",
+      "tulis": [
+       {
+        "teks": "✗ 10 merah, 21 kuning",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "tahap 1 sampai tahap 10"
+         }
+        ]
+       },
+       {
+        "teks": "✓ jumlahkan semua tahap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pasangkan awal dan akhir",
+    "narasi": "Jadi jawabannya: benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jumlah pola bilangan. Tipsnya, jumlahkan bilangan berurutan dengan memasangkan suku pertama dan terakhir.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · B",
+        "warna": "biru"
+       },
+       "Konsep: jumlah pola bilangan",
+       {
+        "teks": "Tips: pasangkan suku pertama dan terakhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

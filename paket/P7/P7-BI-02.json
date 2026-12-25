@@ -1,0 +1,362 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-02",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Menentukan bagian kerangka isi/informasi dalam teks (bagan alur)",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Tongkat Pintar untuk Tunanetra",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tongkat Pintar untuk Tunanetra"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sekelompok siswa SMK di Malang membuat tongkat pintar bagi penyandang tunanetra. Tongkat biasa baru memberi tahu pemakainya setelah ujungnya menyentuh benda. Tongkat pintar memberi peringatan sebelum benda itu tersentuh. Alat ini sudah dicoba oleh sepuluh anggota komunitas tunanetra setempat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' font-family='Arial, Helvetica, sans-serif'><rect width='800' height='400' rx='18' fill='#E0F2FE'/><rect y='312' width='800' height='88' fill='#CBD5E1'/><path d='M0 312 L800 312' stroke='#94A3B8' stroke-width='4'/><g transform='translate(210 160) scale(1)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#0F766E'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-10 -36 Q1 -26 12 -36' stroke='#7F1D1D' stroke-width='4' fill='none' stroke-linecap='round'/></g><rect x='182' y='100' width='28' height='15' rx='6' fill='#111827'/><rect x='214' y='100' width='28' height='15' rx='6' fill='#111827'/><path d='M206 107 L218 107' stroke='#111827' stroke-width='4'/><path d='M232 168 L288 204' stroke='#D9A47A' stroke-width='16' stroke-linecap='round'/><path d='M284 196 L392 316' stroke='#F8FAFC' stroke-width='13' stroke-linecap='round'/><path d='M284 196 L392 316' stroke='#475569' stroke-width='3' stroke-dasharray='2 0'/><path d='M366 287 L392 316' stroke='#DC2626' stroke-width='13' stroke-linecap='round'/><rect x='322' y='232' width='36' height='28' rx='7' fill='#1D4ED8' transform='rotate(48 340 246)'/><path d='M397.68 219.52 Q416 244 397.68 268.48' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='1.00' stroke-linecap='round'/><path d='M422.16 205.24 Q450 244 422.16 282.76' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='0.82' stroke-linecap='round'/><path d='M446.64 190.96 Q484 244 446.64 297.04' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='0.64' stroke-linecap='round'/><path d='M471.12 176.68 Q518 244 471.12 311.32' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='0.46' stroke-linecap='round'/><g><circle cx='590' cy='304' r='30' fill='none' stroke='#1F2937' stroke-width='10'/><circle cx='716' cy='304' r='30' fill='none' stroke='#1F2937' stroke-width='10'/><path d='M590 304 L626 262 L684 262 L716 304 M626 262 L608 222 L590 218' stroke='#B91C1C' stroke-width='14' fill='none' stroke-linejoin='round' stroke-linecap='round'/><rect x='634' y='238' width='76' height='18' rx='9' fill='#111827'/></g><path d='M262 178 q-10 12 0 24 M250 172 q-15 18 0 36' stroke='#EA580C' stroke-width='4' fill='none' stroke-linecap='round'/><text x='468' y='150' text-anchor='middle' font-size='27' font-weight='700' fill='#1E3A8A'>gelombang bunyi</text><text x='654' y='382' text-anchor='middle' font-size='27' font-weight='700' fill='#1F2937'>benda di depan</text><text x='300' y='382' text-anchor='middle' font-size='27' font-weight='700' fill='#1F2937'>tongkat pintar</text></svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tongkat itu memakai tiga bagian penting. Pertama, sensor ultrasonik, yaitu alat yang memancarkan gelombang bunyi dan menerima pantulannya. Nada bunyi itu sangat tinggi sehingga tidak terdengar oleh telinga manusia. Kedua, mikrokontroler, yaitu komputer mini yang mengolah data dari sensor. Ketiga, motor getar, yaitu penggerak kecil yang membuat pegangan tongkat bergetar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung sangat cepat. Mula-mula, sensor memancarkan gelombang bunyi ke arah depan. Gelombang itu mengenai benda, lalu memantul kembali ke sensor. Setelah itu, mikrokontroler menghitung jarak benda berdasarkan waktu pantulan. Terakhir, pegangan tongkat bergetar jika jarak benda kurang dari satu meter. Makin dekat bendanya, makin kuat getarannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Saya jadi tahu ada motor yang diparkir di trotoar sebelum menabraknya,” kata Pak Slamet, salah seorang penguji. Meskipun begitu, alat ini belum sempurna. Sensornya belum dapat mengenali lubang di jalan. Baterainya pun harus diisi ulang setiap dua hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dinda, ketua tim, berharap tongkat itu dapat dibuat lebih ringan. Timnya juga berencana menambahkan sensor yang mengarah ke bawah pada tahun depan. Dengan begitu, lubang dan anak tangga dapat dikenali lebih awal."
+   }
+  ],
+  "pertanyaan": "Bagan manakah yang menggambarkan cara kerja tongkat pintar sesuai dengan teks?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 330' font-family='Arial, Helvetica, sans-serif'><g id='bagan-a'><g id='a-pancar'><rect x='60' y='8' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='47' font-size='31' text-anchor='middle' fill='#1E1B4B'>Sensor memancarkan gelombang bunyi</text></g><path d='M450 66 L450 80' stroke='#4338CA' stroke-width='4'/><path d='M438 76 L462 76 L450 89 Z' fill='#4338CA'/><g id='a-hitung'><rect x='60' y='90' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='129' font-size='31' text-anchor='middle' fill='#1E1B4B'>Mikrokontroler menghitung jarak benda</text></g><path d='M450 148 L450 162' stroke='#4338CA' stroke-width='4'/><path d='M438 158 L462 158 L450 171 Z' fill='#4338CA'/><g id='a-pantul'><rect x='60' y='172' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='211' font-size='31' text-anchor='middle' fill='#1E1B4B'>Gelombang memantul kembali ke sensor</text></g><path d='M450 230 L450 244' stroke='#4338CA' stroke-width='4'/><path d='M438 240 L462 240 L450 253 Z' fill='#4338CA'/><g id='a-getar'><rect x='60' y='254' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='293' font-size='31' text-anchor='middle' fill='#1E1B4B'>Pegangan tongkat bergetar</text></g></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 330' font-family='Arial, Helvetica, sans-serif'><g id='bagan-b'><g id='b-pantul'><rect x='60' y='8' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='47' font-size='31' text-anchor='middle' fill='#1E1B4B'>Gelombang memantul kembali ke sensor</text></g><path d='M450 66 L450 80' stroke='#4338CA' stroke-width='4'/><path d='M438 76 L462 76 L450 89 Z' fill='#4338CA'/><g id='b-pancar'><rect x='60' y='90' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='129' font-size='31' text-anchor='middle' fill='#1E1B4B'>Sensor memancarkan gelombang bunyi</text></g><path d='M450 148 L450 162' stroke='#4338CA' stroke-width='4'/><path d='M438 158 L462 158 L450 171 Z' fill='#4338CA'/><g id='b-hitung'><rect x='60' y='172' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='211' font-size='31' text-anchor='middle' fill='#1E1B4B'>Mikrokontroler menghitung jarak benda</text></g><path d='M450 230 L450 244' stroke='#4338CA' stroke-width='4'/><path d='M438 240 L462 240 L450 253 Z' fill='#4338CA'/><g id='b-getar'><rect x='60' y='254' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='293' font-size='31' text-anchor='middle' fill='#1E1B4B'>Pegangan tongkat bergetar</text></g></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 330' font-family='Arial, Helvetica, sans-serif'><g id='bagan-c'><g id='c-pancar'><rect x='60' y='8' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='47' font-size='31' text-anchor='middle' fill='#1E1B4B'>Sensor memancarkan gelombang bunyi</text></g><path d='M450 66 L450 80' stroke='#4338CA' stroke-width='4'/><path d='M438 76 L462 76 L450 89 Z' fill='#4338CA'/><g id='c-pantul'><rect x='60' y='90' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='129' font-size='31' text-anchor='middle' fill='#1E1B4B'>Gelombang memantul kembali ke sensor</text></g><path d='M450 148 L450 162' stroke='#4338CA' stroke-width='4'/><path d='M438 158 L462 158 L450 171 Z' fill='#4338CA'/><g id='c-hitung'><rect x='60' y='172' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='211' font-size='31' text-anchor='middle' fill='#1E1B4B'>Mikrokontroler menghitung jarak benda</text></g><path d='M450 230 L450 244' stroke='#4338CA' stroke-width='4'/><path d='M438 240 L462 240 L450 253 Z' fill='#4338CA'/><g id='c-getar'><rect x='60' y='254' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='293' font-size='31' text-anchor='middle' fill='#1E1B4B'>Pegangan tongkat bergetar</text></g></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 330' font-family='Arial, Helvetica, sans-serif'><g id='bagan-d'><g id='d-pancar'><rect x='60' y='8' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='47' font-size='31' text-anchor='middle' fill='#1E1B4B'>Sensor memancarkan gelombang bunyi</text></g><path d='M450 66 L450 80' stroke='#4338CA' stroke-width='4'/><path d='M438 76 L462 76 L450 89 Z' fill='#4338CA'/><g id='d-pantul'><rect x='60' y='90' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='129' font-size='31' text-anchor='middle' fill='#1E1B4B'>Gelombang memantul kembali ke sensor</text></g><path d='M450 148 L450 162' stroke='#4338CA' stroke-width='4'/><path d='M438 158 L462 158 L450 171 Z' fill='#4338CA'/><g id='d-getar'><rect x='60' y='172' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='211' font-size='31' text-anchor='middle' fill='#1E1B4B'>Pegangan tongkat bergetar</text></g><path d='M450 230 L450 244' stroke='#4338CA' stroke-width='4'/><path d='M438 240 L462 240 L450 253 Z' fill='#4338CA'/><g id='d-hitung'><rect x='60' y='254' width='780' height='58' rx='14' fill='#EEF2FF' stroke='#4338CA' stroke-width='3'/><text x='450' y='293' font-size='31' text-anchor='middle' fill='#1E1B4B'>Mikrokontroler menghitung jarak benda</text></g></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu bacaan dan keempat bagannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari urutannya",
+    "langkah": "Pahami",
+    "ringkas": "Ikuti kata penunjuk urutan",
+    "narasi": "Yang membedakan keempat bagan adalah urutannya.",
+    "butir": [
+     {
+      "narasi": "Cara kerjanya ada di paragraf ketiga. Mula-mula, sensor memancarkan gelombang bunyi.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula, sensor memancarkan gelombang bunyi ke arah depan.",
+        "alat": "stabilo",
+        "label": "1"
+       }
+      ],
+      "tulis": [
+       "1. memancarkan"
+      ]
+     },
+     {
+      "narasi": "Gelombang itu mengenai benda, lalu memantul kembali ke sensor.",
+      "tanda": [
+       {
+        "kutip": "lalu memantul kembali ke sensor",
+        "alat": "stabilo",
+        "label": "2"
+       }
+      ],
+      "tulis": [
+       "2. memantul"
+      ]
+     },
+     {
+      "narasi": "Setelah itu, mikrokontroler menghitung jaraknya.",
+      "tanda": [
+       {
+        "kutip": "Setelah itu, mikrokontroler menghitung jarak benda",
+        "alat": "stabilo",
+        "label": "3"
+       }
+      ],
+      "tulis": [
+       "3. menghitung jarak"
+      ]
+     },
+     {
+      "narasi": "Terakhir, pegangan tongkat bergetar.",
+      "tanda": [
+       {
+        "kutip": "Terakhir, pegangan tongkat bergetar",
+        "alat": "stabilo",
+        "label": "4"
+       }
+      ],
+      "tulis": [
+       "4. bergetar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: menghitung lebih dulu",
+    "langkah": "A",
+    "ringkas": "Belum ada pantulan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan A menaruh menghitung jarak sebelum gelombang memantul. Apakah tepat?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Jarak dihitung dari waktu pantulan. Jadi gelombangnya harus memantul dulu.",
+      "tanda": [
+       {
+        "svg": "a-hitung",
+        "alat": "sorot",
+        "label": "TERLALU CEPAT"
+       },
+       {
+        "kutip": "berdasarkan waktu pantulan",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "menghitung sebelum memantul"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: memantul lebih dulu",
+    "langkah": "B",
+    "ringkas": "Belum dipancarkan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan B dimulai dari gelombang yang memantul. Apakah tepat?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Gelombang baru bisa memantul setelah dipancarkan oleh sensor.",
+      "tanda": [
+       {
+        "svg": "b-pantul",
+        "alat": "sorot",
+        "label": "TERLALU CEPAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "memancar dulu, baru memantul"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: urutannya sama",
+    "langkah": "C",
+    "ringkas": "Cocokkan keempatnya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan C: memancarkan, memantul, menghitung, lalu bergetar. Apakah sama dengan catatan kita?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Keempat tahapnya sama persis dengan urutan di teks.",
+      "tanda": [
+       {
+        "svg": "bagan-c",
+        "alat": "sorot",
+        "label": "URUTAN SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "urutan sama dengan teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: bergetar lebih dulu",
+    "langkah": "D",
+    "ringkas": "Jarak belum diketahui",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Bagan D menaruh getaran sebelum jaraknya dihitung. Apakah tepat?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Pegangan bergetar kalau jaraknya kurang dari satu meter. Jadi jaraknya harus diketahui dulu.",
+      "tanda": [
+       {
+        "svg": "d-getar",
+        "alat": "sorot",
+        "label": "TERLALU CEPAT"
+       },
+       {
+        "kutip": "jika jarak benda kurang dari satu meter",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bagan D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "getaran muncul paling akhir"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Isi kotak sama, urutan beda",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Isi kotak pada semua bagan sama. Jangan berhenti setelah menemukan isinya. Cocokkan juga urutannya.",
+      "tulis": [
+       {
+        "teks": "✗ isi kotak cocok → pasti benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ isi dan urutan harus cocok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya bagan alur. Tipsnya, tandai kata mula-mula, setelah itu, dan terakhir.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: bagan alur dan urutan tahap",
+       {
+        "teks": "Tips: tandai kata penunjuk urutan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-02",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "subelemen": "Menentukan bagian kerangka isi/informasi dalam teks (bagan alur)",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Pelampung Pendeteksi Tsunami",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pelampung Pendeteksi Tsunami"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#EEF2FF\"/><rect x=\"10\" y=\"120\" width=\"580\" height=\"210\" rx=\"12\" fill=\"#BAE6FD\"/><rect x=\"10\" y=\"296\" width=\"580\" height=\"34\" rx=\"12\" fill=\"#D6D3D1\"/><path d=\"M30,120 q20,-10 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0\" fill=\"none\" stroke=\"#38BDF8\" stroke-width=\"4\"/><rect x=\"296\" y=\"52\" width=\"8\" height=\"48\" fill=\"#334155\"/><circle cx=\"300\" cy=\"46\" r=\"9\" fill=\"#EF4444\"/><rect x=\"270\" y=\"98\" width=\"60\" height=\"38\" rx=\"10\" fill=\"#F97316\"/><line x1=\"300\" y1=\"136\" x2=\"300\" y2=\"280\" stroke=\"#64748B\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><rect x=\"270\" y=\"278\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#334155\"/><text x=\"350\" y=\"72\" font-size=\"22\" font-weight=\"700\" fill=\"#1E1B4B\">Pelampung</text><text x=\"350\" y=\"262\" font-size=\"22\" font-weight=\"700\" fill=\"#1E1B4B\">Sensor</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selat Sunda memisahkan Pulau Jawa dan Pulau Sumatra. Pada 22 Desember 2018, longsoran di Gunung Anak Krakatau memicu tsunami yang menerjang pantai di sekitar selat itu. Peristiwa tersebut menyadarkan banyak pihak tentang pentingnya peringatan dini, termasuk pelampung pendeteksi tsunami atau buoy."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di laut dalam, gelombang tsunami hampir tidak terlihat dari permukaan, padahal geraknya sangat cepat. Karena itu, pendeteksiannya memerlukan peralatan khusus yang dipasang di tengah laut. Peralatan ini memberi petugas waktu tambahan untuk mengambil keputusan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sistem buoy terdiri atas dua bagian utama. Bagian pertama adalah sensor tekanan dasar laut, yaitu alat pengukur perubahan tinggi air di atasnya. Bagian kedua adalah pelampung permukaan, yaitu wadah peralatan yang mengapung atau penerima data dari dasar laut. Keduanya berhubungan melalui komunikasi akustik, yaitu pengiriman data memakai gelombang suara di dalam air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan pelampung pendeteksi tsunami berkembang sejak tahun 1990-an. Badan kelautan dan atmosfer Amerika Serikat menjadi salah satu pelopor sistem seperti ini, yang kemudian dipakai di berbagai samudra."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, sensor di dasar laut mengukur perubahan tinggi air. Kemudian, data dikirim ke pelampung melalui komunikasi akustik. Setelah itu, pelampung meneruskan data ke satelit, lalu satelit mengirimnya ke pusat peringatan dini. Terakhir, petugas di pusat itu menganalisis data untuk menentukan perlu tidaknya peringatan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Peringatan dini: pemberitahuan tentang ancaman bencana sebelum bencana itu tiba."
+   }
+  ],
+  "pertanyaan": "Bagaimana bagan yang menggambarkan cara kerja sistem pelampung pendeteksi tsunami?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA BUOY TSUNAMI</text><g id=\"a-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sensor</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">mengukur</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">perubahan</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tinggi air</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke pelampung</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lewat</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">akustik</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data</text><text x=\"478\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">diteruskan</text><text x=\"478\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke satelit</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"a-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Petugas</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menganalisis</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">data</text></g></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA BUOY TSUNAMI</text><g id=\"b-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sensor</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">mengukur</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">perubahan</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tinggi air</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data</text><text x=\"284\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">diteruskan</text><text x=\"284\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke satelit</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"478\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke pelampung</text><text x=\"478\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lewat</text><text x=\"478\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">akustik</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"b-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Petugas</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menganalisis</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">data</text></g></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA BUOY TSUNAMI</text><g id=\"c-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Pelampung</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">mengukur</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">perubahan</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tinggi air</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke sensor</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lewat</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">akustik</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data</text><text x=\"478\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">diteruskan</text><text x=\"478\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke satelit</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"c-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Petugas</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menganalisis</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">data</text></g></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 768 220\"><rect width=\"768\" height=\"220\" fill=\"#fff\"/><text x=\"384\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">CARA KERJA BUOY TSUNAMI</text><g id=\"d-k1\"><rect x=\"6\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"90\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sensor</text><text x=\"90\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">mengukur</text><text x=\"90\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">perubahan</text><text x=\"90\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">tinggi air</text></g><path d=\"M178,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k2\"><rect x=\"200\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"284\" y=\"92\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Data dikirim</text><text x=\"284\" y=\"120\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">ke pelampung</text><text x=\"284\" y=\"148\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">lewat</text><text x=\"284\" y=\"176\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">akustik</text></g><path d=\"M372,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k3\"><rect x=\"394\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"478\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Petugas</text><text x=\"478\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">menganalisis</text><text x=\"478\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">data</text></g><path d=\"M566,126 h16 m-8,-8 l8,8 -8,8\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"3\"/><g id=\"d-k4\"><rect x=\"588\" y=\"56\" width=\"168\" height=\"140\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"672\" y=\"106\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">Peringatan</text><text x=\"672\" y=\"134\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">langsung</text><text x=\"672\" y=\"162\" font-size=\"22\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1E1B4B\">dibunyikan</text></g></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari paragraf cara kerja",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata urutan",
+    "narasi": "Kita cari paragraf yang menjelaskan cara kerja pelampung.",
+    "butir": [
+     {
+      "narasi": "Cara kerjanya ada di paragraf sebelum glosarium. Perhatikan kata penanda urutan: mula-mula, kemudian, setelah itu, dan terakhir.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula,",
+        "alat": "lingkar"
+       },
+       {
+        "kutip": "Terakhir,",
+        "alat": "lingkar",
+        "label": "PENANDA URUTAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Pertama, sensor di dasar laut mengukur perubahan tinggi air. Kedua, data dikirim ke pelampung melalui komunikasi akustik.",
+      "tanda": [
+       {
+        "kutip": "sensor di dasar laut mengukur perubahan tinggi air",
+        "alat": "stabilo",
+        "label": "LANGKAH 1"
+       },
+       {
+        "kutip": "data dikirim ke pelampung melalui komunikasi akustik",
+        "alat": "stabilo",
+        "label": "LANGKAH 2"
+       }
+      ],
+      "tulis": [
+       "1. sensor mengukur perubahan tinggi air",
+       "2. data dikirim ke pelampung lewat akustik"
+      ]
+     },
+     {
+      "narasi": "Ketiga, pelampung meneruskan data ke satelit. Keempat, petugas di pusat peringatan dini menganalisis data.",
+      "tanda": [
+       {
+        "kutip": "pelampung meneruskan data ke satelit",
+        "alat": "stabilo",
+        "label": "LANGKAH 3"
+       },
+       {
+        "kutip": "petugas di pusat itu menganalisis data",
+        "alat": "stabilo",
+        "label": "LANGKAH 4"
+       }
+      ],
+      "tulis": [
+       "3. pelampung meneruskan data ke satelit",
+       "4. petugas menganalisis data"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap bagan",
+    "langkah": "Opsi",
+    "ringkas": "Urutan & isi kotak",
+    "narasi": "Kita cocokkan setiap bagan dengan urutan dari teks.",
+    "butir": [
+     {
+      "narasi": "Bagan A urutan dan isi kotaknya sama dengan teks.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sesuai urutan teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan B menukar langkah kedua dan ketiga."
+     },
+     {
+      "narasi": "Data diteruskan ke satelit sebelum sampai ke pelampung, padahal data harus ke pelampung dulu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "langkah 2 dan 3 tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan C salah pelaku. Pelampung disebut mengukur tinggi air, padahal itu tugas sensor."
+     },
+     {
+      "narasi": "Data juga dikirim ke sensor, padahal dikirim ke pelampung.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "arah data tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagan D tidak memuat langkah satelit. Kotak terakhirnya, peringatan langsung dibunyikan, juga tidak tertulis di teks.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "satelit hilang, kotak akhir keliru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek pelaku tiap kotak",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya mencocokkan urutan jenis langkah. Bagan C urutannya benar, tetapi pelaku dan arah data di kotaknya tertukar.",
+      "tulis": [
+       {
+        "teks": "✗ cek urutan langkah saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek urutan DAN pelaku tiap kotak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari kata penanda urutan",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyusun kerangka urutan dari teks. Tipsnya, lingkari kata penanda urutan, lalu nomori setiap langkah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: kerangka urutan proses",
+       {
+        "teks": "Tips: lingkari 'mula-mula', 'setelah itu', 'terakhir'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

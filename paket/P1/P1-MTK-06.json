@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-06",
  "paket": 1,
  "mapel": "Matematika",
@@ -132,28 +132,67 @@
       "tulis": [
        {
         "teks": "3x² → koefisien x² (bukan x)",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3x²"
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Suku yang memuat x saja adalah minus enam x. Jadi koefisien x adalah minus enam. Tidak sesuai dengan pernyataan, jadi pernyataan satu: salah.",
+      "narasi": "Suku yang memuat x saja adalah minus enam x. Jadi koefisien x adalah minus enam.",
       "tanda": [
        {
         "kutip": "− 6x",
         "alat": "lingkar",
-        "label": "KOEFISIEN x"
-       },
-       {
-        "jawab": 1,
-        "label": "Salah",
-        "catatan": "koefisien x adalah −6"
+        "label": "KOEFISIEN −6"
        }
       ],
       "tulis": [
        {
+        "label": "① Cari",
         "teks": "−6x → koefisien x = −6",
-        "warna": "hijau"
+        "dari": [
+         {
+          "angka": "−6",
+          "kutip": "− 6x"
+         }
+        ],
+        "hasil": {
+         "angka": "−6",
+         "id": "h1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Minus enam tidak sama dengan tiga. Tidak sesuai dengan pernyataan, jadi pernyataan satu: salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "−6 ≠ 3 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "koefisien x adalah −6"
        }
       ]
      }
@@ -179,24 +218,56 @@
       ]
      },
      {
-      "narasi": "Kita hitung satu per satu. Tiga x kuadrat, minus lima y kuadrat, y, minus enam x, dan delapan. Jumlahnya lima suku.",
+      "narasi": "Pisahkan dulu di setiap tanda tambah dan kurang.",
       "tanda": [
        {
         "kutip": "3x² − 5y² + y − 6x + 8",
         "alat": "sorot",
         "label": "5 SUKU"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Tiga x kuadrat, minus lima y kuadrat, y, minus enam x, dan delapan.",
       "tulis": [
-       "3x² | −5y² | +y | −6x | +8",
        {
-        "teks": "banyak suku = 5",
-        "warna": "biru"
+        "label": "① Pisah",
+        "teks": "3x² | −5y² | +y | −6x | +8"
        }
       ]
      },
      {
-      "narasi": "Tidak sesuai dengan pernyataan, karena sukunya lima, bukan empat. Jadi pernyataan dua: salah.",
+      "narasi": "Sekarang kita hitung. Ada lima suku.",
+      "tulis": [
+       {
+        "label": "② Hitung",
+        "teks": "banyak suku = 5",
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sukunya lima, bukan empat. Tidak sesuai dengan pernyataan, jadi pernyataan dua: salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "5 suku ≠ 4 suku → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ],
       "tanda": [
        {
         "jawab": 2,
@@ -212,6 +283,7 @@
     "judul": "Pernyataan 3",
     "langkah": "P3",
     "ringkas": "Suku tanpa variabel",
+    "reaksi": "yakin",
     "narasi": "Pernyataan tiga: konstanta pada bentuk aljabar tersebut adalah delapan.",
     "sasaran": {
      "pernyataan": 3
@@ -227,7 +299,7 @@
       ]
      },
      {
-      "narasi": "Empat suku pertama punya huruf x atau y. Hanya satu suku yang tanpa huruf, yaitu delapan. Tandanya tambah, jadi konstantanya delapan.",
+      "narasi": "Empat suku pertama punya huruf x atau y. Hanya satu suku yang tanpa huruf, yaitu delapan.",
       "tanda": [
        {
         "kutip": "+ 8",
@@ -237,14 +309,38 @@
       ],
       "tulis": [
        {
-        "teks": "suku tanpa variabel: +8",
-        "warna": "biru"
-       },
-       "konstanta = 8"
+        "label": "① Cari",
+        "teks": "suku tanpa variabel = +8",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "+ 8"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Sesuai dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "narasi": "Tandanya tambah, jadi konstantanya delapan. Sesuai dengan pernyataan, jadi pernyataan tiga: benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "konstanta = 8 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ],
       "tanda": [
        {
         "jawab": 3,
@@ -266,12 +362,24 @@
       "narasi": "Pertama, mengira angka di depan x kuadrat sebagai koefisien x. Padahal x dan x kuadrat adalah suku yang berbeda.",
       "tulis": [
        {
-        "teks": "✗ koefisien x = 3 (dari 3x²)",
-        "warna": "merah"
+        "teks": "✗ koefisien x = 3",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3x²"
+         }
+        ]
        },
        {
-        "teks": "✓ koefisien x = −6 (dari −6x)",
-        "warna": "hijau"
+        "teks": "✓ koefisien x = −6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−6",
+          "kutip": "− 6x"
+         }
+        ]
        }
       ]
      },
@@ -280,7 +388,13 @@
       "tulis": [
        {
         "teks": "✗ suku y tidak dihitung → 4 suku",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "pernyataan": 2
+         }
+        ]
        },
        {
         "teks": "✓ y = 1·y → tetap suku → 5 suku",

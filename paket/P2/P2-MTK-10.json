@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-10",
  "paket": 2,
  "mapel": "Matematika",
@@ -103,45 +103,186 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Selesaikan",
+    "judul": "Susun dan selesaikan",
     "langkah": "Hitung",
-    "ringkas": "Bagi negatif, tanda berbalik",
+    "ringkas": "Cari batas x",
     "narasi": "Sekarang kita selesaikan pertidaksamaannya.",
     "butir": [
      {
-      "narasi": "Kurangi kedua ruas dengan lima. Hasilnya minus tiga x lebih dari dua belas.",
+      "narasi": "Kita tulis dulu yang diketahui, yaitu pertidaksamaannya.",
       "tanda": [
        {
         "kutip": "−3x + 5 > 17",
         "alat": "sorot",
-        "label": "SELESAIKAN"
+        "label": "DIKETAHUI"
        }
       ],
       "tulis": [
-       "−3x + 5 > 17",
-       "−3x > 17 − 5",
-       "−3x > 12"
+       {
+        "label": "Diketahui",
+        "teks": "−3x + 5 > 17",
+        "dari": [
+         {
+          "angka": "−3",
+          "kutip": "−3x"
+         },
+         {
+          "angka": "5",
+          "kutip": "+ 5"
+         },
+         {
+          "angka": "17",
+          "kutip": "17"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "17",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Bagi kedua ruas dengan minus tiga. Karena membagi dengan bilangan negatif, tanda lebih dari berbalik menjadi kurang dari. Jadi x kurang dari minus empat.",
+      "narasi": "Yang ditanya: batas nilai x, lalu kita gambar di garis bilangan.",
       "tulis": [
        {
-        "teks": "x < 12 ÷ (−3)",
-        "warna": "biru"
-       },
+        "label": "Ditanya",
+        "teks": "batas x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: pindahkan lima ke ruas kanan, jadi tujuh belas dikurangi lima.",
+      "tulis": [
        {
-        "teks": "x < −4",
-        "warna": "biru"
+        "label": "① Pindah",
+        "teks": "17 − 5 = 12",
+        "dari": [
+         {
+          "angka": "17",
+          "hasil": "d3"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya dua belas, jadi minus tiga x lebih dari dua belas."
+     },
+     {
+      "narasi": "Langkah dua: bagi kedua ruas dengan minus tiga. Dua belas dibagi minus tiga hasilnya minus empat.",
+      "tulis": [
+       {
+        "label": "② Bagi",
+        "teks": "12 : (−3) = −4",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "−4",
+         "id": "h2"
+        }
        }
       ],
       "reaksi": "yakin"
      },
      {
-      "narasi": "Kita uji dengan minus lima. Minus tiga kali minus lima ditambah lima sama dengan dua puluh, dan itu lebih dari tujuh belas. Cocok.",
+      "narasi": "Langkah tiga: karena membagi dengan bilangan negatif, tanda lebih dari berbalik menjadi kurang dari.",
       "tulis": [
-       "Uji x = −5:",
-       "−3(−5) + 5 = 20 > 17 ✓"
+       {
+        "label": "③ Balik",
+        "teks": "tanda > berbalik jadi <"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi x kurang dari minus empat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x < −4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−4",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kita uji dengan minus lima. Minus tiga kali minus lima sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "④ Uji kali",
+        "teks": "−3 × (−5) = 15",
+        "dari": [
+         {
+          "angka": "−3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "u1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima belas ditambah lima sama dengan dua puluh. Dua puluh lebih dari tujuh belas, jadi cocok.",
+      "tulis": [
+       {
+        "label": "⑤ Uji tambah",
+        "teks": "15 + 5 = 20 > 17 ✓",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "u1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "17",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "u2"
+        }
+       }
       ]
      }
     ]
@@ -154,13 +295,18 @@
     "narasi": "Kita cek keempat garis bilangan. Penyelesaiannya x kurang dari minus empat: titik kosong di minus empat, arsiran ke kiri.",
     "butir": [
      {
-      "narasi": "Opsi A: titiknya kosong di minus empat, tetapi arsirannya ke kanan. Itu berarti x lebih dari minus empat, karena tanda tidak dibalik.",
+      "narasi": "Opsi A: titiknya kosong di minus empat, tetapi arsirannya ke kanan.",
       "tanda": [
        {
         "svg": "a-arsir",
         "alat": "lingkar",
         "label": "ARAH KANAN"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Itu berarti x lebih dari minus empat, karena tanda tidak dibalik.",
+      "tanda": [
        {
         "opsi": "A",
         "benar": false,
@@ -169,13 +315,18 @@
       ]
      },
      {
-      "narasi": "Opsi B: arsirannya ke kiri, tetapi titiknya penuh. Itu berarti x kurang dari sama dengan minus empat. Padahal minus empat sendiri tidak memenuhi.",
+      "narasi": "Opsi B: arsirannya ke kiri, tetapi titiknya penuh. Itu berarti x kurang dari sama dengan minus empat.",
       "tanda": [
        {
         "svg": "b-titik",
         "alat": "lingkar",
         "label": "TITIK PENUH"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal minus empat sendiri tidak memenuhi.",
+      "tanda": [
        {
         "opsi": "B",
         "benar": false,
@@ -227,7 +378,13 @@
       "tulis": [
        {
         "teks": "✗ −3x > 12 → x > −4",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−3",
+          "kutip": "−3x"
+         }
+        ]
        },
        {
         "teks": "✓ ÷ negatif → tanda berbalik",
@@ -239,12 +396,24 @@
       "narasi": "Kedua, hasil bagi dua belas dengan minus tiga ditulis empat, tanpa tanda minus.",
       "tulis": [
        {
-        "teks": "✗ 12 ÷ (−3) = 4",
-        "warna": "merah"
+        "teks": "✗ 12 : (−3) → 4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−3",
+          "kutip": "−3x"
+         }
+        ]
        },
        {
-        "teks": "✓ 12 ÷ (−3) = −4",
-        "warna": "hijau"
+        "teks": "✓ 12 : (−3) = −4",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−3",
+          "kutip": "−3x"
+         }
+        ]
        }
       ]
      }

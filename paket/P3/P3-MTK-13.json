@@ -1,0 +1,657 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-13",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Aljabar",
+ "subelemen": "Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Harga Cetak Undangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Asep tinggal di Tasikmalaya dan akan mencetak undangan syukuran di percetakan \"Cetak Galunggung\". Biaya cetak terdiri atas biaya desain yang sama untuk setiap pesanan ditambah biaya per lembar undangan yang tetap. Asep menuliskan banyak undangan dan biaya cetak dari daftar harga dalam bentuk himpunan pasangan berurutan sebagai berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 230\">\n<rect x=\"20\" y=\"30\" width=\"760\" height=\"180\" rx=\"22\" fill=\"#5EEAD4\"/><rect x=\"45\" y=\"50\" width=\"710\" height=\"140\" rx=\"14\" fill=\"#FFFBEB\"/>\n<circle cx=\"70\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"125\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"180\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"235\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"290\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"345\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"400\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"455\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"510\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"565\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"620\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"675\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/>\n<text x=\"400\" y=\"100\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#EA580C\">Daftar Harga Cetak Undangan</text>\n<g id=\"himpunan\"><text x=\"58\" y=\"160\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">{</text>\n<text id=\"pasang-1\" x=\"150\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(10, 32.000),</text><text id=\"pasang-2\" x=\"300\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(20, 44.000),</text><text id=\"pasang-3\" x=\"460\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(30, 56.000),</text><text id=\"pasang-4\" x=\"620\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(50, 80.000)</text>\n<text x=\"722\" y=\"160\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">}</text></g>\n</svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Catatan tersebut ditulis dalam bentuk (banyak undangan dalam lembar, biaya cetak dalam rupiah). Sebagai contoh, (10, 32.000) memiliki arti bahwa pesanan 10 lembar undangan dikenakan biaya sebesar Rp32.000,00."
+   }
+  ],
+  "pertanyaan": "Jika x adalah banyak undangan dalam lembar, rumus fungsi f(x) yang menyatakan biaya cetak undangan adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "f(x) = 1.200x + 22.000"
+   },
+   {
+    "huruf": "B",
+    "teks": "f(x) = 1.600x + 16.000"
+   },
+   {
+    "huruf": "C",
+    "teks": "f(x) = 3.200x"
+   },
+   {
+    "huruf": "D",
+    "teks": "f(x) = 1.200x + 20.000"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti pasangan",
+    "langkah": "Pahami",
+    "ringkas": "(lembar, biaya)",
+    "narasi": "Kita pahami dulu arti setiap pasangan.",
+    "butir": [
+     {
+      "narasi": "Angka pertama adalah banyak undangan dalam lembar, angka kedua adalah biayanya. Misalnya sepuluh lembar biayanya tiga puluh dua ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "(10, 32.000) memiliki arti bahwa pesanan 10 lembar undangan dikenakan biaya sebesar Rp32.000,00.",
+        "alat": "stabilo",
+        "label": "CARA MEMBACA"
+       }
+      ],
+      "tulis": [
+       "(x, f(x)) = (lembar, biaya)"
+      ]
+     },
+     {
+      "narasi": "Biaya desain tetap, biaya per lembar juga tetap. Jadi biaya naik sama besar setiap tambah satu lembar.",
+      "tulis": [
+       "biaya desain tetap + naik tetap per lembar"
+      ],
+      "tanda": [
+       {
+        "svg": "himpunan",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cari naik per lembar dan biaya desain."
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari naik per lembar",
+    "langkah": "Hitung",
+    "ringkas": "Naik berapa tiap lembar?",
+    "narasi": "Kita cari dulu, biaya naik berapa tiap satu lembar.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Pesanan dua puluh lembar biayanya empat puluh empat ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "20 lembar → 44.000",
+        "dari": [
+         {
+          "angka": "20",
+          "svg": "pasang-2"
+         },
+         {
+          "angka": "44.000",
+          "svg": "pasang-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "44.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pesanan tiga puluh lembar biayanya lima puluh enam ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "30 lembar → 56.000",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "pasang-3"
+         },
+         {
+          "angka": "56.000",
+          "svg": "pasang-3"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "56.000",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: biaya naik berapa setiap satu lembar?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik per lembar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: lihat dari dua puluh ke tiga puluh lembar."
+     },
+     {
+      "narasi": "Biaya naik dari empat puluh empat ribu ke lima puluh enam ribu. Naiknya dua belas ribu.",
+      "tulis": [
+       {
+        "label": "① Naik biaya",
+        "teks": "56.000 − 44.000 = 12.000",
+        "dari": [
+         {
+          "angka": "56.000",
+          "hasil": "d4"
+         },
+         {
+          "angka": "44.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "12.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: banyak undangan naik dari dua puluh ke tiga puluh lembar. Naiknya sepuluh lembar.",
+      "tulis": [
+       {
+        "label": "② Naik lembar",
+        "teks": "30 − 20 = 10",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d3"
+         },
+         {
+          "angka": "20",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: naik dua belas ribu untuk sepuluh lembar. Untuk satu lembar, bagi sepuluh. Hasilnya seribu dua ratus.",
+      "tulis": [
+       {
+        "label": "③ Per lembar",
+        "teks": "12.000 : 10 = 1.200",
+        "dari": [
+         {
+          "angka": "12.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "10",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "1.200",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, biaya naik seribu dua ratus setiap lembar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 1.200 per lembar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.200",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari biaya desain",
+    "langkah": "Hitung",
+    "ringkas": "Biaya dikurangi biaya lembar",
+    "narasi": "Sekarang kita cari biaya desainnya.",
+    "butir": [
+     {
+      "narasi": "Dari langkah tadi, biaya naik seribu dua ratus setiap lembar.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik per lembar = 1.200",
+        "hasil": {
+         "angka": "1.200",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kita ambil satu pasangan, yaitu dua puluh lembar biayanya empat puluh empat ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "20 lembar → 44.000",
+        "dari": [
+         {
+          "angka": "20",
+          "svg": "pasang-2"
+         },
+         {
+          "angka": "44.000",
+          "svg": "pasang-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "44.000",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa biaya desainnya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "biaya desain = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: biaya untuk dua puluh lembar. Seribu dua ratus kali dua puluh sama dengan dua puluh empat ribu.",
+      "tulis": [
+       {
+        "label": "① Biaya lembar",
+        "teks": "1.200 × 20 = 24.000",
+        "dari": [
+         {
+          "angka": "1.200",
+          "hasil": "d1"
+         },
+         {
+          "angka": "20",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "24.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dari biaya empat puluh empat ribu, dua puluh empat ribu adalah biaya lembar.",
+      "tulis": [
+       {
+        "label": "② Biaya desain",
+        "teks": "44.000 − 24.000 = 20.000",
+        "dari": [
+         {
+          "angka": "44.000",
+          "hasil": "d3"
+         },
+         {
+          "angka": "24.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "20.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya biaya desain, yaitu dua puluh ribu."
+     },
+     {
+      "narasi": "Kita cek dengan pasangan lain, lima puluh lembar. Seribu dua ratus kali lima puluh sama dengan enam puluh ribu.",
+      "tulis": [
+       {
+        "label": "③ Cek",
+        "teks": "1.200 × 50 = 60.000",
+        "dari": [
+         {
+          "angka": "1.200",
+          "hasil": "d1"
+         },
+         {
+          "angka": "50",
+          "svg": "pasang-4"
+         }
+        ],
+        "hasil": {
+         "angka": "60.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tambah biaya desain dua puluh ribu, hasilnya delapan puluh ribu. Cocok dengan data.",
+      "tulis": [
+       {
+        "label": "④ Cek",
+        "teks": "60.000 + 20.000 = 80.000",
+        "dari": [
+         {
+          "angka": "60.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "20.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "80.000",
+          "svg": "pasang-4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, naik seribu dua ratus per lembar, biaya desain dua puluh ribu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 1.200 per lembar ; desain 20.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.200",
+          "hasil": "d1"
+         },
+         {
+          "angka": "20.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, naik per lembar ini disebut gradien."
+     },
+     {
+      "narasi": "Jadi fungsinya: f x sama dengan seribu dua ratus x tambah dua puluh ribu.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "1.200 = gradien → f(x) = 1.200x + 20.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Bandingkan naik dan awal",
+    "narasi": "Kita cocokkan setiap opsi dengan hasil tadi.",
+    "butir": [
+     {
+      "narasi": "Hasil kita: biaya naik seribu dua ratus per lembar.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik per lembar = 1.200",
+        "hasil": {
+         "angka": "1.200",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dan biaya desainnya dua puluh ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "biaya desain = 20.000",
+        "hasil": {
+         "angka": "20.000",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A: biaya per lembarnya seribu dua ratus, sama."
+     },
+     {
+      "narasi": "Tapi biaya desainnya dua puluh dua ribu, padahal hasil kita dua puluh ribu. Jadi salah.",
+      "tulis": [
+       {
+        "label": "Opsi A",
+        "teks": "desain 22.000 ≠ 20.000",
+        "dari": [
+         {
+          "angka": "22.000",
+          "opsi": "A"
+         },
+         {
+          "angka": "20.000",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "biaya desain tidak cocok"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B memang cocok untuk sepuluh lembar. Tapi naiknya seribu enam ratus per lembar, bukan seribu dua ratus. Jadi salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "naik 1.600, bukan 1.200"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi B",
+        "teks": "naik 1.600 ≠ 1.200",
+        "dari": [
+         {
+          "angka": "1.600",
+          "opsi": "B"
+         },
+         {
+          "angka": "1.200",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C juga cocok untuk sepuluh lembar. Tapi naiknya tiga ribu dua ratus per lembar, jadi salah.",
+      "tulis": [
+       {
+        "label": "Opsi C",
+        "teks": "naik 3.200 ≠ 1.200",
+        "dari": [
+         {
+          "angka": "3.200",
+          "opsi": "C"
+         },
+         {
+          "angka": "1.200",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Angka itu didapat dari biaya dibagi lembar, tanpa biaya desain.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "biaya desain terlupa"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D: naiknya seribu dua ratus dan biaya desainnya dua puluh ribu. Sama dengan hasil kita, jadi benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "naik dan desain cocok"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi D",
+        "teks": "naik 1.200 ; desain 20.000 → cocok",
+        "dari": [
+         {
+          "angka": "1.200",
+          "opsi": "D"
+         },
+         {
+          "angka": "20.000",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek minimal 2 pasangan",
+    "narasi": "Opsi B dan C paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya mengecek pasangan pertama. Opsi B dan C sama-sama cocok untuk sepuluh lembar, tapi gagal di pasangan kedua.",
+      "tulis": [
+       {
+        "teks": "✗ cek 1 pasangan → pilih B atau C",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus yang benar harus cocok untuk semua pasangan. Minimal cek dua pasangan.",
+      "tulis": [
+       {
+        "teks": "✓ cek minimal 2 pasangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Naik dulu, baru awal",
+    "narasi": "Jadi jawabannya D, f x sama dengan seribu dua ratus x ditambah dua puluh ribu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rumus fungsi linear dari pasangan berurutan. Tipsnya, cari naik per satuan dulu, lalu cari biaya desain dari satu pasangan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · f(x) = 1.200x + 20.000",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari pasangan berurutan",
+       {
+        "teks": "Tips: naik biaya : naik lembar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

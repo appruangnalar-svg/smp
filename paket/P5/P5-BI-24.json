@@ -1,0 +1,277 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-24",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 24,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Kota Belum Tidur",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kota Belum Tidur"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Matahari pamit di balik gedung,\nlampu jalan membuka matanya satu-satu.\nKendaraan mengalir, sungai cahaya yang lambat,\nklakson bersahutan seperti anak-anak berebut bicara."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di trotoar, penjual wedang meniup tangannya,\nuap panci menari memeluk dingin.\nJendela-jendela tinggi menyimpan bintangnya sendiri,\nsedangkan bintang di langit malu-malu bersembunyi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Larut malam, jalan pun menghela napas.\nHanya sapu seorang lelaki tua yang masih berbisik pada aspal,\nmenyiapkan pagi bagi orang-orang\nyang tak pernah tahu namanya."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan tentang amanat puisi tersebut!",
+  "pernyataan": [
+   "Kita perlu menghargai orang yang bekerja diam-diam demi kenyamanan orang lain, meskipun kita tidak mengenalnya.",
+   "Kita sebaiknya berhenti bekerja sebelum larut malam karena seluruh kota perlu beristirahat.",
+   "Di balik gemerlap kota, ada orang yang tetap berjuang dalam keadaan tidak nyaman dan patut kita pedulikan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca sampai akhir",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca puisinya sampai larik terakhir.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari amanatnya",
+    "langkah": "Pahami",
+    "ringkas": "Pesan harus berbukti",
+    "narasi": "Amanat adalah pesan yang bisa kita ambil dari puisi.",
+    "butir": [
+     {
+      "narasi": "Benar berarti pesannya didukung oleh isi puisi. Salah berarti pesannya tidak didukung atau bertentangan dengan puisi.",
+      "tulis": [
+       "BENAR = didukung isi puisi",
+       "SALAH = tidak didukung / bertentangan"
+      ]
+     },
+     {
+      "narasi": "Amanat puisi ini tidak ditulis langsung. Kita menyimpulkannya dari tokoh yang digambarkan dan apa yang mereka lakukan.",
+      "tanda": [
+       {
+        "kutip": "penjual wedang",
+        "alat": "stabilo",
+        "label": "TOKOH"
+       },
+       {
+        "kutip": "seorang lelaki tua",
+        "alat": "stabilo",
+        "label": "TOKOH"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Kerja yang tak terlihat",
+    "narasi": "Apakah puisi mengajak kita menghargai pekerja yang tidak kita kenal?",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Lelaki tua itu menyapu saat jalan sudah sepi. Hasil kerjanya membuat pagi siap dinikmati orang lain.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "menyiapkan pagi bagi orang-orang",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Orang-orang itu bahkan tidak pernah tahu namanya. Larik ini mengajak kita menyadari dan menghargai jasanya.",
+      "tanda": [
+       {
+        "kutip": "yang tak pernah tahu namanya",
+        "alat": "garis",
+        "label": "POIN PENTING"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan pertama Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "jasa penyapu sering terlupa"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Larangan kerja malam?",
+    "narasi": "Apakah puisi melarang orang bekerja sampai larut?",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Jalan yang menghela napas hanya menggambarkan suasana yang mulai lengang. Larik itu bukan perintah agar semua orang berhenti bekerja.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "jalan pun menghela napas",
+        "alat": "stabilo",
+        "label": "SUASANA"
+       }
+      ]
+     },
+     {
+      "narasi": "Lelaki tua itu justru masih bekerja, dan kerjanya berguna bagi banyak orang. Kata seluruh kota juga terlalu mutlak.",
+      "tanda": [
+       {
+        "kutip": "masih berbisik pada aspal",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan kedua Salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "puisi tidak melarang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Di balik gemerlap",
+    "narasi": "Apakah ada perjuangan di balik terangnya kota?",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Penjual wedang meniup tangannya karena kedinginan. Namun, ia tetap berada di trotoar bersama dagangannya.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "penjual wedang meniup tangannya",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Puisi menempatkan gambaran itu di tengah cahaya kendaraan dan gedung."
+     },
+     {
+      "narasi": "Kita diajak peduli pada orang yang berjuang di balik kemeriahan kota.",
+      "tulis": [
+       "kota gemerlap + penjual kedinginan → ajakan peduli"
+      ]
+     },
+     {
+      "narasi": "Pernyataan ketiga Benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "ada perjuangan dalam dingin"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas nasihat bagus",
+    "langkah": "Jebakan",
+    "ringkas": "Bagus belum tentu amanat",
+    "narasi": "Ada nasihat yang terdengar masuk akal, tetapi bukan pesan puisi.",
+    "butir": [
+     {
+      "narasi": "Beristirahat memang baik. Namun, amanat harus didukung isi puisi, bukan hanya pendapat kita sendiri.",
+      "tulis": [
+       {
+        "teks": "✗ Terdengar baik → pasti amanat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cari buktinya di puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hargai yang berjuang",
+    "narasi": "Jadi, jawabannya Benar, Salah, dan Benar.",
+    "butir": [
+     {
+      "narasi": "Perhatikan siapa yang digambarkan, apa yang mereka lakukan, dan bagaimana puisi ditutup.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Salah, Benar",
+        "warna": "hijau"
+       },
+       "Konsep: menyimpulkan amanat tersirat",
+       "Tips: setiap amanat harus ada buktinya"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

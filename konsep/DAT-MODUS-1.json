@@ -1,0 +1,279 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-MODUS-1",
+ "materi": "DAT-MODUS",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Modus",
+ "sub": "yang paling sering muncul",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Modus"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Modus adalah nilai yang paling sering muncul."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: ukuran sepatu 7 siswa"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 80\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"80\" fill=\"#FFF8F0\"/><g id=\"d0\"><rect x=\"14\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"39\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">38</text></g><g id=\"d1\"><rect x=\"71\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"96\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">39</text></g><g id=\"d2\"><rect x=\"128\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"153\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">40</text></g><g id=\"d3\"><rect x=\"185\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"210\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">39</text></g><g id=\"d4\"><rect x=\"242\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"267\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">41</text></g><g id=\"d5\"><rect x=\"299\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"324\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">39</text></g><g id=\"d6\"><rect x=\"356\" y=\"12\" width=\"50\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"381\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">40</text></g></svg>",
+    "lebar": 0.86
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Modus boleh lebih dari satu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Modus",
+    "langkah": "Mulai",
+    "ringkas": "Yang paling sering",
+    "narasi": "Toko sepatu perlu tahu ukuran yang paling sering dicari. Itulah modus.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Kelompokkan yang sama",
+    "narasi": "Kita lihat ukuran sepatunya.",
+    "butir": [
+     {
+      "narasi": "Modus adalah nilai yang paling sering muncul.",
+      "tanda": [
+       {
+        "kutip": "nilai yang paling sering muncul",
+        "alat": "stabilo",
+        "label": "ARTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Supaya mudah, kumpulkan dulu nilai yang sama.",
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        38,
+        39,
+        40,
+        39,
+        41,
+        39,
+        40
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Ukuran sepatu 7 siswa",
+    "narasi": "Sekarang kita hitung satu per satu.",
+    "butir": [
+     {
+      "narasi": "Ukuran tiga puluh delapan muncul satu kali. Ukuran tiga puluh sembilan muncul tiga kali.",
+      "tulis": [
+       {
+        "teks": "38 → 1 kali",
+        "dari": [
+         {
+          "angka": "38",
+          "svg": "d0"
+         }
+        ]
+       },
+       {
+        "teks": "39 → 3 kali",
+        "dari": [
+         {
+          "angka": "39",
+          "svg": "d1"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        38,
+        39,
+        40,
+        39,
+        41,
+        39,
+        40
+       ],
+       "aktif": [
+        38,
+        39
+       ]
+      }
+     },
+     {
+      "narasi": "Ukuran empat puluh muncul dua kali. Ukuran empat puluh satu muncul satu kali.",
+      "tulis": [
+       {
+        "teks": "40 → 2 kali",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "d2"
+         }
+        ]
+       },
+       {
+        "teks": "41 → 1 kali",
+        "dari": [
+         {
+          "angka": "41",
+          "svg": "d4"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        38,
+        39,
+        40,
+        39,
+        41,
+        39,
+        40
+       ],
+       "sudah": [
+        38,
+        39
+       ],
+       "aktif": [
+        40,
+        41
+       ]
+      }
+     },
+     {
+      "narasi": "Yang paling sering adalah tiga puluh sembilan. Jadi modusnya tiga puluh sembilan.",
+      "tulis": [
+       {
+        "teks": "modus = 39",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        38,
+        39,
+        40,
+        39,
+        41,
+        39,
+        40
+       ],
+       "sudah": [
+        38,
+        39,
+        40,
+        41
+       ],
+       "menang": 39
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan yang terbesar",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, memilih nilai terbesar. Empat puluh satu memang terbesar, tapi hanya muncul sekali.",
+      "tanda": [
+       {
+        "svg": "d4",
+        "alat": "lingkar",
+        "label": "TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ modus = 41",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "41",
+          "svg": "d4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjawab banyak kemunculannya. Tiga itu berapa kali muncul, bukan modusnya.",
+      "tulis": [
+       {
+        "teks": "✗ modus = 3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ modus = 39",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Modus boleh lebih dari satu",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cari yang paling sering muncul. Kalau ada dua nilai yang sama seringnya, modusnya dua.",
+      "tanda": [
+       {
+        "kutip": "Modus boleh lebih dari satu",
+        "alat": "stabilo",
+        "label": "INGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "modus = nilai, bukan banyaknya",
+        "warna": "biru"
+       },
+       {
+        "teks": "boleh lebih dari satu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "id": "P5-BI-16",
+ "nomor": 16,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menjelaskan perubahan unsur intrinsik dalam teks",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Sebelum Subuh Berakhir",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sebelum Subuh Berakhir"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Subuh itu aku berdiri di pematang sawah yang baru dipanen di Pamekasan. Di depanku, Bapak melatih sepasang sapi kerapannya, Jala dan Jali. Kang Sahri, sang joki, berdiri di atas kaleles, alat dari kayu yang ditarik kedua sapi itu. Debu mengepul di belakang mereka, dan tanah bergetar pelan di bawah kakiku."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku cemberut. Teman-temanku sedang bermain bola di lapangan desa, sedangkan aku disuruh merawat sapi. \"Sapi itu bisa merasakan hati kita,\" kata Bapak sambil mengusap punggung Jala. Menurutku, itu hanya alasan agar aku tidak ikut bermain. Bapak memang tidak pernah membentakku. Ia hanya menepuk bahuku, lalu menunggu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dengan malas, aku memberi pakan, mengelap tanduk, dan menyiram kaki kedua sapi. Air dari ember terasa dingin di sela jariku. Namun, ketika Jali mendengus dan menjilat tanganku, kesalku perlahan hilang. Aku tertawa kecil. Ternyata sapi itu mengenaliku. Dari kejauhan, Bapak memperhatikan kami dan tersenyum tipis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menjelang magrib, angin membawa bau jerami dan asap tungku dari dapur Ibu. Bapak memeriksa tali sapi satu per satu. \"Sabtu depan ada karapan di kecamatan,\" katanya. \"Kalau kamu mau, kamu boleh menuntun Jala dan Jali masuk arena.\" Dadaku berdebar kencang, antara takut dan bangga. Aku membayangkan bunyi saronen yang mengiringi mereka. \"Mau, Pak,\" jawabku mantap. Malam itu, aku justru tidak sabar menunggu subuh."
+   }
+  ],
+  "pertanyaan": "Tentukan setiap pernyataan berikut Benar atau Salah berdasarkan cerpen tersebut!",
+  "pernyataan": [
+   "Perasaan tokoh aku berubah dari kesal menjadi senang setelah Jali menjilat tangannya.",
+   "Semula tokoh aku bersemangat merawat sapi, tetapi pada akhir cerita ia menjadi malas.",
+   "Sikap Bapak kepada tokoh aku berubah dari sabar menjadi pemarah setelah tokoh aku mengeluh."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca cerpennya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari awal dan akhir",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan awal dengan akhir",
+    "narasi": "Soal ini meminta kita membandingkan keadaan tokoh di awal dan di akhir cerita.",
+    "butir": [
+     {
+      "narasi": "Kita cari dulu keadaan awal tokoh aku. Ia cemberut dan mengerjakan tugas dengan malas.",
+      "tanda": [
+       {
+        "kutip": "Aku cemberut.",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Dengan malas, aku memberi pakan",
+        "alat": "stabilo",
+        "label": "AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu kita cari keadaan akhirnya. Kesalnya hilang, dan ia tidak sabar menunggu subuh.",
+      "tanda": [
+       {
+        "kutip": "kesalku perlahan hilang",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       },
+       {
+        "kutip": "Malam itu, aku justru tidak sabar menunggu subuh.",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ],
+      "tulis": [
+       "Awal: kesal, malas",
+       "Akhir: senang, bersemangat"
+      ]
+     },
+     {
+      "narasi": "Ingat arti kedua kolom. Benar berarti sesuai isi cerita. Salah berarti bertentangan dengan cerita atau tidak ada di cerita.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi cerita",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tidak ada di cerita",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Kesal menjadi senang",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan satu: apakah perasaan tokoh aku berubah dari kesal menjadi senang setelah Jali menjilat tangannya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal ia cemberut. Setelah Jali menjilat tanganku, kesalnya perlahan hilang dan ia tertawa kecil.",
+      "tanda": [
+       {
+        "kutip": "Aku cemberut.",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Jali mendengus dan menjilat tanganku, kesalku perlahan hilang",
+        "alat": "stabilo",
+        "label": "SEBAB"
+       },
+       {
+        "kutip": "Aku tertawa kecil.",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ],
+      "tulis": [
+       "cemberut → tertawa kecil"
+      ]
+     },
+     {
+      "narasi": "Urutan dan sebabnya cocok dengan cerita. Jadi pernyataan satu Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "Sesuai: kesal lalu senang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Urutan perubahan terbalik",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan dua: apakah tokoh aku semula bersemangat lalu menjadi malas?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks justru menyebut ia malas di awal. Di akhir ia tidak sabar menunggu subuh. Urutannya terbalik.",
+      "tanda": [
+       {
+        "kutip": "Dengan malas, aku memberi pakan",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Malam itu, aku justru tidak sabar menunggu subuh.",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ],
+      "tulis": [
+       "awal malas → akhir semangat",
+       "pernyataan: dibalik"
+      ]
+     },
+     {
+      "narasi": "Perubahannya berlawanan dengan pernyataan. Jadi pernyataan dua Salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Tertukar: malas jadi semangat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Bapak tidak berubah",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Pernyataan tiga: apakah sikap Bapak berubah dari sabar menjadi pemarah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bapak tetap sabar dari awal sampai akhir. Ia tidak pernah membentak, hanya menepuk bahu dan menunggu.",
+      "tanda": [
+       {
+        "kutip": "Bapak memang tidak pernah membentakku.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "Ia hanya menepuk bahuku, lalu menunggu.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ],
+      "tulis": [
+       "sikap Bapak: sabar → tetap sabar"
+      ]
+     },
+     {
+      "narasi": "Tidak ada perubahan menjadi pemarah. Jadi pernyataan tiga Salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Bertentangan: Bapak tetap sabar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tukar awal dan akhir",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menukar keadaan awal dan akhir tokoh. Selalu cek mana yang terjadi lebih dulu.",
+      "tulis": [
+       {
+        "teks": "✗ awal semangat, akhir malas",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ awal malas, akhir semangat",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira semua tokoh berubah. Tokoh yang sikapnya tetap, seperti Bapak, tidak mengalami perubahan.",
+      "tulis": [
+       {
+        "teks": "✗ Bapak ikut berubah jadi pemarah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Bapak tetap sabar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Awal dibanding akhir",
+    "narasi": "Jadi jawabannya: Benar, Salah, Salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan unsur intrinsik, yaitu perasaan dan sikap tokoh. Tipsnya, bandingkan bagian awal dengan bagian akhir cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Salah",
+        "warna": "biru"
+       },
+       "Konsep: perubahan perasaan tokoh",
+       {
+        "teks": "Tips: bandingkan awal dengan akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

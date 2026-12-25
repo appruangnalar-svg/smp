@@ -1,0 +1,295 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-22",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 22,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Kota Belum Tidur",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kota Belum Tidur"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Matahari pamit di balik gedung,\nlampu jalan membuka matanya satu-satu.\nKendaraan mengalir, sungai cahaya yang lambat,\nklakson bersahutan seperti anak-anak berebut bicara."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di trotoar, penjual wedang meniup tangannya,\nuap panci menari memeluk dingin.\nJendela-jendela tinggi menyimpan bintangnya sendiri,\nsedangkan bintang di langit malu-malu bersembunyi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Larut malam, jalan pun menghela napas.\nHanya sapu seorang lelaki tua yang masih berbisik pada aspal,\nmenyiapkan pagi bagi orang-orang\nyang tak pernah tahu namanya."
+   }
+  ],
+  "pertanyaan": "Kosakata manakah yang menunjukkan benda atau tempat yang benar-benar ada pada latar puisi tersebut? Pilihlah semua jawaban yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "gedung"
+   },
+   {
+    "huruf": "B",
+    "teks": "lampu jalan"
+   },
+   {
+    "huruf": "C",
+    "teks": "sungai"
+   },
+   {
+    "huruf": "D",
+    "teks": "trotoar"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca puisinya dulu",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu puisinya pelan-pelan.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali latarnya",
+    "langkah": "Pahami",
+    "ringkas": "Kota pada malam hari",
+    "narasi": "Latar adalah tempat, waktu, dan suasana dalam teks.",
+    "butir": [
+     {
+      "narasi": "Matahari sudah pamit dan lampu jalan mulai menyala. Artinya, waktunya malam.",
+      "tanda": [
+       {
+        "kutip": "Matahari pamit",
+        "alat": "stabilo",
+        "label": "WAKTU"
+       },
+       {
+        "kutip": "Larut malam",
+        "alat": "stabilo",
+        "label": "WAKTU"
+       }
+      ],
+      "tulis": [
+       "Waktu: malam"
+      ]
+     },
+     {
+      "narasi": "Ada gedung, kendaraan, dan klakson. Semua itu menunjukkan tempatnya di kota.",
+      "tanda": [
+       {
+        "kutip": "klakson bersahutan",
+        "alat": "stabilo",
+        "label": "SUASANA KOTA"
+       }
+      ],
+      "tulis": [
+       "Tempat: kota"
+      ]
+     },
+     {
+      "narasi": "Kita cari kata yang menyebut benda atau tempat yang sungguh ada. Hati-hati dengan kata yang hanya dipakai sebagai kiasan.",
+      "tulis": [
+       {
+        "teks": "Nyata di latar ≠ hanya perumpamaan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Gedung di kota",
+    "narasi": "Apakah gedung benar-benar ada di latar?",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Larik pertama menyebut matahari pamit di balik gedung. Gedung adalah bangunan nyata yang biasa ada di kota.",
+      "tanda": [
+       {
+        "kutip": "di balik gedung",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "bangunan nyata di kota"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Penerang jalan malam",
+    "narasi": "Sekarang, lampu jalan.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Lampu jalan disebut membuka mata satu per satu. Lampunya nyata, sedangkan membuka mata adalah kiasan untuk mulai menyala.",
+      "tanda": [
+       {
+        "kutip": "lampu jalan membuka matanya",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "benda nyata saat malam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Sungai sungguhan?",
+    "narasi": "Kata sungai memang ada di puisi. Namun, apakah sungainya nyata?",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang mengalir adalah kendaraan. Deretan lampunya tampak seperti sungai cahaya.",
+      "tanda": [
+       {
+        "kutip": "sungai cahaya",
+        "alat": "lingkar",
+        "label": "KIASAN"
+       }
+      ],
+      "tulis": [
+       "sungai cahaya = deretan lampu kendaraan"
+      ]
+     },
+     {
+      "narasi": "Tidak ada sungai sungguhan di latar ini. Jadi, opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "hanya perumpamaan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Tempat pejalan kaki",
+    "narasi": "Terakhir, trotoar.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Penjual wedang berada di trotoar. Trotoar adalah tempat nyata di tepi jalan kota.",
+      "tanda": [
+       {
+        "kutip": "Di trotoar",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "tempat nyata di kota"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas terkecoh",
+    "langkah": "Jebakan",
+    "ringkas": "Ada belum tentu nyata",
+    "narasi": "Ini kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan memilih kata hanya karena tertulis di puisi. Cek dulu, apakah kata itu menunjuk benda nyata atau hanya perumpamaan.",
+      "tulis": [
+       {
+        "teks": "✗ Ada katanya → pasti bagian latar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek: nyata atau kiasan?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pilih A, B, D",
+    "narasi": "Jadi, jawabannya A, B, dan D.",
+    "butir": [
+     {
+      "narasi": "Untuk soal latar, cari benda dan tempat yang sungguh hadir dalam suasana puisi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, D",
+        "warna": "hijau"
+       },
+       "Konsep: kosakata penanda latar",
+       "Tips: pisahkan benda nyata dan kiasan"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

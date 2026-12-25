@@ -1,0 +1,366 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-06",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 6,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Memprediksi dampak perubahan informasi",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Cara Menjernihkan Air Keruh dengan Saringan Sederhana",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Cara Menjernihkan Air Keruh dengan Saringan Sederhana"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah hujan deras, air sumur atau air sungai sering menjadi keruh. Air seperti itu dapat dijernihkan dengan saringan sederhana. Siapkan botol plastik bekas berukuran besar, kain bersih, arang, pasir halus, pasir kasar, kerikil, gunting, dan wadah penampung."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, potong bagian dasar botol. Balikkan botol sehingga mulutnya menghadap ke bawah. Kedua, cuci kerikil dan pasir sampai air cuciannya tidak lagi keruh. Bahan yang masih kotor dapat mengotori air yang disaring."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketiga, ikat kain pada mulut botol agar isi saringan tidak ikut jatuh. Setelah itu, masukkan bahan secara berurutan, yaitu arang yang sudah ditumbuk, pasir halus, pasir kasar, lalu kerikil. Kerikil di lapisan teratas menahan kotoran besar, seperti daun dan ranting. Pasir menahan kotoran yang lebih kecil. Arang membantu mengurangi bau dan warna air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keempat, letakkan botol di atas wadah penampung. Tuangkan air bersih untuk membilas saringan, lalu buang air bilasannya. Kelima, tuangkan air keruh sedikit demi sedikit agar lapisan tidak rusak. Jika hasilnya masih keruh, saring sekali lagi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perlu diingat, air yang tampak jernih belum tentu aman diminum karena masih dapat mengandung kuman. Keenam, rebus air hasil saringan sampai mendidih sebelum diminum. Saringan ini juga tidak dapat menghilangkan semua zat kimia berbahaya. Oleh karena itu, jangan menyaring air yang tercemar limbah pabrik atau pestisida untuk diminum."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 720' font-family='Arial, Helvetica, sans-serif' font-size='26'><rect width='900' height='720' fill='#fff'/><text x='450' y='42' fill='#0b4f8a' text-anchor='middle' font-weight='bold'>Langkah Menjernihkan Air Keruh</text><path d='M60 90 V440 L160 520 V565 M320 90 V440 L220 520 V565' fill='none' stroke='#333' stroke-width='4'/><g id='lapis-kerikil'><rect x='64' y='135' width='252' height='80' fill='#c9c9c9'/><text x='190' y='184' text-anchor='middle'>Kerikil</text></g><g id='lapis-pasir-kasar'><rect x='64' y='215' width='252' height='75' fill='#d9b77a'/><text x='190' y='261' text-anchor='middle'>Pasir kasar</text></g><g id='lapis-pasir-halus'><rect x='64' y='290' width='252' height='75' fill='#f1ddaa'/><text x='190' y='336' text-anchor='middle'>Pasir halus</text></g><g id='lapis-arang'><rect x='64' y='365' width='252' height='75' fill='#333333'/><text x='190' y='411' fill='#fff' text-anchor='middle'>Arang</text></g><g id='lapis-kain'><rect x='160' y='522' width='60' height='26' fill='#f4a7a7'/><text x='238' y='542'>Kain</text></g><g id='wadah'><path d='M100 590 V660 H280 V590' fill='#e3f2fd' stroke='#333' stroke-width='4'/><text x='190' y='700' text-anchor='middle'>Wadah</text></g><g id='langkah-1'><rect x='390' y='75' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='120' r='27' fill='#0b4f8a'/><text x='436' y='129' fill='#fff' text-anchor='middle' font-weight='bold'>1</text><text x='482' y='113'>Potong dasar botol,</text><text x='482' y='145'>lalu balikkan.</text></g><g id='langkah-2'><rect x='390' y='180' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='225' r='27' fill='#0b4f8a'/><text x='436' y='234' fill='#fff' text-anchor='middle' font-weight='bold'>2</text><text x='482' y='218'>Cuci kerikil</text><text x='482' y='250'>dan pasir.</text></g><g id='langkah-3'><rect x='390' y='285' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='330' r='27' fill='#0b4f8a'/><text x='436' y='339' fill='#fff' text-anchor='middle' font-weight='bold'>3</text><text x='482' y='323'>Ikat kain di mulut botol,</text><text x='482' y='355'>lalu susun lapisan.</text></g><g id='langkah-4'><rect x='390' y='390' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='435' r='27' fill='#0b4f8a'/><text x='436' y='444' fill='#fff' text-anchor='middle' font-weight='bold'>4</text><text x='482' y='428'>Bilas saringan</text><text x='482' y='460'>dengan air bersih.</text></g><g id='langkah-5'><rect x='390' y='495' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='540' r='27' fill='#0b4f8a'/><text x='436' y='549' fill='#fff' text-anchor='middle' font-weight='bold'>5</text><text x='482' y='533'>Tuang air keruh</text><text x='482' y='565'>sedikit demi sedikit.</text></g><g id='langkah-6'><rect x='390' y='600' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='645' r='27' fill='#0b4f8a'/><text x='436' y='654' fill='#fff' text-anchor='middle' font-weight='bold'>6</text><text x='482' y='638'>Rebus air saringan</text><text x='482' y='670'>sebelum diminum.</text></g></svg>",
+    "lebar": 1,
+    "teks_gambar": [
+     "Langkah Menjernihkan Air Keruh",
+     "Lapisan dari atas: Kerikil, Pasir kasar, Pasir halus, Arang; Kain di mulut botol; Wadah",
+     "1. Potong dasar botol, lalu balikkan.",
+     "2. Cuci kerikil dan pasir.",
+     "3. Ikat kain di mulut botol, lalu susun lapisan.",
+     "4. Bilas saringan dengan air bersih.",
+     "5. Tuang air keruh sedikit demi sedikit.",
+     "6. Rebus air saringan sebelum diminum."
+    ]
+   }
+  ],
+  "pertanyaan": "Seandainya petunjuk mengikat kain pada mulut botol dihapus dari bacaan dan gambar, lalu pembaca membuat saringan tanpa kain, apa yang paling mungkin terjadi?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Isi saringan ikut jatuh dari mulut botol dan mengotori air tampungan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Kerikil di lapisan teratas tidak lagi dapat menahan daun dan ranting."
+   },
+   {
+    "huruf": "C",
+    "teks": "Air keruh tidak dapat mengalir ke bagian bawah botol."
+   },
+   {
+    "huruf": "D",
+    "teks": "Air hasil saringan menjadi aman diminum tanpa direbus."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal Nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca soalnya dulu",
+    "narasi": "Pembahasan soal nomor enam.",
+    "butir": [
+     {
+      "narasi": "",
+      "jeda": 5
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami Soal",
+    "langkah": "Pahami",
+    "ringkas": "Cari fungsi kain",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Ada satu petunjuk yang dibayangkan hilang. Kita harus memperkirakan akibatnya.",
+      "tanda": [
+       {
+        "kutip": "petunjuk mengikat kain pada mulut botol dihapus",
+        "alat": "garis",
+        "label": "PERUBAHAN"
+       }
+      ],
+      "tulis": [
+       "Yang hilang: ikat kain"
+      ]
+     },
+     {
+      "narasi": "Caranya, cari dulu fungsi kain di bacaan. Kalau kain tidak ada, fungsi itu ikut hilang.",
+      "tanda": [
+       {
+        "kutip": "ikat kain pada mulut botol agar isi saringan tidak ikut jatuh",
+        "alat": "stabilo",
+        "label": "FUNGSI KAIN"
+       },
+       {
+        "svg": "lapis-kain",
+        "alat": "sorot",
+        "label": "KAIN"
+       }
+      ],
+      "tulis": [
+       "kain → menahan isi saringan",
+       "tanpa kain → isi bisa jatuh"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi A",
+    "langkah": "A",
+    "ringkas": "Paling mungkin",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Mungkinkah isi saringan jatuh dan mengotori air?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Mulut botol menghadap ke bawah. Tanpa kain, serpihan arang dan pasir dapat keluar dari mulut botol, lalu masuk ke wadah.",
+      "tanda": [
+       {
+        "kutip": "mulutnya menghadap ke bawah",
+        "alat": "stabilo",
+        "label": "POSISI"
+       },
+       {
+        "svg": "wadah",
+        "alat": "sorot",
+        "label": "WADAH"
+       }
+      ],
+      "tulis": [
+       "arang + pasir jatuh → wadah kotor"
+      ]
+     },
+     {
+      "narasi": "Akibat ini sesuai dengan fungsi kain yang hilang. Jadi, A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Kain menahan isi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi B",
+    "langkah": "B",
+    "ringkas": "Bukan dampak langsung",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kerikil jadi tidak bisa menahan daun dan ranting?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kerikil berada di lapisan teratas. Daun dan ranting tertahan di sana, sedangkan kain berada di mulut botol.",
+      "tanda": [
+       {
+        "svg": "lapis-kerikil",
+        "alat": "sorot",
+        "label": "DI ATAS"
+       },
+       {
+        "svg": "lapis-kain",
+        "alat": "sorot",
+        "label": "DI BAWAH"
+       }
+      ],
+      "tulis": [
+       "tugas kerikil tidak bergantung langsung pada kain"
+      ]
+     },
+     {
+      "narasi": "Akibat ini bukan dampak langsung hilangnya kain. Jadi, B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Kerikil tetap di atas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi C",
+    "langkah": "C",
+    "ringkas": "Tidak beralasan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah air jadi tidak bisa mengalir?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kain hanya bertugas menahan isi saringan. Tanpa kain, jalan keluar air justru tidak terhalang.",
+      "tanda": [
+       {
+        "svg": "lapis-kain",
+        "alat": "sorot",
+        "label": "JALAN KELUAR"
+       }
+      ],
+      "tulis": [
+       "tanpa kain → air tetap bisa lewat"
+      ]
+     },
+     {
+      "narasi": "Tidak ada alasan air berhenti mengalir. Jadi, C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Air tetap bisa lewat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi D",
+    "langkah": "D",
+    "ringkas": "Bertentangan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah air jadi aman tanpa direbus?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Menghapus kain tidak membunuh kuman. Bacaan tetap meminta air direbus sampai mendidih.",
+      "tanda": [
+       {
+        "kutip": "rebus air hasil saringan sampai mendidih sebelum diminum",
+        "alat": "stabilo",
+        "label": "TETAP WAJIB"
+       }
+      ],
+      "tulis": [
+       "kuman tetap bisa ada"
+      ]
+     },
+     {
+      "narasi": "Pernyataan ini bertentangan dengan bacaan. Jadi, D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Kuman belum hilang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ikuti fungsi yang hilang",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jangan memilih akibat yang terdengar seru, tetapi tidak berhubungan dengan kain. Ikuti fungsi bagian yang dihapus.",
+      "tulis": [
+       {
+        "teks": "✗ Menebak tanpa melihat fungsi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Fungsi hilang → dampaknya muncul",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jawabannya A",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jadi, jawabannya A.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "hijau"
+       },
+       "Konsep: prediksi dari fungsi informasi",
+       "Tips: tanya, untuk apa bagian itu?"
+      ],
+      "reaksi": "senang"
+     }
+    ]
+   }
+  ]
+ }
+}

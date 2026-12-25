@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-05",
  "paket": 2,
  "mapel": "Matematika",
@@ -100,11 +100,11 @@
     "jenis": "hitung",
     "judul": "Baca pohon faktor",
     "langkah": "Hitung",
-    "ringkas": "Kumpulkan bilangan prima",
+    "ringkas": "Pecah sampai prima",
     "narasi": "Sekarang kita baca pohonnya dari atas ke bawah.",
     "butir": [
      {
-      "narasi": "Di puncak ada seratus dua puluh. Bilangan itu dipecah menjadi sepuluh dan dua belas.",
+      "narasi": "Kita mulai dari puncak pohon. Di puncak ada seratus dua puluh.",
       "tanda": [
        {
         "svg": "akar-120",
@@ -113,11 +113,108 @@
        }
       ],
       "tulis": [
-       "120 = 10 × 12"
+       {
+        "label": "Diketahui",
+        "teks": "puncak = 120",
+        "dari": [
+         {
+          "angka": "120",
+          "svg": "akar-120"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "d1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Sepuluh menjadi dua kali lima. Dua belas menjadi tiga kali empat. Empat belum prima, jadi dipecah lagi menjadi dua kali dua.",
+      "narasi": "Yang ditanya: seratus dua puluh itu kalau ditulis sebagai faktorisasi prima menjadi apa?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "faktorisasi prima 120 = … ?",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: seratus dua puluh dipecah menjadi sepuluh kali dua belas.",
+      "tanda": [
+       {
+        "svg": "cabang-10",
+        "alat": "sorot",
+        "label": "CABANG"
+       },
+       {
+        "svg": "cabang-12",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Pecah 120",
+        "teks": "120 = 10 × 12",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "svg": "cabang-10"
+         },
+         {
+          "angka": "12",
+          "svg": "cabang-12"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sepuluh dipecah menjadi dua kali lima. Dua dan lima sudah prima.",
+      "tanda": [
+       {
+        "svg": "prima-2a",
+        "alat": "sorot",
+        "label": "SUDAH PRIMA"
+       },
+       {
+        "svg": "prima-5",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Pecah 10",
+        "teks": "10 = 2 × 5",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "cabang-10"
+         },
+         {
+          "angka": "2",
+          "svg": "prima-2a"
+         },
+         {
+          "angka": "5",
+          "svg": "prima-5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: dua belas dipecah menjadi tiga kali empat. Tiga sudah prima, tetapi empat belum.",
       "tanda": [
        {
         "svg": "buntu-4",
@@ -126,26 +223,67 @@
        }
       ],
       "tulis": [
-       "10 = 2 × 5",
-       "12 = 3 × 4",
-       "4 = 2 × 2"
+       {
+        "label": "③ Pecah 12",
+        "teks": "12 = 3 × 4",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "cabang-12"
+         },
+         {
+          "angka": "3",
+          "svg": "prima-3"
+         },
+         {
+          "angka": "4",
+          "svg": "buntu-4"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Bilangan prima di ujung pohon adalah dua, lima, tiga, dua, dan dua. Jadi ada tiga buah dua, satu tiga, dan satu lima.",
+      "narasi": "Langkah empat: empat dipecah lagi menjadi dua kali dua. Sekarang semua ujung pohon sudah prima.",
+      "tanda": [
+       {
+        "svg": "prima-2b",
+        "alat": "sorot",
+        "label": "SUDAH PRIMA"
+       },
+       {
+        "svg": "prima-2c",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Pecah 4",
+        "teks": "4 = 2 × 2",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "buntu-4"
+         },
+         {
+          "angka": "2",
+          "svg": "prima-2b"
+         },
+         {
+          "angka": "2",
+          "svg": "prima-2c"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: di ujung pohon ada tiga bilangan dua. Tiga bilangan dua dikalikan ditulis dua pangkat tiga.",
       "tanda": [
        {
         "svg": "prima-2a",
         "alat": "sorot",
-        "label": "UJUNG PRIMA"
-       },
-       {
-        "svg": "prima-5",
-        "alat": "sorot"
-       },
-       {
-        "svg": "prima-3",
-        "alat": "sorot"
+        "label": "TIGA BUAH DUA"
        },
        {
         "svg": "prima-2b",
@@ -157,16 +295,62 @@
        }
       ],
       "tulis": [
-       "prima: 2, 5, 3, 2, 2"
+       {
+        "label": "⑤ Pangkat",
+        "teks": "2 × 2 × 2 = 2³",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "prima-2a"
+         },
+         {
+          "angka": "2",
+          "svg": "prima-2b"
+         },
+         {
+          "angka": "2",
+          "svg": "prima-2c"
+         }
+        ],
+        "hasil": {
+         "angka": "2³",
+         "id": "h5"
+        }
+       }
       ]
      },
      {
-      "narasi": "Tiga buah dua dikalikan ditulis dua pangkat tiga. Jadi seratus dua puluh sama dengan dua pangkat tiga kali tiga kali lima.",
-      "tulis": [
-       "2 × 2 × 2 = 2³",
+      "narasi": "Terakhir, kalikan semua ujung pohon: dua pangkat tiga, tiga, dan lima. Itulah faktorisasi prima seratus dua puluh.",
+      "tanda": [
        {
+        "svg": "prima-3",
+        "alat": "sorot",
+        "label": "UJUNG LAINNYA"
+       },
+       {
+        "svg": "prima-5",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
         "teks": "120 = 2³ × 3 × 5",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2³",
+          "hasil": "h5"
+         },
+         {
+          "angka": "3",
+          "svg": "prima-3"
+         },
+         {
+          "angka": "5",
+          "svg": "prima-5"
+         }
+        ]
        }
       ]
      }
@@ -187,6 +371,22 @@
         "benar": false,
         "catatan": "hasilnya 60, kurang satu 2"
        }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi A",
+        "teks": "2² × 3 × 5 = 60 ≠ 120",
+        "dari": [
+         {
+          "angka": "2² × 3 × 5",
+          "opsi": "A"
+         },
+         {
+          "angka": "120",
+          "svg": "akar-120"
+         }
+        ]
+       }
       ]
      },
      {
@@ -196,6 +396,23 @@
         "opsi": "B",
         "benar": true,
         "catatan": "semua prima, hasil 120"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi B",
+        "teks": "2³ × 3 × 5 = 120",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2³ × 3 × 5",
+          "opsi": "B"
+         },
+         {
+          "angka": "120",
+          "svg": "akar-120"
+         }
+        ]
        }
       ]
      },
@@ -207,6 +424,22 @@
         "benar": false,
         "catatan": "4 bukan prima"
        }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi C",
+        "teks": "2 × 3 × 4 × 5 = 120 → ada 4",
+        "dari": [
+         {
+          "angka": "2 × 3 × 4 × 5",
+          "opsi": "C"
+         },
+         {
+          "angka": "120",
+          "svg": "akar-120"
+         }
+        ]
+       }
       ]
      },
      {
@@ -216,6 +449,22 @@
         "opsi": "D",
         "benar": false,
         "catatan": "hasilnya 30"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi D",
+        "teks": "2 × 3 × 5 = 30 ≠ 120",
+        "dari": [
+         {
+          "angka": "2 × 3 × 5",
+          "opsi": "D"
+         },
+         {
+          "angka": "120",
+          "svg": "akar-120"
+         }
+        ]
        }
       ]
      }
@@ -262,7 +511,7 @@
         "warna": "merah"
        },
        {
-        "teks": "✓ cek hasil kali = 120",
+        "teks": "✓ 2³ × 3 × 5 = 120",
         "warna": "hijau"
        }
       ]

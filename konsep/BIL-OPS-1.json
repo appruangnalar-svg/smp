@@ -1,0 +1,269 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-OPS-1",
+ "materi": "BIL-OPS",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Operasi Hitung",
+ "sub": "urutan dan pecahan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Operasi Hitung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Urutan: kurung, pangkat, kali atau bagi, baru tambah atau kurang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pecahan dijumlah setelah penyebutnya sama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: berapa hasilnya?"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "3/4 + 1/2 × 1/3"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Operasi hitung",
+    "langkah": "Mulai",
+    "ringkas": "Ada urutannya",
+    "narasi": "Delapan dikurangi dua kali tiga. Hasilnya dua, atau delapan belas?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Kali dulu, samakan penyebut",
+    "narasi": "Ada dua hal penting.",
+    "butir": [
+     {
+      "narasi": "Pertama, kali dan bagi dikerjakan sebelum tambah dan kurang.",
+      "tanda": [
+       {
+        "kutip": "kali atau bagi, baru tambah atau kurang",
+        "alat": "stabilo",
+        "label": "URUTAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "8 − 2 × 3 = 8 − 6 = 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, penjumlahan pecahan. Setengah dan sepertiga potongannya tidak sama besar, jadi belum bisa dijumlah.",
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Samakan potongannya jadi perenaman. Setengah sama dengan tiga per enam, sepertiga sama dengan dua per enam.",
+      "tulis": [
+       {
+        "teks": "1/2 = 3/6"
+       },
+       {
+        "teks": "1/3 = 2/6"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "samakan": 6
+      }
+     },
+     {
+      "narasi": "Baru dijumlah. Hasilnya lima per enam.",
+      "tulis": [
+       {
+        "teks": "3/6 + 2/6 = 5/6",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "samakan": 6,
+       "gabung": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "3/4 + 1/2 × 1/3",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Kerjakan perkalian dulu. Setengah kali sepertiga sama dengan seperenam.",
+      "tanda": [
+       {
+        "kutip": "3/4 + 1/2 × 1/3",
+        "alat": "sorot",
+        "label": "SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "1/2 × 1/3 = 1/6",
+        "label": "① Kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Samakan penyebutnya menjadi dua belas.",
+      "tulis": [
+       {
+        "teks": "3/4 = 9/12",
+        "label": "② Samakan"
+       },
+       {
+        "teks": "1/6 = 2/12"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "samakan": 12
+      }
+     },
+     {
+      "narasi": "Jumlahkan. Sembilan tambah dua sama dengan sebelas. Hasilnya sebelas per dua belas.",
+      "tulis": [
+       {
+        "teks": "9/12 + 2/12 = 11/12",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "samakan": 12,
+       "gabung": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan jumlah penyebutnya",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengerjakan dari kiri saja.",
+      "tulis": [
+       {
+        "teks": "✗ 8 − 2 × 3 = 6 × 3 = 18",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 8 − 6 = 2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjumlah atas dengan atas, bawah dengan bawah. Dua per lima malah lebih kecil dari setengah. Tidak masuk akal.",
+      "tulis": [
+       {
+        "teks": "✗ 1/2 + 1/3 = 2/5",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Kali dulu, penyebut sama",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Kali dan bagi dulu. Untuk menjumlah pecahan, samakan penyebutnya.",
+      "tulis": [
+       {
+        "teks": "× dan : sebelum + dan −",
+        "warna": "biru"
+       },
+       {
+        "teks": "penyebut harus sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

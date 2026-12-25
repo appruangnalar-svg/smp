@@ -1,0 +1,236 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-SEJAJAR-1",
+ "materi": "GEO-SEJAJAR",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Sudut pada Garis Sejajar",
+ "sub": "sama besar atau 180°",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sudut pada Garis Sejajar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dua garis sejajar yang dipotong satu garis membentuk sudut-sudut yang berpasangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sehadap dan berseberangan = sama besar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dalam sepihak = berjumlah 180°."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: garis A dan B sejajar. Berapa besar sudut x?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 262\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"262\" fill=\"#FFF8F0\"/><line x1=\"30\" y1=\"70\" x2=\"390\" y2=\"70\" stroke=\"#1E1B4B\" stroke-width=\"4\" stroke-linecap=\"round\" /><line x1=\"30\" y1=\"200\" x2=\"390\" y2=\"200\" stroke=\"#1E1B4B\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M60 62 l10 8 l-10 8 M60 192 l10 8 l-10 8\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"3.5\"/><line x1=\"275.6\" y1=\"15\" x2=\"166.1\" y2=\"250\" stroke=\"#7C3AED\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M280 70 A30 30 0 0 0 262.7 42.8\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"4\"/><path d=\"M163.4 200 A26 26 0 0 1 200.4 176.4\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"4\"/><text id=\"s65\" x=\"312\" y=\"54\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#C2410C\">65°</text><text id=\"sx\" x=\"155\" y=\"168\" font-size=\"26\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">x</text><text x=\"384\" y=\"54\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">A</text><text x=\"384\" y=\"190\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">B</text></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Garis sejajar",
+    "langkah": "Mulai",
+    "ringkas": "Sama besar, atau 180 derajat",
+    "narasi": "Ada delapan sudut, tapi cukup tahu satu saja. Kok bisa?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Tiga pasangan sudut",
+    "narasi": "Kita geser sudutnya, supaya kelihatan.",
+    "butir": [
+     {
+      "narasi": "Sudut sehadap. Geser sudut ini sepanjang garis pemotong. Ternyata pas, jadi sama besar.",
+      "tulis": [
+       {
+        "teks": "sehadap → sama"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sudut",
+       "besar": 65,
+       "jenis": "sehadap"
+      }
+     },
+     {
+      "narasi": "Sudut dalam berseberangan. Putar setengah putaran, pas juga. Jadi sama besar.",
+      "tulis": [
+       {
+        "teks": "berseberangan → sama"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sudut",
+       "besar": 65,
+       "jenis": "seberangan"
+      }
+     },
+     {
+      "narasi": "Sudut dalam sepihak. Kalau ditempelkan, keduanya membentuk garis lurus. Jadi jumlahnya seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "sepihak → jumlah 180°"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sudut",
+       "besar": 65,
+       "jenis": "sepihak"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Cari sudut x",
+    "narasi": "Sekarang kita cari besar sudut x.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui sudut enam puluh lima derajat di garis A.",
+      "tanda": [
+       {
+        "svg": "s65",
+        "alat": "lingkar",
+        "label": "DIKETAHUI"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut sehadapnya di garis B juga enam puluh lima derajat.",
+      "tulis": [
+       {
+        "teks": "sehadap = 65°",
+        "label": "① Sehadap",
+        "dari": [
+         {
+          "angka": "65",
+          "svg": "s65"
+         }
+        ],
+        "hasil": {
+         "angka": "65",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut itu dan x berdampingan di garis lurus, jadi jumlahnya seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sx",
+        "alat": "lingkar",
+        "label": "DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x + 65° = 180°",
+        "label": "② Pelurus",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "a"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi x sama dengan seratus delapan puluh dikurangi enam puluh lima, yaitu seratus lima belas derajat.",
+      "tulis": [
+       {
+        "teks": "x = 180° − 65° = 115°",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lihat posisinya dulu",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Jangan langsung menganggap semua sudut sama besar. Sudut x jelas tumpul, jadi tidak mungkin enam puluh lima derajat.",
+      "tanda": [
+       {
+        "svg": "sx",
+        "alat": "lingkar",
+        "label": "TUMPUL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ x = 65°",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "65",
+          "svg": "s65"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cek juga tanda panah di kedua garis. Aturan ini hanya berlaku kalau garisnya sejajar.",
+      "tulis": [
+       {
+        "teks": "✓ garis harus sejajar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Lancip sama, tumpul sama",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Semua sudut lancipnya sama besar, semua sudut tumpulnya sama besar. Lancip tambah tumpul seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "lancip = lancip, tumpul = tumpul",
+        "warna": "biru"
+       },
+       {
+        "teks": "lancip + tumpul = 180°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,982 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-20",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 20,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Rotasi Jajargenjang 180° terhadap Titik O",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Jajargenjang PQRS digambar pada bidang Kartesius berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 780 740\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"780\" height=\"740\" fill=\"#ffffff\"/><line x1=\"50\" y1=\"700\" x2=\"50\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"700\" x2=\"710\" y2=\"700\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"105\" y1=\"700\" x2=\"105\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"645\" x2=\"710\" y2=\"645\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"160\" y1=\"700\" x2=\"160\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"590\" x2=\"710\" y2=\"590\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"215\" y1=\"700\" x2=\"215\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"535\" x2=\"710\" y2=\"535\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"270\" y1=\"700\" x2=\"270\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"480\" x2=\"710\" y2=\"480\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"325\" y1=\"700\" x2=\"325\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"425\" x2=\"710\" y2=\"425\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"380\" y1=\"700\" x2=\"380\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"370\" x2=\"710\" y2=\"370\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"435\" y1=\"700\" x2=\"435\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"315\" x2=\"710\" y2=\"315\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"490\" y1=\"700\" x2=\"490\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"260\" x2=\"710\" y2=\"260\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"545\" y1=\"700\" x2=\"545\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"205\" x2=\"710\" y2=\"205\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"600\" y1=\"700\" x2=\"600\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"150\" x2=\"710\" y2=\"150\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"655\" y1=\"700\" x2=\"655\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"95\" x2=\"710\" y2=\"95\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"710\" y1=\"700\" x2=\"710\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line x1=\"50\" y1=\"40\" x2=\"710\" y2=\"40\" stroke=\"#d9d9d9\" stroke-width=\"1\"/><line id=\"sumbu-x\" x1=\"30\" y1=\"370\" x2=\"730\" y2=\"370\" stroke=\"#222\" stroke-width=\"3\"/><line id=\"sumbu-y\" x1=\"380\" y1=\"20\" x2=\"380\" y2=\"720\" stroke=\"#222\" stroke-width=\"3\"/><polygon points=\"744,370 726,362 726,378\" fill=\"#222\"/><polygon points=\"380,6 372,24 388,24\" fill=\"#222\"/><text x=\"740\" y=\"356\" font-size=\"28\" font-style=\"italic\" fill=\"#222\">x</text><text x=\"394\" y=\"26\" font-size=\"28\" font-style=\"italic\" fill=\"#222\">y</text><text x=\"50\" y=\"404\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">−6</text><text x=\"370\" y=\"709\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">−6</text><text x=\"160\" y=\"404\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">−4</text><text x=\"370\" y=\"599\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">−4</text><text x=\"270\" y=\"404\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">−2</text><text x=\"370\" y=\"489\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">−2</text><text x=\"490\" y=\"404\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">2</text><text x=\"370\" y=\"269\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">2</text><text x=\"600\" y=\"404\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">4</text><text x=\"370\" y=\"159\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">4</text><text x=\"710\" y=\"404\" font-size=\"26\" text-anchor=\"middle\" fill=\"#222\">6</text><text x=\"370\" y=\"49\" font-size=\"26\" text-anchor=\"end\" fill=\"#222\">6</text><polygon id=\"jajargenjang-pqrs\" points=\"105,315 270,315 325,150 160,150\" fill=\"#cfe3fb\" fill-opacity=\"0.6\" stroke=\"none\"/><line id=\"sisi-pq\" x1=\"105\" y1=\"315\" x2=\"270\" y2=\"315\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><line id=\"sisi-qr\" x1=\"270\" y1=\"315\" x2=\"325\" y2=\"150\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><line id=\"sisi-rs\" x1=\"325\" y1=\"150\" x2=\"160\" y2=\"150\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><line id=\"sisi-sp\" x1=\"160\" y1=\"150\" x2=\"105\" y2=\"315\" stroke=\"#1f5fb4\" stroke-width=\"4\"/><circle id=\"titik-p\" cx=\"105\" cy=\"315\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-q\" cx=\"270\" cy=\"315\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-r\" cx=\"325\" cy=\"150\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-s\" cx=\"160\" cy=\"150\" r=\"7\" fill=\"#1f5fb4\"/><circle id=\"titik-o\" cx=\"380\" cy=\"370\" r=\"7\" fill=\"#c0392b\"/><text x=\"392\" y=\"398\" font-size=\"28\" font-weight=\"bold\" fill=\"#c0392b\">O</text><text x=\"69\" y=\"349\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">P</text><text x=\"280\" y=\"349\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">Q</text><text x=\"336\" y=\"124\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">R</text><text x=\"126\" y=\"140\" font-size=\"28\" font-weight=\"bold\" fill=\"#111\">S</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jajargenjang PQRS dirotasi 180° dengan pusat O(0, 0) sehingga menjadi jajargenjang P′Q′R′S′."
+   }
+  ],
+  "pertanyaan": "Pernyataan yang benar tentang kedua jajargenjang tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Titik R′ berada di (1, 4), yaitu di kuadran I."
+   },
+   {
+    "huruf": "B",
+    "teks": "Titik R′ berada di (−1, −4), yaitu di kuadran III."
+   },
+   {
+    "huruf": "C",
+    "teks": "Titik P, O, dan P′ terletak pada satu garis lurus, dan jarak P ke O sama dengan jarak O ke P′."
+   },
+   {
+    "huruf": "D",
+    "teks": "Sisi PQ dan sisi P′Q′ terletak pada satu garis yang sama."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa itu rotasi?",
+    "langkah": "Pahami",
+    "ringkas": "Setengah putaran",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Jajargenjang diputar seratus delapan puluh derajat, yaitu setengah putaran. Pusat putarannya titik O.",
+      "tanda": [
+       {
+        "kutip": "dirotasi 180° dengan pusat O(0, 0)",
+        "alat": "stabilo",
+        "label": "ROTASI"
+       },
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "PUSAT O"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: pernyataan mana yang benar tentang jajargenjang asal dan bayangannya.",
+      "tanda": [
+       {
+        "kutip": "Pernyataan yang benar",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Setengah putaran memindahkan titik ke seberang O dengan jarak yang sama. Jadi x dan y sama-sama berganti tanda.",
+      "tulis": [
+       {
+        "label": "Sifat",
+        "teks": "titik dan bayangannya sejauh sama dari O"
+       },
+       "x berganti tanda",
+       "y berganti tanda",
+       "O = titik tengah keduanya"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari bayangan titik",
+    "langkah": "Hitung",
+    "ringkas": "Balik tanda x dan y",
+    "narasi": "Kita cari dulu bayangan dua titik yang dipakai opsi.",
+    "butir": [
+     {
+      "narasi": "Kita baca titik P dan R dari gambar: P di minus lima, satu; R di minus satu, empat.",
+      "tanda": [
+       {
+        "svg": "jajargenjang-pqrs",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "P = (−5, 1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "px",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "py",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "R = (−1, 4)",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−1",
+          "id": "rx",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "ry",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -8,
+        8
+       ],
+       "y": [
+        -5.5,
+        5.5
+       ],
+       "asal": {
+        "P": [
+         -5,
+         1
+        ],
+        "Q": [
+         -2,
+         1
+        ],
+        "R": [
+         -1,
+         4
+        ],
+        "S": [
+         -4,
+         4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Yang ditanya: letak P aksen dan R aksen.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "P′, R′ = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -8,
+        8
+       ],
+       "y": [
+        -5.5,
+        5.5
+       ],
+       "asal": {
+        "P": [
+         -5,
+         1
+        ],
+        "Q": [
+         -2,
+         1
+        ],
+        "R": [
+         -1,
+         4
+        ],
+        "S": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "putar": 180
+       },
+       "pusat": true
+      }
+     },
+     {
+      "narasi": "Langkah satu: titik P. Setengah putaran membuat x dan y sama-sama berganti tanda. Jadi P di minus lima, satu menjadi P aksen di lima, minus satu.",
+      "tanda": [
+       {
+        "svg": "titik-p",
+        "alat": "lingkar",
+        "label": "TITIK P"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① P′",
+        "teks": "(−5, 1) → (5, −1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "hasil": "px"
+         },
+         {
+          "angka": "1",
+          "hasil": "py"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "p1"
+         },
+         {
+          "angka": "−1",
+          "id": "p2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -8,
+        8
+       ],
+       "y": [
+        -5.5,
+        5.5
+       ],
+       "asal": {
+        "P": [
+         -5,
+         1
+        ],
+        "Q": [
+         -2,
+         1
+        ],
+        "R": [
+         -1,
+         4
+        ],
+        "S": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "putar": 180
+       },
+       "titik": [
+        "P"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: titik R. Tanda x dan y sama-sama berganti. R di minus satu, empat menjadi R aksen di satu, minus empat.",
+      "tanda": [
+       {
+        "svg": "titik-r",
+        "alat": "lingkar",
+        "label": "TITIK R"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② R′",
+        "teks": "(−1, 4) → (1, −4)",
+        "dari": [
+         {
+          "angka": "−1",
+          "hasil": "rx"
+         },
+         {
+          "angka": "4",
+          "hasil": "ry"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "r1"
+         },
+         {
+          "angka": "−4",
+          "id": "r2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -8,
+        8
+       ],
+       "y": [
+        -5.5,
+        5.5
+       ],
+       "asal": {
+        "P": [
+         -5,
+         1
+        ],
+        "Q": [
+         -2,
+         1
+        ],
+        "R": [
+         -1,
+         4
+        ],
+        "S": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "putar": 180
+       },
+       "titik": [
+        "R"
+       ],
+       "sudah": [
+        "P"
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi P aksen di lima, minus satu. R aksen di satu, minus empat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "P′ = (5, −1)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "p1"
+         },
+         {
+          "angka": "−1",
+          "hasil": "p2"
+         }
+        ]
+       },
+       {
+        "teks": "R′ = (1, −4)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "r1"
+         },
+         {
+          "angka": "−4",
+          "hasil": "r2"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -8,
+        8
+       ],
+       "y": [
+        -5.5,
+        5.5
+       ],
+       "asal": {
+        "P": [
+         -5,
+         1
+        ],
+        "Q": [
+         -2,
+         1
+        ],
+        "R": [
+         -1,
+         4
+        ],
+        "S": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "putar": 180
+       },
+       "penuh": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Titik R aksen",
+    "narasi": "Kita mulai dari opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A bilang titik R aksen berada di satu, empat, yaitu di kuadran satu. Kita cek dengan hasil rotasi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "R berada di minus satu, empat. Pada setengah putaran, kedua tanda berganti. Jadi R aksen di satu, minus empat.",
+      "tanda": [
+       {
+        "svg": "titik-r",
+        "alat": "lingkar",
+        "label": "TITIK R"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① R′",
+        "teks": "(−1, 4) → (1, −4)",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ],
+        "hasil": {
+         "angka": "−4",
+         "id": "a1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A hanya mengganti tanda x. Tinggi empat dibiarkan positif. Itu hasil refleksi terhadap sumbu y, bukan rotasi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "coret",
+        "label": "HANYA X BERUBAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "(1, −4) ≠ (1, 4)",
+        "dari": [
+         {
+          "angka": "−4",
+          "hasil": "a1"
+         },
+         {
+          "angka": "4",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "R aksen ada di kuadran empat, bukan kuadran satu. Opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "y harus berganti tanda"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi A → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Tanda x",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B bilang titik R aksen berada di minus satu, minus empat. Kita cek perubahan x.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "R berada di minus satu, empat. Setengah putaran mengubah tanda y menjadi negatif, dan juga mengubah tanda x menjadi positif.",
+      "tanda": [
+       {
+        "svg": "titik-r",
+        "alat": "lingkar",
+        "label": "TITIK R"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tanda x",
+        "teks": "x : −1 → 1",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "b1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B membiarkan x tetap minus satu. Itu hasil refleksi terhadap sumbu x, bukan rotasi.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "coret",
+        "label": "X TIDAK BERUBAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "−1 ≠ 1",
+        "dari": [
+         {
+          "angka": "−1",
+          "opsi": "B"
+         },
+         {
+          "angka": "1",
+          "hasil": "b1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai x seharusnya positif, jadi R aksen di kuadran empat. Opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "x harus berganti tanda"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi B → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Segaris dan sama jauh",
+    "narasi": "Berikutnya opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C punya dua klaim.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik P, O, dan P aksen segaris, dan jarak P ke O sama dengan jarak O ke P aksen."
+     },
+     {
+      "narasi": "Dari P ke O kita bergeser ke kanan lima dan ke bawah satu.",
+      "tanda": [
+       {
+        "svg": "titik-p",
+        "alat": "lingkar",
+        "label": "TITIK P"
+       },
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "PUSAT O"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Geser",
+        "teks": "P → O : kanan 5, turun 1",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "c5"
+         },
+         {
+          "angka": "1",
+          "id": "c1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Karena setengah putaran, P aksen berada di lima, minus satu.",
+      "tanda": [
+       {
+        "svg": "titik-o",
+        "alat": "sorot",
+        "label": "DARI O"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari O ke P aksen juga ke kanan lima dan ke bawah satu.",
+      "tulis": [
+       {
+        "label": "② Geser",
+        "teks": "O → P′ : kanan 5, turun 1",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "c5"
+         },
+         {
+          "angka": "1",
+          "hasil": "c1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua geseran itu sama, jadi P, O, dan P aksen segaris.",
+      "tulis": [
+       {
+        "label": "③ Simpulan",
+        "teks": "geseran sama → segaris"
+       }
+      ]
+     },
+     {
+      "narasi": "O ada di tengah, sehingga kedua jarak sama. Opsi C benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi C → Benar",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "segaris, O di tengah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Sisi PQ dan bayangannya",
+    "narasi": "Terakhir, opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D bilang sisi P Q dan sisi P aksen Q aksen terletak pada satu garis yang sama.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek tinggi masing-masing sisi."
+     },
+     {
+      "narasi": "Sisi P Q mendatar pada tinggi satu.",
+      "tanda": [
+       {
+        "svg": "sisi-pq",
+        "alat": "stabilo",
+        "label": "SISI PQ"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tinggi PQ",
+        "teks": "PQ : y = 1",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "sisi-pq"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "d0"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pada setengah putaran, tinggi berganti tanda. Jadi sisi P aksen Q aksen mendatar pada tinggi minus satu.",
+      "tulis": [
+       {
+        "label": "② Tinggi P′Q′",
+        "teks": "y berganti tanda : 1 → −1",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d0"
+         }
+        ],
+        "hasil": {
+         "angka": "−1",
+         "id": "d1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tinggi satu dan minus satu berbeda. Kedua sisi sejajar, tetapi berada pada dua garis yang berbeda.",
+      "tanda": [
+       {
+        "kutip": "satu garis yang sama",
+        "alat": "lingkar",
+        "label": "GARIS BEDA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Banding",
+        "teks": "1 ≠ −1 → garis berbeda",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d0"
+         },
+         {
+          "angka": "−1",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi PQ dan P aksen Q aksen tidak berada pada satu garis. Opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "sejajar, garis berbeda"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi D → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu tanda atau dua?",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya mengganti satu tanda. Rotasi seratus delapan puluh derajat mengganti tanda x dan y sekaligus.",
+      "tulis": [
+       {
+        "teks": "✗ (−1, 4) → (1, 4)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ]
+       },
+       {
+        "teks": "✗ (−1, 4) → (−1, −4)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ]
+       },
+       {
+        "teks": "✓ (−1, 4) → (1, −4)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−1",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tertukar dengan refleksi. Pada rotasi, titik O tepat di tengah titik dan bayangannya.",
+      "tulis": [
+       {
+        "teks": "✗ x saja atau y saja → refleksi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ x dan y sekaligus → rotasi 180°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Opsi C benar",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rotasi seratus delapan puluh derajat berpusat di O."
+     },
+     {
+      "narasi": "Tipsnya, x dan y sama-sama berganti tanda, dan O ada di tengah titik dan bayangannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · P, O, P′ segaris",
+        "warna": "biru"
+       },
+       "Konsep: rotasi 180° berpusat di O",
+       {
+        "teks": "Tips: (x, y) → (−x, −y), O di tengah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

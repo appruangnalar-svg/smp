@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-30",
  "paket": 1,
  "mapel": "Matematika",
@@ -77,7 +77,7 @@
        }
       ],
       "tulis": [
-       "S1 (awal): kuning < merah"
+       "Awal: kuning < merah"
       ]
      },
      {
@@ -91,7 +91,7 @@
       ],
       "tulis": [
        {
-        "teks": "diambil 4 bola: merah, kuning, atau hijau?",
+        "teks": "diambil: merah, kuning, atau hijau ?",
         "warna": "merah"
        }
       ]
@@ -115,7 +115,7 @@
        }
       ],
       "tulis": [
-       "S2 (sesudah): merah > hijau · total 30 · P(hijau) = 1/5"
+       "Akhir: merah > hijau"
       ]
      }
     ]
@@ -128,28 +128,188 @@
     "narasi": "Kita cari keadaan setelah pengambilan.",
     "butir": [
      {
-      "narasi": "Peluang hijau satu per lima dari tiga puluh bola. Jadi bola hijau sekarang enam.",
-      "tulis": [
-       "hijau sekarang = 1/5 × 30 = 6"
-      ]
-     },
-     {
-      "narasi": "Sisa untuk merah dan kuning: tiga puluh dikurang enam sama dengan dua puluh empat. Merah sekarang harus lebih dari enam.",
-      "tulis": [
-       "merah + kuning sekarang = 24",
+      "narasi": "Kita tulis dulu yang diketahui. Setelah pengambilan, sisa bola ada tiga puluh.",
+      "tanda": [
        {
-        "teks": "merah sekarang > 6",
-        "warna": "biru"
+        "kutip": "30 buah",
+        "alat": "stabilo",
+        "label": "SISA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisa = 30 bola",
+        "dari": [
+         {
+          "angka": "30",
+          "kutip": "30 buah"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Mula-mula ada tiga puluh empat bola, sebab empat bola sudah diambil. Sekarang kita coba tiga kemungkinan warna yang diambil.",
-      "tulis": [
-       "mula-mula total = 30 + 4 = 34",
+      "narasi": "Peluang terambilnya bola hijau adalah satu per lima.",
+      "tanda": [
        {
-        "teks": "Kasus 1: ambil merah · Kasus 2: ambil kuning · Kasus 3: ambil hijau",
-        "warna": "biru"
+        "kutip": "1/5",
+        "alat": "lingkar",
+        "label": "PELUANG HIJAU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "peluang hijau = 1/5",
+        "dari": [
+         {
+          "angka": "1/5",
+          "kutip": "1/5"
+         }
+        ],
+        "hasil": {
+         "angka": "1/5",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Intan mengambil empat bola dari dalam kotak.",
+      "tanda": [
+       {
+        "kutip": "4 bola",
+        "alat": "lingkar",
+        "label": "DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diambil = 4 bola",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 bola"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa banyak bola merah mula-mula?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "merah mula-mula = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang itu banyak bola yang dicari dibagi banyak semua bola.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "P(hijau) = hijau : total"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kita masukkan angkanya. Satu per lima sama dengan hijau dibagi tiga puluh.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "1/5 = hijau : 30",
+        "dari": [
+         {
+          "angka": "1/5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: hijau sama dengan satu per lima kali tiga puluh. Hasilnya enam.",
+      "tulis": [
+       {
+        "label": "② Hijau",
+        "teks": "1/5 × 30 = 6",
+        "dari": [
+         {
+          "angka": "1/5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sisanya untuk merah dan kuning. Tiga puluh dikurang enam sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Sisa",
+        "teks": "30 − 6 = 24",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: sebelum diambil, bola lebih banyak empat. Tiga puluh ditambah empat sama dengan tiga puluh empat.",
+      "tulis": [
+       {
+        "label": "④ Awal",
+        "teks": "30 + 4 = 34",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "34",
+         "id": "h3"
+        }
        }
       ]
      }
@@ -157,38 +317,195 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Pohon kasus",
+    "judul": "Merah atau kuning",
     "langkah": "Kasus",
-    "ringkas": "Coba 3 kasus",
-    "narasi": "Kita uji setiap kasus. Misalkan m dan k adalah banyak bola merah dan kuning sekarang.",
+    "ringkas": "Batas merah: 15",
+    "narasi": "Kasus satu dan dua: yang diambil merah atau kuning. Kita cari batas merah mula-mula.",
     "butir": [
      {
-      "narasi": "Kasus satu, yang diambil merah. Merah mula-mula bertambah empat, kuning tetap. Syarat kuning lebih sedikit dari merah memberi merah mula-mula paling sedikit lima belas.",
-      "tulis": [
-       "Kasus 1: merah awal = m+4, kuning awal = k = 24−m",
-       "24−m < m+4 → m > 10 → merah awal ≥ 15"
-      ]
-     },
-     {
-      "narasi": "Kasus dua, yang diambil kuning. Kuning mula-mula bertambah empat, merah tetap. Syarat yang sama memberi merah mula-mula paling sedikit lima belas.",
-      "tulis": [
-       "Kasus 2: merah awal = m, kuning awal = k+4 = 28−m",
-       "28−m < m → m > 14 → merah awal ≥ 15"
-      ]
-     },
-     {
-      "narasi": "Kasus tiga, yang diambil hijau. Merah dan kuning tidak berubah. Kuning lebih sedikit dari merah, jadi merah mula-mula paling sedikit tiga belas.",
-      "tulis": [
-       "Kasus 3: merah awal = m, kuning awal = 24−m",
-       "24−m < m → m > 12 → merah awal ≥ 13"
-      ]
-     },
-     {
-      "narasi": "Gabungan ketiga kasus: merah mula-mula bisa tiga belas atau lebih. Syarat merah lebih dari enam sudah terpenuhi.",
+      "narasi": "Hijau tidak berubah, jadi merah ditambah kuning sekarang masih dua puluh empat.",
       "tulis": [
        {
-        "teks": "merah awal ≥ 13",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "diambil = 4 ; merah + kuning sekarang = 24",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 bola"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "24",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Empat bola yang diambil berasal dari merah atau kuning.",
+      "tanda": [
+       {
+        "kutip": "4 bola",
+        "alat": "lingkar",
+        "label": "DIAMBIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: merah mula-mula paling sedikit berapa?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "merah mula-mula ≥ … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: empat bola itu dulu ada di antara merah dan kuning."
+     },
+     {
+      "narasi": "Jadi merah ditambah kuning mula-mula adalah dua puluh delapan.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "4 + 24 = 28",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "24",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: merah harus lebih banyak dari kuning, jadi merah lebih dari separuhnya."
+     },
+     {
+      "narasi": "Dua puluh delapan dibagi dua sama dengan empat belas.",
+      "tulis": [
+       {
+        "label": "② Separuh",
+        "teks": "28 : 2 = 14",
+        "dari": [
+         {
+          "angka": "28",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Merah harus lebih dari empat belas. Jadi merah mula-mula paling sedikit lima belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "merah > 14 → merah ≥ 15",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Ambil hijau",
+    "langkah": "Kasus",
+    "ringkas": "Batas merah: 13",
+    "narasi": "Kasus tiga: yang diambil hijau. Merah dan kuning tidak berubah.",
+    "butir": [
+     {
+      "narasi": "Karena yang diambil hijau, merah ditambah kuning mula-mula sama dengan sekarang, yaitu dua puluh empat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "merah + kuning = 24",
+        "hasil": {
+         "angka": "24",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: merah mula-mula paling sedikit berapa?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "merah mula-mula ≥ … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Merah harus lebih banyak dari kuning, jadi lebih dari separuhnya. Dua puluh empat dibagi dua sama dengan dua belas.",
+      "tulis": [
+       {
+        "label": "① Separuh",
+        "teks": "24 : 2 = 12",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Merah harus lebih dari dua belas. Jadi merah mula-mula paling sedikit tiga belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "merah > 12 → merah ≥ 13",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Gabungan semua kasus: batas terkecil ada di kasus ini. Merah mula-mula paling sedikit tiga belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "semua kasus: merah awal ≥ 13",
+        "warna": "biru"
        }
       ]
      }
@@ -205,22 +522,123 @@
     },
     "butir": [
      {
-      "narasi": "Kasus satu dan dua butuh merah paling sedikit lima belas. Kasus tiga butuh paling sedikit tiga belas. Dua belas tidak cocok di ketiganya.",
+      "narasi": "Yang kita cek: apakah merah mula-mula bisa dua belas?",
       "tanda": [
        {
         "opsi": "A",
         "alat": "sorot"
-       },
-       {
-        "opsi": "A",
-        "benar": false,
-        "catatan": "semua kasus gagal"
        }
       ],
       "tulis": [
        {
-        "teks": "merah = 12: Kasus 1 ✗ Kasus 2 ✗ Kasus 3 ✗",
-        "warna": "merah"
+        "label": "Diketahui",
+        "teks": "opsi A = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "opsi": "A"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Batas dari kasus tadi: lima belas kalau yang diambil merah atau kuning, dan tiga belas kalau yang diambil hijau.",
+      "tulis": [
+       {
+        "teks": "merah/kuning: batas 15 ; hijau: batas 13",
+        "hasil": [
+         {
+          "angka": "15",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "13",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "12 mencapai batas ?",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus ambil merah atau kuning: dua belas dibandingkan lima belas. Dua belas lebih kecil, jadi gagal.",
+      "tulis": [
+       {
+        "label": "① Merah/kuning",
+        "teks": "12 < 15 → gagal",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "15",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus ambil hijau: dua belas dibandingkan tiga belas. Dua belas lebih kecil, jadi gagal juga.",
+      "tulis": [
+       {
+        "label": "② Hijau",
+        "teks": "12 < 13 → gagal",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "13",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga kasus gagal. Jadi dua belas bola tidak mungkin. Opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "di bawah semua batas"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "12 < 13 → tidak mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "13",
+          "hasil": "d3"
+         }
+        ]
        }
       ]
      }
@@ -237,12 +655,155 @@
     },
     "butir": [
      {
-      "narasi": "Contoh kasus tiga: merah tiga belas, kuning sebelas, hijau sepuluh. Intan mengambil empat bola hijau, sisa hijau enam. Semua syarat terpenuhi.",
+      "narasi": "Yang kita cek: apakah merah mula-mula bisa tiga belas? Kita cari satu contoh yang memenuhi semua syarat.",
       "tanda": [
        {
         "opsi": "B",
         "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "opsi B = 13",
+        "dari": [
+         {
+          "angka": "13",
+          "opsi": "B"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "d1",
+         "kotak": false
+        }
        },
+       {
+        "label": "Ditanya",
+        "teks": "ada contoh yang cocok ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita coba kasus ambil hijau: merah tiga belas, kuning sebelas, hijau sepuluh.",
+      "tulis": [
+       {
+        "label": "① Contoh",
+        "teks": "merah 13 ; kuning 11 ; hijau 10",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "11",
+          "id": "c2",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "c3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Intan mengambil empat bola hijau. Sepuluh dikurang empat sama dengan enam.",
+      "tanda": [
+       {
+        "kutip": "4 bola",
+        "alat": "lingkar",
+        "label": "DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Hijau",
+        "teks": "10 − 4 = 6",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "c3"
+         },
+         {
+          "angka": "4",
+          "kutip": "4 bola"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang jumlah semua bola: tiga belas ditambah sebelas ditambah enam sama dengan tiga puluh. Cocok dengan soal.",
+      "tanda": [
+       {
+        "kutip": "30 buah",
+        "alat": "lingkar",
+        "label": "SESUAI SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "13 + 11 + 6 = 30",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "d1"
+         },
+         {
+          "angka": "11",
+          "hasil": "c2"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang hijau: enam dibagi tiga puluh sama dengan satu per lima. Cocok juga.",
+      "tanda": [
+       {
+        "kutip": "1/5",
+        "alat": "stabilo",
+        "label": "SESUAI SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Peluang",
+        "teks": "6 : 30 = 1/5",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kuning sebelas lebih sedikit dari merah tiga belas, dan merah tiga belas lebih banyak dari hijau enam. Opsi B benar.",
+      "tanda": [
        {
         "opsi": "B",
         "benar": true,
@@ -251,7 +812,8 @@
       ],
       "tulis": [
        {
-        "teks": "13 + 11 + 10 = 34 → ambil 4 hijau → 13, 11, 6 (total 30) ✓",
+        "label": "Jadi",
+        "teks": "kuning < merah ✓ · merah > hijau ✓ → mungkin",
         "warna": "hijau"
        }
       ]
@@ -269,12 +831,142 @@
     },
     "butir": [
      {
-      "narasi": "Contoh kasus satu: merah enam belas, kuning dua belas, hijau enam. Intan mengambil empat bola merah, sehingga sisanya dua belas, dua belas, dan enam. Semua syarat terpenuhi.",
+      "narasi": "Yang kita cek: apakah merah mula-mula bisa enam belas? Kita cari satu contoh yang memenuhi semua syarat.",
       "tanda": [
        {
         "opsi": "C",
         "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "opsi C = 16",
+        "dari": [
+         {
+          "angka": "16",
+          "opsi": "C"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "d1",
+         "kotak": false
+        }
        },
+       {
+        "label": "Ditanya",
+        "teks": "ada contoh yang cocok ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita coba kasus ambil kuning: merah enam belas, kuning dua belas, hijau enam.",
+      "tulis": [
+       {
+        "label": "① Contoh",
+        "teks": "merah 16 ; kuning 12 ; hijau 6",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "c2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Intan mengambil empat bola kuning. Dua belas dikurang empat sama dengan delapan.",
+      "tanda": [
+       {
+        "kutip": "4 bola",
+        "alat": "lingkar",
+        "label": "DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Kuning",
+        "teks": "12 − 4 = 8",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "c2"
+         },
+         {
+          "angka": "4",
+          "kutip": "4 bola"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang kuning delapan, hijau enam, dan merah enam belas. Jumlahnya tiga puluh. Cocok dengan soal.",
+      "tanda": [
+       {
+        "kutip": "30 buah",
+        "alat": "lingkar",
+        "label": "SESUAI SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "8 + 6 + 16 = 30",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         },
+         {
+          "angka": "16",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang hijau: enam dibagi tiga puluh sama dengan satu per lima. Cocok juga.",
+      "tanda": [
+       {
+        "kutip": "1/5",
+        "alat": "stabilo",
+        "label": "SESUAI SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Peluang",
+        "teks": "6 : 30 = 1/5",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kuning mula-mula dua belas lebih sedikit dari merah enam belas, dan merah enam belas lebih banyak dari hijau enam. Opsi C benar.",
+      "tanda": [
        {
         "opsi": "C",
         "benar": true,
@@ -283,7 +975,8 @@
       ],
       "tulis": [
        {
-        "teks": "16 + 12 + 6 = 34 → ambil 4 merah → 12, 12, 6 (total 30) ✓",
+        "label": "Jadi",
+        "teks": "kuning < merah ✓ · merah > hijau ✓ → mungkin",
         "warna": "hijau"
        }
       ]
@@ -301,12 +994,148 @@
     },
     "butir": [
      {
-      "narasi": "Contoh kasus dua: merah dua puluh, kuning delapan, hijau enam. Intan mengambil empat bola kuning, sehingga sisanya dua puluh, empat, dan enam. Semua syarat terpenuhi.",
+      "narasi": "Yang kita cek: apakah merah mula-mula bisa dua puluh? Kita cari satu contoh yang memenuhi semua syarat.",
       "tanda": [
        {
         "opsi": "D",
         "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "opsi D = 20",
+        "dari": [
+         {
+          "angka": "20",
+          "opsi": "D"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "d1",
+         "kotak": false
+        }
        },
+       {
+        "label": "Ditanya",
+        "teks": "ada contoh yang cocok ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita coba kasus ambil merah: merah dua puluh, kuning delapan, hijau enam.",
+      "tulis": [
+       {
+        "label": "① Contoh",
+        "teks": "merah 20 ; kuning 8 ; hijau 6",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "c2",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "c3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Intan mengambil empat bola merah. Dua puluh dikurang empat sama dengan enam belas.",
+      "tanda": [
+       {
+        "kutip": "4 bola",
+        "alat": "lingkar",
+        "label": "DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Merah",
+        "teks": "20 − 4 = 16",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "kutip": "4 bola"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tanda": [
+       {
+        "kutip": "30 buah",
+        "alat": "lingkar",
+        "label": "SESUAI SOAL"
+       },
+       {
+        "kutip": "1/5",
+        "alat": "stabilo",
+        "label": "SESUAI SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "8 + 6 + 16 = 30",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "c2"
+         },
+         {
+          "angka": "6",
+          "hasil": "c3"
+         },
+         {
+          "angka": "16",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h2"
+        }
+       },
+       {
+        "label": "④ Peluang",
+        "teks": "6 : 30 = 1/5",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "c3"
+         },
+         {
+          "angka": "30",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kuning mula-mula delapan lebih sedikit dari merah dua puluh, dan merah enam belas sekarang lebih banyak dari hijau enam. Opsi D benar.",
+      "tanda": [
        {
         "opsi": "D",
         "benar": true,
@@ -315,7 +1144,8 @@
       ],
       "tulis": [
        {
-        "teks": "20 + 8 + 6 = 34 → ambil 4 kuning → 20, 4, 6 (total 30) ✓",
+        "label": "Jadi",
+        "teks": "kuning < merah ✓ · merah > hijau ✓ → mungkin",
         "warna": "hijau"
        }
       ]
@@ -330,12 +1160,17 @@
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Kesalahannya, menganggap empat bola yang diambil pasti berwarna tertentu, atau lupa menambah empat ke total mula-mula. Akibatnya ada jawaban yang terlewat.",
+      "narasi": "Kesalahannya, menganggap bola yang diambil pasti berwarna tertentu. Akibatnya ada kasus yang terlewat dan ada jawaban yang hilang.",
       "tulis": [
        {
         "teks": "✗ anggap pasti diambil warna tertentu",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, coba ketiga warna satu per satu. Jangan lupa, bola yang diambil ikut dihitung ke jumlah mula-mula.",
+      "tulis": [
        {
         "teks": "✓ coba semua kasus: merah, kuning, hijau",
         "warna": "hijau"
@@ -355,7 +1190,7 @@
       "narasi": "Konsepnya peluang dan logika kasus. Tipsnya, kalau ada informasi yang belum pasti, buat pohon kasus dan uji satu per satu.",
       "tulis": [
        {
-        "teks": "Jawaban: B, C, D (13, 16, 20 bola)",
+        "teks": "Jawaban: B, C, D",
         "warna": "biru"
        },
        "Konsep: peluang + pohon kasus",

@@ -1,0 +1,277 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-03",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 3,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Menilai ketepatan penggunaan bahasa dalam teks (pendapat tokoh pembaca)",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tidak Tepat",
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "judul": "Tongkat Pintar untuk Tunanetra",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tongkat Pintar untuk Tunanetra"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sekelompok siswa SMK di Malang membuat tongkat pintar bagi penyandang tunanetra. Tongkat biasa baru memberi tahu pemakainya setelah ujungnya menyentuh benda. Tongkat pintar memberi peringatan sebelum benda itu tersentuh. Alat ini sudah dicoba oleh sepuluh anggota komunitas tunanetra setempat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' font-family='Arial, Helvetica, sans-serif'><rect width='800' height='400' rx='18' fill='#E0F2FE'/><rect y='312' width='800' height='88' fill='#CBD5E1'/><path d='M0 312 L800 312' stroke='#94A3B8' stroke-width='4'/><g transform='translate(210 160) scale(1)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#0F766E'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-10 -36 Q1 -26 12 -36' stroke='#7F1D1D' stroke-width='4' fill='none' stroke-linecap='round'/></g><rect x='182' y='100' width='28' height='15' rx='6' fill='#111827'/><rect x='214' y='100' width='28' height='15' rx='6' fill='#111827'/><path d='M206 107 L218 107' stroke='#111827' stroke-width='4'/><path d='M232 168 L288 204' stroke='#D9A47A' stroke-width='16' stroke-linecap='round'/><path d='M284 196 L392 316' stroke='#F8FAFC' stroke-width='13' stroke-linecap='round'/><path d='M284 196 L392 316' stroke='#475569' stroke-width='3' stroke-dasharray='2 0'/><path d='M366 287 L392 316' stroke='#DC2626' stroke-width='13' stroke-linecap='round'/><rect x='322' y='232' width='36' height='28' rx='7' fill='#1D4ED8' transform='rotate(48 340 246)'/><path d='M397.68 219.52 Q416 244 397.68 268.48' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='1.00' stroke-linecap='round'/><path d='M422.16 205.24 Q450 244 422.16 282.76' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='0.82' stroke-linecap='round'/><path d='M446.64 190.96 Q484 244 446.64 297.04' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='0.64' stroke-linecap='round'/><path d='M471.12 176.68 Q518 244 471.12 311.32' stroke='#1D4ED8' stroke-width='5' fill='none' opacity='0.46' stroke-linecap='round'/><g><circle cx='590' cy='304' r='30' fill='none' stroke='#1F2937' stroke-width='10'/><circle cx='716' cy='304' r='30' fill='none' stroke='#1F2937' stroke-width='10'/><path d='M590 304 L626 262 L684 262 L716 304 M626 262 L608 222 L590 218' stroke='#B91C1C' stroke-width='14' fill='none' stroke-linejoin='round' stroke-linecap='round'/><rect x='634' y='238' width='76' height='18' rx='9' fill='#111827'/></g><path d='M262 178 q-10 12 0 24 M250 172 q-15 18 0 36' stroke='#EA580C' stroke-width='4' fill='none' stroke-linecap='round'/><text x='468' y='150' text-anchor='middle' font-size='27' font-weight='700' fill='#1E3A8A'>gelombang bunyi</text><text x='654' y='382' text-anchor='middle' font-size='27' font-weight='700' fill='#1F2937'>benda di depan</text><text x='300' y='382' text-anchor='middle' font-size='27' font-weight='700' fill='#1F2937'>tongkat pintar</text></svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tongkat itu memakai tiga bagian penting. Pertama, sensor ultrasonik, yaitu alat yang memancarkan gelombang bunyi dan menerima pantulannya. Nada bunyi itu sangat tinggi sehingga tidak terdengar oleh telinga manusia. Kedua, mikrokontroler, yaitu komputer mini yang mengolah data dari sensor. Ketiga, motor getar, yaitu penggerak kecil yang membuat pegangan tongkat bergetar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung sangat cepat. Mula-mula, sensor memancarkan gelombang bunyi ke arah depan. Gelombang itu mengenai benda, lalu memantul kembali ke sensor. Setelah itu, mikrokontroler menghitung jarak benda berdasarkan waktu pantulan. Terakhir, pegangan tongkat bergetar jika jarak benda kurang dari satu meter. Makin dekat bendanya, makin kuat getarannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Saya jadi tahu ada motor yang diparkir di trotoar sebelum menabraknya,” kata Pak Slamet, salah seorang penguji. Meskipun begitu, alat ini belum sempurna. Sensornya belum dapat mengenali lubang di jalan. Baterainya pun harus diisi ulang setiap dua hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dinda, ketua tim, berharap tongkat itu dapat dibuat lebih ringan. Timnya juga berencana menambahkan sensor yang mengarah ke bawah pada tahun depan. Dengan begitu, lubang dan anak tangga dapat dikenali lebih awal."
+   }
+  ],
+  "pertanyaan": "Tiga siswa memberi pendapat tentang penggunaan bahasa dalam teks. Tentukan apakah pendapat setiap siswa Tepat atau Tidak Tepat!",
+  "pernyataan": [
+   "Yusuf menilai ungkapan “belum sempurna” tidak cocok karena teks hanya menyebut kelebihan tongkat.",
+   "Intan menilai istilah “mikrokontroler” mudah dipahami karena langsung diikuti penjelasan yang diawali kata “yaitu”.",
+   "Arga menilai kata “berharap” menunjukkan bahwa tongkat itu sudah dibuat lebih ringan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Menilai pendapat",
+    "langkah": "Pahami",
+    "ringkas": "Cek alasannya di teks",
+    "narasi": "Kita pahami dulu arti kedua pilihannya.",
+    "butir": [
+     {
+      "narasi": "Tepat berarti pendapat siswa sesuai dengan bahasa dan isi teks. Tidak Tepat berarti alasannya keliru.",
+      "tulis": [
+       "TEPAT = alasannya sesuai teks",
+       "TIDAK TEPAT = alasannya keliru"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu: Yusuf",
+    "langkah": "P1",
+    "ringkas": "Cek kelebihan dan kekurangan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yusuf bilang teks hanya menyebut kelebihan tongkat. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Sesudah kalimat itu ada dua kekurangan. Sensornya belum mengenali lubang, dan baterainya harus sering diisi ulang.",
+      "tanda": [
+       {
+        "kutip": "alat ini belum sempurna",
+        "alat": "stabilo",
+        "label": "DINILAI"
+       },
+       {
+        "kutip": "Sensornya belum dapat mengenali lubang di jalan.",
+        "alat": "garis",
+        "label": "KEKURANGAN 1"
+       },
+       {
+        "kutip": "Baterainya pun harus diisi ulang setiap dua hari.",
+        "alat": "garis",
+        "label": "KEKURANGAN 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Kata belum sempurna justru cocok. Jadi pendapat Yusuf Tidak Tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Tepat",
+        "catatan": "ada dua kekurangan di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua: Intan",
+    "langkah": "P2",
+    "ringkas": "Istilah dan penjelasannya",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Intan bilang istilah mikrokontroler langsung dijelaskan dengan kata yaitu. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Sesudah kata yaitu, teks menyebut komputer mini yang mengolah data dari sensor.",
+      "tanda": [
+       {
+        "kutip": "mikrokontroler, yaitu komputer mini yang mengolah data dari sensor",
+        "alat": "stabilo",
+        "label": "DIJELASKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya sesuai teks. Jadi pendapat Intan Tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tepat",
+        "catatan": "dijelaskan setelah “yaitu”"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga: Arga",
+    "langkah": "P3",
+    "ringkas": "Harapan belum terjadi",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Arga bilang kata berharap berarti tongkatnya sudah lebih ringan. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Kata berharap menunjukkan keinginan. Hal itu belum terjadi.",
+      "tanda": [
+       {
+        "kutip": "berharap tongkat itu dapat dibuat lebih ringan",
+        "alat": "stabilo",
+        "label": "KEINGINAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "berharap = belum terjadi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Arga Tidak Tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Tepat",
+        "catatan": "harapan, bukan kenyataan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Harapan bukan kenyataan",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kata berharap dan berencana menunjuk hal yang belum terjadi. Jangan dibaca sebagai hasil yang sudah ada.",
+      "tulis": [
+       {
+        "teks": "✗ berharap = sudah terjadi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ berharap, berencana = belum terjadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tidak Tepat · Tepat · Tidak Tepat",
+    "narasi": "Jadi jawabannya Tidak Tepat, Tepat, Tidak Tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan bahasa. Tipsnya, cek kalimat aslinya, jangan hanya membaca pendapatnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak Tepat · Tepat · Tidak Tepat",
+        "warna": "biru"
+       },
+       "Konsep: ketepatan penggunaan bahasa",
+       {
+        "teks": "Tips: cek alasan di kalimat aslinya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

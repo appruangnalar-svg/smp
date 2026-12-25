@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-25",
  "paket": 1,
  "mapel": "Matematika",
@@ -22,7 +22,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 460 350\"><g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"420\" height=\"314\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"420\" height=\"50\" fill=\"#FDE68A\"/><text x=\"90\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tahun</text><text x=\"230\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kopi</text><text x=\"370\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kakao</text><rect x=\"20\" y=\"70\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"90\" y=\"100\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2019</text><text x=\"230\" y=\"100\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,2</text><text x=\"370\" y=\"100\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,4</text><rect x=\"20\" y=\"114\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"90\" y=\"144\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2020</text><text x=\"230\" y=\"144\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,6</text><text x=\"370\" y=\"144\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,2</text><rect x=\"20\" y=\"158\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"90\" y=\"188\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2021</text><text x=\"230\" y=\"188\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,4</text><text x=\"370\" y=\"188\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,9</text><rect x=\"20\" y=\"202\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"90\" y=\"232\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2022</text><text x=\"230\" y=\"232\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,1</text><text x=\"370\" y=\"232\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,3</text><rect x=\"20\" y=\"246\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"90\" y=\"276\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2023</text><text x=\"230\" y=\"276\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,3</text><text x=\"370\" y=\"276\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,0</text><rect x=\"20\" y=\"290\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"90\" y=\"320\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2024</text><text x=\"230\" y=\"320\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,8</text><text x=\"370\" y=\"320\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,2</text><rect id=\"baris-2019\" x=\"20\" y=\"70\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2020\" x=\"20\" y=\"114\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2021\" x=\"20\" y=\"158\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2022\" x=\"20\" y=\"202\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2023\" x=\"20\" y=\"246\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2024\" x=\"20\" y=\"290\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"kol-kopi\" x=\"160\" y=\"70\" width=\"140\" height=\"264\" fill=\"none\"/><rect id=\"kol-kakao\" x=\"300\" y=\"70\" width=\"140\" height=\"264\" fill=\"none\"/></g></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 460 350\"><g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"420\" height=\"314\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"420\" height=\"50\" fill=\"#FDE68A\"/><text x=\"90\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tahun</text><text x=\"230\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kopi</text><text x=\"370\" y=\"54\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Kakao</text><rect x=\"20\" y=\"70\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"90\" y=\"100\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2019</text><text id=\"kopi-2019\" x=\"230\" y=\"100\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,2</text><text id=\"kakao-2019\" x=\"370\" y=\"100\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,4</text><rect x=\"20\" y=\"114\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"90\" y=\"144\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2020</text><text id=\"kopi-2020\" x=\"230\" y=\"144\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,6</text><text id=\"kakao-2020\" x=\"370\" y=\"144\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,2</text><rect x=\"20\" y=\"158\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"90\" y=\"188\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2021</text><text id=\"kopi-2021\" x=\"230\" y=\"188\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,4</text><text id=\"kakao-2021\" x=\"370\" y=\"188\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,9</text><rect x=\"20\" y=\"202\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"90\" y=\"232\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2022</text><text id=\"kopi-2022\" x=\"230\" y=\"232\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,1</text><text id=\"kakao-2022\" x=\"370\" y=\"232\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,3</text><rect x=\"20\" y=\"246\" width=\"420\" height=\"44\" fill=\"#F8FAFC\"/><text x=\"90\" y=\"276\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2023</text><text id=\"kopi-2023\" x=\"230\" y=\"276\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,3</text><text id=\"kakao-2023\" x=\"370\" y=\"276\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,0</text><rect x=\"20\" y=\"290\" width=\"420\" height=\"44\" fill=\"#fff\"/><text x=\"90\" y=\"320\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2024</text><text id=\"kopi-2024\" x=\"230\" y=\"320\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,8</text><text id=\"kakao-2024\" x=\"370\" y=\"320\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,2</text><rect id=\"baris-2019\" x=\"20\" y=\"70\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2020\" x=\"20\" y=\"114\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2021\" x=\"20\" y=\"158\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2022\" x=\"20\" y=\"202\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2023\" x=\"20\" y=\"246\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"baris-2024\" x=\"20\" y=\"290\" width=\"420\" height=\"44\" fill=\"none\"/><rect id=\"kol-kopi\" x=\"160\" y=\"70\" width=\"140\" height=\"264\" fill=\"none\"/><rect id=\"kol-kakao\" x=\"300\" y=\"70\" width=\"140\" height=\"264\" fill=\"none\"/></g></svg>",
     "lebar": 0.55
    }
   ],
@@ -30,11 +30,11 @@
   "opsi": [
    {
     "huruf": "A",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 330\"><rect width=\"700\" height=\"330\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Data Produksi Kebun Ketut Tahun 2019-2024</text><line x1=\"110\" y1=\"270.0\" x2=\"670\" y2=\"270.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">1,0</text><line x1=\"110\" y1=\"215.0\" x2=\"670\" y2=\"215.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"223.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">1,5</text><line x1=\"110\" y1=\"160.0\" x2=\"670\" y2=\"160.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"168.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">2,0</text><line x1=\"110\" y1=\"105.0\" x2=\"670\" y2=\"105.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"113.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">2,5</text><line x1=\"110\" y1=\"50.0\" x2=\"670\" y2=\"50.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"58.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">3,0</text><text x=\"160\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2019</text><text x=\"260\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2020</text><text x=\"360\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2021</text><text x=\"460\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2022</text><text x=\"560\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2023</text><text x=\"660\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2024</text><polyline id=\"a-garis\" points=\"160,182.0 260,116.0 360,215.0 460,182.0 560,127.0 660,94.0\" fill=\"none\" stroke=\"#1E6091\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"182.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"260\" cy=\"116.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2021\" cx=\"360\" cy=\"215.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2022\" cx=\"460\" cy=\"182.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"560\" cy=\"127.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"660\" cy=\"94.0\" r=\"7\" fill=\"#1E6091\"/><text x=\"390\" y=\"326\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Tahun</text><text x=\"26\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 160)\">Produksi (ton)</text></svg>"
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 330\"><rect width=\"700\" height=\"330\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Data Produksi Kebun Ketut Tahun 2019-2024</text><line x1=\"110\" y1=\"270.0\" x2=\"670\" y2=\"270.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">1,0</text><line x1=\"110\" y1=\"215.0\" x2=\"670\" y2=\"215.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"223.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">1,5</text><line x1=\"110\" y1=\"160.0\" x2=\"670\" y2=\"160.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"168.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">2,0</text><line x1=\"110\" y1=\"105.0\" x2=\"670\" y2=\"105.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"113.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">2,5</text><line x1=\"110\" y1=\"50.0\" x2=\"670\" y2=\"50.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"58.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">3,0</text><text x=\"160\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2019</text><text x=\"260\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2020</text><text x=\"360\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2021</text><text x=\"460\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2022</text><text x=\"560\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2023</text><text x=\"660\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2024</text><polyline id=\"a-garis\" points=\"160,182.0 260,116.0 360,215.0 460,182.0 560,127.0 660,94.0\" fill=\"none\" stroke=\"#1E6091\" stroke-width=\"4\"/><circle id=\"a-titik-2019\" cx=\"160\" cy=\"182.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2020\" cx=\"260\" cy=\"116.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2021\" cx=\"360\" cy=\"215.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2022\" cx=\"460\" cy=\"182.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2023\" cx=\"560\" cy=\"127.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"a-titik-2024\" cx=\"660\" cy=\"94.0\" r=\"7\" fill=\"#1E6091\"/><text x=\"390\" y=\"326\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Tahun</text><text x=\"26\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 160)\">Produksi (ton)</text></svg>"
    },
    {
     "huruf": "B",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 330\"><rect width=\"700\" height=\"330\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Data Produksi Kebun Ketut Tahun 2019-2024</text><line x1=\"110\" y1=\"270.0\" x2=\"670\" y2=\"270.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">8</text><line x1=\"110\" y1=\"215.0\" x2=\"670\" y2=\"215.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"223.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">9</text><line x1=\"110\" y1=\"160.0\" x2=\"670\" y2=\"160.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"168.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><line x1=\"110\" y1=\"105.0\" x2=\"670\" y2=\"105.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"113.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">11</text><line x1=\"110\" y1=\"50.0\" x2=\"670\" y2=\"50.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"58.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">12</text><text x=\"160\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2019</text><text x=\"260\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2020</text><text x=\"360\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2021</text><text x=\"460\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2022</text><text x=\"560\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2023</text><text x=\"660\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2024</text><polyline id=\"b-garis\" points=\"160,237.0 260,226.0 360,198.5 460,138.0 560,143.5 660,105.0\" fill=\"none\" stroke=\"#1E6091\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"237.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"260\" cy=\"226.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"b-titik-2021\" cx=\"360\" cy=\"198.5\" r=\"7\" fill=\"#1E6091\"/><circle id=\"b-titik-2022\" cx=\"460\" cy=\"138.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"560\" cy=\"143.5\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"660\" cy=\"105.0\" r=\"7\" fill=\"#1E6091\"/><text x=\"390\" y=\"326\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Tahun</text><text x=\"26\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 160)\">Produksi (ton)</text></svg>"
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 330\"><rect width=\"700\" height=\"330\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Data Produksi Kebun Ketut Tahun 2019-2024</text><line x1=\"110\" y1=\"270.0\" x2=\"670\" y2=\"270.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">8</text><line x1=\"110\" y1=\"215.0\" x2=\"670\" y2=\"215.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"223.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">9</text><line x1=\"110\" y1=\"160.0\" x2=\"670\" y2=\"160.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"168.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">10</text><line x1=\"110\" y1=\"105.0\" x2=\"670\" y2=\"105.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"113.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">11</text><line x1=\"110\" y1=\"50.0\" x2=\"670\" y2=\"50.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"58.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">12</text><text x=\"160\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2019</text><text x=\"260\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2020</text><text x=\"360\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2021</text><text x=\"460\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2022</text><text x=\"560\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2023</text><text x=\"660\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2024</text><polyline id=\"b-garis\" points=\"160,237.0 260,226.0 360,198.5 460,138.0 560,143.5 660,105.0\" fill=\"none\" stroke=\"#1E6091\" stroke-width=\"4\"/><circle id=\"b-titik-2019\" cx=\"160\" cy=\"237.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"260\" cy=\"226.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"b-titik-2021\" cx=\"360\" cy=\"198.5\" r=\"7\" fill=\"#1E6091\"/><circle id=\"b-titik-2022\" cx=\"460\" cy=\"138.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"560\" cy=\"143.5\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"660\" cy=\"105.0\" r=\"7\" fill=\"#1E6091\"/><text x=\"390\" y=\"326\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Tahun</text><text x=\"26\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 160)\">Produksi (ton)</text></svg>"
    },
    {
     "huruf": "C",
@@ -42,7 +42,7 @@
    },
    {
     "huruf": "D",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 330\"><rect width=\"700\" height=\"330\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Data Produksi Kebun Ketut Tahun 2019-2024</text><line x1=\"110\" y1=\"270.0\" x2=\"670\" y2=\"270.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">5,0</text><line x1=\"110\" y1=\"215.0\" x2=\"670\" y2=\"215.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"223.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">5,5</text><line x1=\"110\" y1=\"160.0\" x2=\"670\" y2=\"160.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"168.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">6,0</text><line x1=\"110\" y1=\"105.0\" x2=\"670\" y2=\"105.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"113.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">6,5</text><line x1=\"110\" y1=\"50.0\" x2=\"670\" y2=\"50.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"58.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">7,0</text><text x=\"160\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2019</text><text x=\"260\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2020</text><text x=\"360\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2021</text><text x=\"460\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2022</text><text x=\"560\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2023</text><text x=\"660\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2024</text><polyline id=\"d-garis\" points=\"160,248.0 260,204.0 360,226.0 460,149.0 560,127.0 660,72.0\" fill=\"none\" stroke=\"#1E6091\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"248.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"260\" cy=\"204.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"d-titik-2021\" cx=\"360\" cy=\"226.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"d-titik-2022\" cx=\"460\" cy=\"149.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"560\" cy=\"127.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"660\" cy=\"72.0\" r=\"7\" fill=\"#1E6091\"/><text x=\"390\" y=\"326\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Tahun</text><text x=\"26\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 160)\">Produksi (ton)</text></svg>"
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 330\"><rect width=\"700\" height=\"330\" fill=\"#fff\"/><text x=\"390\" y=\"30\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Data Produksi Kebun Ketut Tahun 2019-2024</text><line x1=\"110\" y1=\"270.0\" x2=\"670\" y2=\"270.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"278.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">5,0</text><line x1=\"110\" y1=\"215.0\" x2=\"670\" y2=\"215.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"223.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">5,5</text><line x1=\"110\" y1=\"160.0\" x2=\"670\" y2=\"160.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"168.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">6,0</text><line x1=\"110\" y1=\"105.0\" x2=\"670\" y2=\"105.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"113.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">6,5</text><line x1=\"110\" y1=\"50.0\" x2=\"670\" y2=\"50.0\" stroke=\"#E5E7EB\" stroke-width=\"2\"/><text x=\"100\" y=\"58.0\" font-size=\"22\" text-anchor=\"end\" fill=\"#475569\">7,0</text><text x=\"160\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2019</text><text x=\"260\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2020</text><text x=\"360\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2021</text><text x=\"460\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2022</text><text x=\"560\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2023</text><text x=\"660\" y=\"302\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">2024</text><polyline id=\"d-garis\" points=\"160,248.0 260,204.0 360,226.0 460,149.0 560,127.0 660,72.0\" fill=\"none\" stroke=\"#1E6091\" stroke-width=\"4\"/><circle id=\"d-titik-2019\" cx=\"160\" cy=\"248.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"260\" cy=\"204.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"d-titik-2021\" cx=\"360\" cy=\"226.0\" r=\"7\" fill=\"#1E6091\"/><circle id=\"d-titik-2022\" cx=\"460\" cy=\"149.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"560\" cy=\"127.0\" r=\"7\" fill=\"#1E6091\"/><circle cx=\"660\" cy=\"72.0\" r=\"7\" fill=\"#1E6091\"/><text x=\"390\" y=\"326\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\">Tahun</text><text x=\"26\" y=\"160\" font-size=\"22\" text-anchor=\"middle\" fill=\"#475569\" transform=\"rotate(-90 26 160)\">Produksi (ton)</text></svg>"
    }
   ]
  },
@@ -107,7 +107,32 @@
     "narasi": "Sekarang kita hitung selisih tiap tahun.",
     "butir": [
      {
-      "narasi": "Tahun dua ribu sembilan belas, lima koma dua dikurangi tiga koma empat sama dengan satu koma delapan.",
+      "narasi": "Kita tulis dulu yang diketahui. Datanya ada di tabel, yaitu produksi kopi dan kakao setiap tahun.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tabel produksi kopi dan kakao"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: selisih produksi kopi dikurangi kakao untuk setiap tahun.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "selisih tiap tahun = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tahun dua ribu sembilan belas: kopi dikurangi kakao. Lima koma dua dikurangi tiga koma empat sama dengan satu koma delapan.",
       "tanda": [
        {
         "svg": "baris-2019",
@@ -116,11 +141,28 @@
        }
       ],
       "tulis": [
-       "2019: 5,2 − 3,4 = 1,8"
+       {
+        "label": "① 2019",
+        "teks": "5,2 − 3,4 = 1,8",
+        "dari": [
+         {
+          "angka": "5,2",
+          "svg": "kopi-2019"
+         },
+         {
+          "angka": "3,4",
+          "svg": "kakao-2019"
+         }
+        ],
+        "hasil": {
+         "angka": "1,8",
+         "id": "h1"
+        }
+       }
       ]
      },
      {
-      "narasi": "Tahun dua ribu dua puluh, lima koma enam dikurangi tiga koma dua sama dengan dua koma empat.",
+      "narasi": "Tahun dua ribu dua puluh: kopi dikurangi kakao. Lima koma enam dikurangi tiga koma dua sama dengan dua koma empat.",
       "tanda": [
        {
         "svg": "baris-2020",
@@ -129,62 +171,165 @@
        }
       ],
       "tulis": [
-       "2020: 5,6 − 3,2 = 2,4"
+       {
+        "label": "② 2020",
+        "teks": "5,6 − 3,2 = 2,4",
+        "dari": [
+         {
+          "angka": "5,6",
+          "svg": "kopi-2020"
+         },
+         {
+          "angka": "3,2",
+          "svg": "kakao-2020"
+         }
+        ],
+        "hasil": {
+         "angka": "2,4",
+         "id": "h2"
+        }
+       }
       ]
      },
      {
-      "narasi": "Tahun dua ribu dua puluh satu, lima koma empat dikurangi tiga koma sembilan sama dengan satu koma lima.",
+      "narasi": "Tahun dua ribu dua puluh satu: kopi dikurangi kakao.",
       "tanda": [
        {
         "svg": "baris-2021",
         "alat": "sorot",
         "label": "2021"
        }
-      ],
-      "tulis": [
-       "2021: 5,4 − 3,9 = 1,5"
       ]
      },
      {
-      "narasi": "Tahun dua ribu dua puluh dua, enam koma satu dikurangi empat koma tiga sama dengan satu koma delapan.",
+      "narasi": "Lima koma empat dikurangi tiga koma sembilan sama dengan satu koma lima.",
+      "tulis": [
+       {
+        "label": "③ 2021",
+        "teks": "5,4 − 3,9 = 1,5",
+        "dari": [
+         {
+          "angka": "5,4",
+          "svg": "kopi-2021"
+         },
+         {
+          "angka": "3,9",
+          "svg": "kakao-2021"
+         }
+        ],
+        "hasil": {
+         "angka": "1,5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tahun dua ribu dua puluh dua: kopi dikurangi kakao.",
       "tanda": [
        {
         "svg": "baris-2022",
         "alat": "sorot",
         "label": "2022"
        }
-      ],
-      "tulis": [
-       "2022: 6,1 − 4,3 = 1,8"
       ]
      },
      {
-      "narasi": "Tahun dua ribu dua puluh tiga, enam koma tiga dikurangi empat koma nol sama dengan dua koma tiga.",
+      "narasi": "Enam koma satu dikurangi empat koma tiga sama dengan satu koma delapan.",
+      "tulis": [
+       {
+        "label": "④ 2022",
+        "teks": "6,1 − 4,3 = 1,8",
+        "dari": [
+         {
+          "angka": "6,1",
+          "svg": "kopi-2022"
+         },
+         {
+          "angka": "4,3",
+          "svg": "kakao-2022"
+         }
+        ],
+        "hasil": {
+         "angka": "1,8",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tahun dua ribu dua puluh tiga: kopi dikurangi kakao.",
       "tanda": [
        {
         "svg": "baris-2023",
         "alat": "sorot",
         "label": "2023"
        }
-      ],
-      "tulis": [
-       "2023: 6,3 − 4,0 = 2,3"
       ]
      },
      {
-      "narasi": "Tahun dua ribu dua puluh empat, enam koma delapan dikurangi empat koma dua sama dengan dua koma enam.",
+      "narasi": "Enam koma tiga dikurangi empat koma nol sama dengan dua koma tiga.",
+      "tulis": [
+       {
+        "label": "⑤ 2023",
+        "teks": "6,3 − 4,0 = 2,3",
+        "dari": [
+         {
+          "angka": "6,3",
+          "svg": "kopi-2023"
+         },
+         {
+          "angka": "4,0",
+          "svg": "kakao-2023"
+         }
+        ],
+        "hasil": {
+         "angka": "2,3",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tahun dua ribu dua puluh empat: kopi dikurangi kakao.",
       "tanda": [
        {
         "svg": "baris-2024",
         "alat": "sorot",
         "label": "2024"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Enam koma delapan dikurangi empat koma dua sama dengan dua koma enam.",
       "tulis": [
-       "2024: 6,8 − 4,2 = 2,6",
        {
-        "teks": "urutan: 1,8 · 2,4 · 1,5 · 1,8 · 2,3 · 2,6",
-        "warna": "hijau"
+        "label": "⑥ 2024",
+        "teks": "6,8 − 4,2 = 2,6",
+        "dari": [
+         {
+          "angka": "6,8",
+          "svg": "kopi-2024"
+         },
+         {
+          "angka": "4,2",
+          "svg": "kakao-2024"
+         }
+        ],
+        "hasil": {
+         "angka": "2,6",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi selisihnya berurutan: satu koma delapan, dua koma empat, satu koma lima, satu koma delapan, dua koma tiga, dan dua koma enam.",
+      "tulis": [
+       {
+        "teks": "selisih: 1,8 · 2,4 · 1,5 · 1,8 · 2,3 · 2,6",
+        "warna": "hijau",
+        "label": "Jadi"
        }
       ]
      }
@@ -198,56 +343,153 @@
     "narasi": "Kita cek tiap diagram dengan urutan selisih tadi.",
     "butir": [
      {
-      "narasi": "Diagram A mulai dari satu koma delapan, naik ke dua koma empat, turun ke satu koma lima, lalu satu koma delapan, dua koma tiga, dan dua koma enam. Semua titiknya cocok.",
+      "narasi": "Diagram A, tiga titik pertama: satu koma delapan, dua koma empat, dan satu koma lima. Cocok semuanya.",
+      "tanda": [
+       {
+        "svg": "a-garis",
+        "alat": "sorot",
+        "label": "DIAGRAM A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "A",
+        "teks": "1,8 · 2,4 · 1,5",
+        "dari": [
+         {
+          "angka": "1,8",
+          "svg": "a-titik-2019"
+         },
+         {
+          "angka": "2,4",
+          "svg": "a-titik-2020"
+         },
+         {
+          "angka": "1,5",
+          "svg": "a-titik-2021"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga titik berikutnya: satu koma delapan, dua koma tiga, dan dua koma enam. Cocok juga. Jadi diagram A benar.",
       "tanda": [
        {
         "opsi": "A",
         "benar": true,
         "catatan": "semua titik cocok"
-       },
-       {
-        "svg": "a-garis",
-        "alat": "sorot",
-        "label": "COCOK"
        }
       ],
       "tulis": [
        {
-        "teks": "A: 1,8 · 2,4 · 1,5 · 1,8 · 2,3 · 2,6 ✓",
-        "warna": "hijau"
+        "teks": "1,8 · 2,3 · 2,6 → cocok",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1,8",
+          "svg": "a-titik-2022"
+         },
+         {
+          "angka": "2,3",
+          "svg": "a-titik-2023"
+         },
+         {
+          "angka": "2,6",
+          "svg": "a-titik-2024"
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Diagram B mulai dari delapan koma enam. Itu jumlah kopi dan kakao, lima koma dua ditambah tiga koma empat. Padahal yang diminta selisih.",
+      "narasi": "Diagram B mulai dari delapan koma enam."
+     },
+     {
+      "narasi": "Itu jumlah kopi dan kakao, lima koma dua ditambah tiga koma empat. Padahal yang diminta selisih.",
+      "tulis": [
+       {
+        "label": "B",
+        "teks": "8,6 = 5,2 + 3,4 → jumlah ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "8,6",
+          "svg": "b-titik-2019"
+         },
+         {
+          "angka": "5,2",
+          "svg": "kopi-2019"
+         },
+         {
+          "angka": "3,4",
+          "svg": "kakao-2019"
+         }
+        ]
+       }
+      ],
       "tanda": [
        {
         "opsi": "B",
         "benar": false,
         "catatan": "itu jumlah, bukan selisih"
        }
-      ],
-      "tulis": [
-       "B: 2019 = 8,6 = 5,2 + 3,4 ✗"
       ]
      },
      {
-      "narasi": "Diagram C hampir sama dengan A. Tetapi pada tahun dua ribu dua puluh satu titiknya satu koma delapan, padahal seharusnya satu koma lima. Urutan dua tahun itu tertukar.",
+      "narasi": "Diagram C hampir sama dengan A.",
       "tanda": [
-       {
-        "opsi": "C",
-        "benar": false,
-        "catatan": "2021 dan 2022 tertukar"
-       },
        {
         "svg": "c-titik-2021",
         "alat": "lingkar",
         "label": "SALAH"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Tetapi tahun dua ribu dua puluh satu titiknya satu koma delapan, padahal seharusnya satu koma lima.",
       "tulis": [
-       "C: 2021 = 1,8 ✗ (harusnya 1,5)",
-       "C: 2022 = 1,5 ✗ (harusnya 1,8)"
+       {
+        "label": "C",
+        "teks": "2021: 1,8 ≠ 1,5 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1,8",
+          "svg": "c-titik-2021"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tahun dua ribu dua puluh dua titiknya satu koma lima, padahal seharusnya satu koma delapan.",
+      "tulis": [
+       {
+        "teks": "2022: 1,5 ≠ 1,8 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1,5",
+          "svg": "c-titik-2022"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Urutan dua tahun itu tertukar, jadi C salah.",
+      "tanda": [
+       {
+        "svg": "c-titik-2022",
+        "alat": "lingkar",
+        "label": "SALAH"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "2021 dan 2022 tertukar"
+       }
       ]
      },
      {
@@ -260,7 +502,17 @@
        }
       ],
       "tulis": [
-       "D: 5,2 = kopi 2019 saja ✗"
+       {
+        "label": "D",
+        "teks": "5,2 = kopi saja ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5,2",
+          "svg": "d-titik-2019"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -273,12 +525,17 @@
     "narasi": "Ini jebakan yang paling sering terjadi.",
     "butir": [
      {
-      "narasi": "Diagram A dan C bentuknya mirip. Kalau hanya mengecek titik awal dan akhir, keduanya tampak benar. Salahnya ada di titik tengah.",
+      "narasi": "Diagram A dan C bentuknya mirip. Kalau hanya mengecek titik awal dan akhir, keduanya tampak benar.",
       "tulis": [
        {
         "teks": "✗ cek titik awal dan akhir saja",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Salahnya ada di titik tengah.",
+      "tulis": [
        {
         "teks": "✓ cocokkan semua titik, terutama yang tengah",
         "warna": "hijau"
@@ -295,7 +552,10 @@
     "narasi": "Jadi jawabannya A.",
     "butir": [
      {
-      "narasi": "Konsepnya menyajikan data dari tabel ke diagram garis. Tipsnya, hitung dulu semua nilai yang akan digambar, lalu cocokkan satu per satu.",
+      "narasi": "Konsepnya menyajikan data dari tabel ke diagram garis."
+     },
+     {
+      "narasi": "Tipsnya, hitung dulu semua nilai yang akan digambar, lalu cocokkan satu per satu.",
       "tulis": [
        {
         "teks": "Jawaban: A",

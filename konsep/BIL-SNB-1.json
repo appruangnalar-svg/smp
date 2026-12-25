@@ -1,0 +1,255 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-SNB-1",
+ "materi": "BIL-SNB",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Senilai dan Berbalik Nilai",
+ "sub": "naik bersama atau berlawanan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Senilai dan Berbalik Nilai"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Senilai: yang satu bertambah, yang lain ikut bertambah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berbalik nilai: yang satu bertambah, yang lain berkurang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 1: 3 buku harganya Rp12.000. Berapa harga 5 buku?"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 2: 4 pekerja selesai dalam 6 hari. Berapa hari kalau 8 pekerja?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Senilai dan berbalik nilai",
+    "langkah": "Mulai",
+    "ringkas": "Naik bersama, atau berlawanan?",
+    "narasi": "Pekerjanya ditambah. Harinya bertambah, atau berkurang?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Tanya dulu arahnya",
+    "narasi": "Bedakan dua jenis ini.",
+    "butir": [
+     {
+      "narasi": "Beli buku lebih banyak, harganya lebih mahal. Keduanya naik. Itu senilai.",
+      "tanda": [
+       {
+        "kutip": "yang lain ikut bertambah",
+        "alat": "stabilo",
+        "label": "SENILAI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "buku naik, harga naik → senilai",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pekerja lebih banyak, harinya lebih sedikit. Berlawanan. Itu berbalik nilai.",
+      "tanda": [
+       {
+        "kutip": "yang lain berkurang",
+        "alat": "stabilo",
+        "label": "BERBALIK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pekerja naik, hari turun → berbalik",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Senilai",
+    "langkah": "Senilai",
+    "ringkas": "Harga 5 buku",
+    "narasi": "Kita mulai dari harga buku.",
+    "butir": [
+     {
+      "narasi": "Cari harga satu buku. Dua belas ribu dibagi tiga sama dengan empat ribu.",
+      "tulis": [
+       {
+        "teks": "12.000 : 3 = 4.000",
+        "label": "① Satu",
+        "dari": [
+         {
+          "angka": "12.000",
+          "kutip": "Rp12.000"
+         },
+         {
+          "angka": "3",
+          "kutip": "3 buku"
+         }
+        ],
+        "hasil": {
+         "angka": "4.000",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima buku berarti lima kali empat ribu, sama dengan dua puluh ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "5 × 4.000 = Rp20.000",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "5 buku"
+         },
+         {
+          "angka": "4.000",
+          "hasil": "a"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Berbalik",
+    "langkah": "Berbalik",
+    "ringkas": "8 pekerja",
+    "narasi": "Sekarang soal pekerja.",
+    "butir": [
+     {
+      "narasi": "Total pekerjaannya empat kali enam, yaitu dua puluh empat kotak.",
+      "tulis": [
+       {
+        "teks": "4 × 6 = 24",
+        "label": "① Total",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 pekerja"
+         },
+         {
+          "angka": "6",
+          "kutip": "6 hari"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kotaknya tetap dua puluh empat. Dibagi delapan pekerja, cukup tiga hari.",
+      "tulis": [
+       {
+        "teks": "24 : 8 = 3 hari",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "b"
+         },
+         {
+          "angka": "8",
+          "kutip": "8 pekerja"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kerja",
+       "a": [
+        4,
+        6
+       ],
+       "b": [
+        8,
+        3
+       ],
+       "nama": [
+        "pekerja",
+        "hari"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pekerja dan hari berbalik",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahan umum: pekerja dua kali lipat, harinya juga dua kali lipat jadi dua belas. Masa makin banyak orang makin lama?",
+      "tulis": [
+       {
+        "teks": "✗ 6 × 2 = 12 hari",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 6 : 2 = 3 hari",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Senilai bagi, berbalik kali",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Senilai, cari nilai satu dulu. Berbalik nilai, cari totalnya dulu.",
+      "tulis": [
+       {
+        "teks": "senilai → cari harga satu",
+        "warna": "biru"
+       },
+       {
+        "teks": "berbalik → cari total",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

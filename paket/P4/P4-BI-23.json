@@ -1,0 +1,326 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-23",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 23,
+ "subelemen": "Menjelaskan makna bahasa kias",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tidak Tepat",
+  "Tidak Tepat",
+  "Tepat"
+ ],
+ "judul": "Sebelum Sabit Datang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sebelum Sabit Datang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Padi menguning membentang seperti hamparan emas,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "bulir-bulirnya merunduk dibelai angin sore."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bapak menyusuri pematang pelan-pelan,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "menimang setangkai padi dengan mata berbinar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Orang-orangan sawah berdiri berjaga,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "pipit-pipit berputar, tak berani hinggap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Air parit mulai ditutup satu per satu,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "agar tanah mengering sebelum sabit datang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu menyiapkan caping dan tali pengikat,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "anak-anak menghitung hari menuju panen."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kulihat padi yang paling berisi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "justru yang paling dalam menunduk,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "sementara yang hampa tegak menantang langit,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tak tahu dirinya kosong."
+   }
+  ],
+  "pertanyaan": "Apa makna larik “yang hampa tegak menantang langit, tak tahu dirinya kosong” pada puisi tersebut? Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan!",
+  "pernyataan": [
+   "Padi yang hampa tumbuh lebih tinggi karena mendapat air lebih banyak.",
+   "Orang yang kurang berisi selalu berbuat jahat kepada orang lain.",
+   "Orang yang kurang ilmu cenderung merasa hebat dan bersikap tinggi hati."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bedah larik kias",
+    "langkah": "Pahami",
+    "ringkas": "Padi → manusia",
+    "narasi": "Bahasa kias kita pahami dari gambaran yang dipakai.",
+    "butir": [
+     {
+      "narasi": "Larik ini berpasangan dengan larik sebelumnya. Padi yang berisi menunduk, sedangkan padi yang hampa tegak.",
+      "tanda": [
+       {
+        "kutip": "justru yang paling dalam menunduk,",
+        "alat": "stabilo"
+       },
+       {
+        "kutip": "sementara yang hampa tegak menantang langit,",
+        "alat": "lingkar",
+        "label": "LARIK YANG DITANYA"
+       },
+       {
+        "kutip": "tak tahu dirinya kosong.",
+        "alat": "lingkar"
+       }
+      ]
+     },
+     {
+      "narasi": "Padi hampa tegak karena tidak berat oleh isi. Ia tidak sadar dirinya kosong.",
+      "tulis": [
+       "padi hampa tegak → tidak berat oleh isi",
+       "tak tahu dirinya kosong → tak sadar kurang"
+      ]
+     },
+     {
+      "narasi": "Jadi larik ini menyindir orang yang kurang ilmu tetapi merasa hebat.",
+      "tulis": [
+       {
+        "teks": "makna: kurang ilmu tetapi merasa hebat, tinggi hati",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Tepat kalau maknanya sesuai dengan larik itu. Tidak tepat kalau dibaca harfiah, bertentangan, atau terlalu mutlak.",
+      "tulis": [
+       {
+        "teks": "TEPAT = sesuai makna larik",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK TEPAT = harfiah / mutlak",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Karena air?",
+    "narasi": "Pernyataan satu: padi yang hampa tumbuh lebih tinggi karena mendapat air lebih banyak.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah larik itu menyebut air sebagai sebabnya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Larik tidak menyebut air, padi hampa tegak karena tidak berisi. Jadi pernyataan satu: tidak tepat.",
+      "tanda": [
+       {
+        "kutip": "tak tahu dirinya kosong.",
+        "alat": "garis",
+        "label": "BUKAN KARENA AIR"
+       },
+       {
+        "jawab": 1,
+        "label": "Tidak Tepat",
+        "catatan": "dibaca harfiah, air tak disebut"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Selalu jahat?",
+    "narasi": "Pernyataan dua: orang yang kurang berisi selalu berbuat jahat kepada orang lain.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah larik itu menyebut perbuatan jahat?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Larik hanya menyindir sikap merasa hebat, bukan berbuat jahat, dan kata selalu membuatnya terlalu mutlak.",
+      "tanda": [
+       {
+        "kutip": "sementara yang hampa tegak menantang langit,",
+        "alat": "garis",
+        "label": "TINGGI HATI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: tidak tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Tepat",
+        "catatan": "terlalu mutlak, tak ada kejahatan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Merasa hebat?",
+    "narasi": "Pernyataan tiga: orang yang kurang ilmu cenderung merasa hebat dan bersikap tinggi hati.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tegak menantang langit sama dengan merasa hebat?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Menantang langit berarti merasa tinggi, dan tak tahu dirinya kosong berarti tak sadar kurang. Jadi pernyataan tiga: tepat.",
+      "tanda": [
+       {
+        "kutip": "tak tahu dirinya kosong.",
+        "alat": "stabilo",
+        "label": "TAK SADAR KURANG"
+       },
+       {
+        "jawab": 3,
+        "label": "Tepat",
+        "catatan": "merasa hebat, tak sadar kurang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kias ≠ arti harfiah",
+    "narasi": "Ini jebakan di soal bahasa kias.",
+    "butir": [
+     {
+      "narasi": "Pernyataan satu terdengar masuk akal karena membahas padi. Tetapi larik ini kiasan tentang sikap manusia, bukan penjelasan tentang tanaman.",
+      "tulis": [
+       {
+        "teks": "✗ padi = urusan tanaman saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ padi = lambang sikap manusia",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kias → arti biasa",
+    "narasi": "Jadi jawabannya: tidak tepat, tidak tepat, tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya makna bahasa kias. Tipsnya, ubah kata kias menjadi arti biasa, lalu cocokkan dengan setiap pernyataan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: TT · TT · T",
+        "warna": "biru"
+       },
+       "Konsep: makna bahasa kias",
+       {
+        "teks": "Tips: kata kias → arti biasa → cocokkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

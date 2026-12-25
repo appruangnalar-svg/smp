@@ -1,0 +1,272 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-24",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 24,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Kabut di Lereng",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kabut di Lereng"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kabut turun pelan menyusuri lereng,\nmenutup pucuk cemara seperti selimut putih.\nEmbun menggantung di ujung daun teh,\ndingin menggigit jari para pemetik."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di jalan setapak, kaki-kaki melangkah hati-hati,\nbatu basah licin oleh sisa hujan.\nPuncak gunung bersembunyi di balik tirai awan,\nseakan ingin menguji sabar orang yang menanti."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Namun matahari mengintip dari celah bukit,\nkabut pun luruh menjadi cahaya yang hangat.\nYang bertahan di tanjakan hingga pagi\nakan melihat gunung membuka wajahnya."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan tentang amanat puisi tersebut!",
+  "pernyataan": [
+   "Orang yang sabar menunggu dan bertahan akan memperoleh sesuatu yang indah pada akhirnya.",
+   "Kita sebaiknya bergegas menaklukkan puncak sebelum kabut turun agar tidak tertahan.",
+   "Dalam keadaan sulit, kita perlu melangkah dengan hati-hati dan tidak tergesa-gesa."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca sampai akhir",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca puisinya sampai larik terakhir.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari amanatnya",
+    "langkah": "Pahami",
+    "ringkas": "Pesan harus berbukti",
+    "narasi": "Amanat adalah pesan yang bisa kita ambil dari puisi.",
+    "butir": [
+     {
+      "narasi": "Benar berarti pesannya didukung oleh isi puisi. Salah berarti pesannya tidak didukung atau bertentangan dengan puisi.",
+      "tulis": [
+       "BENAR = didukung isi puisi",
+       "SALAH = tidak didukung / bertentangan"
+      ]
+     },
+     {
+      "narasi": "Amanat puisi ini tidak ditulis langsung. Kita menyimpulkannya dari keadaan yang sulit dan akhir yang digambarkan di bait terakhir.",
+      "tanda": [
+       {
+        "kutip": "Yang bertahan di tanjakan hingga pagi",
+        "alat": "stabilo",
+        "label": "KUNCI PESAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Sabar berbuah indah",
+    "narasi": "Apakah puisi menghargai kesabaran?",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Orang yang bertahan sampai pagi akan melihat gunung membuka wajahnya. Itu gambaran hasil yang indah setelah menunggu.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "akan melihat gunung membuka wajahnya.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Puisi juga menyebut bahwa puncak seakan menguji sabar. Pesannya sejalan dengan pernyataan.",
+      "tulis": [
+       "bertahan + sabar → pemandangan indah"
+      ]
+     },
+     {
+      "narasi": "Pernyataan pertama Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "didukung bait terakhir"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Bergegas menaklukkan?",
+    "narasi": "Apakah puisi menyuruh kita bergegas?",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Puisi tidak berbicara tentang menaklukkan puncak. Orang-orang justru digambarkan menanti dan bertahan.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "orang yang menanti.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kabut pun akhirnya luruh dengan sendirinya saat matahari muncul. Jadi, pesan untuk bergegas bertentangan dengan isi puisi.",
+      "tanda": [
+       {
+        "kutip": "kabut pun luruh",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "puisi: menanti ≠ bergegas"
+      ]
+     },
+     {
+      "narasi": "Pernyataan kedua Salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "bertentangan dengan puisi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Hati-hati di jalan sulit",
+    "narasi": "Apakah puisi mengajarkan kehati-hatian?",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Jalan setapak licin oleh sisa hujan. Itu gambaran keadaan yang sulit.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "batu basah licin oleh sisa hujan.",
+        "alat": "stabilo",
+        "label": "KESULITAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Para pejalan melangkah hati-hati dan tidak terburu-buru. Pada akhirnya mereka bertahan hingga pagi, jadi pesan ini sesuai pernyataan.",
+      "tanda": [
+       {
+        "kutip": "kaki-kaki melangkah hati-hati,",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan ketiga Benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "didukung bait kedua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas nasihat tambahan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan ajakan menaklukkan",
+    "narasi": "Ada nasihat yang terdengar seru, tetapi tidak ada di puisi.",
+    "butir": [
+     {
+      "narasi": "Kata menaklukkan membuat kita ingin cepat sampai. Namun, amanat harus didukung isi puisi, bukan hanya pendapat kita sendiri.",
+      "tulis": [
+       {
+        "teks": "✗ Terdengar semangat → pasti amanat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cari buktinya di puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sabar dan hati-hati",
+    "narasi": "Jadi, jawabannya Benar, Salah, dan Benar.",
+    "butir": [
+     {
+      "narasi": "Perhatikan keadaan yang digambarkan, sikap para tokoh, dan bagaimana puisi ditutup.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Salah, Benar",
+        "warna": "hijau"
+       },
+       "Konsep: menyimpulkan amanat tersirat",
+       "Tips: setiap amanat harus ada buktinya"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

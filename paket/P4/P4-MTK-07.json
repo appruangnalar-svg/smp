@@ -1,0 +1,413 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-07",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "kunci": [
+  "Bukan Fungsi",
+  "Fungsi",
+  "Fungsi"
+ ],
+ "judul": "Grafik Titik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan tiga grafik titik berikut. Setiap titik (x, y) menyatakan x sebagai anggota daerah asal dan y sebagai pasangannya. Daerah asal setiap grafik adalah nilai x dari titik-titik pada grafik itu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 960 370'><defs><marker id='panah' markerUnits='userSpaceOnUse' markerWidth='16' markerHeight='16' refX='14' refY='8' orient='auto'><path d='M0,0 L16,8 L0,16 z' fill='#1E1B4B'/></marker></defs><g id='graf-1'><rect x='10' y='10' width='300' height='350' fill='#fff' stroke='#1E1B4B' stroke-width='3'/><rect x='80' y='22' width='160' height='34' rx='17' fill='#FBBF24'/><text x='160' y='47' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>GRAFIK 1</text><path d='M93 320V80M131 320V80M169 320V80M207 320V80M245 320V80M283 320V80M55 280H283M55 240H283M55 200H283M55 160H283M55 120H283M55 80H283' stroke='#D1D5DB' stroke-width='1.5' fill='none'/><line x1='55' y1='320' x2='291' y2='320' stroke='#1E1B4B' stroke-width='3' marker-end='url(#panah)'/><line x1='55' y1='320' x2='55' y2='62' stroke='#1E1B4B' stroke-width='3' marker-end='url(#panah)'/><text x='297' y='327' font-size='22' font-weight='700' fill='#1E1B4B'>x</text><text x='69' y='76' font-size='22' font-weight='700' fill='#1E1B4B'>y</text><text x='93' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>1</text><text x='43' y='288' font-size='22' text-anchor='end' fill='#1E1B4B'>1</text><text x='131' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>2</text><text x='43' y='248' font-size='22' text-anchor='end' fill='#1E1B4B'>2</text><text x='169' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>3</text><text x='43' y='208' font-size='22' text-anchor='end' fill='#1E1B4B'>3</text><text x='207' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>4</text><text x='43' y='168' font-size='22' text-anchor='end' fill='#1E1B4B'>4</text><text x='245' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>5</text><text x='43' y='128' font-size='22' text-anchor='end' fill='#1E1B4B'>5</text><text x='283' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>6</text><text x='43' y='88' font-size='22' text-anchor='end' fill='#1E1B4B'>6</text><circle cx='93' cy='240' r='8' fill='#DC2626'/><g id='g1-x2-atas'><circle cx='131' cy='120' r='8' fill='#DC2626'/></g><g id='g1-x2-bawah'><circle cx='131' cy='200' r='8' fill='#DC2626'/></g><circle cx='207' cy='160' r='8' fill='#DC2626'/><circle cx='245' cy='280' r='8' fill='#DC2626'/></g><g id='graf-2'><rect x='330' y='10' width='300' height='350' fill='#fff' stroke='#1E1B4B' stroke-width='3'/><rect x='400' y='22' width='160' height='34' rx='17' fill='#FBBF24'/><text x='480' y='47' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>GRAFIK 2</text><path d='M413 320V80M451 320V80M489 320V80M527 320V80M565 320V80M603 320V80M375 280H603M375 240H603M375 200H603M375 160H603M375 120H603M375 80H603' stroke='#D1D5DB' stroke-width='1.5' fill='none'/><line x1='375' y1='320' x2='611' y2='320' stroke='#1E1B4B' stroke-width='3' marker-end='url(#panah)'/><line x1='375' y1='320' x2='375' y2='62' stroke='#1E1B4B' stroke-width='3' marker-end='url(#panah)'/><text x='617' y='327' font-size='22' font-weight='700' fill='#1E1B4B'>x</text><text x='389' y='76' font-size='22' font-weight='700' fill='#1E1B4B'>y</text><text x='413' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>1</text><text x='363' y='288' font-size='22' text-anchor='end' fill='#1E1B4B'>1</text><text x='451' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>2</text><text x='363' y='248' font-size='22' text-anchor='end' fill='#1E1B4B'>2</text><text x='489' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>3</text><text x='363' y='208' font-size='22' text-anchor='end' fill='#1E1B4B'>3</text><text x='527' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>4</text><text x='363' y='168' font-size='22' text-anchor='end' fill='#1E1B4B'>4</text><text x='565' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>5</text><text x='363' y='128' font-size='22' text-anchor='end' fill='#1E1B4B'>5</text><text x='603' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>6</text><text x='363' y='88' font-size='22' text-anchor='end' fill='#1E1B4B'>6</text><circle cx='413' cy='160' r='8' fill='#DC2626'/><circle cx='451' cy='240' r='8' fill='#DC2626'/><circle cx='489' cy='120' r='8' fill='#DC2626'/><circle cx='565' cy='200' r='8' fill='#DC2626'/><circle cx='603' cy='280' r='8' fill='#DC2626'/></g><g id='graf-3'><rect x='650' y='10' width='300' height='350' fill='#fff' stroke='#1E1B4B' stroke-width='3'/><rect x='720' y='22' width='160' height='34' rx='17' fill='#FBBF24'/><text x='800' y='47' font-size='22' font-weight='700' text-anchor='middle' fill='#1E1B4B'>GRAFIK 3</text><path d='M733 320V80M771 320V80M809 320V80M847 320V80M885 320V80M923 320V80M695 280H923M695 240H923M695 200H923M695 160H923M695 120H923M695 80H923' stroke='#D1D5DB' stroke-width='1.5' fill='none'/><line x1='695' y1='320' x2='931' y2='320' stroke='#1E1B4B' stroke-width='3' marker-end='url(#panah)'/><line x1='695' y1='320' x2='695' y2='62' stroke='#1E1B4B' stroke-width='3' marker-end='url(#panah)'/><text x='937' y='327' font-size='22' font-weight='700' fill='#1E1B4B'>x</text><text x='709' y='76' font-size='22' font-weight='700' fill='#1E1B4B'>y</text><text x='733' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>1</text><text x='683' y='288' font-size='22' text-anchor='end' fill='#1E1B4B'>1</text><text x='771' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>2</text><text x='683' y='248' font-size='22' text-anchor='end' fill='#1E1B4B'>2</text><text x='809' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>3</text><text x='683' y='208' font-size='22' text-anchor='end' fill='#1E1B4B'>3</text><text x='847' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>4</text><text x='683' y='168' font-size='22' text-anchor='end' fill='#1E1B4B'>4</text><text x='885' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>5</text><text x='683' y='128' font-size='22' text-anchor='end' fill='#1E1B4B'>5</text><text x='923' y='346' font-size='22' text-anchor='middle' fill='#1E1B4B'>6</text><text x='683' y='88' font-size='22' text-anchor='end' fill='#1E1B4B'>6</text><g id='g3-y2-kiri'><circle cx='733' cy='240' r='8' fill='#DC2626'/></g><circle cx='771' cy='120' r='8' fill='#DC2626'/><g id='g3-y2-kanan'><circle cx='809' cy='240' r='8' fill='#DC2626'/></g><circle cx='885' cy='120' r='8' fill='#DC2626'/><circle cx='923' cy='200' r='8' fill='#DC2626'/></g></svg>"
+   }
+  ],
+  "pertanyaan": "Apakah grafik 1, grafik 2, dan grafik 3 merupakan fungsi? Tentukan fungsi atau bukan fungsi pada setiap grafik berikut!",
+  "pernyataan": [
+   "Grafik 1",
+   "Grafik 2",
+   "Grafik 3"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Perhatikan ketiga grafik titik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Syarat fungsi",
+    "langkah": "Pahami",
+    "ringkas": "Cek nilai x!",
+    "narasi": "Kita ingat dulu syarat fungsi.",
+    "butir": [
+     {
+      "narasi": "Setiap titik punya dua bilangan. Bilangan pertama, yaitu x, adalah anggota daerah asal.",
+      "tanda": [
+       {
+        "kutip": "Setiap titik (x, y) menyatakan x sebagai anggota daerah asal dan y sebagai pasangannya",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       },
+       {
+        "kutip": "Daerah asal setiap grafik adalah nilai x dari titik-titik pada grafik itu",
+        "alat": "garis",
+        "label": "DAERAH ASAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Daerah asal hanya berisi nilai x dari titik yang digambar."
+     },
+     {
+      "narasi": "Sebuah relasi disebut fungsi kalau setiap anggota daerah asal punya tepat satu pasangan.",
+      "tanda": [
+       {
+        "svg": "graf-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "graf-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "graf-3",
+        "alat": "sorot",
+        "label": "CEK NILAI X"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi satu nilai x hanya boleh punya satu titik.",
+      "tulis": [
+       {
+        "teks": "FUNGSI = tiap nilai x tepat 1 titik",
+        "warna": "hijau"
+       },
+       {
+        "teks": "BUKAN FUNGSI = ada nilai x dengan 2 titik (satu di atas yang lain)",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai y bebas. Dua titik yang berbeda boleh punya nilai y yang sama.",
+      "tulis": [
+       {
+        "teks": "nilai y: bebas, boleh sama",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Grafik 1",
+    "langkah": "P1",
+    "ringkas": "Ada x yang sama?",
+    "narasi": "Pernyataan satu: grafik satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap nilai x di grafik satu hanya punya satu titik?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       },
+       {
+        "svg": "graf-1",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai x pada grafik satu adalah satu, dua, dua, empat, dan lima.",
+      "tanda": [
+       {
+        "svg": "g1-x2-atas",
+        "alat": "lingkar",
+        "label": "X SAMA",
+        "warna": "merah"
+       },
+       {
+        "svg": "g1-x2-bawah",
+        "alat": "lingkar",
+        "label": "X SAMA",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai x dua muncul dua kali, dengan y lima dan y tiga.",
+      "tulis": [
+       "x sama muncul dua kali",
+       {
+        "teks": "y beda: 5 dan 3 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "g1-x2-atas"
+         },
+         {
+          "angka": "3",
+          "svg": "g1-x2-bawah"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Satu nilai x punya dua pasangan berbeda. Jadi grafik satu: bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Bukan Fungsi",
+        "catatan": "x = 2 punya dua titik"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "bukan fungsi",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Grafik 2",
+    "langkah": "P2",
+    "ringkas": "Semua x beda?",
+    "narasi": "Pernyataan dua: grafik dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap nilai x di grafik dua hanya punya satu titik?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       },
+       {
+        "svg": "graf-2",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai x pada grafik dua adalah satu, dua, tiga, lima, dan enam.",
+      "tulis": [
+       {
+        "teks": "semua x beda → tiap x 1 titik ✓",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "graf-2",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Semuanya berbeda, jadi tidak ada nilai x yang punya dua titik."
+     },
+     {
+      "narasi": "Nilai x empat tidak punya titik. Itu tidak masalah, karena daerah asalnya hanya nilai x yang punya titik.",
+      "tulis": [
+       {
+        "teks": "x tanpa titik: bukan anggota daerah asal",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap nilai x punya tepat satu titik. Jadi grafik dua: fungsi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Fungsi",
+        "catatan": "nilai x beda semua"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Grafik 3",
+    "langkah": "P3",
+    "ringkas": "Semua x beda?",
+    "narasi": "Pernyataan tiga: grafik tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah setiap nilai x di grafik tiga hanya punya satu titik?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       },
+       {
+        "svg": "graf-3",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Nilai x pada grafik tiga adalah satu, dua, tiga, lima, dan enam.",
+      "tanda": [
+       {
+        "svg": "graf-3",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Semuanya berbeda, jadi setiap nilai x hanya punya satu titik.",
+      "tulis": [
+       {
+        "teks": "semua x beda → tiap x 1 titik ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik di x satu dan x tiga sama-sama punya y dua."
+     },
+     {
+      "narasi": "Nilai y lima juga muncul dua kali. Itu boleh, karena nilai y boleh sama.",
+      "tulis": [
+       {
+        "teks": "y sama = 2 : boleh",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "g3-y2-kiri"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "g3-y2-kiri",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       },
+       {
+        "svg": "g3-y2-kanan",
+        "alat": "lingkar",
+        "label": "BOLEH",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap nilai x punya tepat satu titik. Jadi grafik tiga: fungsi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Fungsi",
+        "catatan": "nilai x beda semua"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang dicek nilai x",
+    "narasi": "Grafik tiga paling sering menjebak.",
+    "butir": [
+     {
+      "narasi": "Banyak yang memilih bukan fungsi karena ada titik yang sama tinggi.",
+      "tulis": [
+       {
+        "teks": "✗ nilai y sama → bukan fungsi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal yang dicek nilai x. Yang bermasalah hanya titik yang berada satu di atas yang lain, karena nilai x-nya sama.",
+      "tulis": [
+       {
+        "teks": "✓ cek nilai x: tidak ada yang berulang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari x yang sama",
+    "narasi": "Jadi jawabannya: bukan fungsi, fungsi, fungsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya definisi fungsi. Tipsnya, cari titik yang nilai x-nya sama, yaitu titik yang berada satu di atas yang lain.",
+      "tulis": [
+       {
+        "teks": "Jawaban: BF · F · F",
+        "warna": "biru"
+       },
+       "Konsep: definisi fungsi",
+       {
+        "teks": "Tips: cari titik yang x-nya sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

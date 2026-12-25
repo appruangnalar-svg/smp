@@ -1,0 +1,406 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-22",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Foto dan Bingkai",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Rahmat di Pontianak memiliki sebuah foto berbentuk persegi panjang dengan panjang 30 cm dan lebar 20 cm. Ia ingin memperbesar foto itu agar tepat mengisi bagian dalam sebuah bingkai persegi panjang yang sebangun dengan foto tersebut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 420\">\n<rect id=\"foto\" x=\"70\" y=\"170\" width=\"240\" height=\"160\" fill=\"#F0B730\" stroke=\"#B7791F\" stroke-width=\"3\"/>\n<text x=\"190\" y=\"258\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">FOTO</text>\n<g id=\"panjang-foto\"><line x1=\"70\" y1=\"352\" x2=\"310\" y2=\"352\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"70\" y1=\"340\" x2=\"70\" y2=\"364\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"310\" y1=\"340\" x2=\"310\" y2=\"364\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"190\" y=\"392\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">30 cm</text></g>\n<g id=\"lebar-foto\"><line x1=\"45\" y1=\"170\" x2=\"45\" y2=\"330\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"33\" y1=\"170\" x2=\"57\" y2=\"170\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"33\" y1=\"330\" x2=\"57\" y2=\"330\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"22\" y=\"250\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 250)\">20 cm</text></g>\n<rect id=\"bingkai\" x=\"450\" y=\"90\" width=\"360\" height=\"240\" fill=\"#CFE8F7\" stroke=\"#8B5A2B\" stroke-width=\"10\"/>\n<text x=\"630\" y=\"218\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">BINGKAI</text>\n<g id=\"panjang-bingkai\"><line x1=\"450\" y1=\"352\" x2=\"810\" y2=\"352\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"450\" y1=\"340\" x2=\"450\" y2=\"364\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"810\" y1=\"340\" x2=\"810\" y2=\"364\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"630\" y=\"392\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">45 cm</text></g>\n<g id=\"lebar-bingkai\"><line x1=\"845\" y1=\"90\" x2=\"845\" y2=\"330\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"833\" y1=\"90\" x2=\"857\" y2=\"90\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"833\" y1=\"330\" x2=\"857\" y2=\"330\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"878\" y=\"210\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 878 210)\">? cm</text></g>\n</svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panjang bagian dalam bingkai adalah 45 cm."
+   }
+  ],
+  "pertanyaan": "Berapa luas bagian dalam bingkai tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "900 cm²"
+   },
+   {
+    "huruf": "B",
+    "teks": "1.350 cm²"
+   },
+   {
+    "huruf": "C",
+    "teks": "1.575 cm²"
+   },
+   {
+    "huruf": "D",
+    "teks": "2.025 cm²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai yang diketahui",
+    "langkah": "Pahami",
+    "ringkas": "Sebangun = skala sama",
+    "narasi": "Kita tandai dulu yang diketahui.",
+    "butir": [
+     {
+      "narasi": "Foto berukuran tiga puluh kali dua puluh sentimeter.",
+      "tanda": [
+       {
+        "kutip": "panjang 30 cm dan lebar 20 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Bingkai sebangun dengan foto. Artinya, panjang dan lebarnya diperbesar dengan skala yang sama.",
+      "tanda": [
+       {
+        "kutip": "sebangun dengan foto tersebut",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Panjang bagian dalam bingkai empat puluh lima sentimeter.",
+      "tanda": [
+       {
+        "kutip": "Panjang bagian dalam bingkai adalah 45 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya luas bagian dalam bingkai, bukan kelilingnya.",
+      "tanda": [
+       {
+        "kutip": "luas bagian dalam bingkai tersebut",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung",
+    "langkah": "Hitung",
+    "ringkas": "Skala → lebar → luas",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui."
+     },
+     {
+      "narasi": "Foto berukuran tiga puluh kali dua puluh sentimeter, dan panjang bagian dalam bingkai empat puluh lima sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "foto: p = 30 ; l = 20",
+        "dari": [
+         {
+          "angka": "30",
+          "kutip": "30 cm"
+         },
+         {
+          "angka": "20",
+          "kutip": "20 cm"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "bingkai: p = 45",
+        "dari": [
+         {
+          "angka": "45",
+          "kutip": "45 cm"
+         }
+        ],
+        "hasil": {
+         "angka": "45",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya luas bagian dalam bingkai. Luas persegi panjang sama dengan panjang kali lebar.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "luas bingkai = … ?"
+       },
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = p × l"
+       }
+      ]
+     },
+     {
+      "narasi": "Bingkai sebangun dengan foto, jadi sisinya diperbesar dengan skala yang sama.",
+      "tanda": [
+       {
+        "svg": "panjang-foto",
+        "alat": "sorot",
+        "label": "SKALA"
+       },
+       {
+        "svg": "panjang-bingkai",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Skala sama dengan panjang bingkai dibagi panjang foto, yaitu empat puluh lima dibagi tiga puluh, hasilnya satu koma lima.",
+      "tulis": [
+       {
+        "label": "① Skala",
+        "teks": "45 : 30 = 1,5",
+        "dari": [
+         {
+          "angka": "45",
+          "hasil": "d3"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "1,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lebar bingkai: dua puluh dikali satu koma lima sama dengan tiga puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "lebar-foto",
+        "alat": "sorot"
+       },
+       {
+        "svg": "lebar-bingkai",
+        "alat": "sorot",
+        "label": "LEBAR = ?"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Lebar",
+        "teks": "20 × 1,5 = 30",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas bagian dalam bingkai: empat puluh lima dikali tiga puluh sama dengan seribu tiga ratus lima puluh sentimeter persegi.",
+      "tanda": [
+       {
+        "svg": "bingkai",
+        "alat": "sorot",
+        "label": "LUAS BINGKAI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Luas",
+        "teks": "L = 45 × 30 = 1.350",
+        "dari": [
+         {
+          "angka": "45",
+          "hasil": "d3"
+         },
+         {
+          "angka": "30",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "1.350",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas bagian dalam bingkai seribu tiga ratus lima puluh sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L = 1.350 cm²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.350",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, sembilan ratus, adalah luas foto dikali skala saja, yaitu enam ratus kali satu koma lima."
+     },
+     {
+      "narasi": "Padahal skala luas adalah kuadrat dari skala sisi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "skala luas lupa dikuadratkan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seribu tiga ratus lima puluh, sesuai hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "45 × 30 = 1.350"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seribu lima ratus tujuh puluh lima, muncul kalau lebar ditambah selisih panjang, yaitu dua puluh ditambah lima belas."
+     },
+     {
+      "narasi": "Sebangun artinya dikali skala, bukan ditambah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "lebar ditambah 15, bukan dikali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua ribu dua puluh lima, muncul kalau bingkai dikira persegi, yaitu empat puluh lima kali empat puluh lima."
+     },
+     {
+      "narasi": "Padahal lebarnya tiga puluh.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "dikira persegi: 45 × 45"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Dikali skala, bukan ditambah",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menambahkan selisih sisi untuk mencari sisi yang sebangun. Sisi harus dikali skala yang sama.",
+      "tulis": [
+       {
+        "teks": "✗ lebar = 20 + 15 = 35 (ditambah)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ lebar = 20 × 1,5 = 30 (dikali skala)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari skalanya dulu",
+    "narasi": "Jadi jawabannya B, seribu tiga ratus lima puluh sentimeter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesebangunan persegi panjang. Tipsnya, cari skala dari sisi yang sepadan, lalu kalikan ke sisi yang lain.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 1.350 cm²",
+        "warna": "biru"
+       },
+       "Konsep: kesebangunan persegi panjang",
+       {
+        "teks": "Tips: cari skala dari sisi yang sepadan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-06",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 6,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Memprediksi dampak perubahan informasi",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Membuat Telur Asin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membuat Telur Asin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Telur asin sering menjadi lauk untuk nasi hangat. Makanan ini dapat dibuat sendiri di rumah dengan bahan yang mudah ditemukan. Siapkan sepuluh butir telur bebek, 500 gram garam, 1,5 liter air, amplas halus, stoples kaca, dan kantong plastik bersih."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, pilih telur yang masih segar dan tidak retak. Caranya, masukkan telur ke dalam air. Telur segar akan tenggelam, sedangkan telur yang sudah lama akan mengapung. Kedua, cuci telur, lalu gosok cangkangnya perlahan dengan amplas halus. Langkah ini membuka pori-pori cangkang sehingga garam lebih mudah meresap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketiga, rebus air, lalu masukkan garam sambil diaduk sampai larut. Tunggu sampai larutan itu benar-benar dingin. Larutan yang masih panas dapat membuat cangkang telur retak. Keempat, susun telur di dalam stoples dan tuangkan larutan garam sampai semua telur terendam. Letakkan kantong plastik berisi air di atas telur agar telur tidak mengapung. Kelima, tutup stoples dan simpan di tempat yang teduh. Tulis tanggal mulai perendaman pada stoples agar kamu tidak lupa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lama perendaman memengaruhi rasa telur. Perhatikan tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 280' font-family='Arial, Helvetica, sans-serif'><g id='tabel'><rect x='0' y='0' width='430' height='70' fill='#B45309'/><text x='215' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Lama perendaman</text><rect x='430' y='0' width='470' height='70' fill='#B45309'/><text x='665' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Rasa telur</text><g id='r7'><g id='r7-1'><rect x='0' y='70' width='430' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='215' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>7 hari</text></g><g id='r7-2'><rect x='430' y='70' width='470' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='665' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>sedikit asin</text></g></g><g id='r10'><g id='r10-1'><rect x='0' y='140' width='430' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='215' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>10 hari</text></g><g id='r10-2'><rect x='430' y='140' width='470' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='665' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>asin sedang</text></g></g><g id='r14'><g id='r14-1'><rect x='0' y='210' width='430' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='215' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>14 hari</text></g><g id='r14-2'><rect x='430' y='210' width='470' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='665' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>sangat asin</text></g></g></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keenam, keluarkan telur, cuci bersih, lalu rebus dengan api kecil sampai matang. Jangan memakan telur asin yang masih mentah. Buang telur yang berbau busuk. Telur asin mengandung banyak garam, jadi makanlah secukupnya."
+   }
+  ],
+  "pertanyaan": "Jika kantong plastik berisi air tidak diletakkan di atas telur, apa yang paling mungkin terjadi?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Larutan garam di dalam stoples cepat mengering."
+   },
+   {
+    "huruf": "B",
+    "teks": "Semua telur retak karena terkena larutan garam."
+   },
+   {
+    "huruf": "C",
+    "teks": "Sebagian telur mengapung sehingga rasa asinnya tidak merata."
+   },
+   {
+    "huruf": "D",
+    "teks": "Telur menjadi terlalu asin hanya dalam tujuh hari."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa fungsi kantong air?",
+    "langkah": "Pahami",
+    "ringkas": "Cari fungsi yang hilang",
+    "narasi": "Kita cari dulu fungsi benda yang tidak dipakai.",
+    "butir": [
+     {
+      "narasi": "Kantong plastik berisi air diletakkan di atas telur, agar telur tidak mengapung.",
+      "tanda": [
+       {
+        "kutip": "agar telur tidak mengapung",
+        "alat": "stabilo",
+        "label": "FUNGSI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau kantongnya tidak ada, telur bisa mengapung. Bagian yang di atas tidak terkena larutan garam.",
+      "tulis": [
+       "tanpa kantong → telur mengapung",
+       "→ sebagian tidak terendam"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: larutan mengering",
+    "langkah": "A",
+    "ringkas": "Tidak berhubungan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah larutan garam akan cepat mengering?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Stoplesnya tetap ditutup, dan kantong itu bukan penahan air agar tidak menguap.",
+      "tanda": [
+       {
+        "kutip": "tutup stoples",
+        "alat": "garis",
+        "label": "TETAP DITUTUP"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "stoples tetap tertutup"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: semua retak",
+    "langkah": "B",
+    "ringkas": "Penyebabnya lain",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah semua telur akan retak?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Menurut teks, telur retak karena larutan yang masih panas, bukan karena kantong air.",
+      "tanda": [
+       {
+        "kutip": "Larutan yang masih panas dapat membuat cangkang telur retak.",
+        "alat": "stabilo",
+        "label": "PENYEBAB RETAK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "retak karena larutan panas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: asin tidak merata",
+    "langkah": "C",
+    "ringkas": "Akibat yang logis",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rasa asinnya menjadi tidak merata?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Telur yang mengapung tidak terendam seluruhnya. Garamnya hanya meresap dari bagian yang terendam.",
+      "tanda": [
+       {
+        "kutip": "sampai semua telur terendam",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Akibatnya masuk akal. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "tidak terendam seluruhnya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: terlalu asin",
+    "langkah": "D",
+    "ringkas": "Berlawanan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah telur menjadi terlalu asin dalam tujuh hari?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Kalau tidak terendam seluruhnya, garam yang masuk justru lebih sedikit.",
+      "tanda": [
+       {
+        "svg": "r7",
+        "alat": "sorot",
+        "label": "SEDIKIT ASIN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "garam masuk lebih sedikit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cari fungsinya dulu",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan langsung menebak akibat yang terdengar buruk. Cari dulu fungsi langkah yang dihilangkan.",
+      "tulis": [
+       {
+        "teks": "✗ pilih akibat yang paling buruk",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ fungsi hilang → akibatnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memprediksi akibat perubahan. Tipsnya, cari fungsi langkah itu, lalu bayangkan kalau fungsinya hilang.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: memprediksi akibat perubahan",
+       {
+        "teks": "Tips: cari fungsi langkah yang hilang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

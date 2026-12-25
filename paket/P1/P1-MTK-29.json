@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-29",
  "paket": 1,
  "mapel": "Matematika",
@@ -22,7 +22,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 380\"><g id=\"tabel-dadu\"><rect x=\"20\" y=\"20\" width=\"520\" height=\"338\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"520\" height=\"50\" fill=\"#FDE68A\"/><text x=\"180\" y=\"54\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Mata Dadu</text><text x=\"440\" y=\"54\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Banyak Muncul</text><g id=\"mata-1\"><rect x=\"20\" y=\"70\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><text x=\"440\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g><g id=\"mata-2\"><rect x=\"20\" y=\"118\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><text x=\"440\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text></g><g id=\"mata-3\"><rect x=\"20\" y=\"166\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><text x=\"440\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"mata-4\"><rect x=\"20\" y=\"214\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"246\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text x=\"440\" y=\"246\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">11</text></g><g id=\"mata-5\"><rect x=\"20\" y=\"262\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"294\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><text x=\"440\" y=\"294\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g><g id=\"mata-6\"><rect x=\"20\" y=\"310\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"342\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><text x=\"440\" y=\"342\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g></g></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 380\"><g id=\"tabel-dadu\"><rect x=\"20\" y=\"20\" width=\"520\" height=\"338\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"520\" height=\"50\" fill=\"#FDE68A\"/><text x=\"180\" y=\"54\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Mata Dadu</text><text x=\"440\" y=\"54\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Banyak Muncul</text><g id=\"mata-1\"><rect x=\"20\" y=\"70\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><text id=\"banyak-1\" x=\"440\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g><g id=\"mata-2\"><rect x=\"20\" y=\"118\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><text id=\"banyak-2\" x=\"440\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text></g><g id=\"mata-3\"><rect x=\"20\" y=\"166\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><text id=\"banyak-3\" x=\"440\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"mata-4\"><rect x=\"20\" y=\"214\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"246\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text id=\"banyak-4\" x=\"440\" y=\"246\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">11</text></g><g id=\"mata-5\"><rect x=\"20\" y=\"262\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"180\" y=\"294\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><text id=\"banyak-5\" x=\"440\" y=\"294\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g><g id=\"mata-6\"><rect x=\"20\" y=\"310\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"180\" y=\"342\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><text id=\"banyak-6\" x=\"440\" y=\"342\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g></g></svg>",
     "lebar": 0.6
    }
   ],
@@ -92,7 +92,10 @@
        }
       ],
       "tulis": [
-       "FR = banyak muncul : banyak percobaan"
+       {
+        "label": "Catatan",
+        "teks": "FR = frekuensi relatif"
+       }
       ]
      },
      {
@@ -113,7 +116,10 @@
        }
       ],
       "tulis": [
-       "prima: 2, 3, 5",
+       {
+        "label": "Catatan",
+        "teks": "prima: 2, 3, 5"
+       },
        {
         "teks": "1 bukan prima",
         "warna": "merah"
@@ -124,57 +130,345 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung frekuensi relatif",
+    "judul": "Hitung total lemparan",
     "langkah": "Hitung",
-    "ringkas": "Total dulu, lalu bagi",
-    "narasi": "Kita cari banyak seluruh lemparan, lalu banyak mata prima yang muncul.",
+    "ringkas": "Jumlahkan semua frekuensi",
+    "narasi": "Pertama, kita cari banyak seluruh lemparan.",
     "butir": [
      {
-      "narasi": "Banyak seluruh lemparan sama dengan jumlah semua frekuensi. Delapan tambah dua belas tambah sembilan tambah sebelas tambah sepuluh tambah sepuluh sama dengan enam puluh.",
-      "tanda": [
-       {
-        "svg": "tabel-dadu",
-        "alat": "sorot",
-        "label": "TOTAL LEMPARAN"
-       }
-      ],
+      "narasi": "Kita tulis dulu data dari tabel. Mata satu, dua, dan tiga muncul delapan, dua belas, dan sembilan kali.",
       "tulis": [
-       "total = 8 + 12 + 9 + 11 + 10 + 10 = 60"
+       {
+        "label": "Diketahui",
+        "teks": "mata 1, 2, 3 → 8, 12, 9 kali",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "banyak-1"
+         },
+         {
+          "angka": "12",
+          "svg": "banyak-2"
+         },
+         {
+          "angka": "9",
+          "svg": "banyak-3"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "12",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Mata dua muncul dua belas kali, mata tiga muncul sembilan kali, dan mata lima muncul sepuluh kali. Jumlahnya tiga puluh satu kali.",
-      "tanda": [
-       {
-        "svg": "mata-2",
-        "alat": "sorot",
-        "label": "PRIMA: 31"
-       },
-       {
-        "svg": "mata-3",
-        "alat": "sorot"
-       },
-       {
-        "svg": "mata-5",
-        "alat": "sorot"
-       }
-      ],
+      "narasi": "Mata empat, lima, dan enam muncul sebelas, sepuluh, dan sepuluh kali.",
       "tulis": [
-       "mata 2 → 12 kali",
-       "mata 3 → 9 kali",
-       "mata 5 → 10 kali",
        {
-        "teks": "prima = 12 + 9 + 10 = 31",
-        "warna": "biru"
+        "teks": "mata 4, 5, 6 → 11, 10, 10 kali",
+        "dari": [
+         {
+          "angka": "11",
+          "svg": "banyak-4"
+         },
+         {
+          "angka": "10",
+          "svg": "banyak-5"
+         },
+         {
+          "angka": "10",
+          "svg": "banyak-6"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "11",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Frekuensi relatifnya tiga puluh satu per enam puluh. Pecahan ini sudah paling sederhana.",
+      "narasi": "Yang ditanya: berapa banyak seluruh lemparan?",
       "tulis": [
        {
+        "label": "Ditanya",
+        "teks": "total lemparan = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan tiga frekuensi pertama. Delapan tambah dua belas tambah sembilan sama dengan dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "① Mata 1–3",
+        "teks": "8 + 12 + 9 = 29",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12",
+          "hasil": "d2"
+         },
+         {
+          "angka": "9",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "29",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan frekuensi mata empat dan lima. Dua puluh sembilan tambah sebelas tambah sepuluh sama dengan lima puluh.",
+      "tulis": [
+       {
+        "label": "② Tambah 4–5",
+        "teks": "29 + 11 + 10 = 50",
+        "dari": [
+         {
+          "angka": "29",
+          "hasil": "h1"
+         },
+         {
+          "angka": "11",
+          "hasil": "d4"
+         },
+         {
+          "angka": "10",
+          "hasil": "d5"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan frekuensi mata enam. Lima puluh tambah sepuluh sama dengan enam puluh.",
+      "tulis": [
+       {
+        "label": "③ Tambah 6",
+        "teks": "50 + 10 = 60",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "h2"
+         },
+         {
+          "angka": "10",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, Lintang melempar dadu sebanyak enam puluh kali.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 60 lemparan",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung frekuensi relatif",
+    "langkah": "Hitung",
+    "ringkas": "Prima dibagi total",
+    "narasi": "Sekarang kita cari banyak mata prima yang muncul, lalu kita bagi dengan total.",
+    "butir": [
+     {
+      "narasi": "Dari langkah tadi, banyak seluruh lemparan adalah enam puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "total = 60",
+        "hasil": {
+         "angka": "60",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Mata prima adalah dua, tiga, dan lima."
+     },
+     {
+      "narasi": "Mata dua muncul dua belas kali, mata tiga sembilan kali, dan mata lima sepuluh kali.",
+      "tulis": [
+       {
+        "teks": "mata 2, 3, 5 → 12, 9, 10 kali",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "banyak-2"
+         },
+         {
+          "angka": "9",
+          "svg": "banyak-3"
+         },
+         {
+          "angka": "10",
+          "svg": "banyak-5"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: frekuensi relatif mata prima.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "FR prima = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya: frekuensi relatif sama dengan banyak kejadian muncul dibagi banyak seluruh percobaan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "FR = banyak muncul : banyak percobaan"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan frekuensi mata prima. Dua belas tambah sembilan tambah sepuluh sama dengan tiga puluh satu.",
+      "tulis": [
+       {
+        "label": "① Prima",
+        "teks": "12 + 9 + 10 = 31",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d2"
+         },
+         {
+          "angka": "9",
+          "hasil": "d3"
+         },
+         {
+          "angka": "10",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "31",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: masukkan angkanya ke rumus."
+     },
+     {
+      "narasi": "Tiga puluh satu dibagi enam puluh, ditulis sebagai pecahan tiga puluh satu per enam puluh.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "FR = 31 : 60 = 31/60",
+        "dari": [
+         {
+          "angka": "31",
+          "hasil": "h1"
+         },
+         {
+          "angka": "60",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "31/60",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pecahan ini sudah paling sederhana."
+     },
+     {
+      "narasi": "Jadi, frekuensi relatif mata prima adalah tiga puluh satu per enam puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
         "teks": "FR = 31/60",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "31/60",
+          "hasil": "h2"
+         }
+        ]
        }
       ]
      }
@@ -188,7 +482,26 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, satu per dua, adalah peluang teori, yaitu tiga sisi prima dari enam sisi dadu. Soal meminta hasil percobaan, bukan teori.",
+      "narasi": "Opsi A, satu per dua, adalah peluang teori, yaitu tiga sisi prima dari enam sisi dadu.",
+      "tulis": [
+       {
+        "label": "Opsi A",
+        "teks": "teori: 3/6 = 1/2",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "dadu bersisi enam"
+         }
+        ],
+        "hasil": {
+         "angka": "1/2",
+         "id": "ha"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Soal meminta hasil percobaan, bukan teori.",
       "tanda": [
        {
         "opsi": "A",
@@ -198,16 +511,40 @@
       ]
      },
      {
-      "narasi": "Opsi B, dua puluh sembilan per enam puluh, adalah frekuensi relatif mata bukan prima, yaitu satu, empat, dan enam.",
+      "narasi": "Opsi B, dua puluh sembilan per enam puluh, adalah frekuensi relatif mata bukan prima."
+     },
+     {
+      "narasi": "Mata satu, empat, dan enam muncul delapan, sebelas, dan sepuluh kali.",
+      "tulis": [
+       {
+        "label": "Opsi B",
+        "teks": "bukan prima: 8 + 11 + 10 = 29",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "banyak-1"
+         },
+         {
+          "angka": "11",
+          "svg": "banyak-4"
+         },
+         {
+          "angka": "10",
+          "svg": "banyak-6"
+         }
+        ],
+        "hasil": {
+         "angka": "29",
+         "id": "hb"
+        }
+       }
+      ],
       "tanda": [
        {
         "opsi": "B",
         "benar": false,
         "catatan": "ini yang bukan prima"
        }
-      ],
-      "tulis": [
-       "bukan prima: 8 + 11 + 10 = 29"
       ]
      },
      {
@@ -218,19 +555,63 @@
         "benar": true,
         "catatan": "31 dari 60 lemparan"
        }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi C",
+        "teks": "FR = 31/60 → cocok",
+        "warna": "hijau"
+       }
       ]
      },
      {
-      "narasi": "Opsi D, tiga belas per dua puluh, muncul kalau angka satu dianggap prima. Hasilnya tiga puluh sembilan per enam puluh, lalu disederhanakan.",
+      "narasi": "Opsi D, tiga belas per dua puluh, muncul kalau angka satu dianggap prima."
+     },
+     {
+      "narasi": "Mata satu muncul delapan kali, ditambahkan ke tiga puluh satu, jadi tiga puluh sembilan.",
+      "tulis": [
+       {
+        "label": "Opsi D",
+        "teks": "31 + 8 = 39",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "banyak-1"
+         }
+        ],
+        "hasil": {
+         "angka": "39",
+         "id": "hd1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh sembilan per enam puluh, dibagi tiga di atas dan di bawah, menjadi tiga belas per dua puluh.",
+      "tulis": [
+       {
+        "teks": "39/60 = 13/20",
+        "dari": [
+         {
+          "angka": "39",
+          "hasil": "hd1"
+         }
+        ],
+        "hasil": {
+         "angka": "13/20",
+         "id": "hd2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil ini salah karena satu bukan prima.",
       "tanda": [
        {
         "opsi": "D",
         "benar": false,
         "catatan": "angka 1 dianggap prima"
        }
-      ],
-      "tulis": [
-       "8 + 12 + 9 + 10 = 39 → 39/60 = 13/20"
       ]
      }
     ]
@@ -243,16 +624,26 @@
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Ada dua kesalahan. Pertama, menganggap satu sebagai bilangan prima. Kedua, memakai peluang teori satu per dua, padahal soal meminta hasil percobaan.",
+      "narasi": "Ada dua kesalahan. Pertama, menganggap satu sebagai bilangan prima.",
       "tulis": [
        {
         "teks": "✗ 1 dianggap prima → 39/60",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memakai peluang teori satu per dua, padahal soal meminta hasil percobaan.",
+      "tulis": [
        {
         "teks": "✗ memakai peluang teori 1/2",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, prima hanya dua, tiga, dan lima, lalu pakai data percobaan. Hasilnya tiga puluh satu per enam puluh.",
+      "tulis": [
        {
         "teks": "✓ prima: 2, 3, 5 → 31/60",
         "warna": "hijau"
@@ -275,7 +666,7 @@
         "teks": "Jawaban: C · 31/60",
         "warna": "biru"
        },
-       "Konsep: FR = banyak muncul : total percobaan",
+       "Konsep: frekuensi relatif hasil percobaan",
        {
         "teks": "Tips: total dulu, baru bagi",
         "warna": "hijau"

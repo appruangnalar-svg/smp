@@ -40,11 +40,11 @@
    },
    {
     "tipe": "paragraf",
-    "teks": "Rizky pun menurut. Malam itu ia mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Sepanjang malam, Denpasar terasa sunyi. Tidak ada suara musik dan tidak ada cahaya lampu dari jalan."
+    "teks": "Rizky pun menurut. Malam itu mereka menonton pawai ogoh-ogoh yang ramai di jalan. Keesokan harinya, sebelum pukul enam pagi, Rizky mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Nyepi pun dimulai. Denpasar terasa sunyi. Tidak ada suara musik dan kendaraan dari jalan."
    },
    {
     "tipe": "paragraf",
-    "teks": "Keesokan paginya, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
+    "teks": "Tak lama kemudian, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
    },
    {
     "tipe": "svg",
@@ -171,7 +171,10 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A memakai frasa dalam keadaan apa pun. Terlalu mutlak, sebab rumah sakit tetap buka dan ibu Rizky berjaga di sana.",
+      "narasi": "Opsi A memakai frasa dalam keadaan apa pun."
+     },
+     {
+      "narasi": "Terlalu mutlak, sebab rumah sakit tetap buka dan ibu Rizky berjaga di sana.",
       "tanda": [
        {
         "opsi": "A",
@@ -181,7 +184,10 @@
       ]
      },
      {
-      "narasi": "Opsi B, saling menghormati. Rizky beragama Islam, keluarga Wayan beragama Hindu, tetapi Rizky menurut dan mematikan ponselnya. Kesimpulan ini didukung cerita.",
+      "narasi": "Opsi B, saling menghormati. Rizky beragama Islam, keluarga Wayan beragama Hindu, tetapi Rizky menurut dan mematikan ponselnya."
+     },
+     {
+      "narasi": "Kesimpulan ini didukung cerita.",
       "tanda": [
        {
         "opsi": "B",

@@ -1,0 +1,377 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "id": "P5-BI-17",
+ "nomor": 17,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyusun prediksi berdasarkan unsur intrinsik dalam teks (pengandaian)",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Sebelum Subuh Berakhir",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sebelum Subuh Berakhir"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Subuh itu aku berdiri di pematang sawah yang baru dipanen di Pamekasan. Di depanku, Bapak melatih sepasang sapi kerapannya, Jala dan Jali. Kang Sahri, sang joki, berdiri di atas kaleles, alat dari kayu yang ditarik kedua sapi itu. Debu mengepul di belakang mereka, dan tanah bergetar pelan di bawah kakiku."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku cemberut. Teman-temanku sedang bermain bola di lapangan desa, sedangkan aku disuruh merawat sapi. \"Sapi itu bisa merasakan hati kita,\" kata Bapak sambil mengusap punggung Jala. Menurutku, itu hanya alasan agar aku tidak ikut bermain. Bapak memang tidak pernah membentakku. Ia hanya menepuk bahuku, lalu menunggu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dengan malas, aku memberi pakan, mengelap tanduk, dan menyiram kaki kedua sapi. Air dari ember terasa dingin di sela jariku. Namun, ketika Jali mendengus dan menjilat tanganku, kesalku perlahan hilang. Aku tertawa kecil. Ternyata sapi itu mengenaliku. Dari kejauhan, Bapak memperhatikan kami dan tersenyum tipis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menjelang magrib, angin membawa bau jerami dan asap tungku dari dapur Ibu. Bapak memeriksa tali sapi satu per satu. \"Sabtu depan ada karapan di kecamatan,\" katanya. \"Kalau kamu mau, kamu boleh menuntun Jala dan Jali masuk arena.\" Dadaku berdebar kencang, antara takut dan bangga. Aku membayangkan bunyi saronen yang mengiringi mereka. \"Mau, Pak,\" jawabku mantap. Malam itu, aku justru tidak sabar menunggu subuh."
+   }
+  ],
+  "pertanyaan": "Seandainya pada hari karapan tokoh aku menuntun Jala dan Jali dengan perasaan kesal seperti pada subuh itu, prediksi yang sesuai dengan watak tokoh dan kejadian dalam cerita adalah .... (Pilih tiga jawaban!)",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Bapak akan menegurnya dengan sabar tanpa membentak."
+   },
+   {
+    "huruf": "B",
+    "teks": "Jala dan Jali mungkin tampak gelisah karena merasakan hati orang yang menuntunnya."
+   },
+   {
+    "huruf": "C",
+    "teks": "Bapak akan membentaknya dan melarangnya mendekati sapi lagi."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jala dan Jali mungkin menjadi lebih tenang jika ia mengusap dan menyapa mereka dengan lembut."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca cerpennya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pengandaian",
+    "langkah": "Pahami",
+    "ringkas": "Prediksi harus punya dasar",
+    "narasi": "Soal ini meminta prediksi dari sebuah pengandaian.",
+    "butir": [
+     {
+      "narasi": "Kita bayangkan keadaan baru: tokoh aku menuntun sapi dengan perasaan kesal. Perintahnya memilih tiga prediksi.",
+      "tanda": [],
+      "tulis": [
+       "Pengandaian: menuntun sapi sambil kesal"
+      ]
+     },
+     {
+      "narasi": "Prediksi yang baik harus berpijak pada watak tokoh dan kejadian dalam cerita. Kita kumpulkan dulu dasarnya.",
+      "tanda": [
+       {
+        "kutip": "Bapak memang tidak pernah membentakku.",
+        "alat": "garis",
+        "label": "WATAK BAPAK"
+       },
+       {
+        "kutip": "Sapi itu bisa merasakan hati kita",
+        "alat": "garis",
+        "label": "KEYAKINAN BAPAK"
+       }
+      ],
+      "tulis": [
+       "Dasar 1: Bapak sabar",
+       "Dasar 2: sapi peka pada hati",
+       "Dasar 3: dirawat → Jali ramah"
+      ]
+     },
+     {
+      "narasi": "Dasar ketiga: setelah dirawat, Jali menjilat tangan tokoh aku.",
+      "tanda": [
+       {
+        "kutip": "Jali mendengus dan menjilat tanganku",
+        "alat": "stabilo",
+        "label": "KEJADIAN"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Sesuai watak Bapak",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A: apakah Bapak akan menegur dengan sabar tanpa membentak?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bapak digambarkan tidak pernah membentak. Ia hanya menepuk bahu lalu menunggu. Watak itu cocok dengan prediksi ini.",
+      "tanda": [
+       {
+        "kutip": "Bapak memang tidak pernah membentakku.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "Ia hanya menepuk bahuku, lalu menunggu.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ],
+      "tulis": [
+       "watak Bapak: sabar → menegur sabar"
+      ]
+     },
+     {
+      "narasi": "Prediksi ini sejalan dengan watak Bapak. Opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Sejalan dengan watak sabar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Berdasar keyakinan Bapak",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B: apakah sapi mungkin tampak gelisah karena merasakan hati penuntunnya?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bapak meyakini sapi bisa merasakan hati kita. Jika tokoh aku kesal, wajar bila sapi ikut gelisah.",
+      "tulis": [
+       "hati kesal → sapi gelisah (mungkin)"
+      ],
+      "tanda": [
+       {
+        "kutip": "Sapi itu bisa merasakan hati kita",
+        "alat": "garis",
+        "label": "KEYAKINAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Kata mungkin membuat prediksi ini tetap masuk akal."
+     },
+     {
+      "narasi": "Prediksi ini berpijak pada keyakinan Bapak. Opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Berpijak pada keyakinan Bapak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Bertentangan dengan watak",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C: apakah Bapak akan membentak dan melarang tokoh aku mendekati sapi lagi?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Cerita menunjukkan Bapak tidak pernah membentak. Jadi prediksi ini bertentangan dengan wataknya.",
+      "tanda": [
+       {
+        "kutip": "Bapak memang tidak pernah membentakku.",
+        "alat": "coret",
+        "label": "BERTENTANGAN"
+       }
+      ],
+      "tulis": [
+       "Bapak tidak pernah membentak ≠ membentak"
+      ]
+     },
+     {
+      "narasi": "Prediksi ini tidak punya dasar di cerita. Opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Bertentangan dengan watak Bapak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Berdasar kejadian cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D: apakah sapi mungkin lebih tenang jika tokoh aku mengusap dan menyapa dengan lembut?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah tokoh aku merawat sapi, Jali mendengus lalu menjilat tangannya. Sapi menanggapi perlakuan yang lembut dengan ramah.",
+      "tanda": [
+       {
+        "kutip": "Jali mendengus dan menjilat tanganku",
+        "alat": "stabilo",
+        "label": "KEJADIAN"
+       },
+       {
+        "kutip": "Ternyata sapi itu mengenaliku.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "perlakuan lembut → sapi ramah"
+      ]
+     },
+     {
+      "narasi": "Prediksi ini berpijak pada kejadian dalam cerita. Opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Berpijak pada kejadian cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Prediksi bukan tebakan bebas",
+    "narasi": "Dua hal yang sering menjebak.",
+    "butir": [
+     {
+      "narasi": "Pertama, memilih prediksi yang dramatis padahal tidak sesuai watak tokoh. Bapak sabar, jadi bentakan tidak cocok.",
+      "tulis": [
+       {
+        "teks": "✗ Bapak membentak (tanpa dasar)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Bapak menegur sabar",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menolak prediksi yang memakai kata mungkin. Prediksi memang boleh berupa kemungkinan, asal ada dasarnya.",
+      "tulis": [
+       {
+        "teks": "✗ prediksi harus pasti",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ mungkin + dasar cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Dasar di teks",
+    "narasi": "Jadi jawabannya A, B, dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan watak dan kejadian dalam cerita."
+     },
+     {
+      "narasi": "Tipsnya, setiap prediksi harus punya dasar di teks, dan hindari yang bertentangan dengan watak tokoh.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, D",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari watak dan kejadian",
+       {
+        "teks": "Tips: cari dasar di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

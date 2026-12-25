@@ -1,0 +1,201 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-KONG-1",
+ "materi": "GEO-KONG",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Kekongruenan",
+ "sub": "bentuk dan ukuran sama",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kekongruenan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dua bangun kongruen jika bentuk dan ukurannya sama persis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Syarat segitiga: sisi-sisi-sisi, sisi-sudut-sisi, atau sudut-sisi-sudut."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Urutan huruf menunjukkan pasangannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: segitiga ABC kongruen dengan PQR. Berapa panjang PR?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 166\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"166\" fill=\"#FFF8F0\"/><path d=\"M40 130 L180 130 L126 46 Z\" fill=\"#DBEAFE\" stroke=\"#1E1B4B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M380 46 L240 46 L294 130 Z\" fill=\"#FED7AA\" stroke=\"#1E1B4B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text id=\"ab\" x=\"110\" y=\"154\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#DC2626\">7 cm</text><text id=\"bc\" x=\"172\" y=\"86\" font-size=\"18\" font-weight=\"800\" text-anchor=\"start\" fill=\"#1D4ED8\">5 cm</text><text id=\"ac\" x=\"68\" y=\"86\" font-size=\"18\" font-weight=\"800\" text-anchor=\"end\" fill=\"#15803D\">6 cm</text><text x=\"26\" y=\"140\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">A</text><text x=\"192\" y=\"140\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">B</text><text x=\"126\" y=\"38\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">C</text><text x=\"394\" y=\"42\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">P</text><text x=\"228\" y=\"42\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">Q</text><text x=\"294\" y=\"150\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">R</text><text id=\"pr\" x=\"346\" y=\"104\" font-size=\"26\" font-weight=\"800\" text-anchor=\"start\" fill=\"#DC2626\">?</text></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Kekongruenan",
+    "langkah": "Mulai",
+    "ringkas": "Sama persis",
+    "narasi": "Yang satu terbalik. Tapi apakah keduanya sama?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Pas saat diimpitkan",
+    "narasi": "Kita coba impitkan.",
+    "butir": [
+     {
+      "narasi": "Segitiga ABC diputar dan digeser ke atas PQR. Ternyata pas. Jadi keduanya kongruen.",
+      "tanda": [
+       {
+        "kutip": "bentuk dan ukurannya sama persis",
+        "alat": "stabilo",
+        "label": "KONGRUEN"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kongruen",
+       "impit": true
+      }
+     },
+     {
+      "narasi": "Karena pas, A berpasangan dengan P, B dengan Q, dan C dengan R.",
+      "tanda": [
+       {
+        "kutip": "Urutan huruf",
+        "alat": "stabilo",
+        "label": "PASANGAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "A ↔ P, B ↔ Q, C ↔ R"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak perlu mengukur semuanya. Cukup tiga ukuran yang tepat, misalnya ketiga sisinya.",
+      "tanda": [
+       {
+        "kutip": "sisi-sisi-sisi, sisi-sudut-sisi, atau sudut-sisi-sudut",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Panjang PR",
+    "narasi": "Sekarang kita cari PR.",
+    "butir": [
+     {
+      "narasi": "PR terdiri dari huruf pertama dan ketiga. Pasangannya juga huruf pertama dan ketiga, yaitu AC.",
+      "tanda": [
+       {
+        "svg": "pr",
+        "alat": "lingkar",
+        "label": "DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "PR ↔ AC",
+        "label": "① Pasangan"
+       }
+      ]
+     },
+     {
+      "narasi": "AC panjangnya enam sentimeter. Jadi PR juga enam sentimeter.",
+      "tulis": [
+       {
+        "teks": "PR = AC = 6 cm",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "ac"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tertipu letaknya",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, memasangkan sisi hanya dari letaknya di gambar. PR ada di kanan, seperti BC. Padahal bukan pasangannya.",
+      "tanda": [
+       {
+        "svg": "bc",
+        "alat": "lingkar",
+        "label": "BUKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ PR = BC = 5 cm",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tiga sudut yang sama belum tentu kongruen. Bisa saja ukurannya berbeda, hanya sebangun.",
+      "tulis": [
+       {
+        "teks": "sudut sama semua → sebangun",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Ikuti urutan huruf",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Pasangkan menurut urutan huruf, bukan letaknya di gambar.",
+      "tulis": [
+       {
+        "teks": "ABC ≅ PQR → AC = PR",
+        "warna": "biru"
+       },
+       {
+        "teks": "kongruen = pas berimpit",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

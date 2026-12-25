@@ -1,0 +1,328 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-19",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 19,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyusun inferensi/kesimpulan berdasarkan unsur intrinsik dalam teks",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Ekor Koko",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ekor Koko"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Koko, seekor cicak muda, bersembunyi di balik bingkai foto. Sudah dua hari ia tidak mau keluar. Ekornya putus ketika ia lolos dari terkaman kucing. “Aku jelek tanpa ekor,” gumamnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Lihat, ekorku paling panjang di rumah ini!” seru Lela dari dekat lampu. Ia berlari ke sana kemari di dinding. Ia tidak memperhatikan kucing yang sedang mengintai di bawahnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nenek Cicak merayap mendekati Koko. “Kamu tidak perlu malu,” katanya lembut. “Ekor cicak memang dapat dilepaskan saat terancam. Potongan ekor itu masih bergerak beberapa saat, sehingga pemangsa mengejarnya. Berkat ekormu, kamu selamat.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Apakah ekorku akan tumbuh lagi?” tanya Koko. “Ya, tetapi perlu waktu berminggu-minggu,” jawab Nenek Cicak. “Tubuhmu juga memerlukan banyak tenaga karena sebagian cadangan lemak tersimpan di ekor. Jadi, makanlah nyamuk yang cukup.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiba-tiba kucing itu bersiap melompat. “Lela, naik!” teriak Koko sambil keluar dari persembunyiannya. Suaranya nyaring, padahal kakinya gemetar. Lela terkejut, lalu berlari ke langit-langit. Cakar kucing hanya mengenai dinding."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Terima kasih, Koko. Tadi aku terlalu sibuk memamerkan ekorku,” kata Lela dengan malu. Malam itu, Koko tidak bersembunyi lagi. Ia berburu nyamuk bersama Lela di dekat lampu. Ekornya memang belum tumbuh, tetapi hatinya sudah ringan."
+   }
+  ],
+  "pertanyaan": "Apa kesimpulan yang tepat berdasarkan cerita tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Lela selamat dari kucing karena ekornya lebih panjang daripada ekor Koko."
+   },
+   {
+    "huruf": "B",
+    "teks": "Koko tidak lagi minder setelah memahami bahwa ekornya telah menyelamatkannya."
+   },
+   {
+    "huruf": "C",
+    "teks": "Kebiasaan memamerkan ekor membuat Lela kurang waspada."
+   },
+   {
+    "huruf": "D",
+    "teks": "Nenek Cicak menyuruh Koko melepaskan ekornya setiap kali bertemu cicak lain."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu fabel dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kumpulkan petunjuknya",
+    "langkah": "Pahami",
+    "ringkas": "Kesimpulan perlu bukti",
+    "narasi": "Kita pahami dulu cara menarik kesimpulan.",
+    "butir": [
+     {
+      "narasi": "Kesimpulan tidak selalu tertulis langsung. Kita gabungkan beberapa petunjuk dari cerita.",
+      "tulis": [
+       "petunjuk + petunjuk → kesimpulan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: ekor lebih panjang",
+    "langkah": "A",
+    "ringkas": "Sebabnya keliru",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Lela selamat karena ekornya lebih panjang?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukan. Lela selamat karena Koko memperingatkannya.",
+      "tanda": [
+       {
+        "kutip": "“Lela, naik!” teriak Koko",
+        "alat": "stabilo",
+        "label": "SEBABNYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "selamat karena peringatan Koko"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: Koko tidak minder lagi",
+    "langkah": "B",
+    "ringkas": "Bandingkan awal dan akhir",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Koko tidak lagi minder setelah memahami guna ekornya?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal ia bersembunyi karena merasa jelek. Lalu Nenek Cicak menjelaskan bahwa ekornya telah menyelamatkannya.",
+      "tanda": [
+       {
+        "kutip": "Aku jelek tanpa ekor",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Berkat ekormu, kamu selamat.",
+        "alat": "stabilo",
+        "label": "PENJELASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Di akhir, ia tidak bersembunyi lagi.",
+      "tanda": [
+       {
+        "kutip": "Koko tidak bersembunyi lagi",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Petunjuknya bersambung. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "minder → berani keluar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: Lela kurang waspada",
+    "langkah": "C",
+    "ringkas": "Sebab dan akibat",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kebiasaan pamer membuat Lela kurang waspada?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Saat memamerkan ekornya, ia tidak melihat kucing. Lela sendiri mengakuinya.",
+      "tanda": [
+       {
+        "kutip": "Ia tidak memperhatikan kucing",
+        "alat": "stabilo",
+        "label": "AKIBAT"
+       },
+       {
+        "kutip": "Tadi aku terlalu sibuk memamerkan ekorku",
+        "alat": "stabilo",
+        "label": "PENGAKUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "terlalu sibuk pamer"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: melepas ekor",
+    "langkah": "D",
+    "ringkas": "Syaratnya hilang",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nenek Cicak menyuruh Koko melepas ekor saat bertemu cicak lain?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Nenek Cicak hanya menjelaskan bahwa ekor dapat dilepaskan saat terancam.",
+      "tanda": [
+       {
+        "kutip": "dapat dilepaskan saat terancam",
+        "alat": "stabilo",
+        "label": "SYARATNYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "hanya saat terancam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek sebabnya",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Lela memang selamat dan ekornya memang panjang. Tetapi yang satu bukan sebab dari yang lain.",
+      "tulis": [
+       {
+        "teks": "✗ dua fakta benar → sebab akibat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek apakah sebabnya tertulis",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan C",
+    "narasi": "Jadi jawabannya B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya inferensi. Tipsnya, setiap kesimpulan harus punya bukti di cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: inferensi dari cerita",
+       {
+        "teks": "Tips: cari bukti untuk tiap kesimpulan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

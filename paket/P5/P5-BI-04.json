@@ -1,0 +1,363 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-04",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 4,
+ "elemen": "Pemahaman Tekstual",
+ "subelemen": "Informasi tersurat",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Cara Menjernihkan Air Keruh dengan Saringan Sederhana",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Cara Menjernihkan Air Keruh dengan Saringan Sederhana"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah hujan deras, air sumur atau air sungai sering menjadi keruh. Air seperti itu dapat dijernihkan dengan saringan sederhana. Siapkan botol plastik bekas berukuran besar, kain bersih, arang, pasir halus, pasir kasar, kerikil, gunting, dan wadah penampung."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, potong bagian dasar botol. Balikkan botol sehingga mulutnya menghadap ke bawah. Kedua, cuci kerikil dan pasir sampai air cuciannya tidak lagi keruh. Bahan yang masih kotor dapat mengotori air yang disaring."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketiga, ikat kain pada mulut botol agar isi saringan tidak ikut jatuh. Setelah itu, masukkan bahan secara berurutan, yaitu arang yang sudah ditumbuk, pasir halus, pasir kasar, lalu kerikil. Kerikil di lapisan teratas menahan kotoran besar, seperti daun dan ranting. Pasir menahan kotoran yang lebih kecil. Arang membantu mengurangi bau dan warna air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keempat, letakkan botol di atas wadah penampung. Tuangkan air bersih untuk membilas saringan, lalu buang air bilasannya. Kelima, tuangkan air keruh sedikit demi sedikit agar lapisan tidak rusak. Jika hasilnya masih keruh, saring sekali lagi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perlu diingat, air yang tampak jernih belum tentu aman diminum karena masih dapat mengandung kuman. Keenam, rebus air hasil saringan sampai mendidih sebelum diminum. Saringan ini juga tidak dapat menghilangkan semua zat kimia berbahaya. Oleh karena itu, jangan menyaring air yang tercemar limbah pabrik atau pestisida untuk diminum."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 720' font-family='Arial, Helvetica, sans-serif' font-size='26'><rect width='900' height='720' fill='#fff'/><text x='450' y='42' fill='#0b4f8a' text-anchor='middle' font-weight='bold'>Langkah Menjernihkan Air Keruh</text><path d='M60 90 V440 L160 520 V565 M320 90 V440 L220 520 V565' fill='none' stroke='#333' stroke-width='4'/><g id='lapis-kerikil'><rect x='64' y='135' width='252' height='80' fill='#c9c9c9'/><text x='190' y='184' text-anchor='middle'>Kerikil</text></g><g id='lapis-pasir-kasar'><rect x='64' y='215' width='252' height='75' fill='#d9b77a'/><text x='190' y='261' text-anchor='middle'>Pasir kasar</text></g><g id='lapis-pasir-halus'><rect x='64' y='290' width='252' height='75' fill='#f1ddaa'/><text x='190' y='336' text-anchor='middle'>Pasir halus</text></g><g id='lapis-arang'><rect x='64' y='365' width='252' height='75' fill='#333333'/><text x='190' y='411' fill='#fff' text-anchor='middle'>Arang</text></g><g id='lapis-kain'><rect x='160' y='522' width='60' height='26' fill='#f4a7a7'/><text x='238' y='542'>Kain</text></g><g id='wadah'><path d='M100 590 V660 H280 V590' fill='#e3f2fd' stroke='#333' stroke-width='4'/><text x='190' y='700' text-anchor='middle'>Wadah</text></g><g id='langkah-1'><rect x='390' y='75' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='120' r='27' fill='#0b4f8a'/><text x='436' y='129' fill='#fff' text-anchor='middle' font-weight='bold'>1</text><text x='482' y='113'>Potong dasar botol,</text><text x='482' y='145'>lalu balikkan.</text></g><g id='langkah-2'><rect x='390' y='180' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='225' r='27' fill='#0b4f8a'/><text x='436' y='234' fill='#fff' text-anchor='middle' font-weight='bold'>2</text><text x='482' y='218'>Cuci kerikil</text><text x='482' y='250'>dan pasir.</text></g><g id='langkah-3'><rect x='390' y='285' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='330' r='27' fill='#0b4f8a'/><text x='436' y='339' fill='#fff' text-anchor='middle' font-weight='bold'>3</text><text x='482' y='323'>Ikat kain di mulut botol,</text><text x='482' y='355'>lalu susun lapisan.</text></g><g id='langkah-4'><rect x='390' y='390' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='435' r='27' fill='#0b4f8a'/><text x='436' y='444' fill='#fff' text-anchor='middle' font-weight='bold'>4</text><text x='482' y='428'>Bilas saringan</text><text x='482' y='460'>dengan air bersih.</text></g><g id='langkah-5'><rect x='390' y='495' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='540' r='27' fill='#0b4f8a'/><text x='436' y='549' fill='#fff' text-anchor='middle' font-weight='bold'>5</text><text x='482' y='533'>Tuang air keruh</text><text x='482' y='565'>sedikit demi sedikit.</text></g><g id='langkah-6'><rect x='390' y='600' width='490' height='90' rx='14' fill='#eef6ff' stroke='#0b4f8a' stroke-width='2'/><circle cx='436' cy='645' r='27' fill='#0b4f8a'/><text x='436' y='654' fill='#fff' text-anchor='middle' font-weight='bold'>6</text><text x='482' y='638'>Rebus air saringan</text><text x='482' y='670'>sebelum diminum.</text></g></svg>",
+    "lebar": 1,
+    "teks_gambar": [
+     "Langkah Menjernihkan Air Keruh",
+     "Lapisan dari atas: Kerikil, Pasir kasar, Pasir halus, Arang; Kain di mulut botol; Wadah",
+     "1. Potong dasar botol, lalu balikkan.",
+     "2. Cuci kerikil dan pasir.",
+     "3. Ikat kain di mulut botol, lalu susun lapisan.",
+     "4. Bilas saringan dengan air bersih.",
+     "5. Tuang air keruh sedikit demi sedikit.",
+     "6. Rebus air saringan sebelum diminum."
+    ]
+   }
+  ],
+  "pertanyaan": "Manakah pernyataan yang sesuai dengan bacaan? Pilih semua jawaban yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kerikil dan pasir perlu dicuci sebelum saringan digunakan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Kerikil dimasukkan paling awal ke dalam botol."
+   },
+   {
+    "huruf": "C",
+    "teks": "Botol disiapkan dengan memotong bagian mulutnya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Arang membantu mengurangi bau dan warna air."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal Nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca soalnya dulu",
+    "narasi": "Pembahasan soal nomor empat.",
+    "butir": [
+     {
+      "narasi": "",
+      "jeda": 5
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami Soal",
+    "langkah": "Pahami",
+    "ringkas": "Cari informasi tersurat",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Kita diminta memilih semua pernyataan yang sesuai bacaan. Jawaban benar bisa lebih dari satu.",
+      "tanda": [
+       {
+        "kutip": "Pilih semua jawaban yang benar",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "Sesuai = tertulis di bacaan"
+      ]
+     },
+     {
+      "narasi": "Informasinya tersurat. Jadi, kita cari kalimat buktinya, lalu cocokkan kata demi kata."
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi A",
+    "langkah": "A",
+    "ringkas": "A benar",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah kerikil dan pasir perlu dicuci dulu?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Di paragraf kedua, langkah kedua meminta kita mencuci kerikil dan pasir. Gambar juga menunjukkan hal yang sama.",
+      "tanda": [
+       {
+        "kutip": "cuci kerikil dan pasir sampai air cuciannya tidak lagi keruh",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "svg": "langkah-2",
+        "alat": "sorot",
+        "label": "GAMBAR"
+       }
+      ],
+      "tulis": [
+       "A: dicuci dulu → ada di teks"
+      ]
+     },
+     {
+      "narasi": "Pernyataan A sesuai dengan bacaan. Jadi, A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Sesuai langkah kedua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi B",
+    "langkah": "B",
+    "ringkas": "Urutan terbalik",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kerikil dimasukkan paling awal?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat urutannya. Arang masuk lebih dulu, sedangkan kerikil masuk paling akhir.",
+      "tanda": [
+       {
+        "kutip": "yaitu arang yang sudah ditumbuk, pasir halus, pasir kasar, lalu kerikil",
+        "alat": "stabilo",
+        "label": "URUTAN"
+       },
+       {
+        "svg": "lapis-kerikil",
+        "alat": "sorot",
+        "label": "PALING ATAS"
+       }
+      ],
+      "tulis": [
+       "arang → pasir halus → pasir kasar → kerikil"
+      ]
+     },
+     {
+      "narasi": "Urutannya tertukar. Jadi, B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Kerikil masuk terakhir"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi C",
+    "langkah": "C",
+    "ringkas": "Bagian tertukar",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah yang dipotong bagian mulut botol?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bacaan menyebut bagian dasar botol yang dipotong. Mulut botol justru dipakai untuk mengikat kain.",
+      "tanda": [
+       {
+        "kutip": "potong bagian dasar botol",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "svg": "langkah-1",
+        "alat": "sorot",
+        "label": "GAMBAR"
+       }
+      ],
+      "tulis": [
+       "dipotong: dasar, bukan mulut"
+      ]
+     },
+     {
+      "narasi": "Bagian botolnya tertukar. Jadi, C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Yang dipotong dasar botol"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi D",
+    "langkah": "D",
+    "ringkas": "D benar",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah arang membantu mengurangi bau dan warna air?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalimat terakhir paragraf ketiga menyatakan hal itu dengan jelas.",
+      "tanda": [
+       {
+        "kutip": "Arang membantu mengurangi bau dan warna air.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "svg": "lapis-arang",
+        "alat": "sorot",
+        "label": "ARANG"
+       }
+      ],
+      "tulis": [
+       "arang → kurangi bau dan warna"
+      ]
+     },
+     {
+      "narasi": "Pernyataan D sesuai dengan bacaan. Jadi, D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Tertulis di paragraf ketiga"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek urutan dan bagian",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jangan memilih hanya karena kata pada opsi ada di bacaan. Urutan dan bagian bendanya juga harus tepat.",
+      "tulis": [
+       {
+        "teks": "✗ Ada kata \"kerikil\" → langsung benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek urutan dan bagiannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "A dan D",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jadi, jawabannya A dan D.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "hijau"
+       },
+       "Konsep: informasi tersurat",
+       "Tips: cocokkan setiap detail"
+      ],
+      "reaksi": "senang"
+     }
+    ]
+   }
+  ]
+ }
+}

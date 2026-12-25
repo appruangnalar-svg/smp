@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-28",
  "paket": 1,
  "mapel": "Matematika",
@@ -18,7 +18,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" fill=\"#fff\"/><g id=\"tabel\"><g id=\"kepala\"><rect x=\"60\" y=\"20\" width=\"240\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"20\" width=\"240\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"59\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Nomor Kartu</text><text x=\"420\" y=\"59\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Banyak Kartu</text></g><g id=\"baris-1\"><rect x=\"60\" y=\"80\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"80\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"114\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"420\" y=\"114\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text></g><g id=\"baris-2\"><rect x=\"60\" y=\"130\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"130\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"164\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">2</text><text x=\"420\" y=\"164\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">5</text></g><g id=\"baris-3\"><rect x=\"60\" y=\"180\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"180\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"214\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"420\" y=\"214\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"baris-4\"><rect x=\"60\" y=\"230\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"230\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"264\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text><text x=\"420\" y=\"264\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">8</text></g></g></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 300\"><rect width=\"600\" height=\"300\" fill=\"#fff\"/><g id=\"tabel\"><g id=\"kepala\"><rect x=\"60\" y=\"20\" width=\"240\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"20\" width=\"240\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"59\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Nomor Kartu</text><text x=\"420\" y=\"59\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Banyak Kartu</text></g><g id=\"baris-1\"><rect x=\"60\" y=\"80\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"80\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"114\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">1</text><text id=\"kartu-1\" x=\"420\" y=\"114\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text></g><g id=\"baris-2\"><rect x=\"60\" y=\"130\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"130\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"164\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">2</text><text id=\"kartu-2\" x=\"420\" y=\"164\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">5</text></g><g id=\"baris-3\"><rect x=\"60\" y=\"180\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"180\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"214\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">3</text><text id=\"kartu-3\" x=\"420\" y=\"214\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">6</text></g><g id=\"baris-4\"><rect x=\"60\" y=\"230\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><rect x=\"300\" y=\"230\" width=\"240\" height=\"50\" fill=\"#fff\" stroke=\"#1E3A8A\" stroke-width=\"2\"/><text x=\"180\" y=\"264\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text><text id=\"kartu-4\" x=\"420\" y=\"264\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">8</text></g></g></svg>",
     "lebar": 0.6
    },
    {
@@ -80,40 +80,16 @@
         "alat": "garis",
         "label": "DITANYA"
        }
-      ],
-      "tulis": [
-       "genap: nomor 2 dan 4"
       ]
      },
      {
-      "narasi": "Kartu nomor dua ada lima. Kartu nomor empat ada delapan. Jadi, kartu genap mula-mula ada tiga belas.",
-      "tanda": [
-       {
-        "svg": "baris-2",
-        "alat": "stabilo",
-        "label": "DATA"
-       },
-       {
-        "svg": "baris-4",
-        "alat": "stabilo",
-        "label": "DATA"
-       }
-      ],
-      "tulis": [
-       "genap awal: 5 + 8 = 13"
-      ]
-     },
-     {
-      "narasi": "Seluruh kartu ada empat tambah lima tambah enam tambah delapan, yaitu dua puluh tiga kartu.",
+      "narasi": "Tabel menunjukkan banyak kartu untuk setiap nomor.",
       "tanda": [
        {
         "svg": "tabel",
         "alat": "sorot",
-        "label": "SEMUA KARTU"
+        "label": "ISI KOTAK"
        }
-      ],
-      "tulis": [
-       "total awal: 4 + 5 + 6 + 8 = 23"
       ]
      },
      {
@@ -129,11 +105,14 @@
         "alat": "garis",
         "label": "SYARAT"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Karena tidak dikembalikan, isi kotak berubah. Kartu yang tersisa menjadi lebih sedikit.",
       "tulis": [
        {
-        "teks": "diambil: nomor 2, 3, 4 (2 kartu genap)",
-        "warna": "merah"
+        "label": "Catatan",
+        "teks": "tanpa pengembalian = isi kotak berkurang"
        }
       ]
      }
@@ -141,29 +120,401 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung sisa",
+    "judul": "Seluruh kartu",
     "langkah": "Hitung",
-    "ringkas": "Kurangi dulu",
-    "narasi": "Kita hitung isi kotak saat pengambilan terakhir.",
+    "ringkas": "Hitung semua kartu",
+    "narasi": "Pertama, kita hitung seluruh kartu yang tersisa di kotak.",
     "butir": [
      {
-      "narasi": "Sisa seluruh kartu: dua puluh tiga dikurang tiga, sama dengan dua puluh.",
-      "tulis": [
-       "sisa kartu: 23 − 3 = 20"
-      ]
-     },
-     {
-      "narasi": "Kartu genap yang terambil hanya dua, yaitu nomor dua dan nomor empat. Sisa kartu genap: tiga belas dikurang dua, sama dengan sebelas.",
-      "tulis": [
-       "sisa genap: 13 − 2 = 11"
-      ]
-     },
-     {
-      "narasi": "Peluang mendapat kartu genap: sebelas dibagi dua puluh.",
+      "narasi": "Kita tulis dulu data dari tabel. Nomor satu ada empat kartu, nomor dua ada lima, dan nomor tiga ada enam.",
+      "tanda": [
+       {
+        "svg": "kartu-1",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "svg": "kartu-2",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "svg": "kartu-3",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
       "tulis": [
        {
+        "label": "Diketahui",
+        "teks": "nomor 1 → 4 ; nomor 2 → 5 ; nomor 3 → 6",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "kartu-1"
+         },
+         {
+          "angka": "5",
+          "svg": "kartu-2"
+         },
+         {
+          "angka": "6",
+          "svg": "kartu-3"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Nomor empat ada delapan kartu. Frans sudah mengambil tiga kartu.",
+      "tanda": [
+       {
+        "svg": "kartu-4",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "mengambil 3 kartu",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "nomor 4 → 8 ; terambil = 3",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "kartu-4"
+         },
+         {
+          "angka": "3",
+          "kutip": "mengambil 3 kartu"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d5",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa kartu yang tersisa di kotak?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa kartu = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan empat, lima, dan enam. Hasilnya lima belas.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "4 + 5 + 6 = 15",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan kartu nomor empat, yaitu delapan. Seluruh kartu mula-mula ada dua puluh tiga.",
+      "tulis": [
+       {
+        "label": "② Semua",
+        "teks": "15 + 8 = 23",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "23",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kurangi kartu yang sudah diambil. Dua puluh tiga dikurang tiga, sisanya dua puluh.",
+      "tulis": [
+       {
+        "label": "③ Sisa",
+        "teks": "23 − 3 = 20",
+        "dari": [
+         {
+          "angka": "23",
+          "hasil": "h2"
+         },
+         {
+          "angka": "3",
+          "hasil": "d5"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, saat pengambilan terakhir, kotak berisi dua puluh kartu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa kartu = 20",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kartu genap",
+    "langkah": "Hitung",
+    "ringkas": "Hitung kartu genap",
+    "narasi": "Kedua, kita hitung kartu genap yang tersisa.",
+    "butir": [
+     {
+      "narasi": "Kita tulis data kartu genap dari tabel. Nomor dua ada lima kartu, nomor empat ada delapan kartu.",
+      "tanda": [
+       {
+        "svg": "kartu-2",
+        "alat": "stabilo",
+        "label": "GENAP"
+       },
+       {
+        "svg": "kartu-4",
+        "alat": "stabilo",
+        "label": "GENAP"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "nomor 2 → 5 ; nomor 4 → 8",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "kartu-2"
+         },
+         {
+          "angka": "8",
+          "svg": "kartu-4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, sekarang kotak berisi dua puluh kartu.",
+      "tulis": [
+       {
+        "teks": "sisa kartu = 20",
+        "hasil": {
+         "angka": "20",
+         "id": "e3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dari kartu yang diambil, yang genap hanya nomor dua dan nomor empat. Jadi genap yang terambil ada dua.",
+      "tanda": [
+       {
+        "kutip": "kartu bernomor 2, 3, dan 4",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "genap terambil = 2",
+        "hasil": {
+         "angka": "2",
+         "id": "e4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang mendapat kartu genap.",
+      "tanda": [
+       {
+        "kutip": "kartu bernomor genap",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "P(genap) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang adalah banyak kartu genap dibagi banyak seluruh kartu.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "P = banyak genap : banyak kartu"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kartu genap mula-mula, lima tambah delapan, sama dengan tiga belas.",
+      "tulis": [
+       {
+        "label": "① Genap awal",
+        "teks": "5 + 8 = 13",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "e1"
+         },
+         {
+          "angka": "8",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dua kartu genap sudah terambil. Tiga belas dikurang dua, sisanya sebelas.",
+      "tulis": [
+       {
+        "label": "② Sisa genap",
+        "teks": "13 − 2 = 11",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "g1"
+         },
+         {
+          "angka": "2",
+          "hasil": "e4"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "g2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: masukkan angkanya ke rumus. Sebelas dibagi dua puluh.",
+      "tulis": [
+       {
+        "label": "③ Ganti",
+        "teks": "P = 11 : 20",
+        "dari": [
+         {
+          "angka": "11",
+          "hasil": "g2"
+         },
+         {
+          "angka": "20",
+          "hasil": "e3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, peluang mendapat kartu genap adalah sebelas per dua puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
         "teks": "P(genap) = 11/20",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "11",
+          "hasil": "g2"
+         },
+         {
+          "angka": "20",
+          "hasil": "e3"
+         }
+        ]
        }
       ]
      }

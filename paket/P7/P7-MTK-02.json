@@ -1,0 +1,597 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-02",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 2,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Jadwal Bus Wisata",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jadwal Bus Wisata"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Galih dari Purwokerto dan Anisa dari Serang berlibur di sebuah kota wisata. Empat bus wisata berangkat dari terminal yang sama. Selang waktu keberangkatan tiap bus selalu tetap, seperti pada infografis berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 290' font-family='Arial, Helvetica, sans-serif'><rect id='semua-bus' width='900' height='290' rx='18' fill='#F1F5F9'/><g id='bus-merah'><rect x='16' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#DC2626' stroke-width='3'/><rect x='46' y='40' width='148' height='78' rx='12' fill='#DC2626'/><rect x='58' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='90' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='122' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='158' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='78' cy='120' r='15' fill='#1E293B'/><circle cx='78' cy='120' r='6' fill='#CBD5E1'/><circle cx='162' cy='120' r='15' fill='#1E293B'/><circle cx='162' cy='120' r='6' fill='#CBD5E1'/><text x='120' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Merah</text><text x='120' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-merah' x='120' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#DC2626'>12 menit</text></g><g id='bus-biru'><rect x='236' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#1D4ED8' stroke-width='3'/><rect x='266' y='40' width='148' height='78' rx='12' fill='#1D4ED8'/><rect x='278' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='310' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='342' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='378' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='298' cy='120' r='15' fill='#1E293B'/><circle cx='298' cy='120' r='6' fill='#CBD5E1'/><circle cx='382' cy='120' r='15' fill='#1E293B'/><circle cx='382' cy='120' r='6' fill='#CBD5E1'/><text x='340' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Biru</text><text x='340' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-biru' x='340' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#1D4ED8'>15 menit</text></g><g id='bus-hijau'><rect x='456' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#15803D' stroke-width='3'/><rect x='486' y='40' width='148' height='78' rx='12' fill='#15803D'/><rect x='498' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='530' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='562' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='598' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='518' cy='120' r='15' fill='#1E293B'/><circle cx='518' cy='120' r='6' fill='#CBD5E1'/><circle cx='602' cy='120' r='15' fill='#1E293B'/><circle cx='602' cy='120' r='6' fill='#CBD5E1'/><text x='560' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Hijau</text><text x='560' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-hijau' x='560' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#15803D'>20 menit</text></g><g id='bus-kuning'><rect x='676' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#CA8A04' stroke-width='3'/><rect x='706' y='40' width='148' height='78' rx='12' fill='#CA8A04'/><rect x='718' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='750' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='782' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='818' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='738' cy='120' r='15' fill='#1E293B'/><circle cx='738' cy='120' r='6' fill='#CBD5E1'/><circle cx='822' cy='120' r='15' fill='#1E293B'/><circle cx='822' cy='120' r='6' fill='#CBD5E1'/><text x='780' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Kuning</text><text x='780' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-kuning' x='780' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#CA8A04'>18 menit</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada pukul 07.00, keempat bus berangkat bersama untuk pertama kalinya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Galih ingin mengetahui kapan saja bus-bus itu berangkat bersama lagi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa tiba di terminal setelah pukul 07.41 dan sebelum pukul 07.47. Ia naik keberangkatan berikutnya dari salah satu bus. Anisa menunggu bus itu lebih dari 10 menit."
+   }
+  ],
+  "pertanyaan": "Pilih semua pernyataan yang benar!",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Keempat bus berangkat bersama lagi untuk pertama kali pada pukul 09.00."
+   },
+   {
+    "huruf": "B",
+    "teks": "Bus Merah dan Bus Biru berangkat bersama lagi untuk pertama kali pada pukul 08.00."
+   },
+   {
+    "huruf": "C",
+    "teks": "Bus Merah dan Bus Kuning berangkat bersama lagi untuk pertama kali pada pukul 07.36."
+   },
+   {
+    "huruf": "D",
+    "teks": "Bus Merah dan Bus Hijau berangkat bersama lagi untuk pertama kali pada pukul 07.32."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu soal dan infografisnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kapan bersama lagi?",
+    "langkah": "Pahami",
+    "ringkas": "Cari kelipatan yang sama",
+    "narasi": "Kita cari dulu data yang dipakai.",
+    "butir": [
+     {
+      "narasi": "Semua bus berangkat bersama pada pukul tujuh. Sesudah itu, setiap bus punya selang waktu sendiri.",
+      "tanda": [
+       {
+        "kutip": "Pada pukul 07.00, keempat bus berangkat bersama",
+        "alat": "stabilo",
+        "label": "MULAI"
+       },
+       {
+        "svg": "semua-bus",
+        "alat": "sorot",
+        "label": "SELANG WAKTU"
+       }
+      ]
+     },
+     {
+      "narasi": "Bus Merah berangkat pada menit ke dua belas, dua puluh empat, tiga puluh enam, dan seterusnya. Itu kelipatan dua belas.",
+      "tanda": [
+       {
+        "svg": "menit-merah",
+        "alat": "lingkar",
+        "label": "KELIPATAN 12"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Merah: 12, 24, 36, 48, 60, …",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "menit-merah"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua bus bersama lagi pada kelipatan yang sama. Yang pertama kali adalah kelipatan persekutuan terkecil, atau KPK.",
+      "tulis": [
+       {
+        "teks": "bersama lagi = KPK",
+        "label": "Kunci",
+        "gaya": "rumus"
+       }
+      ]
+     },
+     {
+      "narasi": "Cerita tentang Anisa tidak dipakai pada soal ini.",
+      "tanda": [
+       {
+        "kutip": "Anisa menunggu bus itu lebih dari 10 menit.",
+        "alat": "coret",
+        "label": "TIDAK DIPAKAI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Uraikan ke faktor prima",
+    "langkah": "Hitung",
+    "ringkas": "Pecah tiap selang waktu",
+    "narasi": "Kita uraikan keempat selang waktu menjadi faktor prima.",
+    "butir": [
+     {
+      "narasi": "Dua belas sama dengan dua pangkat dua kali tiga.",
+      "tanda": [
+       {
+        "svg": "menit-merah",
+        "alat": "lingkar",
+        "label": "MERAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "12 = 2² × 3",
+        "label": "Merah",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "menit-merah"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lima belas sama dengan tiga kali lima.",
+      "tanda": [
+       {
+        "svg": "menit-biru",
+        "alat": "lingkar",
+        "label": "BIRU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "15 = 3 × 5",
+        "label": "Biru",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "menit-biru"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh sama dengan dua pangkat dua kali lima.",
+      "tanda": [
+       {
+        "svg": "menit-hijau",
+        "alat": "lingkar",
+        "label": "HIJAU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "20 = 2² × 5",
+        "label": "Hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "svg": "menit-hijau"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan belas sama dengan dua kali tiga pangkat dua.",
+      "tanda": [
+       {
+        "svg": "menit-kuning",
+        "alat": "lingkar",
+        "label": "KUNING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "18 = 2 × 3²",
+        "label": "Kuning",
+        "dari": [
+         {
+          "angka": "18",
+          "svg": "menit-kuning"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: keempat bus",
+    "langkah": "A",
+    "ringkas": "KPK empat bilangan",
+    "narasi": "Kita mulai dari opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi A, keempat bus bersama lagi pukul sembilan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cari KPK dari dua belas, lima belas, dua puluh, dan delapan belas."
+     },
+     {
+      "narasi": "Ambil semua faktor dengan pangkat tertinggi, yaitu dua pangkat dua, tiga pangkat dua, dan lima.",
+      "tulis": [
+       {
+        "teks": "KPK = 2² × 3² × 5",
+        "label": "① Susun"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat kali sembilan kali lima sama dengan seratus delapan puluh menit.",
+      "tulis": [
+       {
+        "teks": "4 × 9 × 5 = 180",
+        "label": "② Hitung",
+        "hasil": {
+         "angka": "180",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus delapan puluh menit sama dengan tiga jam. Jadi mereka bersama lagi pukul sepuluh.",
+      "tulis": [
+       {
+        "teks": "180 menit = 3 jam → 10.00",
+        "label": "③ Pukul",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "h1"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Pukul sembilan baru seratus dua puluh menit. Bus Kuning tidak berangkat saat itu. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "KPK 180 menit → 10.00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: Merah dan Biru",
+    "langkah": "B",
+    "ringkas": "KPK 12 dan 15",
+    "narasi": "Lanjut ke opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi B, Bus Merah dan Bus Biru bersama lagi pukul delapan. Kita cari KPK dua belas dan lima belas.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Faktor dengan pangkat tertinggi adalah dua pangkat dua, tiga, dan lima. Hasilnya enam puluh.",
+      "gerak": {
+       "bentuk": "faktor",
+       "bil": [
+        [
+         12,
+         [
+          [
+           2,
+           2
+          ],
+          [
+           3,
+           1
+          ]
+         ]
+        ],
+        [
+         15,
+         [
+          [
+           3,
+           1
+          ],
+          [
+           5,
+           1
+          ]
+         ]
+        ]
+       ],
+       "ambil": "kpk",
+       "teks": "KPK = 2² × 3 × 5 = 60"
+      }
+     },
+     {
+      "narasi": "Enam puluh menit setelah pukul tujuh adalah pukul delapan.",
+      "tulis": [
+       {
+        "teks": "07.00 + 60 menit = 08.00",
+        "label": "Pukul",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan klaim. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "KPK 60 menit → 08.00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: Merah dan Kuning",
+    "langkah": "C",
+    "ringkas": "KPK 12 dan 18",
+    "narasi": "Sekarang opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi C, Bus Merah dan Bus Kuning bersama lagi pukul tujuh lewat tiga puluh enam menit.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cari KPK dua belas dan delapan belas."
+     },
+     {
+      "narasi": "Faktor dengan pangkat tertinggi adalah dua pangkat dua dan tiga pangkat dua. Hasilnya tiga puluh enam.",
+      "gerak": {
+       "bentuk": "faktor",
+       "bil": [
+        [
+         12,
+         [
+          [
+           2,
+           2
+          ],
+          [
+           3,
+           1
+          ]
+         ]
+        ],
+        [
+         18,
+         [
+          [
+           2,
+           1
+          ],
+          [
+           3,
+           2
+          ]
+         ]
+        ]
+       ],
+       "ambil": "kpk",
+       "teks": "KPK = 2² × 3² = 36"
+      }
+     },
+     {
+      "narasi": "Tiga puluh enam menit setelah pukul tujuh adalah pukul tujuh lewat tiga puluh enam menit.",
+      "tulis": [
+       {
+        "teks": "07.00 + 36 menit = 07.36",
+        "label": "Pukul",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan klaim. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "KPK 36 menit → 07.36"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: Merah dan Hijau",
+    "langkah": "D",
+    "ringkas": "KPK, bukan dijumlahkan",
+    "narasi": "Terakhir, opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim opsi D, Bus Merah dan Bus Hijau bersama lagi pukul tujuh lewat tiga puluh dua menit.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh dua itu dari dua belas ditambah dua puluh.",
+      "tulis": [
+       {
+        "teks": "12 + 20 = 32 → bukan KPK",
+        "label": "Cek",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "menit-merah"
+         },
+         {
+          "angka": "20",
+          "svg": "menit-hijau"
+         }
+        ],
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal pada menit ke tiga puluh dua, tidak satu pun dari kedua bus itu berangkat."
+     },
+     {
+      "narasi": "KPK dua belas dan dua puluh adalah empat kali tiga kali lima, yaitu enam puluh menit.",
+      "tulis": [
+       {
+        "teks": "4 × 3 × 5 = 60",
+        "label": "KPK"
+       }
+      ]
+     },
+     {
+      "narasi": "Seharusnya pukul delapan. Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "KPK 60 menit → 08.00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan dijumlah, jangan asal besar",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, kedua selang waktu dijumlahkan. Padahal yang dicari kelipatan yang sama.",
+      "tulis": [
+       {
+        "teks": "✗ 12 + 20 = 32 menit",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ KPK 12 dan 20 = 60 menit",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memakai seratus dua puluh menit untuk keempat bus. Seratus dua puluh tidak habis dibagi delapan belas.",
+      "tulis": [
+       {
+        "teks": "✗ 120 menit untuk keempat bus",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 180 habis dibagi 12, 15, 20, 18",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan C",
+    "narasi": "Jadi jawabannya B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya KPK. Tipsnya, kalau soal bertanya kapan bersama lagi, cari kelipatan persekutuan terkecil.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: kelipatan persekutuan terkecil",
+       {
+        "teks": "Tips: bersama lagi → cari KPK",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

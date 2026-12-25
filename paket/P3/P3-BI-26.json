@@ -1,0 +1,270 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-26",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 26,
+ "subelemen": "Menentukan prediksi cerita berdasarkan rangkaian peristiwa (pengandaian)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Si Pahit Lidah dan Sawah yang Membatu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Si Pahit Lidah dan Sawah yang Membatu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#FEF9C3\"/><rect y=\"230\" width=\"560\" height=\"70\" fill=\"#A16207\"/><g id=\"pondok\"><rect x=\"40\" y=\"150\" width=\"110\" height=\"80\" fill=\"#D6B47A\" stroke=\"#78350F\" stroke-width=\"4\"/><path d=\"M28,150 L95,95 L162,150z\" fill=\"#65A30D\" stroke=\"#3F6212\" stroke-width=\"4\"/><rect x=\"82\" y=\"180\" width=\"26\" height=\"50\" fill=\"#78350F\"/></g><g id=\"batu-batu\"><ellipse cx=\"240\" cy=\"215\" rx=\"34\" ry=\"22\" fill=\"#9CA3AF\" stroke=\"#374151\" stroke-width=\"4\"/><ellipse cx=\"305\" cy=\"222\" rx=\"28\" ry=\"18\" fill=\"#D1D5DB\" stroke=\"#374151\" stroke-width=\"4\"/><ellipse cx=\"270\" cy=\"190\" rx=\"24\" ry=\"16\" fill=\"#9CA3AF\" stroke=\"#374151\" stroke-width=\"4\"/></g><g id=\"padi-hijau\"><path d=\"M400,230 v-70 M430,230 v-85 M460,230 v-75 M490,230 v-80\" stroke=\"#15803D\" stroke-width=\"6\"/><ellipse cx=\"400\" cy=\"152\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"430\" cy=\"135\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"460\" cy=\"145\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"490\" cy=\"140\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu kala, di Sumatra Selatan, hiduplah seorang pemuda sakti bernama Serunting. Orang menjulukinya Si Pahit Lidah karena setiap ucapannya selalu menjadi kenyataan. Meski begitu, ia jarang berbicara kasar. Pada suatu siang yang terik, ia tiba di sebuah dusun setelah berjalan jauh. Dusun itu sepi karena para penduduk sedang bekerja. Perutnya sangat lapar. Ia melihat seorang petani sedang beristirahat di pondok dekat sawahnya yang menguning. \"Bolehkah saya meminta sedikit nasi, Pak?\" tanya Serunting dengan sopan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Petani itu menggeleng. \"Pergi sana! Nasi ini bukan untuk orang asing,\" katanya dengan ketus. Padahal, bakul nasinya masih penuh. Serunting terkejut dan sakit hati. Dalam amarahnya, ia berseru, \"Sawah ini lebih pantas menjadi batu!\" Seketika padi yang menguning itu berubah menjadi hamparan batu keras. Petani itu terduduk lemas. Ia menangis karena sawahnya satu-satunya telah rusak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melihat petani menangis, amarah Serunting mereda. Ia menyesal telah berkata tanpa berpikir. Ia berjanji tidak akan mengutuk lagi. Ia juga menjaga ucapannya agar hanya berisi kebaikan. Sejak hari itu, ia membantu petani mengolah tanah di samping sawah yang membatu. Hari demi hari, ia bekerja tanpa mengeluh. Dengan hati bersih, ia berdoa agar tanah itu subur. Beberapa bulan kemudian, padi hijau tumbuh di sana. Petani itu pun meminta maaf atas sikap kasarnya. Si Pahit Lidah tersenyum dan memaafkannya."
+   }
+  ],
+  "pertanyaan": "Apa yang terjadi jika petani memberi nasi kepada Serunting? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Sawah petani tetap berubah menjadi batu.",
+   "Serunting tidak akan menyesal telah berkata tanpa berpikir.",
+   "Serunting tetap dijuluki Si Pahit Lidah."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu ceritanya dan pertanyaan pengandaiannya.",
+    "butir": [
+     {
+      "jeda": 7,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pengandaian",
+    "langkah": "Pahami",
+    "ringkas": "Sebelum tetap, sesudah berubah",
+    "narasi": "Soal ini bertanya pengandaian. Kita tentukan dulu titik pengandaiannya.",
+    "butir": [
+     {
+      "narasi": "Titik pengandaiannya: petani menolak memberi nasi. Sekarang kita andaikan petani justru memberi nasi.",
+      "tanda": [
+       {
+        "kutip": "Petani itu menggeleng.",
+        "alat": "stabilo",
+        "label": "TITIK PENGANDAIAN"
+       }
+      ],
+      "tulis": [
+       "andai: petani MEMBERI nasi"
+      ]
+     },
+     {
+      "narasi": "Aturannya: peristiwa sebelum titik itu tetap terjadi. Hanya peristiwa sesudahnya yang bisa berubah.",
+      "tulis": [
+       {
+        "teks": "SEBELUM titik = tetap terjadi",
+        "warna": "biru"
+       },
+       {
+        "teks": "SESUDAH titik = bisa berubah",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai pengandaian itu. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai pengandaian",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Sawah tetap batu?",
+    "narasi": "Pernyataan satu: sawah petani tetap berubah menjadi batu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa penyebab sawah menjadi batu?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Penyebabnya amarah Serunting karena ditolak. Kalau petani memberi nasi, amarah itu tidak muncul. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "kutip": "Dalam amarahnya, ia berseru, \"Sawah ini lebih pantas menjadi batu!\"",
+        "alat": "stabilo",
+        "label": "SEBAB BATU"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "tanpa marah, sawah aman"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Menyesal?",
+    "narasi": "Pernyataan dua: Serunting tidak akan menyesal telah berkata tanpa berpikir.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa yang membuat Serunting menyesal?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia menyesal karena mengutuk dan melihat petani menangis. Tanpa kutukan, tidak ada yang disesali. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "kutip": "Ia menyesal telah berkata tanpa berpikir.",
+        "alat": "stabilo",
+        "label": "SEBAB SESAL"
+       },
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "tanpa kutukan, tak ada sesal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Julukan tetap?",
+    "narasi": "Pernyataan tiga: Serunting tetap dijuluki Si Pahit Lidah.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah julukan itu muncul sebelum atau sesudah penolakan petani?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelum. Julukan itu sudah ada sejak awal cerita, jauh sebelum penolakan, dan pengandaian tidak mengubahnya. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "kutip": "Orang menjulukinya Si Pahit Lidah karena setiap ucapannya selalu menjadi kenyataan.",
+        "alat": "stabilo",
+        "label": "TERJADI LEBIH DULU"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "julukan sudah ada sebelumnya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang lalu tetap terjadi",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Petani memberi nasi bukan berarti semuanya berubah. Julukan dan kesaktian Serunting sudah ada sebelum penolakan itu.",
+      "tulis": [
+       {
+        "teks": "✗ ada pengandaian → semua berubah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ yang sudah ada tetap ada",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tandai titik pengandaian",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan pengandaian. Tipsnya, tandai titik pengandaian, lalu pisahkan peristiwa sebelumnya yang tetap dan sesudahnya yang berubah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari pengandaian",
+       {
+        "teks": "Tips: sebelum titik tetap, sesudah berubah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

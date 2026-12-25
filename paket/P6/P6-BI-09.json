@@ -1,0 +1,399 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-09",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 9,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Menilai kesesuaian pendapat antarteks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Sesuai",
+  "Tidak Sesuai"
+ ],
+ "kunci": [
+  "Sesuai",
+  "Sesuai",
+  "Tidak Sesuai"
+ ],
+ "judul": "Sisa Makanan di Kantin Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Teks 1: Hasil Survei Sisa Makanan di Kantin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia Sekolah Sehat melakukan survei di sebuah SMP selama lima hari. Survei dilakukan di kantin yang melayani siswa kelas tujuh sampai kelas sembilan. Petugas mengamati piring siswa setelah jam makan siang. Sebanyak 200 siswa tercatat menyisakan makanan. Setiap siswa ditanya satu alasan utamanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasilnya, sayur menjadi makanan yang paling sering tersisa, disusul nasi, lauk, dan buah. Alasan siswa tampak pada diagram. Sebanyak 45 persen siswa menyisakan makanan karena porsinya terlalu banyak. Sebanyak 35 persen menyisakannya karena rasanya kurang disukai. Sisanya, 20 persen, sudah kenyang sebelum makanannya habis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia menilai sisa makanan di kantin masih perlu dikurangi. Namun, survei ini hanya mencatat penyebabnya. Survei ini belum menguji cara untuk mengatasinya. Hasil survei akan disampaikan kepada kepala sekolah dan petugas kantin agar dapat dibahas bersama. Panitia berharap temuan ini menjadi bahan perbaikan layanan kantin."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 540' font-family='Arial, Helvetica, sans-serif' font-size='26'><rect width='900' height='540' fill='#fff'/><text x='450' y='40' fill='#0b4f8a' text-anchor='middle' font-weight='bold'>Alasan Siswa Menyisakan Makanan</text><text x='450' y='80' fill='#333' text-anchor='middle'>Dasar: 200 siswa, satu alasan utama</text><g id='batang-porsi'><text x='40' y='138' fill='#111' text-anchor='start'>Porsi terlalu banyak</text><rect x='40' y='150' width='720' height='56' fill='#0b4f8a'/><text x='746' y='189' fill='#fff' text-anchor='end' font-weight='bold'>45%</text></g><g id='batang-rasa'><text x='40' y='258' fill='#111' text-anchor='start'>Rasa kurang disukai</text><rect x='40' y='270' width='560' height='56' fill='#2a7ab0'/><text x='586' y='309' fill='#fff' text-anchor='end' font-weight='bold'>35%</text></g><g id='batang-kenyang'><text x='40' y='378' fill='#111' text-anchor='start'>Sudah kenyang</text><rect x='40' y='390' width='320' height='56' fill='#3f7d2a'/><text x='346' y='429' fill='#fff' text-anchor='end' font-weight='bold'>20%</text></g><text x='40' y='510' fill='#333' text-anchor='start'>Sumber: Panitia Sekolah Sehat</text></svg>",
+    "lebar": 1,
+    "teks_gambar": [
+     "Alasan Siswa Menyisakan Makanan",
+     "Dasar: 200 siswa, satu alasan utama",
+     "Porsi terlalu banyak: 45%",
+     "Rasa kurang disukai: 35%",
+     "Sudah kenyang: 20%",
+     "Sumber: Panitia Sekolah Sehat"
+    ]
+   },
+   {
+    "tipe": "judul",
+    "teks": "Teks 2: Kiat Mengurangi Sisa Makanan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sisa makanan bukan hanya sampah. Sisa makanan juga menumpuk di tempat sampah sekolah setiap hari. Makanan yang terbuang berarti uang, tenaga, dan air yang ikut terbuang. Di kantin sekolah, masih banyak piring berisi makanan setelah jam istirahat. Mari kita mulai dari piring sendiri. Berikut tiga kiat yang mudah dicoba."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, ambil porsi kecil terlebih dahulu. Jika masih lapar, kita dapat menambah. Kedua, cicipi menu yang kurang disukai dalam jumlah sedikit. Sampaikan masukan kepada petugas kantin agar rasanya dapat diperbaiki. Ketiga, kurangi jajanan sebelum jam makan siang supaya perut tidak terlalu cepat kenyang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kiat ini tidak sulit. Namun, kiat ini perlu dilakukan oleh banyak siswa secara terus-menerus. Dengan begitu, kantin sekolah dapat menjadi tempat makan yang bersih dan hemat. Setiap piring yang bersih adalah langkah kecil untuk menjaga lingkungan."
+   }
+  ],
+  "pertanyaan": "Tiga siswa memberi pendapat setelah membaca kedua teks. Tentukan apakah setiap pendapat sesuai dengan isi Teks 1 dan Teks 2!",
+  "pernyataan": [
+   "Rani: “Aku sering sudah kenyang sebelum makananku habis. Alasanku ada dalam survei, dan kiat mengurangi jajanan sebelum makan siang cocok untukku.”",
+   "Bayu: “Siswa yang menyisakan makanan karena rasa kurang disukai atau karena kenyang jumlahnya lebih banyak daripada yang karena porsi terlalu banyak.”",
+   "Salsa: “Survei pada Teks 1 membuktikan bahwa kiat pada Teks 2 pasti berhasil mengurangi sisa makanan.”"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal Nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca soalnya dulu",
+    "narasi": "Pembahasan soal nomor sembilan.",
+    "butir": [
+     {
+      "narasi": "",
+      "jeda": 5
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami Soal",
+    "langkah": "Pahami",
+    "ringkas": "Nilai tiga pendapat",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Kita menilai pendapat tiga siswa. Sesuai berarti didukung kedua teks. Tidak sesuai berarti bertentangan atau belum terbukti.",
+      "tanda": [
+       {
+        "kutip": "sesuai dengan isi Teks 1 dan Teks 2",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "SESUAI = didukung kedua teks",
+       "TIDAK SESUAI = bertentangan / belum terbukti"
+      ]
+     },
+     {
+      "narasi": "Pendapat bisa berupa pengalaman, hitungan, atau kesimpulan. Kita periksa satu per satu dan waspada pada kata yang terlalu kuat."
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Gabungkan Data",
+    "langkah": "Hitung",
+    "ringkas": "Gabung dua alasan",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Setiap siswa hanya memilih satu alasan, jadi persentase boleh dijumlahkan.",
+      "tanda": [
+       {
+        "kutip": "Setiap siswa ditanya satu alasan utamanya.",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Gabungkan alasan rasa dan alasan kenyang.",
+      "tanda": [
+       {
+        "svg": "batang-rasa",
+        "alat": "sorot",
+        "label": "RASA"
+       },
+       {
+        "svg": "batang-kenyang",
+        "alat": "sorot",
+        "label": "KENYANG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Gabung",
+        "teks": "35% + 20% = 55%",
+        "dari": [
+         {
+          "angka": "35",
+          "svg": "batang-rasa"
+         },
+         {
+          "angka": "20",
+          "svg": "batang-kenyang"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang bandingkan dengan alasan porsi terlalu banyak. Lima puluh lima persen lebih besar daripada empat puluh lima persen.",
+      "tanda": [
+       {
+        "svg": "batang-porsi",
+        "alat": "sorot",
+        "label": "PORSI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "55% > 45%",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "h1"
+         },
+         {
+          "angka": "45",
+          "svg": "batang-porsi"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Pernyataan 1",
+    "langkah": "1",
+    "ringkas": "Kenyang dan jajanan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah alasan kenyang ada di survei, dan kiat jajanan cocok untuk Rani?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Survei mencatat siswa yang sudah kenyang sebelum makanannya habis. Teks dua menyarankan mengurangi jajanan agar perut tidak cepat kenyang.",
+      "tanda": [
+       {
+        "kutip": "sudah kenyang sebelum makanannya habis",
+        "alat": "stabilo",
+        "label": "SURVEI"
+       },
+       {
+        "kutip": "kurangi jajanan sebelum jam makan siang",
+        "alat": "stabilo",
+        "label": "KIAT"
+       }
+      ],
+      "tulis": [
+       "kenyang → ada di survei",
+       "jajanan dikurangi → kiat Teks 2"
+      ]
+     },
+     {
+      "narasi": "Pendapat Rani didukung kedua teks. Jadi, pernyataan satu sesuai.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Sesuai",
+        "catatan": "Didukung kedua teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Pernyataan 2",
+    "langkah": "2",
+    "ringkas": "Gabungan alasan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah alasan rasa dan kenyang jika digabung lebih banyak daripada alasan porsi?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil hitungan tadi menunjukkan gabungan rasa dan kenyang lebih besar daripada porsi. Jadi, pendapat Bayu cocok dengan data survei.",
+      "tanda": [
+       {
+        "svg": "batang-rasa",
+        "alat": "sorot",
+        "label": "RASA"
+       },
+       {
+        "svg": "batang-kenyang",
+        "alat": "sorot",
+        "label": "KENYANG"
+       },
+       {
+        "svg": "batang-porsi",
+        "alat": "sorot",
+        "label": "PORSI"
+       }
+      ],
+      "tulis": [
+       "rasa + kenyang > porsi"
+      ]
+     },
+     {
+      "narasi": "Pendapat Bayu sesuai dengan data. Jadi, pernyataan dua sesuai.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Sesuai",
+        "catatan": "Gabungan lebih banyak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Pernyataan 3",
+    "langkah": "3",
+    "ringkas": "Kata terlalu kuat",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah survei membuktikan kiat Teks dua pasti berhasil?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu menyatakan survei hanya mencatat penyebab dan belum menguji cara mengatasinya. Jadi, kata membuktikan dan pasti tidak didukung.",
+      "tanda": [
+       {
+        "kutip": "Survei ini belum menguji cara untuk mengatasinya.",
+        "alat": "stabilo",
+        "label": "BELUM DIUJI"
+       },
+       {
+        "kutip": "pasti berhasil mengurangi sisa makanan",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ],
+      "tulis": [
+       "survei = catat penyebab",
+       "kiat belum diuji"
+      ]
+     },
+     {
+      "narasi": "Pendapat Salsa melampaui isi teks. Jadi, pernyataan tiga tidak sesuai.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Sesuai",
+        "catatan": "Survei belum menguji kiat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Waspada kata kuat",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Kata yang terlalu kuat, seperti membuktikan dan pasti, perlu dicurigai. Cek apakah teks benar-benar menyatakannya.",
+      "tulis": [
+       {
+        "teks": "✗ Terdengar masuk akal → Sesuai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek bukti di kedua teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sesuai, Sesuai, Tidak Sesuai",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jadi, urutannya Sesuai, Sesuai, Tidak Sesuai.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Sesuai, Sesuai, Tidak Sesuai",
+        "warna": "hijau"
+       },
+       "Konsep: menilai kesesuaian isi",
+       "Tips: curigai kata pasti dan membuktikan"
+      ],
+      "reaksi": "senang"
+     }
+    ]
+   }
+  ]
+ }
+}

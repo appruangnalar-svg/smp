@@ -1,0 +1,218 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-BAND-1",
+ "materi": "BIL-BAND",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Membandingkan Bilangan",
+ "sub": "samakan bentuknya dulu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membandingkan Bilangan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pecahan, desimal, dan persen lebih mudah dibandingkan kalau bentuknya sama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: urutkan dari yang terkecil."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "0,6 ;  5/8 ;  58%"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Membandingkan bilangan",
+    "langkah": "Mulai",
+    "ringkas": "Samakan bentuk dulu",
+    "narasi": "Mana lebih besar, sepertiga atau seperempat? Jangan tertipu angkanya.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Potongannya makin kecil",
+    "narasi": "Kita gambar dulu.",
+    "butir": [
+     {
+      "narasi": "Sepertiga artinya satu dari tiga bagian. Seperempat, satu dari empat bagian.",
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Makin banyak potongannya, makin kecil tiap bagiannya. Jadi sepertiga lebih besar dari seperempat.",
+      "tulis": [
+       {
+        "teks": "1/3 > 1/4",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pecahan",
+       "data": [
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Untuk desimal, samakan banyak angka di belakang koma. Nol koma tiga sama dengan nol koma tiga puluh, lebih besar dari nol koma dua puluh lima.",
+      "tulis": [
+       {
+        "teks": "0,3 = 0,30"
+       },
+       {
+        "teks": "0,30 > 0,25",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "0,6 ; 5/8 ; 58%",
+    "narasi": "Sekarang kita urutkan.",
+    "butir": [
+     {
+      "narasi": "Ubah semuanya ke desimal. Nol koma enam jadi nol koma enam ratus.",
+      "tulis": [
+       {
+        "teks": "0,6 = 0,600",
+        "label": "① Desimal",
+        "dari": [
+         {
+          "angka": "0,6",
+          "kutip": "0,6"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lima per delapan, lima dibagi delapan, sama dengan nol koma enam dua lima.",
+      "tulis": [
+       {
+        "teks": "5/8 = 0,625",
+        "label": "② Pecahan"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh delapan persen sama dengan nol koma lima delapan.",
+      "tulis": [
+       {
+        "teks": "58% = 0,580",
+        "label": "③ Persen",
+        "dari": [
+         {
+          "angka": "58%",
+          "kutip": "58%"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi urutannya: lima puluh delapan persen, nol koma enam, lalu lima per delapan.",
+      "tulis": [
+       {
+        "teks": "58% < 0,6 < 5/8",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Banyak angka ≠ besar",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira nol koma dua lima lebih besar karena angkanya lebih banyak.",
+      "tulis": [
+       {
+        "teks": "✗ 0,25 > 0,3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 0,25 < 0,30",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira seperempat lebih besar karena empat lebih dari tiga.",
+      "tulis": [
+       {
+        "teks": "✗ 1/4 > 1/3",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Satu bentuk, baru bandingkan",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Ubah semua ke bentuk yang sama, samakan angka di belakang koma, baru bandingkan.",
+      "tulis": [
+       {
+        "teks": "semua jadi desimal",
+        "warna": "biru"
+       },
+       {
+        "teks": "samakan angka di belakang koma",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

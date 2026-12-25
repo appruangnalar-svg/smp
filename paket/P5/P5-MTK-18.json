@@ -1,0 +1,457 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-18",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 18,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Sudut di Antara Rel dan Jalan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ujang tinggal di Garut. Ia menggambar denah dua rel kereta yang lurus dan sejajar, yaitu rel utara dan rel selatan. Dua jalan lurus berpotongan di titik C pada rel utara. Kedua jalan itu memotong rel selatan di titik A dan titik B."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 560\"><polygon id=\"segitiga-abc\" points=\"430,130 195.6,430 589.5,430\" fill=\"#eaf2fb\"/><line id=\"rel-utara\" x1=\"40\" y1=\"130\" x2=\"860\" y2=\"130\" stroke=\"#333\" stroke-width=\"6\"/><line id=\"rel-selatan\" x1=\"40\" y1=\"430\" x2=\"860\" y2=\"430\" stroke=\"#333\" stroke-width=\"6\"/><line id=\"jalan-satu\" x1=\"479.3\" y1=\"67\" x2=\"146.3\" y2=\"493\" stroke=\"#2471a3\" stroke-width=\"5\"/><line id=\"jalan-dua\" x1=\"397.1\" y1=\"68.2\" x2=\"627.1\" y2=\"500.6\" stroke=\"#2471a3\" stroke-width=\"5\"/><text x=\"770\" y=\"112\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">rel utara</text><text x=\"770\" y=\"465\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">rel selatan</text><text x=\"130\" y=\"530\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">jalan pertama</text><text x=\"660\" y=\"540\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">jalan kedua</text><g id=\"sudut-c-luar\"><path d=\"M 375 130 A 55 55 0 0 0 396.1 173.3\" fill=\"none\" stroke=\"#d35400\" stroke-width=\"4\"/><text x=\"345\" y=\"180\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">52°</text></g><g id=\"sudut-b-luar\"><path d=\"M 634.5 430 A 45 45 0 0 0 568.4 390.3\" fill=\"none\" stroke=\"#d35400\" stroke-width=\"4\"/><text x=\"638\" y=\"374\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">118°</text></g><g id=\"sudut-tanya\"><path d=\"M 402.3 165.5 A 45 45 0 0 0 451.1 169.7\" fill=\"none\" stroke=\"#d35400\" stroke-width=\"4\"/><text x=\"425\" y=\"215\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">?</text></g><g id=\"titik-a\"><circle cx=\"195.6\" cy=\"430\" r=\"6\" fill=\"#111\"/><text x=\"218\" y=\"466\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">A</text></g><g id=\"titik-b\"><circle cx=\"589.5\" cy=\"430\" r=\"6\" fill=\"#111\"/><text x=\"566\" y=\"466\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">B</text></g><g id=\"titik-c\"><circle cx=\"430\" cy=\"130\" r=\"6\" fill=\"#111\"/><text x=\"434\" y=\"92\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111\" text-anchor=\"middle\">C</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sudut antara rel utara dan jalan pertama di titik C adalah 52°. Sudut antara rel selatan dan jalan kedua di titik B adalah 118°. Letak kedua sudut itu tampak pada gambar."
+   }
+  ],
+  "pertanyaan": "Besar sudut ACB adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "66°"
+   },
+   {
+    "huruf": "B",
+    "teks": "62°"
+   },
+   {
+    "huruf": "C",
+    "teks": "52°"
+   },
+   {
+    "huruf": "D",
+    "teks": "114°"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu soal dan gambarnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali gambarnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua rel sejajar, satu segitiga",
+    "narasi": "Kita cari petunjuk penting di soal.",
+    "butir": [
+     {
+      "narasi": "Kedua rel lurus dan sejajar. Ini kunci untuk memindahkan besar sudut dari rel utara ke rel selatan.",
+      "tanda": [
+       {
+        "kutip": "lurus dan sejajar",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       },
+       {
+        "svg": "rel-utara",
+        "alat": "sorot",
+        "label": "SEJAJAR"
+       },
+       {
+        "svg": "rel-selatan",
+        "alat": "sorot",
+        "label": "SEJAJAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua jalan dan rel selatan membentuk segitiga A B C. Yang ditanya adalah sudut di titik C, di dalam segitiga.",
+      "tanda": [
+       {
+        "svg": "segitiga-abc",
+        "alat": "sorot",
+        "label": "SEGITIGA"
+       },
+       {
+        "kutip": "Besar sudut ACB",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat tiga sifat. Sudut dalam berseberangan sama besar. Sudut berpelurus jumlahnya seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "dalam berseberangan → sama besar"
+       },
+       {
+        "gaya": "rumus",
+        "teks": "sudut berpelurus = 180°"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah sudut segitiga juga seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "gaya": "rumus",
+        "teks": "jumlah sudut segitiga = 180°"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari sudut segitiga",
+    "langkah": "Hitung",
+    "ringkas": "Cari A, B, lalu C",
+    "narasi": "Kita cari sudut segitiga satu per satu.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, sudut di rel utara lima puluh dua derajat. Sudut di rel selatan seratus delapan belas derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-c-luar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "sudut-b-luar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sudut di C = 52° ; sudut di B = 118°",
+        "dari": [
+         {
+          "angka": "52°",
+          "kutip": "52°"
+         },
+         {
+          "angka": "118°",
+          "kutip": "118°"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "52°",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "118°",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, besar sudut A C B.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "∠ACB = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Sudut A dan sudut di rel utara adalah sudut dalam berseberangan.",
+      "tanda": [
+       {
+        "svg": "jalan-satu",
+        "alat": "sorot",
+        "label": "PEMOTONG"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, sudut A juga lima puluh dua derajat.",
+      "tulis": [
+       {
+        "label": "① Sudut A",
+        "teks": "∠A = 52°",
+        "dari": [
+         {
+          "angka": "52°",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "52°",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Sudut B di dalam segitiga berpelurus dengan sudut seratus delapan belas derajat. Kita kurangkan dari sudut lurus.",
+      "tanda": [
+       {
+        "svg": "titik-b",
+        "alat": "lingkar",
+        "label": "SUDUT LURUS"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Sudut B",
+        "teks": "180° − 118° = 62°",
+        "dari": [
+         {
+          "angka": "118°",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "62°",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Jumlahkan dua sudut segitiga yang sudah kita temukan.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "52° + 62° = 114°",
+        "dari": [
+         {
+          "angka": "52°",
+          "hasil": "h1"
+         },
+         {
+          "angka": "62°",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "114°",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Kurangkan jumlah itu dari seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-tanya",
+        "alat": "sorot",
+        "label": "DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Sudut C",
+        "teks": "180° − 114° = 66°",
+        "dari": [
+         {
+          "angka": "114°",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "66°",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, besar sudut A C B adalah enam puluh enam derajat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "∠ACB = 66°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "66°",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam puluh enam derajat, sama dengan hasil hitungan kita. Opsi ini benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "180° − 114° = 66°"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam puluh dua derajat. Itu besar sudut B, bukan sudut C. Hitungannya berhenti terlalu cepat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Ini sudut B"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, lima puluh dua derajat. Itu besar sudut A, bukan sudut yang ditanyakan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Ini sudut A"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus empat belas derajat. Itu baru jumlah sudut A dan sudut B."
+     },
+     {
+      "narasi": "Masih harus dikurangkan dari seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Baru jumlah A + B"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek sudut dalam atau luar",
+    "narasi": "Kesalahan yang sering terjadi adalah salah memilih sudut.",
+    "butir": [
+     {
+      "narasi": "Sudut seratus delapan belas derajat ada di luar segitiga. Jangan langsung dipakai sebagai sudut B.",
+      "tanda": [
+       {
+        "svg": "sudut-b-luar",
+        "alat": "sorot",
+        "label": "DI LUAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ ∠B = 118°",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "118°",
+          "kutip": "118°"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cara yang benar, cari dulu pelurusnya. Sudut B di dalam segitiga adalah enam puluh dua derajat.",
+      "tulis": [
+       {
+        "teks": "✓ ∠B = 180° − 118° = 62°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "118°",
+          "kutip": "118°"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sejajar dulu, lalu segitiga",
+    "narasi": "Jadi jawabannya A, enam puluh enam derajat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya garis sejajar dan sudut segitiga."
+     },
+     {
+      "narasi": "Cara cepatnya, sudut luar di B sama dengan jumlah sudut A dan sudut C."
+     },
+     {
+      "narasi": "Jadi, seratus delapan belas dikurangi lima puluh dua.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 66°",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "66°",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: sudut pada garis sejajar dan segitiga",
+       {
+        "teks": "Tips: ∠C = 118° − 52° = 66°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "118°",
+          "kutip": "118°"
+         },
+         {
+          "angka": "52°",
+          "kutip": "52°"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,636 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-06",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Sifat Distributif",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Diketahui bentuk aljabar berikut ini."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "−2(3p − 4q + 1)"
+   }
+  ],
+  "pertanyaan": "Bentuk aljabar tersebut dijabarkan dengan sifat distributif. Tentukan Benar atau Salah pada setiap pernyataan berikut terkait hasil penjabarannya!",
+  "pernyataan": [
+   "Hasil penjabarannya adalah −6p − 8q − 2.",
+   "Hasil penjabarannya terdiri atas dua suku.",
+   "Koefisien q pada hasil penjabarannya adalah 8."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali sifat distributif",
+    "langkah": "Pahami",
+    "ringkas": "Kalikan ke setiap suku",
+    "narasi": "Kita kenali dulu sifat distributif.",
+    "butir": [
+     {
+      "narasi": "Sifat distributif artinya pengali di luar kurung dikalikan ke setiap suku di dalam kurung.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "a(b + c) = ab + ac"
+       },
+       "Pengali dikalikan ke SEMUA suku"
+      ]
+     },
+     {
+      "narasi": "Di sini pengalinya minus dua, dan tandanya ikut. Di dalam kurung ada tiga suku.",
+      "tanda": [
+       {
+        "kutip": "−2(3p − 4q + 1)",
+        "alat": "sorot",
+        "label": "BENTUK AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan hasil penjabaran. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai bentuk aljabar",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jabarkan dulu",
+    "langkah": "Hitung",
+    "ringkas": "Kalikan satu per satu",
+    "narasi": "Kita jabarkan dulu bentuknya, karena hasilnya dipakai semua pernyataan.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Pengalinya minus dua.",
+      "tanda": [
+       {
+        "kutip": "−2",
+        "alat": "lingkar",
+        "label": "PENGALI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pengali = −2",
+        "dari": [
+         {
+          "angka": "−2",
+          "kutip": "−2"
+         }
+        ],
+        "hasil": {
+         "angka": "−2",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Di dalam kurung ada tiga suku: tiga p, minus empat q, dan plus satu.",
+      "tanda": [
+       {
+        "kutip": "3p − 4q + 1",
+        "alat": "sorot",
+        "label": "ISI KURUNG"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi kurung = 3p ; −4q ; +1",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3p"
+         },
+         {
+          "angka": "−4",
+          "kutip": "− 4q"
+         },
+         {
+          "angka": "1",
+          "kutip": "+ 1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "−4",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: bentuk hasil penjabarannya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "hasil penjabaran = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: minus dua dikali tiga p. Hasilnya minus enam p.",
+      "tanda": [
+       {
+        "kutip": "3p",
+        "alat": "stabilo",
+        "label": "SUKU PERTAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Suku p",
+        "teks": "−2 × 3p = −6p",
+        "dari": [
+         {
+          "angka": "−2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "−6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: minus dua dikali minus empat q. Minus kali minus hasilnya plus, jadi plus delapan q.",
+      "tanda": [
+       {
+        "kutip": "− 4q",
+        "alat": "lingkar",
+        "label": "MINUS KALI MINUS",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Suku q",
+        "teks": "−2 × (−4q) = +8q",
+        "dari": [
+         {
+          "angka": "−2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "−4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "+8",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: minus dua dikali satu sama dengan minus dua.",
+      "tanda": [
+       {
+        "kutip": "+ 1",
+        "alat": "lingkar",
+        "label": "SUKU KETIGA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Konstanta",
+        "teks": "−2 × 1 = −2",
+        "dari": [
+         {
+          "angka": "−2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "−2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi hasil penjabarannya adalah minus enam p tambah delapan q kurang dua.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "hasil = −6p + 8q − 2",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "−6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "8",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Tanda suku kedua?",
+    "narasi": "Pernyataan satu: hasil penjabarannya adalah minus enam p kurang delapan q kurang dua.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah suku kedua pada pernyataan sama dengan hasil kita?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, suku yang memuat q adalah plus delapan q. Itu berasal dari minus dua kali minus empat q.",
+      "tanda": [
+       {
+        "kutip": "− 4q",
+        "alat": "lingkar",
+        "label": "TANDA BERUBAH",
+        "warna": "merah"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "suku q kita = +8q",
+        "hasil": {
+         "angka": "+8",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan menulis minus delapan q. Samakah dengan plus delapan q?",
+      "tanda": [
+       {
+        "kutip": "− 8q",
+        "alat": "lingkar",
+        "label": "KATA PERNYATAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "suku q pernyataan = −8q ?",
+        "dari": [
+         {
+          "angka": "−8",
+          "kutip": "− 8q"
+         }
+        ],
+        "hasil": {
+         "angka": "−8",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tandanya berbeda. Satu suku saja yang berbeda sudah membuat pernyataan satu salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "+8 ≠ −8 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "+8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "−8",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "suku q seharusnya plus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Berapa banyak suku?",
+    "narasi": "Pernyataan dua: hasil penjabarannya terdiri atas dua suku.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: hasil penjabarannya punya berapa suku?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di dalam kurung ada tiga suku, dan semuanya ikut dikalikan. Jadi hasilnya juga tiga suku.",
+      "tanda": [
+       {
+        "kutip": "3p − 4q + 1",
+        "alat": "sorot",
+        "label": "3 SUKU"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "hasil kita = −6p | +8q | −2 → 3 suku",
+        "hasil": {
+         "angka": "3",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan bilang hasilnya dua suku. Samakah dengan tiga suku?",
+      "tanda": [
+       {
+        "kutip": "dua suku",
+        "alat": "lingkar",
+        "label": "KATA PERNYATAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "banyak suku = 2 ?",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "dua suku"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga suku tidak sama dengan dua suku. Jadi pernyataan dua: salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "3 ≠ 2 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "hasilnya tiga suku"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Angka di depan q",
+    "narasi": "Pernyataan tiga: koefisien q pada hasil penjabarannya adalah delapan.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa angka di depan q pada hasil penjabaran?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, suku yang memuat q adalah plus delapan q. Suku ini berasal dari minus empat q.",
+      "tanda": [
+       {
+        "kutip": "− 4q",
+        "alat": "stabilo",
+        "label": "ASAL SUKU Q"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "suku q kita = +8q"
+       }
+      ]
+     },
+     {
+      "narasi": "Koefisien adalah angka di depan variabel. Pernyataan bilang koefisien q adalah delapan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "koefisien q = 8 ?",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "adalah 8."
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Angka di depan q memang delapan. Sesuai dengan pernyataan. Jadi pernyataan tiga: benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "koefisien q = 8 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "koefisien q adalah 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Semua suku, tanda ikut",
+    "narasi": "Ini dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, pengali hanya dikalikan ke suku pertama, sehingga suku yang lain dibiarkan.",
+      "tulis": [
+       {
+        "teks": "✗ −2(3p − 4q + 1) = −6p − 4q + 1",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ semua suku dikalikan: −6p + 8q − 2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, minus kali minus dianggap hasilnya minus.",
+      "tulis": [
+       {
+        "teks": "✗ −2 × (−4q) = −8q",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ −2 × (−4q) = +8q",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kalikan semua, cek tanda",
+    "narasi": "Jadi jawabannya: salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sifat distributif. Tipsnya, kalikan pengali ke setiap suku, lalu periksa tanda tiap hasilnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · S · B",
+        "warna": "biru"
+       },
+       "Konsep: a(b + c) = ab + ac",
+       {
+        "teks": "Tips: kalikan semua suku, cek tandanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

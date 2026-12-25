@@ -1,0 +1,285 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-10",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 10,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Ide pokok dan ide pendukung",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Ayo Pilah Sampah dari Rumah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ayo Pilah Sampah dari Rumah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teman-teman, pernahkah kalian membuang kulit pisang, botol plastik, dan kaleng ke satu tempat sampah? Cara itu terlihat praktis. Namun, sampah yang tercampur dapat menimbulkan masalah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 1: Situasi awal</text><g id='g1-tong'><path d='M250 210 L650 210 L610 430 L290 430 Z' fill='#cfe3f0' stroke='#333' stroke-width='4'/><text x='450' y='340' font-size='30' text-anchor='middle'>satu tempat sampah</text></g><g id='g1-pisang'><path d='M290 140 Q310 215 380 208 Q340 185 320 135 Z' fill='#f2cc30' stroke='#333' stroke-width='3'/><text x='250' y='105' font-size='28' text-anchor='middle'>kulit pisang</text></g><g id='g1-botol'><rect x='425' y='135' width='50' height='75' rx='12' fill='#bfe8ff' stroke='#333' stroke-width='3'/><rect x='438' y='118' width='24' height='18' fill='#2a6fdb'/><text x='450' y='105' font-size='28' text-anchor='middle'>botol plastik</text></g><g id='g1-kaleng'><rect x='540' y='145' width='60' height='65' rx='6' fill='#c9c9c9' stroke='#333' stroke-width='3'/><ellipse cx='570' cy='145' rx='30' ry='9' fill='#eee' stroke='#333' stroke-width='3'/><text x='650' y='105' font-size='28' text-anchor='middle'>kaleng</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah organik berasal dari makhluk hidup, misalnya sisa sayur, kulit buah, dan daun kering. Sampah jenis ini mudah membusuk. Sampah anorganik umumnya berasal dari bahan buatan pabrik, misalnya botol plastik dan kaleng. Sampah jenis ini sangat lama terurai. Karena sifatnya berbeda, keduanya perlu ditangani dengan cara berbeda."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Apa akibatnya jika keduanya disatukan? Sisa makanan yang membusuk menimbulkan bau dan mengundang lalat. Botol dan kaleng pun ikut kotor. Akibatnya, barang yang masih bisa didaur ulang menjadi sulit dimanfaatkan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><text x='450' y='42' font-size='32' text-anchor='middle' font-weight='bold'>Gambar 2: Akibatnya</text><g id='g2-tong'><path d='M250 210 L650 210 L610 430 L290 430 Z' fill='#cfe3f0' stroke='#333' stroke-width='4'/><text x='450' y='340' font-size='30' text-anchor='middle'>satu tempat sampah</text></g><g id='g2-pisang'><path d='M290 140 Q310 215 380 208 Q340 185 320 135 Z' fill='#6b4a1f' stroke='#333' stroke-width='3'/><text x='250' y='105' font-size='28' text-anchor='middle'>pisang busuk</text></g><g id='g2-botol'><rect x='425' y='135' width='50' height='75' rx='12' fill='#bfe8ff' stroke='#333' stroke-width='3'/><rect x='438' y='118' width='24' height='18' fill='#2a6fdb'/><circle cx='442' cy='165' r='11' fill='#7a5522'/><circle cx='462' cy='192' r='8' fill='#7a5522'/><text x='450' y='105' font-size='28' text-anchor='middle'>botol kotor</text></g><g id='g2-kaleng'><rect x='540' y='145' width='60' height='65' rx='6' fill='#c9c9c9' stroke='#333' stroke-width='3'/><ellipse cx='570' cy='145' rx='30' ry='9' fill='#eee' stroke='#333' stroke-width='3'/><circle cx='560' cy='175' r='11' fill='#7a5522'/><circle cx='583' cy='195' r='8' fill='#7a5522'/><text x='660' y='105' font-size='28' text-anchor='middle'>kaleng kotor</text></g><g id='g2-lalat'><ellipse cx='710' cy='190' rx='14' ry='9' fill='#222'/><ellipse cx='705' cy='178' rx='9' ry='6' fill='#ddd' stroke='#333'/><ellipse cx='770' cy='250' rx='14' ry='9' fill='#222'/><ellipse cx='765' cy='238' rx='9' ry='6' fill='#ddd' stroke='#333'/><ellipse cx='700' cy='285' rx='14' ry='9' fill='#222'/><ellipse cx='695' cy='273' rx='9' ry='6' fill='#ddd' stroke='#333'/><text x='760' y='340' font-size='30' text-anchor='middle'>lalat</text></g><g id='g2-bau'><path d='M140 320 q-30 -30 0 -60 q30 -30 0 -60 M200 320 q-30 -30 0 -60 q30 -30 0 -60' fill='none' stroke='#5a8f29' stroke-width='6'/><text x='170' y='370' font-size='30' text-anchor='middle'>bau</text></g></svg>",
+    "lebar": 0.9
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebaliknya, sampah yang dipilah lebih mudah diolah. Sampah organik dapat dijadikan kompos untuk menyuburkan tanaman. Botol plastik dan kaleng yang bersih dapat disetorkan ke bank sampah untuk didaur ulang. Dengan begitu, sampah yang dibuang ke tempat pembuangan akhir dapat berkurang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Caranya tidak sulit. Sediakan dua tempat sampah, lalu beri tulisan Organik dan Anorganik. Kosongkan dan bilas botol serta kaleng sebelum membuangnya. Letakkan kedua tempat sampah di dekat dapur agar mudah dijangkau. Ajak juga seluruh anggota keluarga untuk melakukan hal yang sama. Kebiasaan ini bisa kita lakukan setiap hari. Ayo, mulai pilah sampah dari rumah hari ini! Lingkungan yang bersih berawal dari kebiasaan kita."
+   }
+  ],
+  "pertanyaan": "Ide pokok paragraf keempat adalah sampah yang dipilah lebih mudah diolah. Ide pendukung yang sesuai dengan ide pokok tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Sisa makanan yang membusuk menimbulkan bau dan mengundang lalat."
+   },
+   {
+    "huruf": "B",
+    "teks": "Sampah organik dapat dijadikan kompos untuk menyuburkan tanaman."
+   },
+   {
+    "huruf": "C",
+    "teks": "Sampah organik berasal dari makhluk hidup dan mudah membusuk."
+   },
+   {
+    "huruf": "D",
+    "teks": "Semua sampah yang sudah dipilah pasti laku dijual."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu teksnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari ide pendukung",
+    "langkah": "Pahami",
+    "ringkas": "Lihat paragraf keempat",
+    "narasi": "Ide pokoknya sudah diberi tahu di soal.",
+    "butir": [
+     {
+      "narasi": "Ide pokoknya, sampah yang dipilah lebih mudah diolah. Kalimatnya ada di awal paragraf keempat.",
+      "tanda": [
+       {
+        "kutip": "sampah yang dipilah lebih mudah diolah. Sampah organik",
+        "alat": "stabilo",
+        "label": "IDE POKOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Ide pendukung adalah penjelasan atau contoh yang menguatkan ide pokok itu.",
+      "tulis": [
+       "Ide pendukung = contoh atau penjelasan ide pokok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Beda paragraf",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "narasi": "Apakah bau dan lalat menunjukkan sampah mudah diolah?",
+    "butir": [
+     {
+      "narasi": "Kalimat ini ada di paragraf ketiga. Isinya akibat sampah yang disatukan, bukan manfaat memilah.",
+      "tanda": [
+       {
+        "kutip": "Sisa makanan yang membusuk menimbulkan bau dan mengundang lalat.",
+        "alat": "garis",
+        "label": "AKIBAT TERCAMPUR"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "mendukung paragraf lain"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Contoh pengolahan",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "narasi": "Apakah kompos contoh pengolahan sampah?",
+    "butir": [
+     {
+      "narasi": "Ya. Sampah organik yang sudah dipisah dapat dijadikan kompos. Ini contoh langsung bahwa sampah pilahan mudah diolah.",
+      "tanda": [
+       {
+        "kutip": "Sampah organik dapat dijadikan kompos untuk menyuburkan tanaman.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "contoh di paragraf keempat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Ini pengertian",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "narasi": "Apakah pengertian sampah organik mendukung ide pokok ini?",
+    "butir": [
+     {
+      "narasi": "Informasinya benar, tetapi ada di paragraf kedua. Isinya pengertian, bukan cara mengolah.",
+      "tanda": [
+       {
+        "kutip": "Sampah organik berasal dari makhluk hidup",
+        "alat": "garis",
+        "label": "PENGERTIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "ide paragraf kedua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Terlalu mutlak",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "narasi": "Apakah teks menyebut semua sampah pasti laku dijual?",
+    "butir": [
+     {
+      "narasi": "Teks hanya menyebut botol dan kaleng bersih dapat disetorkan ke bank sampah. Tidak ada jaminan semua sampah pasti laku.",
+      "tanda": [
+       {
+        "kutip": "Botol plastik dan kaleng yang bersih dapat disetorkan ke bank sampah",
+        "alat": "garis",
+        "label": "FAKTA TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "terlalu mutlak, tidak ada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Benar belum tentu mendukung",
+    "narasi": "Hati-hati dengan kalimat yang isinya benar.",
+    "butir": [
+     {
+      "narasi": "Kalimat yang benar belum tentu mendukung ide pokok yang ditanyakan. Cek dulu paragraf dan pokok bahasannya.",
+      "tulis": [
+       {
+        "teks": "✗ asal ada di teks",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ menjelaskan ide pokok yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pilih contoh yang pas",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pokok dan ide pendukung. Tipsnya, cari kalimat yang memberi contoh atau penjelasan untuk ide pokok.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: ide pendukung",
+       {
+        "teks": "Tips: cari contoh di paragraf yang sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

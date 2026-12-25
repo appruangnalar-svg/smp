@@ -1,0 +1,245 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-13",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 13,
+ "subelemen": "Menjelaskan ide pokok atau fokus utama teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Infografis Waspada Cuaca Ekstrem",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Waspada Cuaca Ekstrem"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kenali tandanya, siapkan diri, selamatkan keluarga."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 300\"><rect x=\"15\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><rect x=\"235\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><rect x=\"455\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><rect x=\"675\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><g id=\"ikon-hujan\"><circle cx=\"90\" cy=\"100\" r=\"26\" fill=\"#94A3B8\"/><circle cx=\"120\" cy=\"88\" r=\"32\" fill=\"#94A3B8\"/><circle cx=\"150\" cy=\"102\" r=\"24\" fill=\"#94A3B8\"/><rect x=\"90\" y=\"100\" width=\"60\" height=\"26\" fill=\"#94A3B8\"/><line x1=\"95\" y1=\"140\" x2=\"88\" y2=\"165\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"140\" x2=\"113\" y2=\"165\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"145\" y1=\"140\" x2=\"138\" y2=\"165\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"108\" y1=\"172\" x2=\"101\" y2=\"197\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"133\" y1=\"172\" x2=\"126\" y2=\"197\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g id=\"ikon-angin\"><path d=\"M270,100 h90 q22,0 22,-18 q0,-16 -18,-16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M270,130 h120 q24,0 24,20 q0,18 -20,18\" fill=\"none\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M270,160 h70\" fill=\"none\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g id=\"ikon-petir\"><circle cx=\"530\" cy=\"100\" r=\"26\" fill=\"#64748B\"/><circle cx=\"560\" cy=\"88\" r=\"32\" fill=\"#64748B\"/><circle cx=\"590\" cy=\"102\" r=\"24\" fill=\"#64748B\"/><rect x=\"530\" y=\"100\" width=\"60\" height=\"26\" fill=\"#64748B\"/><polygon points=\"565,118 540,158 558,158 548,190 584,144 564,144 576,118\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"3\"/></g><g id=\"ikon-gelombang\"><path d=\"M705,130 q18,-24 37,0 t37,0 t37,0 t37,0\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M705,160 q18,-24 37,0 t37,0 t37,0 t37,0\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M705,190 q18,-24 37,0 t37,0 t37,0 t37,0\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><text id=\"label-hujan\" x=\"120\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Hujan Lebat</text><text id=\"label-angin\" x=\"340\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Angin Kencang</text><text id=\"label-petir\" x=\"560\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Petir</text><text id=\"label-gelombang\" x=\"780\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Gelombang Tinggi</text><rect id=\"semua-ikon\" x=\"15\" y=\"15\" width=\"870\" height=\"270\" fill=\"none\"/></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cuaca ekstrem, seperti hujan lebat dan angin kencang, dapat terjadi kapan saja di wilayah Indonesia. Kondisi ini berbahaya karena dapat menyebabkan banjir, pohon tumbang, dan kecelakaan di laut. Karena itu, setiap orang perlu memahami jenis cuaca ekstrem dan cara menghadapinya."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Pantau Peringatan Dini"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca secara berkala. Peringatan itu memakai warna dari tingkat terendah sampai tertinggi: kuning berarti waspada, oranye berarti siaga, dan merah berarti awas. Semakin tinggi tingkatnya, semakin besar dampak yang mungkin terjadi, sehingga kita harus semakin bersiap. Informasi resmi dapat dilihat melalui situs dan aplikasi BMKG."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Langkah Selamat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat hujan lebat, jauhi bantaran sungai dan daerah rendah. Saat angin kencang, jauhi pohon tua dan papan reklame. Saat petir, jangan berteduh di bawah pohon dan segera masuk ke bangunan yang kokoh. Saat gelombang tinggi, tunda pelayaran sampai kondisi laut aman."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Siaga!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siapkan tas siaga berisi senter, obat-obatan, dan dokumen penting. Kesiapan sejak dini dapat mengurangi risiko korban. Pastikan seluruh anggota keluarga tahu tempat berkumpul yang aman. Jangan menyebarkan kabar yang belum jelas sumbernya. Periksa informasi dari sumber resmi, lalu bagikan kepada keluarga dan tetangga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi resmi: bmkg.go.id"
+   }
+  ],
+  "pertanyaan": "Apa tujuan utama infografis tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Memberi tahu pembaca tentang jenis-jenis cuaca ekstrem yang perlu diwaspadai."
+   },
+   {
+    "huruf": "B",
+    "teks": "Mengajak pembaca memantau peringatan dini dari sumber resmi."
+   },
+   {
+    "huruf": "C",
+    "teks": "Menjelaskan proses terbentuknya hujan lebat dan petir secara ilmiah."
+   },
+   {
+    "huruf": "D",
+    "teks": "Memberi tahu langkah keselamatan yang dapat dilakukan saat cuaca ekstrem."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu infografis dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari isi pokok",
+    "langkah": "Pahami",
+    "ringkas": "Utama ≠ rincian",
+    "narasi": "Tujuan utama adalah hal yang paling banyak dibahas dan menjadi alasan infografis dibuat.",
+    "butir": [
+     {
+      "narasi": "Infografis ini membahas tiga hal. Pertama, jenis cuaca ekstrem yang ditunjukkan ikon dan disebut di paragraf pembuka.",
+      "tanda": [
+       {
+        "svg": "semua-ikon",
+        "alat": "sorot",
+        "label": "JENIS CUACA"
+       },
+       {
+        "kutip": "dapat terjadi kapan saja di wilayah Indonesia",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, pembaca diminta memantau peringatan dini dari sumber resmi.",
+      "tanda": [
+       {
+        "kutip": "Pantau Peringatan Dini",
+        "alat": "stabilo",
+        "label": "PERINGATAN DINI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, ada langkah keselamatan untuk tiap jenis cuaca.",
+      "tanda": [
+       {
+        "kutip": "Langkah Selamat",
+        "alat": "stabilo",
+        "label": "LANGKAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi pokok: jenis + peringatan dini + langkah",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sesuai teks atau tidak?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, memberi tahu jenis cuaca ekstrem yang perlu diwaspadai. Ini sesuai dengan ikon dan paragraf pembuka.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sesuai ikon dan pembuka"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, mengajak memantau peringatan dini dari sumber resmi. Ini ada di bagian Pantau Peringatan Dini.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "ada bagian khusus"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, menjelaskan proses terbentuknya hujan lebat dan petir. Infografis tidak membahas proses terbentuknya sama sekali.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, memberi tahu langkah keselamatan. Ini ada di bagian Langkah Selamat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "ada bagian khusus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Terdengar pintar ≠ ada di teks",
+    "narasi": "Ini jebakan di soal tujuan utama.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih opsi yang terdengar ilmiah, padahal tidak dibahas. Tujuan harus cocok dengan bagian yang benar-benar ada di teks.",
+      "tulis": [
+       {
+        "teks": "✗ pilih yang terdengar ilmiah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan tiap opsi dengan bagian teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan opsi dengan bagian teks",
+    "narasi": "Jadi jawabannya opsi A, opsi B, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pokok atau fokus utama teks. Tipsnya, perhatikan judul tiap bagian, lalu cocokkan dengan setiap opsi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, dan D",
+        "warna": "biru"
+       },
+       "Konsep: ide pokok / fokus utama",
+       {
+        "teks": "Tips: cocokkan opsi dengan judul bagian",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

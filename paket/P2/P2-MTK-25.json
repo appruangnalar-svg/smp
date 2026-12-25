@@ -115,7 +115,13 @@
     "narasi": "Sekarang kita bandingkan tuna dan kakap di setiap bulan.",
     "butir": [
      {
-      "narasi": "Januari, tuna empat puluh ton dan kakap tiga puluh ton. Tuna lebih banyak, jadi lolos. Februari, tuna lima puluh lima dan kakap lima puluh, jadi lolos juga.",
+      "narasi": "Januari, tuna empat puluh ton dan kakap tiga puluh ton. Tuna lebih banyak, jadi lolos.",
+      "tulis": [
+       {
+        "teks": "Jan: 40 > 30 ✓",
+        "warna": "hijau"
+       }
+      ],
       "tanda": [
        {
         "svg": "baris-jan",
@@ -129,12 +135,11 @@
         "warna": "hijau",
         "label": "LOLOS"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Februari, tuna lima puluh lima dan kakap lima puluh, jadi lolos juga.",
       "tulis": [
-       {
-        "teks": "Jan: 40 > 30 ✓",
-        "warna": "hijau"
-       },
        {
         "teks": "Feb: 55 > 50 ✓",
         "warna": "hijau"
@@ -158,7 +163,16 @@
       ]
      },
      {
-      "narasi": "April, tuna enam puluh dan kakap lima puluh lima. Selisihnya tipis, tetapi tuna tetap lebih banyak, jadi lolos. Mei, tuna empat puluh lima dan kakap dua puluh lima, jadi lolos juga.",
+      "narasi": "April, tuna enam puluh dan kakap lima puluh lima.",
+      "tulis": [
+       {
+        "teks": "Apr: 60 > 55 ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Selisihnya tipis, tetapi tuna tetap lebih banyak, jadi lolos.",
       "tanda": [
        {
         "svg": "baris-apr",
@@ -172,12 +186,11 @@
         "warna": "hijau",
         "label": "LOLOS"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Mei, tuna empat puluh lima dan kakap dua puluh lima, jadi lolos juga.",
       "tulis": [
-       {
-        "teks": "Apr: 60 > 55 ✓",
-        "warna": "hijau"
-       },
        {
         "teks": "Mei: 45 > 25 ✓",
         "warna": "hijau"
@@ -226,50 +239,62 @@
     "narasi": "Kita cek tiap diagram: jenis ikannya, bulannya, lalu tinggi batangnya.",
     "butir": [
      {
-      "narasi": "Diagram A berjudul tuna, dengan bulan Januari, Februari, April, dan Mei. Tingginya empat puluh, lima puluh lima, enam puluh, dan empat puluh lima. Semuanya cocok.",
+      "narasi": "Diagram A berjudul tuna, dengan bulan Januari, Februari, April, dan Mei."
+     },
+     {
+      "narasi": "Tingginya empat puluh, lima puluh lima, enam puluh, dan empat puluh lima. Semuanya cocok.",
+      "tulis": [
+       {
+        "teks": "A: tuna; Jan, Feb, Apr, Mei; 40, 55, 60, 45 ✓",
+        "warna": "hijau"
+       }
+      ],
       "tanda": [
        {
         "opsi": "A",
         "benar": true,
         "catatan": "bulan dan nilai cocok"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "A: tuna; Jan, Feb, Apr, Mei; 40, 55, 60, 45 ✓",
-        "warna": "hijau"
-       }
       ]
      },
      {
-      "narasi": "Diagram B bulannya sudah benar, tetapi berjudul kakap. Tingginya tiga puluh, lima puluh, lima puluh lima, dua puluh lima. Itu kolom kakap, bukan tuna.",
+      "narasi": "Diagram B bulannya sudah benar, tetapi berjudul kakap."
+     },
+     {
+      "narasi": "Tingginya tiga puluh, lima puluh, lima puluh lima, dua puluh lima. Itu kolom kakap, bukan tuna.",
+      "tulis": [
+       {
+        "teks": "B: nilai kakap (30, 50, 55, 25) ✗",
+        "warna": "merah"
+       }
+      ],
       "tanda": [
        {
         "opsi": "B",
         "benar": false,
         "catatan": "ini data kakap"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Diagram C hanya punya tiga batang."
+     },
+     {
+      "narasi": "April tidak ada, padahal tuna enam puluh masih lebih banyak daripada kakap lima puluh lima.",
       "tulis": [
        {
-        "teks": "B: nilai kakap (30, 50, 55, 25) ✗",
+        "teks": "C: April hilang (60 > 55) ✗",
         "warna": "merah"
        }
       ]
      },
      {
-      "narasi": "Diagram C hanya punya tiga batang. April tidak ada, padahal tuna enam puluh masih lebih banyak daripada kakap lima puluh lima. Selisih tipis membuat bulan ini terlewat.",
+      "narasi": "Selisih tipis membuat bulan ini terlewat.",
       "tanda": [
        {
         "opsi": "C",
         "benar": false,
         "catatan": "April terlewat"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "C: April hilang (60 > 55) ✗",
-        "warna": "merah"
        }
       ]
      },

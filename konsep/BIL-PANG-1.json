@@ -1,0 +1,217 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-PANG-1",
+ "materi": "BIL-PANG",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Bilangan Berpangkat",
+ "sub": "kali berulang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bilangan Berpangkat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pangkat berarti perkalian berulang. 2³ = 2 × 2 × 2 = 8."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "aᵐ : aⁿ = aᵐ⁻ⁿ"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Khusus: a⁰ = 1 dan a⁻ⁿ = 1/aⁿ, untuk a bukan 0."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: berapa hasil 3⁴ × 3² : 3³ ?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Bilangan berpangkat",
+    "langkah": "Mulai",
+    "ringkas": "Perkalian berulang",
+    "narasi": "Dua pangkat tiga itu enam, atau delapan?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Hitung banyak angkanya",
+    "narasi": "Kita susun angkanya.",
+    "butir": [
+     {
+      "narasi": "Dua pangkat tiga artinya dua dikali sebanyak tiga kali. Dua pangkat dua, dua kali. Digabung, ada lima angka dua.",
+      "tulis": [
+       {
+        "teks": "2³ × 2² = 2⁵",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pangkat",
+       "a": 2,
+       "m": 3,
+       "n": 2,
+       "op": "x"
+      }
+     },
+     {
+      "narasi": "Kalau dibagi, atas dan bawah saling mencoret. Sisanya tiga.",
+      "tulis": [
+       {
+        "teks": "2⁵ : 2² = 2³",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pangkat",
+       "a": 2,
+       "m": 5,
+       "n": 2,
+       "op": ":"
+      }
+     },
+     {
+      "narasi": "Jadi dikali, pangkatnya ditambah. Dibagi, pangkatnya dikurang.",
+      "tulis": [
+       {
+        "teks": "kali → pangkat ditambah",
+        "warna": "biru"
+       },
+       {
+        "teks": "bagi → pangkat dikurang",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "3⁴ × 3² : 3³",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Empat tambah dua sama dengan enam.",
+      "tanda": [
+       {
+        "kutip": "3⁴ × 3² : 3³",
+        "alat": "sorot",
+        "label": "SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3⁴ × 3² = 3⁶",
+        "label": "① Kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Enam dikurangi tiga sama dengan tiga.",
+      "tulis": [
+       {
+        "teks": "3⁶ : 3³ = 3³",
+        "label": "② Bagi"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga pangkat tiga, tiga kali tiga kali tiga, sama dengan dua puluh tujuh.",
+      "tulis": [
+       {
+        "teks": "3³ = 3 × 3 × 3 = 27",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "2³ bukan 6",
+    "narasi": "Ada tiga jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, pangkat dianggap perkalian biasa. Dua pangkat tiga bukan enam.",
+      "tulis": [
+       {
+        "teks": "✗ 2³ = 2 × 3 = 6",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2³ = 8",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, pangkatnya malah dikali. Yang benar ditambah.",
+      "tulis": [
+       {
+        "teks": "✗ 2³ × 2² = 2⁶",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, tanda minus. Tanpa kurung, yang dipangkatkan hanya tiganya.",
+      "tulis": [
+       {
+        "teks": "−3² = −9"
+       },
+       {
+        "teks": "(−3)² = 9"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Kali tambah, bagi kurang",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Dikali, pangkat ditambah. Dibagi, pangkat dikurang. Syaratnya, bilangan pokoknya sama.",
+      "tulis": [
+       {
+        "teks": "× → tambah, : → kurang",
+        "warna": "biru"
+       },
+       {
+        "teks": "bilangan pokok harus sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-08",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 8,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menjelaskan hubungan logis dalam/antarteks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Warna Kain dan Panas Matahari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Laporan Percobaan: Warna Kain dan Panas Matahari"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Latar belakang: Pada siang hari, pakaian hitam sering terasa lebih panas daripada pakaian putih. Karena itu, dilakukan percobaan sederhana dengan air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tujuan: Mengetahui pengaruh warna kain terhadap kenaikan suhu air yang dijemur."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: Tiga botol kaca yang sama, termometer, stopwatch, 900 mL air, serta kain katun berwarna hitam, biru tua, dan putih."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Langkah: Isi setiap botol dengan 300 mL air bersuhu 28 °C. Bungkus Botol 1 dengan kain hitam, Botol 2 dengan kain biru tua, dan Botol 3 dengan kain putih. Jemur ketiga botol selama 60 menit. Ukur suhu air di setiap botol."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil: Suhu akhir air ditunjukkan pada diagram berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 420' font-family='Arial, Helvetica, sans-serif'><rect width='900' height='420' rx='16' fill='#F8FAFC'/><text x='450' y='38' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Suhu Air Setelah Dijemur 60 Menit</text><path d='M96 330.0 L870 330.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='339.0' text-anchor='end' font-size='25' fill='#334155'>0</text><path d='M96 281.0 L870 281.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='290.0' text-anchor='end' font-size='25' fill='#334155'>10</text><path d='M96 232.0 L870 232.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='241.0' text-anchor='end' font-size='25' fill='#334155'>20</text><path d='M96 183.0 L870 183.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='192.0' text-anchor='end' font-size='25' fill='#334155'>30</text><path d='M96 134.0 L870 134.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='143.0' text-anchor='end' font-size='25' fill='#334155'>40</text><path d='M96 84.99999999999997 L870 84.99999999999997' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='93.99999999999997' text-anchor='end' font-size='25' fill='#334155'>50</text><path id='awal' d='M96 192.79999999999998 L870 192.79999999999998' stroke='#DC2626' stroke-width='4' stroke-dasharray='14 8'/><text x='866' y='219.8' text-anchor='end' font-size='24' font-weight='700' fill='#B91C1C'>awal 28 °C</text><g id='botol-1'><rect x='150' y='124.19999999999999' width='110' height='205.8' rx='6' fill='#1F2937' stroke='#475569' stroke-width='3'/><text id='suhu-1' x='205' y='114.19999999999999' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>42 °C</text><text x='205' y='364' text-anchor='middle' font-size='27' font-weight='700' fill='#0F172A'>Botol 1</text><text x='205' y='396' text-anchor='middle' font-size='25' fill='#334155'>kain hitam</text></g><g id='botol-2'><rect x='355' y='138.89999999999998' width='110' height='191.1' rx='6' fill='#1E40AF' stroke='#475569' stroke-width='3'/><text id='suhu-2' x='410' y='128.89999999999998' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>39 °C</text><text x='410' y='364' text-anchor='middle' font-size='27' font-weight='700' fill='#0F172A'>Botol 2</text><text x='410' y='396' text-anchor='middle' font-size='25' fill='#334155'>kain biru tua</text></g><g id='botol-3'><rect x='560' y='163.39999999999998' width='110' height='166.6' rx='6' fill='#FFFFFF' stroke='#475569' stroke-width='3'/><text id='suhu-3' x='615' y='153.39999999999998' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>34 °C</text><text x='615' y='364' text-anchor='middle' font-size='27' font-weight='700' fill='#0F172A'>Botol 3</text><text x='615' y='396' text-anchor='middle' font-size='25' fill='#334155'>kain putih</text></g></svg>",
+    "lebar": 0.95
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembahasan: Suhu air di Botol 1 naik paling banyak, sedangkan suhu air di Botol 3 naik paling sedikit. Suhu air di Botol 2 berada di antara keduanya. Kain hitam menyerap lebih banyak cahaya matahari, lalu cahaya itu berubah menjadi panas. Sebaliknya, kain putih memantulkan sebagian besar cahaya. Banyak air, jenis kain, dan lama penjemuran dibuat sama agar hanya warna kain yang berbeda."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kesimpulan: Makin gelap warna kain dalam percobaan ini, makin tinggi suhu akhir air. Hasil ini dapat menjadi pertimbangan saat memilih warna pakaian untuk kegiatan di luar ruangan."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan tentang hubungan antarinformasi dalam laporan tersebut!",
+  "pernyataan": [
+   "Air di Botol 1 menjadi paling panas karena kain hitam menyerap lebih banyak cahaya matahari.",
+   "Air di Botol 3 tidak bertambah panas karena kain putih memantulkan semua cahaya matahari.",
+   "Karena banyak air dan lama penjemuran dibuat sama, perbedaan suhu akhir berkaitan dengan warna kain."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu laporan dan diagramnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Hubungkan data dan alasan",
+    "langkah": "Pahami",
+    "ringkas": "Cek dua bagian kalimat",
+    "narasi": "Kita baca dulu diagramnya.",
+    "butir": [
+     {
+      "narasi": "Semua air mulai dari dua puluh delapan derajat.",
+      "tanda": [
+       {
+        "svg": "suhu-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "suhu-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "suhu-3",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Suhu akhirnya empat puluh dua, tiga puluh sembilan, dan tiga puluh empat derajat.",
+      "tulis": [
+       "28 → 42, 39, 34"
+      ],
+      "tanda": [
+       {
+        "svg": "awal",
+        "alat": "garis",
+        "label": "SUHU AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap pernyataan punya fakta dan alasan. Keduanya harus cocok dengan laporan.",
+      "tulis": [
+       "BENAR = fakta dan alasan cocok",
+       "SALAH = ada yang tidak cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Fakta dan alasan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah Botol satu paling panas karena kain hitam menyerap lebih banyak cahaya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Faktanya benar, Botol satu mencapai empat puluh dua derajat. Alasannya juga tertulis di pembahasan.",
+      "tanda": [
+       {
+        "svg": "botol-1",
+        "alat": "sorot",
+        "label": "PALING PANAS"
+       },
+       {
+        "kutip": "Kain hitam menyerap lebih banyak cahaya matahari",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya cocok. Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "fakta dan alasan cocok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Cek kata “tidak” dan “semua”",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah air di Botol tiga tidak bertambah panas?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Suhunya naik dari dua puluh delapan menjadi tiga puluh empat derajat.",
+      "tanda": [
+       {
+        "svg": "suhu-3",
+        "alat": "lingkar",
+        "label": "NAIK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "34 − 28 = 6 → naik 6 °C",
+        "label": "Hitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Lagi pula, kain putih memantulkan sebagian besar cahaya, bukan semuanya.",
+      "tanda": [
+       {
+        "kutip": "memantulkan sebagian besar cahaya",
+        "alat": "stabilo",
+        "label": "BUKAN SEMUA"
+       }
+      ]
+     },
+     {
+      "narasi": "Fakta dan alasannya keliru. Jadi pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "tetap naik 6 °C"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Mengapa dibuat sama?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah perbedaan suhu itu berkaitan dengan warna kain?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Banyak air, jenis kain, dan lama penjemuran dibuat sama. Yang berbeda hanya warna kainnya.",
+      "tanda": [
+       {
+        "kutip": "dibuat sama agar hanya warna kain yang berbeda",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kesimpulannya masuk akal. Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "hanya warna kain yang berbeda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hati-hati kata mutlak",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kata seperti semua dan tidak sama sekali sering membuat pernyataan menjadi salah. Cek lagi ke teksnya.",
+      "tulis": [
+       {
+        "teks": "✗ memantulkan semua cahaya",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ memantulkan sebagian besar cahaya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar · Salah · Benar",
+    "narasi": "Jadi jawabannya benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan logis antarinformasi. Tipsnya, cek faktanya dulu, lalu cek alasannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: hubungan logis antarinformasi",
+       {
+        "teks": "Tips: cek fakta, lalu cek alasan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

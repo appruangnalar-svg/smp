@@ -1,0 +1,617 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-28",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 28,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Permen Aneka Rasa Rizal",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Rizal tinggal di Samarinda. Ia memiliki sebuah toples berisi permen aneka rasa. Banyak permen menurut rasanya ditunjukkan pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 304\"><rect width=\"600\" height=\"304\" fill=\"#fff\"/><g id=\"tabel\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"58\" fill=\"#E0E7FF\"/><text x=\"180\" y=\"42\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Rasa Permen</text><text x=\"480\" y=\"42\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Banyak</text><g id=\"jeruk\"><polygon points=\"28,90 12,79 12,101\" fill=\"#FB923C\"/><polygon points=\"72,90 88,79 88,101\" fill=\"#FB923C\"/><ellipse cx=\"50\" cy=\"90\" rx=\"22\" ry=\"14\" fill=\"#FB923C\" stroke=\"#9A3412\" stroke-width=\"2\"/><text x=\"110\" y=\"100\" font-size=\"28\" fill=\"#111\">Jeruk</text></g><g id=\"jml-jeruk\"><text x=\"480\" y=\"100\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">10</text></g><g id=\"stroberi\"><polygon points=\"28,150 12,139 12,161\" fill=\"#EF4444\"/><polygon points=\"72,150 88,139 88,161\" fill=\"#EF4444\"/><ellipse cx=\"50\" cy=\"150\" rx=\"22\" ry=\"14\" fill=\"#EF4444\" stroke=\"#7F1D1D\" stroke-width=\"2\"/><text x=\"110\" y=\"160\" font-size=\"28\" fill=\"#111\">Stroberi</text></g><g id=\"jml-stroberi\"><text x=\"480\" y=\"160\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g><g id=\"mangga\"><polygon points=\"28,210 12,199 12,221\" fill=\"#FACC15\"/><polygon points=\"72,210 88,199 88,221\" fill=\"#FACC15\"/><ellipse cx=\"50\" cy=\"210\" rx=\"22\" ry=\"14\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"2\"/><text x=\"110\" y=\"220\" font-size=\"28\" fill=\"#111\">Mangga</text></g><g id=\"jml-mangga\"><text x=\"480\" y=\"220\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">9</text></g><g id=\"anggur\"><polygon points=\"28,270 12,259 12,281\" fill=\"#7C3AED\"/><polygon points=\"72,270 88,259 88,281\" fill=\"#7C3AED\"/><ellipse cx=\"50\" cy=\"270\" rx=\"22\" ry=\"14\" fill=\"#7C3AED\" stroke=\"#4C1D95\" stroke-width=\"2\"/><text x=\"110\" y=\"280\" font-size=\"28\" fill=\"#111\">Anggur</text></g><g id=\"jml-anggur\"><text x=\"480\" y=\"280\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">6</text></g><rect x=\"2\" y=\"2\" width=\"596\" height=\"300\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"360\" y1=\"2\" x2=\"360\" y2=\"302\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"60\" x2=\"598\" y2=\"60\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"120\" x2=\"598\" y2=\"120\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"180\" x2=\"598\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"2\" y1=\"240\" x2=\"598\" y2=\"240\" stroke=\"#111\" stroke-width=\"2\"/></g></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Adik Rizal mengambil 3 permen dari toples tanpa melihat dan tidak mengembalikannya. Permen yang terambil adalah 1 permen jeruk, 1 permen mangga, dan 1 permen anggur. Kemudian, Rizal mengambil 1 permen secara acak dari toples."
+   }
+  ],
+  "pertanyaan": "Berapakah peluang Rizal mendapatkan permen rasa jeruk atau mangga?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">17</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">19</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">17</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">32</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Keadaan awal",
+    "langkah": "Pahami",
+    "ringkas": "Sudah ada yang terambil!",
+    "narasi": "Kita pahami dulu isi toplesnya.",
+    "butir": [
+     {
+      "narasi": "Di dalam toples ada permen jeruk, stroberi, mangga, dan anggur. Banyaknya ada di tabel.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Adik Rizal sudah mengambil tiga permen dan tidak mengembalikannya. Yang terambil satu jeruk, satu mangga, dan satu anggur.",
+      "tanda": [
+       {
+        "kutip": "tidak mengembalikannya",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "1 permen jeruk, 1 permen mangga, dan 1 permen anggur",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya peluang Rizal mendapat permen jeruk atau mangga. Jadi, kita hitung sisa permen jeruk dan mangga.",
+      "tanda": [
+       {
+        "svg": "jeruk",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "mangga",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung sisa semua",
+    "langkah": "Hitung",
+    "ringkas": "Berapa sisa semua permen?",
+    "narasi": "Pertama, kita hitung dulu sisa semua permen.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu isi toples dari tabel. Ada sepuluh jeruk, tujuh stroberi, dan sembilan mangga.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jeruk 10 ; stroberi 7 ; mangga 9",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "jml-jeruk"
+         },
+         {
+          "angka": "7",
+          "svg": "jml-stroberi"
+         },
+         {
+          "angka": "9",
+          "svg": "jml-mangga"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "7",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Terakhir, permen anggur ada enam.",
+      "tulis": [
+       {
+        "teks": "anggur 6",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "jml-anggur"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari dulu: berapa sisa semua permen setelah tiga permen terambil?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa semua = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan tiga rasa dulu. Sepuluh tambah tujuh tambah sembilan, sama dengan dua puluh enam.",
+      "tulis": [
+       {
+        "label": "① Tiga rasa",
+        "teks": "10 + 7 + 9 = 26",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "7",
+          "hasil": "d2"
+         },
+         {
+          "angka": "9",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "26",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan permen anggur. Dua puluh enam tambah enam, sama dengan tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "② Semua awal",
+        "teks": "26 + 6 = 32",
+        "dari": [
+         {
+          "angka": "26",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: banyak permen yang terambil. Satu tambah satu tambah satu, sama dengan tiga.",
+      "tanda": [
+       {
+        "kutip": "1 permen jeruk, 1 permen mangga, dan 1 permen anggur",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Terambil",
+        "teks": "1 + 1 + 1 = 3",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "1 permen jeruk"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 permen mangga"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 permen anggur"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: sisa semua permen. Tiga puluh dua dikurang tiga, sama dengan dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "④ Sisa semua",
+        "teks": "32 − 3 = 29",
+        "dari": [
+         {
+          "angka": "32",
+          "hasil": "h2"
+         },
+         {
+          "angka": "3",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "29",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sisa semua permen ada dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa semua = 29",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "29",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung peluang",
+    "langkah": "Hitung",
+    "ringkas": "Jeruk dan mangga dikurangi",
+    "narasi": "Sekarang kita hitung peluangnya.",
+    "butir": [
+     {
+      "narasi": "Diketahui: permen jeruk ada sepuluh dan mangga ada sembilan.",
+      "tanda": [
+       {
+        "svg": "jeruk",
+        "alat": "sorot",
+        "label": "JERUK"
+       },
+       {
+        "svg": "mangga",
+        "alat": "sorot",
+        "label": "MANGGA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jeruk 10 ; mangga 9",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "jml-jeruk"
+         },
+         {
+          "angka": "9",
+          "svg": "jml-mangga"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sisa semua permen tadi dua puluh sembilan.",
+      "tulis": [
+       {
+        "teks": "sisa semua = 29",
+        "hasil": {
+         "angka": "29",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang terambil permen jeruk atau mangga.",
+      "tanda": [
+       {
+        "svg": "jeruk",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "mangga",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "P(jeruk atau mangga) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus peluang: banyak kejadian yang dicari dibagi banyak semua kemungkinan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "P(A) = n(A) : n(S)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisa permen jeruk. Sepuluh dikurang satu, sama dengan sembilan.",
+      "tanda": [
+       {
+        "kutip": "1 permen jeruk",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Sisa jeruk",
+        "teks": "10 − 1 = 9",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 permen jeruk"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sisa permen mangga. Sembilan dikurang satu, sama dengan delapan.",
+      "tanda": [
+       {
+        "kutip": "1 permen mangga",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Sisa mangga",
+        "teks": "9 − 1 = 8",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 permen mangga"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan sisa jeruk dan mangga. Sembilan tambah delapan, sama dengan tujuh belas.",
+      "tulis": [
+       {
+        "label": "③ Jeruk + mangga",
+        "teks": "9 + 8 = 17",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h1"
+         },
+         {
+          "angka": "8",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "17",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluang terambil permen jeruk atau mangga adalah tujuh belas per dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "P(jeruk atau mangga) = 17/29",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "17",
+          "hasil": "h3"
+         },
+         {
+          "angka": "29",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek pembilang dan penyebut",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tujuh belas per dua puluh sembilan. Sisa jeruk dan mangga dibagi sisa seluruh permen.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "17 dari 29 permen"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sembilan belas per dua puluh sembilan. Jeruk dan mangga tidak dikurangi, padahal masing-masing sudah terambil satu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "jeruk-mangga lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tujuh belas per tiga puluh dua. Pembilangnya sudah benar, tetapi total permen lupa dikurangi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "total lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua belas per dua puluh sembilan. Itu peluang mendapat permen stroberi atau anggur.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "peluang stroberi atau anggur"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kurangi semuanya",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Ada yang lupa mengurangi permen jeruk dan mangga, ada juga yang lupa mengurangi total. Keduanya harus dikurangi.",
+      "tulis": [
+       {
+        "teks": "✗ 19/29 atau 17/32",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kurangi jeruk, mangga, DAN total",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung sisa dulu",
+    "narasi": "Jadi jawabannya A, tujuh belas per dua puluh sembilan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang pengambilan tanpa pengembalian. Tipsnya, jumlahkan dulu sisa rasa yang ditanya, lalu bagi dengan sisa seluruh permen.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 17/29",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: jumlahkan sisa rasa, bagi sisa total",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

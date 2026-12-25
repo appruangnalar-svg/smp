@@ -1,0 +1,368 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-06",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Nilai Bentuk Aljabar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Diketahui x = −2. Perhatikan bentuk aljabar berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "2x² − 3x + 5"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+  "pernyataan": [
+   "Nilai suku 2x² adalah 8.",
+   "Nilai suku −3x adalah −6.",
+   "Nilai bentuk aljabar tersebut adalah 19."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ganti x dengan −2",
+    "langkah": "Pahami",
+    "ringkas": "Pakai tanda kurung",
+    "narasi": "Kita pahami dulu yang diminta.",
+    "butir": [
+     {
+      "narasi": "Nilai x adalah minus dua. Artinya setiap huruf x diganti dengan minus dua.",
+      "tanda": [
+       {
+        "kutip": "x = −2",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Supaya tandanya tidak hilang, minus dua selalu kita tulis di dalam kurung.",
+      "tulis": [
+       {
+        "teks": "2(−2)² − 3(−2) + 5",
+        "label": "Ganti",
+        "gaya": "rumus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu: suku kuadrat",
+    "langkah": "P1",
+    "ringkas": "Kuadratkan dulu",
+    "narasi": "Kita cek pernyataan satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah nilai suku dua x kuadrat adalah delapan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kerjakan pangkatnya dulu. Minus dua dikali minus dua sama dengan positif empat.",
+      "tanda": [
+       {
+        "kutip": "2x²",
+        "alat": "stabilo",
+        "label": "DICEK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "(−2) × (−2) = 4",
+        "label": "① Kuadrat",
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu kalikan dengan dua. Dua kali empat sama dengan delapan.",
+      "tulis": [
+       {
+        "teks": "2 × 4 = 8",
+        "label": "② Kali",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya delapan. Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "2 × 4 = 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua: suku −3x",
+    "langkah": "P2",
+    "ringkas": "Minus kali minus",
+    "narasi": "Sekarang pernyataan dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah nilai suku minus tiga x adalah minus enam?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Minus tiga dikali minus dua. Tandanya sama, jadi hasilnya positif enam.",
+      "tanda": [
+       {
+        "kutip": "− 3x",
+        "alat": "stabilo",
+        "label": "DICEK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "−3 × (−2) = 6",
+        "label": "Hitung",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Seharusnya positif enam. Jadi pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "seharusnya 6"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga: nilai seluruhnya",
+    "langkah": "P3",
+    "ringkas": "Jumlahkan semua suku",
+    "narasi": "Terakhir, pernyataan tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah nilai seluruh bentuk aljabar itu sembilan belas?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita kumpulkan hasil tadi. Suku pertama delapan, suku kedua enam, dan konstantanya lima.",
+      "tanda": [
+       {
+        "kutip": "+ 5",
+        "alat": "stabilo",
+        "label": "KONSTANTA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "8 ; 6 ; 5",
+        "label": "Diketahui",
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: delapan ditambah enam sama dengan empat belas.",
+      "tulis": [
+       {
+        "teks": "8 + 6 = 14",
+        "label": "① Tambah",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: empat belas ditambah lima sama dengan sembilan belas.",
+      "tulis": [
+       {
+        "teks": "14 + 5 = 19",
+        "label": "② Tambah",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d3"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sembilan belas. Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "8 + 6 + 5 = 19"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tanda minus ikut dihitung",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, minus dua kuadrat ditulis minus empat. Padahal minus dikali minus hasilnya positif.",
+      "tulis": [
+       {
+        "teks": "✗ (−2)² = −4",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ (−2)² = 4",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, minus tiga dikali minus dua ditulis minus enam. Padahal hasilnya positif enam.",
+      "tulis": [
+       {
+        "teks": "✗ −3 × (−2) = −6",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ −3 × (−2) = 6",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar · Salah · Benar",
+    "narasi": "Jadi jawabannya benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menghitung nilai bentuk aljabar. Tipsnya, tulis bilangan negatif di dalam kurung.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: substitusi nilai variabel",
+       {
+        "teks": "Tips: bilangan negatif ditulis dalam kurung",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-07",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "kunci": [
+  "Fungsi",
+  "Bukan Fungsi",
+  "Bukan Fungsi"
+ ],
+ "judul": "Ibu Kota Provinsi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ibu Kota Provinsi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sekar, siswa di Surakarta, berlatih relasi dengan data provinsi dan ibu kotanya. Relasi yang ia pakai adalah “beribu kota”, yaitu dari himpunan P ke himpunan K."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "P = {Jawa Tengah, Jawa Timur, Jawa Barat, Banten}"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "K = {Semarang, Surabaya, Bandung, Serang}"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sekar menulis tiga relasi dari P ke K sebagai pasangan berurutan (provinsi, ibu kota). Ia masih berlatih, jadi datanya mungkin keliru atau belum lengkap."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap relasi dari P ke K berikut merupakan Fungsi atau Bukan Fungsi!",
+  "pernyataan": [
+   "Relasi 1 = {(Jawa Tengah, Semarang), (Jawa Timur, Surabaya), (Jawa Barat, Bandung), (Banten, Serang)}",
+   "Relasi 2 = {(Jawa Tengah, Semarang), (Jawa Timur, Surabaya), (Jawa Timur, Bandung), (Jawa Barat, Bandung), (Banten, Serang)}",
+   "Relasi 3 = {(Jawa Tengah, Semarang), (Jawa Timur, Surabaya), (Jawa Barat, Bandung)}"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor tujuh",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu himpunan dan ketiga relasinya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syarat fungsi",
+    "langkah": "Pahami",
+    "ringkas": "Provinsi punya satu kota",
+    "narasi": "Kita pahami dulu pasangan berurutannya.",
+    "butir": [
+     {
+      "narasi": "Setiap pasangan ditulis dengan urutan provinsi dahulu, baru ibu kota. Jadi, komponen pertama berasal dari himpunan P.",
+      "tanda": [
+       {
+        "kutip": "(provinsi, ibu kota)",
+        "alat": "stabilo",
+        "label": "URUTAN PASANGAN"
+       },
+       {
+        "kutip": "P = {Jawa Tengah, Jawa Timur, Jawa Barat, Banten}",
+        "alat": "stabilo",
+        "label": "HIMPUNAN ASAL"
+       }
+      ],
+      "tulis": [
+       "(provinsi, kota)",
+       "asal: P ; kawan: K"
+      ]
+     },
+     {
+      "narasi": "Fungsi artinya setiap anggota P punya tepat satu pasangan di K.",
+      "tulis": [
+       {
+        "teks": "FUNGSI = setiap provinsi tepat satu kota",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tepat satu berarti tidak boleh kosong dan tidak boleh lebih."
+     },
+     {
+      "narasi": "Bukan fungsi artinya ada provinsi yang tidak berpasangan, atau berpasangan dengan lebih dari satu kota. Satu provinsi saja sudah cukup.",
+      "tulis": [
+       {
+        "teks": "BUKAN FUNGSI = ada provinsi tanpa kota atau berkota ganda",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Relasi Satu",
+    "langkah": "P1",
+    "ringkas": "Cek tiap provinsi",
+    "narasi": "Kita cek relasi satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pertanyaannya, apakah keempat provinsi di P muncul tepat satu kali sebagai komponen pertama?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "P = {Jawa Tengah, Jawa Timur, Jawa Barat, Banten}",
+        "alat": "stabilo",
+        "label": "HIMPUNAN ASAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawa Tengah ke Semarang, Jawa Timur ke Surabaya, Jawa Barat ke Bandung, dan Banten ke Serang.",
+      "tulis": [
+       "Jawa Tengah → Semarang",
+       "Jawa Timur → Surabaya",
+       "Jawa Barat → Bandung",
+       "Banten → Serang"
+      ]
+     },
+     {
+      "narasi": "Setiap provinsi muncul satu kali.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "garis",
+        "label": "SATU KALI"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua provinsi punya tepat satu pasangan. Jadi, relasi satu adalah fungsi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Fungsi",
+        "catatan": "semua tepat satu"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Relasi pertama → Fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Relasi Dua",
+    "langkah": "P2",
+    "ringkas": "Ada provinsi ganda?",
+    "narasi": "Sekarang relasi dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Pertanyaannya sama. Apakah setiap provinsi di P hanya muncul satu kali sebagai komponen pertama?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "P = {Jawa Tengah, Jawa Timur, Jawa Barat, Banten}",
+        "alat": "stabilo",
+        "label": "HIMPUNAN ASAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawa Tengah, Jawa Barat, dan Banten masing-masing muncul satu kali.",
+      "tulis": [
+       "Jawa Tengah, Jawa Barat, Banten → satu"
+      ]
+     },
+     {
+      "narasi": "Namun, Jawa Timur muncul dua kali, yaitu dengan Surabaya dan Bandung.",
+      "tulis": [
+       {
+        "teks": "Jawa Timur → Surabaya dan Bandung",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "(Jawa Timur, Surabaya), (Jawa Timur, Bandung)",
+        "alat": "garis",
+        "label": "PASANGAN GANDA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawa Timur punya lebih dari satu pasangan. Jadi, relasi dua bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Bukan Fungsi",
+        "catatan": "Jawa Timur berkota ganda"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Relasi kedua → Bukan Fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Relasi Tiga",
+    "langkah": "P3",
+    "ringkas": "Ada provinsi tanpa kota?",
+    "narasi": "Terakhir, relasi tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Kita cek lagi. Apakah keempat provinsi di P muncul sebagai komponen pertama?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "P = {Jawa Tengah, Jawa Timur, Jawa Barat, Banten}",
+        "alat": "stabilo",
+        "label": "HIMPUNAN ASAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Pasangan yang ada hanya untuk Jawa Tengah, Jawa Timur, dan Jawa Barat. Tidak ada pasangan untuk Banten.",
+      "tanda": [
+       {
+        "kutip": "(Jawa Barat, Bandung)}",
+        "alat": "garis",
+        "label": "TIDAK ADA BANTEN"
+       }
+      ],
+      "tulis": [
+       "Jawa Tengah → Semarang",
+       "Jawa Timur → Surabaya",
+       "Jawa Barat → Bandung",
+       {
+        "teks": "Banten → tidak ada",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada anggota P yang tidak punya pasangan. Jadi, relasi tiga bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Bukan Fungsi",
+        "catatan": "Banten tanpa pasangan"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Relasi ketiga → Bukan Fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Periksa dari sisi P",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menganggap relasi dua bukan fungsi karena Bandung muncul dua kali. Dua provinsi boleh punya ibu kota yang sama.",
+      "tanda": [
+       {
+        "kutip": "(Jawa Timur, Bandung), (Jawa Barat, Bandung)",
+        "alat": "stabilo",
+        "label": "BOLEH SAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ dua provinsi ke satu kota = bukan fungsi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ satu provinsi ke dua kota = bukan fungsi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jangan juga menuntut semua anggota K terpakai. Yang wajib berpasangan adalah semua anggota P.",
+      "tanda": [
+       {
+        "kutip": "K = {Semarang, Surabaya, Bandung, Serang}",
+        "alat": "stabilo",
+        "label": "BOLEH KOSONG"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ semua kota harus terpakai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ semua provinsi harus berpasangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lihat dari sisi P",
+    "narasi": "Jadi jawabannya, fungsi, bukan fungsi, dan bukan fungsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, fungsi memasangkan setiap anggota asal dengan tepat satu anggota kawan. Tipsnya, hitung berapa kali tiap provinsi muncul di depan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Fungsi / Bukan Fungsi / Bukan Fungsi",
+        "warna": "biru"
+       },
+       "Konsep: relasi dan fungsi",
+       {
+        "teks": "Tips: tiap komponen pertama muncul tepat satu kali",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,542 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-29",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Pemeriksaan Lampu Kevin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pemeriksaan Lampu Kevin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kevin bekerja sebagai petugas pemeriksa mutu di sebuah pabrik lampu di Ambon. Setiap hari ia memeriksa sejumlah lampu yang baru selesai dibuat, lalu mencatat lampu yang cacat. Hasil pemeriksaan selama tiga hari tercatat pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 240\"><g id=\"tabel-lampu\"><rect x=\"20\" y=\"20\" width=\"520\" height=\"194\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"520\" height=\"50\" fill=\"#FDE68A\"/><text x=\"100\" y=\"53\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Hari</text><text x=\"280\" y=\"53\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Lampu Diperiksa</text><text x=\"460\" y=\"53\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Lampu Cacat</text><g id=\"baris-senin\"><rect x=\"20\" y=\"70\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"100\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Senin</text><text id=\"diperiksa-senin\" x=\"280\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">100</text><text id=\"cacat-senin\" x=\"460\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text></g><g id=\"baris-selasa\"><rect x=\"20\" y=\"118\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"100\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Selasa</text><text id=\"diperiksa-selasa\" x=\"280\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">200</text><text id=\"cacat-selasa\" x=\"460\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text></g><g id=\"baris-rabu\"><rect x=\"20\" y=\"166\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"100\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Rabu</text><text id=\"diperiksa-rabu\" x=\"280\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">200</text><text id=\"cacat-rabu\" x=\"460\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g></g></svg>",
+    "lebar": 0.65
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bulan depan pabrik itu akan memproduksi 2.500 lampu. Anggap peluang sebuah lampu cacat sama dengan frekuensi relatif lampu cacat dari data tiga hari tersebut."
+   }
+  ],
+  "pertanyaan": "Berapakah perkiraan banyak lampu cacat dari seluruh lampu yang akan diproduksi bulan depan?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "20 lampu"
+   },
+   {
+    "huruf": "B",
+    "teks": "75 lampu"
+   },
+   {
+    "huruf": "C",
+    "teks": "125 lampu"
+   },
+   {
+    "huruf": "D",
+    "teks": "100 lampu"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Frekuensi relatif lampu cacat",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Data pemeriksaan selama tiga hari ada di tabel. Semua barisnya akan kita pakai.",
+      "tanda": [
+       {
+        "svg": "tabel-lampu",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Soal meminta peluang cacat dianggap sama dengan frekuensi relatif dari data.",
+      "tanda": [
+       {
+        "kutip": "peluang sebuah lampu cacat sama dengan frekuensi relatif",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "peluang = frekuensi relatif"
+      ]
+     },
+     {
+      "narasi": "Lampu yang akan diproduksi bulan depan banyaknya dua ribu lima ratus.",
+      "tanda": [
+       {
+        "kutip": "2.500 lampu",
+        "alat": "lingkar",
+        "label": "DIPRODUKSI"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari adalah perkiraan banyak lampu cacat dari produksi itu.",
+      "tulis": [
+       "dicari: perkiraan lampu cacat"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung frekuensi relatif",
+    "langkah": "Hitung",
+    "ringkas": "Cacat : diperiksa",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Pertama, lampu yang diperiksa tiap hari: seratus, dua ratus, dan dua ratus.",
+      "tanda": [
+       {
+        "svg": "diperiksa-senin",
+        "alat": "sorot",
+        "label": "DIPERIKSA"
+       },
+       {
+        "svg": "diperiksa-selasa",
+        "alat": "sorot"
+       },
+       {
+        "svg": "diperiksa-rabu",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "diperiksa: 100 ; 200 ; 200",
+        "dari": [
+         {
+          "angka": "100",
+          "svg": "diperiksa-senin"
+         },
+         {
+          "angka": "200",
+          "svg": "diperiksa-selasa"
+         },
+         {
+          "angka": "200",
+          "svg": "diperiksa-rabu"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "200",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "200",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lampu cacat tiap hari: tiga, sembilan, dan delapan.",
+      "tanda": [
+       {
+        "svg": "cacat-senin",
+        "alat": "sorot",
+        "label": "CACAT"
+       },
+       {
+        "svg": "cacat-selasa",
+        "alat": "sorot"
+       },
+       {
+        "svg": "cacat-rabu",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cacat: 3 ; 9 ; 8",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "cacat-senin"
+         },
+         {
+          "angka": "9",
+          "svg": "cacat-selasa"
+         },
+         {
+          "angka": "8",
+          "svg": "cacat-rabu"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: frekuensi relatif lampu cacat.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "frekuensi relatif cacat = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya: frekuensi relatif sama dengan banyak lampu cacat dibagi banyak lampu yang diperiksa.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "frekuensi relatif = banyak cacat : banyak diperiksa"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan lampu yang diperiksa. Seratus tambah dua ratus tambah dua ratus, hasilnya lima ratus.",
+      "tulis": [
+       {
+        "label": "① Diperiksa",
+        "teks": "100 + 200 + 200 = 500",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "d1"
+         },
+         {
+          "angka": "200",
+          "hasil": "d2"
+         },
+         {
+          "angka": "200",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "500",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan lampu cacat. Tiga tambah sembilan tambah delapan, hasilnya dua puluh.",
+      "tulis": [
+       {
+        "label": "② Cacat",
+        "teks": "3 + 9 + 8 = 20",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d4"
+         },
+         {
+          "angka": "9",
+          "hasil": "d5"
+         },
+         {
+          "angka": "8",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: ganti ke rumus. Dua puluh dibagi lima ratus, disederhanakan menjadi satu per dua puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Ganti",
+        "teks": "20 : 500 = 1/25",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h2"
+         },
+         {
+          "angka": "500",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "1/25",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi frekuensi relatif lampu cacat adalah satu per dua puluh lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "frekuensi relatif = 1/25",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1/25",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung perkiraan cacat",
+    "langkah": "Hitung",
+    "ringkas": "1/25 × produksi",
+    "narasi": "Sekarang kita perkirakan lampu cacat bulan depan.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, peluang lampu cacat sama dengan satu per dua puluh lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "peluang cacat = 1/25",
+        "hasil": {
+         "angka": "1/25",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bulan depan pabrik memproduksi dua ribu lima ratus lampu.",
+      "tanda": [
+       {
+        "kutip": "2.500 lampu",
+        "alat": "lingkar",
+        "label": "DIPRODUKSI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "produksi = 2.500",
+        "dari": [
+         {
+          "angka": "2.500",
+          "kutip": "2.500 lampu"
+         }
+        ],
+        "hasil": {
+         "angka": "2.500",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: perkiraan banyak lampu cacat dari produksi itu.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "perkiraan cacat = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: satu dari tiap dua puluh lima lampu cacat."
+     },
+     {
+      "narasi": "Jadi kalikan satu per dua puluh lima dengan dua ribu lima ratus. Hasilnya seratus.",
+      "tulis": [
+       {
+        "label": "① Perkiraan",
+        "teks": "1/25 × 2.500 = 100",
+        "dari": [
+         {
+          "angka": "1/25",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2.500",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "100",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi perkiraan lampu cacat ada seratus.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "perkiraan cacat = 100 lampu",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua puluh, hanya banyak lampu cacat pada data. Itu bukan perkiraan untuk produksi yang jauh lebih banyak.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya cacat pada data"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tujuh puluh lima, muncul kalau hanya memakai data hari Senin, yaitu tiga per seratus dikali dua ribu lima ratus.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya data hari Senin"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seratus dua puluh lima, muncul kalau dua ribu lima ratus dibagi dua puluh. Itu pembagian yang dibalik.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "pembagian dibalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus, sesuai hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "1/25 × 2.500 = 100"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pakai seluruh data",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memakai data satu hari saja atau membalik pembagian. Padahal frekuensi relatif memakai seluruh data, yaitu cacat dibagi diperiksa.",
+      "tulis": [
+       {
+        "teks": "✗ data 1 hari atau diperiksa : cacat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cacat : diperiksa, semua hari dijumlah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Perkiraan cacat = 100",
+    "narasi": "Jadi jawabannya D, seratus lampu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya frekuensi relatif. Tipsnya, jumlahkan semua data dulu, hitung perbandingannya, lalu kalikan dengan banyak produksi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 100 lampu",
+        "warna": "biru"
+       },
+       "Konsep: frekuensi relatif = kejadian : seluruh percobaan",
+       {
+        "teks": "Tips: perkiraan = frekuensi relatif × banyak total",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

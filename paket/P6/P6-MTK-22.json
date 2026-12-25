@@ -1,0 +1,422 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-22",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Kekongruenan dan Kesebangunan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Dua Trapesium Sebangun",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Dua Trapesium Sebangun"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Trapesium I dan trapesium II sebangun. Sisi sejajar terpendek trapesium II bersesuaian dengan sisi sejajar terpendek trapesium I. Ukuran kedua trapesium tampak pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 370\" role=\"img\"><polygon id=\"trapesium-1\" points=\"30,300 330,300 270,180 90,180\" fill=\"#e8f1fb\" stroke=\"#1f3a5f\" stroke-width=\"4\"/><polygon id=\"trapesium-2\" points=\"430,300 880,300 790,120 520,120\" fill=\"#eaf6ea\" stroke=\"#1f5f3a\" stroke-width=\"4\"/><text x=\"180\" y=\"222\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1f3a5f\">I</text><text id=\"luas-1\" x=\"180\" y=\"266\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">L = 32 cm²</text><text id=\"atas-1\" x=\"180\" y=\"165\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">6 cm</text><text id=\"bawah-1\" x=\"180\" y=\"345\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">10 cm</text><text x=\"655\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1f5f3a\">II</text><text id=\"atas-2\" x=\"655\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">9 cm</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Luas trapesium II adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "72 cm²"
+   },
+   {
+    "huruf": "B",
+    "teks": "48 cm²"
+   },
+   {
+    "huruf": "C",
+    "teks": "108 cm²"
+   },
+   {
+    "huruf": "D",
+    "teks": "96 cm²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Sebangun, luas ikut skala",
+    "narasi": "Kita lihat dulu apa yang diminta dan data apa yang dipakai.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah luas trapesium dua.",
+      "tanda": [
+       {
+        "kutip": "Luas trapesium II",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua trapesium sebangun. Sisi sejajar terpendek yang satu bersesuaian dengan sisi sejajar terpendek yang lain, jadi keduanya bisa dibandingkan.",
+      "tanda": [
+       {
+        "kutip": "bersesuaian",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang kita pakai: luas trapesium satu, sisi terpendek trapesium satu, dan sisi terpendek trapesium dua.",
+      "tanda": [
+       {
+        "svg": "luas-1",
+        "alat": "lingkar",
+        "label": "DATA"
+       },
+       {
+        "svg": "atas-1",
+        "alat": "lingkar",
+        "label": "DATA"
+       },
+       {
+        "svg": "atas-2",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi bawah trapesium satu tidak kita perlukan, karena luasnya sudah diketahui.",
+      "tanda": [
+       {
+        "svg": "bawah-1",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat sifatnya. Kalau semua sisi diperbesar sebanyak skala, luasnya ikut membesar sebanyak skala dikali skala.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "luas baru = skala × skala × luas lama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari skala, lalu luas",
+    "langkah": "Hitung",
+    "ringkas": "Skala, kuadrat, luas",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Luas trapesium satu tiga puluh dua. Sisi terpendek trapesium satu enam, dan trapesium dua sembilan.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "luas I = 32",
+        "dari": [
+         {
+          "angka": "32",
+          "svg": "luas-1"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "sisi atas I = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "atas-1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "sisi atas II = 9",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "atas-2"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa luas trapesium dua?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "luas II = … cm² ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari skala. Sembilan dibagi enam sama dengan satu koma lima.",
+      "tulis": [
+       {
+        "label": "① Skala",
+        "teks": "9 : 6 = 1,5",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d3"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "1,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: luas ikut skala dikali skala. Satu koma lima kali satu koma lima sama dengan dua koma dua lima.",
+      "tulis": [
+       {
+        "label": "② Kuadratkan",
+        "teks": "1,5 × 1,5 = 2,25",
+        "dari": [
+         {
+          "angka": "1,5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "1,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "2,25",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kalikan luas trapesium satu dengan dua koma dua lima."
+     },
+     {
+      "narasi": "Tiga puluh dua kali dua koma dua lima sama dengan tujuh puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Luas II",
+        "teks": "32 × 2,25 = 72",
+        "dari": [
+         {
+          "angka": "32",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2,25",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "72",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas trapesium dua adalah tujuh puluh dua sentimeter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "luas II = 72 cm²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "72",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk asal opsi yang salah.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tujuh puluh dua, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "32 × 2,25 = 72"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat puluh delapan. Ini muncul kalau luas hanya dikali skala satu kali. Padahal panjang dan tinggi sama-sama membesar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "skala harus dua kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seratus delapan. Ini muncul kalau luas dikali skala tiga kali, seperti menghitung volume. Padahal luas cukup dua kali.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "skala cukup dua kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, sembilan puluh enam. Ini muncul kalau luas dikali selisih sisi, yaitu tiga. Padahal yang dipakai skala, bukan selisih.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "selisih sisi bukan skala"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pilih sisi yang bersesuaian",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memperbesar luas hanya sebanyak skala. Luas harus dikali skala dua kali.",
+      "tulis": [
+       {
+        "teks": "✗ luas × skala",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ luas × skala × skala",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membandingkan sisi yang tidak bersesuaian, misalnya sisi terpendek dengan sisi terpanjang. Bandingkan sisi terpendek dengan sisi terpendek.",
+      "tulis": [
+       {
+        "teks": "✗ 9 : 10",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "atas-2"
+         },
+         {
+          "angka": "10",
+          "svg": "bawah-1"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 9 : 6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "atas-2"
+         },
+         {
+          "angka": "6",
+          "svg": "atas-1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Skala dua kali pada luas",
+    "narasi": "Jadi jawabannya A, tujuh puluh dua sentimeter persegi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesebangunan trapesium. Tipsnya, cari skala dari sisi yang bersesuaian, lalu kalikan luas dengan skala dua kali.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 72 cm²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "72",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: kesebangunan trapesium",
+       {
+        "teks": "Tips: luas × skala × skala",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

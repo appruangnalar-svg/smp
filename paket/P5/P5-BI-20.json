@@ -1,0 +1,341 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-20",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 20,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyimpulkan perbedaan unsur intrinsik (watak tokoh) dalam teks",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Watak Tala dan Gori",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tala dan Gori di Pantai Malam"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam itu pasir pantai bergetar pelan. Dari dua sarang yang berdekatan, tukik-tukik kecil naik ke permukaan. Tala keluar dari sarang di bawah pohon ketapang. Pasir di sarangnya sejuk. Gori keluar dari sarang di tempat terbuka. Pasir di sarangnya hangat karena disinari matahari sepanjang hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Ayo, kita berlomba ke laut!\" seru Gori. \"Aku pasti sampai lebih dulu. Aku tidak perlu bertanya kepada siapa pun.\" Tanpa menoleh, ia merayap ke arah cahaya terang di belakang pantai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tala tidak ikut berlari. Ia diam dan memperhatikan sekelilingnya. \"Tunggu, Gori,\" katanya. \"Cahaya itu datang dari darat. Di sebelah sana permukaan air berkilau karena memantulkan cahaya bulan. Laut pasti ke arah sana.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Kepiting yang kebetulan lewat membenarkan. \"Cahaya terang itu lampu penginapan. Tukik sering tersesat karena mengejarnya. Kalian menetas pada malam hari sebab pasir di siang hari terlalu panas dan banyak pemangsa berkeliaran.\" Ia menambahkan, \"Panas pasir juga memengaruhi kalian. Sarang yang hangat menghasilkan lebih banyak tukik betina, sedangkan sarang yang sejuk menghasilkan lebih banyak tukik jantan. Pasir yang terlalu panas bahkan membuat telur tidak menetas.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gori terdiam. Ia malu, lalu berbalik arah. \"Maaf, tadi aku terlalu yakin pada diriku sendiri,\" katanya. Keduanya merayap bersama menuju ombak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketika ombak pertama menyapu tubuh mereka, Tala tersenyum. \"Memperhatikan dulu tidak membuat kita lambat,\" katanya. \"Justru kita selamat.\""
+   }
+  ],
+  "pertanyaan": "Tentukan benar atau salah setiap pernyataan berikut tentang watak tokoh dalam fabel tersebut!",
+  "pernyataan": [
+   "Tala dan Gori sama-sama memperhatikan keadaan sekitar sebelum bergerak ke laut.",
+   "Tala bersikap tergesa-gesa karena ingin sampai di laut lebih dulu daripada Gori.",
+   "Pada awal cerita, Tala bersikap teliti, sedangkan Gori bersikap sombong dan tergesa-gesa."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Arti Benar dan Salah",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan watak dua tokoh",
+    "narasi": "Soal ini membandingkan watak dua tokoh.",
+    "butir": [
+     {
+      "narasi": "Watak tokoh kita simpulkan dari ucapan dan tindakannya. Di sini ada dua tokoh yang berbeda: Tala dan Gori.",
+      "tanda": [
+       {
+        "kutip": "Tala tidak ikut berlari.",
+        "alat": "stabilo",
+        "label": "TINDAKAN TALA"
+       },
+       {
+        "kutip": "Tanpa menoleh",
+        "alat": "stabilo",
+        "label": "TINDAKAN GORI"
+       }
+      ]
+     },
+     {
+      "narasi": "Benar berarti sesuai dengan ucapan dan tindakan tokoh. Salah berarti tidak sesuai, atau wataknya tertukar.",
+      "tulis": [
+       "BENAR = sesuai ucapan dan tindakan tokoh",
+       "SALAH = tidak sesuai / tertukar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Keduanya memperhatikan?",
+    "narasi": "Kita mulai dari pernyataan satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: keduanya sama-sama memperhatikan keadaan sekitar sebelum bergerak. Kita periksa satu per satu.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tala diam dan memperhatikan sekelilingnya. Itu sesuai.",
+      "tanda": [
+       {
+        "kutip": "Ia diam dan memperhatikan sekelilingnya.",
+        "alat": "stabilo",
+        "label": "TALA"
+       }
+      ]
+     },
+     {
+      "narasi": "Gori justru berkata pasti sampai lebih dulu dan bergerak tanpa menoleh. Ia tidak memperhatikan keadaan.",
+      "tanda": [
+       {
+        "kutip": "Aku pasti sampai lebih dulu.",
+        "alat": "stabilo",
+        "label": "GORI"
+       },
+       {
+        "kutip": "Tanpa menoleh",
+        "alat": "stabilo",
+        "label": "TANPA MENOLEH"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: salah, karena hanya Tala yang memperhatikan.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "Gori tidak memperhatikan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Siapa yang tergesa-gesa?",
+    "narasi": "Sekarang pernyataan dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: Tala tergesa-gesa karena ingin lebih dulu sampai di laut. Kita cek siapa yang mengajak berlomba.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang mengajak berlomba dan yakin sampai lebih dulu adalah Gori, bukan Tala.",
+      "tanda": [
+       {
+        "kutip": "Ayo, kita berlomba ke laut!",
+        "alat": "stabilo",
+        "label": "GORI MENGAJAK"
+       },
+       {
+        "kutip": "Aku pasti sampai lebih dulu.",
+        "alat": "stabilo",
+        "label": "GORI YAKIN"
+       }
+      ]
+     },
+     {
+      "narasi": "Tala justru tidak ikut berlari dan memilih menunggu.",
+      "tanda": [
+       {
+        "kutip": "Tala tidak ikut berlari.",
+        "alat": "stabilo",
+        "label": "TALA TENANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: salah, karena watak kedua tokoh tertukar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Watak tertukar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Teliti lawan sombong",
+    "narasi": "Terakhir pernyataan tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: pada awal cerita Tala teliti, sedangkan Gori sombong dan tergesa-gesa. Kita cari buktinya untuk masing-masing.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tala teliti: ia diam, memperhatikan sekeliling, lalu menjelaskan arah laut dari kilau air.",
+      "tanda": [
+       {
+        "kutip": "Ia diam dan memperhatikan sekelilingnya.",
+        "alat": "stabilo",
+        "label": "TELITI"
+       },
+       {
+        "kutip": "permukaan air berkilau karena memantulkan cahaya bulan",
+        "alat": "stabilo",
+        "label": "ALASAN TALA"
+       }
+      ]
+     },
+     {
+      "narasi": "Gori sombong dan tergesa-gesa: ia merasa pasti menang dan tidak perlu bertanya, lalu langsung merayap.",
+      "tanda": [
+       {
+        "kutip": "Aku tidak perlu bertanya kepada siapa pun.",
+        "alat": "stabilo",
+        "label": "SOMBONG"
+       },
+       {
+        "kutip": "Tanpa menoleh",
+        "alat": "stabilo",
+        "label": "TERGESA-GESA"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: benar. Keterangan awal cerita sesuai dengan bukti.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "Sesuai bukti keduanya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tertukar dan salah waktu",
+    "narasi": "Dua jebakan pada soal watak.",
+    "butir": [
+     {
+      "narasi": "Pertama, menukar watak tokoh. Yang tergesa-gesa adalah Gori, bukan Tala.",
+      "tulis": [
+       {
+        "teks": "✗ Tala tergesa-gesa",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Gori tergesa-gesa",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa keterangan waktu. Pada akhir cerita Gori menyesal, tetapi pernyataan tiga hanya membahas awal cerita.",
+      "tulis": [
+       {
+        "teks": "✗ Gori sombong sampai akhir",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Gori sombong pada awal cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Salah, Benar",
+    "narasi": "Jadi jawabannya salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbedaan watak tokoh. Tipsnya, cari ucapan dan tindakan tiap tokoh, lalu cocokkan dengan pernyataan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: perbedaan watak tokoh",
+       {
+        "teks": "Tips: pasangkan tokoh dengan tindakannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

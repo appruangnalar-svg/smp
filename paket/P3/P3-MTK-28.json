@@ -1,0 +1,444 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-28",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 28,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Undian Doorprize Ayu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ayu tinggal di Mataram. Ia mengikuti undian doorprize pada acara jalan sehat. Panitia menyimpan kupon undian di dalam sebuah kotak. Banyak kupon menurut jenisnya ditunjukkan pada gambar berikut. Kupon sepeda dan kupon payung adalah kupon berhadiah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 260\"><rect width=\"600\" height=\"260\" fill=\"#fff\"/><g id=\"gambar\"><text x=\"300\" y=\"36\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">Isi Kotak Undian</text><g id=\"sepeda\"><rect x=\"10\" y=\"55\" width=\"180\" height=\"195\" rx=\"14\" fill=\"#DBEAFE\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"100\" y=\"102\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111\">Sepeda</text></g><g id=\"jml-sepeda\"><text x=\"100\" y=\"175\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"100\" y=\"220\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111\">kupon</text></g><g id=\"payung\"><rect x=\"210\" y=\"55\" width=\"180\" height=\"195\" rx=\"14\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"3\"/><text x=\"300\" y=\"102\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111\">Payung</text></g><g id=\"jml-payung\"><text x=\"300\" y=\"175\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">13</text><text x=\"300\" y=\"220\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111\">kupon</text></g><g id=\"tanpa\"><rect x=\"410\" y=\"55\" width=\"180\" height=\"195\" rx=\"14\" fill=\"#F3F4F6\" stroke=\"#4B5563\" stroke-width=\"3\"/><text x=\"500\" y=\"102\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111\">Tanpa Hadiah</text></g><g id=\"jml-tanpa\"><text x=\"500\" y=\"175\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">16</text><text x=\"500\" y=\"220\" font-size=\"24\" text-anchor=\"middle\" fill=\"#111\">kupon</text></g></g></svg>",
+    "lebar": 0.65
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebelum Ayu, tiga peserta mengambil masing-masing 1 kupon secara acak dan kupon tersebut tidak dikembalikan ke dalam kotak. Hasil pengambilan ketiga peserta adalah 1 kupon sepeda, 1 kupon payung, dan 1 kupon tanpa hadiah. Selanjutnya, Ayu mengambil 1 kupon secara acak."
+   }
+  ],
+  "pertanyaan": "Berapakah peluang Ayu mendapatkan kupon berhadiah?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">15</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">14</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">16</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">29</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">16</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Keadaan awal",
+    "langkah": "Pahami",
+    "ringkas": "Sudah ada yang terambil!",
+    "narasi": "Kita pahami dulu isi kotak undiannya.",
+    "butir": [
+     {
+      "narasi": "Di dalam kotak ada tiga jenis kupon. Banyaknya ada di gambar.",
+      "tanda": [
+       {
+        "svg": "gambar",
+        "alat": "sorot",
+        "label": "DATA AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga peserta sudah mengambil kupon dan tidak mengembalikannya. Yang terambil satu sepeda, satu payung, dan satu tanpa hadiah.",
+      "tanda": [
+       {
+        "kutip": "tidak dikembalikan ke dalam kotak",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "1 kupon sepeda, 1 kupon payung, dan 1 kupon tanpa hadiah",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya peluang Ayu mendapat kupon berhadiah. Kupon berhadiah adalah kupon sepeda dan kupon payung.",
+      "tanda": [
+       {
+        "svg": "sepeda",
+        "alat": "lingkar",
+        "label": "BERHADIAH"
+       },
+       {
+        "svg": "payung",
+        "alat": "lingkar",
+        "label": "BERHADIAH"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung peluang",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi dua-duanya",
+    "narasi": "Sekarang kita hitung bersama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu isi kotak dari gambar. Ada tiga sepeda, tiga belas payung, dan enam belas tanpa hadiah.",
+      "tanda": [
+       {
+        "svg": "gambar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sepeda 3 ; payung 13 ; tanpa hadiah 16",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jml-sepeda"
+         },
+         {
+          "angka": "13",
+          "svg": "jml-payung"
+         },
+         {
+          "angka": "16",
+          "svg": "jml-tanpa"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "13",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang Ayu mendapat kupon berhadiah.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "P(berhadiah) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus peluang: banyak kejadian yang dicari dibagi banyak semua kemungkinan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "P(A) = n(A) : n(S)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisa kupon sepeda. Tiga dikurang satu, sama dengan dua.",
+      "tanda": [
+       {
+        "kutip": "1 kupon sepeda",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Sisa sepeda",
+        "teks": "3 − 1 = 2",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 kupon sepeda"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sisa kupon payung. Tiga belas dikurang satu, sama dengan dua belas.",
+      "tanda": [
+       {
+        "kutip": "1 kupon payung",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Sisa payung",
+        "teks": "13 − 1 = 12",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 kupon payung"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sisa kupon tanpa hadiah. Enam belas dikurang satu, sama dengan lima belas.",
+      "tanda": [
+       {
+        "kutip": "1 kupon tanpa hadiah",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Sisa tanpa",
+        "teks": "16 − 1 = 15",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "d3"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 kupon tanpa hadiah"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: kupon berhadiah yang tersisa. Dua tambah dua belas, sama dengan empat belas.",
+      "tulis": [
+       {
+        "label": "④ Berhadiah",
+        "teks": "2 + 12 = 14",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "h1"
+         },
+         {
+          "angka": "12",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: sisa semua kupon. Empat belas tambah lima belas, sama dengan dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "⑤ Sisa semua",
+        "teks": "14 + 15 = 29",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "h4"
+         },
+         {
+          "angka": "15",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "29",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluang Ayu mendapat kupon berhadiah adalah empat belas per dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "P(berhadiah) = 14/29",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "h4"
+         },
+         {
+          "angka": "29",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Pembilang dan penyebut dicek",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima belas per dua puluh sembilan. Itu peluang mendapat kupon tanpa hadiah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "peluang tanpa hadiah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat belas per dua puluh sembilan. Ada empat belas kupon berhadiah dari dua puluh sembilan kupon.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "14 berhadiah dari 29"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam belas per dua puluh sembilan. Kupon berhadiah tidak dikurangi, padahal dua sudah terambil.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "berhadiah lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tujuh per enam belas, sama dengan empat belas per tiga puluh dua. Total kupon lupa dikurangi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "total lupa dikurangi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kurangi pembilang dan penyebut",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Ada yang hanya mengurangi pembilangnya, ada juga yang hanya mengurangi penyebutnya. Padahal keduanya harus dikurangi.",
+      "tulis": [
+       {
+        "teks": "✗ 16/29 atau 14/32",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kurangi kupon berhadiah DAN total kupon",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung sisa dulu",
+    "narasi": "Jadi jawabannya B, empat belas per dua puluh sembilan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang pengambilan tanpa pengembalian. Tipsnya, hitung dulu sisa kupon berhadiah dan sisa seluruh kupon.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 14/29",
+        "warna": "biru"
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: hitung sisa dulu, baru peluang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

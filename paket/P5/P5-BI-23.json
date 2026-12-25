@@ -1,0 +1,274 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-23",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 23,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tidak Tepat",
+  "Tidak Tepat",
+  "Tepat"
+ ],
+ "judul": "Kota Belum Tidur",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kota Belum Tidur"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Matahari pamit di balik gedung,\nlampu jalan membuka matanya satu-satu.\nKendaraan mengalir, sungai cahaya yang lambat,\nklakson bersahutan seperti anak-anak berebut bicara."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di trotoar, penjual wedang meniup tangannya,\nuap panci menari memeluk dingin.\nJendela-jendela tinggi menyimpan bintangnya sendiri,\nsedangkan bintang di langit malu-malu bersembunyi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Larut malam, jalan pun menghela napas.\nHanya sapu seorang lelaki tua yang masih berbisik pada aspal,\nmenyiapkan pagi bagi orang-orang\nyang tak pernah tahu namanya."
+   }
+  ],
+  "pertanyaan": "Tentukan Tepat atau Tidak Tepat penjelasan makna larik puisi berikut!",
+  "pernyataan": [
+   "Larik “klakson bersahutan seperti anak-anak berebut bicara” menggambarkan jalan yang ceria karena banyak anak bermain.",
+   "Larik “Jendela-jendela tinggi menyimpan bintangnya sendiri” berarti bintang di langit tampak jelas dari jendela gedung.",
+   "Larik “jalan pun menghela napas” menggambarkan jalan yang mulai lengang setelah lama dipadati kesibukan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca puisi dan setiap pernyataannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami bahasa kias",
+    "langkah": "Pahami",
+    "ringkas": "Jangan artikan mentah-mentah",
+    "narasi": "Soal ini menanyakan makna larik yang memakai bahasa kias.",
+    "butir": [
+     {
+      "narasi": "Tepat berarti penjelasannya sesuai dengan maksud larik dan larik di sekitarnya. Tidak Tepat berarti maksudnya melenceng.",
+      "tulis": [
+       "TEPAT = sesuai larik dan konteks",
+       "TIDAK TEPAT = melenceng dari konteks"
+      ]
+     },
+     {
+      "narasi": "Bahasa kias tidak selalu bermakna sebenarnya. Kita perlu membaca larik sebelum dan sesudahnya.",
+      "tulis": [
+       "Cara: cari yang dibandingkan + cek larik sekitar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Anak-anak sungguhan?",
+    "narasi": "Apakah benar ada anak-anak yang bermain?",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Perhatikan kata seperti. Anak-anak hanya menjadi pembanding, sedangkan yang dibicarakan adalah bunyi klakson.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "seperti anak-anak berebut bicara.",
+        "alat": "stabilo",
+        "label": "PEMBANDING"
+       }
+      ]
+     },
+     {
+      "narasi": "Anak yang berebut bicara terdengar riuh dan tumpang tindih. Jadi, maknanya klakson berbunyi ramai dan bising, bukan anak-anak sedang bermain.",
+      "tulis": [
+       "klakson ≈ anak berebut bicara → riuh, bising"
+      ]
+     },
+     {
+      "narasi": "Pernyataan pertama Tidak Tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Tepat",
+        "catatan": "anak-anak hanya pembanding"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Bintang yang mana?",
+    "narasi": "Apakah bintang di jendela sama dengan bintang di langit?",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Jendela tinggi menyimpan bintangnya sendiri. Kata sendiri menunjukkan bahwa bintang itu milik jendela, bukan milik langit.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "bintangnya sendiri,",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Larik berikutnya malah menyebut bintang di langit bersembunyi. Jadi, bintang di jendela adalah kiasan untuk cahaya lampu di dalam gedung.",
+      "tanda": [
+       {
+        "kutip": "malu-malu bersembunyi",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "bintang di jendela = cahaya lampu gedung"
+      ]
+     },
+     {
+      "narasi": "Pernyataan kedua Tidak Tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Tepat",
+        "catatan": "maksudnya lampu dalam gedung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Jalan beristirahat",
+    "narasi": "Jalan tidak bernapas. Lalu, apa maksudnya?",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Orang biasanya menghela napas untuk melepas lelah. Di sini, jalan digambarkan seperti orang yang akhirnya bisa beristirahat.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "jalan pun menghela napas.",
+        "alat": "stabilo",
+        "label": "PERSONIFIKASI"
+       }
+      ]
+     },
+     {
+      "narasi": "Waktunya sudah larut malam dan hanya terdengar sapu seorang lelaki tua.",
+      "tulis": [
+       "awal: ramai → larut malam: lengang"
+      ],
+      "tanda": [
+       {
+        "kutip": "Hanya sapu seorang lelaki tua",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini berbeda dengan awal puisi yang penuh kendaraan dan klakson."
+     },
+     {
+      "narasi": "Pernyataan ketiga Tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tepat",
+        "catatan": "kesibukan sudah mereda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas makna harfiah",
+    "langkah": "Jebakan",
+    "ringkas": "Cek larik sekitarnya",
+    "narasi": "Jebakannya ada pada kata yang kelihatan jelas.",
+    "butir": [
+     {
+      "narasi": "Melihat kata anak-anak atau bintang, kita bisa langsung mengira bendanya sungguh ada. Padahal, keduanya dipakai sebagai kiasan.",
+      "tulis": [
+       {
+        "teks": "✗ Mengartikan kata satu per satu",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Baca larik utuh dan sekitarnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sudah terjawab semua",
+    "narasi": "Jadi, jawabannya Tidak Tepat, Tidak Tepat, dan Tepat.",
+    "butir": [
+     {
+      "narasi": "Cari dulu apa yang sebenarnya dibicarakan, lalu cocokkan dengan suasananya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak Tepat, Tidak Tepat, Tepat",
+        "warna": "hijau"
+       },
+       "Konsep: perumpamaan, kiasan, personifikasi",
+       "Tips: tanya “ini sebenarnya apa?”"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

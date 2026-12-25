@@ -1,0 +1,449 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-10",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 10,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Bagasi Pesawat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bagasi Pesawat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gilang dari Bandung akan bepergian dengan pesawat. Batas berat bagasi yang diizinkan adalah 24 kg."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Koper kosong Gilang beratnya 6 kg. Ia mengisi koper dengan barang seberat x kg. Berat koper beserta isinya tidak boleh melebihi batas."
+   }
+  ],
+  "pertanyaan": "Garis bilangan yang menunjukkan semua nilai x yang memenuhi syarat berat bagasi Gilang adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-a\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-a)\" marker-end=\"url(#m-a)\"/><line id=\"a-arsir\" x1=\"20\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"28\" x2=\"50\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">14</text><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">16</text><line x1=\"230\" y1=\"28\" x2=\"230\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">18</text><line x1=\"290\" y1=\"28\" x2=\"290\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text><line x1=\"350\" y1=\"28\" x2=\"350\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">22</text><line x1=\"410\" y1=\"28\" x2=\"410\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">24</text><line x1=\"470\" y1=\"28\" x2=\"470\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">26</text><line x1=\"530\" y1=\"28\" x2=\"530\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">28</text><line x1=\"590\" y1=\"28\" x2=\"590\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text><line x1=\"650\" y1=\"28\" x2=\"650\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">32</text><circle id=\"a-titik\" cx=\"230\" cy=\"40\" r=\"12\" fill=\"#fff\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-b\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-b)\" marker-end=\"url(#m-b)\"/><line id=\"b-arsir\" x1=\"230\" y1=\"40\" x2=\"680\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"28\" x2=\"50\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">14</text><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">16</text><line x1=\"230\" y1=\"28\" x2=\"230\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">18</text><line x1=\"290\" y1=\"28\" x2=\"290\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text><line x1=\"350\" y1=\"28\" x2=\"350\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">22</text><line x1=\"410\" y1=\"28\" x2=\"410\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">24</text><line x1=\"470\" y1=\"28\" x2=\"470\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">26</text><line x1=\"530\" y1=\"28\" x2=\"530\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">28</text><line x1=\"590\" y1=\"28\" x2=\"590\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text><line x1=\"650\" y1=\"28\" x2=\"650\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">32</text><circle id=\"b-titik\" cx=\"230\" cy=\"40\" r=\"12\" fill=\"#1E1B4B\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-c\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-c)\" marker-end=\"url(#m-c)\"/><line id=\"c-arsir\" x1=\"20\" y1=\"40\" x2=\"590\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"28\" x2=\"50\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">14</text><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">16</text><line x1=\"230\" y1=\"28\" x2=\"230\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">18</text><line x1=\"290\" y1=\"28\" x2=\"290\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text><line x1=\"350\" y1=\"28\" x2=\"350\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">22</text><line x1=\"410\" y1=\"28\" x2=\"410\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">24</text><line x1=\"470\" y1=\"28\" x2=\"470\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">26</text><line x1=\"530\" y1=\"28\" x2=\"530\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">28</text><line x1=\"590\" y1=\"28\" x2=\"590\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text><line x1=\"650\" y1=\"28\" x2=\"650\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">32</text><circle id=\"c-titik\" cx=\"590\" cy=\"40\" r=\"12\" fill=\"#1E1B4B\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 100\"><defs><marker id=\"m-d\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10\" fill=\"none\" stroke=\"#1E1B4B\" stroke-width=\"2\"/></marker></defs>\n<line x1=\"15\" y1=\"40\" x2=\"685\" y2=\"40\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-start=\"url(#m-d)\" marker-end=\"url(#m-d)\"/><line id=\"d-arsir\" x1=\"20\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"#22D3EE\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"28\" x2=\"50\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"50\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">12</text><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"110\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">14</text><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"170\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">16</text><line x1=\"230\" y1=\"28\" x2=\"230\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"230\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">18</text><line x1=\"290\" y1=\"28\" x2=\"290\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"290\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">20</text><line x1=\"350\" y1=\"28\" x2=\"350\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"350\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">22</text><line x1=\"410\" y1=\"28\" x2=\"410\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"410\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">24</text><line x1=\"470\" y1=\"28\" x2=\"470\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"470\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">26</text><line x1=\"530\" y1=\"28\" x2=\"530\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"530\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">28</text><line x1=\"590\" y1=\"28\" x2=\"590\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"590\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text><line x1=\"650\" y1=\"28\" x2=\"650\" y2=\"52\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><text x=\"650\" y=\"88\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">32</text><circle id=\"d-titik\" cx=\"230\" cy=\"40\" r=\"12\" fill=\"#1E1B4B\" stroke=\"#1E1B4B\" stroke-width=\"4\"/></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari informasi",
+    "langkah": "Pahami",
+    "ringkas": "Batas, berat, syarat",
+    "narasi": "Kita cari dulu informasi penting dari cerita.",
+    "butir": [
+     {
+      "narasi": "Batas berat bagasi adalah dua puluh empat kilogram. Ini angka batasnya.",
+      "tanda": [
+       {
+        "kutip": "24 kg",
+        "alat": "stabilo",
+        "label": "BATAS BAGASI"
+       }
+      ]
+     },
+     {
+      "narasi": "Koper kosong beratnya enam kilogram, dan isinya x kilogram.",
+      "tanda": [
+       {
+        "kutip": "6 kg",
+        "alat": "stabilo",
+        "label": "BERAT KOPER"
+       },
+       {
+        "kutip": "x kg",
+        "alat": "stabilo",
+        "label": "BERAT ISI"
+       }
+      ]
+     },
+     {
+      "narasi": "Syaratnya, berat tidak boleh melebihi batas. Artinya tepat sama dengan batas masih boleh.",
+      "tanda": [
+       {
+        "kutip": "tidak boleh melebihi batas",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tidak melebihi → boleh sama → ≤ (titik penuh ●)",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Susun dan selesaikan",
+    "langkah": "Hitung",
+    "ringkas": "Cari batas x",
+    "narasi": "Sekarang kita susun dan selesaikan pertidaksamaannya.",
+    "butir": [
+     {
+      "narasi": "Diketahui: batas berat bagasi dua puluh empat kilogram.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "batas = 24 kg",
+        "dari": [
+         {
+          "angka": "24",
+          "kutip": "24 kg"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Koper kosong beratnya enam kilogram.",
+      "tulis": [
+       {
+        "teks": "koper = 6 kg",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "6 kg"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isinya kita misalkan x kilogram.",
+      "tulis": [
+       {
+        "teks": "isi = x kg"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: isi paling berat yang masih boleh.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x ≤ … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: berat koper ditambah isi tidak boleh melebihi batas."
+     },
+     {
+      "narasi": "Jadi enam ditambah x kurang dari atau sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "① Susun",
+        "teks": "6 + x ≤ 24",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "24",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kurangi kedua ruas dengan enam. Dua puluh empat dikurangi enam sama dengan delapan belas.",
+      "tulis": [
+       {
+        "label": "② Kurang",
+        "teks": "24 − 6 = 18",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h1"
+        }
+       }
+      ],
+      "reaksi": "yakin"
+     },
+     {
+      "narasi": "Jadi x kurang dari atau sama dengan delapan belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x ≤ 18",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kita uji. Kalau isinya delapan belas kilogram, enam ditambah delapan belas sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Uji pas",
+        "teks": "6 + 18 = 24 ✓",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "18",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "u1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tepat di batas, masih boleh."
+     },
+     {
+      "narasi": "Kalau isinya sembilan belas kilogram, enam ditambah sembilan belas sama dengan dua puluh lima. Itu melebihi batas.",
+      "tulis": [
+       {
+        "label": "④ Uji lebih",
+        "teks": "6 + 19 = 25 ✗",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "u2"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Titik dan arah",
+    "narasi": "Kita cek keempat garis bilangan. Penyelesaiannya titik penuh di delapan belas, arsiran ke kiri.",
+    "butir": [
+     {
+      "narasi": "Opsi A: titiknya kosong di delapan belas. Artinya delapan belas tidak ikut, padahal isi tepat delapan belas kilogram masih boleh.",
+      "tanda": [
+       {
+        "svg": "a-titik",
+        "alat": "lingkar",
+        "label": "TITIK KOSONG"
+       },
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "x < 18, 18 tidak ikut"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B: titiknya penuh di delapan belas, tetapi arsirannya ke kanan.",
+      "tanda": [
+       {
+        "svg": "b-arsir",
+        "alat": "lingkar",
+        "label": "ARAH KANAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu berarti isi lebih berat dari delapan belas, sehingga bagasi melebihi batas.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "x ≥ 18, arah salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C: titiknya di tiga puluh, bukan delapan belas.",
+      "tanda": [
+       {
+        "svg": "c-titik",
+        "alat": "lingkar",
+        "label": "LETAK SALAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini muncul kalau enam ditambahkan ke dua puluh empat, padahal seharusnya dikurangi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "x ≤ 30, salah hitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D: titik penuh di delapan belas dan arsiran ke kiri.",
+      "tanda": [
+       {
+        "svg": "d-titik",
+        "alat": "lingkar",
+        "label": "TITIK PENUH"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok dengan x kurang dari atau sama dengan delapan belas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "● di 18, arsir kiri"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tidak melebihi = boleh sama",
+    "narasi": "Ini dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai titik kosong. Padahal tidak melebihi batas berarti boleh sama dengan batas.",
+      "tulis": [
+       {
+        "teks": "✗ x < 18 (titik ○)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ x ≤ 18 (titik ●)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menambahkan berat koper ke batas. Seharusnya berat koper dikurangkan dari batas.",
+      "tulis": [
+       {
+        "teks": "✗ x ≤ 24 + 6 → 30",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "24",
+          "kutip": "24 kg"
+         },
+         {
+          "angka": "6",
+          "kutip": "6 kg"
+         }
+        ]
+       },
+       {
+        "teks": "✓ x ≤ 24 − 6 = 18",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "24",
+          "kutip": "24 kg"
+         },
+         {
+          "angka": "6",
+          "kutip": "6 kg"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Titik penuh 18, arah kiri",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pertidaksamaan linear satu variabel. Tipsnya, tidak melebihi berarti kurang dari atau sama dengan, jadi titik penuh.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · x ≤ 18",
+        "warna": "biru"
+       },
+       "Konsep: pertidaksamaan linear satu variabel",
+       {
+        "teks": "Tips: tidak melebihi → ≤ → titik ●",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

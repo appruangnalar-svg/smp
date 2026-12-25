@@ -1,0 +1,233 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-10",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 10,
+ "subelemen": "Menjelaskan ide pendukung yang sesuai ide pokok",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Buku Sebelum Tidur, Bukan Gawai",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Buku Sebelum Tidur, Bukan Gawai"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebelum tidur, apa yang biasa kalian lakukan? Banyak remaja membuka gawai di atas tempat tidur. Awalnya hanya ingin melihat pesan sebentar. Tanpa terasa, satu jam berlalu begitu saja. Mungkin kalian menganggapnya sepele. Padahal, kebiasaan ini bisa memengaruhi tidur dan kesehatan kita."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lihat saja kebiasaan Bimo. Setiap malam ia berbaring sambil memegang ponsel. Ia menonton video pendek dan membalas pesan teman. Lampu kamarnya sudah padam, tetapi layar ponselnya tetap terang. Akibatnya, ia baru bisa terlelap menjelang tengah malam. Pagi harinya, Bimo sering mengantuk dan terlambat ke sekolah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#1E293B\"/><g id=\"jendela-malam\"><rect x=\"30\" y=\"30\" width=\"120\" height=\"100\" fill=\"#0F172A\" stroke=\"#94A3B8\" stroke-width=\"5\"/><path d=\"M90,30 v100 M30,80 h120\" stroke=\"#94A3B8\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"58\" r=\"14\" fill=\"#FEF9C3\"/><circle cx=\"67\" cy=\"54\" r=\"12\" fill=\"#0F172A\"/></g><g id=\"lampu-mati\"><path d=\"M300,0 V50\" stroke=\"#64748B\" stroke-width=\"3\"/><path d=\"M278,80 L322,80 L310,52 L290,52z\" fill=\"#475569\" stroke=\"#94A3B8\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"88\" r=\"9\" fill=\"#64748B\" stroke=\"#94A3B8\" stroke-width=\"2\"/></g><g id=\"jam-dinding\"><circle cx=\"470\" cy=\"70\" r=\"42\" fill=\"#E2E8F0\" stroke=\"#94A3B8\" stroke-width=\"4\"/><path d=\"M470,34 v8 M506,70 h-8 M470,106 v-8 M434,70 h8\" stroke=\"#475569\" stroke-width=\"3\"/><path d=\"M470,70 L468,48\" stroke=\"#111827\" stroke-width=\"4\"/><path d=\"M470,70 L442,54\" stroke=\"#111827\" stroke-width=\"3\"/><text x=\"470\" y=\"135\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#E2E8F0\">23.50</text></g><g id=\"tempat-tidur\"><rect x=\"50\" y=\"150\" width=\"22\" height=\"110\" rx=\"6\" fill=\"#78350F\"/><rect x=\"60\" y=\"215\" width=\"430\" height=\"45\" rx=\"8\" fill=\"#475569\"/><rect x=\"76\" y=\"190\" width=\"90\" height=\"28\" rx=\"14\" fill=\"#CBD5E1\"/><rect x=\"170\" y=\"192\" width=\"320\" height=\"50\" rx=\"14\" fill=\"#3B82F6\"/></g><g id=\"bimo\"><circle cx=\"121\" cy=\"180\" r=\"26\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M95,174 q26,-36 52,0 q-26,-10 -52,0z\" fill=\"#3F2A1D\"/><circle cx=\"112\" cy=\"180\" r=\"3.5\" fill=\"#111\"/><circle cx=\"130\" cy=\"180\" r=\"3.5\" fill=\"#111\"/><path d=\"M112,191 q9,8 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M170,205 L228,172\" stroke=\"#FCD9B6\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g id=\"ponsel-menyala\"><circle cx=\"228\" cy=\"135\" r=\"60\" fill=\"#BAE6FD\" opacity=\"0.3\"/><rect x=\"208\" y=\"104\" width=\"40\" height=\"64\" rx=\"6\" fill=\"#0B1220\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><rect x=\"213\" y=\"110\" width=\"30\" height=\"50\" fill=\"#7DD3FC\"/></g><text x=\"280\" y=\"288\" font-size=\"22\" text-anchor=\"middle\" fill=\"#E2E8F0\">Gambar 1</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bandingkan dengan Nadia. Ia memilih membaca buku selama dua puluh menit sebelum tidur. Ponselnya ia taruh di meja belajar. Setelah membaca, ia mematikan lampu dan tidur nyenyak. Pagi harinya, Nadia bangun dengan segar dan tiba di sekolah tepat waktu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#F3F4F6\"/><rect id=\"panel-bimo\" x=\"10\" y=\"10\" width=\"265\" height=\"245\" rx=\"12\" fill=\"#FFEDD5\"/><rect id=\"panel-nadia\" x=\"285\" y=\"10\" width=\"265\" height=\"245\" rx=\"12\" fill=\"#DCFCE7\"/><text x=\"142\" y=\"38\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7C2D12\">Bimo</text><text x=\"417\" y=\"38\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14532D\">Nadia</text><text x=\"142\" y=\"66\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Masuk 07.00</text><text x=\"417\" y=\"66\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Masuk 07.00</text><g id=\"bimo-pagi\"><rect x=\"40\" y=\"150\" width=\"70\" height=\"100\" rx=\"24\" fill=\"#6366F1\"/><circle cx=\"75\" cy=\"118\" r=\"30\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M45,108 q30,-38 60,0 q-28,-8 -60,0z\" fill=\"#3F2A1D\"/><path d=\"M60,114 q6,6 12,0 M80,114 q6,6 12,0\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/><path d=\"M60,124 q6,4 12,0 M80,124 q6,4 12,0\" fill=\"none\" stroke=\"#9CA3AF\" stroke-width=\"2\"/><ellipse cx=\"76\" cy=\"137\" rx=\"7\" ry=\"9\" fill=\"#7C2D12\"/></g><g id=\"jam-bimo\"><rect x=\"150\" y=\"100\" width=\"100\" height=\"48\" rx=\"8\" fill=\"#111827\"/><text x=\"200\" y=\"134\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FCA5A5\">07.20</text></g><g id=\"nadia-pagi\"><rect x=\"310\" y=\"150\" width=\"70\" height=\"100\" rx=\"24\" fill=\"#F97316\"/><circle cx=\"345\" cy=\"118\" r=\"30\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M315,110 q30,-40 60,0 v20 q-8,-24 -30,-24 q-22,0 -30,24z\" fill=\"#3F2A1D\"/><circle cx=\"335\" cy=\"114\" r=\"3.5\" fill=\"#111\"/><circle cx=\"355\" cy=\"114\" r=\"3.5\" fill=\"#111\"/><path d=\"M333,128 q12,12 24,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><g id=\"jam-nadia\"><rect x=\"425\" y=\"100\" width=\"100\" height=\"48\" rx=\"8\" fill=\"#111827\"/><text x=\"475\" y=\"134\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#86EFAC\">06.50</text></g><text x=\"280\" y=\"282\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 2</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gawai sebelum tidur ternyata mengganggu kualitas tidur kita. Cahaya biru dari layar dapat menekan produksi melatonin, yaitu hormon yang membantu tubuh merasa mengantuk. Akibatnya, mata sulit terpejam dan waktu tidur menjadi berkurang. Padahal, remaja membutuhkan tidur sekitar delapan sampai sepuluh jam setiap malam."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayo, mulai malam ini! Letakkan gawai di tempat yang jauh dari tempat tidur. Pilih satu buku yang menarik, lalu bacalah beberapa halaman. Buku tidak memancarkan cahaya sendiri, sehingga mata terasa lebih nyaman. Ajak juga adik dan kakak untuk ikut melakukannya. Kebiasaan sederhana ini akan membuat tidur lebih nyenyak dan hari esok lebih bersemangat."
+   }
+  ],
+  "pertanyaan": "Paragraf keempat berisi ide pokok bahwa gawai sebelum tidur mengganggu kualitas tidur. Manakah ide pendukung yang sesuai dengan ide pokok tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Nadia membaca buku selama dua puluh menit sebelum tidur."
+   },
+   {
+    "huruf": "B",
+    "teks": "Nadia tiba di sekolah tepat waktu dengan badan yang segar."
+   },
+   {
+    "huruf": "C",
+    "teks": "Remaja sebaiknya meletakkan gawai di tempat yang jauh dari tempat tidurnya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Cahaya biru dari layar dapat menekan hormon yang membuat tubuh mengantuk."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari ide pokok",
+    "langkah": "Pahami",
+    "ringkas": "Pendukung = penjelas",
+    "narasi": "Kita pahami dulu apa yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Ide pokok paragraf keempat ada di kalimat pertama: gawai sebelum tidur mengganggu kualitas tidur.",
+      "tulis": [
+       "pokok: gawai → mengganggu tidur"
+      ],
+      "tanda": [
+       {
+        "kutip": "Gawai sebelum tidur ternyata mengganggu kualitas tidur kita.",
+        "alat": "stabilo",
+        "label": "IDE POKOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cari kalimat yang menjelaskan ide itu."
+     },
+     {
+      "narasi": "Kalimat berikutnya menjelaskan caranya: cahaya biru menekan hormon pengantuk, sehingga mata sulit terpejam. Inilah penjelas ide pokok.",
+      "tanda": [
+       {
+        "kutip": "Cahaya biru dari layar dapat menekan produksi melatonin",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       },
+       {
+        "kutip": "mata sulit terpejam dan waktu tidur menjadi berkurang",
+        "alat": "stabilo",
+        "label": "AKIBAT"
+       }
+      ],
+      "tulis": [
+       "pendukung = penjelas ide pokok"
+      ]
+     },
+     {
+      "narasi": "Jadi ide pendukung yang benar harus menjelaskan bagaimana gawai mengganggu tidur.",
+      "tulis": [
+       {
+        "teks": "cari: penjelas gangguan tidur",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Menjelaskan gangguan tidur?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, Nadia membaca buku sebelum tidur. Ini kebiasaan Nadia, bukan penjelas gangguan akibat gawai.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "kebiasaan Nadia"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, Nadia tiba di sekolah tepat waktu dan segar. Ini akibat baik pada Nadia, bukan penjelas gangguan gawai.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "akibat pada Nadia"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, gawai sebaiknya diletakkan jauh dari tempat tidur. Ini saran, bukan penjelas ide pokok.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "saran, bukan penjelas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, cahaya biru menekan hormon yang membuat mengantuk. Ini menjelaskan mengapa gawai mengganggu tidur.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "cahaya biru → sulit tidur"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Saran ≠ penjelas",
+    "narasi": "Opsi C paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Opsi C mirip ajakan di paragraf terakhir. Itu saran untuk bertindak. Ide pendukung harus menjelaskan ide pokok, bukan sekadar mengajak.",
+      "tulis": [
+       {
+        "teks": "✗ saran/ajakan = ide pendukung",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ harus menjelaskan ide pokok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan ide pokok",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pendukung yang sesuai dengan ide pokok. Tipsnya, tanyakan pada tiap opsi: apakah ini menjelaskan ide pokok paragraf itu?",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: ide pendukung sesuai ide pokok",
+       {
+        "teks": "Tips: cek, apakah menjelaskan ide pokok?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

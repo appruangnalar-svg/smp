@@ -1,0 +1,231 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-01-1",
+ "materi": "BI-01",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Arti Istilah",
+ "sub": "penjelasannya ada di teks",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Arti Istilah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Arti istilah biasanya dijelaskan di teks itu sendiri."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tandanya: yaitu, adalah, merupakan, disebut, atau tanda kurung."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Petani di Desa Lembang menutup tanah dengan mulsa, yaitu lapisan jerami kering. Mulsa menjaga tanah tetap lembap. Mereka juga memakai irigasi tetes (cara menyiram dengan meneteskan air sedikit demi sedikit ke akar). Hasilnya, air yang dipakai lebih hemat."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Arti istilah",
+    "langkah": "Mulai",
+    "ringkas": "Jangan menebak",
+    "narasi": "Ada kata asing di teks. Jangan menebak, artinya sering sudah tertulis.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Cari tandanya",
+    "narasi": "Kita cari tanda penjelasnya.",
+    "butir": [
+     {
+      "narasi": "Kata seperti yaitu, adalah, dan merupakan menandai penjelasan. Tanda kurung juga begitu.",
+      "tanda": [
+       {
+        "kutip": "yaitu, adalah, merupakan, disebut, atau tanda kurung",
+        "alat": "stabilo",
+        "label": "TANDA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "yaitu, adalah, merupakan, ( … )",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pasangkan istilah dengan penjelasan yang paling dekat dengan tandanya.",
+      "gerak": {
+       "bentuk": "cocok",
+       "judul": [
+        "istilah",
+        "penjelasan"
+       ],
+       "kiri": [
+        "mulsa",
+        "irigasi tetes"
+       ],
+       "kanan": [
+        "lapisan jerami kering",
+        "menyiram sedikit demi sedikit ke akar"
+       ],
+       "pasang": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "teks": "sesuai tandanya"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Apa arti irigasi tetes?",
+    "narasi": "Kita cari arti irigasi tetes.",
+    "butir": [
+     {
+      "narasi": "Temukan dulu istilahnya di teks.",
+      "tanda": [
+       {
+        "kutip": "irigasi tetes",
+        "alat": "lingkar",
+        "label": "ISTILAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Di belakangnya ada tanda kurung. Isinya adalah penjelasannya.",
+      "tanda": [
+       {
+        "kutip": "cara menyiram dengan meneteskan air sedikit demi sedikit ke akar",
+        "alat": "garis",
+        "label": "ARTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "( … ) → penjelasan"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi irigasi tetes adalah cara menyiram dengan meneteskan air sedikit demi sedikit ke akar.",
+      "tulis": [
+       {
+        "teks": "irigasi tetes = cara menyiram",
+        "warna": "hijau"
+       },
+       {
+        "teks": "sedikit demi sedikit ke akar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Istilah tetangga",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengambil arti istilah di sebelahnya. Lapisan jerami kering itu arti mulsa, bukan irigasi tetes.",
+      "tulis": [
+       {
+        "teks": "✗ irigasi tetes = jerami kering",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "cocok",
+       "judul": [
+        "istilah",
+        "penjelasan"
+       ],
+       "kiri": [
+        "mulsa",
+        "irigasi tetes"
+       ],
+       "kanan": [
+        "lapisan jerami kering",
+        "menyiram sedikit demi sedikit ke akar"
+       ],
+       "salah": [
+        [
+         1,
+         0
+        ]
+       ],
+       "baik": false,
+       "teks": "tertukar"
+      }
+     },
+     {
+      "narasi": "Kedua, memilih manfaatnya. Menjaga tanah lembap itu gunanya mulsa, bukan artinya.",
+      "tanda": [
+       {
+        "kutip": "menjaga tanah tetap lembap",
+        "alat": "stabilo",
+        "label": "MANFAAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "arti ≠ manfaat",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Tanda dulu, baru arti",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Temukan istilahnya, cari tandanya, lalu ambil penjelasannya.",
+      "tulis": [
+       {
+        "teks": "istilah → tanda → arti",
+        "warna": "biru"
+       },
+       {
+        "teks": "ambil yang paling dekat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

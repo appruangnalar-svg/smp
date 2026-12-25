@@ -219,13 +219,18 @@
       ]
      },
      {
-      "narasi": "Belum, Hasan sudah ragu sejak masuk gedung, jauh sebelum mencatat. Terharu pun terjadi setelah persetujuan, bukan sebelumnya. Jadi opsi C salah.",
+      "narasi": "Belum, Hasan sudah ragu sejak masuk gedung, jauh sebelum mencatat. Terharu pun terjadi setelah persetujuan, bukan sebelumnya.",
       "tanda": [
        {
         "kutip": "Hasan merasa ragu.",
         "alat": "garis",
         "label": "RAGU DI AWAL"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
        {
         "opsi": "C",
         "benar": false,

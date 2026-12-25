@@ -1,0 +1,741 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-03",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 3,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Tidak Mungkin",
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "judul": "Kecepatan Mengisi Baterai",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kecepatan Mengisi Baterai"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria dari Manado dan Frans dari Kupang membandingkan kecepatan pengisian baterai empat merek ponsel. Infografis berikut menunjukkan kapasitas baterai dan laju pengisian tiap merek."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 364' xmlns='http://www.w3.org/2000/svg'><g id='tabel'><rect x='0' y='0' width='900' height='60' fill='#1b5e20'/><text x='100' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Merek</text><text x='370' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Kapasitas baterai</text><text x='720' y='40' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#ffffff'>Laju pengisian</text><g id='hp-a'><rect id='nama-a' x='0' y='60' width='200' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-a' x='200' y='60' width='340' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='laju-a' x='540' y='60' width='360' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><text x='100' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Arga</text><text x='370' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>4.000 mAh</text><text x='720' y='109' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>2% per menit</text></g><g id='hp-b'><rect id='nama-b' x='0' y='136' width='200' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-b' x='200' y='136' width='340' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='laju-b' x='540' y='136' width='360' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><text x='100' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Bayu</text><text x='370' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>5.000 mAh</text><text x='720' y='185' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>3% per menit</text></g><g id='hp-c'><rect id='nama-c' x='0' y='212' width='200' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-c' x='200' y='212' width='340' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><rect id='laju-c' x='540' y='212' width='360' height='76' fill='#e8f5e9' stroke='#81a784' stroke-width='2'/><text x='100' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Cita</text><text x='370' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>3.000 mAh</text><text x='720' y='261' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>4% per menit</text></g><g id='hp-d'><rect id='nama-d' x='0' y='288' width='200' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='kapasitas-d' x='200' y='288' width='340' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><rect id='laju-d' x='540' y='288' width='360' height='76' fill='#ffffff' stroke='#81a784' stroke-width='2'/><text x='100' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' font-weight='bold' fill='#1a1a1a'>Dara</text><text x='370' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>4.500 mAh</text><text x='720' y='337' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='26' fill='#1a1a1a'>5% per menit</text></g></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Laju pengisian adalah banyaknya persen baterai yang bertambah setiap menit. Laju itu dianggap tetap sampai baterai penuh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria mengisi setiap ponsel dari baterai 20% sampai baterai 80%."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ponsel milik Frans adalah salah satu dari keempat merek itu. Frans mengisi satu ponsel miliknya sampai penuh, yaitu 100%. Saat mulai diisi, baterainya tidak kurang dari 20% dan tidak lebih dari 40%. Waktu pengisiannya lebih dari 20 menit dan kurang dari 25 menit."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap pernyataan berikut mungkin atau tidak mungkin benar!",
+  "pernyataan": [
+   "Ponsel Frans bermerek Arga.",
+   "Ponsel Frans bermerek Bayu.",
+   "Ponsel Frans bermerek Cita."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu soal dan infografisnya dengan teliti.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami info Frans",
+    "langkah": "Pahami",
+    "ringkas": "Awal dan waktu Frans",
+    "narasi": "Kita baca dulu informasi tentang Frans.",
+    "butir": [
+     {
+      "narasi": "Frans mengisi sampai penuh."
+     },
+     {
+      "narasi": "Baterai saat mulai tidak kurang dari dua puluh persen dan tidak lebih dari empat puluh persen.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "20 ≤ awal ≤ 40",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "tidak kurang dari 20%"
+         },
+         {
+          "angka": "40",
+          "kutip": "tidak lebih dari 40%"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "tidak kurang dari 20%",
+        "alat": "stabilo",
+        "label": "AWAL MINIMAL"
+       },
+       {
+        "kutip": "tidak lebih dari 40%",
+        "alat": "stabilo",
+        "label": "AWAL MAKSIMAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua batas itu termasuk."
+     },
+     {
+      "narasi": "Waktu pengisian lebih dari dua puluh menit dan kurang dari dua puluh lima menit. Kedua batas ini tidak termasuk.",
+      "tanda": [
+       {
+        "kutip": "lebih dari 20 menit",
+        "alat": "stabilo",
+        "label": "WAKTU MINIMAL"
+       },
+       {
+        "kutip": "kurang dari 25 menit",
+        "alat": "stabilo",
+        "label": "WAKTU MAKSIMAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "20 < waktu < 25",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "lebih dari 20 menit"
+         },
+         {
+          "angka": "25",
+          "kutip": "kurang dari 25 menit"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Keterangan tentang Maria tidak dipakai pada soal ini.",
+      "tanda": [
+       {
+        "kutip": "Maria mengisi setiap ponsel dari baterai 20% sampai baterai 80%.",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Mungkin berarti ada minimal satu keadaan yang cocok. Tidak Mungkin berarti tidak ada satu pun keadaan yang cocok.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "MUNGKIN = ada minimal 1 keadaan yang memenuhi"
+       },
+       "TIDAK MUNGKIN = tidak ada satu pun yang memenuhi"
+      ]
+     },
+     {
+      "narasi": "Makin kecil baterai awal, makin banyak persen yang harus diisi, jadi makin lama."
+     },
+     {
+      "narasi": "Kita cari waktu tercepat dan terlama tiap merek.",
+      "tulis": [
+       "awal 20 → terlama ; awal 40 → tercepat"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Arga: terlalu lama",
+    "narasi": "Kita cek pernyataan satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaim pernyataan satu: ponsel Frans merek Arga. Kita cari waktu tercepat Arga, yaitu saat baterai awal empat puluh persen.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "hp-a",
+        "alat": "sorot",
+        "label": "ARGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui penuh seratus persen dan awal terbesar empat puluh persen. Laju Arga dua persen tiap menit. Ditanya: waktu tercepat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "penuh = 100 ; awal terbesar = 40",
+        "dari": [
+         {
+          "angka": "100",
+          "kutip": "100%"
+         },
+         {
+          "angka": "40",
+          "kutip": "tidak lebih dari 40%"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "40",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "laju Arga = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "laju-a"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "waktu tercepat = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi seratus dengan empat puluh. Baterai harus naik enam puluh persen.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "100 − 40 = 60",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "d1"
+         },
+         {
+          "angka": "40",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi enam puluh dengan dua. Hasilnya tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "② Waktu",
+        "teks": "60 : 2 = 30",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Awal yang lain lebih kecil, jadi waktunya lebih lama dari tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "awal lain lebih kecil → waktu ≥ 30"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua waktu Arga tidak kurang dari tiga puluh menit."
+     },
+     {
+      "narasi": "Tiga puluh menit lebih dari dua puluh lima menit. Jadi pernyataan satu Tidak Mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Mungkin",
+        "catatan": "tercepat saja 30 menit"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "30 > 25 → Tidak Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h2"
+         },
+         {
+          "angka": "25",
+          "kutip": "kurang dari 25 menit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Bayu: ada contoh",
+    "narasi": "Kita cek pernyataan dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaim pernyataan dua: ponsel Frans merek Bayu. Kita cari satu contoh baterai awal yang membuat waktunya cocok.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "hp-b",
+        "alat": "sorot",
+        "label": "BAYU"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita coba baterai awal dua puluh delapan persen, yang ada di antara dua puluh dan empat puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "penuh = 100 ; awal contoh = 28",
+        "dari": [
+         {
+          "angka": "100",
+          "kutip": "100%"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "28",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Laju Bayu tiga persen tiap menit. Ditanya: waktunya.",
+      "tulis": [
+       {
+        "teks": "laju Bayu = 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "laju-b"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "waktu = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi seratus dengan dua puluh delapan. Baterai naik tujuh puluh dua persen.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "100 − 28 = 72",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "d1"
+         },
+         {
+          "angka": "28",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "72",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi tujuh puluh dua dengan tiga. Hasilnya dua puluh empat menit.",
+      "tulis": [
+       {
+        "label": "② Waktu",
+        "teks": "72 : 3 = 24",
+        "dari": [
+         {
+          "angka": "72",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cek syaratnya. Awal dua puluh delapan persen ada di antara dua puluh dan empat puluh persen.",
+      "tulis": [
+       {
+        "label": "Cek awal",
+        "teks": "20 ≤ 28 ≤ 40",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "tidak kurang dari 20%"
+         },
+         {
+          "angka": "40",
+          "kutip": "tidak lebih dari 40%"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Waktu dua puluh empat menit ada di antara dua puluh dan dua puluh lima menit.",
+      "tulis": [
+       {
+        "label": "Cek waktu",
+        "teks": "20 < 24 < 25",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "lebih dari 20 menit"
+         },
+         {
+          "angka": "24",
+          "hasil": "h2"
+         },
+         {
+          "angka": "25",
+          "kutip": "kurang dari 25 menit"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi semua syarat terpenuhi dan pernyataan dua Mungkin.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "contoh cocok → Mungkin",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Mungkin",
+        "catatan": "awal 28, waktu 24 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cita: tepat dua puluh",
+    "narasi": "Kita cek pernyataan tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaim pernyataan tiga: ponsel Frans merek Cita. Kita cari waktu terlama Cita, yaitu saat baterai awal dua puluh persen.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "hp-c",
+        "alat": "sorot",
+        "label": "CITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui penuh seratus persen dan awal terkecil dua puluh persen. Laju Cita empat persen tiap menit. Ditanya: waktu terlama.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "penuh = 100 ; awal terkecil = 20",
+        "dari": [
+         {
+          "angka": "100",
+          "kutip": "100%"
+         },
+         {
+          "angka": "20",
+          "kutip": "tidak kurang dari 20%"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "laju Cita = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "laju-c"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "waktu terlama = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangi seratus dengan dua puluh. Baterai harus naik delapan puluh persen.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "100 − 20 = 80",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "d1"
+         },
+         {
+          "angka": "20",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi delapan puluh dengan empat. Hasilnya dua puluh menit.",
+      "tulis": [
+       {
+        "label": "② Waktu",
+        "teks": "80 : 4 = 20",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Awal yang lain lebih besar, jadi waktunya lebih singkat dari dua puluh menit.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "awal lain lebih besar → waktu ≤ 20"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua waktu Cita paling lama dua puluh menit."
+     },
+     {
+      "narasi": "Syaratnya lebih dari dua puluh menit, jadi tepat dua puluh menit tidak masuk. Pernyataan tiga Tidak Mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Mungkin",
+        "catatan": "paling lama tepat 20 menit"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "20 tidak lebih dari 20 → Tidak Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h2"
+         },
+         {
+          "angka": "20",
+          "kutip": "lebih dari 20 menit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Batas dan arah awal",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menganggap dua puluh menit masuk rentang. Syaratnya lebih dari dua puluh menit, jadi batas itu tidak termasuk.",
+      "tulis": [
+       {
+        "teks": "✗ 20 menit masuk → Mungkin",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ harus lebih dari 20 → Tidak Mungkin",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira baterai awal besar membuat waktu lama. Padahal awal besar berarti yang diisi sedikit, jadi waktunya singkat.",
+      "tulis": [
+       {
+        "teks": "✗ awal besar → lama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ awal besar → sedikit diisi → cepat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari waktu tercepat dan terlama",
+    "narasi": "Jadi jawabannya: Tidak Mungkin, Mungkin, Tidak Mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya laju perubahan dan rentang. Tipsnya, hitung waktu tercepat dan terlama tiap merek, lalu cocokkan dengan batas Frans.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak Mungkin · Mungkin · Tidak Mungkin",
+        "warna": "biru"
+       },
+       "Konsep: laju perubahan dan rentang",
+       {
+        "teks": "Tips: cek waktu tercepat dan terlama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

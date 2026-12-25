@@ -226,14 +226,17 @@
       ]
      },
      {
-      "narasi": "Tidak. Peta hanya memuat nama pulau, batas kawasan, dan Labuan Bajo. Tidak ada angka jumlah komodo, di peta maupun di teks.",
+      "narasi": "Tidak. Peta hanya memuat nama pulau, batas kawasan, dan Labuan Bajo.",
       "tanda": [
        {
         "svg": "peta",
         "alat": "sorot",
         "label": "TANPA DATA JUMLAH"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Tidak ada angka jumlah komodo, di peta maupun di teks.",
       "tulis": [
        {
         "teks": "tidak ada angka jumlah komodo",

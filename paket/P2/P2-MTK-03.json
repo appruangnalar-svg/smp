@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-03",
  "paket": 2,
  "mapel": "Matematika",
@@ -34,7 +34,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"semua\" width=\"900\" height=\"520\" rx=\"22\" fill=\"#EEF2FF\"/><g id=\"peta\"><rect x=\"20\" y=\"20\" width=\"860\" height=\"300\" rx=\"18\" fill=\"#F0FDF4\" stroke=\"#BBF7D0\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"195\" rx=\"70\" ry=\"26\" fill=\"#BFDBFE\"/><g id=\"rute-A\"><polyline points=\"70,285 135,240 210,250 285,190\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"285\" r=\"22\" fill=\"#DC2626\"/><text x=\"70\" y=\"295\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text></g><g id=\"rute-B\"><polyline points=\"330,60 420,120 520,90 610,150 710,110\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"60\" r=\"22\" fill=\"#1D4ED8\"/><text x=\"330\" y=\"70\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">B</text></g><g id=\"rute-C\"><polyline points=\"330,290 440,250 540,290 650,240 760,285 820,235\" fill=\"none\" stroke=\"#15803D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"290\" r=\"22\" fill=\"#15803D\"/><text x=\"330\" y=\"300\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">C</text></g><g id=\"rute-D\"><polyline points=\"60,70 110,130 170,80 230,140 295,92\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"70\" r=\"22\" fill=\"#EA580C\"/><text x=\"60\" y=\"80\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">D</text></g></g><g id=\"skala\"><rect x=\"20\" y=\"335\" width=\"860\" height=\"50\" rx=\"12\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><text x=\"450\" y=\"370\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\" text-anchor=\"middle\">Skala 1 : 50.000 (panjang diukur pada peta)</text></g><g id=\"panjang-A\"><rect x=\"20\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"435\" r=\"14\" fill=\"#DC2626\"/><text x=\"74\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute A</text><text x=\"40\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">7 cm</text></g><g id=\"panjang-B\"><rect x=\"235\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"265\" cy=\"435\" r=\"14\" fill=\"#1D4ED8\"/><text x=\"289\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute B</text><text x=\"255\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12 cm</text></g><g id=\"panjang-C\"><rect x=\"450\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"435\" r=\"14\" fill=\"#15803D\"/><text x=\"504\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute C</text><text x=\"470\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">15 cm</text></g><g id=\"panjang-D\"><rect x=\"665\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"695\" cy=\"435\" r=\"14\" fill=\"#EA580C\"/><text x=\"719\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute D</text><text x=\"685\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">9 cm</text></g></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 520\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"semua\" width=\"900\" height=\"520\" rx=\"22\" fill=\"#EEF2FF\"/><g id=\"peta\"><rect x=\"20\" y=\"20\" width=\"860\" height=\"300\" rx=\"18\" fill=\"#F0FDF4\" stroke=\"#BBF7D0\" stroke-width=\"3\"/><ellipse cx=\"450\" cy=\"195\" rx=\"70\" ry=\"26\" fill=\"#BFDBFE\"/><g id=\"rute-A\"><polyline points=\"70,285 135,240 210,250 285,190\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"285\" r=\"22\" fill=\"#DC2626\"/><text x=\"70\" y=\"295\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text></g><g id=\"rute-B\"><polyline points=\"330,60 420,120 520,90 610,150 710,110\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"60\" r=\"22\" fill=\"#1D4ED8\"/><text x=\"330\" y=\"70\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">B</text></g><g id=\"rute-C\"><polyline points=\"330,290 440,250 540,290 650,240 760,285 820,235\" fill=\"none\" stroke=\"#15803D\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"290\" r=\"22\" fill=\"#15803D\"/><text x=\"330\" y=\"300\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">C</text></g><g id=\"rute-D\"><polyline points=\"60,70 110,130 170,80 230,140 295,92\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"70\" r=\"22\" fill=\"#EA580C\"/><text x=\"60\" y=\"80\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">D</text></g></g><g id=\"skala\"><rect x=\"20\" y=\"335\" width=\"860\" height=\"50\" rx=\"12\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><text id=\"teks-skala\" x=\"450\" y=\"370\" font-size=\"28\" font-weight=\"700\" fill=\"#1E1B4B\" text-anchor=\"middle\">Skala 1 : 50.000 (panjang diukur pada peta)</text></g><g id=\"panjang-A\"><rect x=\"20\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"435\" r=\"14\" fill=\"#DC2626\"/><text x=\"74\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute A</text><text id=\"cm-a\" x=\"40\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">7 cm</text></g><g id=\"panjang-B\"><rect x=\"235\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"265\" cy=\"435\" r=\"14\" fill=\"#1D4ED8\"/><text x=\"289\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute B</text><text id=\"cm-b\" x=\"255\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12 cm</text></g><g id=\"panjang-C\"><rect x=\"450\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"435\" r=\"14\" fill=\"#15803D\"/><text x=\"504\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute C</text><text id=\"cm-c\" x=\"470\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">15 cm</text></g><g id=\"panjang-D\"><rect x=\"665\" y=\"400\" width=\"205\" height=\"100\" rx=\"16\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"695\" cy=\"435\" r=\"14\" fill=\"#EA580C\"/><text x=\"719\" y=\"445\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Rute D</text><text id=\"cm-d\" x=\"685\" y=\"487\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">9 cm</text></g></svg>",
     "lebar": 1
    }
   ],
@@ -81,7 +81,7 @@
       ]
      },
      {
-      "narasi": "Sekar bersepeda dua belas kilometer per jam, dan waktunya hanya satu jam. Jadi jarak totalnya paling jauh dua belas kilometer.",
+      "narasi": "Sekar bersepeda dua belas kilometer per jam, dan waktunya satu jam, yaitu enam puluh menit.",
       "tanda": [
        {
         "kutip": "12 km/jam",
@@ -89,16 +89,21 @@
         "label": "KECEPATAN"
        },
        {
-        "kutip": "1 jam",
+        "kutip": "60 menit",
         "alat": "lingkar",
         "label": "WAKTU"
        }
       ],
       "tulis": [
-       "12 km/jam × 1 jam = 12 km",
        {
         "teks": "Batas: total waktu ≤ 60 menit",
-        "warna": "biru"
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "60",
+          "kutip": "60 menit"
+         }
+        ]
        }
       ]
      },
@@ -119,13 +124,13 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Jarak dan waktu tiap rute",
+    "judul": "Jarak tiap rute",
     "langkah": "Hitung",
-    "ringkas": "Ubah ke km dan menit",
-    "narasi": "Kita hitung dulu jarak sebenarnya dan waktu tempuh tiap rute. Hasilnya dipakai untuk semua pernyataan.",
+    "ringkas": "Ubah peta ke km",
+    "narasi": "Kita hitung dulu jarak sebenarnya tiap rute. Hasilnya dipakai untuk semua pernyataan.",
     "butir": [
      {
-      "narasi": "Skalanya satu banding lima puluh ribu, jadi satu sentimeter di peta sama dengan lima puluh ribu sentimeter sebenarnya. Itu sama dengan lima ratus meter, atau nol koma lima kilometer.",
+      "narasi": "Skalanya satu banding lima puluh ribu. Jadi satu sentimeter di peta sama dengan lima puluh ribu sentimeter sebenarnya.",
       "tanda": [
        {
         "kutip": "skala 1 : 50.000",
@@ -134,87 +139,455 @@
        }
       ],
       "tulis": [
-       "50.000 cm = 500 m = 0,5 km",
        {
-        "teks": "1 cm di peta = 0,5 km",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "1 cm peta = 50.000 cm",
+        "dari": [
+         {
+          "angka": "50.000",
+          "kutip": "skala 1 : 50.000"
+         }
+        ],
+        "hasil": {
+         "angka": "50.000",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Rute A tujuh sentimeter, jadi tiga koma lima kilometer. Rute B dua belas sentimeter, jadi enam kilometer.",
+      "narasi": "Yang kita cari: jarak sebenarnya tiap rute dalam kilometer.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak tiap rute = … km ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu kilometer sama dengan seratus ribu sentimeter."
+     },
+     {
+      "narasi": "Jadi lima puluh ribu dibagi seratus ribu, hasilnya nol koma lima kilometer untuk tiap sentimeter.",
+      "tulis": [
+       {
+        "label": "① Per cm",
+        "teks": "50.000 : 100.000 = 0,5",
+        "dari": [
+         {
+          "angka": "50.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "0,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rute A tujuh sentimeter. Tujuh kali nol koma lima sama dengan tiga koma lima kilometer.",
       "tanda": [
        {
         "svg": "panjang-A",
-        "alat": "sorot"
-       },
+        "alat": "sorot",
+        "label": "RUTE A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Rute A",
+        "teks": "7 × 0,5 = 3,5",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "cm-a"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "3,5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rute B dua belas sentimeter. Dua belas kali nol koma lima sama dengan enam kilometer.",
+      "tanda": [
        {
         "svg": "panjang-B",
         "alat": "sorot",
-        "label": "PANJANG PETA"
+        "label": "RUTE B"
        }
       ],
       "tulis": [
-       "A: 7 × 0,5 = 3,5 km",
-       "B: 12 × 0,5 = 6 km"
+       {
+        "label": "③ Rute B",
+        "teks": "12 × 0,5 = 6",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "cm-b"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h3"
+        }
+       }
       ]
      },
      {
-      "narasi": "Rute C lima belas sentimeter, jadi tujuh koma lima kilometer. Rute D sembilan sentimeter, jadi empat koma lima kilometer.",
+      "narasi": "Rute C lima belas sentimeter. Lima belas kali nol koma lima sama dengan tujuh koma lima kilometer.",
       "tanda": [
        {
         "svg": "panjang-C",
-        "alat": "sorot"
-       },
-       {
-        "svg": "panjang-D",
         "alat": "sorot",
-        "label": "PANJANG PETA"
+        "label": "RUTE C"
        }
       ],
       "tulis": [
-       "C: 15 × 0,5 = 7,5 km",
-       "D: 9 × 0,5 = 4,5 km"
+       {
+        "label": "④ Rute C",
+        "teks": "15 × 0,5 = 7,5",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "cm-c"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "7,5",
+         "id": "h4"
+        }
+       }
       ]
      },
      {
-      "narasi": "Kecepatannya dua belas kilometer per jam, berarti satu kilometer ditempuh dalam lima menit. Waktu tiap rute tinggal dikali lima.",
+      "narasi": "Rute D sembilan sentimeter. Sembilan kali nol koma lima sama dengan empat koma lima kilometer.",
+      "tanda": [
+       {
+        "svg": "panjang-D",
+        "alat": "sorot",
+        "label": "RUTE D"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑤ Rute D",
+        "teks": "9 × 0,5 = 4,5",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "cm-d"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "4,5",
+         "id": "h5"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Waktu tiap rute",
+    "langkah": "Hitung",
+    "ringkas": "Ubah km ke menit",
+    "narasi": "Sekarang kita hitung waktu tempuh tiap rute dalam menit.",
+    "butir": [
+     {
+      "narasi": "Kecepatan Sekar dua belas kilometer per jam, dan waktu yang ada enam puluh menit.",
       "tanda": [
        {
         "kutip": "12 km/jam",
         "alat": "lingkar",
         "label": "KECEPATAN"
-       }
-      ],
-      "tulis": [
+       },
        {
-        "teks": "1 km = 60 ÷ 12 = 5 menit",
-        "warna": "biru"
-       }
-      ]
-     },
-     {
-      "narasi": "Rute A tujuh belas koma lima menit dan rute B tiga puluh menit. Rute C tiga puluh tujuh koma lima menit dan rute D dua puluh dua koma lima menit.",
-      "tulis": [
-       "A: 3,5 × 5 = 17,5 menit",
-       "B: 6 × 5 = 30 menit",
-       "C: 7,5 × 5 = 37,5 menit",
-       "D: 4,5 × 5 = 22,5 menit"
-      ]
-     },
-     {
-      "narasi": "Waktu yang tersedia hanya enam puluh menit. Itulah batas total waktu bersepeda.",
-      "tanda": [
-       {
-        "kutip": "1 jam",
+        "kutip": "60 menit",
         "alat": "lingkar",
-        "label": "BATAS WAKTU"
+        "label": "WAKTU"
        }
       ],
       "tulis": [
        {
-        "teks": "Batas total: 60 menit",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "kecepatan = 12 km/jam ; waktu = 60 menit",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "12 km/jam"
+         },
+         {
+          "angka": "60",
+          "kutip": "60 menit"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: waktu tempuh tiap rute dalam menit.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "waktu tiap rute = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Dalam enam puluh menit Sekar menempuh dua belas kilometer."
+     },
+     {
+      "narasi": "Jadi satu kilometer ditempuh dalam enam puluh dibagi dua belas, yaitu lima menit.",
+      "tulis": [
+       {
+        "label": "① Menit per km",
+        "teks": "60 : 12 = 5",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d2"
+         },
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rute A tiga koma lima kilometer. Tiga koma lima kali lima sama dengan tujuh belas koma lima menit.",
+      "tulis": [
+       {
+        "label": "② Rute A",
+        "teks": "3,5 × 5 = 17,5",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "17,5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rute B enam kilometer. Enam kali lima sama dengan tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "③ Rute B",
+        "teks": "6 × 5 = 30",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rute C tujuh koma lima kilometer. Tujuh koma lima kali lima sama dengan tiga puluh tujuh koma lima menit.",
+      "tulis": [
+       {
+        "label": "④ Rute C",
+        "teks": "7,5 × 5 = 37,5",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "37,5",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Rute D empat koma lima kilometer. Empat koma lima kali lima sama dengan dua puluh dua koma lima menit.",
+      "tulis": [
+       {
+        "label": "⑤ Rute D",
+        "teks": "4,5 × 5 = 22,5",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "22,5",
+         "id": "h5"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Total waktu empat rute",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan semua rute",
+    "narasi": "Kita jumlahkan waktu keempat rute. Totalnya dipakai untuk mengecek kasus tiga rute.",
+    "butir": [
+     {
+      "narasi": "Rute A tujuh belas koma lima menit, dan rute B tiga puluh menit."
+     },
+     {
+      "narasi": "Rute C tiga puluh tujuh koma lima menit, dan rute D dua puluh dua koma lima menit.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = 17,5 ; B = 30 ; C = 37,5 ; D = 22,5",
+        "hasil": [
+         {
+          "angka": "17,5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "30",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "37,5",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "22,5",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: total waktu semua rute.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "total semua rute = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh belas koma lima ditambah tiga puluh sama dengan empat puluh tujuh koma lima.",
+      "tulis": [
+       {
+        "label": "① A + B",
+        "teks": "17,5 + 30 = 47,5",
+        "dari": [
+         {
+          "angka": "17,5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "47,5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh tujuh koma lima ditambah tiga puluh tujuh koma lima sama dengan delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "② Tambah C",
+        "teks": "47,5 + 37,5 = 85",
+        "dari": [
+         {
+          "angka": "47,5",
+          "hasil": "h1"
+         },
+         {
+          "angka": "37,5",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "85",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan puluh lima ditambah dua puluh dua koma lima sama dengan seratus tujuh koma lima menit.",
+      "tulis": [
+       {
+        "label": "③ Tambah D",
+        "teks": "85 + 22,5 = 107,5",
+        "dari": [
+         {
+          "angka": "85",
+          "hasil": "h2"
+         },
+         {
+          "angka": "22,5",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "107,5",
+         "id": "h3"
+        }
        }
       ]
      }
@@ -226,9 +599,6 @@
     "langkah": "P1",
     "ringkas": "Cek semua kasus",
     "narasi": "Pernyataan satu: tiga rute yang berbeda.",
-    "sasaran": {
-     "pernyataan": 1
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: adakah tiga rute berbeda yang total waktunya tidak lebih dari enam puluh menit?",
@@ -237,13 +607,52 @@
         "pernyataan": 1,
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: 3 rute, total waktu ≤ 60 menit?"
       ]
      },
      {
-      "narasi": "Ada empat cara memilih tiga rute. Kita hitung semuanya, mulai dari A, B, dan D. Totalnya tujuh puluh menit.",
+      "narasi": "Ada empat cara memilih tiga rute. Setiap cara sama dengan total semua rute dikurangi satu rute yang tidak dipakai.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "total semua = 107,5 ; batas = 60",
+        "dari": [
+         {
+          "angka": "60",
+          "kutip": "60 menit"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "107,5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cek: apakah ada tiga rute dengan total waktu tidak lebih dari enam puluh menit?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "tiga rute, total ≤ 60 ?",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus pertama: tanpa rute C, jadi memakai A, B, dan D.",
       "tanda": [
        {
         "svg": "panjang-A",
@@ -258,13 +667,66 @@
         "alat": "sorot",
         "label": "A, B, D"
        }
-      ],
-      "tulis": [
-       "A+B+D = 17,5 + 30 + 22,5 = 70 menit"
       ]
      },
      {
-      "narasi": "Berikutnya A, B, dan C, totalnya delapan puluh lima menit. Lalu A, C, dan D, totalnya tujuh puluh tujuh koma lima menit.",
+      "narasi": "Total semua dikurangi tiga puluh tujuh koma lima sama dengan tujuh puluh menit.",
+      "tulis": [
+       {
+        "label": "① Tanpa C",
+        "teks": "107,5 − 37,5 = 70",
+        "dari": [
+         {
+          "angka": "107,5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "70",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus kedua: tanpa rute D, jadi memakai A, B, dan C.",
+      "tanda": [
+       {
+        "svg": "panjang-A",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-B",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-C",
+        "alat": "sorot",
+        "label": "A, B, C"
+       }
+      ]
+     },
+     {
+      "narasi": "Total semua dikurangi dua puluh dua koma lima sama dengan delapan puluh lima menit.",
+      "tulis": [
+       {
+        "label": "② Tanpa D",
+        "teks": "107,5 − 22,5 = 85",
+        "dari": [
+         {
+          "angka": "107,5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "85",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus ketiga: tanpa rute B, jadi memakai A, C, dan D.",
       "tanda": [
        {
         "svg": "panjang-A",
@@ -272,17 +734,36 @@
        },
        {
         "svg": "panjang-C",
+        "alat": "sorot"
+       },
+       {
+        "svg": "panjang-D",
         "alat": "sorot",
-        "label": "KASUS LAIN"
+        "label": "A, C, D"
        }
-      ],
-      "tulis": [
-       "A+B+C = 17,5 + 30 + 37,5 = 85 menit",
-       "A+C+D = 17,5 + 37,5 + 22,5 = 77,5 menit"
       ]
      },
      {
-      "narasi": "Terakhir B, C, dan D, totalnya sembilan puluh menit.",
+      "narasi": "Total semua dikurangi tiga puluh sama dengan tujuh puluh tujuh koma lima menit.",
+      "tulis": [
+       {
+        "label": "③ Tanpa B",
+        "teks": "107,5 − 30 = 77,5",
+        "dari": [
+         {
+          "angka": "107,5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "77,5",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus keempat: tanpa rute A, jadi memakai B, C, dan D.",
       "tanda": [
        {
         "svg": "panjang-B",
@@ -297,13 +778,29 @@
         "alat": "sorot",
         "label": "B, C, D"
        }
-      ],
-      "tulis": [
-       "B+C+D = 30 + 37,5 + 22,5 = 90 menit"
       ]
      },
      {
-      "narasi": "Kasus tersingkat saja sudah tujuh puluh menit. Semua kasus lebih dari enam puluh menit. Jadi pernyataan satu tidak mungkin.",
+      "narasi": "Total semua dikurangi tujuh belas koma lima sama dengan sembilan puluh menit.",
+      "tulis": [
+       {
+        "label": "④ Tanpa A",
+        "teks": "107,5 − 17,5 = 90",
+        "dari": [
+         {
+          "angka": "107,5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "90",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang terkecil saja tujuh puluh menit, lebih dari enam puluh. Semua kasus gagal, jadi pernyataan satu tidak mungkin.",
       "tanda": [
        {
         "jawab": 1,
@@ -313,8 +810,19 @@
       ],
       "tulis": [
        {
-        "teks": "✗ semua kasus > 60 menit",
-        "warna": "merah"
+        "label": "Jadi",
+        "teks": "terkecil 70 > 60 → Tidak Mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "70",
+          "hasil": "h1"
+         },
+         {
+          "angka": "60",
+          "hasil": "d2"
+         }
+        ]
        }
       ]
      }
@@ -326,9 +834,6 @@
     "langkah": "P2",
     "ringkas": "Cari satu contoh",
     "narasi": "Pernyataan dua: dua rute berbeda dengan jarak lebih dari sepuluh kilometer.",
-    "sasaran": {
-     "pernyataan": 2
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: adakah dua rute berbeda yang jaraknya lebih dari sepuluh kilometer, dan waktunya tidak lebih dari satu jam?",
@@ -337,9 +842,6 @@
         "pernyataan": 2,
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: 2 rute, jarak > 10 km, waktu ≤ 60 menit?"
       ]
      },
      {
@@ -354,34 +856,161 @@
         "alat": "sorot",
         "label": "A DAN C"
        }
-      ],
-      "tulis": [
-       "Coba: rute A dan rute C"
       ]
      },
      {
-      "narasi": "Jaraknya tiga koma lima ditambah tujuh koma lima, sama dengan sebelas kilometer. Sebelas lebih dari sepuluh.",
+      "narasi": "Kita tulis jarak dan waktu rute A dan C, serta batasnya.",
       "tulis": [
        {
-        "teks": "3,5 + 7,5 = 11 km",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "jarak A = 3,5 ; jarak C = 7,5",
+        "hasil": [
+         {
+          "angka": "3,5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "7,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
        },
        {
-        "teks": "11 km > 10 km ✓",
-        "warna": "hijau"
+        "teks": "waktu A = 17,5 ; waktu C = 37,5",
+        "hasil": [
+         {
+          "angka": "17,5",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "37,5",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "batas: jarak > 10 ; waktu ≤ 60",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "lebih dari 10 km"
+         },
+         {
+          "angka": "60",
+          "kutip": "60 menit"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Sekarang waktunya. Tujuh belas koma lima ditambah tiga puluh tujuh koma lima sama dengan lima puluh lima menit. Itu tidak lebih dari enam puluh.",
+      "narasi": "Yang kita cek: apakah jarak gabungan lebih dari batas, dan waktu gabungan tidak lebih dari batas?",
       "tulis": [
        {
-        "teks": "17,5 + 37,5 = 55 menit",
-        "warna": "biru"
-       },
+        "label": "Ditanya",
+        "teks": "jarak > batas ; waktu ≤ batas ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jarak gabungan tiga koma lima ditambah tujuh koma lima, sama dengan sebelas kilometer.",
+      "tulis": [
        {
-        "teks": "55 menit ≤ 60 menit ✓",
-        "warna": "hijau"
+        "label": "① Jarak",
+        "teks": "3,5 + 7,5 = 11",
+        "dari": [
+         {
+          "angka": "3,5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "7,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Waktu gabungan tujuh belas koma lima ditambah tiga puluh tujuh koma lima, sama dengan lima puluh lima menit.",
+      "tulis": [
+       {
+        "label": "② Waktu",
+        "teks": "17,5 + 37,5 = 55",
+        "dari": [
+         {
+          "angka": "17,5",
+          "hasil": "d3"
+         },
+         {
+          "angka": "37,5",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelas lebih dari sepuluh, jadi syarat jarak terpenuhi.",
+      "tulis": [
+       {
+        "label": "③ Cek jarak",
+        "teks": "11 > 10 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "11",
+          "hasil": "h1"
+         },
+         {
+          "angka": "10",
+          "hasil": "d5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh lima tidak lebih dari enam puluh, jadi syarat waktu terpenuhi.",
+      "tulis": [
+       {
+        "label": "④ Cek waktu",
+        "teks": "55 ≤ 60 ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "h2"
+         },
+         {
+          "angka": "60",
+          "hasil": "d6"
+         }
+        ]
        }
       ]
      },
@@ -396,7 +1025,8 @@
       ],
       "tulis": [
        {
-        "teks": "✓ A dan C: 11 km, 55 menit",
+        "label": "Jadi",
+        "teks": "kedua syarat terpenuhi → Mungkin",
         "warna": "hijau"
        }
       ]
@@ -409,9 +1039,6 @@
     "langkah": "P3",
     "ringkas": "Cari satu contoh",
     "narasi": "Pernyataan tiga: dua rute berbeda dan sisa waktu paling sedikit lima belas menit.",
-    "sasaran": {
-     "pernyataan": 3
-    },
     "butir": [
      {
       "narasi": "Yang kita cek: adakah dua rute berbeda yang membuat Sekar masih punya sisa waktu paling sedikit lima belas menit?",
@@ -420,30 +1047,10 @@
         "pernyataan": 3,
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "Cek: 2 rute, sisa waktu ≥ 15 menit?"
       ]
      },
      {
-      "narasi": "Sisa waktu paling sedikit lima belas menit berarti waktu bersepeda paling lama empat puluh lima menit. Enam puluh dikurang lima belas sama dengan empat puluh lima.",
-      "tanda": [
-       {
-        "kutip": "sisa waktu paling sedikit 15 menit",
-        "alat": "garis",
-        "label": "SYARAT"
-       }
-      ],
-      "tulis": [
-       "60 − 15 = 45 menit",
-       {
-        "teks": "Syarat: total waktu ≤ 45 menit",
-        "warna": "biru"
-       }
-      ]
-     },
-     {
-      "narasi": "Kita coba dua rute tersingkat, yaitu A dan D. Waktunya tujuh belas koma lima ditambah dua puluh dua koma lima, sama dengan empat puluh menit.",
+      "narasi": "Kita coba dua rute tersingkat, yaitu A dan D. Kita tulis waktunya, waktu yang ada, dan syarat sisa waktu.",
       "tanda": [
        {
         "svg": "panjang-A",
@@ -457,26 +1064,111 @@
       ],
       "tulis": [
        {
-        "teks": "A + D = 17,5 + 22,5 = 40 menit",
-        "warna": "biru"
-       }
-      ]
-     },
-     {
-      "narasi": "Empat puluh tidak lebih dari empat puluh lima. Sisa waktunya dua puluh menit, dan itu lebih dari lima belas.",
-      "tulis": [
-       {
-        "teks": "40 ≤ 45 ✓",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "waktu A = 17,5 ; waktu D = 22,5",
+        "hasil": [
+         {
+          "angka": "17,5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "22,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
        },
        {
-        "teks": "sisa = 60 − 40 = 20 menit ≥ 15 ✓",
-        "warna": "hijau"
+        "teks": "waktu ada = 60 ; sisa ≥ 15",
+        "dari": [
+         {
+          "angka": "60",
+          "kutip": "60 menit"
+         },
+         {
+          "angka": "15",
+          "kutip": "sisa waktu paling sedikit 15 menit"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "60",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Satu pasangan sudah memenuhi semua syarat. Jadi pernyataan tiga mungkin.",
+      "narasi": "Yang kita cek: apakah sisa waktu setelah bersepeda paling sedikit lima belas menit?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa waktu ≥ 15 ?",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh belas koma lima ditambah dua puluh dua koma lima sama dengan empat puluh menit.",
+      "tulis": [
+       {
+        "label": "① Waktu A + D",
+        "teks": "17,5 + 22,5 = 40",
+        "dari": [
+         {
+          "angka": "17,5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "22,5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisa waktu sama dengan enam puluh dikurangi empat puluh, yaitu dua puluh menit.",
+      "tulis": [
+       {
+        "label": "② Sisa",
+        "teks": "60 − 40 = 20",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d3"
+         },
+         {
+          "angka": "40",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh menit lebih dari lima belas menit. Satu pasangan sudah memenuhi syarat, jadi pernyataan tiga mungkin.",
       "tanda": [
        {
         "jawab": 3,
@@ -486,8 +1178,19 @@
       ],
       "tulis": [
        {
-        "teks": "✓ A dan D: 40 menit, sisa 20 menit",
-        "warna": "hijau"
+        "label": "Jadi",
+        "teks": "20 ≥ 15 → Mungkin",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h2"
+         },
+         {
+          "angka": "15",
+          "hasil": "d4"
+         }
+        ]
        }
       ]
      }
@@ -514,7 +1217,7 @@
       ]
      },
      {
-      "narasi": "Kedua, untuk Tidak Mungkin, mengecek satu kasus saja tidak cukup. Semua kasus harus gagal. Untuk Mungkin, satu contoh yang memenuhi semua syarat sudah cukup.",
+      "narasi": "Kedua, untuk Tidak Mungkin, mengecek satu kasus saja tidak cukup. Semua kasus harus gagal.",
       "tulis": [
        {
         "teks": "✗ cek 1 kasus, lalu bilang Tidak Mungkin",
@@ -525,6 +1228,9 @@
         "warna": "hijau"
        }
       ]
+     },
+     {
+      "narasi": "Untuk Mungkin, satu contoh yang memenuhi semua syarat sudah cukup."
      },
      {
       "narasi": "Ketiga, sisa waktu bukan waktu bersepeda. Sisa waktu adalah enam puluh menit dikurangi waktu bersepeda.",

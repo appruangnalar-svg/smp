@@ -1,0 +1,240 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-01",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "subelemen": "Mengidentifikasi makna penggunaan istilah bidang tertentu dalam teks",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Pelampung Pendeteksi Tsunami",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pelampung Pendeteksi Tsunami"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#EEF2FF\"/><rect x=\"10\" y=\"120\" width=\"580\" height=\"210\" rx=\"12\" fill=\"#BAE6FD\"/><rect x=\"10\" y=\"296\" width=\"580\" height=\"34\" rx=\"12\" fill=\"#D6D3D1\"/><path d=\"M30,120 q20,-10 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0\" fill=\"none\" stroke=\"#38BDF8\" stroke-width=\"4\"/><rect x=\"296\" y=\"52\" width=\"8\" height=\"48\" fill=\"#334155\"/><circle cx=\"300\" cy=\"46\" r=\"9\" fill=\"#EF4444\"/><rect x=\"270\" y=\"98\" width=\"60\" height=\"38\" rx=\"10\" fill=\"#F97316\"/><line x1=\"300\" y1=\"136\" x2=\"300\" y2=\"280\" stroke=\"#64748B\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><rect x=\"270\" y=\"278\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#334155\"/><text x=\"350\" y=\"72\" font-size=\"22\" font-weight=\"700\" fill=\"#1E1B4B\">Pelampung</text><text x=\"350\" y=\"262\" font-size=\"22\" font-weight=\"700\" fill=\"#1E1B4B\">Sensor</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selat Sunda memisahkan Pulau Jawa dan Pulau Sumatra. Pada 22 Desember 2018, longsoran di Gunung Anak Krakatau memicu tsunami yang menerjang pantai di sekitar selat itu. Peristiwa tersebut menyadarkan banyak pihak tentang pentingnya peringatan dini, termasuk pelampung pendeteksi tsunami atau buoy."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di laut dalam, gelombang tsunami hampir tidak terlihat dari permukaan, padahal geraknya sangat cepat. Karena itu, pendeteksiannya memerlukan peralatan khusus yang dipasang di tengah laut. Peralatan ini memberi petugas waktu tambahan untuk mengambil keputusan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sistem buoy terdiri atas dua bagian utama. Bagian pertama adalah sensor tekanan dasar laut, yaitu alat pengukur perubahan tinggi air di atasnya. Bagian kedua adalah pelampung permukaan, yaitu wadah peralatan yang mengapung atau penerima data dari dasar laut. Keduanya berhubungan melalui komunikasi akustik, yaitu pengiriman data memakai gelombang suara di dalam air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan pelampung pendeteksi tsunami berkembang sejak tahun 1990-an. Badan kelautan dan atmosfer Amerika Serikat menjadi salah satu pelopor sistem seperti ini, yang kemudian dipakai di berbagai samudra."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, sensor di dasar laut mengukur perubahan tinggi air. Kemudian, data dikirim ke pelampung melalui komunikasi akustik. Setelah itu, pelampung meneruskan data ke satelit, lalu satelit mengirimnya ke pusat peringatan dini. Terakhir, petugas di pusat itu menganalisis data untuk menentukan perlu tidaknya peringatan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Peringatan dini: pemberitahuan tentang ancaman bencana sebelum bencana itu tiba."
+   }
+  ],
+  "pertanyaan": "Apa yang dimaksud dengan istilah pelampung permukaan pada sistem pendeteksi tsunami? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Alat pengukur perubahan tinggi air."
+   },
+   {
+    "huruf": "B",
+    "teks": "Wadah peralatan yang mengapung."
+   },
+   {
+    "huruf": "C",
+    "teks": "Penerima data dari dasar laut."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pengiriman data memakai gelombang suara."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari istilahnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata 'yaitu'",
+    "narasi": "Kita cari dulu di mana istilah pelampung permukaan dijelaskan.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya arti istilah pelampung permukaan.",
+      "tanda": [
+       {
+        "kutip": "istilah pelampung permukaan pada sistem pendeteksi tsunami",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Penulis menjelaskan istilah dengan kata yaitu."
+     },
+     {
+      "narasi": "Ini kalimatnya: pelampung permukaan, yaitu wadah peralatan yang mengapung atau penerima data dari dasar laut.",
+      "tulis": [
+       {
+        "teks": "pelampung permukaan = wadah mengapung / penerima data",
+        "warna": "biru"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "pelampung permukaan, yaitu wadah peralatan yang mengapung atau penerima data dari dasar laut",
+        "alat": "stabilo",
+        "label": "ARTI ISTILAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan, di dekatnya ada dua istilah lain yang juga dijelaskan. Jangan sampai tertukar.",
+      "tanda": [
+       {
+        "kutip": "sensor tekanan dasar laut, yaitu alat pengukur perubahan tinggi air di atasnya",
+        "alat": "garis",
+        "label": "ISTILAH LAIN"
+       },
+       {
+        "kutip": "komunikasi akustik, yaitu pengiriman data memakai gelombang suara di dalam air",
+        "alat": "garis",
+        "label": "ISTILAH LAIN"
+       }
+      ],
+      "tulis": [
+       "sensor tekanan = pengukur tinggi air",
+       "komunikasi akustik = kirim data lewat suara"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Istilah mana punya siapa?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, alat pengukur perubahan tinggi air. Ini arti sensor tekanan dasar laut, bukan pelampung permukaan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "arti sensor tekanan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, wadah peralatan yang mengapung. Ini tertulis sebagai arti pelampung permukaan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "arti pelampung permukaan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, penerima data dari dasar laut. Ini juga tertulis sebagai arti pelampung permukaan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "arti pelampung permukaan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, pengiriman data memakai gelombang suara. Ini arti komunikasi akustik.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "arti komunikasi akustik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tiga istilah berdekatan",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Tiga istilah dijelaskan berurutan dalam satu paragraf, sehingga artinya mudah tertukar. Satu istilah juga punya dua arti yang sama benar.",
+      "tulis": [
+       {
+        "teks": "✗ ambil arti dari kalimat sebelah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari kalimat yang memuat pelampung permukaan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kata 'yaitu' = penjelasan",
+    "narasi": "Jadi jawabannya opsi B dan opsi C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memahami istilah dalam teks. Tipsnya, cari kata penanda penjelasan seperti yaitu, adalah, atau artinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: makna istilah dalam teks",
+       {
+        "teks": "Tips: cari kata 'yaitu', 'adalah'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

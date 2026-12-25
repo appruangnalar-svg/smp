@@ -1,0 +1,308 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-VOL-PRISMA-1",
+ "materi": "GEO-VOL-PRISMA",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Volume Prisma",
+ "sub": "luas alas × tinggi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Volume Prisma"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Prisma punya alas dan tutup yang sama bentuk dan ukurannya."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "V = luas alas × tinggi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "1 dm³ = 1 liter dan 1 m³ = 1.000 liter"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 1: alas prisma berupa segitiga siku-siku. Sisi sikunya 8 cm dan 6 cm. Tingginya 10 cm."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 2: bak berukuran 2 m × 10 dm × 5 dm. Berapa liter isinya?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Volume prisma",
+    "langkah": "Mulai",
+    "ringkas": "Alas yang ditumpuk",
+    "narasi": "Bentuk alasnya boleh apa saja. Rumusnya tetap satu.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Tumpuk alasnya",
+    "narasi": "Bayangkan alasnya ditumpuk.",
+    "butir": [
+     {
+      "narasi": "Ini prisma segitiga. Alas dan tutupnya sama persis.",
+      "tiga_d": {
+       "bentuk": "prisma",
+       "alas": [
+        [
+         0,
+         0
+        ],
+        [
+         8,
+         0
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "t": 10,
+       "satuan": "cm",
+       "ukur": [
+        [
+         0,
+         1,
+         "8 cm"
+        ],
+        [
+         0,
+         2,
+         "6 cm"
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Tumpuk alasnya terus sampai setinggi prisma. Jadi volumenya luas alas kali tinggi.",
+      "tanda": [
+       {
+        "kutip": "V = luas alas × tinggi",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "V = luas alas × tinggi",
+        "warna": "hijau"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "prisma",
+       "alas": [
+        [
+         0,
+         0
+        ],
+        [
+         8,
+         0
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "t": 10,
+       "satuan": "cm",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Kotak",
+    "langkah": "Kotak",
+    "ringkas": "Alas segitiga",
+    "narasi": "Contoh pertama, kotak prisma.",
+    "butir": [
+     {
+      "narasi": "Luas alasnya setengah kali delapan kali enam, yaitu dua puluh empat sentimeter persegi.",
+      "tulis": [
+       {
+        "teks": "½ × 8 × 6 = 24",
+        "label": "① Alas",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8 cm"
+         },
+         {
+          "angka": "6",
+          "kutip": "6 cm"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan tingginya. Dua puluh empat kali sepuluh sama dengan dua ratus empat puluh sentimeter kubik.",
+      "tulis": [
+       {
+        "teks": "24 × 10 = 240 cm³",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "a"
+         },
+         {
+          "angka": "10",
+          "kutip": "10 cm"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Bak air",
+    "langkah": "Bak air",
+    "ringkas": "Samakan satuannya",
+    "narasi": "Contoh kedua, bak air.",
+    "butir": [
+     {
+      "narasi": "Samakan satuannya dulu. Dua meter sama dengan dua puluh desimeter.",
+      "tulis": [
+       {
+        "teks": "2 m = 20 dm",
+        "label": "① Satuan",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 m"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh kali sepuluh kali lima, sama dengan seribu desimeter kubik.",
+      "tulis": [
+       {
+        "teks": "20 × 10 × 5 = 1.000 dm³",
+        "label": "② Volume",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "b"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 20,
+       "l": 10,
+       "t": 5,
+       "satuan": "dm",
+       "nama": "Bak",
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Satu desimeter kubik sama dengan satu liter. Jadi isinya seribu liter.",
+      "tanda": [
+       {
+        "kutip": "1 dm³ = 1 liter",
+        "alat": "stabilo",
+        "label": "UBAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "= 1.000 liter",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satuan jangan campur",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, langsung mengalikan satuan yang berbeda.",
+      "tulis": [
+       {
+        "teks": "✗ 2 × 10 × 5 = 100",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa setengah saat alasnya segitiga.",
+      "tulis": [
+       {
+        "teks": "✗ 8 × 6 × 10 = 480",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ½ × 8 × 6 × 10 = 240",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Alas dulu, lalu tinggi",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Samakan satuan, cari luas alas, lalu kali tinggi.",
+      "tulis": [
+       {
+        "teks": "samakan satuan",
+        "warna": "biru"
+       },
+       {
+        "teks": "V = luas alas × tinggi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

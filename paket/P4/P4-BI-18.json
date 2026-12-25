@@ -1,0 +1,322 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-BI-18",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 18,
+ "subelemen": "Merefleksikan peristiwa dalam kehidupan sehari-hari",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Formulir di Laci",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Formulir di Laci"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nurul melompat kegirangan di halaman sekolahnya di Ternate. Namanya tertulis di papan pengumuman. Ia terpilih mengikuti pelatihan robotika di Makassar selama tiga bulan. “Aku pasti berangkat!” serunya kepada Bu Salma. Formulir persetujuan langsung ia masukkan ke dalam tas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di rumah, adiknya, Ical, duduk di ambang pintu dengan buku terbuka. “Kak, nanti siapa yang membacakan soal untukku?” tanyanya. Penglihatan Ical kurang jelas, sehingga setiap malam Nurul membacakan pelajarannya. Ibu baru pulang dari pasar setelah isya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam itu Nurul membuka formulir, menutupnya, lalu membukanya lagi. Ia membayangkan meja penuh kabel dan robot kecil. Ia juga membayangkan Ical mengeja sendirian di bawah lampu. Formulir itu akhirnya ia simpan di laci."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Esoknya Nurul bertanya banyak hal kepada Bu Salma. Kapan batas akhirnya? Adakah buku pelajaran berhuruf besar? Bolehkah ia menelepon adiknya setiap malam? “Masih ada waktu lima hari,” kata Bu Salma sambil mencatat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Nurul merekam suaranya. Ia membacakan satu bab IPA pelan-pelan, lalu memutarnya di depan Ical. Ical tertawa. “Suara Kakak seperti penyiar radio.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nurul ikut tertawa. Ia menarik laci, mengambil formulir, dan meletakkannya di atas meja. Bolpoinnya sudah terbuka, tetapi tempat tanda tangan masih kosong."
+   }
+  ],
+  "pertanyaan": "Sikap Nurul dalam cerita tersebut dapat diteladani dalam kehidupan sehari-hari oleh siswa yang ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "menolak kesempatan baik karena khawatir meninggalkan keluarganya."
+   },
+   {
+    "huruf": "B",
+    "teks": "menyerahkan keputusan penting kepada guru agar tidak salah memilih."
+   },
+   {
+    "huruf": "C",
+    "teks": "menerima setiap tawaran kegiatan lalu memikirkan akibatnya belakangan."
+   },
+   {
+    "huruf": "D",
+    "teks": "memikirkan akibat dan mencari jalan keluar sebelum memutuskan."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu cerita dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Lihat tindakan Nurul",
+    "langkah": "Pahami",
+    "ringkas": "Tidak buru-buru, tetap berusaha",
+    "narasi": "Kita lihat apa yang dilakukan Nurul saat ragu.",
+    "butir": [
+     {
+      "narasi": "Ia tidak langsung menandatangani formulir, tetapi juga tidak menolaknya.",
+      "tanda": [
+       {
+        "kutip": "Formulir itu akhirnya ia simpan di laci.",
+        "alat": "stabilo",
+        "label": "MENUNDA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia bertanya kepada Bu Salma dan mencoba merekam suara.",
+      "tanda": [
+       {
+        "kutip": "Nurul bertanya banyak hal kepada Bu Salma",
+        "alat": "stabilo",
+        "label": "MENCARI JALAN"
+       }
+      ],
+      "tulis": [
+       "Ragu → bertanya → mencoba jalan keluar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: menolak kesempatan",
+    "langkah": "A",
+    "ringkas": "Nurul tidak menolak",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul menolak kesempatan itu?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Formulirnya diambil lagi dari laci dan diletakkan di atas meja.",
+      "tanda": [
+       {
+        "kutip": "mengambil formulir, dan meletakkannya di atas meja",
+        "alat": "garis",
+        "label": "TIDAK MENOLAK"
+       }
+      ]
+     },
+     {
+      "narasi": "Nurul tidak menolak. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Nurul tidak menolak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: diserahkan ke guru",
+    "langkah": "B",
+    "ringkas": "Bertanya, bukan menyerahkan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah keputusannya diserahkan kepada Bu Salma?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Nurul bertanya untuk mendapat keterangan. Bu Salma tidak memutuskan untuknya.",
+      "tanda": [
+       {
+        "kutip": "Masih ada waktu lima hari",
+        "alat": "garis",
+        "label": "HANYA KETERANGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Bertanya berbeda dengan menyerahkan keputusan. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya bertanya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: terima dulu",
+    "langkah": "C",
+    "ringkas": "Kebalikannya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul menerima dulu, lalu berpikir belakangan?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Awalnya ia memang yakin. Namun, ia memikirkan Ical dulu sebelum menandatangani formulir.",
+      "tanda": [
+       {
+        "kutip": "membayangkan Ical mengeja sendirian",
+        "alat": "garis",
+        "label": "BERPIKIR DULU"
+       }
+      ]
+     },
+     {
+      "narasi": "Nurul berpikir sebelum memutuskan. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "berpikir dahulu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: berpikir dan mencari jalan",
+    "langkah": "D",
+    "ringkas": "Sesuai tindakannya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul memikirkan akibat dan mencari jalan keluar?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia memikirkan Ical, bertanya, lalu mencoba merekam suara.",
+      "tanda": [
+       {
+        "kutip": "Sore itu Nurul merekam suaranya.",
+        "alat": "stabilo",
+        "label": "JALAN KELUAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua sesuai cerita. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "berpikir, lalu mencari jalan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bertanya bukan menyerahkan",
+    "narasi": "Opsi B paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Nurul memang menemui Bu Salma, tetapi hanya untuk bertanya. Keputusan tetap di tangannya.",
+      "tulis": [
+       {
+        "teks": "✗ Bertanya kepada guru → guru memutuskan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Bertanya → bahan untuk memutuskan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "D",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan sikap tokoh. Tipsnya, lihat tindakan tokoh saat menghadapi masalah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: refleksi sikap tokoh",
+       {
+        "teks": "Tips: lihat tindakan, bukan ucapan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

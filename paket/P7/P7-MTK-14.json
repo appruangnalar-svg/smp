@@ -1,0 +1,451 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-14",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 14,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Rak Pot Bunga Bertingkat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Rak Pot Bunga Bertingkat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Frans di Kupang dan Lintang di Semarang menata pot bunga bertingkat di taman. Keduanya memakai pola rak yang sama. Gambar menunjukkan rak tahap 1, tahap 2, dan tahap 3."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 370\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"370\" fill=\"#ffffff\"/><g id=\"rak-1\"><g id=\"tingkat-1-1\"><rect x=\"148\" y=\"128\" width=\"42\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"169\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"169\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M155 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"153\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-1-2\"><rect x=\"127\" y=\"184\" width=\"84\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"148\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"148\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M134 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"132\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"190\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"190\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M176 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"174\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-1-3\"><rect x=\"106\" y=\"240\" width=\"126\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"127\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"127\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M113 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"111\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"169\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"169\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M155 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"153\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"211\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"211\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M197 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"195\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-1-4\"><rect x=\"85\" y=\"296\" width=\"168\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"106\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"106\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M92 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"90\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"148\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"148\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M134 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"132\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"190\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"190\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M176 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"174\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"232\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"232\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M218 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"216\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g></g><text id=\"label-tahap-1\" x=\"169\" y=\"345\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 1</text><g id=\"rak-2\"><g id=\"tingkat-2-1\"><rect x=\"366\" y=\"128\" width=\"84\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"387\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"387\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M373 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"371\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"429\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"429\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M415 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"413\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-2-2\"><rect x=\"345\" y=\"184\" width=\"126\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"366\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"366\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M352 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"350\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"408\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"408\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M394 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"392\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"450\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"450\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M436 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"434\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-2-3\"><rect x=\"324\" y=\"240\" width=\"168\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"345\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"345\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M331 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"329\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"387\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"387\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M373 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"371\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"429\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"429\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M415 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"413\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"471\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"471\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M457 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"455\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-2-4\"><rect x=\"303\" y=\"296\" width=\"210\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"324\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"324\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M310 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"308\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"366\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"366\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M352 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"350\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"408\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"408\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M394 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"392\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"450\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"450\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M436 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"434\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"492\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"492\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M478 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"476\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g></g><text id=\"label-tahap-2\" x=\"408\" y=\"345\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 2</text><g id=\"rak-3\"><g id=\"tingkat-3-1\"><rect x=\"626\" y=\"128\" width=\"126\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"647\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"647\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M633 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"631\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"689\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"689\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M675 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"673\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"731\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"731\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M717 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"715\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-3-2\"><rect x=\"605\" y=\"184\" width=\"168\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"626\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"626\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M612 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"610\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"668\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"668\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M654 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"652\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"710\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"710\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M696 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"694\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"752\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"752\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M738 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"736\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-3-3\"><rect x=\"584\" y=\"240\" width=\"210\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"605\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"605\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M591 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"589\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"647\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"647\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M633 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"631\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"689\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"689\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M675 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"673\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"731\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"731\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M717 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"715\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"773\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"773\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M759 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"757\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-3-4\"><rect x=\"563\" y=\"296\" width=\"252\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"584\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"584\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M570 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"568\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"626\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"626\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M612 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"610\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"668\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"668\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M654 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"652\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"710\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"710\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M696 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"694\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"752\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"752\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M738 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"736\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"794\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"794\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M780 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"778\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g></g><text id=\"label-tahap-3\" x=\"689\" y=\"345\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 3</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahap berikutnya mengikuti pola yang sama. Setiap tahap dibuat sebagai satu rak tersendiri, dan setiap rak diisi penuh dengan pot."
+   }
+  ],
+  "pertanyaan": "Frans akan membuat rak tahap 13 dengan pola yang sama. Banyak pot yang diperlukan untuk rak tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "58"
+   },
+   {
+    "huruf": "B",
+    "teks": "62"
+   },
+   {
+    "huruf": "C",
+    "teks": "64"
+   },
+   {
+    "huruf": "D",
+    "teks": "130"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari polanya",
+    "langkah": "Pahami",
+    "ringkas": "Empat tingkat pot",
+    "narasi": "Kita lihat dulu apa yang diminta dan bagaimana bentuk raknya.",
+    "butir": [
+     {
+      "narasi": "Frans ingin tahu banyak pot pada rak tahap tiga belas. Gambar hanya sampai tahap tiga, jadi kita cari polanya.",
+      "tanda": [
+       {
+        "kutip": "tahap 13",
+        "alat": "lingkar",
+        "label": "TAHAP DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap rak punya empat tingkat. Pada tahap tiga, tingkat paling atas berisi tiga pot dan paling bawah enam pot.",
+      "tanda": [
+       {
+        "svg": "tingkat-3-1",
+        "alat": "lingkar",
+        "label": "PALING ATAS"
+       },
+       {
+        "svg": "tingkat-3-4",
+        "alat": "lingkar",
+        "label": "PALING BAWAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak pot di tingkat paling atas sama dengan nomor tahap. Setiap turun satu tingkat, potnya bertambah satu.",
+      "tanda": [
+       {
+        "svg": "rak-1",
+        "alat": "sorot",
+        "label": "TAHAP SATU"
+       },
+       {
+        "svg": "rak-2",
+        "alat": "sorot",
+        "label": "TAHAP DUA"
+       },
+       {
+        "svg": "rak-3",
+        "alat": "sorot",
+        "label": "TAHAP TIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau dihitung semua, tahap satu ada sepuluh pot, tahap dua empat belas, dan tahap tiga delapan belas.",
+      "tulis": [
+       {
+        "label": "Pola",
+        "teks": "10 → 14 → 18",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "rak-1"
+         },
+         {
+          "angka": "14",
+          "svg": "rak-2"
+         },
+         {
+          "angka": "18",
+          "svg": "rak-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung tahap tiga belas",
+    "langkah": "Hitung",
+    "ringkas": "Samakan dulu, tambah sisanya",
+    "narasi": "Kita hitung dengan melihat susunan tingkatnya.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: pada tahap tiga belas, tingkat paling atas berisi tiga belas pot.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "paling atas = 13",
+        "dari": [
+         {
+          "angka": "13",
+          "kutip": "tahap 13"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Raknya empat tingkat, dan tiap turun satu tingkat bertambah satu pot.",
+      "tulis": [
+       {
+        "teks": "banyak tingkat = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "rak-3"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "tiap turun + 1",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "tingkat-2-2"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: banyak pot seluruhnya pada rak itu.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "pot seluruhnya = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: anggap dulu keempat tingkat berisi tiga belas pot. Empat kali tiga belas sama dengan lima puluh dua.",
+      "tulis": [
+       {
+        "label": "① Samakan",
+        "teks": "4 × 13 = 52",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "13",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "52",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tingkat kedua, ketiga, dan keempat punya kelebihan satu, dua, dan tiga pot. Jumlah kelebihannya enam.",
+      "tulis": [
+       {
+        "label": "② Kelebihan",
+        "teks": "1 + 2 + 3 = 6",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: lima puluh dua ditambah enam sama dengan lima puluh delapan.",
+      "tulis": [
+       {
+        "label": "③ Gabungkan",
+        "teks": "52 + 6 = 58",
+        "dari": [
+         {
+          "angka": "52",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "58",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi rak tahap tiga belas berisi lima puluh delapan pot.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 58 pot",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "58",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima puluh delapan. Sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "52 + 6 = 58"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam puluh dua. Ini muncul kalau sepuluh pot tahap satu ditambah tiga belas kali empat."
+     },
+     {
+      "narasi": "Padahal dari tahap satu ke tahap tiga belas hanya dua belas kali bertambah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tambahnya 12 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam puluh empat. Ini muncul kalau semua tingkat dianggap berisi enam belas pot, sama seperti tingkat paling bawah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tingkat atas lebih sedikit"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus tiga puluh. Ini sepuluh pot dikali tiga belas. Banyak pot tidak sebanding langsung dengan nomor tahap.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "bukan kelipatan tahap satu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Salah tambah, salah tingkat",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menambah empat sebanyak tiga belas kali. Yang benar dua belas kali, karena tahap satu adalah titik awal.",
+      "tulis": [
+       {
+        "teks": "✗ 10 + 13 × 4 = 62",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "rak-1"
+         },
+         {
+          "angka": "13",
+          "kutip": "tahap 13"
+         },
+         {
+          "angka": "4",
+          "svg": "rak-3"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 10 + 12 × 4 = 58",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "rak-1"
+         },
+         {
+          "angka": "4",
+          "svg": "rak-3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap semua tingkat sama banyak dengan tingkat bawah. Jumlahkan tiap tingkat sesuai isinya.",
+      "tulis": [
+       {
+        "teks": "✗ 4 × 16 = 64",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "rak-3"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 13 + 14 + 15 + 16 = 58",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13",
+          "kutip": "tahap 13"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung tingkat demi tingkat",
+    "narasi": "Jadi jawabannya A, lima puluh delapan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya suku ke-n pola bilangan. Tipsnya, samakan dulu semua tingkat, lalu tambahkan kelebihannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 58",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "58",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: suku ke-n pola bilangan",
+       {
+        "teks": "Tips: samakan tingkat, lalu tambah kelebihannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

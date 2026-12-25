@@ -1,0 +1,409 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-16",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 16,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Sudut Luar Segitiga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan gambar segitiga ABC berikut. Sisi AC diperpanjang sampai titik D."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 700\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" fill=\"#111111\"><path id=\"segitiga\" d=\"M120 620 L265.8 75.8 L580 620 Z\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"perpanjangan\" x1=\"580\" y1=\"620\" x2=\"820\" y2=\"620\" stroke=\"#111111\" stroke-width=\"4\"/><path id=\"busur-a\" d=\"M180 620 A60 60 0 0 0 135.5 562\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><path id=\"busur-b\" d=\"M247.7 143.4 A70 70 0 0 0 300.8 136.4\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><path id=\"busur-luar-c\" d=\"M635 620 A55 55 0 0 0 552.5 572.4\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><text id=\"nilai-a\" x=\"212\" y=\"566\" text-anchor=\"middle\">3x°</text><text id=\"nilai-b\" x=\"281\" y=\"198\" text-anchor=\"middle\">45°</text><text id=\"nilai-luar-c\" x=\"636\" y=\"546\" text-anchor=\"middle\">120°</text><text id=\"titik-a\" x=\"95\" y=\"660\" text-anchor=\"middle\">A</text><text id=\"titik-b\" x=\"266\" y=\"52\" text-anchor=\"middle\">B</text><text id=\"titik-c\" x=\"580\" y=\"660\" text-anchor=\"middle\">C</text><text id=\"titik-d\" x=\"835\" y=\"660\" text-anchor=\"middle\">D</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Nilai x adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5"
+   },
+   {
+    "huruf": "B",
+    "teks": "25"
+   },
+   {
+    "huruf": "C",
+    "teks": "40"
+   },
+   {
+    "huruf": "D",
+    "teks": "75"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali sudutnya",
+    "langkah": "Pahami",
+    "ringkas": "Temukan sudut luar segitiga",
+    "narasi": "Kita perhatikan gambarnya dulu.",
+    "butir": [
+     {
+      "narasi": "Sisi AC diperpanjang sampai titik D. Akibatnya, di titik C terbentuk sudut di luar segitiga. Itulah sudut luar.",
+      "tanda": [
+       {
+        "kutip": "Sisi AC diperpanjang sampai titik D.",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       },
+       {
+        "svg": "busur-luar-c",
+        "alat": "sorot",
+        "label": "SUDUT LUAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua sudut dalam yang tidak bersebelahan dengan sudut luar itu ada di titik A dan titik B.",
+      "tanda": [
+       {
+        "svg": "busur-a",
+        "alat": "lingkar",
+        "label": "SUDUT DALAM"
+       },
+       {
+        "svg": "busur-b",
+        "alat": "lingkar",
+        "label": "SUDUT DALAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari adalah nilai x, yang ada pada sudut di titik A.",
+      "tanda": [
+       {
+        "kutip": "Nilai x adalah ....",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari nilai x",
+    "langkah": "Hitung",
+    "ringkas": "Pakai sifat sudut luar",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Sudut A besarnya tiga x derajat dan sudut B empat puluh lima derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "∠A = 3x° ; ∠B = 45°",
+        "dari": [
+         {
+          "angka": "3x",
+          "svg": "nilai-a"
+         },
+         {
+          "angka": "45",
+          "svg": "nilai-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3x",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "45",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut luar di titik C besarnya seratus dua puluh derajat.",
+      "tulis": [
+       {
+        "teks": "sudut luar C = 120°",
+        "dari": [
+         {
+          "angka": "120",
+          "svg": "nilai-luar-c"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah nilai x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat sifatnya. Sudut luar segitiga sama dengan jumlah dua sudut dalam yang tidak bersebelahan dengannya.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "teks": "sudut luar C = ∠A + ∠B",
+        "gaya": "rumus"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, kita masukkan besar sudutnya. Tiga x ditambah empat puluh lima sama dengan seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "3x + 45 = 120",
+        "dari": [
+         {
+          "angka": "3x",
+          "hasil": "d1"
+         },
+         {
+          "angka": "45",
+          "hasil": "d2"
+         },
+         {
+          "angka": "120",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, kedua ruas dikurangi empat puluh lima. Tiga x sama dengan tujuh puluh lima.",
+      "tulis": [
+       {
+        "label": "② Kurangi",
+        "teks": "3x = 120 − 45 = 75",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d3"
+         },
+         {
+          "angka": "45",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "75",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga, kedua ruas dibagi tiga. Kita dapat x sama dengan dua puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Bagi",
+        "teks": "x = 75 : 3 = 25",
+        "dari": [
+         {
+          "angka": "75",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "svg": "nilai-a"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilai x adalah dua puluh lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 25",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek semua pilihan, termasuk asal jawaban yang salah.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima. Ini muncul kalau jumlah sudut A dan sudut B disamakan dengan sudut dalam di titik C."
+     },
+     {
+      "narasi": "Sudut dalam itu seratus delapan puluh dikurangi seratus dua puluh derajat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "memakai sudut dalam C = 60°"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua puluh lima, sesuai dengan hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "3 × 25 + 45 = 120"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat puluh. Ini muncul kalau tiga x dianggap sama dengan sudut luar, sehingga sudut B terlupakan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "sudut B terlupakan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tujuh puluh lima. Itu baru nilai tiga x, belum dibagi tiga.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu nilai 3x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupakan sudut C",
+    "narasi": "Ada kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menyamakan jumlah sudut A dan sudut B dengan seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "✗ 3x + 45 = 180",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3x",
+          "svg": "nilai-a"
+         },
+         {
+          "angka": "45",
+          "svg": "nilai-b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Itu keliru, karena sudut C belum ikut dihitung."
+     },
+     {
+      "narasi": "Yang benar, jumlah sudut A dan sudut B sama dengan sudut luar di titik C.",
+      "tulis": [
+       {
+        "teks": "✓ 3x + 45 = 120",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3x",
+          "svg": "nilai-a"
+         },
+         {
+          "angka": "45",
+          "svg": "nilai-b"
+         },
+         {
+          "angka": "120",
+          "svg": "nilai-luar-c"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Nilai x sudah ketemu",
+    "narasi": "Jadi jawabannya B, dua puluh lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sudut luar segitiga. Tipsnya, langsung jumlahkan dua sudut dalam yang tidak bersebelahan dengan sudut luar itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 25",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "25",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: sudut luar segitiga",
+       {
+        "teks": "Tips: sudut luar = jumlah dua sudut dalam tak bersebelahan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

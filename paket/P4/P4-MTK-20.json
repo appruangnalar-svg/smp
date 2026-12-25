@@ -1,0 +1,1584 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-20",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 20,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Translasi Persegi Panjang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan persegi panjang ABCD dan persegi panjang PQRS pada bidang koordinat berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 480\">\n<rect width=\"640\" height=\"480\" fill=\"#fff\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"80\" x2=\"280\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"360\" y1=\"80\" x2=\"360\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"80\" x2=\"400\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"440\" y1=\"80\" x2=\"440\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"480\" y1=\"80\" x2=\"480\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"520\" y1=\"80\" x2=\"520\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"560\" y1=\"80\" x2=\"560\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"600\" y1=\"80\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"440\" x2=\"600\" y2=\"440\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"400\" x2=\"600\" y2=\"400\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"320\" x2=\"600\" y2=\"320\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"280\" x2=\"600\" y2=\"280\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"240\" x2=\"600\" y2=\"240\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"200\" x2=\"600\" y2=\"200\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"160\" x2=\"600\" y2=\"160\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"120\" x2=\"600\" y2=\"120\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"80\" x2=\"600\" y2=\"80\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"360\" x2=\"600\" y2=\"360\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"440\" stroke=\"#334155\" stroke-width=\"3\"/>\n<text x=\"40\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−7</text><text x=\"80\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−6</text><text x=\"120\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−5</text><text x=\"160\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−4</text><text x=\"200\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−3</text><text x=\"240\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−2</text><text x=\"280\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">−1</text><text x=\"360\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">1</text><text x=\"400\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">2</text><text x=\"440\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">3</text><text x=\"480\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">4</text><text x=\"520\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">5</text><text x=\"560\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">6</text><text x=\"600\" y=\"386\" font-size=\"22\" text-anchor=\"middle\" fill=\"#334155\">7</text><text x=\"312\" y=\"448\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−2</text><text x=\"312\" y=\"408\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">−1</text><text x=\"312\" y=\"328\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">1</text><text x=\"312\" y=\"288\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">2</text><text x=\"312\" y=\"248\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">3</text><text x=\"312\" y=\"208\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">4</text><text x=\"312\" y=\"168\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">5</text><text x=\"312\" y=\"128\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">6</text><text x=\"312\" y=\"88\" font-size=\"22\" text-anchor=\"end\" fill=\"#334155\">7</text>\n<g id=\"bangun-abcd\"><polygon points=\"120,280 240,280 240,200 120,200\" fill=\"#FDBA74\" fill-opacity=\".45\" stroke=\"#C2410C\" stroke-width=\"3\"/><circle id=\"titik-a\" cx=\"120\" cy=\"280\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"106\" y=\"306\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\" text-anchor=\"end\">A</text><circle id=\"titik-b\" cx=\"240\" cy=\"280\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"248\" y=\"306\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">B</text><circle id=\"titik-c\" cx=\"240\" cy=\"200\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"248\" y=\"190\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\">C</text><circle id=\"titik-d\" cx=\"120\" cy=\"200\" r=\"6\" fill=\"#1D4ED8\"/><text x=\"106\" y=\"190\" font-size=\"24\" font-weight=\"700\" fill=\"#1D4ED8\" text-anchor=\"end\">D</text></g>\n<g id=\"bangun-pqrs\"><polygon points=\"360,320 520,320 520,200 360,200\" fill=\"#93C5FD\" fill-opacity=\".45\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><circle id=\"titik-p\" cx=\"360\" cy=\"320\" r=\"6\" fill=\"#C2410C\"/><text x=\"346\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">P</text><circle id=\"titik-q\" cx=\"520\" cy=\"320\" r=\"6\" fill=\"#C2410C\"/><text x=\"528\" y=\"346\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\">Q</text><circle id=\"titik-r\" cx=\"520\" cy=\"200\" r=\"6\" fill=\"#C2410C\"/><text x=\"528\" y=\"192\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\">R</text><circle id=\"titik-s\" cx=\"360\" cy=\"200\" r=\"6\" fill=\"#C2410C\"/><text x=\"346\" y=\"190\" font-size=\"24\" font-weight=\"700\" fill=\"#C2410C\" text-anchor=\"end\">S</text></g>\n<rect id=\"area-bayangan\" x=\"272\" y=\"152\" width=\"136\" height=\"96\" fill=\"none\"/><rect id=\"area-irisan\" x=\"352\" y=\"192\" width=\"56\" height=\"56\" fill=\"none\"/>\n</svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Persegi panjang ABCD ditranslasikan oleh T = (4, 1)."
+   }
+  ],
+  "pertanyaan": "Posisi bayangan persegi panjang ABCD terhadap persegi panjang PQRS adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "saling berjauhan tanpa titik temu"
+   },
+   {
+    "huruf": "B",
+    "teks": "bersentuhan pada sebagian sisi tanpa daerah bersama"
+   },
+   {
+    "huruf": "C",
+    "teks": "hanya bertemu di satu titik"
+   },
+   {
+    "huruf": "D",
+    "teks": "sebagian daerahnya saling menutupi"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Arah dan jarak geseran",
+    "narasi": "Kita tandai dulu hal penting di soal.",
+    "butir": [
+     {
+      "narasi": "Translasinya T sama dengan empat koma satu. Artinya setiap titik bergeser empat ke kanan dan satu ke atas.",
+      "tanda": [
+       {
+        "kutip": "T = (4, 1)",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "T = (4, 1)",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "T = (4, 1)"
+         },
+         {
+          "angka": "1",
+          "kutip": "T = (4, 1)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Persegi panjang ABCD: A di minus lima koma dua, dan C di minus dua koma empat.",
+      "tulis": [
+       {
+        "teks": "A(−5, 2)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         }
+        ]
+       },
+       {
+        "teks": "C(−2, 4)",
+        "dari": [
+         {
+          "angka": "−2",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-c"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "bangun-abcd",
+        "alat": "sorot",
+        "label": "BANGUN ABCD"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisinya sejajar sumbu, jadi dua titik sudut yang berhadapan sudah cukup."
+     },
+     {
+      "narasi": "Persegi panjang PQRS: P di satu koma satu, dan R di lima koma empat.",
+      "tulis": [
+       {
+        "teks": "P(1, 1)",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         }
+        ]
+       },
+       {
+        "teks": "R(5, 4)",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "titik-r"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "bangun-pqrs",
+        "alat": "sorot",
+        "label": "BANGUN PQRS"
+       }
+      ]
+     },
+     {
+      "narasi": "Di sini juga dua titik sudut yang berhadapan sudah cukup."
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Geser ABCD",
+    "langkah": "Hitung",
+    "ringkas": "Geser dua titik sudut",
+    "narasi": "Sekarang kita geser titik sudut persegi panjang ABCD.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: setiap titik bergeser empat ke kanan dan satu ke atas.",
+      "tanda": [
+       {
+        "kutip": "T = (4, 1)",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "T = (4, 1)",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "T = (4, 1)"
+         },
+         {
+          "angka": "1",
+          "kutip": "T = (4, 1)"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "arah": "A"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: koordinat bayangan titik A dan titik C. Dua titik yang berhadapan sudah cukup untuk persegi panjang ini.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "A' dan C' = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Langkah satu: x titik A adalah minus lima. Geser empat ke kanan, jadi minus lima tambah empat sama dengan minus satu.",
+      "tanda": [
+       {
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "TITIK A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① x A'",
+        "teks": "−5 + 4 = −1",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "4",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "−1",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "arah": "A"
+      }
+     },
+     {
+      "narasi": "Langkah dua: y titik A adalah dua. Geser satu ke atas, jadi dua tambah satu sama dengan tiga.",
+      "tanda": [
+       {
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "TITIK A"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② y A'",
+        "teks": "2 + 1 = 3",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "1",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "titik": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah tiga: x titik C adalah minus dua. Minus dua tambah empat sama dengan dua.",
+      "tanda": [
+       {
+        "svg": "titik-c",
+        "alat": "lingkar",
+        "label": "TITIK C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ x C'",
+        "teks": "−2 + 4 = 2",
+        "dari": [
+         {
+          "angka": "−2",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "4",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "arah": "C",
+       "sudah": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah empat: y titik C adalah empat. Empat tambah satu sama dengan lima.",
+      "tanda": [
+       {
+        "svg": "titik-c",
+        "alat": "lingkar",
+        "label": "TITIK C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ y C'",
+        "teks": "4 + 1 = 5",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "titik-c"
+         },
+         {
+          "angka": "1",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "titik": [
+        "C"
+       ],
+       "sudah": [
+        "A"
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi A aksen di minus satu koma tiga, dan C aksen di dua koma lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "A' = (−1, 3) ; C' = (2, 5)",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Bandingkan dengan PQRS",
+    "langkah": "Hitung",
+    "ringkas": "Cari bagian yang sama",
+    "narasi": "Sekarang kita bandingkan bayangan dengan persegi panjang PQRS.",
+    "butir": [
+     {
+      "narasi": "Bayangan menempati x dari minus satu sampai dua, dan y dari tiga sampai lima.",
+      "tanda": [
+       {
+        "svg": "area-bayangan",
+        "alat": "sorot",
+        "label": "BAYANGAN ABCD"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "bayangan: −1 ≤ x ≤ 2 ; 3 ≤ y ≤ 5"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Persegi panjang PQRS menempati x dari satu sampai lima.",
+      "tanda": [
+       {
+        "svg": "bangun-pqrs",
+        "alat": "sorot",
+        "label": "BANGUN PQRS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "PQRS: 1 ≤ x ≤ 5",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "5",
+          "svg": "titik-r"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Dan PQRS menempati y dari satu sampai empat.",
+      "tulis": [
+       {
+        "teks": "PQRS: 1 ≤ y ≤ 4",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-r"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Yang ditanya: apakah ada bagian x dan bagian y yang sama?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "irisan = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah satu: batas kiri irisan adalah yang lebih besar dari kedua batas kiri, yaitu satu dan minus satu. Hasilnya satu.",
+      "tulis": [
+       {
+        "label": "① Kiri x",
+        "teks": "terbesar dari 1 dan −1 = 1",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah dua: batas kanan irisan adalah yang lebih kecil dari kedua batas kanan, yaitu lima dan dua. Hasilnya dua.",
+      "tulis": [
+       {
+        "label": "② Kanan x",
+        "teks": "terkecil dari 5 dan 2 = 2",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah tiga: untuk y, batas bawah irisan adalah yang lebih besar, yaitu satu dan tiga. Hasilnya tiga.",
+      "tulis": [
+       {
+        "label": "③ Bawah y",
+        "teks": "terbesar dari 1 dan 3 = 3",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Langkah empat: batas atas irisan adalah yang lebih kecil, yaitu empat dan lima. Hasilnya empat.",
+      "tulis": [
+       {
+        "label": "④ Atas y",
+        "teks": "terkecil dari 4 dan 5 = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     },
+     {
+      "narasi": "Bagian x yang sama dari satu sampai dua, dan bagian y dari tiga sampai empat. Jadi ada daerah bersama, dan bayangan menutupi PQRS sebagian.",
+      "tanda": [
+       {
+        "svg": "area-irisan",
+        "alat": "sorot",
+        "label": "DAERAH BERSAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x dari 1 sampai 2 ; y dari 3 sampai 4 → ada daerah",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -7,
+        7
+       ],
+       "y": [
+        -1,
+        7
+       ],
+       "asal": {
+        "A": [
+         -5,
+         2
+        ],
+        "B": [
+         -2,
+         2
+        ],
+        "C": [
+         -2,
+         4
+        ],
+        "D": [
+         -5,
+         4
+        ]
+       },
+       "lain": {
+        "P": [
+         1,
+         1
+        ],
+        "Q": [
+         5,
+         1
+        ],
+        "R": [
+         5,
+         4
+        ],
+        "S": [
+         1,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         4,
+         1
+        ]
+       },
+       "penuh": true,
+       "jadi": true,
+       "daerah": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       "pesan": "daerah bersama",
+       "pesanDi": [
+        3.2,
+        1.9
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Berjauhan berarti tidak ada titik bersama."
+     },
+     {
+      "narasi": "Itu muncul kalau angka pertama dan kedua tertukar, yaitu geser satu ke kanan dan empat ke atas.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu hasil angka tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Bersentuhan pada sebagian sisi muncul kalau geseran ke kanan dihitung tiga."
+     },
+     {
+      "narasi": "Bayangan hanya menempel di sisi kiri PQRS, tanpa daerah bersama.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "geseran kanan salah hitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Hanya bertemu di satu titik muncul kalau geseran dihitung tiga ke kanan dan dua ke atas."
+     },
+     {
+      "narasi": "Bayangan lalu hanya menyentuh titik S.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "kedua geseran salah hitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebagian daerahnya saling menutupi. Ada daerah irisan berbentuk persegi satu kali satu, jadi opsi ini benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "ada daerah irisan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Angka pertama untuk x",
+    "narasi": "Ini kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, angka pertama dan angka kedua tertukar. Angka pertama menggeser ke kanan atau kiri, angka kedua ke atas atau bawah.",
+      "tulis": [
+       {
+        "teks": "✗ T(a, b): a ke atas, b ke kanan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ T(a, b): a ke kanan, b ke atas",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Juga keliru kalau hanya menebak dari gambar. Hitung dulu batas x dan batas y kedua bangun.",
+      "tulis": [
+       {
+        "teks": "✗ menebak dari gambar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ bandingkan rentang x dan y",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Geser dulu, lalu bandingkan",
+    "narasi": "Jadi jawabannya D, sebagian daerahnya saling menutupi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya translasi. Tipsnya, geser semua titik, lalu bandingkan rentang x dan rentang y kedua bangun.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · saling menutupi sebagian",
+        "warna": "biru"
+       },
+       "Konsep: translasi (pergeseran)",
+       {
+        "teks": "Tips: bandingkan rentang x dan rentang y",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

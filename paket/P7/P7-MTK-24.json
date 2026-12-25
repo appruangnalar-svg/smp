@@ -1,0 +1,896 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-24",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 24,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Mungkin",
+  "Tidak Mungkin",
+  "Mungkin"
+ ],
+ "judul": "Tandon Air dan Galon",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh dari Madiun dan Butet dari Medan memakai sebuah tandon air berbentuk balok. Ukuran tandon tampak pada gambar. Saat ini air di tandon setinggi 25 cm. Air itu akan dipindahkan ke galon besar dan galon kecil."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 560\" font-family=\"Arial, Helvetica, sans-serif\"><g id=\"tandon\"><polygon points=\"270,150 360,90 660,90 570,150\" fill=\"#e5e7eb\" stroke=\"#374151\" stroke-width=\"3\"/><rect x=\"270\" y=\"150\" width=\"300\" height=\"120\" fill=\"#f3f4f6\" stroke=\"#374151\" stroke-width=\"3\"/><polygon points=\"570,150 660,90 660,210 570,270\" fill=\"#d1d5db\" stroke=\"#374151\" stroke-width=\"3\"/></g><g id=\"air-tandon\"><rect x=\"271\" y=\"195\" width=\"298\" height=\"74\" fill=\"#7dd3fc\"/><polygon points=\"570,195 660,135 660,210 570,270\" fill=\"#38bdf8\"/><line x1=\"270\" y1=\"195\" x2=\"570\" y2=\"195\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/></g><text id=\"tinggi\" x=\"255\" y=\"185\" text-anchor=\"end\" font-size=\"28\" fill=\"#1f2937\">tinggi 40 cm</text><text id=\"air\" x=\"255\" y=\"250\" text-anchor=\"end\" font-size=\"28\" fill=\"#1d4ed8\">tinggi air 25 cm</text><text id=\"panjang\" x=\"420\" y=\"315\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">panjang 100 cm</text><text id=\"lebar\" x=\"680\" y=\"130\" text-anchor=\"start\" font-size=\"28\" fill=\"#1f2937\">lebar 60 cm</text><g id=\"bentuk-galon-besar\"><rect x=\"220\" y=\"370\" width=\"110\" height=\"130\" rx=\"14\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"3\"/><rect x=\"256\" y=\"352\" width=\"36\" height=\"18\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"3\"/></g><g id=\"bentuk-galon-kecil\"><rect x=\"600\" y=\"420\" width=\"70\" height=\"80\" rx=\"14\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"3\"/><rect x=\"623\" y=\"402\" width=\"23\" height=\"18\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"3\"/></g><text id=\"galon-besar\" x=\"275\" y=\"540\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Galon besar 19 liter</text><text id=\"galon-kecil\" x=\"635\" y=\"540\" text-anchor=\"middle\" font-size=\"28\" fill=\"#1f2937\">Galon kecil 5 liter</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap galon diisi sampai penuh dan boleh dipakai berulang. Tidak ada air yang tumpah. Ingat, 1 liter sama dengan 1.000 cm³."
+   }
+  ],
+  "pertanyaan": "Butet ingin memindahkan seluruh air di tandon ke galon. Ia boleh memakai satu ukuran galon saja atau kedua ukuran. Tentukan Mungkin atau Tidak Mungkin untuk setiap pernyataan berikut!",
+  "pernyataan": [
+   "Semua air habis dan banyak seluruh galon yang terisi tepat 16.",
+   "Semua air habis dan banyak galon besar yang terisi lebih banyak daripada galon kecil.",
+   "Semua air habis hanya dengan galon kecil."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Arti kedua label",
+    "narasi": "Kita pahami dulu arti kedua label.",
+    "butir": [
+     {
+      "narasi": "Mungkin berarti ada minimal satu pembagian yang memenuhi semua syarat. Tidak mungkin berarti semua pembagian gagal.",
+      "tulis": [
+       "MUNGKIN = ada minimal 1 pembagian",
+       "TIDAK MUNGKIN = semua pembagian gagal"
+      ]
+     },
+     {
+      "narasi": "Semua air harus habis, dan setiap galon harus terisi penuh. Banyak galon harus bilangan bulat.",
+      "tanda": [
+       {
+        "kutip": "Setiap galon diisi sampai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "kutip": "Tidak ada air yang tumpah.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua ukuran galon, yaitu besar dan kecil. Keduanya boleh dipakai berulang.",
+      "tanda": [
+       {
+        "svg": "galon-besar",
+        "alat": "sorot",
+        "label": "GALON BESAR"
+       },
+       {
+        "svg": "galon-kecil",
+        "alat": "sorot",
+        "label": "GALON KECIL"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume air sekarang",
+    "langkah": "Hitung",
+    "ringkas": "Air di tandon",
+    "narasi": "Kita cari banyak air di tandon sekarang.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui, panjang seratus, lebar enam puluh, dan tinggi air dua puluh lima sentimeter.",
+      "tanda": [
+       {
+        "svg": "panjang",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "lebar",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "air",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "p = 100 ; l = 60",
+        "dari": [
+         {
+          "angka": "100",
+          "svg": "panjang"
+         },
+         {
+          "angka": "60",
+          "svg": "lebar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "100",
+          "id": "p",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "l",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Diketahui",
+        "teks": "tinggi air = 25",
+        "dari": [
+         {
+          "angka": "25",
+          "svg": "air"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "t",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Yang ditanya, banyak air dalam liter.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "air = … liter ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Air membentuk balok dengan tinggi sebesar tinggi air.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = p × l × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     },
+     {
+      "narasi": "Kalikan panjang dengan lebar. Hasilnya enam ribu.",
+      "tulis": [
+       {
+        "label": "① p × l",
+        "teks": "100 × 60 = 6.000",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "p"
+         },
+         {
+          "angka": "60",
+          "hasil": "l"
+         }
+        ],
+        "hasil": {
+         "angka": "6.000",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dengan tinggi air. Hasilnya seratus lima puluh ribu sentimeter kubik.",
+      "tulis": [
+       {
+        "label": "② × t",
+        "teks": "6.000 × 25 = 150.000",
+        "dari": [
+         {
+          "angka": "6.000",
+          "hasil": "a"
+         },
+         {
+          "angka": "25",
+          "hasil": "t"
+         }
+        ],
+        "hasil": {
+         "angka": "150.000",
+         "id": "v"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ubah ke liter dengan membagi seribu.",
+      "tanda": [
+       {
+        "kutip": "1.000 cm³",
+        "alat": "lingkar",
+        "label": "SATUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Ke liter",
+        "teks": "150.000 : 1.000 = 150",
+        "dari": [
+         {
+          "angka": "150.000",
+          "hasil": "v"
+         },
+         {
+          "angka": "1.000",
+          "kutip": "1.000 cm³"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi air di tandon sekarang seratus lima puluh liter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "air = 150 liter",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "150",
+          "hasil": "c"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 100,
+       "l": 60,
+       "t": 40,
+       "satuan": "cm",
+       "nama": "Tandon",
+       "air": 25,
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Sisa air tiap galon besar",
+    "langkah": "Kasus",
+    "ringkas": "Kurangi sembilan belas",
+    "narasi": "Kita cek semua kemungkinan galon besar.",
+    "butir": [
+     {
+      "narasi": "Galon besar paling banyak tujuh. Delapan galon besar butuh seratus lima puluh dua liter, lebih dari air yang ada.",
+      "tanda": [
+       {
+        "svg": "galon-besar",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Batas",
+        "teks": "8 × 19 = 152 > 150",
+        "dari": [
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak satu. Sisa air menjadi seratus tiga puluh satu liter.",
+      "tulis": [
+       {
+        "teks": "150 − 19 = 131",
+        "dari": [
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "131",
+         "id": "s1"
+        },
+        "label": "② Kurangi 19"
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak dua. Sisa air menjadi seratus dua belas liter.",
+      "tulis": [
+       {
+        "teks": "131 − 19 = 112",
+        "dari": [
+         {
+          "angka": "131",
+          "hasil": "s1"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "112",
+         "id": "s2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak tiga. Sisa air menjadi sembilan puluh tiga liter.",
+      "tulis": [
+       {
+        "teks": "112 − 19 = 93",
+        "dari": [
+         {
+          "angka": "112",
+          "hasil": "s2"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "93",
+         "id": "s3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak empat. Sisa air menjadi tujuh puluh empat liter.",
+      "tulis": [
+       {
+        "teks": "93 − 19 = 74",
+        "dari": [
+         {
+          "angka": "93",
+          "hasil": "s3"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "74",
+         "id": "s4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak lima. Sisa air menjadi lima puluh lima liter.",
+      "tulis": [
+       {
+        "teks": "74 − 19 = 55",
+        "dari": [
+         {
+          "angka": "74",
+          "hasil": "s4"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "s5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak enam. Sisa air menjadi tiga puluh enam liter.",
+      "tulis": [
+       {
+        "teks": "55 − 19 = 36",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "s5"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "s6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi galon besar sebanyak tujuh. Sisa air menjadi tujuh belas liter.",
+      "tulis": [
+       {
+        "teks": "36 − 19 = 17",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "s6"
+         },
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "17",
+         "id": "s7"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Sisa yang habis dibagi",
+    "langkah": "Kasus",
+    "ringkas": "Hanya dua pembagian",
+    "narasi": "Sisa air harus habis diisi galon kecil.",
+    "butir": [
+     {
+      "narasi": "Sisa air harus bisa dibagi habis oleh galon kecil. Jadi sisa harus kelipatan lima.",
+      "tanda": [
+       {
+        "svg": "galon-kecil",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "sisa harus kelipatan 5",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "galon-kecil"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa galon besar, sisanya seratus lima puluh liter. Itu habis dibagi lima, hasilnya tiga puluh.",
+      "tulis": [
+       {
+        "label": "① Tanpa besar",
+        "teks": "150 : 5 = 30",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "galon-kecil"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "k0"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah lima galon besar, sisanya lima puluh lima liter. Itu habis dibagi lima, hasilnya sebelas.",
+      "tulis": [
+       {
+        "label": "② Lima besar",
+        "teks": "55 : 5 = 11",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "galon-kecil"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "k5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisa yang lain tidak berakhir nol atau lima. Jadi tidak habis dibagi lima.",
+      "tulis": [
+       {
+        "label": "③ Lainnya",
+        "teks": "131, 112, 93, 74, 36, 17 bukan kelipatan 5"
+       }
+      ]
+     },
+     {
+      "narasi": "Hanya ada dua pembagian yang memenuhi syarat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "besar 0 → kecil 30",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pembagian kedua memakai lima galon besar dan sebelas galon kecil.",
+      "tulis": [
+       {
+        "teks": "besar 5 → kecil 11",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Enam belas galon?",
+    "langkah": "P1",
+    "ringkas": "Cek pernyataan satu",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah seluruh galon yang terisi tepat enam belas?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Pakai pembagian kedua. Lima galon besar memuat sembilan puluh lima liter.",
+      "tulis": [
+       {
+        "label": "① Besar",
+        "teks": "5 × 19 = 95",
+        "dari": [
+         {
+          "angka": "19",
+          "svg": "galon-besar"
+         }
+        ],
+        "hasil": {
+         "angka": "95",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sebelas galon kecil memuat lima puluh lima liter.",
+      "tulis": [
+       {
+        "label": "② Kecil",
+        "teks": "11 × 5 = 55",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "galon-kecil"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya seratus lima puluh liter, sama dengan air di tandon.",
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "95 + 55 = 150",
+        "dari": [
+         {
+          "angka": "95",
+          "hasil": "b"
+         },
+         {
+          "angka": "55",
+          "hasil": "k"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak galon seluruhnya lima ditambah sebelas, yaitu enam belas.",
+      "tulis": [
+       {
+        "label": "④ Jumlah",
+        "teks": "5 + 11 = 16",
+        "dari": [
+         {
+          "angka": "16",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Semua syarat terpenuhi. Pernyataan satu mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Mungkin",
+        "catatan": "5 besar, 11 kecil"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "5 besar dan 11 kecil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Besar lebih banyak?",
+    "langkah": "P2",
+    "ringkas": "Cek pernyataan dua",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah galon besar lebih banyak daripada galon kecil?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Hanya ada dua pembagian. Pada pembagian pertama, galon besar nol dan galon kecil tiga puluh.",
+      "tulis": [
+       {
+        "label": "① Pembagian 1",
+        "teks": "0 < 30"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada pembagian kedua, galon besar lima dan galon kecil sebelas.",
+      "tulis": [
+       {
+        "label": "② Pembagian 2",
+        "teks": "5 < 11"
+       }
+      ]
+     },
+     {
+      "narasi": "Di kedua pembagian, galon besar lebih sedikit. Pernyataan dua tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Mungkin",
+        "catatan": "besar selalu lebih sedikit"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "besar selalu kurang dari kecil",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Hanya galon kecil?",
+    "langkah": "P3",
+    "ringkas": "Cek pernyataan tiga",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Bisakah semua air habis hanya dengan galon kecil?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Pakai pembagian pertama. Seratus lima puluh liter dibagi lima liter per galon.",
+      "tulis": [
+       {
+        "label": "① Bagi",
+        "teks": "150 : 5 = 30",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "galon-kecil"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh galon kecil memuat tepat seratus lima puluh liter. Pernyataan tiga mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Mungkin",
+        "catatan": "30 galon kecil"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "30 galon kecil, tanpa galon besar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "k"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satuan dan semua kasus",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mencampur sentimeter kubik dengan liter saat membagi isi.",
+      "tulis": [
+       {
+        "teks": "✗ cm³ dibagi liter",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ubah dulu ke liter",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap tidak mungkin hanya karena satu percobaan gagal. Semua kemungkinan galon besar harus diperiksa.",
+      "tulis": [
+       {
+        "teks": "✗ coba satu pembagian, lalu menyerah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ periksa semua kemungkinan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Mungkin, tidak, mungkin",
+    "narasi": "Jadi jawabannya mungkin, tidak mungkin, mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume balok dan pembagian isi. Tipsnya, daftar semua kemungkinan galon besar, lalu cek sisanya.",
+      "tulis": [
+       "Jawaban: Mungkin, Tidak Mungkin, Mungkin",
+       "Konsep: V balok dan pembagian isi",
+       {
+        "teks": "Tips: sisa harus habis dibagi galon kecil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

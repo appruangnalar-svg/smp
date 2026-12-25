@@ -1,0 +1,550 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-26",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Panen Jagung Kelompok Tani",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth tinggal di Jayapura dan Dimas tinggal di Malang. Keduanya membina kelompok tani jagung. Setiap kelompok terdiri atas lima petani. Ruth membina Kelompok Jayapura, dan Dimas membina Kelompok Malang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah musim panen, hasil panen jagung setiap petani dicatat dalam satuan kuintal. Hasilnya ditampilkan pada diagram batang berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 470'><rect width='900' height='470' fill='#F0FDF4'/><text x='480' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>HASIL PANEN JAGUNG TIAP PETANI</text><line x1='90' y1='370' x2='880' y2='370' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='320' x2='880' y2='320' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='328' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='270' x2='880' y2='270' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='278' font-size='22' text-anchor='end' fill='#475569'>20</text><line x1='90' y1='220' x2='880' y2='220' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='228' font-size='22' text-anchor='end' fill='#475569'>30</text><line x1='90' y1='170' x2='880' y2='170' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='178' font-size='22' text-anchor='end' fill='#475569'>40</text><line x1='90' y1='120' x2='880' y2='120' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='128' font-size='22' text-anchor='end' fill='#475569'>50</text><line x1='90' y1='70' x2='880' y2='70' stroke='#BBF7D0' stroke-width='2'/><text x='78' y='78' font-size='22' text-anchor='end' fill='#475569'>60</text><g id='j1'><rect x='100' y='150' width='50' height='220' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='125' y='142' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>44</text></g><text x='125' y='398' font-size='22' text-anchor='middle' fill='#374151'>J1</text><g id='j2'><rect x='176' y='90' width='50' height='280' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='201' y='82' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>56</text></g><text x='201' y='398' font-size='22' text-anchor='middle' fill='#374151'>J2</text><g id='j3'><rect x='252' y='130' width='50' height='240' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='277' y='122' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>48</text></g><text x='277' y='398' font-size='22' text-anchor='middle' fill='#374151'>J3</text><g id='j4'><rect x='328' y='70' width='50' height='300' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='353' y='62' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>60</text></g><text x='353' y='398' font-size='22' text-anchor='middle' fill='#374151'>J4</text><g id='j5'><rect x='404' y='160' width='50' height='210' fill='#34D399' stroke='#047857' stroke-width='2'/><text x='429' y='152' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>42</text></g><text x='429' y='398' font-size='22' text-anchor='middle' fill='#374151'>J5</text><g id='m1'><rect x='480' y='120' width='50' height='250' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='505' y='112' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>50</text></g><text x='505' y='398' font-size='22' text-anchor='middle' fill='#374151'>M1</text><g id='m2'><rect x='556' y='135' width='50' height='235' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='581' y='127' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>47</text></g><text x='581' y='398' font-size='22' text-anchor='middle' fill='#374151'>M2</text><g id='m3'><rect x='632' y='110' width='50' height='260' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='657' y='102' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>52</text></g><text x='657' y='398' font-size='22' text-anchor='middle' fill='#374151'>M3</text><g id='m4'><rect x='708' y='125' width='50' height='245' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='733' y='117' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>49</text></g><text x='733' y='398' font-size='22' text-anchor='middle' fill='#374151'>M4</text><g id='m5'><rect x='784' y='110' width='50' height='260' fill='#FBBF24' stroke='#B45309' stroke-width='2'/><text x='809' y='102' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>52</text></g><text x='809' y='398' font-size='22' text-anchor='middle' fill='#374151'>M5</text><text x='277' y='436' font-size='24' font-weight='700' text-anchor='middle' fill='#047857'>Kelompok Jayapura</text><text x='657' y='436' font-size='24' font-weight='700' text-anchor='middle' fill='#B45309'>Kelompok Malang</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Panen (kuintal)</text><rect id='kelompok-jayapura' x='92' y='60' width='370' height='320' fill='none'/><rect id='kelompok-malang' x='472' y='60' width='370' height='320' fill='none'/></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Jangkauan hasil panen kesepuluh petani tersebut adalah ... .",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "18 kuintal"
+   },
+   {
+    "huruf": "B",
+    "teks": "42 kuintal"
+   },
+   {
+    "huruf": "C",
+    "teks": "60 kuintal"
+   },
+   {
+    "huruf": "D",
+    "teks": "102 kuintal"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Jangkauan = terbesar − terkecil",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya jangkauan. Jangkauan adalah selisih antara nilai terbesar dan nilai terkecil.",
+      "tanda": [
+       {
+        "kutip": "Jangkauan hasil panen",
+        "alat": "lingkar",
+        "label": "JANGKAUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan satuannya. Angka pada diagram adalah hasil panen dalam kuintal.",
+      "tanda": [
+       {
+        "kutip": "satuan kuintal",
+        "alat": "stabilo",
+        "label": "SATUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dihitung adalah kesepuluh petani, dari kedua kelompok sekaligus. Jadi semua batang kita periksa.",
+      "tanda": [
+       {
+        "kutip": "kesepuluh petani",
+        "alat": "garis",
+        "label": "SEMUA PETANI"
+       },
+       {
+        "svg": "kelompok-jayapura",
+        "alat": "sorot"
+       },
+       {
+        "svg": "kelompok-malang",
+        "alat": "sorot",
+        "label": "10 PETANI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari jangkauan",
+    "langkah": "Hitung",
+    "ringkas": "Terbesar dikurangi terkecil",
+    "narasi": "Kita cari dua nilai yang diperlukan.",
+    "butir": [
+     {
+      "narasi": "Dari kesepuluh batang, yang tertinggi adalah petani keempat Kelompok Jayapura, enam puluh kuintal. Itu nilai terbesar.",
+      "tanda": [
+       {
+        "svg": "j4",
+        "alat": "sorot",
+        "label": "TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "terbesar = 60",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "j4"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42,
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "jangkauan": [
+        "maks"
+       ]
+      }
+     },
+     {
+      "narasi": "Yang terendah adalah petani kelima Kelompok Jayapura, empat puluh dua kuintal. Itu nilai terkecil.",
+      "tanda": [
+       {
+        "svg": "j5",
+        "alat": "sorot",
+        "label": "TERKECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "terkecil = 42",
+        "dari": [
+         {
+          "angka": "42",
+          "svg": "j5"
+         }
+        ],
+        "hasil": {
+         "angka": "42",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42,
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "dua": true
+      }
+     },
+     {
+      "narasi": "Ditanya: berapa jangkauannya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jangkauan = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42,
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jangkauan sama dengan nilai terbesar dikurangi nilai terkecil.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "jangkauan = terbesar − terkecil"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42,
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Enam puluh dikurangi empat puluh dua, hasilnya delapan belas.",
+      "tulis": [
+       {
+        "label": "① Selisih",
+        "teks": "60 − 42 = 18",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "42",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42,
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jadi jangkauannya delapan belas kuintal.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jangkauan = 18 kuintal",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        44,
+        56,
+        48,
+        60,
+        42,
+        50,
+        47,
+        52,
+        49,
+        52
+       ],
+       "nama": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Jangkauan itu selisih",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Delapan belas kuintal sama dengan hasil hitungan kita. Opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "60 − 42 = 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh dua kuintal hanyalah nilai terkecil, bukan selisih.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "itu nilai terkecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Enam puluh kuintal hanyalah nilai terbesar, bukan selisih.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "itu nilai terbesar"
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus dua kuintal didapat dari menjumlahkan nilai terbesar dan terkecil. Itu salah, seharusnya dikurangkan.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "60 + 42, seharusnya dikurang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangkauan bukan nilai terbesar",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahan pertama, menjawab nilai terbesar saja.",
+      "tulis": [
+       {
+        "teks": "✗ jangkauan = 60",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "j4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kesalahan kedua, menjumlahkan nilai terbesar dan terkecil.",
+      "tulis": [
+       {
+        "teks": "✗ 60 + 42 = 102",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "j4"
+         },
+         {
+          "angka": "42",
+          "svg": "j5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, nilai terbesar dikurangi nilai terkecil.",
+      "tulis": [
+       {
+        "teks": "✓ jangkauan = terbesar − terkecil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari tertinggi, cari terendah",
+    "narasi": "Jadi jawabannya A, delapan belas kuintal.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jangkauan sama dengan nilai terbesar dikurangi nilai terkecil. Tipsnya, tandai dulu batang tertinggi dan terendah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 18 kuintal",
+        "warna": "biru"
+       },
+       "Konsep: jangkauan = terbesar − terkecil",
+       {
+        "teks": "Tips: tandai batang tertinggi dan terendah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

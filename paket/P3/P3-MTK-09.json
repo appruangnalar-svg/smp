@@ -1,0 +1,654 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-09",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Aman",
+  "Tidak aman"
+ ],
+ "kunci": [
+  "Aman",
+  "Tidak aman",
+  "Aman"
+ ],
+ "judul": "Peta Titik Kumpul Evakuasi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peta Titik Kumpul Evakuasi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Maria tinggal di Manado. Kotanya berada di tepi laut dan dilalui sebuah sungai. Kelurahan membuat peta evakuasi pada petak koordinat. Daerah laut berada di bawah garis pantai. Pita bertulisan Sungai adalah jalur sungai yang dapat meluap."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 940 660\">\n<rect width=\"940\" height=\"660\" fill=\"#fff\"/>\n<rect id=\"area-darat\" x=\"42\" y=\"42\" width=\"576\" height=\"360\" fill=\"#ECFCCB\"/>\n<rect id=\"area-laut\" x=\"42\" y=\"402\" width=\"576\" height=\"216\" fill=\"#93C5FD\"/>\n<rect id=\"jalur-sungai\" x=\"438\" y=\"42\" width=\"72\" height=\"360\" fill=\"#22D3EE\" fill-opacity=\".55\" stroke=\"#0E7490\" stroke-width=\"3\" stroke-dasharray=\"10 6\"/>\n<path d=\"M42 618V42M78 618V42M114 618V42M150 618V42M186 618V42M222 618V42M258 618V42M294 618V42M330 618V42M366 618V42M402 618V42M438 618V42M474 618V42M510 618V42M546 618V42M582 618V42M618 618V42M42 618H618M42 582H618M42 546H618M42 510H618M42 474H618M42 438H618M42 402H618M42 366H618M42 330H618M42 294H618M42 258H618M42 222H618M42 186H618M42 150H618M42 114H618M42 78H618M42 42H618\" fill=\"none\" stroke=\"#64748B\" stroke-opacity=\".4\" stroke-width=\"1.5\"/>\n<line id=\"garis-pantai\" x1=\"42\" y1=\"402\" x2=\"618\" y2=\"402\" stroke=\"#92400E\" stroke-width=\"6\"/>\n<line id=\"sumbu-x\" x1=\"42\" y1=\"330\" x2=\"618\" y2=\"330\" stroke=\"#1E1B4B\" stroke-width=\"4\"/>\n<line id=\"sumbu-y\" x1=\"330\" y1=\"618\" x2=\"330\" y2=\"42\" stroke=\"#1E1B4B\" stroke-width=\"4\"/>\n<g font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\"><text x=\"42\" y=\"356\">-8</text><text x=\"78\" y=\"356\">-7</text><text x=\"114\" y=\"356\">-6</text><text x=\"150\" y=\"356\">-5</text><text x=\"186\" y=\"356\">-4</text><text x=\"222\" y=\"356\">-3</text><text x=\"258\" y=\"356\">-2</text><text x=\"294\" y=\"356\">-1</text><text x=\"366\" y=\"356\">1</text><text x=\"402\" y=\"356\">2</text><text x=\"438\" y=\"356\">3</text><text x=\"474\" y=\"356\">4</text><text x=\"510\" y=\"356\">5</text><text x=\"546\" y=\"356\">6</text><text x=\"582\" y=\"356\">7</text><text x=\"618\" y=\"356\">8</text></g>\n<g font-size=\"22\" font-weight=\"700\" fill=\"#1E1B4B\"><text x=\"322\" y=\"626\" text-anchor=\"end\">-8</text><text x=\"322\" y=\"590\" text-anchor=\"end\">-7</text><text x=\"322\" y=\"554\" text-anchor=\"end\">-6</text><text x=\"322\" y=\"518\" text-anchor=\"end\">-5</text><text x=\"322\" y=\"482\" text-anchor=\"end\">-4</text><text x=\"322\" y=\"446\" text-anchor=\"end\">-3</text><text x=\"322\" y=\"410\" text-anchor=\"end\">-2</text><text x=\"322\" y=\"374\" text-anchor=\"end\">-1</text><text x=\"322\" y=\"302\" text-anchor=\"end\">1</text><text x=\"322\" y=\"266\" text-anchor=\"end\">2</text><text x=\"322\" y=\"230\" text-anchor=\"end\">3</text><text x=\"322\" y=\"194\" text-anchor=\"end\">4</text><text x=\"322\" y=\"158\" text-anchor=\"end\">5</text><text x=\"322\" y=\"122\" text-anchor=\"end\">6</text><text x=\"322\" y=\"86\" text-anchor=\"end\">7</text><text x=\"322\" y=\"50\" text-anchor=\"end\">8</text><text x=\"322\" y=\"356\" text-anchor=\"end\">0</text></g>\n<text x=\"628\" y=\"322\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">x</text>\n<text x=\"340\" y=\"38\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">y</text>\n<text x=\"474\" y=\"86\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#164E63\">Sungai</text>\n<text x=\"84\" y=\"392\" font-size=\"22\" font-weight=\"700\" fill=\"#78350F\">Garis pantai</text>\n<text x=\"114\" y=\"518\" font-size=\"26\" font-weight=\"700\" fill=\"#1E3A8A\">Laut</text>\n<text x=\"114\" y=\"122\" font-size=\"26\" font-weight=\"700\" fill=\"#365314\">Daratan</text>\n<rect id=\"legenda-laut\" x=\"680\" y=\"40\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#93C5FD\" stroke=\"#1E3A8A\" stroke-width=\"3\"/><text x=\"755\" y=\"72\" font-size=\"24\" font-weight=\"700\" fill=\"#1E1B4B\">Laut</text>\n<rect id=\"legenda-sungai\" x=\"680\" y=\"110\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#22D3EE\" fill-opacity=\".55\" stroke=\"#0E7490\" stroke-width=\"3\" stroke-dasharray=\"10 6\"/><text x=\"755\" y=\"142\" font-size=\"24\" font-weight=\"700\" fill=\"#1E1B4B\">Jalur sungai</text>\n<rect id=\"titik-7-min1\" x=\"570\" y=\"354\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"titik-4-6\" x=\"462\" y=\"102\" width=\"24\" height=\"24\" fill=\"none\"/>\n<rect id=\"titik-min4-3\" x=\"174\" y=\"210\" width=\"24\" height=\"24\" fill=\"none\"/>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Titik kumpul dinyatakan aman jika berada di daratan dan di luar jalur sungai. Maria mencatat tiga titik kumpul pada peta. Tidak ada titik kumpul yang tepat berada di tepi daerah."
+   }
+  ],
+  "pertanyaan": "Tentukan setiap titik kumpul berikut termasuk \"Aman\" atau \"Tidak aman\"!",
+  "pernyataan": [
+   "Titik kumpul A berada di (7,-1).",
+   "Titik kumpul B berada di (4,6).",
+   "Titik kumpul C berada di (-4,3)."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syarat aman",
+    "langkah": "Pahami",
+    "ringkas": "Dua syarat sekaligus",
+    "narasi": "Kita cari dulu syarat titik kumpul yang aman.",
+    "butir": [
+     {
+      "narasi": "Titik kumpul aman kalau dua syarat terpenuhi sekaligus. Titiknya harus di daratan, dan harus di luar jalur sungai.",
+      "tanda": [
+       {
+        "kutip": "berada di daratan dan di luar jalur sungai",
+        "alat": "garis",
+        "label": "DUA SYARAT"
+       }
+      ],
+      "tulis": [
+       "Aman = darat DAN di luar sungai"
+      ]
+     },
+     {
+      "narasi": "Syarat pertama: di daratan.",
+      "tanda": [
+       {
+        "svg": "garis-pantai",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Laut ada di bawah garis pantai, dan garis pantai berada pada y sama dengan minus dua.",
+      "tanda": [
+       {
+        "kutip": "berada di bawah garis pantai",
+        "alat": "stabilo",
+        "label": "SYARAT SATU"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi daratan berarti y lebih besar dari minus dua.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Darat: y > −2",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "−2",
+          "svg": "garis-pantai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat kedua: di luar jalur sungai.",
+      "tanda": [
+       {
+        "kutip": "Pita bertulisan Sungai",
+        "alat": "stabilo",
+        "label": "SYARAT DUA"
+       },
+       {
+        "svg": "jalur-sungai",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jalur sungai berada di antara x sama dengan tiga dan x sama dengan lima."
+     },
+     {
+      "narasi": "Jadi di luar sungai berarti x kurang dari tiga atau x lebih dari lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Luar sungai: x < 3 atau x > 5",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jalur-sungai"
+         },
+         {
+          "angka": "5",
+          "svg": "jalur-sungai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada titik yang tepat di tepi, jadi kita tidak perlu memikirkan titik yang menempel pada garis.",
+      "tanda": [
+       {
+        "kutip": "Tidak ada titik kumpul yang tepat berada di tepi daerah.",
+        "alat": "stabilo",
+        "label": "BUKAN DI TEPI"
+       }
+      ],
+      "tulis": [
+       "Tidak ada titik di garis"
+      ]
+     },
+     {
+      "narasi": "Titik dibaca dari angka pertama, yaitu x, lalu angka kedua, yaitu y.",
+      "tanda": [
+       {
+        "svg": "sumbu-x",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sumbu-y",
+        "alat": "sorot",
+        "label": "DUA SUMBU"
+       }
+      ]
+     },
+     {
+      "narasi": "Positif ke kanan atau ke atas, negatif ke kiri atau ke bawah.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "(x, y): x kanan(+)/kiri(−), y atas(+)/bawah(−)",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik A (7, −1)",
+    "langkah": "P1",
+    "ringkas": "Cek dua syarat",
+    "narasi": "Pernyataan satu: titik kumpul A di tujuh koma minus satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah titik kumpul ini berada di daratan dan di luar jalur sungai?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X tujuh, geser ke kanan tujuh. Y minus satu, turun satu saja dari sumbu x.",
+      "tanda": [
+       {
+        "svg": "titik-7-min1",
+        "alat": "lingkar",
+        "label": "(7, -1)"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = 7 → kanan 7 · y = −1 → bawah 1",
+        "dari": [
+         {
+          "angka": "7",
+          "pernyataan": 1
+         },
+         {
+          "angka": "−1",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat pertama: minus satu lebih besar dari minus dua, jadi titik ini masih di atas garis pantai.",
+      "tulis": [
+       {
+        "teks": "−1 > −2 → darat ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−1",
+          "pernyataan": 1
+         },
+         {
+          "angka": "−2",
+          "svg": "garis-pantai"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "garis-pantai",
+        "alat": "sorot",
+        "label": "y = -2"
+       },
+       {
+        "svg": "titik-7-min1",
+        "alat": "lingkar"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik ini di daratan."
+     },
+     {
+      "narasi": "Syarat kedua: tujuh lebih besar dari lima, jadi titik ini di sebelah kanan sungai. Titik ini di luar jalur sungai.",
+      "tanda": [
+       {
+        "svg": "jalur-sungai",
+        "alat": "sorot",
+        "label": "JALUR SUNGAI"
+       },
+       {
+        "svg": "titik-7-min1",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "7 > 5 → luar sungai ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "7",
+          "pernyataan": 1
+         },
+         {
+          "angka": "5",
+          "svg": "jalur-sungai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua syarat terpenuhi, jadi titik kumpul A aman.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Aman",
+        "catatan": "darat, luar sungai"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "darat ✓ + luar sungai ✓ → Aman",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik B (4, 6)",
+    "langkah": "P2",
+    "ringkas": "Cek dua syarat",
+    "narasi": "Pernyataan dua: titik kumpul B di empat koma enam.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah titik kumpul ini berada di daratan dan di luar jalur sungai?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X empat, geser ke kanan empat. Y enam, naik enam.",
+      "tanda": [
+       {
+        "svg": "titik-4-6",
+        "alat": "lingkar",
+        "label": "(4, 6)"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = 4 → kanan 4 · y = 6 → atas 6",
+        "dari": [
+         {
+          "angka": "4",
+          "pernyataan": 2
+         },
+         {
+          "angka": "6",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat pertama: enam lebih besar dari minus dua, jadi titik ini di atas garis pantai. Titik ini di daratan.",
+      "tanda": [
+       {
+        "svg": "garis-pantai",
+        "alat": "sorot",
+        "label": "y = -2"
+       },
+       {
+        "svg": "titik-4-6",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "6 > −2 → darat ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "pernyataan": 2
+         },
+         {
+          "angka": "−2",
+          "svg": "garis-pantai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat kedua: empat berada di antara tiga dan lima, jadi titik ini tepat di dalam jalur sungai.",
+      "tulis": [
+       {
+        "teks": "3 < 4 < 5 → di sungai ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "jalur-sungai"
+         },
+         {
+          "angka": "4",
+          "pernyataan": 2
+         },
+         {
+          "angka": "5",
+          "svg": "jalur-sungai"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "jalur-sungai",
+        "alat": "sorot",
+        "label": "JALUR SUNGAI"
+       },
+       {
+        "svg": "titik-4-6",
+        "alat": "lingkar"
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat ini tidak terpenuhi."
+     },
+     {
+      "narasi": "Satu syarat gagal, jadi titik kumpul B tidak aman.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak aman",
+        "catatan": "di jalur sungai"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sungai ✗ → Tidak aman",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik C (−4, 3)",
+    "langkah": "P3",
+    "ringkas": "Cek dua syarat",
+    "narasi": "Pernyataan tiga: titik kumpul C di minus empat koma tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah titik kumpul ini berada di daratan dan di luar jalur sungai?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus empat, geser ke kiri empat. Y tiga, naik tiga.",
+      "tanda": [
+       {
+        "svg": "titik-min4-3",
+        "alat": "lingkar",
+        "label": "(-4, 3)"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = −4 → kiri 4 · y = 3 → atas 3",
+        "dari": [
+         {
+          "angka": "−4",
+          "pernyataan": 3
+         },
+         {
+          "angka": "3",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat pertama: tiga lebih besar dari minus dua, jadi titik ini di atas garis pantai. Titik ini di daratan.",
+      "tanda": [
+       {
+        "svg": "garis-pantai",
+        "alat": "sorot",
+        "label": "y = -2"
+       },
+       {
+        "svg": "titik-min4-3",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3 > −2 → darat ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3",
+          "pernyataan": 3
+         },
+         {
+          "angka": "−2",
+          "svg": "garis-pantai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat kedua: minus empat lebih kecil dari tiga, jadi titik ini di sebelah kiri sungai.",
+      "tulis": [
+       {
+        "teks": "−4 < 3 → luar sungai ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−4",
+          "pernyataan": 3
+         },
+         {
+          "angka": "3",
+          "svg": "jalur-sungai"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "jalur-sungai",
+        "alat": "sorot",
+        "label": "JALUR SUNGAI"
+       },
+       {
+        "svg": "titik-min4-3",
+        "alat": "lingkar"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik ini di luar jalur sungai."
+     },
+     {
+      "narasi": "Kedua syarat terpenuhi, jadi titik kumpul C aman.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Aman",
+        "catatan": "darat, luar sungai"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "darat ✓ + luar sungai ✓ → Aman",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek dua syarat",
+    "narasi": "Ada tiga jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira semua titik dengan y negatif ada di laut.",
+      "tulis": [
+       {
+        "teks": "✗ y negatif = laut",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik A memang punya y negatif, tetapi garis pantainya ada di minus dua, jadi titik A masih di daratan.",
+      "tulis": [
+       {
+        "teks": "✓ bandingkan y dengan −2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya mengecek satu syarat. Titik B memang di daratan, tetapi berada di jalur sungai.",
+      "tulis": [
+       {
+        "teks": "✗ darat saja → aman",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek DUA syarat",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, tanda minus terlewat. Titik C kalau minusnya hilang terbaca empat koma tiga, dan itu jatuh di jalur sungai.",
+      "tulis": [
+       {
+        "teks": "✗ (−4, 3) dibaca (4, 3) → sungai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ minus berarti ke kiri",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Darat dan luar sungai",
+    "narasi": "Jadi jawabannya: aman, tidak aman, aman.",
+    "butir": [
+     {
+      "narasi": "Konsepnya posisi titik pada koordinat Kartesius. Tipsnya, bandingkan y dengan garis pantai dan x dengan batas sungai.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Aman · Tidak aman · Aman",
+        "warna": "biru"
+       },
+       "Konsep: posisi titik pada koordinat Kartesius",
+       {
+        "teks": "Tips: y dibanding −2, x dibanding 3 dan 5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

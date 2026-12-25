@@ -1,0 +1,259 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-24",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 24,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Peron Nomor Dua",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peron Nomor Dua"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peron masih basah oleh sisa gerimis,\nbangku kayu memeluk koper-koper lelah.\nRel memanjang, dua garis yang tak pernah bertemu,\ntetapi selalu berjalan bersama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah merapikan kerah bajuku,\ntangannya kasar, suaranya dijaga tetap terang.\n“Jangan lupa makan,” katanya,\ndan kalimat pendek itu lebih panjang daripada gerbong."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peluit memotong percakapan.\nKereta menelan satu demi satu lambaian,\nsedangkan Ayah tetap berdiri,\nmengecil di jendela, membesar di dadaku."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan tentang amanat puisi tersebut!",
+  "pernyataan": [
+   "Kasih sayang orang tua dapat terlihat dari perhatian kecil yang sederhana.",
+   "Anak sebaiknya tidak pergi merantau agar orang tuanya tidak bersedih.",
+   "Orang tua yang jarang berbicara berarti kurang menyayangi anaknya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu puisi dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Mencari amanat",
+    "langkah": "Pahami",
+    "ringkas": "Pesan di balik peristiwa",
+    "narasi": "Kita rangkum dulu isi puisinya.",
+    "butir": [
+     {
+      "narasi": "Seorang anak akan pergi. Ayahnya menunjukkan sayang lewat hal kecil, yaitu merapikan kerah baju dan mengingatkan makan.",
+      "tanda": [
+       {
+        "kutip": "Ayah merapikan kerah bajuku",
+        "alat": "stabilo",
+        "label": "PERHATIAN"
+       },
+       {
+        "kutip": "Jangan lupa makan",
+        "alat": "stabilo",
+        "label": "PERHATIAN"
+       }
+      ],
+      "tulis": [
+       "sayang lewat perhatian kecil"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Perhatian kecil",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kasih sayang terlihat dari perhatian kecil?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Itu tampak dari tindakan dan pesan singkat Ayah.",
+      "tanda": [
+       {
+        "kutip": "kalimat pendek itu lebih panjang daripada gerbong",
+        "alat": "stabilo",
+        "label": "MAKNANYA BESAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "sesuai dengan tindakan Ayah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Tidak ada larangan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah puisi ini melarang anak pergi merantau?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Ayah mengantar anaknya dan menjaga suaranya tetap terang. Ia merelakan anaknya pergi.",
+      "tanda": [
+       {
+        "kutip": "suaranya dijaga tetap terang",
+        "alat": "stabilo",
+        "label": "MERELAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "Ayah justru mengantar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Sedikit kata, banyak sayang",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah orang tua yang jarang berbicara berarti tidak sayang?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Puisi ini menunjukkan sebaliknya. Kata-kata Ayah sedikit, tetapi perhatiannya besar.",
+      "tanda": [
+       {
+        "kutip": "kalimat pendek itu",
+        "alat": "garis",
+        "label": "SEDIKIT KATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "berlawanan dengan isi puisi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan menambah sendiri",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Puisi ini memang haru. Tetapi haru bukan berarti melarang anak pergi.",
+      "tulis": [
+       {
+        "teks": "✗ perpisahan haru → jangan pergi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ perpisahan haru → hargai kasih sayang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar · Salah · Salah",
+    "narasi": "Jadi jawabannya benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya amanat puisi. Tipsnya, lihat tindakan tokoh, lalu tanyakan nilai apa yang ditunjukkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Salah",
+        "warna": "biru"
+       },
+       "Konsep: amanat puisi",
+       {
+        "teks": "Tips: lihat tindakan, cari nilainya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

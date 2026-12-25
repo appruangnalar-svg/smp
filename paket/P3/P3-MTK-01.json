@@ -1,0 +1,451 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-01",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Menyederhanakan Bentuk Akar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Bentuk paling sederhana dari operasi bilangan berikut adalah ...."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "√48 + √75 − √27"
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "6√3"
+   },
+   {
+    "huruf": "B",
+    "teks": "4√6"
+   },
+   {
+    "huruf": "C",
+    "teks": "12√3"
+   },
+   {
+    "huruf": "D",
+    "teks": "32√3"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bentuknya",
+    "langkah": "Pahami",
+    "ringkas": "Sederhanakan tiap akar",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini berisi tiga bentuk akar yang dijumlah dan dikurang. Isi akarnya berbeda-beda, jadi belum bisa langsung dihitung.",
+      "tanda": [
+       {
+        "kutip": "√48 + √75 − √27",
+        "alat": "sorot",
+        "label": "BENTUK AKAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Caranya, ubah setiap akar menjadi bentuk paling sederhana. Cari faktor yang akarnya bulat."
+     },
+     {
+      "narasi": "Setelah akarnya sejenis, barulah boleh dijumlah dan dikurang.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "√(a × b) = √a × √b"
+       },
+       {
+        "gaya": "rumus",
+        "teks": "p√x + q√x = (p + q)√x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Sederhanakan tiap akar",
+    "langkah": "Hitung",
+    "ringkas": "Cari faktor akar bulat",
+    "narasi": "Kita sederhanakan satu per satu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui."
+     },
+     {
+      "narasi": "Ada tiga bentuk akar: akar empat puluh delapan, akar tujuh puluh lima, dan akar dua puluh tujuh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "bentuk = √48 + √75 − √27",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "√48"
+         },
+         {
+          "angka": "75",
+          "kutip": "√75"
+         },
+         {
+          "angka": "27",
+          "kutip": "√27"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "48",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "75",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "27",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: bentuk paling sederhana dari ketiganya setelah dijumlah dan dikurang.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "bentuk sederhana = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Akar empat puluh delapan. Empat puluh delapan sama dengan enam belas kali tiga.",
+      "tulis": [
+       {
+        "teks": "√48 = √(16 × 3)",
+        "label": "① Akar pertama",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Akar enam belas adalah empat. Jadi hasilnya empat akar tiga.",
+      "tulis": [
+       {
+        "teks": "√(16 × 3) = 4√3",
+        "hasil": {
+         "angka": "4√3",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Akar tujuh puluh lima. Tujuh puluh lima sama dengan dua puluh lima kali tiga.",
+      "tulis": [
+       {
+        "teks": "√75 = √(25 × 3)",
+        "label": "② Akar kedua",
+        "dari": [
+         {
+          "angka": "75",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Akar dua puluh lima adalah lima. Jadi hasilnya lima akar tiga.",
+      "tulis": [
+       {
+        "teks": "√(25 × 3) = 5√3",
+        "hasil": {
+         "angka": "5√3",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Akar dua puluh tujuh. Dua puluh tujuh sama dengan sembilan kali tiga.",
+      "tulis": [
+       {
+        "teks": "√27 = √(9 × 3)",
+        "label": "③ Akar ketiga",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Akar sembilan adalah tiga. Jadi hasilnya tiga akar tiga.",
+      "tulis": [
+       {
+        "teks": "√(9 × 3) = 3√3",
+        "hasil": {
+         "angka": "3√3",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang ketiganya sama-sama akar tiga, jadi boleh dihitung. Empat akar tiga ditambah lima akar tiga sama dengan sembilan akar tiga.",
+      "tulis": [
+       {
+        "label": "④ Tambah",
+        "teks": "4√3 + 5√3 = 9√3",
+        "dari": [
+         {
+          "angka": "4√3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5√3",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "9√3",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dikurangi tiga akar tiga. Sembilan akar tiga dikurang tiga akar tiga sama dengan enam akar tiga.",
+      "tulis": [
+       {
+        "label": "⑤ Kurang",
+        "teks": "9√3 − 3√3 = 6√3",
+        "dari": [
+         {
+          "angka": "9√3",
+          "hasil": "h4"
+         },
+         {
+          "angka": "3√3",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "6√3",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bentuk paling sederhananya adalah enam akar tiga.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "hasil = 6√3",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6√3",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam akar tiga, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "4 + 5 − 3 = 6"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat akar enam. Ini muncul kalau isi akar langsung dijumlah dan dikurang."
+     },
+     {
+      "narasi": "Padahal isi akar tidak boleh dijumlah begitu saja.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "isi akar dijumlah langsung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua belas akar tiga."
+     },
+     {
+      "narasi": "Ini muncul kalau tanda kurang pada akar dua puluh tujuh dianggap tambah. Padahal koefisiennya harus dikurang.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4 + 5 + 3, tanda salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga puluh dua akar tiga. Ini muncul kalau faktor kuadratnya tidak diakar."
+     },
+     {
+      "narasi": "Padahal enam belas harus keluar menjadi empat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "16 + 25 − 9, lupa diakar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Akar dulu, baru hitung",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, isi akar langsung dijumlah dan dikurang. Akar hanya boleh dihitung kalau sudah sejenis.",
+      "tulis": [
+       {
+        "teks": "✗ √48 + √75 − √27 = √(48 + 75 − 27)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "√48"
+         },
+         {
+          "angka": "75",
+          "kutip": "√75"
+         },
+         {
+          "angka": "27",
+          "kutip": "√27"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, faktor kuadrat dikeluarkan tanpa diakar. Ingat, enam belas keluar dari akar menjadi empat, bukan enam belas.",
+      "tulis": [
+       {
+        "teks": "✗ √48 = 16√3",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "√48"
+         }
+        ]
+       },
+       {
+        "teks": "✓ √48 = √(16 × 3) = 4√3",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "√48"
+         }
+        ]
+       },
+       {
+        "teks": "✓ samakan akar dulu, baru + dan −",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sederhanakan, samakan, hitung",
+    "narasi": "Jadi jawabannya A, enam akar tiga.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyederhanakan bentuk akar dan operasi akar sejenis."
+     },
+     {
+      "narasi": "Tipsnya, pecah setiap akar dengan faktor kuadrat sempurna, samakan bentuknya, lalu hitung koefisiennya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 6√3",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "6√3",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: menyederhanakan bentuk akar",
+       {
+        "teks": "Tips: pecah, samakan akar, hitung koefisien",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

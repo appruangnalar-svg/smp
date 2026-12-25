@@ -1,0 +1,432 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-19",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Jalur Kursi Roda",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jalur Kursi Roda"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth tinggal di Jayapura. Di depan sekolahnya dibuat jalur kursi roda berbentuk bidang miring. Dinding teras berdiri tegak lurus dengan halaman."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tinggi lantai teras dari halaman 90 cm. Jarak mendatar dari kaki jalur sampai teras 120 cm, seperti pada gambar. Jalur itu dilapisi papan yang panjangnya sama dengan sisi miringnya."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 500\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"teras\" x=\"60\" y=\"80\" width=\"160\" height=\"300\" fill=\"#b0bec5\"/><rect id=\"halaman\" x=\"60\" y=\"380\" width=\"780\" height=\"30\" fill=\"#8d6e63\"/><polygon id=\"segitiga\" points=\"220,80 220,380 620,380\" fill=\"#fff3e0\"/><line id=\"jalur\" x1=\"220\" y1=\"80\" x2=\"620\" y2=\"380\" stroke=\"#d32f2f\" stroke-width=\"10\"/><line id=\"tinggi-teras\" x1=\"220\" y1=\"80\" x2=\"220\" y2=\"380\" stroke=\"#1565c0\" stroke-width=\"6\"/><line id=\"jarak\" x1=\"220\" y1=\"380\" x2=\"620\" y2=\"380\" stroke=\"#1565c0\" stroke-width=\"6\"/><path id=\"siku\" d=\"M220 350 L250 350 L250 380\" fill=\"none\" stroke=\"#263238\" stroke-width=\"4\"/><text id=\"teks-tinggi\" x=\"200\" y=\"240\" font-size=\"34\" text-anchor=\"end\" fill=\"#111\">90 cm</text><text id=\"teks-jarak\" x=\"420\" y=\"456\" font-size=\"34\" text-anchor=\"middle\" fill=\"#111\">120 cm</text><text id=\"teks-jalur\" x=\"610\" y=\"190\" font-size=\"34\" text-anchor=\"middle\" fill=\"#d32f2f\">jalur = ?</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Panjang papan pada jalur miring itu adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "30 cm"
+   },
+   {
+    "huruf": "B",
+    "teks": "105 cm"
+   },
+   {
+    "huruf": "C",
+    "teks": "150 cm"
+   },
+   {
+    "huruf": "D",
+    "teks": "210 cm"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca soal dan gambarnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Papan = sisi miring",
+    "narasi": "Kita cari dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Papan dipasang di sepanjang bidang miring. Jadi yang dicari adalah panjang sisi miring pada gambar.",
+      "tanda": [
+       {
+        "kutip": "sisi miringnya",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       },
+       {
+        "svg": "jalur",
+        "alat": "sorot",
+        "label": "DICARI"
+       }
+      ]
+     },
+     {
+      "narasi": "Tinggi lantai teras sembilan puluh sentimeter. Jarak mendatarnya seratus dua puluh sentimeter.",
+      "tanda": [
+       {
+        "kutip": "90 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "120 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Teras berdiri tegak lurus dengan halaman, jadi ada sudut siku-siku. Tinggi, jarak, dan jalur membentuk segitiga siku-siku.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "miring² = tinggi² + jarak²"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       },
+       {
+        "kutip": "tegak lurus",
+        "alat": "lingkar",
+        "label": "TEGAK LURUS"
+       }
+      ]
+     },
+     {
+      "narasi": "Jalur adalah sisi miringnya."
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung panjang papan",
+    "langkah": "Hitung",
+    "ringkas": "Kuadrat, jumlah, akar",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Tinggi sembilan puluh sentimeter dan jarak mendatar seratus dua puluh sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tinggi = 90 cm ; jarak = 120 cm",
+        "dari": [
+         {
+          "angka": "90",
+          "kutip": "90 cm"
+         },
+         {
+          "angka": "120",
+          "kutip": "120 cm"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "90",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "120",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah panjang papan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "panjang papan = … cm ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, kuadratkan tingginya. Sembilan puluh kuadrat adalah delapan ribu seratus.",
+      "tulis": [
+       {
+        "label": "① Tinggi",
+        "teks": "90² = 8.100",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "8.100",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, kuadratkan jaraknya. Seratus dua puluh kuadrat adalah empat belas ribu empat ratus.",
+      "tulis": [
+       {
+        "label": "② Jarak",
+        "teks": "120² = 14.400",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "14.400",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga, jumlahkan. Hasilnya dua puluh dua ribu lima ratus. Ini adalah kuadrat panjang papan.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "8.100 + 14.400 = 22.500",
+        "dari": [
+         {
+          "angka": "8.100",
+          "hasil": "h1"
+         },
+         {
+          "angka": "14.400",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "22.500",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat, tarik akarnya. Akar dari dua puluh dua ribu lima ratus adalah seratus lima puluh.",
+      "tanda": [
+       {
+        "svg": "jalur",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya, seratus lima puluh kali seratus lima puluh sama dengan dua puluh dua ribu lima ratus.",
+      "tulis": [
+       {
+        "label": "④ Akar",
+        "teks": "√22.500 = 150",
+        "dari": [
+         {
+          "angka": "22.500",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi panjang papan seratus lima puluh sentimeter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "panjang papan = 150 cm",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "150",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga puluh sentimeter. Ini muncul kalau jarak dikurangi tinggi. Padahal sisi miring bukan selisih kedua sisi.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "selisih 120 − 90"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seratus lima sentimeter. Ini muncul kalau kedua sisi dirata-rata. Padahal sisi miring harus lebih panjang daripada jarak mendatar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "rata-rata, bukan miring"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seratus lima puluh sentimeter, sama dengan hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "√22.500 = 150"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua ratus sepuluh sentimeter. Ini muncul kalau tinggi dan jarak langsung dijumlahkan."
+     },
+     {
+      "narasi": "Padahal sisi miring selalu lebih pendek daripada jumlah kedua sisi tegaknya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "sisi langsung dijumlah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kuadratkan, jumlah, akarkan",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, langsung menjumlahkan tinggi dan jarak. Yang benar, jumlahkan kuadratnya.",
+      "tanda": [
+       {
+        "svg": "jalur",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ miring = 90 + 120",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "teks-tinggi"
+         },
+         {
+          "angka": "120",
+          "svg": "teks-jarak"
+         }
+        ]
+       },
+       {
+        "teks": "✓ miring² = 90² + 120²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "teks-tinggi"
+         },
+         {
+          "angka": "120",
+          "svg": "teks-jarak"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, berhenti sebelum menarik akar. Dua puluh dua ribu lima ratus masih kuadrat panjang, bukan panjangnya.",
+      "tulis": [
+       {
+        "teks": "✗ panjang = 22.500",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ panjang = √22.500 = 150",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kuadrat, jumlah, akar",
+    "narasi": "Jadi jawabannya C, seratus lima puluh sentimeter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras. Tipsnya, kuadratkan kedua sisi tegak, jumlahkan, lalu tarik akarnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 150 cm",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "150",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: teorema Pythagoras",
+       {
+        "teks": "Tips: tegak² + datar², lalu akar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

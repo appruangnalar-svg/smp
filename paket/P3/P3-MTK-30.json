@@ -1,0 +1,1527 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-30",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Kupon Undian Nadia",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nadia, seorang panitia di Kendari, menyimpan kupon undian di dalam sebuah drum. Kupon itu ada tiga jenis berdasarkan hadiahnya: sepeda, payung, dan topi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nadia mengambil 6 kupon dengan jenis hadiah yang sama dari drum tanpa mengembalikannya. Setelah pengambilan, jumlah seluruh kupon yang tersisa menjadi 40 lembar. Pada keadaan itu, kupon payung lebih banyak daripada kupon topi, tetapi selisihnya kurang dari 8 lembar. Jika kemudian diambil satu kupon secara acak dari drum, peluang terambilnya kupon sepeda adalah 2/5."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, berapakah kemungkinan jumlah kupon payung mula-mula? Pilihlah semua jawaban yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "16 lembar"
+   },
+   {
+    "huruf": "B",
+    "teks": "18 lembar"
+   },
+   {
+    "huruf": "C",
+    "teks": "19 lembar"
+   },
+   {
+    "huruf": "D",
+    "teks": "21 lembar"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai informasinya",
+    "langkah": "Pahami",
+    "ringkas": "Jenis yang diambil belum pasti",
+    "narasi": "Soal ini punya beberapa syarat. Kita tandai satu per satu.",
+    "butir": [
+     {
+      "narasi": "Nadia mengambil enam kupon sejenis, tetapi jenisnya tidak disebutkan. Bisa sepeda, payung, atau topi.",
+      "tanda": [
+       {
+        "kutip": "mengambil 6 kupon dengan jenis hadiah yang sama",
+        "alat": "lingkar",
+        "label": "JENIS ?"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diambil sejenis: S, P, atau T ?",
+        "warna": "merah"
+       },
+       "S = sepeda · P = payung · T = topi"
+      ]
+     },
+     {
+      "narasi": "Sesudah pengambilan, sisa empat puluh lembar. Peluang terambil kupon sepeda adalah dua per lima.",
+      "tanda": [
+       {
+        "kutip": "tersisa menjadi 40 lembar",
+        "alat": "stabilo"
+       },
+       {
+        "kutip": "2/5",
+        "alat": "lingkar",
+        "label": "P SEPEDA"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada keadaan sesudah itu, payung lebih banyak daripada topi, tetapi selisihnya kurang dari delapan lembar.",
+      "tanda": [
+       {
+        "kutip": "kupon payung lebih banyak daripada kupon topi",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       },
+       {
+        "kutip": "selisihnya kurang dari 8 lembar",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "syarat: payung > topi, selisih < delapan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Keadaan sesudah",
+    "langkah": "Hitung",
+    "ringkas": "Payung + topi sekarang 24",
+    "narasi": "Kita cari dulu keadaan sesudah pengambilan.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Sesudah pengambilan, sisa empat puluh lembar.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisa = 40",
+        "dari": [
+         {
+          "angka": "40",
+          "kutip": "tersisa menjadi 40 lembar"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Peluang terambil kupon sepeda adalah dua per lima.",
+      "tulis": [
+       {
+        "teks": "peluang sepeda = 2/5",
+        "dari": [
+         {
+          "angka": "2/5",
+          "kutip": "2/5"
+         }
+        ],
+        "hasil": {
+         "angka": "2/5",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: payung ditambah topi sekarang, berapa?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "payung + topi = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita pakai rumus peluang: banyak kejadian dibagi banyak semua kejadian.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "peluang = banyak kejadian : banyak semua"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita masukkan angkanya. Dua per lima sama dengan banyak sepeda dibagi empat puluh.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "2/5 = sepeda : 40",
+        "dari": [
+         {
+          "angka": "2/5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "40",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sepeda sama dengan dua per lima dikali empat puluh. Hasilnya enam belas.",
+      "tulis": [
+       {
+        "label": "② Sepeda",
+        "teks": "sepeda = 2/5 × 40 = 16",
+        "dari": [
+         {
+          "angka": "2/5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "40",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya untuk payung dan topi. Empat puluh dikurangi enam belas sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Sisa",
+        "teks": "40 − 16 = 24",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d1"
+         },
+         {
+          "angka": "16",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi payung ditambah topi sekarang dua puluh empat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "payung + topi = 24",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Batas payung",
+    "langkah": "Batas",
+    "ringkas": "Payung sekarang 13 sampai 15",
+    "narasi": "Sekarang kita cari batas untuk payung.",
+    "butir": [
+     {
+      "narasi": "Dari tadi, payung ditambah topi sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung + topi = 24",
+        "hasil": {
+         "angka": "24",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Syaratnya: payung lebih banyak dari topi, tetapi selisihnya kurang dari delapan.",
+      "tulis": [
+       {
+        "teks": "payung > topi ; selisih < 8",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: payung sekarang bisa berapa saja?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "payung sekarang = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau payung dan topi sama banyak, masing-masing separuh dari dua puluh empat, yaitu dua belas.",
+      "tulis": [
+       {
+        "label": "① Tengah",
+        "teks": "24 : 2 = 12",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Payung harus lebih banyak dari topi, jadi payung lebih dari dua belas. Paling sedikit tiga belas.",
+      "tulis": [
+       {
+        "label": "② Batas bawah",
+        "teks": "payung > 12 → payung ≥ 13",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau selisihnya tepat delapan, payung berada empat di atas tengah. Delapan dibagi dua sama dengan empat.",
+      "tulis": [
+       {
+        "label": "③ Setengah",
+        "teks": "8 : 2 = 4",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kalau selisihnya delapan, payung dua belas ditambah empat, sama dengan enam belas.",
+      "tulis": [
+       {
+        "label": "④ Selisih 8",
+        "teks": "12 + 4 = 16",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisihnya harus kurang dari delapan, jadi payung kurang dari enam belas. Paling banyak lima belas.",
+      "tulis": [
+       {
+        "label": "⑤ Batas atas",
+        "teks": "payung < 16 → payung ≤ 15",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi payung sekarang tiga belas, empat belas, atau lima belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "payung sekarang = 13, 14, atau 15",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "h2"
+         },
+         {
+          "angka": "15",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Pohon kasus",
+    "langkah": "Kasus",
+    "ringkas": "Payung diambil atau tidak",
+    "narasi": "Sekarang kita lihat dua kemungkinan untuk payung mula-mula.",
+    "butir": [
+     {
+      "narasi": "Tadi, payung sekarang tiga belas sampai lima belas.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung sekarang = 13 sampai 15",
+        "hasil": [
+         {
+          "angka": "13",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Nadia mengambil enam kupon sejenis.",
+      "tulis": [
+       {
+        "teks": "diambil = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "mengambil 6 kupon dengan jenis hadiah yang sama"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: payung mula-mula, berapa saja kemungkinannya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "payung mula-mula = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus satu: yang diambil sepeda atau topi. Payung tidak berubah, jadi payung mula-mula sama dengan payung sekarang.",
+      "tulis": [
+       {
+        "label": "① Tak diambil",
+        "teks": "payung = 13 sampai 15",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "d1"
+         },
+         {
+          "angka": "15",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus dua: yang diambil payung. Payung mula-mula lebih enam dari payung sekarang."
+     },
+     {
+      "narasi": "Paling sedikit tiga belas ditambah enam, sama dengan sembilan belas.",
+      "tulis": [
+       {
+        "label": "② Terkecil",
+        "teks": "13 + 6 = 19",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "19",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Paling banyak lima belas ditambah enam, sama dengan dua puluh satu.",
+      "tulis": [
+       {
+        "label": "③ Terbesar",
+        "teks": "15 + 6 = 21",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "21",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kalau payung diambil, payung mula-mula sembilan belas sampai dua puluh satu.",
+      "tulis": [
+       {
+        "label": "④ Diambil",
+        "teks": "payung = 19 sampai 21",
+        "dari": [
+         {
+          "angka": "19",
+          "hasil": "h1"
+         },
+         {
+          "angka": "21",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Gabungan kedua kasus: tiga belas sampai lima belas, dan sembilan belas sampai dua puluh satu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "13 sampai 15, atau 19 sampai 21",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "d1"
+         },
+         {
+          "angka": "15",
+          "hasil": "d2"
+         },
+         {
+          "angka": "19",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Enam belas, tujuh belas, dan delapan belas tidak muncul."
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "16 lembar",
+    "langkah": "A",
+    "ringkas": "Uji semua kasus",
+    "narasi": "Opsi A: enam belas lembar.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah payung mula-mula bisa enam belas? Untuk membuktikan tidak bisa, kita uji kedua kasus.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: dari tadi, payung ditambah topi sama dengan dua puluh empat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung + topi = 24",
+        "hasil": {
+         "angka": "24",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Nadia mengambil enam kupon sejenis.",
+      "tulis": [
+       {
+        "teks": "diambil = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "mengambil 6 kupon dengan jenis hadiah yang sama"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "payung mula-mula = 16 ?",
+        "dari": [
+         {
+          "angka": "16",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus satu: payung tidak diambil, jadi payung sekarang enam belas."
+     },
+     {
+      "narasi": "Topi sekarang dua puluh empat dikurangi enam belas, sama dengan delapan.",
+      "tulis": [
+       {
+        "label": "① Topi",
+        "teks": "24 − 16 = 8",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "16",
+          "opsi": "A"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih payung dan topi enam belas dikurangi delapan, sama dengan delapan.",
+      "tulis": [
+       {
+        "label": "② Cek 1",
+        "teks": "batas < 8 · selisih = 16 − 8 = 8 ✗",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         },
+         {
+          "angka": "16",
+          "opsi": "A"
+         },
+         {
+          "angka": "8",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal selisih harus kurang dari delapan, jadi kasus satu gagal."
+     },
+     {
+      "narasi": "Kasus dua: payung diambil. Payung sekarang enam belas dikurangi enam, sama dengan sepuluh.",
+      "tulis": [
+       {
+        "label": "③ Kasus 2",
+        "teks": "16 − 6 = 10",
+        "dari": [
+         {
+          "angka": "16",
+          "opsi": "A"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Topi sekarang dua puluh empat dikurangi sepuluh, sama dengan empat belas.",
+      "tulis": [
+       {
+        "label": "④ Topi",
+        "teks": "24 − 10 = 14",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "14",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Payung sepuluh kurang dari topi empat belas. Padahal payung harus lebih banyak, jadi kasus dua gagal.",
+      "tanda": [
+       {
+        "kutip": "kupon payung lebih banyak daripada kupon topi",
+        "alat": "garis",
+        "label": "GAGAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑤ Cek 2",
+        "teks": "payung 10 > topi 14 ✗",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h2"
+         },
+         {
+          "angka": "14",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua kasus gagal, jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dua kasus gagal"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "16 gagal di kedua kasus → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "16",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "18 lembar",
+    "langkah": "B",
+    "ringkas": "Uji semua kasus",
+    "narasi": "Opsi B: delapan belas lembar.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah payung mula-mula bisa delapan belas? Sekali lagi, kita uji kedua kasus.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung + topi = 24",
+        "hasil": {
+         "angka": "24",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "diambil = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "mengambil 6 kupon dengan jenis hadiah yang sama"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "payung mula-mula = 18 ?",
+        "dari": [
+         {
+          "angka": "18",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus satu: payung tidak diambil, jadi payung sekarang delapan belas."
+     },
+     {
+      "narasi": "Topi sekarang dua puluh empat dikurangi delapan belas, sama dengan enam.",
+      "tulis": [
+       {
+        "label": "① Topi",
+        "teks": "24 − 18 = 6",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "18",
+          "opsi": "B"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih payung dan topi delapan belas dikurangi enam, sama dengan dua belas. Itu lebih dari delapan, jadi kasus satu gagal.",
+      "tulis": [
+       {
+        "label": "② Cek 1",
+        "teks": "batas < 8 · selisih = 18 − 6 = 12 ✗",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         },
+         {
+          "angka": "18",
+          "opsi": "B"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kasus dua: payung diambil. Payung sekarang delapan belas dikurangi enam, sama dengan dua belas.",
+      "tulis": [
+       {
+        "label": "③ Kasus 2",
+        "teks": "18 − 6 = 12",
+        "dari": [
+         {
+          "angka": "18",
+          "opsi": "B"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Topi sekarang dua puluh empat dikurangi dua belas, sama dengan dua belas.",
+      "tulis": [
+       {
+        "label": "④ Topi",
+        "teks": "24 − 12 = 12",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Payung dan topi sama banyak. Padahal payung harus lebih banyak, jadi kasus dua gagal.",
+      "tanda": [
+       {
+        "kutip": "kupon payung lebih banyak daripada kupon topi",
+        "alat": "garis",
+        "label": "GAGAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑤ Cek 2",
+        "teks": "payung 12 > topi 12 ✗",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h2"
+         },
+         {
+          "angka": "12",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua kasus gagal, jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "dua kasus gagal"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "18 gagal di kedua kasus → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "18",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "19 lembar",
+    "langkah": "C",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Opsi C: sembilan belas lembar.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah payung mula-mula bisa sembilan belas? Kita cari satu contoh yang memenuhi semua syarat.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: dari tadi, payung ditambah topi dua puluh empat, dan sepeda enam belas.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung + topi = 24 ; sepeda = 16",
+        "hasil": [
+         {
+          "angka": "24",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tulis": [
+       {
+        "teks": "diambil = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "mengambil 6 kupon dengan jenis hadiah yang sama"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "payung mula-mula = 19 ?",
+        "dari": [
+         {
+          "angka": "19",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan belas lebih dari lima belas, jadi payung pasti yang diambil."
+     },
+     {
+      "narasi": "Payung sekarang sembilan belas dikurangi enam, sama dengan tiga belas.",
+      "tulis": [
+       {
+        "label": "① Payung",
+        "teks": "19 − 6 = 13",
+        "dari": [
+         {
+          "angka": "19",
+          "opsi": "C"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Topi sekarang dua puluh empat dikurangi tiga belas, sama dengan sebelas.",
+      "tulis": [
+       {
+        "label": "② Topi",
+        "teks": "24 − 13 = 11",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "13",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih payung dan topi tiga belas dikurangi sebelas, sama dengan dua.",
+      "tulis": [
+       {
+        "label": "③ Selisih",
+        "teks": "13 − 11 = 2",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "h1"
+         },
+         {
+          "angka": "11",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Payung tiga belas lebih banyak dari topi sebelas. Syarat pertama terpenuhi.",
+      "tulis": [
+       {
+        "label": "④ Cek 1",
+        "teks": "payung 13 > topi 11 ✓",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "h1"
+         },
+         {
+          "angka": "11",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Selisihnya dua, kurang dari delapan. Syarat kedua terpenuhi.",
+      "tulis": [
+       {
+        "label": "⑤ Cek 2",
+        "teks": "selisih 2 < 8 ✓",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "h3"
+         },
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Mula-mula sepeda enam belas, payung sembilan belas, topi sebelas. Semua syarat terpenuhi, jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "payung diambil enam"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "mula-mula: S 16 · P 19 · T 11 → ambil 6 P ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "19",
+          "opsi": "C"
+         },
+         {
+          "angka": "11",
+          "hasil": "h2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "21 lembar",
+    "langkah": "D",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Opsi D: dua puluh satu lembar.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah payung mula-mula bisa dua puluh satu? Kita cari satu contoh yang memenuhi semua syarat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung + topi = 24 ; sepeda = 16",
+        "hasil": [
+         {
+          "angka": "24",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "diambil = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "mengambil 6 kupon dengan jenis hadiah yang sama"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d3",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "payung mula-mula = 21 ?",
+        "dari": [
+         {
+          "angka": "21",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh satu lebih dari lima belas, jadi payung pasti yang diambil."
+     },
+     {
+      "narasi": "Payung sekarang dua puluh satu dikurangi enam, sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "① Payung",
+        "teks": "21 − 6 = 15",
+        "dari": [
+         {
+          "angka": "21",
+          "opsi": "D"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Topi sekarang dua puluh empat dikurangi lima belas, sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "② Topi",
+        "teks": "24 − 15 = 9",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "d1"
+         },
+         {
+          "angka": "15",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih payung dan topi lima belas dikurangi sembilan, sama dengan enam.",
+      "tulis": [
+       {
+        "label": "③ Selisih",
+        "teks": "15 − 9 = 6",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h1"
+         },
+         {
+          "angka": "9",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Payung lima belas lebih banyak dari topi sembilan. Syarat pertama terpenuhi.",
+      "tulis": [
+       {
+        "label": "④ Cek 1",
+        "teks": "payung 15 > topi 9 ✓",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h1"
+         },
+         {
+          "angka": "9",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Selisihnya enam, kurang dari delapan. Syarat kedua terpenuhi.",
+      "tulis": [
+       {
+        "label": "⑤ Cek 2",
+        "teks": "selisih 6 < 8 ✓",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h3"
+         },
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Mula-mula sepeda enam belas, payung dua puluh satu, topi sembilan. Semua syarat terpenuhi, jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "payung diambil enam"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "mula-mula: S 16 · P 21 · T 9 → ambil 6 P ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "21",
+          "opsi": "D"
+         },
+         {
+          "angka": "9",
+          "hasil": "h2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada dua jebakan",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menganggap jenis kupon yang diambil sudah pasti. Padahal bisa sepeda, payung, atau topi.",
+      "tulis": [
+       {
+        "teks": "✗ anggap pasti payung diambil, atau pasti tidak",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ uji dua kasus: payung diambil, payung tak diambil",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap selisih delapan masih boleh. Padahal syaratnya kurang dari delapan.",
+      "tulis": [
+       {
+        "teks": "✗ selisih 8 dianggap boleh",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         }
+        ]
+       },
+       {
+        "teks": "✓ selisih harus < 8",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "selisihnya kurang dari 8 lembar"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bagi jadi dua kasus",
+    "narasi": "Jadi jawabannya sembilan belas dan dua puluh satu lembar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang dan logika kasus. Tipsnya, kalau ada informasi yang belum pasti, bagi menjadi kasus lalu uji satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C, D (19 dan 21 lembar)",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "19",
+          "opsi": "C"
+         },
+         {
+          "angka": "21",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: peluang + pohon kasus",
+       {
+        "teks": "Tips: info belum pasti → uji tiap kasus",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

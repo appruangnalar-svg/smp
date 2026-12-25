@@ -1,0 +1,212 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-PEL-FREL-1",
+ "materi": "PEL-FREL",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Frekuensi Relatif",
+ "sub": "hasil percobaan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Frekuensi Relatif"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "frekuensi relatif = kejadian : percobaan"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "frekuensi harapan = peluang × percobaan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Frekuensi relatif dari hasil nyata. Frekuensi harapan dari perkiraan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: dadu dilempar 60 kali. Mata 6 muncul 12 kali. Berapa frekuensi relatif dan frekuensi harapannya?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Frekuensi relatif",
+    "langkah": "Mulai",
+    "ringkas": "Teori dan kenyataan",
+    "narasi": "Peluang koin muncul angka setengah. Dilempar lima puluh kali, pasti dua puluh lima?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Lempar koin 50 kali",
+    "narasi": "Kita coba lempar koin.",
+    "butir": [
+     {
+      "narasi": "Koin dilempar lima puluh kali. Angka muncul dua puluh tiga kali, bukan tepat dua puluh lima.",
+      "tulis": [
+       {
+        "teks": "23/50 = 0,46",
+        "label": "Relatif"
+       }
+      ],
+      "gerak": {
+       "bentuk": "lempar",
+       "n": 50,
+       "dapat": 23,
+       "kata": "angka",
+       "teori": 0.5
+      }
+     },
+     {
+      "narasi": "Itulah frekuensi relatif: banyak kejadian dibagi banyak percobaan. Hasilnya dekat dengan peluang, tapi tidak harus sama.",
+      "tanda": [
+       {
+        "kutip": "frekuensi relatif = kejadian : percobaan",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "0,46 ≈ 0,5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Dadu dilempar 60 kali",
+    "narasi": "Sekarang soal dadu.",
+    "butir": [
+     {
+      "narasi": "Frekuensi relatifnya dua belas dibagi enam puluh, sama dengan seperlima.",
+      "tulis": [
+       {
+        "teks": "12 : 60 = 1/5",
+        "label": "① Relatif",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "12 kali"
+         },
+         {
+          "angka": "60",
+          "kutip": "60 kali"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk frekuensi harapan, pakai peluang. Peluang mata enam adalah seperenam.",
+      "tulis": [
+       {
+        "teks": "P(6) = 1/6",
+        "label": "② Peluang",
+        "hasil": {
+         "angka": "1/6",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seperenam kali enam puluh sama dengan sepuluh kali.",
+      "tulis": [
+       {
+        "teks": "1/6 × 60 = 10 kali",
+        "label": "③ Harapan",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1/6",
+          "hasil": "a"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Harapannya sepuluh, kenyataannya dua belas. Itu wajar.",
+      "tulis": [
+       {
+        "teks": "10 dan 12: wajar berbeda",
+        "label": "Jadi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Relatif bukan peluang",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, menjawab frekuensi relatif dengan peluang teori. Kalau ada hasil percobaan, pakai hasilnya.",
+      "tulis": [
+       {
+        "teks": "✗ frekuensi relatif = 1/6",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ frekuensi relatif = 12/60",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira dadunya rusak karena hasilnya tidak tepat sepuluh. Makin banyak dilempar, biasanya makin dekat ke peluang.",
+      "tulis": [
+       {
+        "teks": "makin banyak → makin dekat",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Nyata atau perkiraan?",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Relatif dari kenyataan. Harapan dari perkiraan.",
+      "tulis": [
+       {
+        "teks": "relatif = kejadian : percobaan",
+        "warna": "biru"
+       },
+       {
+        "teks": "harapan = peluang × percobaan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

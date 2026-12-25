@@ -1,0 +1,488 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-03",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 3,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Mungkin",
+  "Tidak Mungkin",
+  "Mungkin"
+ ],
+ "judul": "Jadwal Bus Wisata",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jadwal Bus Wisata"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Galih dari Purwokerto dan Anisa dari Serang berlibur di sebuah kota wisata. Empat bus wisata berangkat dari terminal yang sama. Selang waktu keberangkatan tiap bus selalu tetap, seperti pada infografis berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 290' font-family='Arial, Helvetica, sans-serif'><rect id='semua-bus' width='900' height='290' rx='18' fill='#F1F5F9'/><g id='bus-merah'><rect x='16' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#DC2626' stroke-width='3'/><rect x='46' y='40' width='148' height='78' rx='12' fill='#DC2626'/><rect x='58' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='90' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='122' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='158' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='78' cy='120' r='15' fill='#1E293B'/><circle cx='78' cy='120' r='6' fill='#CBD5E1'/><circle cx='162' cy='120' r='15' fill='#1E293B'/><circle cx='162' cy='120' r='6' fill='#CBD5E1'/><text x='120' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Merah</text><text x='120' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-merah' x='120' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#DC2626'>12 menit</text></g><g id='bus-biru'><rect x='236' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#1D4ED8' stroke-width='3'/><rect x='266' y='40' width='148' height='78' rx='12' fill='#1D4ED8'/><rect x='278' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='310' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='342' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='378' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='298' cy='120' r='15' fill='#1E293B'/><circle cx='298' cy='120' r='6' fill='#CBD5E1'/><circle cx='382' cy='120' r='15' fill='#1E293B'/><circle cx='382' cy='120' r='6' fill='#CBD5E1'/><text x='340' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Biru</text><text x='340' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-biru' x='340' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#1D4ED8'>15 menit</text></g><g id='bus-hijau'><rect x='456' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#15803D' stroke-width='3'/><rect x='486' y='40' width='148' height='78' rx='12' fill='#15803D'/><rect x='498' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='530' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='562' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='598' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='518' cy='120' r='15' fill='#1E293B'/><circle cx='518' cy='120' r='6' fill='#CBD5E1'/><circle cx='602' cy='120' r='15' fill='#1E293B'/><circle cx='602' cy='120' r='6' fill='#CBD5E1'/><text x='560' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Hijau</text><text x='560' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-hijau' x='560' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#15803D'>20 menit</text></g><g id='bus-kuning'><rect x='676' y='16' width='208' height='258' rx='16' fill='#ffffff' stroke='#CA8A04' stroke-width='3'/><rect x='706' y='40' width='148' height='78' rx='12' fill='#CA8A04'/><rect x='718' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='750' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='782' y='54' width='25' height='26' rx='4' fill='#E0F2FE'/><rect x='818' y='54' width='26' height='50' rx='4' fill='#BAE6FD'/><circle cx='738' cy='120' r='15' fill='#1E293B'/><circle cx='738' cy='120' r='6' fill='#CBD5E1'/><circle cx='822' cy='120' r='15' fill='#1E293B'/><circle cx='822' cy='120' r='6' fill='#CBD5E1'/><text x='780' y='178' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Bus Kuning</text><text x='780' y='212' text-anchor='middle' font-size='24' fill='#334155'>berangkat setiap</text><text id='menit-kuning' x='780' y='250' text-anchor='middle' font-size='31' font-weight='700' fill='#CA8A04'>18 menit</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada pukul 07.00, keempat bus berangkat bersama untuk pertama kalinya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Galih ingin mengetahui kapan saja bus-bus itu berangkat bersama lagi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa tiba di terminal setelah pukul 07.41 dan sebelum pukul 07.47. Ia naik keberangkatan berikutnya dari salah satu bus. Anisa menunggu bus itu lebih dari 10 menit."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap pernyataan berikut mungkin atau tidak mungkin benar!",
+  "pernyataan": [
+   "Anisa naik Bus Biru.",
+   "Anisa naik Bus Merah.",
+   "Anisa naik Bus Kuning setelah menunggu 12 menit."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu soal dan infografisnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syarat Anisa",
+    "langkah": "Pahami",
+    "ringkas": "Ada dua syarat",
+    "narasi": "Kita baca dulu informasi tentang Anisa.",
+    "butir": [
+     {
+      "narasi": "Anisa tiba setelah pukul tujuh lewat empat puluh satu menit dan sebelum pukul tujuh lewat empat puluh tujuh menit.",
+      "tanda": [
+       {
+        "kutip": "setelah pukul 07.41 dan sebelum pukul 07.47",
+        "alat": "stabilo",
+        "label": "SYARAT 1"
+       }
+      ],
+      "tulis": [
+       "tiba: antara 07.41 dan 07.47"
+      ]
+     },
+     {
+      "narasi": "Ia menunggu lebih dari sepuluh menit. Tepat sepuluh menit tidak termasuk.",
+      "tanda": [
+       {
+        "kutip": "lebih dari 10 menit",
+        "alat": "stabilo",
+        "label": "SYARAT 2"
+       }
+      ],
+      "tulis": [
+       "menunggu: lebih dari 10 menit"
+      ]
+     },
+     {
+      "narasi": "Mungkin berarti ada minimal satu keadaan yang memenuhi kedua syarat. Tidak Mungkin berarti tidak ada satu pun.",
+      "tulis": [
+       "MUNGKIN = ada minimal 1 contoh",
+       "TIDAK MUNGKIN = tidak ada contoh"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu: Bus Biru",
+    "langkah": "P1",
+    "ringkas": "Cari satu contoh",
+    "narasi": "Kita cek pernyataan satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, Anisa naik Bus Biru. Kita cari jam berangkatnya, lalu satu contoh waktu tiba.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bus Biru berangkat setiap lima belas menit. Menit ke empat puluh lima dan menit ke enam puluh.",
+      "tanda": [
+       {
+        "svg": "menit-biru",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "15 × 3 = 45 → 07.45",
+        "label": "① Jadwal",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "menit-biru"
+         }
+        ]
+       },
+       {
+        "teks": "15 × 4 = 60 → 08.00",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "menit-biru"
+         }
+        ],
+        "hasil": {
+         "angka": "08.00",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Misalkan Anisa tiba pukul tujuh lewat empat puluh enam menit.",
+      "tulis": [
+       {
+        "teks": "contoh tiba: 07.46",
+        "label": "② Contoh",
+        "hasil": {
+         "angka": "07.46",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bus tujuh empat puluh lima sudah lewat, jadi ia menunggu bus pukul delapan."
+     },
+     {
+      "narasi": "Dari menit keempat puluh enam ke menit keenam puluh ada empat belas menit.",
+      "tulis": [
+       {
+        "teks": "60 − 46 = 14 menit",
+        "label": "③ Tunggu",
+        "hasil": {
+         "angka": "14",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat belas lebih dari sepuluh, dan waktu tibanya memenuhi syarat.",
+      "tulis": [
+       {
+        "teks": "14 > 10 ✓",
+        "label": "Cek",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10",
+          "kutip": "lebih dari 10 menit"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada satu contoh yang cocok. Jadi pernyataan satu Mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Mungkin",
+        "catatan": "tiba 07.46, tunggu 14 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua: Bus Merah",
+    "langkah": "P2",
+    "ringkas": "Cek tunggu terlama",
+    "narasi": "Kita cek pernyataan dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, Anisa naik Bus Merah. Kita cari waktu menunggu yang paling lama.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bus Merah berangkat setiap dua belas menit. Keberangkatan berikutnya pada menit keempat puluh delapan.",
+      "tanda": [
+       {
+        "svg": "menit-merah",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "12 × 4 = 48",
+        "label": "① Jadwal",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "menit-merah"
+         }
+        ],
+        "hasil": {
+         "angka": "48",
+         "id": "h1"
+        }
+       },
+       "berangkat pukul 07.48"
+      ]
+     },
+     {
+      "narasi": "Paling lama kalau Anisa tiba paling awal. Ia tiba setelah menit keempat puluh satu, jadi tunggunya kurang dari tujuh menit.",
+      "tulis": [
+       {
+        "teks": "48 − 41 = 7",
+        "label": "② Batas",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "h2"
+        }
+       },
+       "tunggu < 7 menit"
+      ]
+     },
+     {
+      "narasi": "Padahal syaratnya lebih dari sepuluh menit.",
+      "tulis": [
+       {
+        "teks": "7 < 10 ✗",
+        "label": "Cek",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "h2"
+         },
+         {
+          "angka": "10",
+          "kutip": "lebih dari 10 menit"
+         }
+        ],
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang paling lama saja belum cukup. Jadi pernyataan dua Tidak Mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Mungkin",
+        "catatan": "tunggu kurang dari 7 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga: Bus Kuning",
+    "langkah": "P3",
+    "ringkas": "Mundur dari jam berangkat",
+    "narasi": "Kita cek pernyataan tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya, Anisa naik Bus Kuning setelah menunggu dua belas menit. Kita mundur dari jam berangkatnya.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bus Kuning berangkat setiap delapan belas menit. Menit ketiga puluh enam sudah lewat, berikutnya menit kelima puluh empat.",
+      "tanda": [
+       {
+        "svg": "menit-kuning",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "18 × 3 = 54",
+        "label": "① Jadwal",
+        "dari": [
+         {
+          "angka": "18",
+          "svg": "menit-kuning"
+         }
+        ],
+        "hasil": {
+         "angka": "54",
+         "id": "h1"
+        }
+       },
+       "berangkat pukul 07.54"
+      ]
+     },
+     {
+      "narasi": "Mundur dua belas menit dari menit kelima puluh empat. Berarti ia tiba pada menit keempat puluh dua.",
+      "tulis": [
+       {
+        "teks": "54 − 12 = 42",
+        "label": "② Mundur",
+        "dari": [
+         {
+          "angka": "54",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "42",
+         "id": "h2"
+        }
+       },
+       "tiba pukul 07.42"
+      ]
+     },
+     {
+      "narasi": "Pukul tujuh empat puluh dua ada di antara kedua batas. Menunggu dua belas menit juga lebih dari sepuluh menit.",
+      "tulis": [
+       {
+        "teks": "41 < 42 < 47 ✓",
+        "label": "Cek 1",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "h2"
+         }
+        ],
+        "warna": "hijau"
+       },
+       {
+        "teks": "12 > 10 ✓",
+        "label": "Cek 2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua syarat terpenuhi. Jadi pernyataan tiga Mungkin.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Mungkin",
+        "catatan": "tiba 07.42, tunggu 12 menit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu contoh atau batas terlama",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menganggap harus cocok untuk semua waktu tiba. Untuk Mungkin, satu contoh saja cukup.",
+      "tulis": [
+       {
+        "teks": "✗ harus cocok untuk semua waktu",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ MUNGKIN = cukup 1 contoh",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, langsung menulis Tidak Mungkin setelah satu contoh gagal. Cek dulu keadaan yang paling lama.",
+      "tulis": [
+       {
+        "teks": "✗ 1 contoh gagal → Tidak Mungkin",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ yang terlama gagal → Tidak Mungkin",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Mungkin · Tidak Mungkin · Mungkin",
+    "narasi": "Jadi jawabannya Mungkin, Tidak Mungkin, Mungkin.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kelipatan dan rentang waktu. Tipsnya, tulis jadwal berikutnya, lalu hitung waktu menunggu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Mungkin · Tidak Mungkin · Mungkin",
+        "warna": "biru"
+       },
+       "Konsep: kelipatan dan rentang waktu",
+       {
+        "teks": "Tips: tulis jadwal, lalu hitung waktu tunggu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-08",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Kenaikan Suhu Oven",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kenaikan Suhu Oven"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruth di Jayapura memanaskan oven sebelum memanggang kue. Suhu oven dicatat setiap dua menit selama sepuluh menit pertama. Grafik berikut menunjukkan suhu oven terhadap waktu pemanasan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 640\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"640\" fill=\"#ffffff\"/><line x1=\"120\" y1=\"520\" x2=\"840\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"460\" x2=\"840\" y2=\"460\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"400\" x2=\"840\" y2=\"400\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"340\" x2=\"840\" y2=\"340\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"280\" x2=\"840\" y2=\"280\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"220\" x2=\"840\" y2=\"220\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"160\" x2=\"840\" y2=\"160\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"100\" x2=\"840\" y2=\"100\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"264\" y1=\"100\" x2=\"264\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"408\" y1=\"100\" x2=\"408\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"552\" y1=\"100\" x2=\"552\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"696\" y1=\"100\" x2=\"696\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"840\" y1=\"100\" x2=\"840\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line id=\"sumbu-y\" x1=\"120\" y1=\"100\" x2=\"120\" y2=\"520\" stroke=\"#222\" stroke-width=\"4\"/><line id=\"sumbu-x\" x1=\"120\" y1=\"520\" x2=\"840\" y2=\"520\" stroke=\"#222\" stroke-width=\"4\"/><text id=\"label-y-0\" x=\"108\" y=\"529\" text-anchor=\"end\" fill=\"#222\">0</text><text id=\"label-y-30\" x=\"108\" y=\"469\" text-anchor=\"end\" fill=\"#222\">30</text><text id=\"label-y-60\" x=\"108\" y=\"409\" text-anchor=\"end\" fill=\"#222\">60</text><text id=\"label-y-90\" x=\"108\" y=\"349\" text-anchor=\"end\" fill=\"#222\">90</text><text id=\"label-y-120\" x=\"108\" y=\"289\" text-anchor=\"end\" fill=\"#222\">120</text><text id=\"label-y-150\" x=\"108\" y=\"229\" text-anchor=\"end\" fill=\"#222\">150</text><text id=\"label-y-180\" x=\"108\" y=\"169\" text-anchor=\"end\" fill=\"#222\">180</text><text id=\"label-y-210\" x=\"108\" y=\"109\" text-anchor=\"end\" fill=\"#222\">210</text><text id=\"label-x-0\" x=\"120\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">0</text><text id=\"label-x-2\" x=\"264\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">2</text><text id=\"label-x-4\" x=\"408\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">4</text><text id=\"label-x-6\" x=\"552\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">6</text><text id=\"label-x-8\" x=\"696\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">8</text><text id=\"label-x-10\" x=\"840\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">10</text><text id=\"judul-y\" x=\"20\" y=\"60\" fill=\"#222\">Suhu (°C)</text><text id=\"judul-x\" x=\"480\" y=\"612\" text-anchor=\"middle\" fill=\"#222\">Waktu (menit)</text><line id=\"garis-suhu\" x1=\"120\" y1=\"460\" x2=\"840\" y2=\"160\" stroke=\"#1f5fbf\" stroke-width=\"5\"/><circle id=\"titik-0\" cx=\"120\" cy=\"460\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-2\" cx=\"264\" cy=\"400\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-4\" cx=\"408\" cy=\"340\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-6\" cx=\"552\" cy=\"280\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-8\" cx=\"696\" cy=\"220\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-10\" cx=\"840\" cy=\"160\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap pernyataan berikut Benar atau Salah!",
+  "pernyataan": [
+   "Suhu oven naik 20 °C setiap menit.",
+   "Dari menit ke-2 sampai menit ke-8, suhu oven naik 90 °C.",
+   "Jika pemanasan dilanjutkan dengan kenaikan yang sama, suhu oven pada menit ke-11 adalah 195 °C."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Baca grafiknya",
+    "langkah": "Pahami",
+    "ringkas": "Garis lurus, naik tetap",
+    "narasi": "Kita lihat dulu apa yang ditunjukkan grafik.",
+    "butir": [
+     {
+      "narasi": "Ruth mencatat suhu oven setiap dua menit. Datanya ditampilkan dalam grafik garis.",
+      "tanda": [
+       {
+        "kutip": "Suhu oven dicatat setiap dua menit",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Sumbu mendatar adalah waktu dalam menit. Sumbu tegak adalah suhu dalam derajat Celsius.",
+      "tanda": [
+       {
+        "svg": "judul-x",
+        "alat": "lingkar",
+        "label": "WAKTU"
+       },
+       {
+        "svg": "judul-y",
+        "alat": "lingkar",
+        "label": "SUHU"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik-titiknya terletak pada satu garis lurus. Artinya, tiap menit suhu naik dengan jumlah yang sama.",
+      "tanda": [
+       {
+        "svg": "garis-suhu",
+        "alat": "sorot",
+        "label": "GARIS LURUS"
+       }
+      ],
+      "tulis": [
+       "garis lurus → naik sama tiap menit"
+      ]
+     },
+     {
+      "narasi": "Ingat arti kedua pilihan. Benar artinya pernyataan sesuai grafik. Salah artinya ada bagian yang tidak sesuai.",
+      "tulis": [
+       "BENAR = sesuai dengan grafik",
+       "SALAH = ada yang tidak sesuai"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kenaikan tiap menit",
+    "langkah": "Hitung",
+    "ringkas": "Selisih suhu : lama waktu",
+    "narasi": "Pernyataan satu dan tiga memerlukan kenaikan suhu tiap menit. Kita hitung dulu bersama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Suhu awal oven adalah tiga puluh derajat Celsius.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "suhu awal = 30 °C",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat menit kemudian, suhu oven sembilan puluh derajat Celsius.",
+      "tulis": [
+       {
+        "teks": "4 menit kemudian = 90 °C",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "titik-4"
+         },
+         {
+          "angka": "90",
+          "svg": "titik-4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "90",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa derajat suhu naik tiap satu menit?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik tiap menit = … °C ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari kenaikan suhu selama empat menit. Sembilan puluh dikurangi tiga puluh sama dengan enam puluh.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-4",
+        "maju": "maju 4 menit",
+        "naik": "naik 60 °C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "90 − 30 = 60",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "d3"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bagi kenaikan itu dengan empat menit. Enam puluh dibagi empat sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "② Per menit",
+        "teks": "60 : 4 = 15",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi suhu naik lima belas derajat tiap menit. Angka ini adalah kemiringan atau gradien garis.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 15 °C tiap menit",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h2"
+         }
+        ]
+       },
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "15 = gradien (kemiringan garis)",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Naik 15, bukan 20",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "narasi": "Kita periksa pernyataan pertama.",
+    "butir": [
+     {
+      "narasi": "Pernyataan satu menyebut suhu naik dua puluh derajat tiap menit. Kita cek, apakah kenaikan tiap menitnya memang dua puluh.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, empat menit suhu naik enam puluh derajat, jadi tiap menit naik lima belas.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik tiap menit = 15 °C",
+        "hasil": {
+         "angka": "15",
+         "id": "a1",
+         "kotak": false
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-4",
+        "maju": "maju 4 menit",
+        "naik": "naik 60 °C"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau dua puluh tiap menit, mestinya empat menit naik delapan puluh."
+     },
+     {
+      "narasi": "Pernyataan menyebut dua puluh derajat tiap menit.",
+      "tulis": [
+       {
+        "teks": "klaim = 20 °C",
+        "dari": [
+         {
+          "angka": "20",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "a2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: apakah klaim itu sesuai dengan grafik?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "klaim sesuai grafik ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bandingkan. Lima belas tidak sama dengan dua puluh.",
+      "tulis": [
+       {
+        "label": "① Banding",
+        "teks": "15 ≠ 20",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "a1"
+         },
+         {
+          "angka": "20",
+          "hasil": "a2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kenaikan yang disebut tidak sesuai dengan grafik. Jadi pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "naik 15, bukan 20"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "klaim tidak sesuai → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Selisih suhu dua titik",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "narasi": "Sekarang pernyataan kedua.",
+    "butir": [
+     {
+      "narasi": "Pernyataan dua: dari menit kedua sampai menit kedelapan, suhu naik sembilan puluh derajat.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek selisih suhu pada dua titik itu.",
+      "tanda": [
+       {
+        "svg": "titik-2",
+        "alat": "lingkar",
+        "label": "TITIK AWAL"
+       },
+       {
+        "svg": "titik-8",
+        "alat": "lingkar",
+        "label": "TITIK AKHIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik awal: suhu pada menit kedua adalah enam puluh derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "titik awal = 60 °C",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "e1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Titik akhir: suhu pada menit kedelapan adalah seratus lima puluh derajat.",
+      "tulis": [
+       {
+        "teks": "titik akhir = 150 °C",
+        "dari": [
+         {
+          "angka": "150",
+          "svg": "titik-8"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "e2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa derajat suhu naik dari titik awal ke titik akhir?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik = … °C ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangkan suhunya. Seratus lima puluh dikurangi enam puluh sama dengan sembilan puluh.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-2",
+        "ke": "titik-8",
+        "maju": "maju 6 menit",
+        "naik": "naik 90 °C"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "150 − 60 = 90",
+        "dari": [
+         {
+          "angka": "150",
+          "hasil": "e2"
+         },
+         {
+          "angka": "60",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "90",
+         "id": "e3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan klaim."
+     },
+     {
+      "narasi": "Cocok juga dengan hitungan tadi: enam menit dikali lima belas sama dengan sembilan puluh. Pernyataan dua benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "90 = klaim 90 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "e3"
+         },
+         {
+          "angka": "90",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "naik 90 °C, sesuai"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Lanjutkan sampai menit sebelas",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "butir": [
+     {
+      "narasi": "Pernyataan tiga: kenaikan dilanjutkan sama, suhu pada menit kesebelas adalah seratus sembilan puluh lima derajat.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Menit kesebelas adalah satu menit setelah titik terakhir.",
+      "tanda": [
+       {
+        "svg": "titik-10",
+        "alat": "lingkar",
+        "label": "TITIK TERAKHIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Suhu pada titik terakhir adalah seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "suhu terakhir = 180 °C",
+        "dari": [
+         {
+          "angka": "180",
+          "svg": "titik-10"
+         }
+        ],
+        "hasil": {
+         "angka": "180",
+         "id": "g1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kenaikan tiap menit tetap lima belas derajat, seperti hitungan tadi.",
+      "tulis": [
+       {
+        "teks": "naik tiap menit = 15 °C",
+        "hasil": {
+         "angka": "15",
+         "id": "g2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa suhu satu menit setelah titik terakhir?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "suhu satu menit lagi = … °C ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tambahkan. Seratus delapan puluh ditambah lima belas sama dengan seratus sembilan puluh lima.",
+      "tulis": [
+       {
+        "label": "① Tambah",
+        "teks": "180 + 15 = 195",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "g1"
+         },
+         {
+          "angka": "15",
+          "hasil": "g2"
+         }
+        ],
+        "hasil": {
+         "angka": "195",
+         "id": "g3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan klaim. Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "180 + 15 = 195"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "195 = klaim 195 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "195",
+          "hasil": "g3"
+         },
+         {
+          "angka": "195",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu kotak bukan satu menit",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira satu kotak ke atas berarti naik tiga puluh derajat tiap satu menit.",
+      "tulis": [
+       {
+        "teks": "✗ naik 30 °C tiap menit",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "label-y-30"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 30 : 2 = 15 °C tiap menit",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "label-y-30"
+         },
+         {
+          "angka": "2",
+          "svg": "label-x-2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal satu kotak ke samping adalah dua menit."
+     },
+     {
+      "narasi": "Kedua, lupa suhu awal saat menghitung suhu di luar grafik. Lima belas kali sebelas saja belum cukup.",
+      "tulis": [
+       {
+        "teks": "✗ 15 × 11 = 165",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "11",
+          "kutip": "menit ke-11"
+         }
+        ],
+        "hasil": {
+         "angka": "165",
+         "id": "j1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tambahkan juga suhu awal.",
+      "tulis": [
+       {
+        "teks": "✓ 30 + 165 = 195",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "titik-0"
+         },
+         {
+          "angka": "165",
+          "hasil": "j1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Benar, Benar",
+    "narasi": "Jadi jawabannya: pernyataan satu salah, pernyataan dua benar, dan pernyataan tiga benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membaca grafik fungsi linear. Tipsnya, bagi selisih suhu dengan selisih waktu untuk mendapat kenaikan tiap menit.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah · Benar · Benar",
+        "warna": "biru"
+       },
+       "Konsep: grafik fungsi linear, gradien = naik tiap menit",
+       {
+        "teks": "Tips: selisih suhu : selisih waktu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

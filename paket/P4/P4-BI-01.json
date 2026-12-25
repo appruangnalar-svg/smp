@@ -1,0 +1,240 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-01",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "subelemen": "Mengidentifikasi makna penggunaan istilah bidang tertentu dalam teks",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Panel Surya di Atap Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Panel Surya di Atap Sekolah"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#EEF2FF\"/><circle cx=\"500\" cy=\"62\" r=\"30\" fill=\"#FBBF24\"/><path d=\"M500,16 v14 M500,94 v14 M454,62 h14 M532,62 h14\" stroke=\"#FBBF24\" stroke-width=\"5\"/><rect x=\"90\" y=\"190\" width=\"420\" height=\"110\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"3\"/><path d=\"M70,190 L150,120 H450 L530,190 Z\" fill=\"#CBD5E1\" stroke=\"#64748B\" stroke-width=\"3\"/><path d=\"M175,176 L200,138 H280 L270,176 Z\" fill=\"#1E3A8A\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><path d=\"M290,176 L300,138 H380 L390,176 Z\" fill=\"#1E3A8A\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><rect x=\"130\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"275\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"420\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"40\" fill=\"#BBF7D0\"/><text x=\"300\" y=\"334\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panel surya di atap</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kupang, ibu kota Nusa Tenggara Timur, dikenal memiliki musim kemarau yang panjang dan banyak hari cerah. Kondisi ini mendorong sejumlah sekolah memasang panel surya di atap gedung. Listrik dari panel itu dipakai untuk lampu, kipas angin, dan komputer di ruang belajar. Pemasangan dilakukan oleh teknisi bersama pihak sekolah. Dengan cara ini, sekolah dapat menghemat biaya listrik setiap bulan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panel surya bekerja dengan bantuan beberapa komponen. Komponen utamanya adalah sel fotovoltaik, yaitu lapisan bahan penangkap cahaya matahari. Listrik yang dihasilkan masih berupa arus searah. Karena itu, dibutuhkan inverter, yaitu alat pengubah arus searah menjadi arus bolak-balik atau penyesuai listrik untuk peralatan sekolah. Kelebihan listrik pada siang hari disimpan dalam baterai litium, yaitu penyimpan listrik cadangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan mengubah cahaya menjadi listrik sudah lama ada. Salah satu penemunya adalah Edmond Becquerel, ilmuwan asal Prancis yang menemukan efek fotovoltaik pada tahun 1839."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, sel fotovoltaik menangkap cahaya matahari. Kemudian, sel itu menghasilkan arus searah. Setelah itu, inverter mengubah arus searah menjadi arus bolak-balik. Terakhir, listrik dialirkan ke lampu dan komputer di kelas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perawatan panel tidak sulit. Petugas sekolah membersihkan debu dari permukaan panel secara berkala agar cahaya tetap terserap dengan baik. Sekolah juga mengajak siswa mengamati cara kerja panel dalam pelajaran IPA. Dengan begitu, siswa memahami manfaat cahaya matahari sebagai sumber listrik sejak dini."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Arus searah: aliran listrik yang bergerak ke satu arah saja."
+   }
+  ],
+  "pertanyaan": "Apa yang dimaksud dengan istilah inverter pada sistem panel surya sekolah? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Lapisan bahan penangkap cahaya matahari."
+   },
+   {
+    "huruf": "B",
+    "teks": "Penyimpan listrik cadangan."
+   },
+   {
+    "huruf": "C",
+    "teks": "Alat pengubah arus searah menjadi arus bolak-balik."
+   },
+   {
+    "huruf": "D",
+    "teks": "Penyesuai listrik untuk peralatan sekolah."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari istilahnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata 'yaitu'",
+    "narasi": "Kita cari dulu di mana istilah inverter dijelaskan.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya arti istilah inverter.",
+      "tanda": [
+       {
+        "kutip": "istilah inverter pada sistem panel surya sekolah",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Penulis menjelaskan istilah dengan kata yaitu."
+     },
+     {
+      "narasi": "Ini kalimatnya: inverter, yaitu alat pengubah arus searah menjadi arus bolak-balik atau penyesuai listrik untuk peralatan sekolah.",
+      "tulis": [
+       {
+        "teks": "inverter = pengubah arus / penyesuai listrik",
+        "warna": "biru"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "inverter, yaitu alat pengubah arus searah menjadi arus bolak-balik atau penyesuai listrik untuk peralatan sekolah",
+        "alat": "stabilo",
+        "label": "ARTI INVERTER"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan, di paragraf yang sama ada dua istilah lain yang juga dijelaskan. Jangan sampai tertukar.",
+      "tanda": [
+       {
+        "kutip": "sel fotovoltaik, yaitu lapisan bahan penangkap cahaya matahari",
+        "alat": "garis",
+        "label": "ISTILAH LAIN"
+       },
+       {
+        "kutip": "baterai litium, yaitu penyimpan listrik cadangan",
+        "alat": "garis",
+        "label": "ISTILAH LAIN"
+       }
+      ],
+      "tulis": [
+       "sel fotovoltaik = penangkap cahaya",
+       "baterai litium = penyimpan listrik cadangan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Istilah mana punya siapa?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lapisan bahan penangkap cahaya matahari. Ini arti sel fotovoltaik, bukan inverter.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "arti sel fotovoltaik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, penyimpan listrik cadangan. Ini arti baterai litium.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "arti baterai litium"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, alat pengubah arus searah menjadi arus bolak-balik. Ini tertulis sebagai arti inverter.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "arti inverter"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, penyesuai listrik untuk peralatan sekolah. Ini juga tertulis sebagai arti inverter.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "arti inverter"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tiga istilah berdekatan",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Tiga istilah dijelaskan berurutan dalam satu paragraf, sehingga artinya mudah tertukar. Satu istilah juga punya dua arti yang sama benar.",
+      "tulis": [
+       {
+        "teks": "✗ ambil arti dari kalimat sebelah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari kalimat yang memuat inverter",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kata 'yaitu' = penjelasan",
+    "narasi": "Jadi jawabannya opsi C dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memahami istilah dalam teks. Tipsnya, cari kata penanda penjelasan seperti yaitu, adalah, atau artinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: makna istilah dalam teks",
+       {
+        "teks": "Tips: cari kata 'yaitu', 'adalah'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

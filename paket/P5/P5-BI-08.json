@@ -1,0 +1,367 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-08",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 8,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menjelaskan hubungan logis dalam/antarteks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Daya Serap Tanah terhadap Air",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Laporan Percobaan: Daya Serap Tanah terhadap Air"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah hujan, ada halaman yang cepat kering, tetapi ada pula yang lama tergenang. Salah satu penyebabnya adalah perbedaan jenis tanah. Oleh karena itu, dilakukan percobaan untuk mengetahui daya serap tanah pasir, tanah liat, dan humus terhadap air. Dalam laporan ini, daya serap dilihat dari banyaknya air yang tertahan di dalam tanah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan yang digunakan adalah tiga botol bekas yang dipotong menjadi corong, kain kasa, gelas ukur, pengukur waktu, air, serta ketiga jenis tanah kering."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mulut setiap corong ditutup kain kasa, lalu corong diisi satu jenis tanah sebanyak 200 mL. Setiap corong dituangi 200 mL air. Waktu tetesan pertama dicatat. Setelah tetesan berhenti, air yang tertampung diukur."
+   },
+   {
+    "tipe": "svg",
+    "lebar": 1,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500' font-family='Arial, Helvetica, sans-serif' text-anchor='middle' fill='#222222'><rect x='0' y='0' width='900' height='500' fill='#ffffff'/><text id='judul-hasil' x='450' y='40' font-size='30' font-weight='bold'>Hasil Percobaan (tiap corong: 200 mL air)</text><rect id='kolom-pasir' x='15' y='65' width='280' height='420' rx='14' fill='#fdf3d8' stroke='#b7892b' stroke-width='3'/><rect id='kolom-liat' x='310' y='65' width='280' height='420' rx='14' fill='#f8e3da' stroke='#a9573a' stroke-width='3'/><rect id='kolom-humus' x='605' y='65' width='280' height='420' rx='14' fill='#e7efdc' stroke='#55732f' stroke-width='3'/><text x='155' y='112' font-size='32' font-weight='bold'>Tanah Pasir</text><text x='450' y='112' font-size='32' font-weight='bold'>Tanah Liat</text><text x='745' y='112' font-size='32' font-weight='bold'>Humus</text><text x='155' y='165' font-size='26'>Tetesan pertama</text><text x='450' y='165' font-size='26'>Tetesan pertama</text><text x='745' y='165' font-size='26'>Tetesan pertama</text><text id='waktu-pasir' x='155' y='207' font-size='34' font-weight='bold'>10 detik</text><text id='waktu-liat' x='450' y='207' font-size='34' font-weight='bold'>4 menit</text><text id='waktu-humus' x='745' y='207' font-size='34' font-weight='bold'>40 detik</text><text x='155' y='262' font-size='26'>Air tertampung</text><text x='450' y='262' font-size='26'>Air tertampung</text><text x='745' y='262' font-size='26'>Air tertampung</text><text id='tampung-pasir' x='155' y='304' font-size='34' font-weight='bold'>150 mL</text><text id='tampung-liat' x='450' y='304' font-size='34' font-weight='bold'>100 mL</text><text id='tampung-humus' x='745' y='304' font-size='34' font-weight='bold'>80 mL</text><text x='155' y='359' font-size='26'>Air tertahan</text><text x='450' y='359' font-size='26'>Air tertahan</text><text x='745' y='359' font-size='26'>Air tertahan</text><text id='tahan-pasir' x='155' y='401' font-size='34' font-weight='bold'>50 mL</text><text id='tahan-liat' x='450' y='401' font-size='34' font-weight='bold'>100 mL</text><text id='tahan-humus' x='745' y='401' font-size='34' font-weight='bold'>120 mL</text><rect id='batang-pasir' x='105' y='425' width='100' height='36' fill='#3b82c4'/><rect id='batang-liat' x='350' y='425' width='200' height='36' fill='#3b82c4'/><rect id='batang-humus' x='625' y='425' width='240' height='36' fill='#3b82c4'/></svg>"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Air paling cepat menetes dari tanah pasir karena butirannya besar sehingga celah antarbutirnya lebar. Sebaliknya, butiran tanah liat sangat halus dan rapat sehingga air bergerak lambat. Humus banyak mengandung bahan organik yang mampu mengikat air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di antara ketiga sampel, humus memiliki daya serap paling tinggi, sedangkan tanah pasir paling rendah. Hasil ini dapat menjadi pertimbangan saat memilih campuran tanah untuk tanaman dalam pot."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan tentang hubungan antarinformasi dalam teks berikut!",
+  "pernyataan": [
+   "Air paling cepat menetes dari tanah pasir karena daya serap tanah pasir paling tinggi.",
+   "Tanah liat paling lambat meneteskan air sehingga air yang ditahannya paling banyak di antara ketiga tanah.",
+   "Berbeda dengan tanah pasir, humus menahan air lebih banyak daripada air yang diloloskannya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu teks dan pernyataannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali hubungannya",
+    "langkah": "Pahami",
+    "ringkas": "Sebab, akibat, dan perbandingan",
+    "narasi": "Kita diminta memeriksa hubungan antarinformasi.",
+    "butir": [
+     {
+      "narasi": "Benar artinya informasi dan hubungannya sesuai teks. Salah artinya ada informasi atau hubungan yang keliru.",
+      "tulis": [
+       "BENAR = isi dan hubungan sesuai teks",
+       "SALAH = ada isi/hubungan yang keliru"
+      ]
+     },
+     {
+      "narasi": "Perhatikan arti daya serap di laporan ini, yaitu banyaknya air yang tertahan. Jadi, bukan soal cepat atau lambatnya air menetes.",
+      "tanda": [
+       {
+        "kutip": "daya serap dilihat dari banyaknya air yang tertahan di dalam tanah",
+        "alat": "garis",
+        "label": "KUNCI ARTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "daya serap = air tertahan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Cek sebabnya",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Benarkah air cepat menetes dari pasir karena daya serapnya paling tinggi?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Menurut teks, sebabnya adalah butiran pasir besar sehingga celahnya lebar.",
+      "tanda": [
+       {
+        "kutip": "karena butirannya besar sehingga celah antarbutirnya lebar",
+        "alat": "stabilo",
+        "label": "SEBAB ASLI"
+       }
+      ]
+     },
+     {
+      "narasi": "Daya serap pasir justru paling rendah. Air yang tertahan hanya lima puluh mililiter.",
+      "tanda": [
+       {
+        "svg": "tahan-pasir",
+        "alat": "lingkar",
+        "label": "PALING SEDIKIT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pasir: tertahan 50 mL",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "tahan-pasir"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sebab pada pernyataan ini keliru. Jadi, pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "daya serap pasir terendah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Lambat belum tentu terbanyak",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Benarkah tanah liat paling lambat, sehingga air yang ditahannya paling banyak?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagian pertama sesuai. Tetesan pertama tanah liat baru muncul setelah empat menit, paling lama di antara ketiganya.",
+      "tanda": [
+       {
+        "svg": "waktu-liat",
+        "alat": "lingkar",
+        "label": "PALING LAMBAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang bandingkan air tertahan. Tanah liat menahan seratus mililiter, sedangkan humus menahan seratus dua puluh mililiter.",
+      "tanda": [
+       {
+        "svg": "tahan-liat",
+        "alat": "sorot"
+       },
+       {
+        "svg": "tahan-humus",
+        "alat": "sorot",
+        "label": "BANDINGKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "liat 100 mL < humus 120 mL",
+        "dari": [
+         {
+          "angka": "100",
+          "svg": "tahan-liat"
+         },
+         {
+          "angka": "120",
+          "svg": "tahan-humus"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang terbanyak adalah humus, bukan tanah liat. Pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "terbanyak justru humus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Bandingkan humus dan pasir",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Benarkah humus menahan lebih banyak daripada yang diloloskan, berbeda dengan pasir?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Air yang diloloskan adalah air yang tertampung. Pada humus, seratus dua puluh mililiter tertahan dan delapan puluh mililiter tertampung.",
+      "tanda": [
+       {
+        "svg": "kolom-humus",
+        "alat": "sorot",
+        "label": "DATA HUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "humus: tertahan 120 > lolos 80",
+        "dari": [
+         {
+          "angka": "120",
+          "svg": "tahan-humus"
+         },
+         {
+          "angka": "80",
+          "svg": "tampung-humus"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pada pasir sebaliknya. Hanya lima puluh mililiter tertahan, sedangkan seratus lima puluh mililiter tertampung.",
+      "tanda": [
+       {
+        "svg": "kolom-pasir",
+        "alat": "sorot",
+        "label": "DATA PASIR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pasir: tertahan 50 < lolos 150",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "tahan-pasir"
+         },
+         {
+          "angka": "150",
+          "svg": "tampung-pasir"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya memang berlawanan. Pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "humus dan pasir berkebalikan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lambat bukan berarti terbanyak",
+    "narasi": "Jangan menebak hubungan hanya karena terdengar masuk akal.",
+    "butir": [
+     {
+      "narasi": "Air yang lambat menetes belum tentu paling banyak tertahan. Cek waktu dan jumlah air secara terpisah.",
+      "tulis": [
+       {
+        "teks": "✗ paling lambat = paling banyak menahan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek waktu dan air tertahan terpisah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Salah, Benar",
+    "narasi": "Jadi jawabannya salah, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sebab akibat dan perbandingan. Tipsnya, cek kedua bagian kalimat, lalu cek kata penghubungnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah, Salah, Benar",
+        "warna": "biru"
+       },
+       "Konsep: hubungan logis",
+       {
+        "teks": "Tips: cek isi, lalu kata hubungnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

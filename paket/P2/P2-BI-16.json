@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-BI-16",
  "paket": 2,
  "mapel": "Bahasa Indonesia",
@@ -16,43 +16,43 @@
   "Benar",
   "Benar"
  ],
- "judul": "Kuda di Ujung Kain",
+ "judul": "Angin Kita",
  "lembar": {
   "blok": [
    {
     "tipe": "judul",
-    "teks": "Kuda di Ujung Kain"
+    "teks": "Angin Kita"
    },
    {
     "tipe": "paragraf",
-    "teks": "Siang itu, Rambu Dai duduk di bawah kolong rumah panggung di Sumba. Angin berembus pelan melewati kolong yang teduh. Di depannya, Nenek sedang mengikat helai-helai benang kapas dengan tali daun gebang. Ikatan-ikatan itu akan membentuk motif kuda pada kain ikat."
+    "teks": "Naufal dan Gita sudah bersahabat sejak kelas satu. Sore itu, di Pantai Pangandaran, keduanya menyiapkan layang-layang besar untuk festival dua hari lagi. Mereka tertawa sambil memasang ekor dari kertas warna-warni."
    },
    {
     "tipe": "paragraf",
-    "teks": "“Sudah dua bulan, Nek, tapi kainnya belum jadi juga,” keluh Dai. Selama ini ia hanya menonton."
+    "teks": "“Rangkanya harus ringan supaya cepat naik,” kata Naufal. Gita menggeleng. “Angin di sini kencang. Rangkanya harus kuat supaya tidak patah.” Keduanya merasa benar. Mereka berhenti berbicara dan menggulung benang masing-masing. Hanya suara ombak yang terdengar."
    },
    {
     "tipe": "paragraf",
-    "teks": "Nenek tersenyum. Benang yang sudah diikat akan dicelup ke dalam nila agar menjadi biru, lalu ke dalam rendaman akar mengkudu agar menjadi merah. Pencelupan itu diulang berkali-kali. Setelah kering, benang itu baru ditenun menjadi selembar kain. “Warna yang dibuat dengan sabar akan bertahan lama,” kata Nenek."
+    "teks": "Keesokan harinya mereka membuat layang-layang sendiri-sendiri. Layang-layang Naufal melesat naik, tetapi rangkanya patah ketika angin bertambah kencang. Layang-layang Gita tetap utuh, tetapi terlalu berat untuk naik tinggi."
    },
    {
     "tipe": "paragraf",
-    "teks": "Dai mendengus, lalu bangkit hendak bermain bersama teman-temannya. Namun, langkahnya terhenti. Ia melihat jari Nenek yang keriput masih cekatan bekerja. Kain itu akan dipakai pada pesta adat keluarga bulan depan."
+    "teks": "Mereka duduk di pasir dengan jarak tiga langkah. Naufal memungut patahan bambunya. “Punyamu cepat naik,” kata Gita pelan. “Punyamu tidak patah,” jawab Naufal."
    },
    {
     "tipe": "paragraf",
-    "teks": "Dai kembali duduk. “Nek, boleh aku coba?” Nenek menyodorkan seutas tali. Ikatan pertama Dai miring dan jarinya perih. Nenek tidak marah. Ia membetulkannya pelan-pelan. “Ulangi lagi,” katanya."
+    "teks": "Gita bergeser mendekat. Malam itu, di bawah lampu teras, mereka merakit rangka baru. Bagian tengahnya memakai bambu tebal, sedangkan kedua sayapnya memakai bambu yang diraut tipis."
    },
    {
     "tipe": "paragraf",
-    "teks": "Sejak hari itu, Dai tidak lagi mengeluh. Sepulang sekolah ia langsung duduk di samping Nenek. Ketika kain akhirnya selesai, deretan kuda tampak gagah berwarna merah dan biru. Di ujungnya ada seekor kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya. Dai tersenyum bangga."
+    "teks": "Pada hari festival, layang-layang itu naik perlahan, lalu bertahan di langit sampai siang. Di ekornya tertulis sebuah nama dengan dua tulisan tangan yang berbeda: Angin Kita."
    }
   ],
-  "pertanyaan": "Bagaimana perubahan sikap Dai dari awal sampai akhir cerita? Tentukan Benar atau Salah untuk setiap pernyataan!",
+  "pertanyaan": "Bagaimana perubahan hubungan Naufal dan Gita dari awal sampai akhir cerita? Tentukan Benar atau Salah untuk setiap pernyataan!",
   "pernyataan": [
-   "Dai berhenti membantu Nenek setelah ikatan pertamanya miring.",
-   "Dai tidak lagi mengeluh tentang lamanya pembuatan kain.",
-   "Dai bangga pada kuda kecil buatannya di kain itu."
+   "Pada awal cerita, Naufal dan Gita sudah renggang sebelum menyiapkan layang-layang.",
+   "Perbedaan pendapat tentang rangka membuat Naufal dan Gita sempat saling diam.",
+   "Naufal dan Gita bekerja sama lagi setelah mengakui kelebihan layang-layang temannya."
   ]
  },
  "bahas": {
@@ -62,61 +62,74 @@
     "judul": "Soal nomor 16",
     "langkah": "Soal",
     "ringkas": "Baca dulu, ya!",
-    "narasi": "Pembahasan soal nomor enam belas. Baca dulu ceritanya dan pertanyaannya.",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu cerita dan soalnya.",
     "butir": [
      {
-      "jeda": 6,
+      "jeda": 5,
       "narasi": ""
      }
     ]
    },
    {
     "jenis": "baca",
-    "judul": "Pahami pertanyaan",
+    "judul": "Ikuti hubungannya",
     "langkah": "Pahami",
-    "ringkas": "Bandingkan awal dan akhir",
-    "narasi": "Kita mulai dari pertanyaannya.",
+    "ringkas": "Akrab, renggang, akrab lagi",
+    "narasi": "Yang ditanya bukan hanya sikap satu tokoh, tetapi hubungan dua tokoh.",
     "butir": [
      {
-      "narasi": "Kata kuncinya: perubahan sikap Dai. Jadi kita bandingkan sikap Dai di awal dan di akhir cerita.",
+      "narasi": "Di awal, mereka bersahabat dan tertawa bersama.",
       "tanda": [
        {
-        "kutip": "perubahan sikap Dai",
-        "alat": "lingkar",
-        "label": "KATA KUNCI"
+        "kutip": "Naufal dan Gita sudah bersahabat sejak kelas satu.",
+        "alat": "stabilo",
+        "label": "AWAL"
        }
       ],
       "tulis": [
-       "awal Dai: ? → akhir Dai: ?"
+       "Awal: akrab"
       ]
      },
      {
-      "narasi": "Arti pilihannya. Benar artinya ada kalimat di cerita yang mendukung. Salah artinya bertentangan dengan cerita atau tidak ada buktinya.",
-      "tulis": [
+      "narasi": "Di tengah, mereka berbeda pendapat, lalu berhenti berbicara.",
+      "tanda": [
        {
-        "teks": "BENAR = ada kalimat buktinya",
-        "warna": "hijau"
-       },
-       {
-        "teks": "SALAH = bertentangan / tanpa bukti",
-        "warna": "merah"
+        "kutip": "Mereka berhenti berbicara",
+        "alat": "stabilo",
+        "label": "TENGAH"
        }
+      ],
+      "tulis": [
+       "Tengah: renggang"
+      ]
+     },
+     {
+      "narasi": "Di akhir, mereka merakit satu rangka baru bersama.",
+      "tanda": [
+       {
+        "kutip": "mereka merakit rangka baru",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ],
+      "tulis": [
+       "Akhir: bekerja sama"
       ]
      }
     ]
    },
    {
     "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Lihat paragraf pertama",
+    "narasi": "",
     "sasaran": {
      "pernyataan": 1
     },
-    "judul": "Pernyataan 1",
-    "langkah": "P1",
-    "ringkas": "Apa yang terjadi sesudahnya?",
-    "narasi": "Pernyataan satu: Dai berhenti membantu Nenek setelah ikatan pertamanya miring.",
     "butir": [
      {
-      "narasi": "Yang kita cek: apakah Dai benar-benar berhenti membantu setelah ikatan pertamanya miring?",
+      "narasi": "Apakah mereka sudah renggang sejak awal?",
       "tanda": [
        {
         "pernyataan": 1,
@@ -125,35 +138,22 @@
       ]
      },
      {
-      "narasi": "Memang ikatan pertama Dai miring. Tapi Nenek tidak marah dan membetulkannya pelan-pelan, lalu menyuruh Dai mengulang.",
+      "narasi": "Paragraf pertama menggambarkan keduanya tertawa sambil memasang ekor layang-layang.",
       "tanda": [
        {
-        "kutip": "Ikatan pertama Dai miring",
+        "kutip": "Mereka tertawa sambil memasang ekor",
         "alat": "stabilo",
-        "label": "FAKTA"
-       }
-      ],
-      "tulis": [
-       "ikatan miring → dibetulkan → diulang"
-      ]
-     },
-     {
-      "narasi": "Setelah itu Dai justru langsung duduk di samping Nenek sepulang sekolah. Ia tidak berhenti.",
-      "tanda": [
-       {
-        "kutip": "Sepulang sekolah ia langsung duduk di samping Nenek",
-        "alat": "stabilo",
-        "label": "TIDAK BERHENTI"
+        "label": "MASIH AKRAB"
        }
       ]
      },
      {
-      "narasi": "Jadi pernyataan satu bertentangan dengan cerita: salah.",
+      "narasi": "Di awal mereka akrab. Jadi pernyataan satu salah.",
       "tanda": [
        {
         "jawab": 1,
         "label": "Salah",
-        "catatan": "Dai tidak berhenti"
+        "catatan": "awalnya akrab"
        }
       ]
      }
@@ -161,16 +161,16 @@
    },
    {
     "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Cari sebab dan akibat",
+    "narasi": "",
     "sasaran": {
      "pernyataan": 2
     },
-    "judul": "Pernyataan 2",
-    "langkah": "P2",
-    "ringkas": "Awal mengeluh, akhir?",
-    "narasi": "Pernyataan dua: Dai tidak lagi mengeluh tentang lamanya pembuatan kain.",
     "butir": [
      {
-      "narasi": "Yang kita cek: di awal Dai mengeluh, lalu bagaimana di akhir?",
+      "narasi": "Apakah perbedaan pendapat membuat mereka saling diam?",
       "tanda": [
        {
         "pernyataan": 2,
@@ -179,41 +179,37 @@
       ]
      },
      {
-      "narasi": "Di awal cerita, Dai mengeluh karena kain belum juga jadi setelah dua bulan.",
+      "narasi": "Naufal ingin rangka ringan, sedangkan Gita ingin rangka kuat.",
       "tanda": [
        {
-        "kutip": "Sudah dua bulan, Nek, tapi kainnya belum jadi juga",
-        "alat": "stabilo",
-        "label": "AWAL: MENGELUH"
-       }
-      ],
-      "tulis": [
-       "awal: mengeluh"
-      ]
-     },
-     {
-      "narasi": "Di bagian akhir, diceritakan langsung bahwa Dai tidak lagi mengeluh.",
-      "tanda": [
+        "kutip": "Rangkanya harus ringan supaya cepat naik",
+        "alat": "garis",
+        "label": "PENDAPAT 1"
+       },
        {
-        "kutip": "Dai tidak lagi mengeluh",
-        "alat": "stabilo",
-        "label": "AKHIR: BERUBAH"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "akhir: tidak lagi mengeluh",
-        "warna": "biru"
+        "kutip": "Rangkanya harus kuat supaya tidak patah.",
+        "alat": "garis",
+        "label": "PENDAPAT 2"
        }
       ]
      },
      {
-      "narasi": "Kalimat buktinya ada dan isinya sama. Jadi pernyataan dua: benar.",
+      "narasi": "Keduanya merasa benar, lalu berhenti berbicara.",
+      "tanda": [
+       {
+        "kutip": "Keduanya merasa benar.",
+        "alat": "stabilo",
+        "label": "SEBAB"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebab dan akibatnya ada di teks. Jadi pernyataan dua benar.",
       "tanda": [
        {
         "jawab": 2,
         "label": "Benar",
-        "catatan": "ada bukti perubahan"
+        "catatan": "ada sebab dan akibatnya"
        }
       ]
      }
@@ -221,16 +217,16 @@
    },
    {
     "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Cari titik baliknya",
+    "narasi": "",
     "sasaran": {
      "pernyataan": 3
     },
-    "judul": "Pernyataan 3",
-    "langkah": "P3",
-    "ringkas": "Kuda kecil buatan Dai",
-    "narasi": "Pernyataan tiga: Dai bangga pada kuda kecil buatannya di kain itu.",
     "butir": [
      {
-      "narasi": "Yang kita cek: adakah kuda buatan Dai di kain, dan bagaimana perasaannya?",
+      "narasi": "Apa yang membuat mereka bekerja sama lagi?",
       "tanda": [
        {
         "pernyataan": 3,
@@ -239,30 +235,37 @@
       ]
      },
      {
-      "narasi": "Di ujung kain ada kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya, dan Dai tersenyum bangga.",
+      "narasi": "Gita memuji layang-layang Naufal, dan Naufal memuji layang-layang Gita.",
       "tanda": [
        {
-        "kutip": "seekor kuda kecil buatan Dai yang agak miring",
+        "kutip": "Punyamu cepat naik",
         "alat": "stabilo",
-        "label": "BUATAN DAI"
+        "label": "PUJIAN GITA"
        },
        {
-        "kutip": "Dai tersenyum bangga",
-        "alat": "lingkar",
-        "label": "PERASAAN"
+        "kutip": "Punyamu tidak patah",
+        "alat": "stabilo",
+        "label": "PUJIAN NAUFAL"
        }
-      ],
-      "tulis": [
-       "kuda kecil miring = buatan Dai → bangga"
       ]
      },
      {
-      "narasi": "Walaupun kudanya agak miring, Dai tetap bangga. Jadi pernyataan tiga: benar.",
+      "narasi": "Setelah itu Gita mendekat, lalu mereka merakit rangka baru.",
+      "tanda": [
+       {
+        "kutip": "Gita bergeser mendekat.",
+        "alat": "garis",
+        "label": "MENDEKAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Mereka bersatu setelah saling mengakui kelebihan. Jadi pernyataan tiga benar.",
       "tanda": [
        {
         "jawab": 3,
         "label": "Benar",
-        "catatan": "tersenyum bangga"
+        "catatan": "saling mengakui kelebihan"
        }
       ]
      }
@@ -272,18 +275,18 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Awal ≠ akhir cerita",
-    "narasi": "Pernyataan satu paling sering menjebak.",
+    "ringkas": "Baca dari paragraf awal",
+    "narasi": "Jangan hanya mengingat bagian pertengkarannya.",
     "butir": [
      {
-      "narasi": "Ikatan miring itu hanya kejadian di tengah cerita. Jangan langsung menyimpulkan Dai berhenti. Lihat dulu kelanjutannya sampai akhir.",
+      "narasi": "Pertengkaran memang paling menonjol, tetapi letaknya di tengah cerita. Cek keadaan awal, tengah, dan akhir satu per satu.",
       "tulis": [
        {
-        "teks": "✗ lihat satu kejadian lalu menyimpulkan",
+        "teks": "✗ Pernah bertengkar → renggang sejak awal",
         "warna": "merah"
        },
        {
-        "teks": "✓ baca sampai akhir, bandingkan awal-akhir",
+        "teks": "✓ Cek awal, tengah, dan akhir",
         "warna": "hijau"
        }
       ]
@@ -294,19 +297,19 @@
     "jenis": "jawab",
     "judul": "Jawaban",
     "langkah": "Jawaban",
-    "ringkas": "Bandingkan awal dan akhir",
-    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "ringkas": "Salah, Benar, Benar",
+    "narasi": "Jadi jawabannya Salah, Benar, Benar.",
     "butir": [
      {
-      "narasi": "Konsepnya perubahan sikap tokoh. Tipsnya, bandingkan sikap tokoh di awal dengan sikapnya di akhir cerita.",
+      "narasi": "Konsepnya perubahan unsur cerita. Tipsnya, catat keadaan awal, tengah, dan akhir, lalu cocokkan.",
       "tulis": [
        {
-        "teks": "Jawaban: S · B · B",
+        "teks": "Jawaban: Salah, Benar, Benar",
         "warna": "biru"
        },
-       "Konsep: perubahan sikap tokoh",
+       "Konsep: perubahan hubungan tokoh",
        {
-        "teks": "Tips: bandingkan awal vs akhir",
+        "teks": "Tips: catat awal, tengah, akhir",
         "warna": "hijau"
        }
       ]

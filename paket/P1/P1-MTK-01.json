@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-01",
  "paket": 1,
  "mapel": "Matematika",
@@ -60,7 +60,7 @@
     "jenis": "baca",
     "judul": "Kenali bentuknya",
     "langkah": "Pahami",
-    "ringkas": "Bilangan pokok sama!",
+    "ringkas": "Pokok sama, pangkat diolah",
     "narasi": "Kita lihat dulu bentuknya.",
     "butir": [
      {
@@ -74,17 +74,7 @@
       ]
      },
      {
-      "narasi": "Ingat dua sifat pangkat. Kalau dikali, pangkatnya dijumlah. Kalau dibagi, pangkatnya dikurang.",
-      "tulis": [
-       {
-        "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ  (dikali → dijumlah)",
-        "warna": "biru"
-       },
-       {
-        "teks": "aᵐ : aⁿ = aᵐ⁻ⁿ  (dibagi → dikurang)",
-        "warna": "biru"
-       }
-      ]
+      "narasi": "Di pembilang ada perkalian. Di penyebut ada pembagian. Jadi kita pakai dua sifat pangkat."
      }
     ]
    },
@@ -92,41 +82,165 @@
     "jenis": "hitung",
     "judul": "Hitung pangkatnya",
     "langkah": "Hitung",
-    "ringkas": "Pembilang dulu",
-    "narasi": "Kerjakan pembilangnya dulu.",
+    "ringkas": "Kali dulu, lalu bagi",
+    "narasi": "Kita hitung langkah demi langkah.",
     "butir": [
      {
-      "narasi": "Lima pangkat minus dua dikali lima pangkat enam. Pangkatnya dijumlah: minus dua ditambah enam sama dengan empat.",
+      "narasi": "Kita tulis dulu yang diketahui. Pembilangnya lima pangkat minus dua dikali lima pangkat enam.",
       "tanda": [
        {
         "svg": "pembilang",
         "alat": "lingkar",
-        "label": "DIKALI → DIJUMLAH"
+        "label": "PEMBILANG"
        }
       ],
       "tulis": [
-       "5⁻² × 5⁶ = 5⁻²⁺⁶",
        {
-        "teks": "= 5⁴",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "pembilang = 5⁻² × 5⁶",
+        "dari": [
+         {
+          "angka": "5⁻² × 5⁶",
+          "svg": "pembilang"
+         }
+        ],
+        "hasil": {
+         "angka": "5⁻² × 5⁶",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Lalu dibagi lima pangkat minus tiga. Pangkatnya dikurang: empat dikurang minus tiga sama dengan empat ditambah tiga, yaitu tujuh.",
+      "narasi": "Penyebutnya lima pangkat minus tiga.",
       "tanda": [
        {
         "svg": "penyebut",
         "alat": "lingkar",
-        "label": "DIBAGI → DIKURANG"
+        "label": "PENYEBUT"
        }
       ],
       "tulis": [
-       "5⁴ : 5⁻³ = 5⁴⁻⁽⁻³⁾",
-       "= 5⁴⁺³",
        {
-        "teks": "= 5⁷",
-        "warna": "hijau"
+        "teks": "penyebut = 5⁻³",
+        "dari": [
+         {
+          "angka": "5⁻³",
+          "svg": "penyebut"
+         }
+        ],
+        "hasil": {
+         "angka": "5⁻³",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa hasil pembilang dibagi penyebut?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "pembilang : penyebut = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat sifat pertama. Kalau dikali, pangkatnya dijumlah.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ  (dikali → dijumlah)"
+       }
+      ]
+     },
+     {
+      "narasi": "Sifat kedua. Kalau dibagi, pangkatnya dikurang.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "aᵐ : aⁿ = aᵐ⁻ⁿ  (dibagi → dikurang)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: pembilangnya dikali, jadi pangkatnya dijumlah. Minus dua ditambah enam sama dengan empat.",
+      "tulis": [
+       {
+        "label": "① Kali",
+        "teks": "−2 + 6 = 4",
+        "dari": [
+         {
+          "angka": "−2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sekarang dibagi penyebut, jadi pangkatnya dikurang. Empat dikurang minus tiga.",
+      "tulis": [
+       {
+        "teks": "4 − (−3)",
+        "label": "② Bagi",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−3",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dikurang minus sama artinya dengan ditambah. Empat ditambah tiga sama dengan tujuh.",
+      "tulis": [
+       {
+        "teks": "4 + 3 = 7",
+        "label": "③ Hitung",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, pangkat akhirnya tujuh. Hasilnya lima pangkat tujuh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "pangkat akhir = 7",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "h2"
+         }
+        ]
        }
       ]
      }
@@ -140,32 +254,35 @@
     "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
     "butir": [
      {
-      "narasi": "Opsi A, lima pangkat minus sembilan. Ini muncul kalau pangkat pembilang dikalikan, minus dua kali enam sama dengan minus dua belas, lalu dikurang minus tiga menjadi minus sembilan. Padahal dikali berarti dijumlah.",
+      "narasi": "Opsi A, lima pangkat minus sembilan. Ini muncul kalau pangkat pembilang dikalikan, lalu dikurang minus tiga. Padahal dikali berarti dijumlah.",
       "tanda": [
        {
         "opsi": "A",
         "benar": false,
-        "catatan": "(−2 × 6) − (−3) = −9"
+        "catatan": "dikali: −12 − (−3) = −9"
        }
       ]
      },
      {
-      "narasi": "Opsi B, lima pangkat minus lima. Ini muncul kalau pangkat pembilang dikurangkan, minus dua dikurang enam sama dengan minus delapan, lalu dikurang minus tiga menjadi minus lima. Padahal dikali berarti dijumlah.",
+      "narasi": "Opsi B, lima pangkat minus lima. Ini muncul kalau pangkat pembilang dikurangkan, lalu dikurang minus tiga. Padahal dikali berarti dijumlah.",
       "tanda": [
        {
         "opsi": "B",
         "benar": false,
-        "catatan": "(−2 − 6) − (−3) = −5"
+        "catatan": "dikurang: −8 − (−3) = −5"
        }
       ]
      },
      {
-      "narasi": "Opsi C, lima pangkat satu. Ini muncul kalau tanda minus pada penyebut terlupa, sehingga empat dikurang tiga. Padahal dikurang minus tiga berarti ditambah tiga.",
+      "narasi": "Opsi C, lima pangkat satu. Ini muncul kalau tanda minus pada penyebut terlupa, sehingga empat dikurang tiga."
+     },
+     {
+      "narasi": "Padahal dikurang minus tiga berarti ditambah tiga.",
       "tanda": [
        {
         "opsi": "C",
         "benar": false,
-        "catatan": "minus penyebut terlupa: 4 − 3"
+        "catatan": "minus lupa: 4 − 3"
        }
       ]
      },
@@ -190,10 +307,23 @@
     "butir": [
      {
       "narasi": "Banyak yang lupa tanda minus saat mengurangkan pangkat penyebut.",
+      "tanda": [
+       {
+        "svg": "penyebut",
+        "alat": "lingkar",
+        "label": "TANDA MINUS"
+       }
+      ],
       "tulis": [
        {
         "teks": "✗ 4 − 3 = 1 (minus terlupa)",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "penyebut"
+         }
+        ]
        }
       ]
      },
@@ -202,7 +332,13 @@
       "tulis": [
        {
         "teks": "✓ 4 − (−3) = 4 + 3 = 7",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−3",
+          "svg": "penyebut"
+         }
+        ]
        },
        {
         "teks": "✓ dikali → jumlah · dibagi → kurang",
@@ -224,7 +360,13 @@
       "tulis": [
        {
         "teks": "Jawaban: D · 5⁷",
-        "warna": "biru"
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "5⁷",
+          "opsi": "D"
+         }
+        ]
        },
        "Konsep: sifat perkalian & pembagian pangkat",
        {

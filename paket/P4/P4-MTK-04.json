@@ -1,0 +1,344 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-04",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Massa Empat Planet",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Arya tinggal di Yogyakarta. Ia sedang membuat poster tentang tata surya untuk tugas sekolah. Arya mencatat massa empat planet dalam satuan kilogram. Datanya disajikan dalam tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 340\">\n<g id=\"tabel\"><rect x=\"20\" y=\"20\" width=\"760\" height=\"308\" rx=\"12\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<rect x=\"20\" y=\"20\" width=\"760\" height=\"60\" rx=\"12\" fill=\"#1E1B4B\"/>\n<text x=\"60\" y=\"60\" font-size=\"28\" font-weight=\"700\" fill=\"#fff\">Planet</text>\n<text x=\"560\" y=\"60\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Massa (kg)</text>\n<g id=\"baris-merkurius\"><rect x=\"20\" y=\"80\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"122\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Merkurius</text></g><g id=\"massa-merkurius\"><text x=\"560\" y=\"122\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">3,3 × 10²³</text></g>\n<g id=\"baris-venus\"><rect x=\"20\" y=\"142\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"184\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Venus</text></g><g id=\"massa-venus\"><text x=\"560\" y=\"184\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">4,87 × 10²⁴</text></g>\n<g id=\"baris-bumi\"><rect x=\"20\" y=\"204\" width=\"760\" height=\"62\" fill=\"#F8FAFC\"/><text x=\"60\" y=\"246\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Bumi</text></g><g id=\"massa-bumi\"><text x=\"560\" y=\"246\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">5,97 × 10²⁴</text></g>\n<g id=\"baris-mars\"><rect x=\"20\" y=\"266\" width=\"760\" height=\"62\" fill=\"#FFFFFF\"/><text x=\"60\" y=\"308\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">Mars</text></g><g id=\"massa-mars\"><text x=\"560\" y=\"308\" font-size=\"30\" text-anchor=\"middle\" fill=\"#1E1B4B\">6,42 × 10²³</text></g>\n<rect id=\"kol-massa\" x=\"400\" y=\"80\" width=\"320\" height=\"248\" fill=\"none\"/></g>\n</svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Arya ingin mengetahui planet yang memiliki massa terbesar di antara keempat planet tersebut. Planet yang memiliki massa terbesar adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Bumi"
+   },
+   {
+    "huruf": "B",
+    "teks": "Venus"
+   },
+   {
+    "huruf": "C",
+    "teks": "Mars"
+   },
+   {
+    "huruf": "D",
+    "teks": "Merkurius"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari syaratnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari massa terbesar",
+    "narasi": "Kita cari dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Kita diminta mencari planet yang massanya paling besar di antara keempat planet.",
+      "tanda": [
+       {
+        "kutip": "planet yang memiliki massa terbesar di antara keempat planet tersebut",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Cari massa TERBESAR",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan tabelnya. Massa ditulis dalam notasi ilmiah, yaitu bilangan di depan dikali sepuluh berpangkat.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "Bentuk: a × 10ⁿ"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Bandingkan massanya",
+    "langkah": "Hitung",
+    "ringkas": "Banding pangkat dulu",
+    "narasi": "Kita bandingkan massa keempat planet.",
+    "butir": [
+     {
+      "narasi": "Pada notasi ilmiah, yang dilihat pertama adalah pangkat sepuluhnya. Pangkat yang lebih besar berarti bilangannya jauh lebih besar.",
+      "tanda": [
+       {
+        "svg": "kol-massa",
+        "alat": "sorot",
+        "label": "PANGKAT SEPULUH"
+       }
+      ],
+      "tulis": [
+       "Banding pangkat 10 dulu"
+      ]
+     },
+     {
+      "narasi": "Venus dan Bumi berpangkat dua puluh empat. Merkurius dan Mars hanya berpangkat dua puluh tiga, jadi keduanya lebih kecil.",
+      "tanda": [
+       {
+        "svg": "massa-venus",
+        "alat": "sorot",
+        "label": "PANGKAT TERBESAR"
+       },
+       {
+        "svg": "massa-bumi",
+        "alat": "sorot",
+        "label": "PANGKAT TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Pangkat",
+        "teks": "10²⁴ : Venus, Bumi",
+        "dari": [
+         {
+          "angka": "10²⁴",
+          "svg": "massa-venus"
+         }
+        ]
+       },
+       {
+        "teks": "10²³ : Merkurius, Mars",
+        "dari": [
+         {
+          "angka": "10²³",
+          "svg": "massa-merkurius"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Venus dan Bumi sama-sama berpangkat dua puluh empat, jadi bandingkan bilangan depannya."
+     },
+     {
+      "narasi": "Empat koma delapan tujuh lebih kecil dari lima koma sembilan tujuh, sehingga Bumi paling besar.",
+      "tulis": [
+       {
+        "label": "② Bilangan depan",
+        "teks": "4,87 < 5,97",
+        "dari": [
+         {
+          "angka": "4,87",
+          "svg": "massa-venus"
+         },
+         {
+          "angka": "5,97",
+          "svg": "massa-bumi"
+         }
+        ],
+        "hasil": {
+         "angka": "5,97",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi massa terbesar dimiliki Bumi, yaitu lima koma sembilan tujuh kali sepuluh pangkat dua puluh empat kilogram.",
+      "tanda": [
+       {
+        "svg": "massa-bumi",
+        "alat": "stabilo",
+        "label": "TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "5,97 × 10²⁴ terbesar → Bumi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5,97",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Sekarang kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Bumi berpangkat dua puluh empat dan bilangan depannya lima koma sembilan tujuh. Ini yang paling besar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "5,97 × 10²⁴ terbesar"
+       }
+      ]
+     },
+     {
+      "narasi": "Venus pangkatnya sama dengan Bumi. Tetapi empat koma delapan tujuh lebih kecil dari lima koma sembilan tujuh.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "4,87 < 5,97"
+       }
+      ]
+     },
+     {
+      "narasi": "Mars bilangan depannya paling besar, yaitu enam koma empat dua."
+     },
+     {
+      "narasi": "Namun pangkatnya hanya dua puluh tiga, jadi massanya jauh lebih kecil.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "10²³ < 10²⁴"
+       }
+      ]
+     },
+     {
+      "narasi": "Merkurius berpangkat dua puluh tiga dan bilangan depannya tiga koma tiga. Ini massa yang paling kecil.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "paling kecil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lihat pangkat dulu",
+    "narasi": "Ini kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang hanya melihat bilangan di depan. Enam koma empat dua memang paling besar, lalu Mars langsung dipilih.",
+      "tulis": [
+       {
+        "teks": "✗ 6,42 paling besar → Mars (pangkat diabaikan)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6,42",
+          "svg": "massa-mars"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, lihat pangkat sepuluh dulu. Pangkat yang lebih besar menang.",
+      "tulis": [
+       {
+        "teks": "✓ 10²⁴ > 10²³ → pangkat menang",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10²⁴",
+          "svg": "massa-bumi"
+         },
+         {
+          "angka": "10²³",
+          "svg": "massa-mars"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau pangkatnya sama, baru bandingkan bilangan depannya.",
+      "tulis": [
+       {
+        "teks": "lalu 5,97 > 4,87",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5,97",
+          "svg": "massa-bumi"
+         },
+         {
+          "angka": "4,87",
+          "svg": "massa-venus"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pangkat dulu, lalu bilangan",
+    "narasi": "Jadi jawabannya A, yaitu Bumi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membandingkan bilangan dalam notasi ilmiah. Tipsnya, bandingkan pangkat sepuluh dulu, lalu bilangan di depannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · Bumi",
+        "warna": "biru"
+       },
+       "Konsep: membandingkan notasi ilmiah",
+       {
+        "teks": "Tips: banding pangkat 10 dulu, lalu bilangan depan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

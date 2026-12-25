@@ -1,0 +1,1175 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-23",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 23,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Tenda Perkemahan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Daeng Rani di Bone dan Wayan di Singaraja menyewa tenda untuk kegiatan perkemahan. Tenda berbentuk limas dengan alas persegi. Tersedia dua tipe tenda, yaitu tenda kecil dan tenda besar, seperti pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 430\">\n<g id=\"tenda-kecil\"><text x=\"150\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#111\">Tenda kecil</text><polygon points=\"210,300 250,265 150,150\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"3\"/><polygon points=\"50,300 210,300 150,150\" fill=\"#F59E0B\" stroke=\"#78350F\" stroke-width=\"3\"/><line x1=\"90\" y1=\"265\" x2=\"250\" y2=\"265\" stroke=\"#78350F\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><line x1=\"90\" y1=\"265\" x2=\"50\" y2=\"300\" stroke=\"#78350F\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><line x1=\"90\" y1=\"265\" x2=\"150\" y2=\"150\" stroke=\"#78350F\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><line x1=\"150\" y1=\"150\" x2=\"150\" y2=\"282.5\" stroke=\"#DC2626\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/></g>\n<g id=\"ukuran-kecil\"><text id=\"alas-kecil\" x=\"150\" y=\"376\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Alas 4 m × 4 m</text><text id=\"tinggi-kecil\" x=\"150\" y=\"410\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 3 m</text></g>\n<g id=\"tenda-besar\"><text x=\"510\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#111\">Tenda besar</text><polygon points=\"590,320 640,280 510,110\" fill=\"#1D4ED8\" stroke=\"#1E3A8A\" stroke-width=\"3\"/><polygon points=\"380,320 590,320 510,110\" fill=\"#60A5FA\" stroke=\"#1E3A8A\" stroke-width=\"3\"/><line x1=\"430\" y1=\"280\" x2=\"640\" y2=\"280\" stroke=\"#1E3A8A\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><line x1=\"430\" y1=\"280\" x2=\"380\" y2=\"320\" stroke=\"#1E3A8A\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><line x1=\"430\" y1=\"280\" x2=\"510\" y2=\"110\" stroke=\"#1E3A8A\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><line x1=\"510\" y1=\"110\" x2=\"510\" y2=\"300\" stroke=\"#DC2626\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/></g>\n<g id=\"ukuran-besar\"><text id=\"alas-besar\" x=\"510\" y=\"376\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Alas 6 m × 6 m</text><text id=\"tinggi-besar\" x=\"510\" y=\"410\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Tinggi 5 m</text></g>\n</svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Seluruh ruang di dalam tenda dapat dipakai peserta. Setiap peserta memerlukan ruang 4 m³. Banyak peserta dalam satu tenda tidak boleh melebihi ruang yang tersedia."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Daeng Rani menyewa 2 tenda besar dan 3 tenda kecil untuk rombongannya. Setiap tenda diisi peserta sebanyak mungkin sesuai ruang yang tersedia. Bagaimana kapasitas tenda yang disewa Daeng Rani?"
+   }
+  ],
+  "pertanyaan": "Pilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Volume satu tenda kecil adalah 48 m³."
+   },
+   {
+    "huruf": "B",
+    "teks": "Volume satu tenda besar adalah 60 m³."
+   },
+   {
+    "huruf": "C",
+    "teks": "Satu tenda kecil dan satu tenda besar bersama dapat menampung 20 peserta."
+   },
+   {
+    "huruf": "D",
+    "teks": "Seluruh tenda yang disewa Daeng Rani dapat menampung 42 peserta."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Limas, ruang peserta",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Tenda berbentuk limas dengan alas persegi. Jadi kita pakai rumus volume limas.",
+      "tanda": [
+       {
+        "kutip": "Tenda berbentuk limas dengan alas persegi",
+        "alat": "stabilo",
+        "label": "LIMAS ALAS PERSEGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap peserta memerlukan empat meter kubik. Banyak peserta tidak boleh melebihi ruang tenda.",
+      "tanda": [
+       {
+        "kutip": "Setiap peserta memerlukan ruang 4 m³",
+        "alat": "lingkar",
+        "label": "RUANG PESERTA"
+       },
+       {
+        "kutip": "tidak boleh melebihi ruang yang tersedia",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tiap peserta = 4 m³",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 m³"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Daeng Rani menyewa dua tenda besar dan tiga tenda kecil.",
+      "tanda": [
+       {
+        "kutip": "2 tenda besar dan 3 tenda kecil",
+        "alat": "stabilo",
+        "label": "TENDA DISEWA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "disewa: 2 besar + 3 kecil",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 tenda besar"
+         },
+         {
+          "angka": "3",
+          "kutip": "3 tenda kecil"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jawaban benarnya lebih dari satu, jadi keempat opsi kita cek semua.",
+      "tanda": [
+       {
+        "kutip": "Jawaban benar lebih dari satu.",
+        "alat": "garis",
+        "label": "CEK SEMUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume tenda kecil",
+    "langkah": "Hitung",
+    "ringkas": "Rumus volume limas",
+    "narasi": "Kita hitung volume tenda kecil.",
+    "butir": [
+     {
+      "narasi": "Alas tenda berbentuk persegi dengan sisi empat meter. Tingginya tiga meter.",
+      "tanda": [
+       {
+        "svg": "alas-kecil",
+        "alat": "lingkar",
+        "label": "SISI ALAS"
+       },
+       {
+        "svg": "tinggi-kecil",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi alas = 4 ; tinggi = 3",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "alas-kecil"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-kecil"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 4,
+       "t": 3,
+       "satuan": "m",
+       "nama": "Tenda kecil"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: berapa volume tenda kecil?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V kecil = … ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 4,
+       "t": 3,
+       "satuan": "m",
+       "nama": "Tenda kecil"
+      }
+     },
+     {
+      "narasi": "Rumus volume limas: satu per tiga kali luas alas kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = 1/3 × L alas × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 4,
+       "t": 3,
+       "satuan": "m",
+       "nama": "Tenda kecil"
+      }
+     },
+     {
+      "narasi": "Langkah satu: luas alas persegi sama dengan sisi kali sisi. Empat kali empat sama dengan enam belas.",
+      "tulis": [
+       {
+        "label": "① Luas alas",
+        "teks": "4 × 4 = 16",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: masukkan angkanya ke rumus. Luas alas enam belas, tinggi tiga.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "V = 1/3 × 16 × 3",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: enam belas kali tiga sama dengan empat puluh delapan.",
+      "tulis": [
+       {
+        "label": "③ Kali tinggi",
+        "teks": "16 × 3 = 48",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "48",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: bagi tiga. Empat puluh delapan dibagi tiga sama dengan enam belas.",
+      "tulis": [
+       {
+        "label": "④ Bagi tiga",
+        "teks": "48 : 3 = 16",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume tenda kecil enam belas meter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V kecil = 16 m³",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 4,
+       "t": 3,
+       "satuan": "m",
+       "nama": "Tenda kecil",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume tenda besar",
+    "langkah": "Hitung",
+    "ringkas": "Rumus volume limas",
+    "narasi": "Kita hitung volume tenda besar.",
+    "butir": [
+     {
+      "narasi": "Alas tenda berbentuk persegi dengan sisi enam meter. Tingginya lima meter.",
+      "tanda": [
+       {
+        "svg": "alas-besar",
+        "alat": "lingkar",
+        "label": "SISI ALAS"
+       },
+       {
+        "svg": "tinggi-besar",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi alas = 6 ; tinggi = 5",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "alas-besar"
+         },
+         {
+          "angka": "5",
+          "svg": "tinggi-besar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 5,
+       "satuan": "m",
+       "nama": "Tenda besar",
+       "warna": "#3B82F6"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: berapa volume tenda besar?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V besar = … ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 5,
+       "satuan": "m",
+       "nama": "Tenda besar",
+       "warna": "#3B82F6"
+      }
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = 1/3 × L alas × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 5,
+       "satuan": "m",
+       "nama": "Tenda besar",
+       "warna": "#3B82F6"
+      }
+     },
+     {
+      "narasi": "Langkah satu: luas alas persegi sama dengan sisi kali sisi. Enam kali enam sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "① Luas alas",
+        "teks": "6 × 6 = 36",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: masukkan angkanya ke rumus. Luas alas tiga puluh enam, tinggi lima.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "V = 1/3 × 36 × 5",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tiga puluh enam kali lima sama dengan seratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "③ Kali tinggi",
+        "teks": "36 × 5 = 180",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "180",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: bagi tiga. Seratus delapan puluh dibagi tiga sama dengan enam puluh.",
+      "tulis": [
+       {
+        "label": "④ Bagi tiga",
+        "teks": "180 : 3 = 60",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume tenda besar enam puluh meter kubik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V besar = 60 m³",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "limas",
+       "s": 6,
+       "t": 5,
+       "satuan": "m",
+       "nama": "Tenda besar",
+       "warna": "#3B82F6",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kapasitas tenda",
+    "langkah": "Hitung",
+    "ringkas": "Volume dibagi ruang",
+    "narasi": "Sekarang kita ubah volume menjadi kapasitas peserta.",
+    "butir": [
+     {
+      "narasi": "Setiap peserta memerlukan empat meter kubik.",
+      "tanda": [
+       {
+        "kutip": "Setiap peserta memerlukan ruang 4 m³",
+        "alat": "stabilo",
+        "label": "RUANG PESERTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, volume tenda kecil enam belas dan tenda besar enam puluh meter kubik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "V kecil = 16 ; V besar = 60 ; tiap peserta = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 m³"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "16",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: tiap tenda menampung berapa peserta?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kapasitas kecil dan besar = … peserta ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tenda kecil: enam belas dibagi empat sama dengan empat peserta.",
+      "tulis": [
+       {
+        "label": "① Tenda kecil",
+        "teks": "16 : 4 = 4",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tenda besar: enam puluh dibagi empat sama dengan lima belas peserta.",
+      "tulis": [
+       {
+        "label": "② Tenda besar",
+        "teks": "60 : 4 = 15",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d2"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tenda kecil menampung empat peserta, dan tenda besar lima belas peserta.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kecil 4 peserta ; besar 15 peserta",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "15",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Volume tenda kecil",
+    "narasi": "Opsi A: volume satu tenda kecil adalah empat puluh delapan meter kubik.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah volume tenda kecil empat puluh delapan meter kubik?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, volume tenda kecil enam belas meter kubik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "V kecil = 16",
+        "hasil": {
+         "angka": "16",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A bilang empat puluh delapan. Kita cocokkan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V kecil = 48 ?",
+        "dari": [
+         {
+          "angka": "48",
+          "kutip": "48 m³"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Enam belas tidak sama dengan empat puluh delapan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "16 ≠ 48 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "d1"
+         },
+         {
+          "angka": "48",
+          "kutip": "48 m³"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Angka empat puluh delapan itu volume balok, karena lupa mengalikan satu per tiga. Opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "yang benar 16 m³"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Volume tenda besar",
+    "narasi": "Opsi B: volume satu tenda besar adalah enam puluh meter kubik.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah volume tenda besar enam puluh meter kubik?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, volume tenda besar enam puluh meter kubik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "V besar = 60",
+        "hasil": {
+         "angka": "60",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B juga bilang enam puluh. Kita cocokkan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V besar = 60 ?",
+        "dari": [
+         {
+          "angka": "60",
+          "kutip": "60 m³"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sama persis. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "1/3 × 36 × 5 = 60"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "60 = 60 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         },
+         {
+          "angka": "60",
+          "kutip": "60 m³"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Satu kecil, satu besar",
+    "narasi": "Opsi C: satu tenda kecil dan satu tenda besar bersama dapat menampung dua puluh peserta.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa peserta yang muat di satu tenda kecil dan satu tenda besar?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, tenda kecil menampung empat peserta dan tenda besar lima belas peserta.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kecil = 4 ; besar = 15",
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C bilang jumlahnya dua puluh peserta.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kecil + besar = 20 ?",
+        "dari": [
+         {
+          "angka": "20",
+          "kutip": "20 peserta"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Empat ditambah lima belas sama dengan sembilan belas.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "4 + 15 = 19",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "15",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "19",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan belas bukan dua puluh. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4 + 15 = 19"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "19 ≠ 20 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "19",
+          "hasil": "h1"
+         },
+         {
+          "angka": "20",
+          "kutip": "20 peserta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Seluruh tenda disewa",
+    "narasi": "Opsi D: seluruh tenda yang disewa Daeng Rani dapat menampung empat puluh dua peserta.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa peserta yang muat di dua tenda besar dan tiga tenda kecil?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Data ini masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kapasitas kecil = 4 ; besar = 15",
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Daeng Rani menyewa dua tenda besar dan tiga tenda kecil.",
+      "tulis": [
+       {
+        "teks": "disewa: besar = 2 ; kecil = 3",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 tenda besar"
+         },
+         {
+          "angka": "3",
+          "kutip": "3 tenda kecil"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D bilang seluruhnya menampung empat puluh dua peserta.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jumlah peserta = 42 ?",
+        "dari": [
+         {
+          "angka": "42",
+          "kutip": "42 peserta"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua tenda besar. Dua kali lima belas sama dengan tiga puluh peserta.",
+      "tulis": [
+       {
+        "label": "① Dua besar",
+        "teks": "2 × 15 = 30",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d3"
+         },
+         {
+          "angka": "15",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tiga tenda kecil. Tiga kali empat sama dengan dua belas peserta.",
+      "tulis": [
+       {
+        "label": "② Tiga kecil",
+        "teks": "3 × 4 = 12",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d4"
+         },
+         {
+          "angka": "4",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tiga puluh ditambah dua belas sama dengan empat puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "30 + 12 = 42",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h1"
+         },
+         {
+          "angka": "12",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "42",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh dua sama dengan empat puluh dua. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "30 + 12 = 42"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "42 = 42 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "h3"
+         },
+         {
+          "angka": "42",
+          "kutip": "42 peserta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa satu per tiga",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang lupa mengalikan dengan satu per tiga, sehingga volume limas dikira sama dengan volume balok.",
+      "tulis": [
+       {
+        "teks": "✗ 4 × 4 × 3 = 48 (itu volume balok)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 1/3 × 4 × 4 × 3 = 16",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Volume limas, lalu kapasitas",
+    "narasi": "Jadi jawabannya opsi B dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume limas. Tipsnya, hitung volume tiap tenda dulu, lalu bagi dengan ruang tiap peserta untuk mendapat kapasitas.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan D",
+        "warna": "biru"
+       },
+       "Konsep: volume limas",
+       {
+        "teks": "Tips: kapasitas = volume : 4",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-PLSV-1",
+ "materi": "ALJ-PLSV",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Persamaan Linear",
+ "sub": "menjaga keseimbangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Persamaan Linear"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Persamaan itu seperti timbangan yang seimbang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Apa yang dilakukan di kiri, lakukan juga di kanan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: tentukan nilai x."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "5x − 4 = 2x + 8"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Persamaan linear",
+    "langkah": "Mulai",
+    "ringkas": "Seperti timbangan",
+    "narasi": "Berapa berat satu kotak x? Yuk kita timbang.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Kiri dan kanan tetap sama",
+    "narasi": "Bayangkan sebuah timbangan.",
+    "butir": [
+     {
+      "narasi": "Kiri ada dua x dan tiga. Kanan sebelas. Timbangannya seimbang.",
+      "tulis": [
+       {
+        "teks": "2x + 3 = 11"
+       }
+      ],
+      "gerak": {
+       "bentuk": "timbang",
+       "kiri": [
+        2,
+        3
+       ],
+       "kanan": [
+        0,
+        11
+       ]
+      }
+     },
+     {
+      "narasi": "Ambil tiga dari kiri. Supaya tetap seimbang, ambil tiga juga dari kanan.",
+      "tulis": [
+       {
+        "teks": "2x = 8"
+       }
+      ],
+      "gerak": {
+       "bentuk": "timbang",
+       "kiri": [
+        2,
+        3
+       ],
+       "kanan": [
+        0,
+        11
+       ],
+       "ambil": [
+        0,
+        3
+       ]
+      }
+     },
+     {
+      "narasi": "Dua x beratnya delapan. Bagi dua kedua sisi, jadi satu x beratnya empat.",
+      "tanda": [
+       {
+        "kutip": "lakukan juga di kanan",
+        "alat": "stabilo",
+        "label": "KUNCI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = 4",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "timbang",
+       "kiri": [
+        2,
+        0
+       ],
+       "kanan": [
+        0,
+        8
+       ],
+       "bagi": 2,
+       "hasil": "x = 4"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "5x − 4 = 2x + 8",
+    "narasi": "Sekarang x ada di kedua sisi.",
+    "butir": [
+     {
+      "narasi": "Kurangi dua x di kedua sisi, supaya x berkumpul di kiri.",
+      "tanda": [
+       {
+        "kutip": "5x − 4 = 2x + 8",
+        "alat": "sorot",
+        "label": "SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "3x − 4 = 8",
+        "label": "① Kurangi 2x"
+       }
+      ]
+     },
+     {
+      "narasi": "Tambah empat di kedua sisi. Delapan tambah empat sama dengan dua belas.",
+      "tulis": [
+       {
+        "teks": "3x = 8 + 4 = 12",
+        "label": "② Tambah 4",
+        "hasil": {
+         "angka": "12",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi tiga. Hasilnya x sama dengan empat.",
+      "tulis": [
+       {
+        "teks": "x = 12 : 3 = 4",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "a"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cek: lima kali empat kurang empat, enam belas. Dua kali empat tambah delapan, juga enam belas.",
+      "tulis": [
+       {
+        "teks": "16 = 16 ✓",
+        "label": "Cek"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pindah ruas ganti tanda",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Negatif empat pindah ke kanan, tapi tandanya tidak diganti. Hasilnya jadi salah.",
+      "tulis": [
+       {
+        "teks": "✗ 3x = 8 − 4",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 3x = 8 + 4",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebenarnya bukan pindah. Kita menambah empat di kedua sisi.",
+      "tulis": [
+       {
+        "teks": "−4 + 4 = 0",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Kerjakan di kedua sisi",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Lakukan hal yang sama di kedua sisi, lalu cek jawabannya.",
+      "tulis": [
+       {
+        "teks": "kedua sisi harus sama",
+        "warna": "biru"
+       },
+       {
+        "teks": "cek: masukkan nilai x",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

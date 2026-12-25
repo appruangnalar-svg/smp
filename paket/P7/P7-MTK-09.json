@@ -1,0 +1,676 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-09",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Dapat dikunjungi",
+  "Tidak dapat"
+ ],
+ "kunci": [
+  "Tidak dapat",
+  "Dapat dikunjungi",
+  "Tidak dapat"
+ ],
+ "judul": "Peta Kebun Binatang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peta Kebun Binatang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Paulus dari Merauke berlibur ke kebun binatang. Peta berikut menunjukkan letak gerbang dan beberapa kandang pada bidang koordinat. Paulus berjalan menyusuri garis petak, tidak boleh miring. Ia hanya sanggup berjalan paling banyak 6 petak dari gerbang."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 680\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"680\" fill=\"#ffffff\"/><line x1=\"130\" y1=\"74\" x2=\"130\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"194\" y1=\"74\" x2=\"194\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"258\" y1=\"74\" x2=\"258\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"322\" y1=\"74\" x2=\"322\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"386\" y1=\"74\" x2=\"386\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"450\" y1=\"74\" x2=\"450\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"514\" y1=\"74\" x2=\"514\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"578\" y1=\"74\" x2=\"578\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"642\" y1=\"74\" x2=\"642\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"706\" y1=\"74\" x2=\"706\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"770\" y1=\"74\" x2=\"770\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"586\" x2=\"770\" y2=\"586\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"522\" x2=\"770\" y2=\"522\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"458\" x2=\"770\" y2=\"458\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"394\" x2=\"770\" y2=\"394\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"330\" x2=\"770\" y2=\"330\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"266\" x2=\"770\" y2=\"266\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"202\" x2=\"770\" y2=\"202\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"138\" x2=\"770\" y2=\"138\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"130\" y1=\"74\" x2=\"770\" y2=\"74\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line id=\"sumbu-x\" x1=\"110\" y1=\"330\" x2=\"790\" y2=\"330\" stroke=\"#222\" stroke-width=\"4\"/><line id=\"sumbu-y\" x1=\"450\" y1=\"54\" x2=\"450\" y2=\"606\" stroke=\"#222\" stroke-width=\"4\"/><text id=\"nama-x\" x=\"800\" y=\"339\" fill=\"#222\">x</text><text id=\"nama-y\" x=\"464\" y=\"48\" fill=\"#222\">y</text><text id=\"label-x--5\" x=\"130\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">−5</text><text id=\"label-x--4\" x=\"194\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">−4</text><text id=\"label-x--3\" x=\"258\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">−3</text><text id=\"label-x--2\" x=\"322\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">−2</text><text id=\"label-x--1\" x=\"386\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">−1</text><text id=\"label-x-1\" x=\"514\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">1</text><text id=\"label-x-2\" x=\"578\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">2</text><text id=\"label-x-3\" x=\"642\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">3</text><text id=\"label-x-4\" x=\"706\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">4</text><text id=\"label-x-5\" x=\"770\" y=\"366\" text-anchor=\"middle\" fill=\"#222\">5</text><text id=\"label-y--4\" x=\"438\" y=\"595\" text-anchor=\"end\" fill=\"#222\">−4</text><text id=\"label-y--3\" x=\"438\" y=\"531\" text-anchor=\"end\" fill=\"#222\">−3</text><text id=\"label-y--2\" x=\"438\" y=\"467\" text-anchor=\"end\" fill=\"#222\">−2</text><text id=\"label-y--1\" x=\"438\" y=\"403\" text-anchor=\"end\" fill=\"#222\">−1</text><text id=\"label-y-1\" x=\"438\" y=\"275\" text-anchor=\"end\" fill=\"#222\">1</text><text id=\"label-y-2\" x=\"438\" y=\"211\" text-anchor=\"end\" fill=\"#222\">2</text><text id=\"label-y-3\" x=\"438\" y=\"147\" text-anchor=\"end\" fill=\"#222\">3</text><text id=\"label-y-4\" x=\"438\" y=\"83\" text-anchor=\"end\" fill=\"#222\">4</text><text id=\"label-0\" x=\"438\" y=\"366\" text-anchor=\"end\" fill=\"#222\">0</text><circle id=\"petak-2-4\" cx=\"578\" cy=\"74\" r=\"12\" fill=\"none\"/><circle id=\"kasuari\" cx=\"706\" cy=\"202\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><text id=\"nama-kasuari\" x=\"706\" y=\"182\" text-anchor=\"middle\" fill=\"#222\">Kasuari</text><circle id=\"cenderawasih\" cx=\"258\" cy=\"458\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><text id=\"nama-cenderawasih\" x=\"258\" y=\"438\" text-anchor=\"middle\" fill=\"#222\">Cenderawasih</text><circle id=\"buaya\" cx=\"706\" cy=\"522\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><text id=\"nama-buaya\" x=\"706\" y=\"502\" text-anchor=\"middle\" fill=\"#222\">Buaya</text><circle id=\"kanguru\" cx=\"322\" cy=\"138\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><text id=\"nama-kanguru\" x=\"322\" y=\"118\" text-anchor=\"middle\" fill=\"#222\">Kanguru</text><circle id=\"gerbang\" cx=\"450\" cy=\"330\" r=\"11\" fill=\"#1f7a3d\" stroke=\"#ffffff\" stroke-width=\"2\"/><text id=\"nama-gerbang\" x=\"468\" y=\"316\" fill=\"#1f7a3d\">Gerbang</text></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Tentukan apakah kandang yang dituju Paulus pada setiap rencana berikut Dapat dikunjungi atau Tidak dapat!",
+  "pernyataan": [
+   "Paulus berjalan ke titik (2, 4) untuk mengunjungi kandang kasuari.",
+   "Dari gerbang, Paulus berjalan 3 petak ke kiri, lalu 2 petak ke bawah untuk mengunjungi kandang cenderawasih.",
+   "Paulus berjalan ke titik (4, −3) untuk mengunjungi kandang buaya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syarat dan peta",
+    "langkah": "Pahami",
+    "ringkas": "Dua syarat untuk dikunjungi",
+    "narasi": "Kita lihat dulu aturan perjalanan Paulus.",
+    "butir": [
+     {
+      "narasi": "Paulus berjalan menyusuri garis petak dari gerbang. Ia tidak boleh berjalan miring.",
+      "tanda": [
+       {
+        "kutip": "tidak boleh miring",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Paulus juga hanya sanggup berjalan paling banyak enam petak dari gerbang.",
+      "tanda": [
+       {
+        "kutip": "paling banyak 6 petak",
+        "alat": "garis",
+        "label": "BATAS JALAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Gerbang berada di titik pusat. Angka pertama pada titik menunjukkan geser ke kanan atau kiri.",
+      "tulis": [
+       "titik (x, y) : x = kanan (+) / kiri (−)"
+      ],
+      "tanda": [
+       {
+        "svg": "gerbang",
+        "alat": "lingkar",
+        "label": "GERBANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Angka kedua menunjukkan naik atau turun.",
+      "tulis": [
+       "y = atas (+) / bawah (−)"
+      ]
+     },
+     {
+      "narasi": "Rencana dapat dikunjungi jika dua syarat terpenuhi."
+     },
+     {
+      "narasi": "Kandangnya ada di titik itu, dan jalannya paling banyak enam petak.",
+      "tulis": [
+       {
+        "teks": "DAPAT = kandang ada di titik itu + jalan ≤ 6 petak",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "paling banyak 6 petak"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jika salah satu gagal, rencana tidak dapat.",
+      "tulis": [
+       "TIDAK DAPAT = salah satu syarat gagal"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Rencana 1",
+    "langkah": "P1",
+    "ringkas": "Angka pertama dan kedua tertukar",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "narasi": "Kita periksa rencana pertama.",
+    "butir": [
+     {
+      "narasi": "Rencana satu: Paulus berjalan ke titik dengan angka pertama dua dan angka kedua empat untuk melihat kasuari.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "RENCANA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek, apakah kasuari ada di titik itu."
+     },
+     {
+      "narasi": "Kita cari titik itu di peta. Dari gerbang, geser dua ke kanan, lalu naik empat. Tidak ada kandang di sana.",
+      "tanda": [
+       {
+        "svg": "petak-2-4",
+        "alat": "lingkar",
+        "label": "KOSONG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "rencana = (2, 4)",
+        "dari": [
+         {
+          "angka": "(2, 4)",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": {
+         "angka": "(2, 4)",
+         "id": "a1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang cari kasuari. Kandang kasuari ada di titik dengan angka pertama empat dan angka kedua dua.",
+      "tanda": [
+       {
+        "svg": "kasuari",
+        "alat": "lingkar",
+        "label": "KASUARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kasuari = (4, 2)",
+        "dari": [
+         {
+          "angka": "(4, 2)",
+          "svg": "kasuari"
+         }
+        ],
+        "hasil": {
+         "angka": "(4, 2)",
+         "id": "a2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: apakah titik rencana sama dengan titik kasuari?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "titik rencana = titik kasuari ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bandingkan kedua titik. Angka pertama dan kedua tertukar, jadi titiknya berbeda.",
+      "tulis": [
+       {
+        "label": "① Banding",
+        "teks": "(2, 4) ≠ (4, 2)",
+        "dari": [
+         {
+          "angka": "(2, 4)",
+          "hasil": "a1"
+         },
+         {
+          "angka": "(4, 2)",
+          "hasil": "a2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Karena tertukar, Paulus tidak menemukan kasuari di titik rencananya. Rencana satu tidak dapat dikunjungi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak dapat",
+        "catatan": "angka pertama dan kedua tertukar"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kandang tidak di titik rencana → Tidak dapat",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Rencana 2",
+    "langkah": "P2",
+    "ringkas": "Titik tiba dan panjang jalan",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "narasi": "Sekarang rencana kedua.",
+    "butir": [
+     {
+      "narasi": "Rencana dua: dari gerbang, Paulus berjalan tiga petak ke kiri, lalu dua petak ke bawah untuk melihat cenderawasih.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "RENCANA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek titik tiba dan panjang jalannya."
+     },
+     {
+      "narasi": "Mulai dari gerbang. Pertama, ke kiri tiga petak.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "ke kiri = 3 petak",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "3 petak ke kiri"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "k",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu ke bawah dua petak.",
+      "tulis": [
+       {
+        "teks": "ke bawah = 2 petak",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 petak ke bawah"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "b",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: di titik mana Paulus tiba, dan berapa petak yang ia lalui?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "titik tiba dan total petak = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Ke kiri berarti angka pertama berkurang. Nol dikurangi tiga sama dengan minus tiga.",
+      "tulis": [
+       {
+        "label": "① Mendatar",
+        "teks": "0 − 3 = −3",
+        "dari": [
+         {
+          "angka": "0",
+          "svg": "gerbang"
+         },
+         {
+          "angka": "3",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "−3",
+         "id": "x1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ke bawah berarti angka kedua berkurang. Nol dikurangi dua sama dengan minus dua. Titik tibanya ada kandang cenderawasih.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "gerbang",
+        "ke": "cenderawasih",
+        "maju": "kiri 3 petak",
+        "naik": "bawah 2 petak"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Tegak",
+        "teks": "0 − 2 = −2",
+        "dari": [
+         {
+          "angka": "0",
+          "svg": "gerbang"
+         },
+         {
+          "angka": "2",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "−2",
+         "id": "y1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang hitung petak yang dilalui. Tiga ditambah dua sama dengan lima.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "3 + 2 = 5",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "k"
+         },
+         {
+          "angka": "2",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "j"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kandang cenderawasih memang ada di titik tiba. Lima petak tidak lebih dari enam. Rencana dua dapat dikunjungi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Dapat dikunjungi",
+        "catatan": "ada kandang, 5 petak"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tiba di cenderawasih ; 5 ≤ 6 → Dapat",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "j"
+         },
+         {
+          "angka": "6",
+          "kutip": "paling banyak 6 petak"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Rencana 3",
+    "langkah": "P3",
+    "ringkas": "Kandang ada, jalan terlalu jauh",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "narasi": "Terakhir, rencana ketiga.",
+    "butir": [
+     {
+      "narasi": "Rencana tiga: Paulus berjalan ke titik dengan angka pertama empat dan angka kedua minus tiga untuk melihat buaya.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "RENCANA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek, apakah kandang buaya ada di sana, dan apakah jalannya cukup."
+     },
+     {
+      "narasi": "Dari gerbang, ke kanan empat petak. Kandang buaya memang ada di titik itu.",
+      "tanda": [
+       {
+        "svg": "buaya",
+        "alat": "lingkar",
+        "label": "BUAYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "ke kanan = 4 petak",
+        "dari": [
+         {
+          "angka": "4",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "r",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Angka kedua negatif, jadi arahnya ke bawah, sebanyak tiga petak.",
+      "tulis": [
+       {
+        "teks": "ke bawah = 3 petak",
+        "dari": [
+         {
+          "angka": "3",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "w",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa petak yang Paulus lalui?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "total petak = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahkan petak yang dilalui. Empat ditambah tiga sama dengan tujuh.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "gerbang",
+        "ke": "buaya",
+        "maju": "kanan 4 petak",
+        "naik": "bawah 3 petak"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "4 + 3 = 7",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "r"
+         },
+         {
+          "angka": "3",
+          "hasil": "w"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "m"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Batas jalan Paulus adalah enam petak. Tujuh lebih dari enam.",
+      "tanda": [
+       {
+        "kutip": "paling banyak 6 petak",
+        "alat": "garis",
+        "label": "BATAS JALAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Banding",
+        "teks": "7 > 6",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "m"
+         },
+         {
+          "angka": "6",
+          "kutip": "paling banyak 6 petak"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Walaupun kandang buaya ada di sana, jalannya melebihi batas. Syarat kedua gagal, jadi rencana tiga tidak dapat dikunjungi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak dapat",
+        "catatan": "7 petak, melebihi 6"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jalan melebihi batas → Tidak dapat",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tukar angka dan jalan miring",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menukar angka pertama dan angka kedua. Titik dua, empat bukan titik empat, dua.",
+      "tulis": [
+       {
+        "teks": "✗ (2, 4) = (4, 2)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "(2, 4)",
+          "pernyataan": 1
+         },
+         {
+          "angka": "(4, 2)",
+          "svg": "kasuari"
+         }
+        ]
+       },
+       {
+        "teks": "✓ angka pertama = kanan/kiri, kedua = atas/bawah",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menghitung jalan miring. Garis lurus dari gerbang ke buaya memang lima petak, tetapi Paulus tidak boleh berjalan miring.",
+      "tulis": [
+       {
+        "teks": "✗ miring = 5 petak ≤ 6",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "paling banyak 6 petak"
+         }
+        ]
+       },
+       {
+        "teks": "✓ menyusuri garis: 4 + 3 = 7 petak > 6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "pernyataan": 3
+         },
+         {
+          "angka": "3",
+          "pernyataan": 3
+         },
+         {
+          "angka": "6",
+          "kutip": "paling banyak 6 petak"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tidak, Dapat, Tidak",
+    "narasi": "Jadi jawabannya: rencana satu tidak dapat, rencana dua dapat dikunjungi, dan rencana tiga tidak dapat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya letak titik pada koordinat Kartesius. Tipsnya, baca angka pertama dulu, lalu angka kedua, kemudian hitung petak yang dilalui.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak dapat · Dapat dikunjungi · Tidak dapat",
+        "warna": "biru"
+       },
+       "Konsep: titik (x, y) pada koordinat Kartesius",
+       {
+        "teks": "Tips: x dulu (kanan/kiri), lalu y (atas/bawah)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

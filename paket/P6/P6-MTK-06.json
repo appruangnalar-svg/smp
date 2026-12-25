@@ -1,0 +1,590 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-06",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Sifat Komutatif dan Asosiatif",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Variabel pada bentuk aljabar dapat diganti dengan bilangan apa saja."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+  "pernyataan": [
+   "7a − 3b = 3b − 7a untuk setiap nilai a dan b.",
+   "5x + 2y = 2y + 5x untuk setiap nilai x dan y.",
+   "(3m × 4) × n = 3m × (4 × n) untuk setiap nilai m dan n."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Tukar urutan atau kelompok",
+    "narasi": "Kita kenali dulu istilah dalam soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, arti labelnya. Benar artinya pernyataan berlaku untuk semua nilai variabel. Salah artinya ada nilai yang membuatnya tidak sama.",
+      "tulis": [
+       "BENAR = berlaku untuk semua nilai",
+       "SALAH = ada nilai yang tidak cocok"
+      ]
+     },
+     {
+      "narasi": "Pada tujuh a, bilangan tujuh disebut koefisien dan huruf a disebut variabel.",
+      "tanda": [
+       {
+        "kutip": "7a",
+        "alat": "stabilo",
+        "label": "SUKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap bagian yang dipisah tanda tambah atau kurang disebut suku.",
+      "tanda": [
+       {
+        "kutip": "3b",
+        "alat": "stabilo",
+        "label": "SUKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Sifat komutatif berarti urutan boleh ditukar. Sifat asosiatif berarti kelompok boleh diubah. Kata kunci soal ini adalah untuk setiap nilai.",
+      "tanda": [
+       {
+        "kutip": "untuk setiap nilai a dan b",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "Komutatif = tukar urutan",
+       "Asosiatif = ubah kelompok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Pengurangan ditukar",
+    "narasi": "Kita cek pernyataan pertama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah tujuh a dikurangi tiga b selalu sama dengan tiga b dikurangi tujuh a?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita bandingkan ruas kiri dan ruas kanan dengan satu nilai saja. Misalkan a dan b sama dengan satu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kiri = 7a − 3b",
+        "dari": [
+         {
+          "angka": "7",
+          "pernyataan": 1
+         },
+         {
+          "angka": "3",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "7",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "kanan = 3b − 7a",
+        "dari": [
+         {
+          "angka": "3",
+          "pernyataan": 1
+         },
+         {
+          "angka": "7",
+          "pernyataan": 1
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "7",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kiri = kanan ? (a = 1 ; b = 1)"
+       }
+      ]
+     },
+     {
+      "narasi": "Ruas kiri: tujuh dikurangi tiga sama dengan empat.",
+      "tanda": [
+       {
+        "kutip": "7a − 3b",
+        "alat": "garis",
+        "label": "RUAS KIRI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Ruas kiri",
+        "teks": "7 − 3 = 4",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ruas kanan: tiga dikurangi tujuh sama dengan minus empat.",
+      "tanda": [
+       {
+        "kutip": "3b − 7a",
+        "alat": "garis",
+        "label": "RUAS KANAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Ruas kanan",
+        "teks": "3 − 7 = −4",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d3"
+         },
+         {
+          "angka": "7",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "−4",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya berbeda, jadi pernyataan pertama salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "pengurangan tidak komutatif"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "4 ≠ −4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−4",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Penjumlahan ditukar",
+    "narasi": "Sekarang pernyataan kedua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah lima x ditambah dua y selalu sama dengan dua y ditambah lima x?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua ruas memuat suku yang sama, hanya urutannya ditukar. Pada penjumlahan, urutan boleh ditukar.",
+      "tanda": [
+       {
+        "kutip": "5x",
+        "alat": "stabilo",
+        "label": "SUKU"
+       },
+       {
+        "kutip": "2y",
+        "alat": "stabilo",
+        "label": "SUKU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "5x + 2y = 2y + 5x ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "pernyataan": 2
+         },
+         {
+          "angka": "2",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, pernyataan kedua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "komutatif penjumlahan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Kelompok perkalian diubah",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah hasil kali tiga m dan empat, lalu dikali n, sama dengan tiga m dikali hasil kali empat dan n?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita hitung ruas kiri dan ruas kanan, lalu kita bandingkan.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kiri = (3m × 4) × n",
+        "dari": [
+         {
+          "angka": "3m",
+          "pernyataan": 3
+         },
+         {
+          "angka": "4",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3m",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "kanan = 3m × (4 × n)",
+        "dari": [
+         {
+          "angka": "3m",
+          "pernyataan": 3
+         },
+         {
+          "angka": "4",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3m",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kiri = kanan ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Hitung ruas kiri dulu. Tiga m dikali empat sama dengan dua belas m.",
+      "tanda": [
+       {
+        "kutip": "(3m × 4) × n",
+        "alat": "garis",
+        "label": "RUAS KIRI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Kiri",
+        "teks": "3m × 4 = 12m",
+        "dari": [
+         {
+          "angka": "3m",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "12m",
+         "id": "k1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dua belas m dikali n sama dengan dua belas mn.",
+      "tulis": [
+       {
+        "label": "② Kiri",
+        "teks": "12m × n = 12mn",
+        "dari": [
+         {
+          "angka": "12m",
+          "hasil": "k1"
+         }
+        ],
+        "hasil": {
+         "angka": "12mn",
+         "id": "k2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang ruas kanan. Empat dikali n sama dengan empat n.",
+      "tanda": [
+       {
+        "kutip": "3m × (4 × n)",
+        "alat": "garis",
+        "label": "RUAS KANAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Kanan",
+        "teks": "4 × n = 4n",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "4n",
+         "id": "k3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu tiga m dikali empat n sama dengan dua belas mn.",
+      "tulis": [
+       {
+        "label": "④ Kanan",
+        "teks": "3m × 4n = 12mn",
+        "dari": [
+         {
+          "angka": "3m",
+          "hasil": "d3"
+         },
+         {
+          "angka": "4n",
+          "hasil": "k3"
+         }
+        ],
+        "hasil": {
+         "angka": "12mn",
+         "id": "k4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua ruas sama. Jadi, pernyataan ketiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "asosiatif perkalian"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "12mn = 12mn ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12mn",
+          "hasil": "k2"
+         },
+         {
+          "angka": "12mn",
+          "hasil": "k4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tidak semua operasi komutatif",
+    "narasi": "Jangan menganggap semua operasi boleh ditukar.",
+    "butir": [
+     {
+      "narasi": "Penjumlahan dan perkalian boleh ditukar urutannya. Pengurangan tidak boleh.",
+      "tulis": [
+       {
+        "teks": "a + b = b + a ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "a × b = b × a ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "a − b ≠ b − a ✗",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Benar, Benar",
+    "narasi": "Jadi jawabannya salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sifat komutatif dan asosiatif. Tipsnya, bila ragu, coba satu nilai variabel.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah · Benar · Benar",
+        "warna": "biru"
+       },
+       "Konsep: komutatif dan asosiatif",
+       {
+        "teks": "Tips: coba satu nilai variabel",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

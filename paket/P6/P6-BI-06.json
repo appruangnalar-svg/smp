@@ -1,0 +1,359 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-06",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 6,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Memprediksi kemungkinan peristiwa jika ada perubahan/penghapusan informasi dalam teks",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Membuat Lubang Biopori",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membuat Lubang Biopori"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lubang resapan biopori membantu air hujan meresap ke dalam tanah. Lubang ini juga mengurangi genangan air di sekitar rumah. Selain itu, sampah dapur dapat diolah menjadi kompos di dalamnya. Cara ini mudah dan murah. Siapa saja dapat melakukannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siapkan bor biopori, cangkul kecil, penutup berlubang, dan sampah organik, seperti sisa sayur dan daun kering. Pilih tempat yang tanahnya terbuka, misalnya di sekitar pohon atau di halaman yang sering tergenang. Jangan membuat lubang di tanah yang tertutup beton atau semen."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ikuti langkah berikut. Pertama, bersihkan permukaan tanah dari rumput dan batu dengan cangkul. Kedua, putar bor ke dalam tanah sampai lubang berdiameter sepuluh sentimeter dan sedalam sekitar seratus sentimeter. Ketiga, angkat bor dan keluarkan tanah yang menempel pada bor. Keempat, isi lubang dengan sampah organik sampai penuh. Kelima, pasang penutup berlubang di mulut lubang agar air tetap dapat masuk. Jika membuat lebih dari satu lubang, beri jarak antarlubang lima puluh sampai seratus sentimeter."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 620' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><g id='infografis'><text id='info-judul' x='450' y='48' font-size='32' font-weight='bold' text-anchor='middle' fill='#1b4d2e'>Langkah Membuat Lubang Biopori</text><g id='langkah-1'><rect x='40' y='70' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='109' r='28' fill='#2e7d32'/><text x='92' y='119' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>1</text><text x='140' y='119' font-size='27' fill='#111111'>Bersihkan tanah dari rumput dan batu</text></g><g id='langkah-2'><rect x='40' y='158' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='197' r='28' fill='#2e7d32'/><text x='92' y='207' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>2</text><text x='140' y='207' font-size='27' fill='#111111'>Bor tanah: diameter 10 cm, dalam sekitar 100 cm</text></g><g id='langkah-3'><rect x='40' y='246' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='285' r='28' fill='#2e7d32'/><text x='92' y='295' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>3</text><text x='140' y='295' font-size='27' fill='#111111'>Angkat bor dan keluarkan tanahnya</text></g><g id='langkah-4'><rect x='40' y='334' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='373' r='28' fill='#2e7d32'/><text x='92' y='383' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>4</text><text x='140' y='383' font-size='27' fill='#111111'>Isi lubang dengan sampah organik</text></g><g id='langkah-5'><rect x='40' y='422' width='820' height='78' rx='14' fill='#eaf5ec' stroke='#2e7d32' stroke-width='3'/><circle cx='92' cy='461' r='28' fill='#2e7d32'/><text x='92' y='471' font-size='30' font-weight='bold' text-anchor='middle' fill='#ffffff'>5</text><text x='140' y='471' font-size='27' fill='#111111'>Pasang penutup berlubang di mulut lubang</text></g><text id='catatan-jarak' x='40' y='560' font-size='26' fill='#111111'>Jarak antarlubang: 50–100 cm</text><text id='catatan-tambah' x='40' y='600' font-size='26' fill='#111111'>Tambah sampah organik bila sudah menyusut</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sampah organik perlu ditambah bila sudah menyusut. Sampah itu dimakan cacing dan makhluk tanah lain sehingga terbentuk pori-pori yang memudahkan air meresap. Beberapa bulan kemudian, sampah berubah menjadi kompos yang dapat diambil untuk pupuk tanaman. Kompos yang matang berwarna gelap dan berbau seperti tanah. Jangan memasukkan plastik atau kaleng karena keduanya tidak dapat terurai."
+   }
+  ],
+  "pertanyaan": "Jika langkah memasukkan sampah organik ke dalam lubang dihilangkan dari prosedur, akibat yang paling mungkin terjadi adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Air hujan sama sekali tidak dapat masuk ke dalam lubang."
+   },
+   {
+    "huruf": "B",
+    "teks": "Kompos dan pori-pori baru tidak terbentuk sehingga daya resap tidak bertambah."
+   },
+   {
+    "huruf": "C",
+    "teks": "Cacing dan makhluk tanah lain tetap membuat banyak pori-pori di sekitar lubang."
+   },
+   {
+    "huruf": "D",
+    "teks": "Kompos tetap terbentuk, tetapi prosesnya lebih lambat."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Telusuri akibat penghapusan",
+    "langkah": "Pahami",
+    "ringkas": "Apa yang bergantung pada sampah?",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal ini meminta kita memperkirakan akibat bila satu langkah dihapus, yaitu memasukkan sampah organik ke dalam lubang.",
+      "tanda": [
+       {
+        "kutip": "Keempat, isi lubang dengan sampah organik sampai penuh.",
+        "alat": "stabilo",
+        "label": "LANGKAH DIHAPUS"
+       },
+       {
+        "svg": "langkah-4",
+        "alat": "sorot",
+        "label": "LANGKAH EMPAT"
+       }
+      ],
+      "tulis": [
+       "Langkah ④ dihapus: tanpa sampah organik"
+      ]
+     },
+     {
+      "narasi": "Kita telusuri dulu apa saja yang bergantung pada sampah organik menurut bacaan."
+     },
+     {
+      "narasi": "Sampah dimakan makhluk tanah sehingga terbentuk pori-pori, dan sampah berubah menjadi kompos.",
+      "tulis": [
+       "sampah → dimakan makhluk tanah → pori-pori",
+       "sampah → kompos"
+      ],
+      "tanda": [
+       {
+        "kutip": "Sampah itu dimakan cacing dan makhluk tanah lain sehingga terbentuk pori-pori yang memudahkan air meresap.",
+        "alat": "stabilo",
+        "label": "BERGANTUNG SAMPAH"
+       },
+       {
+        "kutip": "Beberapa bulan kemudian, sampah berubah menjadi kompos",
+        "alat": "stabilo",
+        "label": "BERGANTUNG SAMPAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bila sampah tidak ada, kedua hal itu ikut hilang. Sekarang kita cocokkan dengan setiap opsi.",
+      "tulis": [
+       "tanpa sampah → tanpa pori-pori baru, tanpa kompos"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A berkata air hujan sama sekali tidak dapat masuk ke lubang. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Lubang tetap terbuka dan tetap membantu air meresap. Yang hilang hanya bantuan pori-pori. Kata sama sekali terlalu mutlak.",
+      "tanda": [
+       {
+        "kutip": "Lubang resapan biopori membantu air hujan meresap ke dalam tanah.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A terlalu mutlak, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Terlalu mutlak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B berkata kompos tidak terbentuk dan pori-pori baru tidak terbentuk, sehingga daya resap tidak bertambah. Masuk akal?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Masuk akal. Pori-pori terbentuk karena sampah dimakan makhluk tanah, dan kompos berasal dari sampah yang berubah.",
+      "tanda": [
+       {
+        "kutip": "Sampah itu dimakan cacing dan makhluk tanah lain sehingga terbentuk pori-pori yang memudahkan air meresap.",
+        "alat": "stabilo",
+        "label": "SEBAB AKIBAT"
+       },
+       {
+        "kutip": "Beberapa bulan kemudian, sampah berubah menjadi kompos",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa sampah, keduanya tidak ada."
+     },
+     {
+      "narasi": "Opsi B sesuai rangkaian sebab akibat, jadi benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Pori-pori dan kompos hilang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C berkata cacing dan makhluk tanah lain tetap membuat banyak pori-pori. Mungkinkah?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Menurut teks, pori-pori terbentuk karena sampah dimakan makhluk tanah.",
+      "tanda": [
+       {
+        "kutip": "Sampah itu dimakan cacing dan makhluk tanah lain sehingga terbentuk pori-pori yang memudahkan air meresap.",
+        "alat": "stabilo",
+        "label": "SEBAB"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa sampah, tidak ada yang dimakan, jadi opsi C tidak masuk akal."
+     },
+     {
+      "narasi": "Opsi C bertentangan dengan sebabnya, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Pori-pori butuh sampah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Klaim, bukti, putusan",
+    "narasi": "Kita periksa opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D berkata kompos tetap terbentuk, tetapi lebih lambat. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kompos berasal dari sampah yang berubah. Bila sampah tidak dimasukkan, tidak ada yang berubah menjadi kompos, bukan hanya lebih lambat.",
+      "tanda": [
+       {
+        "kutip": "Beberapa bulan kemudian, sampah berubah menjadi kompos",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D tidak sesuai, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Tanpa sampah, tak ada kompos"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Mutlak dan sebab hilang",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, kata yang terlalu mutlak, seperti sama sekali. Lubang tetap ada, jadi air masih dapat masuk.",
+      "tulis": [
+       {
+        "teks": "✗ sama sekali tidak dapat masuk",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ daya resap tidak bertambah",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, akibat yang bertentangan dengan sebabnya. Tanpa sampah, makhluk tanah tidak punya makanan.",
+      "tulis": [
+       "Sebab hilang → akibat ikut hilang"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sebab hilang, akibat ikut hilang",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memprediksi akibat bila informasi dihapus. Tipsnya, telusuri apa yang bergantung pada informasi itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: prediksi akibat jika informasi dihapus",
+       {
+        "teks": "Tips: telusuri apa yang bergantung pada informasi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

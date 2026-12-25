@@ -1,0 +1,270 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-20",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 20,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyimpulkan perbedaan unsur intrinsik (watak tokoh) dalam teks",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Ekor Koko",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ekor Koko"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Koko, seekor cicak muda, bersembunyi di balik bingkai foto. Sudah dua hari ia tidak mau keluar. Ekornya putus ketika ia lolos dari terkaman kucing. “Aku jelek tanpa ekor,” gumamnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Lihat, ekorku paling panjang di rumah ini!” seru Lela dari dekat lampu. Ia berlari ke sana kemari di dinding. Ia tidak memperhatikan kucing yang sedang mengintai di bawahnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nenek Cicak merayap mendekati Koko. “Kamu tidak perlu malu,” katanya lembut. “Ekor cicak memang dapat dilepaskan saat terancam. Potongan ekor itu masih bergerak beberapa saat, sehingga pemangsa mengejarnya. Berkat ekormu, kamu selamat.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Apakah ekorku akan tumbuh lagi?” tanya Koko. “Ya, tetapi perlu waktu berminggu-minggu,” jawab Nenek Cicak. “Tubuhmu juga memerlukan banyak tenaga karena sebagian cadangan lemak tersimpan di ekor. Jadi, makanlah nyamuk yang cukup.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiba-tiba kucing itu bersiap melompat. “Lela, naik!” teriak Koko sambil keluar dari persembunyiannya. Suaranya nyaring, padahal kakinya gemetar. Lela terkejut, lalu berlari ke langit-langit. Cakar kucing hanya mengenai dinding."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Terima kasih, Koko. Tadi aku terlalu sibuk memamerkan ekorku,” kata Lela dengan malu. Malam itu, Koko tidak bersembunyi lagi. Ia berburu nyamuk bersama Lela di dekat lampu. Ekornya memang belum tumbuh, tetapi hatinya sudah ringan."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan berikut tentang perbedaan watak tokoh dalam cerita tersebut!",
+  "pernyataan": [
+   "Pada awal cerita, Koko merasa minder, sedangkan Lela suka pamer.",
+   "Nenek Cicak menasihati dengan tenang, sedangkan Lela bersikap ceroboh.",
+   "Koko tidak peduli pada keselamatan Lela, sedangkan Lela peduli pada Koko."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 20",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh. Baca dulu fabel dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali watak tokoh",
+    "langkah": "Pahami",
+    "ringkas": "Lihat ucapan dan tindakannya",
+    "narasi": "Watak terlihat dari ucapan dan tindakan tokoh.",
+    "butir": [
+     {
+      "narasi": "Kita cek dua tokoh pada setiap pernyataan. Keduanya harus cocok.",
+      "tulis": [
+       "cek tokoh 1 dan tokoh 2",
+       "dua-duanya harus cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Koko dan Lela di awal",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Koko minder, sedangkan Lela suka pamer?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Koko merasa jelek tanpa ekor. Lela berseru bahwa ekornya paling panjang.",
+      "tanda": [
+       {
+        "kutip": "Aku jelek tanpa ekor",
+        "alat": "stabilo",
+        "label": "MINDER"
+       },
+       {
+        "kutip": "ekorku paling panjang di rumah ini",
+        "alat": "stabilo",
+        "label": "PAMER"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya cocok. Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "terlihat dari ucapan mereka"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Nenek Cicak dan Lela",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nenek Cicak tenang, sedangkan Lela ceroboh?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Nenek Cicak menasihati dengan lembut. Lela berlarian tanpa memperhatikan kucing di bawahnya.",
+      "tanda": [
+       {
+        "kutip": "katanya lembut",
+        "alat": "stabilo",
+        "label": "TENANG"
+       },
+       {
+        "kutip": "Ia tidak memperhatikan kucing",
+        "alat": "stabilo",
+        "label": "CEROBOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya cocok. Jadi pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "lembut dan ceroboh"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Siapa yang peduli?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Koko tidak peduli pada keselamatan Lela?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak benar. Koko keluar dari persembunyian untuk memperingatkan Lela.",
+      "tanda": [
+       {
+        "kutip": "teriak Koko sambil keluar dari persembunyiannya",
+        "alat": "stabilo",
+        "label": "PEDULI"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagian pertamanya keliru. Jadi pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Koko memperingatkan Lela"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Dua tokoh, dua pengecekan",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kalimat dengan kata sedangkan memuat dua tokoh. Kalau satu saja keliru, pernyataannya salah.",
+      "tulis": [
+       {
+        "teks": "✗ satu tokoh cocok → benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ dua tokoh cocok → benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar · Benar · Salah",
+    "narasi": "Jadi jawabannya benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perbedaan watak tokoh. Tipsnya, cari bukti dari ucapan dan tindakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Benar · Salah",
+        "warna": "biru"
+       },
+       "Konsep: perbedaan watak tokoh",
+       {
+        "teks": "Tips: cari ucapan dan tindakan tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

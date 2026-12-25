@@ -1,0 +1,287 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-09",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 9,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Menilai penggunaan bahasa (diksi, efektivitas) dalam teks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Sesuai",
+  "Tidak Sesuai"
+ ],
+ "kunci": [
+  "Tidak Sesuai",
+  "Sesuai",
+  "Tidak Sesuai"
+ ],
+ "judul": "Warna Kain dan Panas Matahari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Laporan Percobaan: Warna Kain dan Panas Matahari"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Latar belakang: Pada siang hari, pakaian hitam sering terasa lebih panas daripada pakaian putih. Karena itu, dilakukan percobaan sederhana dengan air."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tujuan: Mengetahui pengaruh warna kain terhadap kenaikan suhu air yang dijemur."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: Tiga botol kaca yang sama, termometer, stopwatch, 900 mL air, serta kain katun berwarna hitam, biru tua, dan putih."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Langkah: Isi setiap botol dengan 300 mL air bersuhu 28 °C. Bungkus Botol 1 dengan kain hitam, Botol 2 dengan kain biru tua, dan Botol 3 dengan kain putih. Jemur ketiga botol selama 60 menit. Ukur suhu air di setiap botol."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil: Suhu akhir air ditunjukkan pada diagram berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 420' font-family='Arial, Helvetica, sans-serif'><rect width='900' height='420' rx='16' fill='#F8FAFC'/><text x='450' y='38' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>Suhu Air Setelah Dijemur 60 Menit</text><path d='M96 330.0 L870 330.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='339.0' text-anchor='end' font-size='25' fill='#334155'>0</text><path d='M96 281.0 L870 281.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='290.0' text-anchor='end' font-size='25' fill='#334155'>10</text><path d='M96 232.0 L870 232.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='241.0' text-anchor='end' font-size='25' fill='#334155'>20</text><path d='M96 183.0 L870 183.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='192.0' text-anchor='end' font-size='25' fill='#334155'>30</text><path d='M96 134.0 L870 134.0' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='143.0' text-anchor='end' font-size='25' fill='#334155'>40</text><path d='M96 84.99999999999997 L870 84.99999999999997' stroke='#CBD5E1' stroke-width='2'/><text x='84' y='93.99999999999997' text-anchor='end' font-size='25' fill='#334155'>50</text><path id='awal' d='M96 192.79999999999998 L870 192.79999999999998' stroke='#DC2626' stroke-width='4' stroke-dasharray='14 8'/><text x='866' y='219.8' text-anchor='end' font-size='24' font-weight='700' fill='#B91C1C'>awal 28 °C</text><g id='botol-1'><rect x='150' y='124.19999999999999' width='110' height='205.8' rx='6' fill='#1F2937' stroke='#475569' stroke-width='3'/><text id='suhu-1' x='205' y='114.19999999999999' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>42 °C</text><text x='205' y='364' text-anchor='middle' font-size='27' font-weight='700' fill='#0F172A'>Botol 1</text><text x='205' y='396' text-anchor='middle' font-size='25' fill='#334155'>kain hitam</text></g><g id='botol-2'><rect x='355' y='138.89999999999998' width='110' height='191.1' rx='6' fill='#1E40AF' stroke='#475569' stroke-width='3'/><text id='suhu-2' x='410' y='128.89999999999998' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>39 °C</text><text x='410' y='364' text-anchor='middle' font-size='27' font-weight='700' fill='#0F172A'>Botol 2</text><text x='410' y='396' text-anchor='middle' font-size='25' fill='#334155'>kain biru tua</text></g><g id='botol-3'><rect x='560' y='163.39999999999998' width='110' height='166.6' rx='6' fill='#FFFFFF' stroke='#475569' stroke-width='3'/><text id='suhu-3' x='615' y='153.39999999999998' text-anchor='middle' font-size='29' font-weight='700' fill='#0F172A'>34 °C</text><text x='615' y='364' text-anchor='middle' font-size='27' font-weight='700' fill='#0F172A'>Botol 3</text><text x='615' y='396' text-anchor='middle' font-size='25' fill='#334155'>kain putih</text></g></svg>",
+    "lebar": 0.95
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembahasan: Suhu air di Botol 1 naik paling banyak, sedangkan suhu air di Botol 3 naik paling sedikit. Suhu air di Botol 2 berada di antara keduanya. Kain hitam menyerap lebih banyak cahaya matahari, lalu cahaya itu berubah menjadi panas. Sebaliknya, kain putih memantulkan sebagian besar cahaya. Banyak air, jenis kain, dan lama penjemuran dibuat sama agar hanya warna kain yang berbeda."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kesimpulan: Makin gelap warna kain dalam percobaan ini, makin tinggi suhu akhir air. Hasil ini dapat menjadi pertimbangan saat memilih warna pakaian untuk kegiatan di luar ruangan."
+   }
+  ],
+  "pertanyaan": "Tiga siswa memberikan pendapat tentang penggunaan bahasa dalam laporan tersebut. Tentukan Sesuai atau Tidak Sesuai setiap pendapat berikut!",
+  "pernyataan": [
+   "Rizal: “Kata ‘menyerap’ dan ‘memantulkan’ artinya sama sehingga salah satunya dapat dihapus.”",
+   "Maya: “Kata ‘sedangkan’ tepat digunakan karena membandingkan kenaikan suhu di Botol 1 dan Botol 3.”",
+   "Toni: “Kalimat ‘Jemur ketiga botol selama 60 menit.’ tidak efektif karena memakai banyak kata yang tidak perlu.”"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu laporan dan pendapat ketiga siswa baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Menilai bahasa laporan",
+    "langkah": "Pahami",
+    "ringkas": "Cek kata di kalimatnya",
+    "narasi": "Kita pahami dulu tugasnya.",
+    "butir": [
+     {
+      "narasi": "Sesuai berarti pendapat itu tepat menilai bahasa dalam laporan. Tidak Sesuai berarti alasannya keliru.",
+      "tulis": [
+       "SESUAI = alasan tepat",
+       "TIDAK SESUAI = alasan keliru"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu: Rizal",
+    "langkah": "P1",
+    "ringkas": "Dua kata berlawanan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Rizal bilang menyerap dan memantulkan artinya sama. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Menyerap berarti mengambil masuk, sedangkan memantulkan berarti mengembalikan. Artinya berlawanan.",
+      "tanda": [
+       {
+        "kutip": "menyerap lebih banyak",
+        "alat": "stabilo",
+        "label": "MENGAMBIL"
+       },
+       {
+        "kutip": "memantulkan sebagian besar",
+        "alat": "stabilo",
+        "label": "MENGEMBALIKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Kata sebaliknya juga menandai perlawanan itu. Jadi keduanya perlu ada.",
+      "tanda": [
+       {
+        "kutip": "Sebaliknya",
+        "alat": "lingkar",
+        "label": "PENANDA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Rizal Tidak Sesuai.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Sesuai",
+        "catatan": "artinya berlawanan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua: Maya",
+    "langkah": "P2",
+    "ringkas": "Kata sedangkan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Maya bilang kata sedangkan tepat untuk membandingkan. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Kalimat itu membandingkan Botol satu yang naik paling banyak dengan Botol tiga yang naik paling sedikit.",
+      "tanda": [
+       {
+        "kutip": "naik paling banyak, sedangkan suhu air di Botol 3 naik paling sedikit",
+        "alat": "stabilo",
+        "label": "PERBANDINGAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Maya Sesuai.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Sesuai",
+        "catatan": "membandingkan dua keadaan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga: Toni",
+    "langkah": "P3",
+    "ringkas": "Kalimat perintah yang ringkas",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Toni bilang kalimat jemur ketiga botol selama enam puluh menit tidak efektif. Benarkah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Kalimatnya pendek dan jelas. Ada tindakannya, bendanya, dan lamanya. Tidak ada kata yang berlebihan.",
+      "tanda": [
+       {
+        "kutip": "Jemur ketiga botol selama 60 menit.",
+        "alat": "stabilo",
+        "label": "SUDAH EFEKTIF"
+       }
+      ],
+      "tulis": [
+       "jemur + ketiga botol + 60 menit"
+      ]
+     },
+     {
+      "narasi": "Jadi pendapat Toni Tidak Sesuai.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Sesuai",
+        "catatan": "sudah ringkas dan jelas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kalimat tanpa pelaku",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kalimat perintah memang tidak menyebut pelakunya. Itu wajar dalam langkah percobaan, dan tetap efektif.",
+      "tulis": [
+       {
+        "teks": "✗ tanpa pelaku → tidak efektif",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kalimat perintah boleh tanpa pelaku",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tidak Sesuai · Sesuai · Tidak Sesuai",
+    "narasi": "Jadi jawabannya Tidak Sesuai, Sesuai, Tidak Sesuai.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai penggunaan bahasa. Tipsnya, kembalikan kata yang dinilai ke kalimat aslinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak Sesuai · Sesuai · Tidak Sesuai",
+        "warna": "biru"
+       },
+       "Konsep: ketepatan kata dan kalimat efektif",
+       {
+        "teks": "Tips: baca kata itu di kalimat aslinya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

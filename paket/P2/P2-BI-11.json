@@ -58,7 +58,7 @@
    },
    {
     "huruf": "C",
-    "teks": "Keluarga Dina hanya menyalakan televisi ketika ada acara yang ditonton."
+    "teks": "Keluarga Dina menyalakan televisi ketika ada acara yang ditonton, lalu mematikannya."
    },
    {
     "huruf": "D",
@@ -89,22 +89,29 @@
     "narasi": "Kita kumpulkan dulu data kedua keluarga.",
     "butir": [
      {
-      "narasi": "Teks membandingkan dua keluarga. Tagihan listrik keluarga Dina empat ratus lima puluh ribu rupiah. Tagihan keluarga Raka dua ratus lima puluh ribu rupiah.",
+      "narasi": "Teks membandingkan dua keluarga. Tagihan listrik keluarga Dina empat ratus lima puluh ribu rupiah.",
+      "tulis": [
+       "Dina: tagihan Rp450.000"
+      ],
       "tanda": [
        {
         "kutip": "tagihan listrik mereka mencapai Rp450.000 setiap bulan",
         "alat": "stabilo",
         "label": "DINA"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Tagihan keluarga Raka dua ratus lima puluh ribu rupiah.",
+      "tulis": [
+       "Raka: tagihan Rp250.000"
+      ],
+      "tanda": [
        {
         "kutip": "Tagihan listrik mereka hanya Rp250.000 setiap bulan",
         "alat": "stabilo",
         "label": "RAKA"
        }
-      ],
-      "tulis": [
-       "Dina: tagihan Rp450.000",
-       "Raka: tagihan Rp250.000"
       ]
      },
      {

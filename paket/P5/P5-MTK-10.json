@@ -1,0 +1,421 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-10",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 10,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Pertidaksamaan pada Garis Bilangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan pertidaksamaan berikut, dengan x bilangan real."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 150' font-family='Arial, Helvetica, sans-serif' font-size='44' text-anchor='middle' fill='#111'><g id='ruas-kiri'><text x='220' y='58'>x</text><path d='M190 76H250' stroke='#111' stroke-width='3'/><text id='penyebut-1' x='220' y='122'>4</text><text x='295' y='91'>+</text><text x='370' y='58'>1</text><path d='M340 76H400' stroke='#111' stroke-width='3'/><text id='penyebut-2' x='370' y='122'>2</text></g><text id='tanda-banding' x='450' y='91'>≤</text><g id='ruas-kanan'><text x='530' y='58'>x</text><path d='M500 76H560' stroke='#111' stroke-width='3'/><text id='penyebut-3' x='530' y='122'>2</text><text x='605' y='91'>−</text><text x='680' y='58'>1</text><path d='M650 76H710' stroke='#111' stroke-width='3'/><text id='penyebut-4' x='680' y='122'>4</text></g></svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Garis bilangan yang menunjukkan penyelesaian pertidaksamaan tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='30' text-anchor='middle' fill='#111'><g id='garis-a'><path d='M90 50H830M150 40V60M250 40V60M350 40V60M450 40V60M550 40V60M650 40V60M750 40V60' stroke='#111' stroke-width='3'/><path d='M76 50L94 41V59ZM844 50L826 41V59Z'/><text x='150' y='104'>0</text><text x='250' y='104'>1</text><text x='350' y='104'>2</text><text x='450' y='104'>3</text><text x='550' y='104'>4</text><text x='650' y='104'>5</text><text x='750' y='104'>6</text></g><g id='arah-a'><path d='M450 50H826' stroke='#1d4ed8' stroke-width='9'/><path d='M848 50L822 37V63Z' fill='#1d4ed8'/></g><circle id='titik-a' cx='450' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='30' text-anchor='middle' fill='#111'><g id='garis-b'><path d='M90 50H830M150 40V60M250 40V60M350 40V60M450 40V60M550 40V60M650 40V60M750 40V60' stroke='#111' stroke-width='3'/><path d='M76 50L94 41V59ZM844 50L826 41V59Z'/><text x='150' y='104'>0</text><text x='250' y='104'>1</text><text x='350' y='104'>2</text><text x='450' y='104'>3</text><text x='550' y='104'>4</text><text x='650' y='104'>5</text><text x='750' y='104'>6</text></g><g id='arah-b'><path d='M450 50H826' stroke='#1d4ed8' stroke-width='9'/><path d='M848 50L822 37V63Z' fill='#1d4ed8'/></g><circle id='titik-b' cx='450' cy='50' r='13' fill='#fff' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='30' text-anchor='middle' fill='#111'><g id='garis-c'><path d='M90 50H830M150 40V60M250 40V60M350 40V60M450 40V60M550 40V60M650 40V60M750 40V60' stroke='#111' stroke-width='3'/><path d='M76 50L94 41V59ZM844 50L826 41V59Z'/><text x='150' y='104'>0</text><text x='250' y='104'>1</text><text x='350' y='104'>2</text><text x='450' y='104'>3</text><text x='550' y='104'>4</text><text x='650' y='104'>5</text><text x='750' y='104'>6</text></g><g id='arah-c'><path d='M450 50H94' stroke='#1d4ed8' stroke-width='9'/><path d='M72 50L98 37V63Z' fill='#1d4ed8'/></g><circle id='titik-c' cx='450' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='30' text-anchor='middle' fill='#111'><g id='garis-d'><path d='M90 50H830M150 40V60M250 40V60M350 40V60M450 40V60M550 40V60M650 40V60M750 40V60' stroke='#111' stroke-width='3'/><path d='M76 50L94 41V59ZM844 50L826 41V59Z'/><text x='150' y='104'>0</text><text x='250' y='104'>1</text><text x='350' y='104'>2</text><text x='450' y='104'>3</text><text x='550' y='104'>4</text><text x='650' y='104'>5</text><text x='750' y='104'>6</text></g><g id='arah-d'><path d='M250 50H826' stroke='#1d4ed8' stroke-width='9'/><path d='M848 50L822 37V63Z' fill='#1d4ed8'/></g><circle id='titik-d' cx='250' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Selesaikan, lalu gambarkan",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Ada pertidaksamaan berbentuk pecahan. Kita diminta mencari garis bilangan yang cocok dengan penyelesaiannya.",
+      "tanda": [
+       {
+        "svg": "ruas-kiri",
+        "alat": "sorot",
+        "label": "RUAS KIRI"
+       },
+       {
+        "svg": "ruas-kanan",
+        "alat": "sorot",
+        "label": "RUAS KANAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan tandanya, yaitu kurang dari atau sama dengan.",
+      "tanda": [
+       {
+        "svg": "tanda-banding",
+        "alat": "lingkar",
+        "label": "TANDA"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada garis bilangan, titik penuh berarti angkanya ikut. Titik kosong berarti angkanya tidak ikut.",
+      "tanda": [
+       {
+        "svg": "titik-d",
+        "alat": "lingkar",
+        "label": "TITIK PENUH"
+       },
+       {
+        "svg": "titik-b",
+        "alat": "lingkar",
+        "label": "TITIK KOSONG"
+       }
+      ],
+      "tulis": [
+       "● penuh: angka ikut (≤ atau ≥)",
+       "○ kosong: tidak ikut (< atau >)"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Selesaikan pertidaksamaan",
+    "langkah": "Hitung",
+    "ringkas": "Hilangkan pecahan dulu",
+    "narasi": "Kita hilangkan dulu pecahannya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui, yaitu ruas kiri dan ruas kanan.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "x/4 + 1/2 ≤ x/2 − 1/4",
+        "dari": [
+         {
+          "angka": "x/4 + 1/2",
+          "svg": "ruas-kiri"
+         },
+         {
+          "angka": "x/2 − 1/4",
+          "svg": "ruas-kanan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "x/4 + 1/2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "x/2 − 1/4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah nilai x yang memenuhi.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x yang memenuhi = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, cari kelipatan persekutuan terkecil dari penyebut. Penyebutnya empat dan dua, jadi hasilnya empat.",
+      "tulis": [
+       {
+        "label": "① KPK",
+        "teks": "KPK 4 dan 2 = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "penyebut-1"
+         },
+         {
+          "angka": "2",
+          "svg": "penyebut-2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, kalikan ruas kiri dengan empat. Hasilnya x ditambah dua.",
+      "tulis": [
+       {
+        "label": "② Kiri",
+        "teks": "4 × (x/4 + 1/2) = x + 2",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "x/4 + 1/2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "x + 2",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga, kalikan ruas kanan dengan empat juga. Hasilnya dua x dikurangi satu.",
+      "tulis": [
+       {
+        "label": "③ Kanan",
+        "teks": "4 × (x/2 − 1/4) = 2x − 1",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "x/2 − 1/4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2x − 1",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat, susun lagi kedua ruasnya. Tandanya tetap karena pengalinya bilangan positif.",
+      "tulis": [
+       {
+        "label": "④ Susun",
+        "teks": "x + 2 ≤ 2x − 1",
+        "dari": [
+         {
+          "angka": "x + 2",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2x − 1",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "x + 2 ≤ 2x − 1",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima, tambahkan satu pada kedua ruas. Kita peroleh x ditambah tiga kurang dari atau sama dengan dua x.",
+      "tulis": [
+       {
+        "label": "⑤ Tambah",
+        "teks": "x + 2 ≤ 2x − 1 → x + 3 ≤ 2x",
+        "dari": [
+         {
+          "angka": "x + 2 ≤ 2x − 1",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "x + 3 ≤ 2x",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam, kurangi kedua ruas dengan x. Tersisa tiga kurang dari atau sama dengan x.",
+      "tulis": [
+       {
+        "label": "⑥ Kurangi",
+        "teks": "x + 3 ≤ 2x → 3 ≤ x",
+        "dari": [
+         {
+          "angka": "x + 3 ≤ 2x",
+          "hasil": "h5"
+         }
+        ],
+        "hasil": {
+         "angka": "3 ≤ x",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga kurang dari atau sama dengan x bisa juga dibaca x lebih dari atau sama dengan tiga.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "3 ≤ x, artinya x ≥ 3",
+        "dari": [
+         {
+          "angka": "3 ≤ x",
+          "hasil": "h6"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek titik dan arah",
+    "narasi": "Kita cari titik penuh di angka tiga dengan arah ke kanan.",
+    "butir": [
+     {
+      "narasi": "Opsi A, titiknya penuh di angka tiga dan arahnya ke kanan."
+     },
+     {
+      "narasi": "Ini cocok dengan x lebih dari atau sama dengan tiga.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Penuh di tiga, ke kanan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, titiknya kosong di angka tiga. Artinya tiga tidak ikut, padahal seharusnya ikut.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Tiga harus ikut"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, arahnya ke kiri. Ini menunjukkan x kurang dari atau sama dengan tiga, jadi arahnya terbalik.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Arah terbalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, titiknya di angka satu. Ini muncul kalau minus satu dipindah ruas tanpa diubah menjadi plus satu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Salah pindah ruas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hati-hati membalik tanda",
+    "narasi": "Kesalahan sering terjadi saat x dikumpulkan di ruas kiri.",
+    "butir": [
+     {
+      "narasi": "Kalau suku x dikumpulkan di kiri dan angka di kanan, hasilnya minus x kurang dari atau sama dengan minus tiga.",
+      "tulis": [
+       {
+        "teks": "✗ −x ≤ −3 → x ≤ 3",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Mengalikannya dengan minus satu tanpa membalik tanda itu salah."
+     },
+     {
+      "narasi": "Yang benar, saat dikali bilangan negatif, tanda pertidaksamaan harus dibalik. Hasilnya x lebih dari atau sama dengan tiga.",
+      "tulis": [
+       {
+        "teks": "✓ −x ≤ −3 → x ≥ 3",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Titik penuh, ke kanan",
+    "narasi": "Jadi jawabannya A, titik penuh di angka tiga dengan arah ke kanan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pertidaksamaan linear satu variabel. Tipsnya, hilangkan pecahan dulu, lalu cek jenis titik dan arah garisnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · titik penuh di 3, ke kanan",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "titik-a"
+         }
+        ]
+       },
+       "Konsep: pertidaksamaan linear satu variabel",
+       {
+        "teks": "Tips: kali KPK, lalu cek titik dan arah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

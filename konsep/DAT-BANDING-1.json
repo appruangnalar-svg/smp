@@ -1,0 +1,314 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-DAT-BANDING-1",
+ "materi": "DAT-BANDING",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Membandingkan Data",
+ "sub": "pusat dan sebaran",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membandingkan Data"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rata-rata menunjukkan pusat data. Jangkauan menunjukkan sebarannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 1: nilai latihan Dina dan Rani. Siapa yang lebih konsisten?"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dina"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 80\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"80\" fill=\"#FFF8F0\"/><g id=\"p0\"><rect x=\"86\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"108\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text></g><g id=\"p1\"><rect x=\"137\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"159\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"p2\"><rect x=\"188\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"210\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"p3\"><rect x=\"239\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"261\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"p4\"><rect x=\"290\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"312\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g></svg>",
+    "lebar": 0.7
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Rani"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 80\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"80\" fill=\"#FFF8F0\"/><g id=\"q0\"><rect x=\"86\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"108\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></g><g id=\"q1\"><rect x=\"137\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"159\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text></g><g id=\"q2\"><rect x=\"188\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"210\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">7</text></g><g id=\"q3\"><rect x=\"239\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"261\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g><g id=\"q4\"><rect x=\"290\" y=\"12\" width=\"44\" height=\"56\" rx=\"11\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"312\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></g></svg>",
+    "lebar": 0.7
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh 2: uang saku 5 siswa (ribuan): 10, 10, 12, 12, 56"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Membandingkan data",
+    "langkah": "Mulai",
+    "ringkas": "Rata-rata saja tidak cukup",
+    "narasi": "Rata-ratanya sama. Apakah kemampuannya juga sama?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Pusat dan sebaran",
+    "narasi": "Kita lihat titik-titiknya.",
+    "butir": [
+     {
+      "narasi": "Rata-rata Dina dan Rani sama-sama tujuh.",
+      "tulis": [
+       {
+        "teks": "rata-rata = 7 dan 7"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sebar",
+       "data": [
+        [
+         6,
+         7,
+         7,
+         7,
+         8
+        ],
+        [
+         4,
+         6,
+         7,
+         8,
+         10
+        ]
+       ],
+       "nama": [
+        "Dina",
+        "Rani"
+       ],
+       "dari": 3,
+       "ke": 11,
+       "rata": [
+        7,
+        7
+       ],
+       "rentang": false
+      }
+     },
+     {
+      "narasi": "Tapi sebarannya berbeda. Nilai Dina berkumpul, nilai Rani menyebar.",
+      "gerak": {
+       "bentuk": "sebar",
+       "data": [
+        [
+         6,
+         7,
+         7,
+         7,
+         8
+        ],
+        [
+         4,
+         6,
+         7,
+         8,
+         10
+        ]
+       ],
+       "nama": [
+        "Dina",
+        "Rani"
+       ],
+       "dari": 3,
+       "ke": 11,
+       "rata": [
+        7,
+        7
+       ],
+       "rentang": true,
+       "diam": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Konsisten",
+    "langkah": "Konsisten",
+    "ringkas": "Dina atau Rani?",
+    "narasi": "Sekarang kita hitung jangkauannya.",
+    "butir": [
+     {
+      "narasi": "Jangkauan Dina delapan dikurangi enam, yaitu dua.",
+      "tulis": [
+       {
+        "teks": "8 − 6 = 2",
+        "label": "① Dina",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "p4"
+         },
+         {
+          "angka": "6",
+          "svg": "p0"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan Rani sepuluh dikurangi empat, yaitu enam.",
+      "tulis": [
+       {
+        "teks": "10 − 4 = 6",
+        "label": "② Rani",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "q4"
+         },
+         {
+          "angka": "4",
+          "svg": "q0"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan Dina lebih kecil. Jadi Dina lebih konsisten.",
+      "tulis": [
+       {
+        "teks": "2 < 6 → Dina",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "a"
+         },
+         {
+          "angka": "6",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Pencilan",
+    "langkah": "Pencilan",
+    "ringkas": "Satu data yang jauh",
+    "narasi": "Contoh kedua, uang saku.",
+    "butir": [
+     {
+      "narasi": "Empat siswa membawa sepuluh sampai dua belas ribu. Satu siswa membawa lima puluh enam ribu. Itu disebut pencilan.",
+      "tanda": [
+       {
+        "kutip": "56",
+        "alat": "lingkar",
+        "label": "PENCILAN"
+       }
+      ],
+      "gerak": {
+       "bentuk": "sebar",
+       "data": [
+        [
+         10,
+         10,
+         12,
+         12,
+         56
+        ]
+       ],
+       "dari": 0,
+       "ke": 60,
+       "tik": 10,
+       "rata": [
+        20
+       ]
+      }
+     },
+     {
+      "narasi": "Rata-ratanya dua puluh, padahal tidak ada yang membawa sekitar dua puluh. Median dua belas lebih menggambarkan.",
+      "tulis": [
+       {
+        "teks": "rata-rata = 100 : 5 = 20"
+       },
+       {
+        "teks": "median = 12 → lebih cocok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan hanya rata-rata",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Rata-rata sama tidak berarti datanya sama. Lihat juga sebarannya.",
+      "tulis": [
+       {
+        "teks": "✗ rata-rata sama = data sama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek juga jangkauan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Cek dua-duanya",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Bandingkan pusatnya dan sebarannya. Kalau ada pencilan, pakai median.",
+      "tulis": [
+       {
+        "teks": "konsisten → jangkauan kecil",
+        "warna": "biru"
+       },
+       {
+        "teks": "ada pencilan → median",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

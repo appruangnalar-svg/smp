@@ -1,0 +1,209 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-06-1",
+ "materi": "BI-06",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Hubungan Antarperistiwa",
+ "sub": "sebab, akibat, pertentangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Hubungan Antarperistiwa"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kata hubung menunjukkan hubungan antarperistiwa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebab-akibat: karena, sehingga, akibatnya. Pertentangan: namun, tetapi, sedangkan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hujan turun deras semalaman sehingga sungai meluap. Akibatnya, jembatan kayu di Desa Kali Jernih hanyut. Namun, sekolah tetap buka karena warga menyediakan perahu untuk menyeberang."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Hubungan peristiwa",
+    "langkah": "Mulai",
+    "ringkas": "Siapa menyebabkan apa",
+    "narasi": "Dua peristiwa berurutan. Apakah yang satu menyebabkan yang lain?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Rantai sebab-akibat",
+    "narasi": "Kita susun rantainya.",
+    "butir": [
+     {
+      "narasi": "Hujan deras membuat sungai meluap. Sungai meluap membuat jembatan hanyut. Satu akibat bisa menjadi sebab berikutnya.",
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Hujan deras",
+        "Sungai meluap",
+        "Jembatan hanyut"
+       ],
+       "panah": [
+        "sehingga",
+        "akibatnya"
+       ],
+       "tanpaNomor": true
+      }
+     },
+     {
+      "narasi": "Kalau kata hubungnya namun, artinya bertentangan dengan dugaan. Jembatan hanyut, namun sekolah tetap buka.",
+      "tanda": [
+       {
+        "kutip": "Namun",
+        "alat": "stabilo",
+        "label": "LAWAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "namun → bertentangan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Mengapa sekolah tetap buka?",
+    "narasi": "Sekarang kita jawab.",
+    "butir": [
+     {
+      "narasi": "Cari kalimat tentang sekolah.",
+      "tanda": [
+       {
+        "kutip": "sekolah tetap buka",
+        "alat": "stabilo",
+        "label": "AKIBAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebabnya ada di belakang kata karena. Warga menyediakan perahu.",
+      "tanda": [
+       {
+        "kutip": "karena warga menyediakan perahu",
+        "alat": "garis",
+        "label": "SEBAB"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "sebab: warga menyediakan perahu"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sekolah tetap buka karena siswa bisa menyeberang dengan perahu.",
+      "tulis": [
+       {
+        "teks": "perahu → sekolah tetap buka",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kata benar, hubungan salah",
+    "narasi": "Hati-hati, jebakannya halus.",
+    "butir": [
+     {
+      "narasi": "Sungai meluap karena jembatan hanyut. Semua katanya ada di teks, tapi sebab dan akibatnya terbalik.",
+      "tulis": [
+       {
+        "teks": "✗ sungai meluap karena",
+        "warna": "merah"
+       },
+       {
+        "teks": "jembatan hanyut",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Jembatan hanyut",
+        "Sungai meluap"
+       ],
+       "panah": [
+        "menyebabkan?"
+       ],
+       "coret": [
+        0,
+        1
+       ],
+       "baik": false,
+       "tanpaNomor": true,
+       "teks": "terbalik"
+      }
+     },
+     {
+      "narasi": "Cek dengan bertanya, mana yang terjadi lebih dulu? Sebab selalu lebih dulu.",
+      "tulis": [
+       {
+        "teks": "✓ sebab terjadi lebih dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Kata hubung adalah petunjuk",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Lihat kata hubungnya, lalu tentukan mana yang terjadi lebih dulu.",
+      "tulis": [
+       {
+        "teks": "karena + sebab",
+        "warna": "biru"
+       },
+       {
+        "teks": "sehingga + akibat",
+        "warna": "biru"
+       },
+       {
+        "teks": "namun = bertentangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -2,13 +2,23 @@
  "BIL-BAND": {
   "konsep": "Membandingkan pecahan, desimal, dan persen; sifat bilangan (genap, ganjil, kelipatan)",
   "kunci": [
-   "Samakan bentuk dulu (semua desimal atau semua persen)",
-   "desimal: samakan banyak angka di belakang koma"
+   "Samakan bentuknya dulu: semua desimal atau semua persen",
+   "Desimal: samakan banyak angka di belakang koma",
+   "Pecahan pembilang 1: penyebut makin besar, nilainya makin kecil"
   ],
   "jebakan": [
    "0,25 dianggap > 0,3 karena digitnya lebih banyak",
    "¼ dianggap > ⅓ karena 4 > 3"
-  ]
+  ],
+  "contoh": {
+   "soal": "Urutkan dari yang terkecil: 0,3; ¼; 28%.",
+   "langkah": [
+    "¼ = 0,25",
+    "28% = 0,28",
+    "0,3 = 0,30"
+   ],
+   "jawab": "¼, 28%, 0,3"
+  }
  },
  "BIL-OPS": {
   "konsep": "Urutan operasi; operasi pecahan dan desimal",
@@ -18,7 +28,16 @@
   "jebakan": [
    "8 − 2 × 3 = 18 (dikerjakan dari kiri)",
    "a/b + c/d = (a+c)/(b+d)"
-  ]
+  ],
+  "contoh": {
+   "soal": "Hitung 20 − 12 : 4 × 2.",
+   "langkah": [
+    "12 : 4 = 3",
+    "3 × 2 = 6",
+    "20 − 6 = 14"
+   ],
+   "jawab": "14"
+  }
  },
  "BIL-EST": {
   "konsep": "Membulatkan supaya mudah dihitung",
@@ -28,7 +47,15 @@
   "jebakan": [
    "Hasil estimasi dianggap hasil tepat",
    "semua dibulatkan ke atas sehingga selisihnya besar"
-  ]
+  ],
+  "contoh": {
+   "soal": "Perkirakan hasil 49 × 21.",
+   "langkah": [
+    "49 dibulatkan ke 50, 21 dibulatkan ke 20",
+    "50 × 20 = 1.000"
+   ],
+   "jawab": "sekitar 1.000 (hasil tepatnya 1.029)"
+  }
  },
  "BIL-FPR": {
   "konsep": "Pohon faktor, KPK, FPB",
@@ -40,7 +67,17 @@
    "KPK dan FPB tertukar",
    "1 dianggap prima",
    "lupa bahwa 2 adalah prima"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tentukan KPK dan FPB dari 12 dan 18.",
+   "langkah": [
+    "12 = 2² × 3",
+    "18 = 2 × 3²",
+    "KPK = 2² × 3² = 36",
+    "FPB = 2 × 3 = 6"
+   ],
+   "jawab": "KPK 36, FPB 6"
+  }
  },
  "BIL-RAS": {
   "konsep": "Skala peta, perbandingan, laju perubahan",
@@ -52,16 +89,34 @@
   "jebakan": [
    "Satuan cm tidak diubah ke km",
    "skala dibalik (dibagi, bukan dikali)"
-  ]
+  ],
+  "contoh": {
+   "soal": "Jarak di peta 4 cm, skala 1 : 500.000. Berapa jarak sebenarnya?",
+   "langkah": [
+    "4 × 500.000 = 2.000.000 cm",
+    "2.000.000 : 100.000 = 20"
+   ],
+   "jawab": "20 km"
+  }
  },
  "BIL-SNB": {
   "konsep": "Mengenali jenis perbandingan",
   "kunci": [
-   "Senilai: a₁/b₁ = a₂/b₂ (makin banyak → makin banyak). Berbalik: a₁ × b₁ = a₂ × b₂ (pekerja makin banyak → hari makin sedikit)"
+   "Senilai: a₁/b₁ = a₂/b₂. Yang satu bertambah, yang lain ikut bertambah",
+   "Berbalik nilai: a₁ × b₁ = a₂ × b₂. Yang satu bertambah, yang lain berkurang"
   ],
   "jebakan": [
    "Soal pekerja dan hari dihitung sebagai senilai"
-  ]
+  ],
+  "contoh": {
+   "soal": "Pekerjaan selesai dalam 10 hari oleh 6 pekerja. Berapa hari kalau pekerjanya 4?",
+   "langkah": [
+    "Pekerja makin sedikit, hari makin banyak: berbalik nilai",
+    "6 × 10 = 60",
+    "60 : 4 = 15"
+   ],
+   "jawab": "15 hari"
+  }
  },
  "BIL-NEG": {
   "konsep": "Posisi di garis bilangan; operasi tanda",
@@ -74,7 +129,15 @@
   "jebakan": [
    "−5 dianggap > −2",
    "lupa tanda saat mengurangi bilangan negatif"
-  ]
+  ],
+  "contoh": {
+   "soal": "Hitung −4 − (−7).",
+   "langkah": [
+    "Dikurangi negatif berarti ditambah",
+    "−4 + 7 = 3"
+   ],
+   "jawab": "3"
+  }
  },
  "BIL-PANG": {
   "konsep": "Sifat-sifat pangkat",
@@ -82,14 +145,22 @@
    "aᵐ × aⁿ = aᵐ⁺ⁿ",
    "aᵐ : aⁿ = aᵐ⁻ⁿ",
    "(aᵐ)ⁿ = aᵐⁿ",
-   "a⁰ = 1",
-   "a⁻ⁿ = 1/aⁿ"
+   "a⁰ = 1 dan a⁻ⁿ = 1/aⁿ, asalkan a bukan 0",
+   "Berlaku kalau bilangan pokoknya sama"
   ],
   "jebakan": [
    "2³ = 6",
    "pangkat dikali saat bilangan dikali",
    "−3² dianggap = (−3)²"
-  ]
+  ],
+  "contoh": {
+   "soal": "Hitung 2⁵ × 2⁻².",
+   "langkah": [
+    "Dikali, jadi pangkatnya dijumlah: 5 + (−2) = 3",
+    "2³ = 2 × 2 × 2 = 8"
+   ],
+   "jawab": "8"
+  }
  },
  "BIL-AKAR": {
   "konsep": "Menyederhanakan dan mengoperasikan akar",
@@ -102,18 +173,36 @@
   "jebakan": [
    "√(9 + 16) = 3 + 4",
    "√2 + √3 = √5"
-  ]
+  ],
+  "contoh": {
+   "soal": "Sederhanakan √18 + √8.",
+   "langkah": [
+    "√18 = √9 × √2 = 3√2",
+    "√8 = √4 × √2 = 2√2",
+    "3√2 + 2√2 = 5√2"
+   ],
+   "jawab": "5√2"
+  }
  },
  "BIL-NI": {
   "konsep": "Menulis dan mengoperasikan bilangan sangat besar/kecil",
   "kunci": [
-   "a × 10ⁿ dengan 1 ≤ a < 10",
-   "kali: angka dikali, pangkat dijumlah"
+   "Bentuknya a × 10ⁿ, dengan a dari 1 sampai kurang dari 10",
+   "Bilangan besar pangkatnya positif, bilangan kurang dari 1 pangkatnya negatif",
+   "Perkalian: angka depannya dikali, pangkatnya dijumlah"
   ],
   "jebakan": [
    "25 × 10³ dianggap sudah notasi ilmiah",
    "arah geser koma terbalik untuk bilangan kecil"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tulis 0,00045 dalam notasi ilmiah.",
+   "langkah": [
+    "Geser koma 4 tempat ke kanan sampai menjadi 4,5",
+    "Bilangannya kecil, jadi pangkatnya negatif"
+   ],
+   "jawab": "4,5 × 10⁻⁴"
+  }
  },
  "ALJ-BENTUK": {
   "konsep": "Suku, koefisien, variabel, konstanta; suku sejenis",
@@ -127,7 +216,15 @@
    "x² + x = x³",
    "konstanta −5 ditulis 5",
    "koefisien 1 yang tidak tertulis dilupakan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Sederhanakan 5x − 2(x − 3).",
+   "langkah": [
+    "−2 dikali ke kedua suku: −2x + 6",
+    "5x − 2x + 6 = 3x + 6"
+   ],
+   "jawab": "3x + 6"
+  }
  },
  "ALJ-SIFAT": {
   "konsep": "Komutatif, asosiatif, distributif",
@@ -139,7 +236,15 @@
   "jebakan": [
    "Pengurangan dan pembagian dianggap komutatif",
    "distributif hanya dikali ke suku pertama"
-  ]
+  ],
+  "contoh": {
+   "soal": "Hitung 7 × 98 dengan sifat distributif.",
+   "langkah": [
+    "98 = 100 − 2",
+    "7 × 100 − 7 × 2 = 700 − 14"
+   ],
+   "jawab": "686"
+  }
  },
  "ALJ-PLSV": {
   "konsep": "Menjaga keseimbangan kedua ruas",
@@ -149,7 +254,16 @@
   ],
   "jebakan": [
    "Pindah ruas tanpa mengganti tanda"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tentukan x dari 3x − 5 = 16.",
+   "langkah": [
+    "Kedua ruas ditambah 5: 3x = 21",
+    "Kedua ruas dibagi 3: x = 7",
+    "Cek: 3 × 7 − 5 = 16, cocok"
+   ],
+   "jawab": "x = 7"
+  }
  },
  "ALJ-PTLSV": {
   "konsep": "Menyelesaikan dan menggambar di garis bilangan; mengubah kalimat menjadi simbol",
@@ -162,7 +276,15 @@
    "Lupa membalik tanda",
    "\"lebih dari\" ditulis ≥",
    "arah arsiran terbalik"
-  ]
+  ],
+  "contoh": {
+   "soal": "Selesaikan −2x + 3 ≤ 11.",
+   "langkah": [
+    "Kedua ruas dikurangi 3: −2x ≤ 8",
+    "Dibagi −2, tandanya dibalik: x ≥ −4"
+   ],
+   "jawab": "x ≥ −4"
+  }
  },
  "ALJ-SPLDV": {
   "konsep": "Membuat model dari cerita; eliminasi/substitusi",
@@ -172,7 +294,16 @@
   "jebakan": [
    "Berhenti di nilai x atau y padahal yang ditanya kombinasinya",
    "salah membaca isi gambar/tumpukan"
-  ]
+  ],
+  "contoh": {
+   "soal": "2 pensil dan 1 buku Rp9.000. 1 pensil dan 1 buku Rp7.000. Berapa harga 3 buku?",
+   "langkah": [
+    "Kurangkan keduanya: 1 pensil = Rp2.000",
+    "1 buku = 7.000 − 2.000 = Rp5.000",
+    "3 buku = 3 × 5.000"
+   ],
+   "jawab": "Rp15.000"
+  }
  },
  "ALJ-RELFUNG": {
   "konsep": "Syarat fungsi; domain, kodomain, range; fungsi linear dan grafiknya",
@@ -184,54 +315,99 @@
    "Anggota kodomain yang dapat 2 panah dianggap bukan fungsi",
    "rumus hanya dicek pada satu titik",
    "range tertukar dengan kodomain"
-  ]
+  ],
+  "contoh": {
+   "soal": "f(x) = ax + b, dengan f(0) = 4 dan f(3) = 10. Berapa f(5)?",
+   "langkah": [
+    "b = nilai saat x = 0, jadi b = 4",
+    "a = (10 − 4) : (3 − 0) = 2",
+    "f(5) = 2 × 5 + 4"
+   ],
+   "jawab": "14"
+  }
  },
  "ALJ-BARIS": {
   "konsep": "Pola gambar/bilangan; barisan aritmetika dan geometri",
   "kunci": [
-   "Aritmetika: Uₙ = a + (n − 1)b",
-   "geometri: Uₙ = a·rⁿ⁻¹",
-   "buat tabel 3 suku pertama"
+   "Aritmetika (selisihnya tetap): Uₙ = a + (n − 1)b",
+   "Geometri (pengalinya tetap): Uₙ = a × rⁿ⁻¹",
+   "a = suku pertama, b = beda, r = rasio, n = nomor suku"
   ],
   "jebakan": [
    "Memakai n, bukan (n − 1)",
    "pola benda dua jenis hanya dihitung satu jenis"
-  ]
+  ],
+  "contoh": {
+   "soal": "Suku ke-20 dari 5, 8, 11, … adalah?",
+   "langkah": [
+    "a = 5 dan b = 3",
+    "U₂₀ = 5 + (20 − 1) × 3",
+    "5 + 57 = 62"
+   ],
+   "jawab": "62"
+  }
  },
  "ALJ-DERET": {
   "konsep": "Jumlah n suku pertama",
   "kunci": [
-   "Sₙ = n/2 × (a + Uₙ)",
+   "Deret aritmetika: Sₙ = n/2 × (a + Uₙ)",
+   "a = suku pertama, Uₙ = suku terakhir, n = banyak suku",
    "1 + 2 + … + n = n(n + 1)/2"
   ],
   "jebakan": [
    "Uₙ (suku ke-n) tertukar dengan Sₙ (jumlah sampai n)",
    "lupa jumlah dikali banyak objek (misalnya 2 pagar)"
-  ]
+  ],
+  "contoh": {
+   "soal": "Hitung 2 + 4 + 6 + … + 40.",
+   "langkah": [
+    "Banyak suku: 40 : 2 = 20",
+    "S₂₀ = 20/2 × (2 + 40)",
+    "10 × 42 = 420"
+   ],
+   "jawab": "420"
+  }
  },
  "GEO-SUDUT": {
   "konsep": "Hubungan sudut",
   "kunci": [
-   "Bertolak belakang = sama",
-   "berpelurus = 180°",
-   "berpenyiku = 90°",
-   "satu putaran = 360°"
+   "Bertolak belakang: sama besar",
+   "Berpelurus: jumlahnya 180°",
+   "Berpenyiku: jumlahnya 90°",
+   "Satu putaran penuh: 360°"
   ],
   "jebakan": [
    "Sudut berpelurus dianggap sama besar",
-   "jumlah dianggap 360°"
-  ]
+   "Berhenti di nilai x, padahal yang ditanya besar sudutnya"
+  ],
+  "contoh": {
+   "soal": "Dua garis berpotongan. Salah satu sudutnya 65°. Berapa sudut lainnya?",
+   "langkah": [
+    "Yang bertolak belakang sama besar: 65°",
+    "Yang di sebelahnya berpelurus: 180° − 65° = 115°"
+   ],
+   "jawab": "65°, 115°, dan 115°"
+  }
  },
  "GEO-SEJAJAR": {
   "konsep": "Sudut pada dua garis sejajar dan garis potong",
   "kunci": [
-   "Sehadap, dalam berseberangan, luar berseberangan = sama",
-   "dalam sepihak = 180°"
+   "Sehadap: sama besar",
+   "Dalam berseberangan dan luar berseberangan: sama besar",
+   "Dalam sepihak dan luar sepihak: jumlahnya 180°"
   ],
   "jebakan": [
-   "Langsung 180 − x tanpa melihat posisi sudut",
-   "tanda sejajar (panah) tidak diperhatikan"
-  ]
+   "Langsung menghitung 180° − x tanpa melihat posisi sudutnya",
+   "Memakai aturan ini padahal garisnya tidak sejajar"
+  ],
+  "contoh": {
+   "soal": "Dua sudut dalam sepihak pada garis sejajar. Salah satunya 110°. Berapa yang lain?",
+   "langkah": [
+    "Dalam sepihak berjumlah 180°",
+    "180° − 110° = 70°"
+   ],
+   "jawab": "70°"
+  }
  },
  "GEO-SEGITIGA": {
   "konsep": "Jumlah sudut; sudut luar",
@@ -241,7 +417,15 @@
   ],
   "jebakan": [
    "Sudut luar dihitung 180° − sudut lain yang bukan pasangannya"
-  ]
+  ],
+  "contoh": {
+   "soal": "Dua sudut dalam segitiga 50° dan 60°. Berapa sudut luar di titik ketiga?",
+   "langkah": [
+    "Sudut luar = jumlah dua sudut dalam yang tidak bersebelahan",
+    "50° + 60° = 110°"
+   ],
+   "jawab": "110°"
+  }
  },
  "GEO-PYTH": {
   "konsep": "Sisi miring; tripel",
@@ -253,29 +437,56 @@
    "c = a + b",
    "sisi miring dimasukkan sebagai a",
    "satuan berbeda tidak disamakan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tangga 10 m bersandar di tembok. Kakinya 6 m dari tembok. Berapa tinggi yang dicapai?",
+   "langkah": [
+    "Tangga adalah sisi miring",
+    "t² = 10² − 6² = 100 − 36 = 64",
+    "t = √64 = 8"
+   ],
+   "jawab": "8 m"
+  }
  },
  "GEO-KONG": {
   "konsep": "Syarat kongruen",
   "kunci": [
-   "Sisi-sisi-sisi, sisi-sudut-sisi, sudut-sisi-sudut",
-   "sisi bersesuaian sama panjang"
+   "Kongruen artinya bentuk dan ukurannya sama persis",
+   "Sisi dan sudut yang bersesuaian sama besar",
+   "Cukup cek salah satu: tiga sisi; dua sisi dan sudut di antaranya; atau dua sudut dan sisi di antaranya"
   ],
   "jebakan": [
    "Sisi yang tidak bersesuaian dipasangkan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Segitiga ABC kongruen dengan PQR. AB = 5 cm dan BC = 7 cm. Berapa panjang QR?",
+   "langkah": [
+    "Lihat urutan hurufnya: A–P, B–Q, C–R",
+    "QR berpasangan dengan BC"
+   ],
+   "jawab": "7 cm"
+  }
  },
  "GEO-SEBANGUN": {
   "konsep": "Sudut sama, sisi sebanding",
   "kunci": [
+   "Sudut yang bersesuaian sama besar, sisinya sebanding",
    "Skala k = sisi baru : sisi lama",
-   "keliling × k",
-   "luas × k²"
+   "Keliling dikali k, luas dikali k²"
   ],
   "jebakan": [
    "Luas dikali k, bukan k²",
    "sisi dipasangkan tidak berurutan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Persegi panjang 4 cm × 6 cm diperbesar. Sisi 4 cm menjadi 12 cm. Berapa luas barunya?",
+   "langkah": [
+    "k = 12 : 4 = 3",
+    "Luas lama = 4 × 6 = 24 cm²",
+    "Luas dikali k²: 24 × 9 = 216"
+   ],
+   "jawab": "216 cm²"
+  }
  },
  "GEO-JARING": {
   "konsep": "Bentuk jaring prisma, tabung, limas, kerucut; sisi yang berhimpit",
@@ -287,7 +498,15 @@
   "jebakan": [
    "Memilih sisi yang terlihat dekat di gambar datar",
    "jaring dengan dua sisi bertumpuk dianggap benar"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tabung berjari-jari 7 cm dan tinggi 10 cm. Berapa ukuran persegi panjang pada jaring-jaringnya?",
+   "langkah": [
+    "Panjang = keliling alas = 2 × 22/7 × 7 = 44 cm",
+    "Lebar = tinggi tabung = 10 cm"
+   ],
+   "jawab": "44 cm × 10 cm"
+  }
  },
  "GEO-REF": {
   "konsep": "Pencerminan",
@@ -299,7 +518,15 @@
   ],
   "jebakan": [
    "Sumbu x dan sumbu y tertukar"
-  ]
+  ],
+  "contoh": {
+   "soal": "A(3, −2) dicerminkan terhadap sumbu y. Di mana bayangannya?",
+   "langkah": [
+    "Sumbu y: tanda x berubah, y tetap",
+    "(3, −2) → (−3, −2)"
+   ],
+   "jawab": "(−3, −2)"
+  }
  },
  "GEO-TRANS": {
   "konsep": "Pergeseran",
@@ -309,7 +536,15 @@
   ],
   "jebakan": [
    "Arah negatif digeser ke kanan/atas"
-  ]
+  ],
+  "contoh": {
+   "soal": "P(2, 5) digeser 4 ke kiri dan 3 ke atas. Di mana bayangannya?",
+   "langkah": [
+    "Ke kiri berarti x dikurangi: 2 − 4 = −2",
+    "Ke atas berarti y ditambah: 5 + 3 = 8"
+   ],
+   "jawab": "(−2, 8)"
+  }
  },
  "GEO-ROT": {
   "konsep": "Perputaran terhadap titik O",
@@ -320,7 +555,15 @@
   ],
   "jebakan": [
    "Arah putaran tertukar"
-  ]
+  ],
+  "contoh": {
+   "soal": "B(4, 1) diputar 90° berlawanan arah jarum jam terhadap O. Di mana bayangannya?",
+   "langkah": [
+    "Pakai (x, y) → (−y, x)",
+    "(4, 1) → (−1, 4)"
+   ],
+   "jawab": "(−1, 4)"
+  }
  },
  "GEO-DIL": {
   "konsep": "Perbesaran/pengecilan terhadap O",
@@ -333,69 +576,119 @@
   "jebakan": [
    "Luas dikali k",
    "skala pecahan dianggap memperbesar"
-  ]
+  ],
+  "contoh": {
+   "soal": "Persegi bersisi 4 cm didilatasi dengan skala ½. Berapa luas bayangannya?",
+   "langkah": [
+    "Luas awal = 4 × 4 = 16 cm²",
+    "Luas dikali k²: 16 × ¼ = 4"
+   ],
+   "jawab": "4 cm²"
+  }
  },
  "GEO-SEGIBANYAK": {
   "konsep": "Rumus luas bangun datar dan gabungannya",
   "kunci": [
-   "Segitiga ½ × a × t",
-   "jajargenjang a × t",
-   "trapesium ½(a + b)t",
-   "belah ketupat/layang-layang ½ × d₁ × d₂",
-   "tinggi tegak lurus alas"
+   "Segitiga: ½ × alas × tinggi",
+   "Jajargenjang: alas × tinggi",
+   "Trapesium: ½ × (jumlah sisi sejajar) × tinggi",
+   "Belah ketupat dan layang-layang: ½ × d₁ × d₂",
+   "Tinggi selalu tegak lurus alas"
   ],
   "jebakan": [
    "Sisi miring dipakai sebagai tinggi",
    "keliling tertukar dengan luas",
    "lupa × 2 pada keliling"
-  ]
+  ],
+  "contoh": {
+   "soal": "Trapesium dengan sisi sejajar 8 cm dan 12 cm, tingginya 5 cm. Berapa luasnya?",
+   "langkah": [
+    "½ × (8 + 12) × 5",
+    "½ × 20 × 5 = 50"
+   ],
+   "jawab": "50 cm²"
+  }
  },
  "GEO-LINGK": {
   "konsep": "Bagian lingkaran sebanding sudut pusat",
   "kunci": [
-   "K = 2πr",
-   "L = πr²",
-   "busur = θ/360 × K",
-   "juring = θ/360 × L",
-   "π = 22/7 bila r kelipatan 7"
+   "Keliling = 2πr dan luas = πr²",
+   "Busur = θ/360 × keliling",
+   "Juring = θ/360 × luas",
+   "r = jari-jari, θ = sudut pusat. Pakai π = 22/7 kalau r kelipatan 7"
   ],
   "jebakan": [
    "Diameter dipakai sebagai jari-jari",
    "untuk lingkaran yang sama, cukup bandingkan sudut"
-  ]
+  ],
+  "contoh": {
+   "soal": "Juring bersudut 90° dengan jari-jari 14 cm. Berapa luasnya? (π = 22/7)",
+   "langkah": [
+    "Luas lingkaran = 22/7 × 14 × 14 = 616 cm²",
+    "90/360 = ¼",
+    "¼ × 616 = 154"
+   ],
+   "jawab": "154 cm²"
+  }
  },
  "GEO-VOL-PRISMA": {
   "konsep": "Luas alas × tinggi; konversi satuan",
   "kunci": [
-   "V = L_alas × t",
+   "V = luas alas × tinggi",
    "1 dm³ = 1 liter",
    "1 m³ = 1.000 liter"
   ],
   "jebakan": [
    "Satuan dicampur (dm, m, cm) sebelum dikalikan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Akuarium balok 50 cm × 30 cm × 40 cm. Berapa liter isinya?",
+   "langkah": [
+    "Luas alas = 50 × 30 = 1.500 cm²",
+    "1.500 × 40 = 60.000 cm³",
+    "60.000 : 1.000 = 60"
+   ],
+   "jawab": "60 liter"
+  }
  },
  "GEO-VOL-LIMAS": {
   "konsep": "Sepertiga prisma",
   "kunci": [
-   "V = ⅓ × L_alas × t",
-   "kerucut = ⅓πr²t"
+   "V = ⅓ × luas alas × tinggi",
+   "Tinggi limas tegak lurus dari puncak ke alas"
   ],
   "jebakan": [
    "Lupa ⅓",
    "tinggi sisi tegak dipakai sebagai tinggi limas"
-  ]
+  ],
+  "contoh": {
+   "soal": "Limas dengan alas persegi bersisi 6 cm dan tinggi 10 cm. Berapa volumenya?",
+   "langkah": [
+    "Luas alas = 6 × 6 = 36 cm²",
+    "⅓ × 36 × 10 = 120"
+   ],
+   "jawab": "120 cm³"
+  }
  },
  "GEO-VOL-BOLA": {
   "konsep": "Bola dan setengah bola",
   "kunci": [
-   "V = ⁴⁄₃πr³",
-   "setengah bola = ⅔πr³"
+   "Bola: V = ⁴⁄₃πr³",
+   "Setengah bola: V = ⅔πr³",
+   "r = jari-jari, setengah dari diameter"
   ],
   "jebakan": [
    "r² dipakai, bukan r³",
    "diameter dipakai sebagai r"
-  ]
+  ],
+  "contoh": {
+   "soal": "Bola berjari-jari 3 cm. Berapa volumenya dalam π?",
+   "langkah": [
+    "r³ = 3 × 3 × 3 = 27",
+    "⁴⁄₃ × 27 × π = 36π"
+   ],
+   "jawab": "36π cm³"
+  }
  },
  "DAT-PERTANYAAN": {
   "konsep": "Pertanyaan statistik",
@@ -404,7 +697,15 @@
   ],
   "jebakan": [
    "Pertanyaan dengan satu jawaban pasti dianggap pertanyaan statistik"
-  ]
+  ],
+  "contoh": {
+   "soal": "Mana pertanyaan statistik? (1) Berapa tinggi badan Budi? (2) Berapa tinggi badan siswa kelas 9A?",
+   "langkah": [
+    "Nomor 1 hanya punya satu jawaban",
+    "Nomor 2 jawabannya bervariasi, jadi datanya harus dikumpulkan"
+   ],
+   "jawab": "Nomor 2"
+  }
  },
  "DAT-SAJI": {
   "konsep": "Membaca diagram batang, garis, lingkaran, dan tabel",
@@ -416,7 +717,15 @@
   "jebakan": [
    "Sumbu yang tidak mulai dari 0 membuat perbedaan tampak besar",
    "hanya melihat bentuk grafik"
-  ]
+  ],
+  "contoh": {
+   "soal": "Pada diagram lingkaran, bagian basket bersudut 90°. Jumlah siswa 40. Berapa yang memilih basket?",
+   "langkah": [
+    "90° : 360° = ¼",
+    "¼ × 40 = 10"
+   ],
+   "jawab": "10 siswa"
+  }
  },
  "DAT-MEAN": {
   "konsep": "Jumlah dibagi banyak data",
@@ -427,7 +736,16 @@
   "jebakan": [
    "Rata-rata gabungan dihitung dengan merata-ratakan dua rata-rata",
    "data dikelompokkan salah"
-  ]
+  ],
+  "contoh": {
+   "soal": "Rata-rata 10 siswa 80. Rata-rata 20 siswa lain 71. Berapa rata-rata semuanya?",
+   "langkah": [
+    "10 × 80 = 800 dan 20 × 71 = 1.420",
+    "Total 2.220, banyak siswa 30",
+    "2.220 : 30 = 74"
+   ],
+   "jawab": "74"
+  }
  },
  "DAT-MEDIAN": {
   "konsep": "Nilai tengah",
@@ -437,7 +755,16 @@
   ],
   "jebakan": [
    "Mengambil nilai tengah tanpa mengurutkan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tentukan median dari 7, 4, 9, 6, 8, 5.",
+   "langkah": [
+    "Urutkan: 4, 5, 6, 7, 8, 9",
+    "Datanya genap, jadi ambil 6 dan 7",
+    "(6 + 7) : 2 = 6,5"
+   ],
+   "jawab": "6,5"
+  }
  },
  "DAT-MODUS": {
   "konsep": "Nilai paling sering",
@@ -447,7 +774,15 @@
   ],
   "jebakan": [
    "Batang tertinggi atau nilai terbesar dianggap modus"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tentukan modus dari 5, 7, 7, 8, 9, 7, 8.",
+   "langkah": [
+    "7 muncul 3 kali",
+    "8 muncul 2 kali, yang lain 1 kali"
+   ],
+   "jawab": "7"
+  }
  },
  "DAT-JANGK": {
   "konsep": "Sebaran data",
@@ -456,7 +791,15 @@
   ],
   "jebakan": [
    "Data terakhir dikurangi data pertama tanpa diurutkan"
-  ]
+  ],
+  "contoh": {
+   "soal": "Tentukan jangkauan dari 12, 25, 9, 18, 21.",
+   "langkah": [
+    "Terbesar 25, terkecil 9",
+    "25 − 9 = 16"
+   ],
+   "jawab": "16"
+  }
  },
  "DAT-BANDING": {
   "konsep": "Pusat dan sebaran",
@@ -466,20 +809,37 @@
   ],
   "jebakan": [
    "Hanya melihat rata-rata dan mengabaikan sebaran"
-  ]
+  ],
+  "contoh": {
+   "soal": "Nilai A: 70, 75, 80. Nilai B: 50, 75, 100. Siapa yang lebih konsisten?",
+   "langkah": [
+    "Rata-rata keduanya sama, yaitu 75",
+    "Jangkauan A = 10, jangkauan B = 50",
+    "Jangkauan lebih kecil berarti lebih konsisten"
+   ],
+   "jawab": "A"
+  }
  },
  "PEL-TUNGGAL": {
   "konsep": "Ruang sampel, kejadian, komplemen",
   "kunci": [
-   "P(A) = n(A) : n(S)",
-   "0 ≤ P ≤ 1",
+   "P(A) = banyak yang dicari : banyak semua kemungkinan",
+   "Nilainya dari 0 sampai 1",
    "P(bukan A) = 1 − P(A)",
-   "tanpa pengembalian → yang dicari dan totalnya sama-sama berkurang"
+   "Kalau yang terambil tidak dikembalikan, jumlah semuanya ikut berkurang"
   ],
   "jebakan": [
    "Hanya pembilang atau hanya penyebut yang dikurangi",
    "peluang dianggap \"giliran\" (koin)"
-  ]
+  ],
+  "contoh": {
+   "soal": "Ada 3 bola merah dan 5 biru. Terambil 1 merah dan tidak dikembalikan. Berapa peluang terambil merah lagi?",
+   "langkah": [
+    "Merah tinggal 2",
+    "Semua bola tinggal 7"
+   ],
+   "jawab": "2/7"
+  }
  },
  "PEL-FREL": {
   "konsep": "Hasil percobaan",
@@ -489,7 +849,15 @@
   ],
   "jebakan": [
    "Frekuensi relatif dianggap sama persis dengan peluang teoretis"
-  ]
+  ],
+  "contoh": {
+   "soal": "Dadu dilempar 60 kali. Angka 4 muncul 12 kali. Berapa frekuensi relatifnya?",
+   "langkah": [
+    "12 : 60 = 1/5",
+    "Frekuensi harapannya 1/6 × 60 = 10 kali, jadi boleh berbeda"
+   ],
+   "jawab": "1/5"
+  }
  },
  "BI-01": {
   "konsep": "Cari penjelasan istilah di dalam teks.",
@@ -500,7 +868,15 @@
    "Mengambil arti istilah lain yang letaknya berdekatan",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Petani memakai mulsa, yaitu lapisan penutup tanah, supaya tanah tetap lembap.” Apa arti mulsa?",
+   "langkah": [
+    "Cari penandanya: kata “yaitu”",
+    "Penjelasannya tepat setelah kata itu"
+   ],
+   "jawab": "Lapisan penutup tanah"
+  }
  },
  "BI-02": {
   "konsep": "Cari tanda waktu, tempat, dan suasana yang nyata.",
@@ -511,7 +887,14 @@
    "Ungkapan kias dianggap penanda latar",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Lampu jalan mulai menyala. Azan magrib terdengar dari surau.” Kapan peristiwa itu terjadi?",
+   "langkah": [
+    "Penanda waktu: lampu jalan mulai menyala dan azan magrib"
+   ],
+   "jawab": "Saat petang"
+  }
  },
  "BI-03": {
   "konsep": "Cocokkan kata kunci pertanyaan dengan kalimat di teks.",
@@ -522,7 +905,15 @@
    "Memilih informasi yang ada di teks tapi menjawab hal lain (fungsi alat ≠ manfaat)",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Daun kelor dikeringkan di tempat teduh agar warnanya tetap hijau.” Mengapa dikeringkan di tempat teduh?",
+   "langkah": [
+    "Kata tanya “mengapa” meminta alasan",
+    "Alasannya ada setelah kata “agar”"
+   ],
+   "jawab": "Agar warnanya tetap hijau"
+  }
  },
  "BI-04": {
   "konsep": "Urutkan informasi.",
@@ -534,7 +925,15 @@
    "isi kotak tengah tertukar",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Biji dicuci, lalu dijemur. Setelah itu biji disangrai, terakhir digiling.” Apa isi kotak ketiga pada bagan?",
+   "langkah": [
+    "Dicuci → dijemur → disangrai → digiling",
+    "Kotak ketiga adalah langkah setelah dijemur"
+   ],
+   "jawab": "Disangrai"
+  }
  },
  "BI-05": {
   "konsep": "Ide pokok mencakup seluruh isi; pendukung menjelaskannya. Watak dilihat dari ucapan, tindakan, dan komentar tokoh lain; perubahan = sebelum vs sesudah peristiwa. Amanat = pelajaran dari peristiwa + akibatnya.",
@@ -553,7 +952,15 @@
    "Memilih nasihat umum yang terdengar baik tapi tidak ada dasarnya di teks",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Bank sampah membawa banyak manfaat. Warga mendapat tabungan. Lingkungan pun lebih bersih.” Apa ide pokoknya?",
+   "langkah": [
+    "Tabungan dan lingkungan bersih adalah contoh manfaat",
+    "Kalimat pertama mencakup keduanya"
+   ],
+   "jawab": "Manfaat bank sampah"
+  }
  },
  "BI-06": {
   "konsep": "Kenali sebab-akibat, perbandingan, pertentangan. Cari persamaan dan perbedaan.",
@@ -567,7 +974,15 @@
    "Kesimpulan tertukar antar tokoh atau antar benda",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Hujan turun tiga hari sehingga sungai meluap.” Apa hubungan kedua peristiwa itu?",
+   "langkah": [
+    "Kata “sehingga” menandai akibat",
+    "Sebab: hujan tiga hari. Akibat: sungai meluap"
+   ],
+   "jawab": "Sebab-akibat"
+  }
  },
  "BI-07": {
   "konsep": "Telusuri rantai sebab-akibat; ubah satu sebab → akibat apa yang ikut berubah.",
@@ -580,7 +995,15 @@
    "menganggap semua hal ikut berubah",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Rani selalu bangun pukul lima. Ia terlambat karena ban sepedanya bocor.” Apa yang terjadi jika bannya tidak bocor?",
+   "langkah": [
+    "Penyebab terlambat hanya ban bocor",
+    "Kebiasaan bangun pukul lima tetap sama"
+   ],
+   "jawab": "Rani kemungkinan besar tidak terlambat"
+  }
  },
  "BI-08": {
   "konsep": "Pindahkan sifat benda konkret ke hal yang dibicarakan.",
@@ -593,7 +1016,15 @@
    "\"kenangan\" atau \"senja\" selalu dianggap sedih",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Angin berbisik di sela daun.” Apa maksudnya?",
+   "langkah": [
+    "Angin tidak bisa berbisik seperti manusia",
+    "Sifat berbisik adalah suara yang pelan"
+   ],
+   "jawab": "Angin bertiup pelan (personifikasi)"
+  }
  },
  "BI-09": {
   "konsep": "Terapkan informasi teks pada tindakan nyata.",
@@ -604,7 +1035,15 @@
    "Menilai dari pendapat pribadi, bukan dari teks",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Baterai bekas mengandung logam berbahaya bagi tanah.” Tindakan apa yang sesuai?",
+   "langkah": [
+    "Pengetahuannya: baterai bekas mencemari tanah",
+    "Tindakannya harus mencegah hal itu"
+   ],
+   "jawab": "Mengumpulkan baterai bekas di tempat khusus, bukan menimbunnya"
+  }
  },
  "BI-10": {
   "konsep": "Bedakan menilai bahasa (kata, kalimat) dari menilai tampilan (warna, gambar); ilustrasi harus cocok di semua bagian.",
@@ -616,7 +1055,15 @@
    "satu bagian pernyataan salah tapi dianggap benar",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "Teks: “Pengunjung naik dari Mei sampai Juli.” Grafiknya naik di Juni, lalu turun di Juli. Apakah cocok?",
+   "langkah": [
+    "Mei ke Juni: naik, cocok",
+    "Juni ke Juli: grafik turun, teks menyebut naik"
+   ],
+   "jawab": "Tidak cocok, karena satu bagian sudah berbeda"
+  }
  },
  "BI-11": {
   "konsep": "Alasan suka/kagum harus cocok dengan tindakan tokoh di cerita.",
@@ -627,6 +1074,14 @@
    "Alasan yang terdengar adil tapi bertentangan dengan tindakan tokoh",
    "Kata mutlak (semua, selalu, hanya, pasti) harus ada buktinya di teks.",
    "Ucapan atau rencana tokoh belum tentu sudah terjadi."
-  ]
+  ],
+  "contoh": {
+   "soal": "“Dimas mengembalikan dompet yang ia temukan, walau ia sedang butuh uang.” Apa alasan yang tepat untuk mengagumi Dimas?",
+   "langkah": [
+    "Cari tindakannya: mengembalikan dompet",
+    "Alasan harus cocok dengan tindakan itu"
+   ],
+   "jawab": "Ia jujur meskipun sedang kesulitan"
+  }
  }
 }

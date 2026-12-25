@@ -1,0 +1,241 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-NI-1",
+ "materi": "BIL-NI",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Notasi Ilmiah",
+ "sub": "a × 10ⁿ",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Notasi Ilmiah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Notasi ilmiah dipakai untuk menulis bilangan yang sangat besar atau sangat kecil."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "a × 10ⁿ, dengan 1 ≤ a < 10"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bilangan besar: n positif. Bilangan kecil: n negatif."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: sebuah pabrik membuat 4.500.000 baut sehari. Berapa baut dalam 2.000 hari?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Notasi ilmiah",
+    "langkah": "Mulai",
+    "ringkas": "Menulis angka raksasa",
+    "narasi": "Nolnya banyak sekali. Ada cara menulis yang lebih singkat.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Geser komanya",
+    "narasi": "Kita geser komanya.",
+    "butir": [
+     {
+      "narasi": "Empat juta lima ratus ribu. Geser koma ke kiri sampai tersisa satu angka di depannya. Ada enam langkah.",
+      "tulis": [
+       {
+        "teks": "4.500.000 = 4,5 × 10⁶",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "koma",
+       "angka": "4500000",
+       "awal": 7,
+       "geser": -6,
+       "teks": "4,5 × 10⁶"
+      }
+     },
+     {
+      "narasi": "Untuk bilangan kecil, koma digeser ke kanan. Empat langkah, jadi pangkatnya negatif empat.",
+      "tulis": [
+       {
+        "teks": "0,00032 = 3,2 × 10⁻⁴",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "koma",
+       "angka": "000032",
+       "awal": 1,
+       "geser": 4,
+       "teks": "3,2 × 10⁻⁴"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Baut dalam 2.000 hari",
+    "narasi": "Sekarang kita hitung bautnya.",
+    "butir": [
+     {
+      "narasi": "Tulis keduanya dalam notasi ilmiah.",
+      "tanda": [
+       {
+        "kutip": "4.500.000 baut",
+        "alat": "stabilo",
+        "label": "BAUT"
+       },
+       {
+        "kutip": "2.000 hari",
+        "alat": "stabilo",
+        "label": "HARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "4,5 × 10⁶",
+        "label": "① Baut",
+        "hasil": {
+         "angka": "4,5",
+         "id": "a"
+        }
+       },
+       {
+        "teks": "2 × 10³",
+        "label": "② Hari",
+        "hasil": {
+         "angka": "2",
+         "id": "b"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan angkanya. Empat koma lima kali dua sama dengan sembilan.",
+      "tulis": [
+       {
+        "teks": "4,5 × 2 = 9",
+        "label": "③ Angka",
+        "dari": [
+         {
+          "angka": "4,5",
+          "hasil": "a"
+         },
+         {
+          "angka": "2",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pangkatnya dijumlah. Enam tambah tiga sama dengan sembilan. Jadi sembilan kali sepuluh pangkat sembilan baut.",
+      "tulis": [
+       {
+        "teks": "10⁶ × 10³ = 10⁹",
+        "label": "④ Pangkat"
+       },
+       {
+        "teks": "9 × 10⁹ baut",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "c"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu angka di depan koma",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, angka depannya sepuluh atau lebih. Dua puluh lima harus diubah jadi dua koma lima, dan pangkatnya naik satu.",
+      "tanda": [
+       {
+        "kutip": "1 ≤ a < 10",
+        "alat": "sorot",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 25 × 10³",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2,5 × 10⁴",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, tanda pangkat terbalik. Bilangan kecil pangkatnya negatif.",
+      "tulis": [
+       {
+        "teks": "✗ 0,00032 = 3,2 × 10⁴",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Besar positif, kecil negatif",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Satu angka di depan koma. Bilangan besar pangkatnya positif, bilangan kecil pangkatnya negatif.",
+      "tulis": [
+       {
+        "teks": "besar → n positif",
+        "warna": "biru"
+       },
+       {
+        "teks": "kecil → n negatif",
+        "warna": "biru"
+       },
+       {
+        "teks": "kali → pangkat dijumlah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

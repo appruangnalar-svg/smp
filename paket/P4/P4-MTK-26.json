@@ -1,0 +1,712 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-26",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Waktu Tempuh ke Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Bima bersekolah di Bima dan Laila bersekolah di Ternate. Keduanya mengikuti proyek daring tentang perjalanan ke sekolah. Bima mencatat waktu tempuh delapan siswa dari rumah ke sekolah dalam satuan menit."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasilnya ditampilkan pada diagram batang berikut. Laila membantu mengolah data tersebut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 460'><rect width='900' height='460' fill='#FEF3C7'/><text x='490' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>WAKTU TEMPUH SISWA KE SEKOLAH</text><line x1='90' y1='370' x2='880' y2='370' stroke='#FCD34D' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='325' x2='880' y2='325' stroke='#FCD34D' stroke-width='2'/><text x='78' y='333' font-size='22' text-anchor='end' fill='#475569'>5</text><line x1='90' y1='280' x2='880' y2='280' stroke='#FCD34D' stroke-width='2'/><text x='78' y='288' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='235' x2='880' y2='235' stroke='#FCD34D' stroke-width='2'/><text x='78' y='243' font-size='22' text-anchor='end' fill='#475569'>15</text><line x1='90' y1='190' x2='880' y2='190' stroke='#FCD34D' stroke-width='2'/><text x='78' y='198' font-size='22' text-anchor='end' fill='#475569'>20</text><line x1='90' y1='145' x2='880' y2='145' stroke='#FCD34D' stroke-width='2'/><text x='78' y='153' font-size='22' text-anchor='end' fill='#475569'>25</text><line x1='90' y1='100' x2='880' y2='100' stroke='#FCD34D' stroke-width='2'/><text x='78' y='108' font-size='22' text-anchor='end' fill='#475569'>30</text><g id='s1'><rect x='110' y='262' width='56' height='108' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='138' y='254' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>12</text></g><text x='138' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 1</text><g id='s2'><rect x='204' y='208' width='56' height='162' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='232' y='200' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>18</text></g><text x='232' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 2</text><g id='s3'><rect x='298' y='145' width='56' height='225' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='326' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>25</text></g><text x='326' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 3</text><g id='s4'><rect x='392' y='190' width='56' height='180' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='420' y='182' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>20</text></g><text x='420' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 4</text><g id='s5'><rect x='486' y='100' width='56' height='270' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='514' y='92' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>30</text></g><text x='514' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 5</text><g id='s6'><rect x='580' y='235' width='56' height='135' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='608' y='227' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>15</text></g><text x='608' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 6</text><g id='s7'><rect x='674' y='172' width='56' height='198' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='702' y='164' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>22</text></g><text x='702' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 7</text><g id='s8'><rect x='768' y='208' width='56' height='162' fill='#38BDF8' stroke='#0369A1' stroke-width='2'/><text x='796' y='200' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>18</text></g><text x='796' y='398' font-size='22' text-anchor='middle' fill='#374151'>Siswa 8</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Waktu (menit)</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Rata-rata waktu tempuh kedelapan siswa tersebut adalah ... .",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "18 menit"
+   },
+   {
+    "huruf": "B",
+    "teks": "19 menit"
+   },
+   {
+    "huruf": "C",
+    "teks": "20 menit"
+   },
+   {
+    "huruf": "D",
+    "teks": "30 menit"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Rata-rata = jumlah ÷ banyak",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya rata-rata. Rata-rata dihitung dengan menjumlahkan semua data, lalu membaginya dengan banyak data.",
+      "tanda": [
+       {
+        "kutip": "Rata-rata waktu tempuh",
+        "alat": "lingkar",
+        "label": "RATA-RATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan satuannya. Angka pada diagram adalah waktu tempuh dalam menit.",
+      "tanda": [
+       {
+        "kutip": "satuan menit",
+        "alat": "stabilo",
+        "label": "SATUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Datanya ada di diagram batang. Ada delapan batang, satu batang untuk setiap siswa.",
+      "tanda": [
+       {
+        "svg": "s1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "s8",
+        "alat": "sorot",
+        "label": "8 SISWA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung data awal",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan bertahap, lalu bagi",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui: ada delapan siswa. Angka pada diagram adalah waktu tempuh dalam menit.",
+      "tanda": [
+       {
+        "svg": "s1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "s8",
+        "alat": "sorot",
+        "label": "8 SISWA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "banyak siswa = 8",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "mencatat waktu tempuh delapan siswa"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Ditanya: berapa rata-rata waktu tempuhnya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "rata-rata = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ]
+      }
+     },
+     {
+      "narasi": "Rata-rata sama dengan jumlah dibagi banyak data.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "rata-rata = jumlah ÷ banyak data"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ]
+      }
+     },
+     {
+      "narasi": "Kita jumlahkan bertahap. Tiga siswa pertama: dua belas tambah delapan belas tambah dua puluh lima, hasilnya lima puluh lima.",
+      "tanda": [
+       {
+        "svg": "s1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "s2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "s3",
+        "alat": "sorot",
+        "label": "SISWA 1–3"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Siswa 1–3",
+        "teks": "12 + 18 + 25 = 55",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "s1"
+         },
+         {
+          "angka": "18",
+          "svg": "s2"
+         },
+         {
+          "angka": "25",
+          "svg": "s3"
+         }
+        ],
+        "hasil": {
+         "angka": "55",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "sorot": [
+        0,
+        1,
+        2
+       ],
+       "sudah": [],
+       "total": "55"
+      }
+     },
+     {
+      "narasi": "Tambahkan siswa keempat dan kelima: lima puluh lima tambah dua puluh tambah tiga puluh, hasilnya seratus lima.",
+      "tanda": [
+       {
+        "svg": "s4",
+        "alat": "sorot"
+       },
+       {
+        "svg": "s5",
+        "alat": "sorot",
+        "label": "SISWA 4–5"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Siswa 4–5",
+        "teks": "55 + 20 + 30 = 105",
+        "dari": [
+         {
+          "angka": "55",
+          "hasil": "h1"
+         },
+         {
+          "angka": "20",
+          "svg": "s4"
+         },
+         {
+          "angka": "30",
+          "svg": "s5"
+         }
+        ],
+        "hasil": {
+         "angka": "105",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "sorot": [
+        3,
+        4
+       ],
+       "sudah": [
+        0,
+        1,
+        2
+       ],
+       "total": "105"
+      }
+     },
+     {
+      "narasi": "Tambahkan siswa keenam dan ketujuh: seratus lima tambah lima belas tambah dua puluh dua, hasilnya seratus empat puluh dua.",
+      "tanda": [
+       {
+        "svg": "s6",
+        "alat": "sorot"
+       },
+       {
+        "svg": "s7",
+        "alat": "sorot",
+        "label": "SISWA 6–7"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Siswa 6–7",
+        "teks": "105 + 15 + 22 = 142",
+        "dari": [
+         {
+          "angka": "105",
+          "hasil": "h2"
+         },
+         {
+          "angka": "15",
+          "svg": "s6"
+         },
+         {
+          "angka": "22",
+          "svg": "s7"
+         }
+        ],
+        "hasil": {
+         "angka": "142",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "sorot": [
+        5,
+        6
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "total": "142"
+      }
+     },
+     {
+      "narasi": "Terakhir siswa kedelapan: seratus empat puluh dua tambah delapan belas, hasilnya seratus enam puluh.",
+      "tanda": [
+       {
+        "svg": "s8",
+        "alat": "sorot",
+        "label": "SISWA 8"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Siswa 8",
+        "teks": "142 + 18 = 160",
+        "dari": [
+         {
+          "angka": "142",
+          "hasil": "h3"
+         },
+         {
+          "angka": "18",
+          "svg": "s8"
+         }
+        ],
+        "hasil": {
+         "angka": "160",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "sorot": [
+        7
+       ],
+       "sudah": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "total": "160"
+      }
+     },
+     {
+      "narasi": "Dibagi delapan siswa, rata-ratanya dua puluh menit.",
+      "tulis": [
+       {
+        "label": "⑤ Rata-rata",
+        "teks": "160 : 8 = 20",
+        "dari": [
+         {
+          "angka": "160",
+          "hasil": "h4"
+         },
+         {
+          "angka": "8",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h5"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "rata": 20
+      }
+     },
+     {
+      "narasi": "Jadi rata-ratanya dua puluh menit.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "rata-rata = 20 menit",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        18,
+        25,
+        20,
+        30,
+        15,
+        22,
+        18
+       ],
+       "nama": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+       ],
+       "rata": 20,
+       "tunda": -5
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Jangan tertukar ukuran lain",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Delapan belas menit adalah nilai yang paling sering muncul, yaitu modus. Itu bukan rata-rata.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu modus, bukan rata-rata"
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan belas menit adalah nilai tengah data yang sudah diurutkan. Itu juga bukan rata-rata.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "itu nilai tengah"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh menit sama dengan hasil hitungan kita. Opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "160 : 8 = 20"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh menit adalah waktu tempuh terlama, bukan rata-rata.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu waktu terlama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Rata-rata bukan modus",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih nilai yang paling sering muncul atau lupa membagi. Padahal rata-rata adalah jumlah dibagi banyak data.",
+      "tulis": [
+       {
+        "teks": "✗ nilai paling sering = 18",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "18",
+          "svg": "s2"
+         }
+        ]
+       },
+       {
+        "teks": "✗ lupa dibagi = jumlahnya saja",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ rata-rata = jumlah ÷ banyak data",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlahkan lalu bagi",
+    "narasi": "Jadi jawabannya C, dua puluh menit.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rata-rata sama dengan jumlah dibagi banyak data. Tipsnya, jumlahkan bertahap supaya tidak keliru.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 20 menit",
+        "warna": "biru"
+       },
+       "Konsep: rata-rata = jumlah ÷ banyak data",
+       {
+        "teks": "Tips: jumlahkan bertahap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

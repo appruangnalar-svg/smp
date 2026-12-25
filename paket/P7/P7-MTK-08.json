@@ -1,0 +1,722 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-08",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Perjalanan Kereta Antarkota",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Perjalanan Kereta Antarkota"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Putri, siswa di Palu, membaca grafik perjalanan sebuah kereta antarkota. Kereta berangkat dari stasiun asal, berhenti sebentar di stasiun transit, lalu melanjutkan perjalanan. Grafik menunjukkan jarak kereta dari stasiun asal terhadap waktu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kereta bergerak dengan kecepatan tetap pada tiap bagian perjalanan."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 520' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' font-size='26'><line x1='110.0' y1='70' x2='110.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='235.0' y1='70' x2='235.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='360.0' y1='70' x2='360.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='485.0' y1='70' x2='485.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='610.0' y1='70' x2='610.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='735.0' y1='70' x2='735.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='860.0' y1='70' x2='860.0' y2='420' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='420.0' x2='860' y2='420.0' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='361.7' x2='860' y2='361.7' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='303.3' x2='860' y2='303.3' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='245.0' x2='860' y2='245.0' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='186.7' x2='860' y2='186.7' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='128.3' x2='860' y2='128.3' stroke='#dddddd' stroke-width='2'/><line x1='110' y1='70.0' x2='860' y2='70.0' stroke='#dddddd' stroke-width='2'/><line id='sumbu-x' x1='110' y1='420' x2='860' y2='420' stroke='#222222' stroke-width='3'/><line id='sumbu-y' x1='110' y1='420' x2='110' y2='70' stroke='#222222' stroke-width='3'/><text id='waktu-0' x='110.0' y='456' text-anchor='middle'>0</text><text id='waktu-15' x='235.0' y='456' text-anchor='middle'>15</text><text id='waktu-30' x='360.0' y='456' text-anchor='middle'>30</text><text id='waktu-45' x='485.0' y='456' text-anchor='middle'>45</text><text id='waktu-60' x='610.0' y='456' text-anchor='middle'>60</text><text id='waktu-75' x='735.0' y='456' text-anchor='middle'>75</text><text id='waktu-90' x='860.0' y='456' text-anchor='middle'>90</text><text id='jarak-0' x='98' y='429.0' text-anchor='end'>0</text><text id='jarak-20' x='98' y='370.7' text-anchor='end'>20</text><text id='jarak-40' x='98' y='312.3' text-anchor='end'>40</text><text id='jarak-60' x='98' y='254.0' text-anchor='end'>60</text><text id='jarak-80' x='98' y='195.7' text-anchor='end'>80</text><text id='jarak-100' x='98' y='137.3' text-anchor='end'>100</text><text id='jarak-120' x='98' y='79.0' text-anchor='end'>120</text><text id='judul-y' x='20' y='40' text-anchor='start' font-weight='bold'>Jarak (km)</text><text id='judul-x' x='880' y='504' text-anchor='end' font-weight='bold'>Waktu (menit)</text><line id='ruas-1' x1='110.0' y1='420.0' x2='360.0' y2='303.3' stroke='#1f4e9a' stroke-width='5'/><line id='ruas-berhenti' x1='360.0' y1='303.3' x2='485.0' y2='303.3' stroke='#1f4e9a' stroke-width='5'/><line id='ruas-3' x1='485.0' y1='303.3' x2='735.0' y2='128.3' stroke='#1f4e9a' stroke-width='5'/><circle id='titik-0' cx='110.0' cy='420.0' r='8' fill='#1f4e9a'/><circle id='titik-30' cx='360.0' cy='303.3' r='8' fill='#1f4e9a'/><circle id='titik-45' cx='485.0' cy='303.3' r='8' fill='#1f4e9a'/><circle id='titik-75' cx='735.0' cy='128.3' r='8' fill='#1f4e9a'/></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap pernyataan berikut Benar atau Salah!",
+  "pernyataan": [
+   "Kereta berhenti di stasiun transit selama 20 menit.",
+   "Sebelum berhenti, kereta melaju lebih cepat daripada setelah berhenti.",
+   "Setelah berhenti, kecepatan kereta adalah 120 km/jam."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor delapan",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu grafik dan ketiga pernyataannya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami grafik",
+    "langkah": "Pahami",
+    "ringkas": "Datar berarti berhenti",
+    "narasi": "Kita pahami dulu cara membaca grafiknya.",
+    "butir": [
+     {
+      "narasi": "Sumbu mendatar menunjukkan waktu dalam menit. Sumbu tegak menunjukkan jarak dari stasiun asal dalam kilometer.",
+      "tanda": [
+       {
+        "svg": "judul-x",
+        "alat": "sorot",
+        "label": "WAKTU"
+       },
+       {
+        "svg": "judul-y",
+        "alat": "sorot",
+        "label": "JARAK"
+       }
+      ],
+      "tulis": [
+       "mendatar = waktu (menit)",
+       "tegak = jarak (km)"
+      ]
+     },
+     {
+      "narasi": "Garis mendatar berarti jarak tidak berubah, jadi kereta berhenti. Garis miring naik berarti kereta bergerak. Makin curam, makin cepat.",
+      "tanda": [
+       {
+        "svg": "ruas-berhenti",
+        "alat": "garis",
+        "label": "KERETA BERHENTI"
+       }
+      ],
+      "tulis": [
+       "garis datar = berhenti",
+       "makin curam = makin cepat"
+      ]
+     },
+     {
+      "narasi": "Soal menyebut kecepatan tetap pada tiap bagian. Jadi, setiap garis lurus punya satu kecepatan.",
+      "tanda": [
+       {
+        "kutip": "Kereta bergerak dengan kecepatan tetap pada tiap bagian perjalanan.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "garis lurus = kecepatan tetap"
+      ]
+     },
+     {
+      "narasi": "Benar berarti pernyataan sesuai grafik. Salah berarti ada bagian yang tidak sesuai.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai grafik",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai grafik",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kecepatan setelah berhenti",
+    "langkah": "Hitung",
+    "ringkas": "Jarak dibagi waktu",
+    "narasi": "Pernyataan kedua dan ketiga membahas kecepatan. Kita hitung dulu kecepatan setelah berhenti.",
+    "butir": [
+     {
+      "narasi": "Kita lihat bagian akhir grafik, yaitu setelah kereta berhenti.",
+      "tanda": [
+       {
+        "svg": "ruas-3",
+        "alat": "sorot",
+        "label": "BAGIAN AKHIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada bagian akhir, kereta mulai bergerak lagi pada menit empat puluh lima dan sampai pada menit tujuh puluh lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "waktu: 45 → 75 menit",
+        "dari": [
+         {
+          "angka": "45",
+          "svg": "waktu-45"
+         },
+         {
+          "angka": "75",
+          "svg": "waktu-75"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "45",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "75",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jaraknya naik dari empat puluh kilometer menjadi seratus kilometer.",
+      "tulis": [
+       {
+        "teks": "jarak: 40 → 100 km",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "jarak-40"
+         },
+         {
+          "angka": "100",
+          "svg": "jarak-100"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "40",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "100",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kecepatan = … km/jam ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Pertama, kita cari lamanya. Menit tujuh puluh lima dikurangi menit empat puluh lima sama dengan tiga puluh menit.",
+      "tulis": [
+       {
+        "label": "① Waktu",
+        "teks": "75 − 45 = 30 menit",
+        "dari": [
+         {
+          "angka": "75",
+          "hasil": "d2"
+         },
+         {
+          "angka": "45",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, kita cari kenaikan jaraknya. Seratus dikurangi empat puluh sama dengan enam puluh kilometer.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-45",
+        "ke": "titik-75",
+        "maju": "maju 30 menit",
+        "naik": "naik 60 km"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Jarak",
+        "teks": "100 − 40 = 60 km",
+        "dari": [
+         {
+          "angka": "100",
+          "hasil": "d4"
+         },
+         {
+          "angka": "40",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kecepatan dinyatakan per jam. Satu jam sama dengan enam puluh menit, dan enam puluh dibagi tiga puluh sama dengan dua.",
+      "tulis": [
+       {
+        "label": "③ Per jam",
+        "teks": "60 : 30 = 2",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, dalam satu jam kereta menempuh dua kali enam puluh kilometer, yaitu seratus dua puluh kilometer.",
+      "tulis": [
+       {
+        "label": "④ Kecepatan",
+        "teks": "60 × 2 = 120 km/jam",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h4"
+        }
+       },
+       {
+        "label": "Jadi",
+        "teks": "setelah berhenti: 120 km/jam",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "h4"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan pertama",
+    "langkah": "P1",
+    "ringkas": "Berapa lama berhenti?",
+    "narasi": "Kita cek pernyataan pertama.",
+    "butir": [
+     {
+      "narasi": "Klaimnya, kereta berhenti selama dua puluh menit. Kita cek lamanya berhenti pada grafik.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "selama 20 menit",
+        "alat": "garis",
+        "label": "LAMA BERHENTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Kereta berhenti ketika garisnya mendatar. Garis itu mulai pada menit tiga puluh dan berakhir pada menit empat puluh lima.",
+      "tanda": [
+       {
+        "svg": "ruas-berhenti",
+        "alat": "garis",
+        "label": "KERETA BERHENTI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "berhenti: 30 → 45 menit",
+        "dari": [
+         {
+          "angka": "30",
+          "svg": "waktu-30"
+         },
+         {
+          "angka": "45",
+          "svg": "waktu-45"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "45",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "lama berhenti = … menit ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Lama berhenti sama dengan waktu akhir dikurangi waktu awal. Empat puluh lima dikurangi tiga puluh sama dengan lima belas menit.",
+      "tulis": [
+       {
+        "label": "① Lama",
+        "teks": "45 − 30 = 15 menit",
+        "dari": [
+         {
+          "angka": "45",
+          "hasil": "d2"
+         },
+         {
+          "angka": "30",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kereta berhenti lima belas menit, bukan dua puluh menit. Jadi, pernyataan pertama salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "berhenti lima belas menit"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "15 menit ≠ 20 menit → Salah",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h1"
+         },
+         {
+          "angka": "20",
+          "pernyataan": 1
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan kedua",
+    "langkah": "P2",
+    "ringkas": "Bandingkan kecepatannya",
+    "narasi": "Sekarang pernyataan kedua.",
+    "butir": [
+     {
+      "narasi": "Klaimnya, sebelum berhenti kereta melaju lebih cepat daripada setelah berhenti. Kita bandingkan kecepatan kedua bagian.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "melaju lebih cepat",
+        "alat": "garis",
+        "label": "KECEPATAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Kecepatan setelah berhenti sudah kita hitung, yaitu seratus dua puluh kilometer per jam.",
+      "tanda": [
+       {
+        "svg": "ruas-1",
+        "alat": "sorot",
+        "label": "BAGIAN AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang kita hitung bagian pertama, dari menit nol sampai menit tiga puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sebelum: 40 km dalam 30 menit",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "jarak-40"
+         },
+         {
+          "angka": "30",
+          "svg": "waktu-30"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "40",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "30",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kecepatan sebelum = … km/jam ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kecepatan dinyatakan per jam. Satu jam sama dengan enam puluh menit, dan enam puluh dibagi tiga puluh sama dengan dua.",
+      "tulis": [
+       {
+        "label": "① Per jam",
+        "teks": "60 : 30 = 2",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dalam satu jam kereta menempuh dua kali empat puluh kilometer, yaitu delapan puluh kilometer.",
+      "tulis": [
+       {
+        "label": "② Kecepatan",
+        "teks": "40 × 2 = 80 km/jam",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan puluh lebih kecil daripada seratus dua puluh. Jadi, sebelum berhenti kereta justru lebih lambat, dan pernyataan kedua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "sebelum berhenti lebih lambat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Banding",
+        "teks": "80 < 120 km/jam",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "h2"
+         }
+        ]
+       },
+       {
+        "label": "Jadi",
+        "teks": "sebelum lebih lambat → Salah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan ketiga",
+    "langkah": "P3",
+    "ringkas": "Cocokkan hasil hitung",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "butir": [
+     {
+      "narasi": "Klaimnya, kecepatan setelah berhenti adalah seratus dua puluh kilometer per jam. Kita cocokkan dengan hasil hitung tadi.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "ruas-3",
+        "alat": "sorot",
+        "label": "BAGIAN AKHIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada bagian akhir, kereta maju tiga puluh menit dan naik enam puluh kilometer.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-45",
+        "ke": "titik-75",
+        "maju": "maju 30 menit",
+        "naik": "naik 60 km"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu sama dengan seratus dua puluh kilometer dalam satu jam.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kata soal: 120 km/jam",
+        "dari": [
+         {
+          "angka": "120",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil hitung sama dengan pernyataan. Jadi, pernyataan ketiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "sama dengan hasil hitung"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "hasil hitung sama → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satuan dan garis datar",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan mengira garis mendatar berarti kereta melaju tetap. Garis mendatar berarti jarak tidak bertambah, jadi kereta berhenti.",
+      "tanda": [
+       {
+        "svg": "ruas-berhenti",
+        "alat": "sorot",
+        "label": "BERHENTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ garis datar = kereta melaju",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ garis datar = kereta berhenti",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jangan langsung menyebut jarak sebagai kecepatan. Waktunya dalam menit, jadi ubah dulu ke jam.",
+      "tanda": [
+       {
+        "svg": "judul-x",
+        "alat": "sorot",
+        "label": "SATUAN WAKTU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ jarak langsung jadi km/jam",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ubah menit ke jam dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Datar berhenti, curam cepat",
+    "narasi": "Jadi jawabannya, salah, salah, dan benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, pada grafik jarak terhadap waktu, garis datar berarti berhenti dan garis lebih curam berarti lebih cepat."
+     },
+     {
+      "narasi": "Tipsnya, kecepatan adalah jarak dibagi waktu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah / Salah / Benar",
+        "warna": "biru"
+       },
+       "Konsep: grafik jarak–waktu",
+       {
+        "teks": "Tips: kecepatan = jarak : waktu, ubah menit ke jam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

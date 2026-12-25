@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-14",
  "paket": 1,
  "mapel": "Matematika",
@@ -101,23 +101,46 @@
     "judul": "Cari polanya",
     "langkah": "Pola",
     "ringkas": "Tahap n: n kali n",
-    "narasi": "Kita amati tiga tahap pada gambar.",
+    "narasi": "Kita tulis yang diketahui, lalu cari polanya.",
     "butir": [
      {
-      "narasi": "Tahap satu berisi satu gelas.",
+      "narasi": "Diketahui: yang diminta adalah tahap kedua belas.",
       "tanda": [
        {
-        "svg": "tahap-1",
-        "alat": "sorot",
-        "label": "TAHAP 1"
+        "kutip": "pada tahap ke-12",
+        "alat": "lingkar",
+        "label": "TAHAP 12"
        }
       ],
       "tulis": [
-       "Tahap 1: 1 gelas"
+       {
+        "label": "Diketahui",
+        "teks": "tahap = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "pada tahap ke-12"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Tahap dua punya dua baris: satu gelas di atas dan tiga gelas di bawah. Jadi totalnya empat gelas.",
+      "narasi": "Yang ditanya: berapa seluruh gelas pada piramida itu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jumlah gelas = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cari polanya dari gambar. Tahap dua punya satu gelas di atas dan tiga gelas di bawah. Jumlahnya empat gelas.",
       "tanda": [
        {
         "svg": "tahap-2",
@@ -126,45 +149,132 @@
        }
       ],
       "tulis": [
-       "Tahap 2: 1 + 3 = 4 gelas"
+       {
+        "label": "① Tahap 2",
+        "teks": "1 + 3 = 4",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "t2-baris-1"
+         },
+         {
+          "angka": "3",
+          "svg": "t2-baris-2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
       ]
      },
      {
-      "narasi": "Tahap tiga berisi baris satu, tiga, dan lima gelas. Jadi totalnya sembilan gelas.",
+      "narasi": "Tahap tiga sama dengan tahap dua ditambah satu baris baru. Baris baru itu berisi lima gelas. Jumlahnya sembilan gelas.",
       "tanda": [
        {
-        "svg": "tahap-3",
+        "svg": "t3-baris-3",
         "alat": "sorot",
-        "label": "TAHAP 3"
+        "label": "BARIS BARU"
        }
       ],
       "tulis": [
-       "Tahap 3: 1 + 3 + 5 = 9 gelas"
-      ]
-     },
-     {
-      "narasi": "Totalnya satu, empat, sembilan. Itu satu kali satu, dua kali dua, dan tiga kali tiga.",
-      "tulis": [
-       "1 = 1×1,  4 = 2×2,  9 = 3×3",
        {
-        "teks": "dugaan: tahap n = n × n",
-        "warna": "biru"
+        "label": "② Tahap 3",
+        "teks": "4 + 5 = 9",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "svg": "t3-baris-3"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h2"
+        }
        }
       ]
      },
      {
-      "narasi": "Kita buktikan. Tahap ke n punya n baris: satu, tiga, lima, dan seterusnya. Dengan rumus jumlah deret, hasilnya n kali n.",
+      "narasi": "Jumlahnya satu, empat, sembilan. Itu satu kali satu, dua kali dua, dan tiga kali tiga.",
       "tulis": [
-       "Tahap n: 1 + 3 + 5 + … + (2n − 1)",
-       "S = n/2 × (1 + (2n − 1)) = n × n"
+       {
+        "label": "③ Pola",
+        "teks": "1, 4, 9 = 1×1, 2×2, 3×3",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "9",
+          "hasil": "h2"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Untuk tahap kedua belas, dua belas kali dua belas, yaitu seratus empat puluh empat gelas.",
+      "narasi": "Tahap ke n punya n baris. Baris paling atas dan paling bawah dipasangkan, jumlahnya dua n.",
       "tulis": [
        {
-        "teks": "Tahap 12: 12 × 12 = 144",
-        "warna": "hijau"
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "tahap n = jumlah deret ganjil = n × n"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada setengah n pasangan, jadi totalnya n kali n."
+     },
+     {
+      "narasi": "Untuk tahap kedua belas, dua belas kali dua belas. Hasilnya seratus empat puluh empat.",
+      "tulis": [
+       {
+        "label": "④ Tahap 12",
+        "teks": "12 × 12 = 144",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "144",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi seluruhnya ada seratus empat puluh empat gelas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tahap 12 = 144 gelas",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "144",
+          "hasil": "h3"
+         }
+        ]
        }
       ]
      }
@@ -178,7 +288,7 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, dua puluh tiga. Ini hanya baris paling bawah, yaitu dua kali dua belas dikurangi satu.",
+      "narasi": "Opsi A, dua puluh tiga. Ini hanya banyak gelas pada baris paling bawah, bukan seluruh piramida.",
       "tanda": [
        {
         "opsi": "A",
@@ -188,12 +298,12 @@
       ]
      },
      {
-      "narasi": "Opsi B, tujuh puluh delapan. Ini rumus dua belas kali tiga belas dibagi dua, padahal baris naik dua-dua.",
+      "narasi": "Opsi B, tujuh puluh delapan. Ini jumlah satu sampai dua belas, padahal baris piramida naik dua-dua, bukan satu-satu.",
       "tanda": [
        {
         "opsi": "B",
         "benar": false,
-        "catatan": "salah rumus deret"
+        "catatan": "salah, baris naik dua"
        }
       ]
      },
@@ -208,7 +318,7 @@
       ]
      },
      {
-      "narasi": "Opsi D, seratus lima puluh enam. Ini dua belas kali tiga belas, hasil kalau tahap dikira n kali n tambah satu.",
+      "narasi": "Opsi D, seratus lima puluh enam. Ini dua belas kali tiga belas, yaitu n kali n ditambah n.",
       "tanda": [
        {
         "opsi": "D",
@@ -231,7 +341,13 @@
       "tulis": [
        {
         "teks": "✗ baris bawah saja = 23",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "23",
+          "opsi": "A"
+         }
+        ]
        },
        {
         "teks": "✓ jumlahkan semua baris",
@@ -240,15 +356,31 @@
       ]
      },
      {
-      "narasi": "Kedua, memakai rumus n kali n tambah satu dibagi dua. Itu untuk baris yang naik satu-satu, bukan dua-dua.",
+      "narasi": "Kedua, menjumlahkan satu, dua, tiga, dan seterusnya sampai dua belas. Itu untuk baris yang naik satu-satu, bukan dua-dua.",
       "tulis": [
        {
-        "teks": "✗ 1 + 2 + 3 + … (naik 1)",
-        "warna": "merah"
+        "teks": "✗ 1 + 2 + … + 12 = 78",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "pada tahap ke-12"
+         },
+         {
+          "angka": "78",
+          "opsi": "B"
+         }
+        ]
        },
        {
-        "teks": "✓ 1 + 3 + 5 + … (naik 2)",
-        "warna": "hijau"
+        "teks": "✓ baris naik 2 → tahap n = n × n",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "dua gelas lebih banyak"
+         }
+        ]
        }
       ]
      }
@@ -262,15 +394,21 @@
     "narasi": "Jadi jawabannya C, seratus empat puluh empat gelas.",
     "butir": [
      {
-      "narasi": "Konsepnya jumlah deret bilangan ganjil. Tipsnya, tulis tiga tahap pertama, lihat hasilnya satu, empat, sembilan, lalu cari rumusnya.",
+      "narasi": "Konsepnya jumlah deret bilangan ganjil. Tipsnya, hitung tiga tahap pertama, cari polanya, lalu terapkan ke tahap yang ditanya.",
       "tulis": [
        {
         "teks": "Jawaban: C · 144 gelas",
-        "warna": "biru"
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "144",
+          "opsi": "C"
+         }
+        ]
        },
        "Konsep: jumlah deret bilangan ganjil",
        {
-        "teks": "Tips: 1, 4, 9 → tahap n = n × n",
+        "teks": "Tips: hitung tahap awal → cari pola",
         "warna": "hijau"
        }
       ]

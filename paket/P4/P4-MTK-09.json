@@ -1,0 +1,526 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-09",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Bisa parkir",
+  "Tidak bisa parkir"
+ ],
+ "kunci": [
+  "Tidak bisa parkir",
+  "Bisa parkir",
+  "Tidak bisa parkir"
+ ],
+ "judul": "Denah Parkir di Balige",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Denah Parkir di Balige"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiur tinggal di Balige. Hari ini ia mengantar ayahnya ke acara di tepi Danau Toba. Pengelola membuat denah tempat parkir pada petak koordinat. Jalur mobil berada di sepanjang sumbu x dan sumbu y. Setiap tempat parkir ditandai dengan kotak. Kotak merah berisi mobil, sedangkan kotak hijau putus-putus kosong."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 940 540\">\n<rect width=\"940\" height=\"540\" fill=\"#fff\"/>\n<rect x=\"42\" y=\"54\" width=\"576\" height=\"432\" fill=\"#F1F5F9\"/>\n<path d=\"M42 486V54M78 486V54M114 486V54M150 486V54M186 486V54M222 486V54M258 486V54M294 486V54M330 486V54M366 486V54M402 486V54M438 486V54M474 486V54M510 486V54M546 486V54M582 486V54M618 486V54M42 486H618M42 450H618M42 414H618M42 378H618M42 342H618M42 306H618M42 270H618M42 234H618M42 198H618M42 162H618M42 126H618M42 90H618M42 54H618\" fill=\"none\" stroke=\"#64748B\" stroke-opacity=\".4\" stroke-width=\"1.5\"/>\n<line id=\"sumbu-x\" x1=\"42\" y1=\"270\" x2=\"618\" y2=\"270\" stroke=\"#1E1B4B\" stroke-width=\"4\"/>\n<line id=\"sumbu-y\" x1=\"330\" y1=\"486\" x2=\"330\" y2=\"54\" stroke=\"#1E1B4B\" stroke-width=\"4\"/>\n<g id=\"grup-mobil\"><rect x=\"162\" y=\"398\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"172\" y=\"404\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"173\" cy=\"430\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"199\" cy=\"430\" r=\"5\" fill=\"#7F1D1D\"/><rect id=\"titik-2-min4\" x=\"378\" y=\"398\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"388\" y=\"404\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"389\" cy=\"430\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"415\" cy=\"430\" r=\"5\" fill=\"#7F1D1D\"/><rect id=\"titik-6-min4\" x=\"522\" y=\"398\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"532\" y=\"404\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"533\" cy=\"430\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"559\" cy=\"430\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"90\" y=\"326\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"100\" y=\"332\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"101\" cy=\"358\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"127\" cy=\"358\" r=\"5\" fill=\"#7F1D1D\"/><rect id=\"titik-min4-min2\" x=\"162\" y=\"326\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"172\" y=\"332\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"173\" cy=\"358\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"199\" cy=\"358\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"522\" y=\"326\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"532\" y=\"332\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"533\" cy=\"358\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"559\" cy=\"358\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"234\" y=\"182\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"244\" y=\"188\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"245\" cy=\"214\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"271\" cy=\"214\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"378\" y=\"182\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"388\" y=\"188\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"389\" cy=\"214\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"415\" cy=\"214\" r=\"5\" fill=\"#7F1D1D\"/><rect id=\"titik-4-2\" x=\"450\" y=\"182\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"460\" y=\"188\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"461\" cy=\"214\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"487\" cy=\"214\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"90\" y=\"110\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"100\" y=\"116\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"101\" cy=\"142\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"127\" cy=\"142\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"234\" y=\"110\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"244\" y=\"116\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"245\" cy=\"142\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"271\" cy=\"142\" r=\"5\" fill=\"#7F1D1D\"/><rect x=\"450\" y=\"110\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><rect x=\"460\" y=\"116\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#fff\" fill-opacity=\".85\"/><circle cx=\"461\" cy=\"142\" r=\"5\" fill=\"#7F1D1D\"/><circle cx=\"487\" cy=\"142\" r=\"5\" fill=\"#7F1D1D\"/></g>\n<g id=\"grup-kosong\"><rect x=\"90\" y=\"398\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"114\" y=\"422\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect id=\"titik-min2-min4\" x=\"234\" y=\"398\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"258\" y=\"422\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"450\" y=\"398\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"474\" y=\"422\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"234\" y=\"326\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"258\" y=\"350\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"378\" y=\"326\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"402\" y=\"350\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"450\" y=\"326\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"474\" y=\"350\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"90\" y=\"182\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"114\" y=\"206\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect id=\"titik-min4-2\" x=\"162\" y=\"182\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"186\" y=\"206\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"522\" y=\"182\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"546\" y=\"206\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"162\" y=\"110\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"186\" y=\"134\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect x=\"378\" y=\"110\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"402\" y=\"134\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text><rect id=\"titik-6-4\" x=\"522\" y=\"110\" width=\"48\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"546\" y=\"134\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#166534\">P</text></g>\n<g font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\"><text x=\"42\" y=\"296\">-8</text><text x=\"78\" y=\"296\">-7</text><text x=\"114\" y=\"296\">-6</text><text x=\"150\" y=\"296\">-5</text><text x=\"186\" y=\"296\">-4</text><text x=\"222\" y=\"296\">-3</text><text x=\"258\" y=\"296\">-2</text><text x=\"294\" y=\"296\">-1</text><text x=\"366\" y=\"296\">1</text><text x=\"402\" y=\"296\">2</text><text x=\"438\" y=\"296\">3</text><text x=\"474\" y=\"296\">4</text><text x=\"510\" y=\"296\">5</text><text x=\"546\" y=\"296\">6</text><text x=\"582\" y=\"296\">7</text><text x=\"618\" y=\"296\">8</text></g>\n<g font-size=\"22\" font-weight=\"700\" fill=\"#1E1B4B\"><text x=\"322\" y=\"494\" text-anchor=\"end\">-6</text><text x=\"322\" y=\"458\" text-anchor=\"end\">-5</text><text x=\"322\" y=\"422\" text-anchor=\"end\">-4</text><text x=\"322\" y=\"386\" text-anchor=\"end\">-3</text><text x=\"322\" y=\"350\" text-anchor=\"end\">-2</text><text x=\"322\" y=\"314\" text-anchor=\"end\">-1</text><text x=\"322\" y=\"242\" text-anchor=\"end\">1</text><text x=\"322\" y=\"206\" text-anchor=\"end\">2</text><text x=\"322\" y=\"170\" text-anchor=\"end\">3</text><text x=\"322\" y=\"134\" text-anchor=\"end\">4</text><text x=\"322\" y=\"98\" text-anchor=\"end\">5</text><text x=\"322\" y=\"62\" text-anchor=\"end\">6</text><text x=\"322\" y=\"296\" text-anchor=\"end\">0</text></g>\n<text x=\"628\" y=\"262\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">x</text>\n<text x=\"340\" y=\"48\" font-size=\"26\" font-weight=\"700\" fill=\"#1E1B4B\">y</text>\n<rect id=\"legenda-mobil\" x=\"680\" y=\"40\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#B91C1C\" stroke-width=\"3\"/><text x=\"755\" y=\"72\" font-size=\"24\" font-weight=\"700\" fill=\"#1E1B4B\">Ada mobil</text>\n<rect id=\"legenda-kosong\" x=\"680\" y=\"110\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"755\" y=\"142\" font-size=\"24\" font-weight=\"700\" fill=\"#1E1B4B\">Kosong</text>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiur ingin memarkir mobil ayahnya di tempat yang sudah ia pilih. Ia hanya dapat parkir jika tempat itu kosong."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah Tiur \"Bisa parkir\" atau \"Tidak bisa parkir\" pada setiap pilihan berikut!",
+  "pernyataan": [
+   "Tiur memilih tempat parkir di titik (-4,-2).",
+   "Tiur memilih tempat parkir yang berjarak 4 satuan di sebelah kiri sumbu y dan 2 satuan di atas sumbu x.",
+   "Tiur memilih tempat parkir di titik (6,-4)."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami denahnya",
+    "langkah": "Pahami",
+    "ringkas": "Merah atau hijau?",
+    "narasi": "Kita pahami dulu tanda pada denah parkir.",
+    "butir": [
+     {
+      "narasi": "Kotak merah berarti sudah ada mobil. Tempat itu tidak bisa dipakai parkir.",
+      "tanda": [
+       {
+        "kutip": "Kotak merah berisi mobil",
+        "alat": "stabilo",
+        "label": "ADA MOBIL"
+       },
+       {
+        "svg": "legenda-mobil",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Merah = ada mobil → tidak bisa parkir",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kotak hijau putus-putus berarti masih kosong. Tempat itu bisa dipakai parkir.",
+      "tanda": [
+       {
+        "kutip": "kotak hijau putus-putus kosong",
+        "alat": "stabilo",
+        "label": "KOSONG"
+       },
+       {
+        "svg": "legenda-kosong",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Hijau putus-putus = kosong → bisa parkir",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiur hanya bisa parkir kalau tempatnya kosong. Jadi tugas kita adalah menemukan tempat itu di denah, lalu melihat warnanya.",
+      "tanda": [
+       {
+        "kutip": "Ia hanya dapat parkir jika tempat itu kosong.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "Cari titiknya → lihat warna kotak"
+      ]
+     },
+     {
+      "narasi": "Titik dibaca dari x dulu, lalu y. Jarak dari sumbu y menunjukkan x, kiri berarti negatif.",
+      "tanda": [
+       {
+        "svg": "sumbu-y",
+        "alat": "sorot",
+        "label": "SUMBU Y"
+       },
+       {
+        "svg": "sumbu-x",
+        "alat": "sorot",
+        "label": "SUMBU X"
+       }
+      ]
+     },
+     {
+      "narasi": "Jarak dari sumbu x menunjukkan y, bawah berarti negatif.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "(x, y): x kanan(+)/kiri(−), y atas(+)/bawah(−)",
+        "warna": "biru"
+       },
+       "Jarak dari sumbu y → x · jarak dari sumbu x → y"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (−4, −2)",
+    "langkah": "P1",
+    "ringkas": "Mobil atau kosong?",
+    "narasi": "Pernyataan satu: titik minus empat koma minus dua.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kotak parkir di titik ini kosong?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X minus empat, geser ke kiri empat. Y minus dua, turun dua. Titiknya ada di kiri bawah.",
+      "tanda": [
+       {
+        "svg": "titik-min4-min2",
+        "alat": "lingkar",
+        "label": "(-4, -2)"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = −4 → kiri 4 · y = −2 → bawah 2",
+        "dari": [
+         {
+          "angka": "−4",
+          "pernyataan": 1
+         },
+         {
+          "angka": "−2",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di titik itu ada kotak merah berisi mobil. Tempat itu sudah terisi.",
+      "tanda": [
+       {
+        "svg": "titik-min4-min2",
+        "alat": "sorot",
+        "label": "ADA MOBIL"
+       },
+       {
+        "svg": "titik-min4-min2",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kotak merah ✓ ada mobil",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Tempat itu tidak kosong, jadi Tiur tidak bisa parkir di sana.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak bisa parkir",
+        "catatan": "kotak merah, ada mobil"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kotak merah → Tidak bisa parkir",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Jarak dari sumbu",
+    "langkah": "P2",
+    "ringkas": "Mobil atau kosong?",
+    "narasi": "Pernyataan dua: tempat yang diberikan lewat jarak dari sumbu.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Kalimat ini belum berbentuk titik. Kita ubah dulu menjadi titik, satu sumbu pada satu waktu.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat satuan di sebelah kiri sumbu y. Kiri berarti negatif, jadi x sama dengan minus empat.",
+      "tanda": [
+       {
+        "kutip": "4 satuan di sebelah kiri sumbu y",
+        "alat": "garis",
+        "label": "X = -4"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kiri 4 → x = −4",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 satuan di sebelah kiri sumbu y"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua satuan di atas sumbu x. Atas berarti positif, jadi y sama dengan dua.",
+      "tanda": [
+       {
+        "kutip": "2 satuan di atas sumbu x",
+        "alat": "garis",
+        "label": "Y = 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "atas 2 → y = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 satuan di atas sumbu x"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi titiknya minus empat koma dua. Kita geser ke kiri empat, lalu naik dua.",
+      "tanda": [
+       {
+        "svg": "titik-min4-2",
+        "alat": "lingkar",
+        "label": "(-4, 2)"
+       }
+      ],
+      "tulis": [
+       "titik = (−4, 2)"
+      ]
+     },
+     {
+      "narasi": "Di titik itu ada kotak hijau putus-putus. Tempat itu masih kosong.",
+      "tanda": [
+       {
+        "svg": "titik-min4-2",
+        "alat": "sorot",
+        "label": "KOSONG"
+       },
+       {
+        "svg": "titik-min4-2",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kotak hijau ✓ kosong",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tempat itu kosong, jadi Tiur bisa parkir di sana.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Bisa parkir",
+        "catatan": "kotak hijau, kosong"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kotak hijau → Bisa parkir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Titik (6, −4)",
+    "langkah": "P3",
+    "ringkas": "Mobil atau kosong?",
+    "narasi": "Pernyataan tiga: titik enam koma minus empat.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kotak parkir di titik ini kosong?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "X enam, geser ke kanan enam. Y minus empat, turun empat. Titiknya ada di kanan bawah.",
+      "tanda": [
+       {
+        "svg": "titik-6-min4",
+        "alat": "lingkar",
+        "label": "(6, -4)"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "x = 6 → kanan 6 · y = −4 → bawah 4",
+        "dari": [
+         {
+          "angka": "6",
+          "pernyataan": 3
+         },
+         {
+          "angka": "−4",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Data yang dipakai masih sama seperti tadi.",
+      "tanda": [
+       {
+        "svg": "titik-6-min4",
+        "alat": "sorot",
+        "label": "ADA MOBIL"
+       },
+       {
+        "svg": "titik-6-min4",
+        "alat": "lingkar"
+       },
+       {
+        "jawab": 3,
+        "label": "Tidak bisa parkir",
+        "catatan": "kotak merah, ada mobil"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kotak merah ✓ ada mobil",
+        "warna": "merah"
+       },
+       {
+        "label": "Jadi",
+        "teks": "kotak merah → Tidak bisa parkir",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "x dulu, tanda dicek",
+    "narasi": "Ada tiga jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, x dan y tertukar.",
+      "tanda": [
+       {
+        "svg": "titik-min2-min4",
+        "alat": "sorot",
+        "label": "TERTUKAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik minus empat koma minus dua bisa terbaca minus dua koma minus empat, dan itu kotak hijau yang kosong.",
+      "tulis": [
+       {
+        "teks": "✗ (−4, −2) dibaca (−2, −4) → kosong",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ angka pertama selalu x",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, kata kiri terabaikan.",
+      "tanda": [
+       {
+        "svg": "titik-4-2",
+        "alat": "sorot",
+        "label": "KIRI TERLEWAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat di sebelah kiri sumbu y malah dibaca x empat, sehingga titiknya empat koma dua.",
+      "tulis": [
+       {
+        "teks": "✗ kiri 4 dibaca x = 4 → ada mobil",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kiri berarti x negatif",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu kotak merah berisi mobil."
+     },
+     {
+      "narasi": "Ketiga, tanda minus terlewat. Titik enam koma minus empat kalau dibaca enam koma empat jatuh di kotak hijau yang kosong.",
+      "tanda": [
+       {
+        "svg": "titik-6-4",
+        "alat": "sorot",
+        "label": "MINUS HILANG"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ (6, −4) dibaca (6, 4) → kosong",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ minus berarti ke bawah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Temukan titik, lihat warna",
+    "narasi": "Jadi jawabannya: tidak bisa parkir, bisa parkir, tidak bisa parkir.",
+    "butir": [
+     {
+      "narasi": "Konsepnya posisi titik pada koordinat Kartesius. Tipsnya, tentukan dulu tanda x dan y, baru lihat warna kotaknya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak bisa · Bisa · Tidak bisa",
+        "warna": "biru"
+       },
+       "Konsep: posisi titik pada koordinat Kartesius",
+       {
+        "teks": "Tips: tentukan tanda x dan y dulu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

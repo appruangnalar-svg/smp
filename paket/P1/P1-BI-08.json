@@ -53,7 +53,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg viewBox='0 0 900 330' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><rect id=\"infografik\" x='4' y='4' width='892' height='322' rx='18' fill='#E6F3FC' stroke='#1E6FB8' stroke-width='4'/><circle id=\"ikon-stopwatch\" cx='70' cy='50' r='22' fill='#FFFFFF' stroke='#1E6FB8' stroke-width='5'/><line x1='70' y1='50' x2='70' y2='36' stroke='#1E6FB8' stroke-width='4'/><rect x='62' y='18' width='16' height='8' fill='#1E6FB8'/><text x='450' y='60' font-size='30' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Waktu es mencair seluruhnya</text><rect id=\"es-a\" x='120' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id=\"label-a\" x='165' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring A</text><text x='165' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Tanpa taburan</text><text id=\"waktu-a\" x='165' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>55 menit</text><rect id=\"es-b\" x='405' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id=\"label-b\" x='450' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring B</text><text x='450' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Taburan garam</text><text id=\"waktu-b\" x='450' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>35 menit</text><rect id=\"es-c\" x='690' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id=\"label-c\" x='735' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring C</text><text x='735' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Taburan gula</text><text id=\"waktu-c\" x='735' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>50 menit</text></svg>",
+    "svg": "<svg viewBox='0 0 900 330' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><rect id='infografik' x='4' y='4' width='892' height='322' rx='18' fill='#E6F3FC' stroke='#1E6FB8' stroke-width='4'/><circle id='ikon-stopwatch' cx='70' cy='50' r='22' fill='#FFFFFF' stroke='#1E6FB8' stroke-width='5'/><line x1='70' y1='50' x2='70' y2='36' stroke='#1E6FB8' stroke-width='4'/><rect x='62' y='18' width='16' height='8' fill='#1E6FB8'/><text x='450' y='60' font-size='30' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Waktu es mencair seluruhnya</text><rect id='es-a' x='120' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id='label-a' x='165' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring A</text><text x='165' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Tanpa taburan</text><text id='waktu-a' x='165' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>55 menit</text><rect id='es-b' x='405' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id='label-b' x='450' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring B</text><text x='450' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Taburan garam</text><text id='waktu-b' x='450' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>35 menit</text><rect id='es-c' x='690' y='95' width='90' height='90' rx='12' fill='#BFE3FA' stroke='#1E6FB8' stroke-width='4'/><text id='label-c' x='735' y='232' font-size='28' font-weight='bold' text-anchor='middle' fill='#0B4F8A'>Piring C</text><text x='735' y='266' font-size='26' text-anchor='middle' fill='#0B4F8A'>Taburan gula</text><text id='waktu-c' x='735' y='305' font-size='28' font-weight='bold' text-anchor='middle' fill='#1E6FB8'>50 menit</text></svg>",
     "lebar": 1
    }
   ],
@@ -172,14 +172,7 @@
       ]
      },
      {
-      "narasi": "Piring C mencair dalam lima puluh menit, lebih cepat daripada piring A yang lima puluh lima menit. Jadi yang paling lambat piring A.",
-      "tanda": [
-       {
-        "kutip": "lebih cepat sedikit daripada es di piring A yang mencair dalam 55 menit",
-        "alat": "stabilo",
-        "label": "BANDINGKAN WAKTU"
-       }
-      ],
+      "narasi": "Piring C mencair dalam lima puluh menit, lebih cepat daripada piring A yang lima puluh lima menit.",
       "tulis": [
        {
         "teks": "B: 35 menit (tercepat)",
@@ -190,7 +183,17 @@
         "teks": "A: 55 menit (paling lambat)",
         "warna": "merah"
        }
+      ],
+      "tanda": [
+       {
+        "kutip": "lebih cepat sedikit daripada es di piring A yang mencair dalam 55 menit",
+        "alat": "stabilo",
+        "label": "BANDINGKAN WAKTU"
+       }
       ]
+     },
+     {
+      "narasi": "Jadi yang paling lambat piring A."
      },
      {
       "narasi": "Pernyataan ini bertentangan dengan teks. Jadi pernyataan dua: salah.",
@@ -259,12 +262,17 @@
     "narasi": "Pernyataan dua paling menjebak.",
     "butir": [
      {
-      "narasi": "Piring C memang kalah cepat dari piring B, jadi terasa lambat. Tapi lambat dibandingkan B belum tentu paling lambat. Cek semua waktunya.",
+      "narasi": "Piring C memang kalah cepat dari piring B, jadi terasa lambat.",
       "tulis": [
        {
         "teks": "✗ kalah dari B → paling lambat",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Tapi lambat dibandingkan B belum tentu paling lambat. Cek semua waktunya.",
+      "tulis": [
        {
         "teks": "✓ bandingkan semua piring: A paling lambat",
         "warna": "hijau"

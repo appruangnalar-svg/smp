@@ -1,0 +1,356 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-08",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 8,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Hubungan logis antarteks",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Sisa Makanan di Kantin Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Teks 1: Hasil Survei Sisa Makanan di Kantin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia Sekolah Sehat melakukan survei di sebuah SMP selama lima hari. Survei dilakukan di kantin yang melayani siswa kelas tujuh sampai kelas sembilan. Petugas mengamati piring siswa setelah jam makan siang. Sebanyak 200 siswa tercatat menyisakan makanan. Setiap siswa ditanya satu alasan utamanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasilnya, sayur menjadi makanan yang paling sering tersisa, disusul nasi, lauk, dan buah. Alasan siswa tampak pada diagram. Sebanyak 45 persen siswa menyisakan makanan karena porsinya terlalu banyak. Sebanyak 35 persen menyisakannya karena rasanya kurang disukai. Sisanya, 20 persen, sudah kenyang sebelum makanannya habis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia menilai sisa makanan di kantin masih perlu dikurangi. Namun, survei ini hanya mencatat penyebabnya. Survei ini belum menguji cara untuk mengatasinya. Hasil survei akan disampaikan kepada kepala sekolah dan petugas kantin agar dapat dibahas bersama. Panitia berharap temuan ini menjadi bahan perbaikan layanan kantin."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 540' font-family='Arial, Helvetica, sans-serif' font-size='26'><rect width='900' height='540' fill='#fff'/><text x='450' y='40' fill='#0b4f8a' text-anchor='middle' font-weight='bold'>Alasan Siswa Menyisakan Makanan</text><text x='450' y='80' fill='#333' text-anchor='middle'>Dasar: 200 siswa, satu alasan utama</text><g id='batang-porsi'><text x='40' y='138' fill='#111' text-anchor='start'>Porsi terlalu banyak</text><rect x='40' y='150' width='720' height='56' fill='#0b4f8a'/><text x='746' y='189' fill='#fff' text-anchor='end' font-weight='bold'>45%</text></g><g id='batang-rasa'><text x='40' y='258' fill='#111' text-anchor='start'>Rasa kurang disukai</text><rect x='40' y='270' width='560' height='56' fill='#2a7ab0'/><text x='586' y='309' fill='#fff' text-anchor='end' font-weight='bold'>35%</text></g><g id='batang-kenyang'><text x='40' y='378' fill='#111' text-anchor='start'>Sudah kenyang</text><rect x='40' y='390' width='320' height='56' fill='#3f7d2a'/><text x='346' y='429' fill='#fff' text-anchor='end' font-weight='bold'>20%</text></g><text x='40' y='510' fill='#333' text-anchor='start'>Sumber: Panitia Sekolah Sehat</text></svg>",
+    "lebar": 1,
+    "teks_gambar": [
+     "Alasan Siswa Menyisakan Makanan",
+     "Dasar: 200 siswa, satu alasan utama",
+     "Porsi terlalu banyak: 45%",
+     "Rasa kurang disukai: 35%",
+     "Sudah kenyang: 20%",
+     "Sumber: Panitia Sekolah Sehat"
+    ]
+   },
+   {
+    "tipe": "judul",
+    "teks": "Teks 2: Kiat Mengurangi Sisa Makanan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sisa makanan bukan hanya sampah. Sisa makanan juga menumpuk di tempat sampah sekolah setiap hari. Makanan yang terbuang berarti uang, tenaga, dan air yang ikut terbuang. Di kantin sekolah, masih banyak piring berisi makanan setelah jam istirahat. Mari kita mulai dari piring sendiri. Berikut tiga kiat yang mudah dicoba."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, ambil porsi kecil terlebih dahulu. Jika masih lapar, kita dapat menambah. Kedua, cicipi menu yang kurang disukai dalam jumlah sedikit. Sampaikan masukan kepada petugas kantin agar rasanya dapat diperbaiki. Ketiga, kurangi jajanan sebelum jam makan siang supaya perut tidak terlalu cepat kenyang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kiat ini tidak sulit. Namun, kiat ini perlu dilakukan oleh banyak siswa secara terus-menerus. Dengan begitu, kantin sekolah dapat menjadi tempat makan yang bersih dan hemat. Setiap piring yang bersih adalah langkah kecil untuk menjaga lingkungan."
+   }
+  ],
+  "pertanyaan": "Tentukan setiap pernyataan berikut Benar atau Salah berdasarkan Teks 1 dan Teks 2!",
+  "pernyataan": [
+   "Saran mengambil porsi kecil pada Teks 2 berkaitan dengan alasan yang paling jarang ditemukan pada Teks 1.",
+   "Saran menyampaikan masukan kepada petugas kantin pada Teks 2 berkaitan dengan alasan rasa kurang disukai pada Teks 1.",
+   "Karena sayur paling sering tersisa menurut Teks 1, Teks 2 menyarankan siswa tidak mengambil sayur."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal Nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca soalnya dulu",
+    "narasi": "Pembahasan soal nomor delapan.",
+    "butir": [
+     {
+      "narasi": "",
+      "jeda": 5
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami Soal",
+    "langkah": "Pahami",
+    "ringkas": "Hubungkan dua teks",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Kita menilai hubungan antara Teks satu dan Teks dua. Benar berarti cocok dengan kedua teks.",
+      "tulis": [
+       "BENAR = cocok dengan kedua teks"
+      ],
+      "tanda": [
+       {
+        "kutip": "Teks 1 dan Teks 2",
+        "alat": "garis",
+        "label": "DUA TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Salah berarti bertentangan atau tidak ada.",
+      "tulis": [
+       "SALAH = bertentangan / tidak ada"
+      ]
+     },
+     {
+      "narasi": "Teks satu berisi data penyebab sisa makanan. Teks dua berisi kiat. Kita cari kiat yang menjawab penyebab tertentu.",
+      "tanda": [
+       {
+        "svg": "batang-porsi",
+        "alat": "sorot",
+        "label": "PORSI"
+       },
+       {
+        "svg": "batang-rasa",
+        "alat": "sorot",
+        "label": "RASA"
+       },
+       {
+        "svg": "batang-kenyang",
+        "alat": "sorot",
+        "label": "KENYANG"
+       }
+      ],
+      "tulis": [
+       "Teks 1 = penyebab",
+       "Teks 2 = kiat"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Pernyataan 1",
+    "langkah": "1",
+    "ringkas": "Alasan terbanyak",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah kiat porsi kecil menjawab alasan yang paling jarang muncul?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kiat porsi kecil memang menjawab alasan porsi terlalu banyak. Namun, alasan itu justru yang terbanyak, yaitu empat puluh lima persen.",
+      "tanda": [
+       {
+        "kutip": "karena porsinya terlalu banyak",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       },
+       {
+        "svg": "batang-porsi",
+        "alat": "sorot",
+        "label": "TERBANYAK"
+       },
+       {
+        "kutip": "ambil porsi kecil terlebih dahulu",
+        "alat": "stabilo",
+        "label": "KIAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "porsi terlalu banyak = 45% → terbanyak",
+        "dari": [
+         {
+          "angka": "45",
+          "svg": "batang-porsi"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Alasan itu bukan yang paling jarang. Jadi, pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "Alasan itu terbanyak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Pernyataan 2",
+    "langkah": "2",
+    "ringkas": "Rasa dan masukan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah saran masukan ke petugas kantin berkaitan dengan alasan rasa kurang disukai?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dua meminta siswa memberi masukan agar rasa diperbaiki. Teks satu mencatat rasa kurang disukai sebagai alasan. Keduanya saling terhubung.",
+      "tanda": [
+       {
+        "kutip": "Sampaikan masukan kepada petugas kantin agar rasanya dapat diperbaiki.",
+        "alat": "stabilo",
+        "label": "KIAT"
+       },
+       {
+        "kutip": "karena rasanya kurang disukai",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ],
+      "tulis": [
+       "masukan ke kantin ↔ rasa kurang disukai"
+      ]
+     },
+     {
+      "narasi": "Hubungan antarteksnya logis. Jadi, pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "Kiat menjawab alasan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Pernyataan 3",
+    "langkah": "3",
+    "ringkas": "Tidak ada larangan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah Teks dua menyarankan siswa tidak mengambil sayur?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu memang menyebut sayur paling sering tersisa. Namun, Teks dua tidak melarang mengambil sayur.",
+      "tulis": [
+       "sayur sering tersisa ≠ dilarang"
+      ],
+      "tanda": [
+       {
+        "kutip": "sayur menjadi makanan yang paling sering tersisa",
+        "alat": "stabilo",
+        "label": "TEKS 1"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dua hanya meminta kita mengambil porsi kecil dahulu.",
+      "tanda": [
+       {
+        "kutip": "ambil porsi kecil terlebih dahulu",
+        "alat": "stabilo",
+        "label": "SARAN TEKS 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Saran melarang sayur tidak ada di teks. Jadi, pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "Larangan tidak ada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek dua teks",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jangan menilai dari satu teks saja. Pernyataan antarteks benar hanya jika kedua bagiannya cocok.",
+      "tulis": [
+       {
+        "teks": "✗ Satu bagian cocok → langsung Benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek kedua teks dan hubungannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Benar, Salah",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jadi, urutannya Salah, Benar, Salah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah, Benar, Salah",
+        "warna": "hijau"
+       },
+       "Konsep: hubungan antarteks",
+       "Tips: cocokkan penyebab dengan kiat"
+      ],
+      "reaksi": "senang"
+     }
+    ]
+   }
+  ]
+ }
+}

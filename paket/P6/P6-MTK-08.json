@@ -1,0 +1,837 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-08",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Biaya Cetak Foto",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Biaya Cetak Foto"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima di Kota Bima mencetak foto di sebuah toko. Grafik berikut menunjukkan total biaya cetak menurut banyak foto yang dicetak."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 640\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"640\" fill=\"#ffffff\"/><line x1=\"180\" y1=\"520.0\" x2=\"840\" y2=\"520.0\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"467.5\" x2=\"840\" y2=\"467.5\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"415.0\" x2=\"840\" y2=\"415.0\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"362.5\" x2=\"840\" y2=\"362.5\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"310.0\" x2=\"840\" y2=\"310.0\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"257.5\" x2=\"840\" y2=\"257.5\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"205.0\" x2=\"840\" y2=\"205.0\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"152.5\" x2=\"840\" y2=\"152.5\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"100.0\" x2=\"840\" y2=\"100.0\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"180\" y1=\"100\" x2=\"180\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"312\" y1=\"100\" x2=\"312\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"444\" y1=\"100\" x2=\"444\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"576\" y1=\"100\" x2=\"576\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"708\" y1=\"100\" x2=\"708\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line x1=\"840\" y1=\"100\" x2=\"840\" y2=\"520\" stroke=\"#d0d5dd\" stroke-width=\"2\"/><line id=\"sumbu-y\" x1=\"180\" y1=\"100\" x2=\"180\" y2=\"520\" stroke=\"#222\" stroke-width=\"4\"/><line id=\"sumbu-x\" x1=\"180\" y1=\"520\" x2=\"840\" y2=\"520\" stroke=\"#222\" stroke-width=\"4\"/><text id=\"label-y-0\" x=\"168\" y=\"529.0\" text-anchor=\"end\" fill=\"#222\">0</text><text id=\"label-y-6\" x=\"168\" y=\"476.5\" text-anchor=\"end\" fill=\"#222\">6.000</text><text id=\"label-y-12\" x=\"168\" y=\"424.0\" text-anchor=\"end\" fill=\"#222\">12.000</text><text id=\"label-y-18\" x=\"168\" y=\"371.5\" text-anchor=\"end\" fill=\"#222\">18.000</text><text id=\"label-y-24\" x=\"168\" y=\"319.0\" text-anchor=\"end\" fill=\"#222\">24.000</text><text id=\"label-y-30\" x=\"168\" y=\"266.5\" text-anchor=\"end\" fill=\"#222\">30.000</text><text id=\"label-y-36\" x=\"168\" y=\"214.0\" text-anchor=\"end\" fill=\"#222\">36.000</text><text id=\"label-y-42\" x=\"168\" y=\"161.5\" text-anchor=\"end\" fill=\"#222\">42.000</text><text id=\"label-y-48\" x=\"168\" y=\"109.0\" text-anchor=\"end\" fill=\"#222\">48.000</text><text id=\"label-x-0\" x=\"180\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">0</text><text id=\"label-x-2\" x=\"312\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">2</text><text id=\"label-x-4\" x=\"444\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">4</text><text id=\"label-x-6\" x=\"576\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">6</text><text id=\"label-x-8\" x=\"708\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">8</text><text id=\"label-x-10\" x=\"840\" y=\"560\" text-anchor=\"middle\" fill=\"#222\">10</text><text id=\"judul-y\" x=\"20\" y=\"60\" fill=\"#222\">Biaya (Rp)</text><text id=\"judul-x\" x=\"510\" y=\"612\" text-anchor=\"middle\" fill=\"#222\">Banyak foto</text><line id=\"garis-biaya\" x1=\"180\" y1=\"415.0\" x2=\"840\" y2=\"152.5\" stroke=\"#1f5fbf\" stroke-width=\"5\"/><circle id=\"titik-0\" cx=\"180\" cy=\"415.0\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-2\" cx=\"312\" cy=\"362.5\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-4\" cx=\"444\" cy=\"310.0\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-6\" cx=\"576\" cy=\"257.5\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-8\" cx=\"708\" cy=\"205.0\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle id=\"titik-10\" cx=\"840\" cy=\"152.5\" r=\"10\" fill=\"#d9480f\" stroke=\"#ffffff\" stroke-width=\"2\"/></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Tentukan apakah setiap pernyataan berikut Benar atau Salah!",
+  "pernyataan": [
+   "Biaya mencetak 1 foto adalah Rp12.000.",
+   "Dengan tarif yang sama, uang Rp60.000 cukup untuk mencetak paling banyak 17 foto.",
+   "Selisih biaya mencetak 4 foto dan 10 foto adalah Rp18.000."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Baca grafiknya",
+    "langkah": "Pahami",
+    "ringkas": "Biaya tetap dan garis lurus",
+    "narasi": "Kita lihat dulu apa yang ditunjukkan grafik.",
+    "butir": [
+     {
+      "narasi": "Grafik ini menunjukkan total biaya cetak foto di toko tempat Bima mencetak.",
+      "tanda": [
+       {
+        "kutip": "total biaya cetak",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Sumbu mendatar adalah banyak foto. Sumbu tegak adalah biaya dalam rupiah.",
+      "tanda": [
+       {
+        "svg": "judul-x",
+        "alat": "lingkar",
+        "label": "BANYAK FOTO"
+       },
+       {
+        "svg": "judul-y",
+        "alat": "lingkar",
+        "label": "BIAYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan titik pertama. Di situ belum ada foto, tetapi biayanya bukan nol. Itu biaya tetap yang dibayar lebih dulu.",
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "BIAYA TETAP"
+       }
+      ],
+      "tulis": [
+       "titik awal → biaya tetap"
+      ]
+     },
+     {
+      "narasi": "Titik-titiknya terletak pada satu garis lurus. Artinya, setiap tambah satu foto, biaya naik dengan jumlah yang sama.",
+      "tanda": [
+       {
+        "svg": "garis-biaya",
+        "alat": "sorot",
+        "label": "GARIS LURUS"
+       }
+      ],
+      "tulis": [
+       "garis lurus → naik sama tiap foto"
+      ]
+     },
+     {
+      "narasi": "Ingat arti kedua pilihan. Benar artinya pernyataan sesuai grafik. Salah artinya ada bagian yang tidak sesuai.",
+      "tulis": [
+       "BENAR = sesuai dengan grafik",
+       "SALAH = ada yang tidak sesuai"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Biaya tiap foto",
+    "langkah": "Hitung",
+    "ringkas": "Selisih biaya : selisih foto",
+    "narasi": "Pernyataan satu dan dua memerlukan biaya tiap foto. Kita hitung dulu bersama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Saat belum ada foto, biayanya dua belas ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "biaya tanpa foto = 12.000",
+        "dari": [
+         {
+          "angka": "12.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "12.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk enam foto, biayanya tiga puluh ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "6 foto = 30.000",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "titik-6"
+         },
+         {
+          "angka": "30.000",
+          "svg": "titik-6"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "30.000",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa rupiah biaya naik tiap satu foto?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik tiap foto = … Rp ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari kenaikan biaya untuk enam foto. Tiga puluh ribu dikurangi dua belas ribu sama dengan delapan belas ribu.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-6",
+        "maju": "maju 6 foto",
+        "naik": "naik Rp18.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "30.000 − 12.000 = 18.000",
+        "dari": [
+         {
+          "angka": "30.000",
+          "hasil": "d3"
+         },
+         {
+          "angka": "12.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "18.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bagi dengan enam foto. Delapan belas ribu dibagi enam sama dengan tiga ribu.",
+      "tulis": [
+       {
+        "label": "② Per foto",
+        "teks": "18.000 : 6 = 3.000",
+        "dari": [
+         {
+          "angka": "18.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi biaya naik tiga ribu rupiah tiap foto. Angka ini adalah kemiringan atau gradien garis.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 3.000 tiap foto",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3.000",
+          "hasil": "h2"
+         }
+        ]
+       },
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "3.000 = gradien (kemiringan garis)",
+        "dari": [
+         {
+          "angka": "3.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Titik awal bukan harga foto",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "narasi": "Kita periksa pernyataan pertama.",
+    "butir": [
+     {
+      "narasi": "Pernyataan satu menyebut biaya mencetak satu foto adalah dua belas ribu rupiah.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek, apakah dua belas ribu itu biaya satu foto?"
+     },
+     {
+      "narasi": "Dua belas ribu adalah biaya saat belum ada foto. Itu biaya tetap, bukan harga satu foto.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "biaya tanpa foto = 12.000",
+        "dari": [
+         {
+          "angka": "12.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "12.000",
+         "id": "a1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, tiap tambah satu foto, biaya naik tiga ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "naik tiap foto = 3.000",
+        "hasil": {
+         "angka": "3.000",
+         "id": "a2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa biaya mencetak satu foto?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "biaya 1 foto = … Rp ?",
+        "dari": [
+         {
+          "angka": "1",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya satu foto adalah biaya tetap ditambah kenaikan untuk satu foto."
+     },
+     {
+      "narasi": "Dua belas ribu ditambah tiga ribu sama dengan lima belas ribu.",
+      "tulis": [
+       {
+        "label": "① Tambah",
+        "teks": "12.000 + 3.000 = 15.000",
+        "dari": [
+         {
+          "angka": "12.000",
+          "hasil": "a1"
+         },
+         {
+          "angka": "3.000",
+          "hasil": "a2"
+         }
+        ],
+        "hasil": {
+         "angka": "15.000",
+         "id": "a3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lima belas ribu tidak sama dengan dua belas ribu. Jadi pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "biaya 15.000, bukan 12.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "15.000 ≠ klaim 12.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "15.000",
+          "hasil": "a3"
+         },
+         {
+          "angka": "12.000",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Uang dikurangi biaya tetap",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "narasi": "Sekarang pernyataan kedua.",
+    "butir": [
+     {
+      "narasi": "Pernyataan dua: uang enam puluh ribu rupiah cukup untuk paling banyak tujuh belas foto.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita hitung banyak foto yang sebenarnya bisa dicetak."
+     },
+     {
+      "narasi": "Uang Bima enam puluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "uang = 60.000",
+        "dari": [
+         {
+          "angka": "60.000",
+          "pernyataan": 2
+         }
+        ],
+        "hasil": {
+         "angka": "60.000",
+         "id": "c1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya tetapnya dua belas ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "biaya tetap = 12.000",
+        "dari": [
+         {
+          "angka": "12.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "12.000",
+         "id": "c2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya tiap foto tiga ribu rupiah, seperti hitungan tadi.",
+      "tulis": [
+       {
+        "teks": "naik tiap foto = 3.000",
+        "hasil": {
+         "angka": "3.000",
+         "id": "c3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: paling banyak berapa foto yang bisa dicetak?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "foto paling banyak = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: uang dikurangi biaya tetap. Enam puluh ribu dikurangi dua belas ribu sama dengan empat puluh delapan ribu.",
+      "tulis": [
+       {
+        "label": "① Sisa",
+        "teks": "60.000 − 12.000 = 48.000",
+        "dari": [
+         {
+          "angka": "60.000",
+          "hasil": "c1"
+         },
+         {
+          "angka": "12.000",
+          "hasil": "c2"
+         }
+        ],
+        "hasil": {
+         "angka": "48.000",
+         "id": "c4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bagi sisa uang dengan biaya tiap foto. Empat puluh delapan ribu dibagi tiga ribu sama dengan enam belas.",
+      "tulis": [
+       {
+        "label": "② Banyak foto",
+        "teks": "48.000 : 3.000 = 16",
+        "dari": [
+         {
+          "angka": "48.000",
+          "hasil": "c4"
+         },
+         {
+          "angka": "3.000",
+          "hasil": "c3"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "c5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Paling banyak enam belas foto, bukan tujuh belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "16 ≠ klaim 17 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "c5"
+         },
+         {
+          "angka": "17",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh belas foto butuh enam puluh tiga ribu, lebih dari uang Bima. Pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "paling banyak 16 foto"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Selisih dua titik",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "butir": [
+     {
+      "narasi": "Pernyataan tiga: selisih biaya empat foto dan sepuluh foto adalah delapan belas ribu rupiah.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "titik-4",
+        "alat": "lingkar",
+        "label": "EMPAT FOTO"
+       },
+       {
+        "svg": "titik-10",
+        "alat": "lingkar",
+        "label": "SEPULUH FOTO"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek selisih biaya pada dua titik itu."
+     },
+     {
+      "narasi": "Biaya mencetak empat foto adalah dua puluh empat ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "4 foto = 24.000",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "titik-4"
+         },
+         {
+          "angka": "24.000",
+          "svg": "titik-4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "24.000",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya mencetak sepuluh foto adalah empat puluh dua ribu rupiah.",
+      "tulis": [
+       {
+        "teks": "10 foto = 42.000",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "titik-10"
+         },
+         {
+          "angka": "42.000",
+          "svg": "titik-10"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "e3",
+          "kotak": false
+         },
+         {
+          "angka": "42.000",
+          "id": "e4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa selisih kedua biaya itu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "selisih = … Rp ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangkan biayanya. Empat puluh dua ribu dikurangi dua puluh empat ribu sama dengan delapan belas ribu.",
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-4",
+        "ke": "titik-10",
+        "maju": "maju 6 foto",
+        "naik": "naik Rp18.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Selisih",
+        "teks": "42.000 − 24.000 = 18.000",
+        "dari": [
+         {
+          "angka": "42.000",
+          "hasil": "e4"
+         },
+         {
+          "angka": "24.000",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "18.000",
+         "id": "e5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan klaim."
+     },
+     {
+      "narasi": "Cocok juga dengan hitungan tadi: enam foto dikali tiga ribu sama dengan delapan belas ribu. Pernyataan tiga benar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "18.000 = klaim 18.000 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18.000",
+          "hasil": "e5"
+         },
+         {
+          "angka": "18.000",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "selisih 18.000, sesuai"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Biaya tetap jangan terlupa",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira titik awal adalah harga satu foto. Padahal titik itu biaya tetap saat belum ada foto.",
+      "tulis": [
+       {
+        "teks": "✗ satu foto = 12.000",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12.000",
+          "svg": "titik-0"
+         }
+        ]
+       },
+       {
+        "teks": "✓ satu foto = 12.000 + 3.000 = 15.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12.000",
+          "svg": "titik-0"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membagi seluruh uang dengan biaya tiap foto. Padahal sebagian uang sudah terpakai untuk biaya tetap.",
+      "tulis": [
+       {
+        "teks": "✗ 60.000 : 3.000 = 20",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "60.000",
+          "kutip": "Rp60.000"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 60.000 − 12.000 = 48.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "60.000",
+          "kutip": "Rp60.000"
+         },
+         {
+          "angka": "12.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "48.000",
+         "id": "j1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "✓ 48.000 : 3.000 = 16",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "48.000",
+          "hasil": "j1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Salah, Benar",
+    "narasi": "Jadi jawabannya: pernyataan satu salah, pernyataan dua salah, dan pernyataan tiga benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membaca grafik fungsi linear."
+     },
+     {
+      "narasi": "Tipsnya, titik di nol foto adalah biaya tetap, dan selisih biaya dibagi selisih foto adalah biaya tiap foto.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: grafik fungsi linear, gradien = biaya tiap foto",
+       {
+        "teks": "Tips: titik awal = biaya tetap; selisih biaya : selisih foto",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

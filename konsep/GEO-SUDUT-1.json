@@ -1,0 +1,231 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-SUDUT-1",
+ "materi": "GEO-SUDUT",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Hubungan Antarsudut",
+ "sub": "pelurus, penyiku, bertolak belakang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Hubungan Antarsudut"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bertolak belakang: sama besar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berpelurus: jumlahnya 180°."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berpenyiku: jumlahnya 90°."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: berapa besar kedua sudut ini?"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 172\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"172\" fill=\"#FFF8F0\"/><line x1=\"30\" y1=\"150\" x2=\"390\" y2=\"150\" stroke=\"#1E1B4B\" stroke-width=\"4\" stroke-linecap=\"round\" /><line x1=\"210\" y1=\"150\" x2=\"262\" y2=\"20\" stroke=\"#7C3AED\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M252 150 A42 42 0 0 0 225.7 111.1\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"4\"/><path d=\"M168 150 A42 42 0 0 1 225.7 111.1\" fill=\"none\" stroke=\"#EA580C\" stroke-width=\"4\"/><text id=\"k1\" x=\"114\" y=\"122\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#C2410C\">(3x + 20)°</text><text id=\"k2\" x=\"322\" y=\"122\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">(2x + 10)°</text></svg>",
+    "lebar": 0.86
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Hubungan sudut",
+    "langkah": "Mulai",
+    "ringkas": "Tiga hubungan sudut",
+    "narasi": "Dua garis berpotongan. Tahu satu sudut, tahu semuanya.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Sama, 180°, atau 90°",
+    "narasi": "Kita lihat satu per satu.",
+    "butir": [
+     {
+      "narasi": "Bertolak belakang. Putar setengah putaran, ternyata pas. Jadi sama besar.",
+      "tanda": [
+       {
+        "kutip": "Bertolak belakang: sama besar",
+        "alat": "stabilo",
+        "label": "SAMA"
+       }
+      ],
+      "gerak": {
+       "bentuk": "silang",
+       "besar": 50,
+       "jenis": "belakang"
+      }
+     },
+     {
+      "narasi": "Berpelurus. Berdampingan di satu garis lurus, jumlahnya seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "kutip": "jumlahnya 180°",
+        "alat": "stabilo",
+        "label": "LURUS"
+       }
+      ],
+      "gerak": {
+       "bentuk": "silang",
+       "besar": 50,
+       "jenis": "pelurus"
+      }
+     },
+     {
+      "narasi": "Berpenyiku. Bersama-sama membentuk siku-siku, jumlahnya sembilan puluh derajat.",
+      "tanda": [
+       {
+        "kutip": "jumlahnya 90°",
+        "alat": "stabilo",
+        "label": "SIKU"
+       }
+      ],
+      "gerak": {
+       "bentuk": "silang",
+       "besar": 50,
+       "jenis": "penyiku"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Cari x dulu",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Kedua sudut berada di garis lurus, jadi berpelurus. Jumlahnya seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "3x + 20 + 2x + 10 = 180",
+        "label": "① Tulis",
+        "dari": [
+         {
+          "angka": "3x",
+          "svg": "k1"
+         },
+         {
+          "angka": "2x",
+          "svg": "k2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lima x tambah tiga puluh sama dengan seratus delapan puluh. Jadi lima x sama dengan seratus lima puluh.",
+      "tulis": [
+       {
+        "teks": "5x = 180 − 30 = 150",
+        "label": "② Hitung"
+       }
+      ]
+     },
+     {
+      "narasi": "x sama dengan tiga puluh.",
+      "tulis": [
+       {
+        "teks": "x = 30",
+        "label": "③ x",
+        "hasil": {
+         "angka": "30",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudutnya tiga kali tiga puluh tambah dua puluh, seratus sepuluh derajat. Yang lain tujuh puluh derajat.",
+      "tulis": [
+       {
+        "teks": "110° dan 70°",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "x bukan jawabannya",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti di x. Yang ditanya besar sudutnya.",
+      "tulis": [
+       {
+        "teks": "✗ jawab 30°",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, sudut berpelurus dianggap sama besar. Lihat gambarnya, satu tumpul dan satu lancip.",
+      "tanda": [
+       {
+        "svg": "k1",
+        "alat": "lingkar",
+        "label": "TUMPUL"
+       },
+       {
+        "svg": "k2",
+        "alat": "lingkar",
+        "label": "LANCIP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ 3x + 20 = 2x + 10",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Lurus 180, siku 90",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Lurus seratus delapan puluh. Siku sembilan puluh. Bertolak belakang sama besar.",
+      "tulis": [
+       {
+        "teks": "lurus = 180°, siku = 90°",
+        "warna": "biru"
+       },
+       {
+        "teks": "bertolak belakang = sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-17",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 17,
+ "subelemen": "Menyusun prediksi berdasarkan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C",
+  "D"
+ ],
+ "judul": "Irama di Batang Kuantan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Irama di Batang Kuantan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi itu, aku berdiri di tepi Batang Kuantan, Kuantan Singingi. Air sungai berkilau diterpa matahari. Di depanku ada jalur milik kampung kami. Perahu panjang itu dibuat dari satu batang kayu dan akan dipakai pada lomba pacu jalur. Ini kali pertama aku, Rafi, menjadi anak pacu bersama puluhan pendayung lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku bangga karena tubuhku paling kuat. Saat latihan, aku mendayung sekuat tenaga. Namun, jalur malah oleng ke kiri dan ke kanan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Rafi, jangan terlalu cepat!” seru Pak Amran, tukang concang yang berdiri di bagian depan jalur. Aku kesal. Wajahku terasa panas karena ditegur di depan teman-teman. Dalam hati, kupikir teman-temanku yang terlalu lamban."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Pak Amran menghampiriku. “Dayung yang kuat itu bagus, Fi. Namun, jalur melaju karena dayung yang seirama,” katanya pelan. Aku malu dan hanya mengangguk. Malam harinya, aku terus teringat kata-katanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada hari lomba, tepian sungai dipenuhi penonton yang bersorak. Tabuhan gendang bersahutan di sepanjang sungai. Aku mengatur napas dan mendengarkan aba-aba. Kali ini aku mengikuti irama dayung temanku di depan. Jalur meluncur lurus dan cepat. Kami tiba di garis akhir sedikit di belakang jalur lawan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami memang belum menang pada lomba itu. Namun, aku tidak lagi merasa teman-temanku lamban. Aku memeluk mereka satu per satu. Dadaku terasa lapang, dan aku tersenyum lega."
+   }
+  ],
+  "pertanyaan": "Apa yang akan terjadi apabila Rafi tetap mendayung dengan caranya sendiri dan tidak mau mengikuti irama teman-temannya? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Jalur masih oleng ke kiri dan ke kanan seperti saat latihan."
+   },
+   {
+    "huruf": "B",
+    "teks": "Jalur akan lebih mudah menang karena tenaga Rafi paling besar."
+   },
+   {
+    "huruf": "C",
+    "teks": "Rafi masih menganggap teman-temannya terlalu lamban."
+   },
+   {
+    "huruf": "D",
+    "teks": "Dayungan Rafi tetap tidak seirama dengan dayungan teman-temannya."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Jika Rafi tidak berubah",
+    "langkah": "Pahami",
+    "ringkas": "Bayangkan keadaan awal",
+    "narasi": "Pertanyaan apabila artinya kita membayangkan sesuatu yang tidak terjadi di cerita.",
+    "butir": [
+     {
+      "narasi": "Kita bayangkan Rafi tetap mendayung dengan caranya sendiri. Berarti keadaannya tetap seperti sebelum ia mau berubah.",
+      "tanda": [
+       {
+        "kutip": "apabila Rafi tetap mendayung dengan caranya sendiri",
+        "alat": "lingkar",
+        "label": "ANDAIKAN"
+       }
+      ],
+      "tulis": [
+       "jika Rafi tak berubah → keadaan awal"
+      ]
+     },
+     {
+      "narasi": "Keadaan awal: Rafi mendayung sekuat tenaga, dan akibatnya jalur oleng.",
+      "tanda": [
+       {
+        "kutip": "Aku bangga karena tubuhku paling kuat",
+        "alat": "stabilo",
+        "label": "KEADAAN RAFI"
+       },
+       {
+        "kutip": "Namun, jalur malah oleng ke kiri dan ke kanan",
+        "alat": "stabilo",
+        "label": "AKIBATNYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Rafi dayung sendiri → jalur oleng",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pikiran Rafi di awal: ia menganggap teman-temannya yang terlalu lamban.",
+      "tanda": [
+       {
+        "kutip": "Dalam hati, kupikir teman-temanku yang terlalu lamban",
+        "alat": "stabilo",
+        "label": "PIKIRAN RAFI"
+       }
+      ],
+      "tulis": [
+       "awal: Rafi pikir teman lamban"
+      ]
+     },
+     {
+      "narasi": "Pak Amran menjelaskan syaratnya: jalur melaju karena dayung seirama. Jadi dayung yang tidak seirama tidak membuat jalur melaju baik.",
+      "tanda": [
+       {
+        "kutip": "jalur melaju karena dayung yang seirama",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "tidak seirama → jalur tidak lancar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Ada dasarnya di teks?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, jalur masih oleng seperti saat latihan. Sesuai, karena saat Rafi mendayung dengan caranya sendiri, jalur memang oleng.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "saat latihan jalur oleng"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, jalur lebih mudah menang karena tenaga Rafi paling besar. Cerita tidak mendukung itu."
+     },
+     {
+      "narasi": "Saat Rafi mendayung dengan caranya sendiri, jalur justru oleng.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak didukung teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, Rafi masih menganggap temannya lamban. Sesuai, karena itu pikirannya di awal sebelum ia berubah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "pikiran Rafi di awal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dayungan Rafi tetap tidak seirama. Sesuai, karena jalur oleng dan Pak Amran bilang jalur melaju karena dayung seirama.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "awalnya tidak seirama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kuat belum tentu menang",
+    "narasi": "Opsi B paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Rafi memang kuat, jadi opsi B terdengar masuk akal.",
+      "tulis": [
+       {
+        "teks": "✗ terdengar masuk akal → pilih",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Tapi menurut Pak Amran, jalur melaju karena dayung yang seirama, bukan karena satu orang yang kuat.",
+      "tulis": [
+       {
+        "teks": "✓ cari dasarnya di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tak berubah = keadaan awal",
+    "narasi": "Jadi jawabannya opsi A, opsi C, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, kalau tokoh tidak berubah, bayangkan keadaan tetap seperti di awal cerita.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, C, dan D",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari unsur cerita",
+       {
+        "teks": "Tips: tak berubah → keadaan awal",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

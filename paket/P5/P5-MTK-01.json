@@ -1,0 +1,425 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-01",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Sel dan Virus di Bawah Mikroskop",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sel dan Virus di Bawah Mikroskop"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teguh dari Madiun mengamati preparat di bawah mikroskop. Diameter sebuah sel bakteri yang ia ukur adalah 6 × 10⁻⁶ meter. Diameter sebuah virus pada preparat yang sama adalah 2 × 10⁻⁷ meter."
+   }
+  ],
+  "pertanyaan": "Diameter sel bakteri itu sama dengan berapa kali diameter virus?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "3 × 10⁻¹"
+   },
+   {
+    "huruf": "B",
+    "teks": "3 × 10¹"
+   },
+   {
+    "huruf": "C",
+    "teks": "3 × 10⁻¹³"
+   },
+   {
+    "huruf": "D",
+    "teks": "4 × 10¹"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali datanya",
+    "langkah": "Pahami",
+    "ringkas": "Dua ukuran, lalu dibagi",
+    "narasi": "Kita lihat dulu apa yang diketahui dan apa yang ditanya.",
+    "butir": [
+     {
+      "narasi": "Teguh mengukur dua benda kecil di bawah mikroskop. Ukuran sel bakteri dan ukuran virus sama-sama ditulis dalam bentuk notasi ilmiah.",
+      "tanda": [
+       {
+        "kutip": "6 × 10⁻⁶ meter",
+        "alat": "stabilo",
+        "label": "UKURAN SEL"
+       },
+       {
+        "kutip": "2 × 10⁻⁷ meter",
+        "alat": "stabilo",
+        "label": "UKURAN VIRUS"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, sel sama dengan berapa kali virus. Kata berapa kali berarti kita membandingkan dengan cara membagi.",
+      "tanda": [
+       {
+        "kutip": "berapa kali",
+        "alat": "lingkar",
+        "label": "DIBAGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat caranya. Pada pembagian notasi ilmiah, bilangan depan dibagi, dan pangkat sepuluh dikurangi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "(a × 10ᵐ) : (b × 10ⁿ) = (a : b) × 10ᵐ⁻ⁿ"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Bagi ukuran sel dengan virus",
+    "langkah": "Hitung",
+    "ringkas": "Bagi depan, kurangi pangkat",
+    "narasi": "Kita hitung selangkah demi selangkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Sel bilangan depannya enam dan pangkat sepuluhnya minus enam.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sel = 6 × 10⁻⁶",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "6 ×"
+         },
+         {
+          "angka": "10⁻⁶",
+          "kutip": "10⁻⁶"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "10⁻⁶",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Virus bilangan depannya dua dan pangkat sepuluhnya minus tujuh.",
+      "tulis": [
+       {
+        "teks": "virus = 2 × 10⁻⁷",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 ×"
+         },
+         {
+          "angka": "10⁻⁷",
+          "kutip": "10⁻⁷"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "10⁻⁷",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: diameter sel sama dengan berapa kali diameter virus?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sel : virus = … kali ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: bagi bilangan depannya. Enam dibagi dua sama dengan tiga.",
+      "tulis": [
+       {
+        "label": "① Bagi depan",
+        "teks": "6 : 2 = 3",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bagi pangkat sepuluhnya. Pangkatnya dikurangi. Minus enam dikurangi minus tujuh sama dengan satu. Jadi hasilnya sepuluh pangkat satu.",
+      "tulis": [
+       {
+        "label": "② Kurangi pangkat",
+        "teks": "10⁻⁶ : 10⁻⁷ = 10¹",
+        "dari": [
+         {
+          "angka": "10⁻⁶",
+          "hasil": "d2"
+         },
+         {
+          "angka": "10⁻⁷",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "10¹",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: gabungkan kedua hasil. Tiga dikali sepuluh pangkat satu.",
+      "tulis": [
+       {
+        "label": "③ Gabung",
+        "teks": "3 × 10¹",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "10¹",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "3 × 10¹",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi diameter sel sama dengan tiga puluh kali diameter virus.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "3 × 10¹ = 30 kali",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3 × 10¹",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga dikali sepuluh pangkat minus satu. Ini muncul kalau hasil pengurangan pangkat ditulis minus satu."
+     },
+     {
+      "narasi": "Padahal hasilnya plus satu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "pangkatnya plus satu"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga dikali sepuluh pangkat satu, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "6 : 2 = 3 ; 10¹"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga dikali sepuluh pangkat minus tiga belas. Ini muncul kalau pangkatnya dijumlah. Padahal pada pembagian, pangkat dikurangi.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "dibagi, bukan dijumlah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, empat dikali sepuluh pangkat satu. Ini muncul kalau bilangan depan dikurangi. Padahal bilangan depan harus dibagi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "6 : 2 = 3, bukan 4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bagi, bukan jumlah atau kurang",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, pangkat dijumlah. Pada pembagian, pangkat sepuluh harus dikurangi.",
+      "tulis": [
+       {
+        "teks": "✗ 10⁻⁶ : 10⁻⁷ = 10⁻¹³",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10⁻⁶",
+          "kutip": "10⁻⁶"
+         },
+         {
+          "angka": "10⁻⁷",
+          "kutip": "10⁻⁷"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 10⁻⁶ : 10⁻⁷ = 10¹",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10⁻⁶",
+          "kutip": "10⁻⁶"
+         },
+         {
+          "angka": "10⁻⁷",
+          "kutip": "10⁻⁷"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, bilangan depan dikurangi. Padahal bilangan depan juga harus dibagi.",
+      "tulis": [
+       {
+        "teks": "✗ 6 − 2 = 4",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "6 ×"
+         },
+         {
+          "angka": "2",
+          "kutip": "2 ×"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 6 : 2 = 3",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "6 ×"
+         },
+         {
+          "angka": "2",
+          "kutip": "2 ×"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bagi depan, kurangi pangkat",
+    "narasi": "Jadi jawabannya B, tiga dikali sepuluh pangkat satu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pembagian notasi ilmiah. Tipsnya, bagi bilangan depan, kurangi pangkat sepuluh, lalu gabungkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 3 × 10¹",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "3 × 10¹",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: pembagian notasi ilmiah",
+       {
+        "teks": "Tips: depan dibagi, pangkat dikurangi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

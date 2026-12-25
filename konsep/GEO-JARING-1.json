@@ -1,0 +1,287 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-JARING-1",
+ "materi": "GEO-JARING",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Jaring-jaring Bangun Ruang",
+ "sub": "dibuka rata, dilipat kembali",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Jaring-jaring"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jaring-jaring adalah bangun ruang yang dibuka menjadi datar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: jaring-jaring sebuah kaleng. Berapa panjang dan luas selimutnya? (π = 22/7)"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 306\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"306\" fill=\"#FFF8F0\"/><rect id=\"selimut\" x=\"40\" y=\"92\" width=\"290\" height=\"120\" fill=\"#BBF7D0\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><circle cx=\"185\" cy=\"47\" r=\"43\" fill=\"#BFDBFE\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><circle cx=\"185\" cy=\"257\" r=\"43\" fill=\"#FED7AA\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><line x1=\"185\" y1=\"47\" x2=\"228\" y2=\"47\" stroke=\"#DC2626\" stroke-width=\"4\" stroke-linecap=\"round\" /><text id=\"jari\" x=\"250\" y=\"40\" font-size=\"20\" font-weight=\"800\" text-anchor=\"start\" fill=\"#DC2626\">r = 7 cm</text><text id=\"tinggi\" x=\"342\" y=\"160\" font-size=\"20\" font-weight=\"800\" text-anchor=\"start\" fill=\"#1E1B4B\">20 cm</text><text x=\"28\" y=\"100\" font-size=\"19\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">A</text><text x=\"342\" y=\"100\" font-size=\"19\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">B</text><text x=\"342\" y=\"214\" font-size=\"19\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">C</text><text x=\"28\" y=\"214\" font-size=\"19\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">D</text><text id=\"panjang\" x=\"185\" y=\"160\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#166534\">panjang = ?</text></svg>",
+    "lebar": 0.8
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Jaring-jaring",
+    "langkah": "Mulai",
+    "ringkas": "Bangun ruang yang dibuka",
+    "narasi": "Kalau kaleng dibuka dan diratakan, bentuknya jadi apa?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Balok dan tabung",
+    "narasi": "Kita mulai dari balok.",
+    "butir": [
+     {
+      "narasi": "Ini jaring-jaring balok. Ada enam sisi. Kalau dilipat, semuanya menutup jadi balok.",
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "balok",
+       "lipat": [
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "narasi": "Pada empat sisi yang berderet, sisi yang berselang satu akan saling berhadapan. Sisi satu berhadapan dengan sisi tiga.",
+      "tulis": [
+       {
+        "teks": "selang satu → berhadapan"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "balok",
+       "lipat": [
+        0.6,
+        1
+       ],
+       "sorot": [
+        "1",
+        "3"
+       ]
+      }
+     },
+     {
+      "narasi": "Sekarang tabung. Persegi panjangnya digulung mengelilingi alas, dan dua lingkaran jadi tutupnya.",
+      "tiga_d": {
+       "bentuk": "jaring-tabung",
+       "r": 7,
+       "t": 20,
+       "lipat": [
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "narasi": "Artinya, panjang persegi panjang sama dengan keliling alas.",
+      "tulis": [
+       {
+        "teks": "panjang selimut = keliling alas",
+        "warna": "hijau"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-tabung",
+       "r": 7,
+       "t": 20,
+       "lipat": [
+        1,
+        1
+       ],
+       "tanda": "AB"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Kaleng r = 7 cm, t = 20 cm",
+    "narasi": "Kita hitung selimut kaleng ini.",
+    "butir": [
+     {
+      "narasi": "Jari-jari alasnya tujuh sentimeter, dan tingginya dua puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "jari",
+        "alat": "lingkar",
+        "label": "r"
+       },
+       {
+        "svg": "tinggi",
+        "alat": "lingkar",
+        "label": "t"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "r = 7, t = 20",
+        "label": "① Data",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "jari"
+         },
+         {
+          "angka": "20",
+          "svg": "tinggi"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "7",
+          "id": "a"
+         },
+         {
+          "angka": "20",
+          "id": "b"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Panjangnya keliling lingkaran: dua kali dua puluh dua per tujuh kali tujuh, sama dengan empat puluh empat.",
+      "tanda": [
+       {
+        "svg": "panjang",
+        "alat": "lingkar",
+        "label": "KELILING ALAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2 × 22/7 × 7 = 44",
+        "label": "② Panjang",
+        "hasil": {
+         "angka": "44",
+         "id": "c"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas selimut, empat puluh empat kali dua puluh sama dengan delapan ratus delapan puluh.",
+      "tulis": [
+       {
+        "teks": "44 × 20 = 880",
+        "label": "③ Luas",
+        "dari": [
+         {
+          "angka": "44",
+          "hasil": "c"
+         },
+         {
+          "angka": "20",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "880",
+         "id": "d"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas selimutnya delapan ratus delapan puluh sentimeter persegi.",
+      "tulis": [
+       {
+        "teks": "880 cm²",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "880",
+          "hasil": "d"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Keliling, bukan diameter",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kesalahan umum: mengira panjangnya sama dengan diameter, yaitu empat belas.",
+      "tulis": [
+       {
+        "teks": "✗ panjang = 2 × 7 = 14",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Persegi panjang itu harus melingkari alas satu putaran penuh. Jadi pakai keliling.",
+      "tulis": [
+       {
+        "teks": "✓ panjang = keliling = 44",
+        "warna": "hijau"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-tabung",
+       "r": 7,
+       "t": 20,
+       "lipat": [
+        0.35,
+        1
+       ],
+       "tanda": "AB"
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Bayangkan saat dilipat",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Bayangkan jaringnya dilipat. Sisi yang bertemu pasti sama panjang.",
+      "tulis": [
+       {
+        "teks": "sisi yang bertemu = sama panjang",
+        "warna": "biru"
+       },
+       {
+        "teks": "selimut tabung: panjang = 2πr",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

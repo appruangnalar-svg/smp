@@ -1,0 +1,611 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-19",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Kabel Penyangga Antena",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kabel Penyangga Antena"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes tinggal di Ende. Ia memasang tiang antena di halaman rumahnya. Agar tiang tidak roboh, tiang disangga dengan dua kabel baja di sisi kiri dan sisi kanan. Tiang berdiri tegak lurus pada tanah yang datar. Perhatikan gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 580 460'><rect width='580' height='460' fill='#F5F5F4'/><rect x='0' y='380' width='580' height='20' fill='#C9D8B6'/><line x1='0' y1='380' x2='580' y2='380' stroke='#4B5E3A' stroke-width='2'/><g id='kabel-kiri'><line x1='260' y1='140' x2='132' y2='380' stroke='#B91C1C' stroke-width='5'/><circle cx='132' cy='380' r='8' fill='#B91C1C'/></g><g id='kabel-kanan'><line x1='260' y1='140' x2='388' y2='380' stroke='#B91C1C' stroke-width='5'/><circle cx='388' cy='380' r='8' fill='#B91C1C'/></g><g id='tiang'><line x1='260' y1='380' x2='260' y2='100' stroke='#444' stroke-width='8'/><line x1='260' y1='100' x2='260' y2='56' stroke='#444' stroke-width='4'/><line x1='238' y1='76' x2='282' y2='76' stroke='#444' stroke-width='4'/><circle cx='260' cy='140' r='7' fill='#111'/></g><polyline id='siku' points='260,360 280,360 280,380' fill='none' stroke='#111' stroke-width='2'/><g id='tinggi-15'><line x1='260' y1='140' x2='450' y2='140' stroke='#999' stroke-width='2' stroke-dasharray='8 6'/><line x1='450' y1='140' x2='450' y2='380' stroke='#111' stroke-width='2'/><line x1='442' y1='140' x2='458' y2='140' stroke='#111' stroke-width='2'/><line x1='442' y1='380' x2='458' y2='380' stroke='#111' stroke-width='2'/><text x='464' y='268' font-size='26' font-weight='700' text-anchor='start' fill='#111'>15 m</text></g><g id='jarak-8'><line x1='260' y1='412' x2='388' y2='412' stroke='#111' stroke-width='2'/><line x1='260' y1='404' x2='260' y2='420' stroke='#111' stroke-width='2'/><line x1='388' y1='404' x2='388' y2='420' stroke='#111' stroke-width='2'/><text x='324' y='448' font-size='26' font-weight='700' text-anchor='middle' fill='#111'>8 m</text></g></svg>",
+    "lebar": 0.7
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kedua kabel dipasang simetris dan sama panjang. Setiap kabel diikat pada tiang di titik setinggi 15 m dari tanah. Ujung bawah setiap kabel dipasang pada tanah dengan jarak 8 m dari kaki tiang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selain itu, setiap kabel memerlukan tambahan 1 m untuk simpul."
+   }
+  ],
+  "pertanyaan": "Berapa meter kabel baja minimal yang harus dibeli Yohanes?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "18 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "34 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "46 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "36 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Dua kabel, ada simpul",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Tiang tegak lurus dengan tanah. Jadi tiang, tanah, dan kabel membentuk segitiga siku-siku.",
+      "tanda": [
+       {
+        "kutip": "Tiang berdiri tegak lurus pada tanah yang datar.",
+        "alat": "garis",
+        "label": "SYARAT"
+       },
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "tiang ⊥ tanah → segitiga siku-siku"
+       }
+      ]
+     },
+     {
+      "narasi": "Kabel diikat pada tiang setinggi lima belas meter. Ujung bawahnya berjarak delapan meter dari kaki tiang.",
+      "tanda": [
+       {
+        "kutip": "Setiap kabel diikat pada tiang di titik setinggi 15 m dari tanah.",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "Ujung bawah setiap kabel dipasang pada tanah dengan jarak 8 m dari kaki tiang.",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua kabel yang sama panjang. Setiap kabel perlu tambahan satu meter untuk simpul.",
+      "tanda": [
+       {
+        "kutip": "Kedua kabel dipasang simetris dan sama panjang.",
+        "alat": "garis",
+        "label": "DUA KABEL"
+       },
+       {
+        "kutip": "Selain itu, setiap kabel memerlukan tambahan 1 m untuk simpul.",
+        "alat": "stabilo",
+        "label": "SIMPUL"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah seluruh kabel yang harus dibeli, termasuk simpulnya.",
+      "tanda": [
+       {
+        "svg": "kabel-kiri",
+        "alat": "sorot",
+        "label": "DUA KABEL"
+       },
+       {
+        "svg": "kabel-kanan",
+        "alat": "sorot"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung satu kabel",
+    "langkah": "Hitung",
+    "ringkas": "Satu kabel = sisi miring",
+    "narasi": "Kita hitung satu kabel dulu.",
+    "butir": [
+     {
+      "narasi": "Kabel diikat setinggi lima belas meter, dan ujung bawahnya berjarak delapan meter dari kaki tiang.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tinggi = 15 m ; jarak = 8 m",
+        "dari": [
+         {
+          "angka": "15",
+          "kutip": "15 m"
+         },
+         {
+          "angka": "8",
+          "kutip": "jarak 8 m"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "15",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa panjang satu kabel?",
+      "tanda": [
+       {
+        "svg": "kabel-kanan",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "satu kabel = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kabel adalah sisi miring segitiga siku-siku. Kita pakai rumus Pythagoras.",
+      "tanda": [
+       {
+        "svg": "kabel-kanan",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "kabel² = tinggi² + jarak²"
+       }
+      ]
+     },
+     {
+      "narasi": "Masukkan angkanya: lima belas dan delapan.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "kabel² = 15² + 8²",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lima belas kuadrat hasilnya dua ratus dua puluh lima.",
+      "tulis": [
+       {
+        "label": "② Tinggi",
+        "teks": "15² = 225",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "225",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan kuadrat hasilnya enam puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Jarak",
+        "teks": "8² = 64",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "64",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahkan keduanya. Hasilnya dua ratus delapan puluh sembilan.",
+      "tulis": [
+       {
+        "label": "④ Jumlah",
+        "teks": "225 + 64 = 289",
+        "dari": [
+         {
+          "angka": "225",
+          "hasil": "h1"
+         },
+         {
+          "angka": "64",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "289",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Akar dari dua ratus delapan puluh sembilan adalah tujuh belas.",
+      "tulis": [
+       {
+        "label": "⑤ Akar",
+        "teks": "√289 = 17",
+        "dari": [
+         {
+          "angka": "289",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "17",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi satu kabel panjangnya tujuh belas meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "satu kabel = 17 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "17",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung semua kabel",
+    "langkah": "Hitung",
+    "ringkas": "Tambah simpul, kali dua",
+    "narasi": "Sekarang kita hitung semua kabel yang dibeli.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, satu kabel tujuh belas meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "satu kabel = 17 m",
+        "hasil": {
+         "angka": "17",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap kabel perlu tambahan satu meter untuk simpul.",
+      "tulis": [
+       {
+        "teks": "simpul = 1 m",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "1 m untuk simpul"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah kabelnya dua, di sisi kiri dan sisi kanan.",
+      "tanda": [
+       {
+        "svg": "kabel-kiri",
+        "alat": "sorot",
+        "label": "DUA KABEL"
+       },
+       {
+        "svg": "kabel-kanan",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "jumlah kabel = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "Kedua kabel"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa meter seluruh kabel yang harus dibeli?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kabel dibeli = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Tambahkan satu meter simpul ke tujuh belas meter. Hasilnya delapan belas meter untuk satu kabel.",
+      "tulis": [
+       {
+        "label": "① Simpul",
+        "teks": "17 + 1 = 18",
+        "dari": [
+         {
+          "angka": "17",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua kabel, jadi dikali dua. Delapan belas kali dua sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "② Semua",
+        "teks": "18 × 2 = 36",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi total kabel yang dibeli tiga puluh enam meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 36 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cocokkan dengan hasil",
+    "narasi": "Kita cocokkan hasil tiga puluh enam meter dengan keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, delapan belas meter, hanya cukup untuk satu kabel. Padahal ada dua kabel.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "baru satu kabel"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga puluh empat meter, adalah dua kali tujuh belas. Simpulnya belum ditambahkan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "lupa simpul"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat puluh enam meter, didapat dari dua kali lima belas tambah delapan."
+     },
+     {
+      "narasi": "Itu menjumlahkan sisi tegak, bukan panjang kabel miring.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "jumlah sisi tegak, salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga puluh enam meter, sama dengan hasil hitungan kita. Ini yang benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "2 × 18 = 36"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kabel miring, ada simpul",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa menambahkan simpul, sehingga hasilnya tiga puluh empat meter.",
+      "tulis": [
+       {
+        "teks": "✗ 2 × 17 = 34 m (tanpa simpul)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "Kedua kabel"
+         }
+        ]
+       },
+       {
+        "teks": "✓ tiap kabel + 1 m simpul",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "1 m untuk simpul"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjumlahkan tinggi dan jarak sebagai panjang kabel. Padahal kabel adalah sisi miring.",
+      "tulis": [
+       {
+        "teks": "✗ 15 + 8 = 23 m per kabel",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "15",
+          "kutip": "15 m"
+         },
+         {
+          "angka": "8",
+          "kutip": "jarak 8 m"
+         }
+        ]
+       },
+       {
+        "teks": "✓ sisi miring pakai Pythagoras",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pola 8-15-17",
+    "narasi": "Jadi jawabannya D, tiga puluh enam meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras. Tipsnya, kenali pola delapan, lima belas, tujuh belas, lalu hitung jumlah kabel dan simpulnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 36 m",
+        "warna": "biru"
+       },
+       "Konsep: teorema Pythagoras",
+       {
+        "teks": "Tips: pola 8-15-17, cek jumlah kabel + simpul",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-BI-17",
  "paket": 2,
  "mapel": "Bahasa Indonesia",
@@ -8,58 +8,58 @@
  "level": "Pemahaman Inferensial",
  "bentuk": "MCMA",
  "kunci": [
-  "C",
-  "D"
+  "A",
+  "B"
  ],
- "judul": "Kuda di Ujung Kain",
+ "judul": "Angin Kita",
  "lembar": {
   "blok": [
    {
     "tipe": "judul",
-    "teks": "Kuda di Ujung Kain"
+    "teks": "Angin Kita"
    },
    {
     "tipe": "paragraf",
-    "teks": "Siang itu, Rambu Dai duduk di bawah kolong rumah panggung di Sumba. Angin berembus pelan melewati kolong yang teduh. Di depannya, Nenek sedang mengikat helai-helai benang kapas dengan tali daun gebang. Ikatan-ikatan itu akan membentuk motif kuda pada kain ikat."
+    "teks": "Naufal dan Gita sudah bersahabat sejak kelas satu. Sore itu, di Pantai Pangandaran, keduanya menyiapkan layang-layang besar untuk festival dua hari lagi. Mereka tertawa sambil memasang ekor dari kertas warna-warni."
    },
    {
     "tipe": "paragraf",
-    "teks": "“Sudah dua bulan, Nek, tapi kainnya belum jadi juga,” keluh Dai. Selama ini ia hanya menonton."
+    "teks": "“Rangkanya harus ringan supaya cepat naik,” kata Naufal. Gita menggeleng. “Angin di sini kencang. Rangkanya harus kuat supaya tidak patah.” Keduanya merasa benar. Mereka berhenti berbicara dan menggulung benang masing-masing. Hanya suara ombak yang terdengar."
    },
    {
     "tipe": "paragraf",
-    "teks": "Nenek tersenyum. Benang yang sudah diikat akan dicelup ke dalam nila agar menjadi biru, lalu ke dalam rendaman akar mengkudu agar menjadi merah. Pencelupan itu diulang berkali-kali. Setelah kering, benang itu baru ditenun menjadi selembar kain. “Warna yang dibuat dengan sabar akan bertahan lama,” kata Nenek."
+    "teks": "Keesokan harinya mereka membuat layang-layang sendiri-sendiri. Layang-layang Naufal melesat naik, tetapi rangkanya patah ketika angin bertambah kencang. Layang-layang Gita tetap utuh, tetapi terlalu berat untuk naik tinggi."
    },
    {
     "tipe": "paragraf",
-    "teks": "Dai mendengus, lalu bangkit hendak bermain bersama teman-temannya. Namun, langkahnya terhenti. Ia melihat jari Nenek yang keriput masih cekatan bekerja. Kain itu akan dipakai pada pesta adat keluarga bulan depan."
+    "teks": "Mereka duduk di pasir dengan jarak tiga langkah. Naufal memungut patahan bambunya. “Punyamu cepat naik,” kata Gita pelan. “Punyamu tidak patah,” jawab Naufal."
    },
    {
     "tipe": "paragraf",
-    "teks": "Dai kembali duduk. “Nek, boleh aku coba?” Nenek menyodorkan seutas tali. Ikatan pertama Dai miring dan jarinya perih. Nenek tidak marah. Ia membetulkannya pelan-pelan. “Ulangi lagi,” katanya."
+    "teks": "Gita bergeser mendekat. Malam itu, di bawah lampu teras, mereka merakit rangka baru. Bagian tengahnya memakai bambu tebal, sedangkan kedua sayapnya memakai bambu yang diraut tipis."
    },
    {
     "tipe": "paragraf",
-    "teks": "Sejak hari itu, Dai tidak lagi mengeluh. Sepulang sekolah ia langsung duduk di samping Nenek. Ketika kain akhirnya selesai, deretan kuda tampak gagah berwarna merah dan biru. Di ujungnya ada seekor kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya. Dai tersenyum bangga."
+    "teks": "Pada hari festival, layang-layang itu naik perlahan, lalu bertahan di langit sampai siang. Di ekornya tertulis sebuah nama dengan dua tulisan tangan yang berbeda: Angin Kita."
    }
   ],
-  "pertanyaan": "Apa yang akan terjadi apabila Dai tetap pergi bermain dan tidak mau belajar mengikat benang? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "pertanyaan": "Apa yang akan terjadi apabila Naufal dan Gita tetap memakai layang-layang buatan masing-masing pada hari festival? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
   "opsi": [
    {
     "huruf": "A",
-    "teks": "Dai tidak lagi merasa bosan menunggu kain selesai."
+    "teks": "Layang-layang Naufal berisiko patah lagi ketika angin bertambah kencang."
    },
    {
     "huruf": "B",
-    "teks": "Kain itu pasti tidak selesai sebelum pesta adat keluarga."
+    "teks": "Layang-layang Gita tetap sulit naik tinggi karena rangkanya terlalu berat."
    },
    {
     "huruf": "C",
-    "teks": "Dai belum belajar mengikat benang dari neneknya."
+    "teks": "Angin di pantai menjadi lebih lemah sehingga kedua layang-layang aman."
    },
    {
     "huruf": "D",
-    "teks": "Nenek masih mengikat benang untuk motif kuda sendirian."
+    "teks": "Kedua layang-layang tetap memakai gabungan bambu tebal dan bambu tipis."
    }
   ]
  },
@@ -70,109 +70,200 @@
     "judul": "Soal nomor 17",
     "langkah": "Soal",
     "ringkas": "Baca dulu, ya!",
-    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu ceritanya dan pertanyaannya.",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu cerita dan soalnya.",
     "butir": [
      {
-      "jeda": 6,
+      "jeda": 5,
       "narasi": ""
      }
     ]
    },
    {
     "jenis": "baca",
-    "judul": "Jika Dai tetap bermain",
+    "judul": "Bayangkan tanpa kerja sama",
     "langkah": "Pahami",
-    "ringkas": "Bayangkan keadaan awal",
-    "narasi": "Pertanyaan apabila artinya kita membayangkan sesuatu yang tidak terjadi di cerita.",
+    "ringkas": "Pakai fakta percobaan mereka",
+    "narasi": "Kata apabila meminta kita membayangkan hal yang tidak terjadi di cerita.",
     "butir": [
      {
-      "narasi": "Kita bayangkan Dai tetap pergi bermain dan tidak belajar. Berarti keadaannya tetap seperti sebelum ia ikut mengikat.",
+      "narasi": "Kita pakai hasil percobaan mereka. Layang-layang Naufal patah, dan layang-layang Gita terlalu berat.",
       "tanda": [
        {
-        "kutip": "apabila Dai tetap pergi bermain",
-        "alat": "lingkar",
-        "label": "ANDAIKAN"
-       }
-      ],
-      "tulis": [
-       "jika Dai tetap bermain → keadaan awal"
-      ]
-     },
-     {
-      "narasi": "Keadaan Dai di awal: selama ini ia hanya menonton, belum ikut mengerjakan.",
-      "tanda": [
-       {
-        "kutip": "Selama ini ia hanya menonton",
+        "kutip": "rangkanya patah ketika angin bertambah kencang",
         "alat": "stabilo",
-        "label": "KEADAAN DAI"
-       }
-      ],
-      "tulis": [
+        "label": "NAUFAL"
+       },
        {
-        "teks": "Dai: hanya menonton, mengeluh",
-        "warna": "biru"
-       }
-      ]
-     },
-     {
-      "narasi": "Keadaan Nenek di awal: ia sedang mengikat benang untuk motif kuda.",
-      "tanda": [
-       {
-        "kutip": "Nenek sedang mengikat helai-helai benang kapas",
+        "kutip": "terlalu berat untuk naik tinggi",
         "alat": "stabilo",
-        "label": "KEADAAN NENEK"
+        "label": "GITA"
        }
       ],
       "tulis": [
-       "Nenek: mengikat benang sendiri"
+       "Tanpa kerja sama → kelemahan tetap ada"
       ]
      }
     ]
    },
    {
-    "jenis": "uji",
-    "judul": "Cek setiap opsi",
-    "langkah": "Opsi",
-    "ringkas": "Ada dasarnya di teks?",
-    "narasi": "Kita cek keempat opsi.",
+    "jenis": "pernyataan",
+    "judul": "Opsi A: layang-layang Naufal",
+    "langkah": "A",
+    "ringkas": "Sama seperti percobaan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
     "butir": [
      {
-      "narasi": "Opsi A, Dai tidak lagi bosan. Padahal tanpa perubahan, Dai masih mengeluh dan ingin bermain. Opsi ini bertentangan dengan cerita.",
+      "narasi": "Apakah layang-layang Naufal berisiko patah lagi?",
       "tanda": [
        {
         "opsi": "A",
-        "benar": false,
-        "catatan": "bertentangan dengan teks"
+        "alat": "sorot"
        }
       ]
      },
      {
-      "narasi": "Opsi B, kain pasti tidak selesai sebelum pesta. Cerita tidak menyebut kain terancam terlambat. Kata pasti membuat opsi ini terlalu mutlak.",
+      "narasi": "Rangkanya ringan dan sudah pernah patah saat angin kencang. Kelemahan itu belum diperbaiki.",
+      "tanda": [
+       {
+        "kutip": "Layang-layang Naufal melesat naik, tetapi rangkanya patah",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini sesuai fakta cerita. Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "pernah patah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: layang-layang Gita",
+    "langkah": "B",
+    "ringkas": "Sama seperti percobaan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah layang-layang Gita tetap sulit naik tinggi?",
       "tanda": [
        {
         "opsi": "B",
-        "benar": false,
-        "catatan": "terlalu mutlak, tak ada di teks"
+        "alat": "sorot"
        }
       ]
      },
      {
-      "narasi": "Opsi C, Dai belum belajar mengikat benang. Sesuai, karena selama ini ia hanya menonton dan baru belajar setelah duduk kembali.",
+      "narasi": "Rangkanya kuat, tetapi terlalu berat. Tanpa perubahan, hasilnya tetap sama.",
+      "tanda": [
+       {
+        "kutip": "Layang-layang Gita tetap utuh, tetapi terlalu berat",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini juga sesuai fakta cerita. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "rangkanya berat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: angin melemah",
+    "langkah": "C",
+    "ringkas": "Tidak ada kaitannya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah angin ikut melemah kalau mereka tidak bekerja sama?",
       "tanda": [
        {
         "opsi": "C",
-        "benar": true,
-        "catatan": "selama ini hanya menonton"
+        "alat": "sorot"
        }
       ]
      },
      {
-      "narasi": "Opsi D, Nenek masih mengikat benang sendirian. Sesuai, karena di awal cerita hanya Nenek yang mengikat benang.",
+      "narasi": "Kencang atau lemahnya angin tidak ditentukan oleh sikap Naufal dan Gita.",
+      "tanda": [
+       {
+        "kutip": "Angin di sini kencang.",
+        "alat": "garis",
+        "label": "KEADAAN PANTAI"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada hubungan sebab akibatnya. Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tidak ada kaitannya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: rangka gabungan",
+    "langkah": "D",
+    "ringkas": "Hasil kerja sama",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah rangka gabungan tetap dipakai?",
       "tanda": [
        {
         "opsi": "D",
-        "benar": true,
-        "catatan": "awalnya Nenek sendiri"
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Gabungan bambu tebal dan tipis baru ada setelah mereka merakit bersama.",
+      "tanda": [
+       {
+        "kutip": "Bagian tengahnya memakai bambu tebal",
+        "alat": "garis",
+        "label": "HASIL KERJA SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa kerja sama, rangka gabungan tidak ada. Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "hanya ada jika bekerja sama"
        }
       ]
      }
@@ -182,18 +273,18 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Waspada kata mutlak",
-    "narasi": "Opsi B paling menjebak.",
+    "ringkas": "Akibat ikut hilang",
+    "narasi": "Opsi D paling menjebak karena isinya ada di cerita.",
     "butir": [
      {
-      "narasi": "Kain memang akan dipakai bulan depan, jadi terasa masuk akal. Tapi cerita tidak pernah bilang kain akan terlambat. Kata pasti tidak punya dasar.",
+      "narasi": "Kalau sebabnya dihilangkan, akibatnya ikut hilang. Tanpa kerja sama, tidak ada rangka gabungan.",
       "tulis": [
        {
-        "teks": "✗ terdengar masuk akal → pilih",
+        "teks": "✗ Ada di cerita → tetap terjadi",
         "warna": "merah"
        },
        {
-        "teks": "✓ cari dasar di teks, waspada kata 'pasti'",
+        "teks": "✓ Sebab hilang → akibat ikut hilang",
         "warna": "hijau"
        }
       ]
@@ -204,19 +295,19 @@
     "jenis": "jawab",
     "judul": "Jawaban",
     "langkah": "Jawaban",
-    "ringkas": "Tak berubah = keadaan awal",
-    "narasi": "Jadi jawabannya opsi C dan opsi D.",
+    "ringkas": "A dan B",
+    "narasi": "Jadi jawabannya A dan B.",
     "butir": [
      {
-      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, kalau tokoh tidak berubah, bayangkan keadaan tetap seperti di awal cerita.",
+      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, pakai fakta sebelum tokoh berubah.",
       "tulis": [
        {
-        "teks": "Jawaban: C dan D",
+        "teks": "Jawaban: A dan B",
         "warna": "biru"
        },
        "Konsep: prediksi dari unsur cerita",
        {
-        "teks": "Tips: tak berubah → keadaan awal",
+        "teks": "Tips: pakai fakta sebelum berubah",
         "warna": "hijau"
        }
       ]

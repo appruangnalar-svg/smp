@@ -1,0 +1,325 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-25",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 25,
+ "subelemen": "Menentukan kerangka kronologis peristiwa dalam teks (bagan alur)",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Si Pahit Lidah dan Sawah yang Membatu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Si Pahit Lidah dan Sawah yang Membatu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"#FEF9C3\"/><rect y=\"230\" width=\"560\" height=\"70\" fill=\"#A16207\"/><g id=\"pondok\"><rect x=\"40\" y=\"150\" width=\"110\" height=\"80\" fill=\"#D6B47A\" stroke=\"#78350F\" stroke-width=\"4\"/><path d=\"M28,150 L95,95 L162,150z\" fill=\"#65A30D\" stroke=\"#3F6212\" stroke-width=\"4\"/><rect x=\"82\" y=\"180\" width=\"26\" height=\"50\" fill=\"#78350F\"/></g><g id=\"batu-batu\"><ellipse cx=\"240\" cy=\"215\" rx=\"34\" ry=\"22\" fill=\"#9CA3AF\" stroke=\"#374151\" stroke-width=\"4\"/><ellipse cx=\"305\" cy=\"222\" rx=\"28\" ry=\"18\" fill=\"#D1D5DB\" stroke=\"#374151\" stroke-width=\"4\"/><ellipse cx=\"270\" cy=\"190\" rx=\"24\" ry=\"16\" fill=\"#9CA3AF\" stroke=\"#374151\" stroke-width=\"4\"/></g><g id=\"padi-hijau\"><path d=\"M400,230 v-70 M430,230 v-85 M460,230 v-75 M490,230 v-80\" stroke=\"#15803D\" stroke-width=\"6\"/><ellipse cx=\"400\" cy=\"152\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"430\" cy=\"135\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"460\" cy=\"145\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/><ellipse cx=\"490\" cy=\"140\" rx=\"10\" ry=\"22\" fill=\"#4ADE80\"/></g></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu kala, di Sumatra Selatan, hiduplah seorang pemuda sakti bernama Serunting. Orang menjulukinya Si Pahit Lidah karena setiap ucapannya selalu menjadi kenyataan. Meski begitu, ia jarang berbicara kasar. Pada suatu siang yang terik, ia tiba di sebuah dusun setelah berjalan jauh. Dusun itu sepi karena para penduduk sedang bekerja. Perutnya sangat lapar. Ia melihat seorang petani sedang beristirahat di pondok dekat sawahnya yang menguning. \"Bolehkah saya meminta sedikit nasi, Pak?\" tanya Serunting dengan sopan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Petani itu menggeleng. \"Pergi sana! Nasi ini bukan untuk orang asing,\" katanya dengan ketus. Padahal, bakul nasinya masih penuh. Serunting terkejut dan sakit hati. Dalam amarahnya, ia berseru, \"Sawah ini lebih pantas menjadi batu!\" Seketika padi yang menguning itu berubah menjadi hamparan batu keras. Petani itu terduduk lemas. Ia menangis karena sawahnya satu-satunya telah rusak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melihat petani menangis, amarah Serunting mereda. Ia menyesal telah berkata tanpa berpikir. Ia berjanji tidak akan mengutuk lagi. Ia juga menjaga ucapannya agar hanya berisi kebaikan. Sejak hari itu, ia membantu petani mengolah tanah di samping sawah yang membatu. Hari demi hari, ia bekerja tanpa mengeluh. Dengan hati bersih, ia berdoa agar tanah itu subur. Beberapa bulan kemudian, padi hijau tumbuh di sana. Petani itu pun meminta maaf atas sikap kasarnya. Si Pahit Lidah tersenyum dan memaafkannya."
+   }
+  ],
+  "pertanyaan": "Bagan alur yang sesuai dengan urutan peristiwa dalam cerita adalah ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Petani menolak memberi nasi</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi petani berubah menjadi batu</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Serunting menyesal dan berjanji</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi hijau tumbuh di tanah subur</text></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Petani menolak memberi nasi</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Serunting menyesal dan berjanji</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi petani berubah menjadi batu</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi hijau tumbuh di tanah subur</text></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi petani berubah menjadi batu</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Petani menolak memberi nasi</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Serunting menyesal dan berjanji</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi hijau tumbuh di tanah subur</text></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 410\"><rect x=\"60\" y=\"10\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"50\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Petani menolak memberi nasi</text><path d=\"M450,74 V96\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,96 464,96 450,108\" fill=\"#0369A1\"/><rect x=\"60\" y=\"120\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"160\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi petani berubah menjadi batu</text><path d=\"M450,184 V206\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,206 464,206 450,218\" fill=\"#0369A1\"/><rect x=\"60\" y=\"230\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"270\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Padi hijau tumbuh di tanah subur</text><path d=\"M450,294 V316\" stroke=\"#0369A1\" stroke-width=\"4\"/><polygon points=\"436,316 464,316 450,328\" fill=\"#0369A1\"/><rect x=\"60\" y=\"340\" width=\"780\" height=\"60\" rx=\"12\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"3\"/><text x=\"450\" y=\"380\" font-size=\"28\" text-anchor=\"middle\" fill=\"#0F172A\">Serunting menyesal dan berjanji</text></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca dulu ceritanya, lalu lihat empat bagan alur pada pilihan.",
+    "butir": [
+     {
+      "jeda": 8,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Susun urutan peristiwa",
+    "langkah": "Pahami",
+    "ringkas": "Urut sesuai cerita",
+    "narasi": "Bagan alur menyusun peristiwa penting sesuai urutan di cerita. Kita cari dulu urutannya.",
+    "butir": [
+     {
+      "narasi": "Peristiwa pertama: petani menolak memberi nasi kepada Serunting.",
+      "tanda": [
+       {
+        "kutip": "Petani itu menggeleng.",
+        "alat": "stabilo",
+        "label": "PERISTIWA SATU"
+       }
+      ],
+      "tulis": [
+       "1. Petani menolak memberi nasi"
+      ]
+     },
+     {
+      "narasi": "Kedua: karena marah, Serunting berseru dan padi berubah menjadi batu.",
+      "tanda": [
+       {
+        "kutip": "Seketika padi yang menguning itu berubah menjadi hamparan batu keras.",
+        "alat": "stabilo",
+        "label": "PERISTIWA DUA"
+       }
+      ],
+      "tulis": [
+       "2. Padi menjadi batu"
+      ]
+     },
+     {
+      "narasi": "Ketiga: Serunting menyesal telah berkata tanpa berpikir.",
+      "tanda": [
+       {
+        "kutip": "Ia menyesal telah berkata tanpa berpikir.",
+        "alat": "stabilo",
+        "label": "PERISTIWA TIGA"
+       }
+      ],
+      "tulis": [
+       "3. Serunting menyesal"
+      ]
+     },
+     {
+      "narasi": "Keempat: beberapa bulan kemudian, padi hijau tumbuh di tanah yang subur.",
+      "tanda": [
+       {
+        "kutip": "Beberapa bulan kemudian, padi hijau tumbuh di sana.",
+        "alat": "stabilo",
+        "label": "PERISTIWA EMPAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "4. Padi hijau tumbuh",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Cocok dengan cerita?",
+    "narasi": "Kita periksa opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A urutannya: menolak, menjadi batu, menyesal, padi tumbuh. Yang kita cek: apakah keempat kotak cocok dengan urutan cerita?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok. Petani menolak, padi menjadi batu, Serunting menyesal, lalu padi hijau tumbuh. Opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "urutan sesuai cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Menyesal sebelum batu?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B urutannya: menolak, menyesal, menjadi batu, padi tumbuh.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cek: apakah Serunting menyesal sebelum atau sesudah padi menjadi batu?"
+     },
+     {
+      "narasi": "Sesudah. Ia menyesal setelah melihat petani menangis, jadi menyesal harus di urutan ketiga. Opsi B salah karena dua peristiwa tertukar.",
+      "tanda": [
+       {
+        "kutip": "Melihat petani menangis, amarah Serunting mereda.",
+        "alat": "stabilo",
+        "label": "PENYEBAB SESAL"
+       },
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "menyesal dan batu tertukar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Batu di awal?",
+    "narasi": "Berikutnya opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C dimulai dari padi menjadi batu. Yang kita cek: apakah padi sudah menjadi batu sebelum petani menolak?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Belum. Padi berubah menjadi batu karena Serunting marah setelah ditolak, jadi penolakan harus lebih dulu. Opsi C salah.",
+      "tanda": [
+       {
+        "kutip": "Petani itu menggeleng.",
+        "alat": "garis",
+        "label": "MENOLAK DULU"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "penolakan justru pertama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Padi tumbuh sebelum sesal?",
+    "narasi": "Terakhir, opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D urutannya: menolak, menjadi batu, padi tumbuh, menyesal. Yang kita cek: apakah padi tumbuh sebelum Serunting menyesal?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Padi hijau tumbuh beberapa bulan kemudian, yaitu peristiwa paling akhir. Opsi D salah karena urutannya tertukar.",
+      "tanda": [
+       {
+        "kutip": "Beberapa bulan kemudian, padi hijau tumbuh di sana.",
+        "alat": "garis",
+        "label": "PALING AKHIR"
+       },
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "padi tumbuh seharusnya akhir"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pakai penanda waktu",
+    "narasi": "Urutan peristiwa mudah tertukar.",
+    "butir": [
+     {
+      "narasi": "Jangan menyusun berdasarkan perasaan. Gunakan penanda waktu di cerita, seperti seketika, sejak hari itu, dan beberapa bulan kemudian.",
+      "tulis": [
+       {
+        "teks": "✗ urutan menurut perasaan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ urutan menurut penanda waktu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Ikuti penanda waktu",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kerangka kronologis peristiwa. Tipsnya, nomori peristiwa penting di cerita, lalu cocokkan dengan urutan kotak pada bagan alur.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: kerangka kronologis peristiwa",
+       {
+        "teks": "Tips: nomori peristiwa, cocokkan urutan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

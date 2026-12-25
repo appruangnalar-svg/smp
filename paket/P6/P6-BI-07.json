@@ -1,0 +1,366 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-07",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 7,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Tujuan penulis",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Sisa Makanan di Kantin Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Teks 1: Hasil Survei Sisa Makanan di Kantin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia Sekolah Sehat melakukan survei di sebuah SMP selama lima hari. Survei dilakukan di kantin yang melayani siswa kelas tujuh sampai kelas sembilan. Petugas mengamati piring siswa setelah jam makan siang. Sebanyak 200 siswa tercatat menyisakan makanan. Setiap siswa ditanya satu alasan utamanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasilnya, sayur menjadi makanan yang paling sering tersisa, disusul nasi, lauk, dan buah. Alasan siswa tampak pada diagram. Sebanyak 45 persen siswa menyisakan makanan karena porsinya terlalu banyak. Sebanyak 35 persen menyisakannya karena rasanya kurang disukai. Sisanya, 20 persen, sudah kenyang sebelum makanannya habis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia menilai sisa makanan di kantin masih perlu dikurangi. Namun, survei ini hanya mencatat penyebabnya. Survei ini belum menguji cara untuk mengatasinya. Hasil survei akan disampaikan kepada kepala sekolah dan petugas kantin agar dapat dibahas bersama. Panitia berharap temuan ini menjadi bahan perbaikan layanan kantin."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 540' font-family='Arial, Helvetica, sans-serif' font-size='26'><rect width='900' height='540' fill='#fff'/><text x='450' y='40' fill='#0b4f8a' text-anchor='middle' font-weight='bold'>Alasan Siswa Menyisakan Makanan</text><text x='450' y='80' fill='#333' text-anchor='middle'>Dasar: 200 siswa, satu alasan utama</text><g id='batang-porsi'><text x='40' y='138' fill='#111' text-anchor='start'>Porsi terlalu banyak</text><rect x='40' y='150' width='720' height='56' fill='#0b4f8a'/><text x='746' y='189' fill='#fff' text-anchor='end' font-weight='bold'>45%</text></g><g id='batang-rasa'><text x='40' y='258' fill='#111' text-anchor='start'>Rasa kurang disukai</text><rect x='40' y='270' width='560' height='56' fill='#2a7ab0'/><text x='586' y='309' fill='#fff' text-anchor='end' font-weight='bold'>35%</text></g><g id='batang-kenyang'><text x='40' y='378' fill='#111' text-anchor='start'>Sudah kenyang</text><rect x='40' y='390' width='320' height='56' fill='#3f7d2a'/><text x='346' y='429' fill='#fff' text-anchor='end' font-weight='bold'>20%</text></g><text x='40' y='510' fill='#333' text-anchor='start'>Sumber: Panitia Sekolah Sehat</text></svg>",
+    "lebar": 1,
+    "teks_gambar": [
+     "Alasan Siswa Menyisakan Makanan",
+     "Dasar: 200 siswa, satu alasan utama",
+     "Porsi terlalu banyak: 45%",
+     "Rasa kurang disukai: 35%",
+     "Sudah kenyang: 20%",
+     "Sumber: Panitia Sekolah Sehat"
+    ]
+   },
+   {
+    "tipe": "judul",
+    "teks": "Teks 2: Kiat Mengurangi Sisa Makanan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sisa makanan bukan hanya sampah. Sisa makanan juga menumpuk di tempat sampah sekolah setiap hari. Makanan yang terbuang berarti uang, tenaga, dan air yang ikut terbuang. Di kantin sekolah, masih banyak piring berisi makanan setelah jam istirahat. Mari kita mulai dari piring sendiri. Berikut tiga kiat yang mudah dicoba."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, ambil porsi kecil terlebih dahulu. Jika masih lapar, kita dapat menambah. Kedua, cicipi menu yang kurang disukai dalam jumlah sedikit. Sampaikan masukan kepada petugas kantin agar rasanya dapat diperbaiki. Ketiga, kurangi jajanan sebelum jam makan siang supaya perut tidak terlalu cepat kenyang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kiat ini tidak sulit. Namun, kiat ini perlu dilakukan oleh banyak siswa secara terus-menerus. Dengan begitu, kantin sekolah dapat menjadi tempat makan yang bersih dan hemat. Setiap piring yang bersih adalah langkah kecil untuk menjaga lingkungan."
+   }
+  ],
+  "pertanyaan": "Apa tujuan utama penulis Teks 2?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Mengajak siswa mengurangi sisa makanan dengan kiat yang mudah dicoba."
+   },
+   {
+    "huruf": "B",
+    "teks": "Melaporkan hasil survei tentang makanan yang paling sering tersisa di kantin."
+   },
+   {
+    "huruf": "C",
+    "teks": "Meminta petugas kantin mengganti semua menu yang kurang disukai siswa."
+   },
+   {
+    "huruf": "D",
+    "teks": "Menjelaskan cara menanam sayur agar siswa lebih menyukainya."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal Nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca soalnya dulu",
+    "narasi": "Pembahasan soal nomor tujuh.",
+    "butir": [
+     {
+      "narasi": "",
+      "jeda": 5
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami Soal",
+    "langkah": "Pahami",
+    "ringkas": "Cari tujuan Teks dua",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Soal menanyakan tujuan penulis Teks dua, bukan Teks satu. Jadi, kita fokus pada teks kedua.",
+      "tanda": [
+       {
+        "kutip": "tujuan utama penulis Teks 2",
+        "alat": "garis",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       "Yang dicari: tujuan Teks 2"
+      ]
+     },
+     {
+      "narasi": "Tujuan penulis terlihat dari kata ajakan dan isi tulisannya. Kita cari petunjuk itu di Teks dua.",
+      "tanda": [
+       {
+        "kutip": "Mari kita mulai dari piring sendiri.",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       },
+       {
+        "kutip": "Berikut tiga kiat yang mudah dicoba.",
+        "alat": "stabilo",
+        "label": "ISI"
+       }
+      ],
+      "tulis": [
+       "ajakan + kiat → mengajak"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi A",
+    "langkah": "A",
+    "ringkas": "A benar",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah penulis ingin mengajak siswa mengurangi sisa makanan?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Penulis mengajak kita memulai dari piring sendiri. Ia juga memberi kiat yang mudah dicoba.",
+      "tanda": [
+       {
+        "kutip": "Mari kita mulai dari piring sendiri.",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       },
+       {
+        "kutip": "Berikut tiga kiat yang mudah dicoba.",
+        "alat": "stabilo",
+        "label": "KIAT"
+       }
+      ],
+      "tulis": [
+       "Teks 2 → ajakan + kiat"
+      ]
+     },
+     {
+      "narasi": "Opsi A cocok dengan ajakan dan isi Teks dua. Jadi, A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Ada ajakan dan kiat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi B",
+    "langkah": "B",
+    "ringkas": "Tujuan Teks satu",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Teks dua melaporkan hasil survei?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Melaporkan survei adalah isi Teks satu. Teks dua tidak memuat laporan survei, tetapi kiat.",
+      "tanda": [
+       {
+        "kutip": "Panitia Sekolah Sehat melakukan survei di sebuah SMP selama lima hari.",
+        "alat": "stabilo",
+        "label": "TEKS SATU"
+       }
+      ],
+      "tulis": [
+       "survei → Teks 1, bukan Teks 2"
+      ]
+     },
+     {
+      "narasi": "Tujuan kedua teks tertukar. Jadi, B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Itu tujuan Teks 1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi C",
+    "langkah": "C",
+    "ringkas": "Terlalu mutlak",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah penulis meminta kantin mengganti semua menu?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Penulis hanya meminta siswa menyampaikan masukan agar rasa diperbaiki. Tidak ada permintaan mengganti semua menu.",
+      "tanda": [
+       {
+        "kutip": "Sampaikan masukan kepada petugas kantin agar rasanya dapat diperbaiki.",
+        "alat": "stabilo",
+        "label": "HANYA MASUKAN"
+       }
+      ],
+      "tulis": [
+       "masukan ≠ ganti semua menu"
+      ]
+     },
+     {
+      "narasi": "Pilihan C terlalu mutlak dan tidak ada di teks. Jadi, C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Terlalu mutlak"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek Opsi D",
+    "langkah": "D",
+    "ringkas": "Tidak ada di teks",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Teks dua menjelaskan cara menanam sayur?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada kalimat tentang menanam sayur. Yang ada hanya saran mencicipi menu sedikit demi sedikit.",
+      "tanda": [
+       {
+        "kutip": "cicipi menu yang kurang disukai dalam jumlah sedikit",
+        "alat": "stabilo",
+        "label": "YANG ADA"
+       }
+      ],
+      "tulis": [
+       "menanam sayur → tidak ada"
+      ]
+     },
+     {
+      "narasi": "Informasi D tidak ada di kedua teks. Jadi, D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Tidak ada di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Teks tertukar",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jangan tertukar antara tujuan Teks satu dan Teks dua. Cek dulu teks mana yang ditanyakan.",
+      "tulis": [
+       {
+        "teks": "✗ Teks 2 melaporkan survei",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Teks 1 melapor, Teks 2 mengajak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jawabannya A",
+    "narasi": "",
+    "butir": [
+     {
+      "narasi": "Jadi, jawabannya A.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "hijau"
+       },
+       "Konsep: tujuan penulis",
+       "Tips: lihat ajakan dan isi teks"
+      ],
+      "reaksi": "senang"
+     }
+    ]
+   }
+  ]
+ }
+}

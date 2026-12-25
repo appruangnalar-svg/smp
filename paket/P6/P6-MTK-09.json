@@ -1,0 +1,546 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-09",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar – Relasi dan Fungsi",
+ "subelemen": "Posisi titik pada koordinat Kartesius",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tersedia",
+  "Sudah dipesan"
+ ],
+ "kunci": [
+  "Tersedia",
+  "Sudah dipesan",
+  "Sudah dipesan"
+ ],
+ "judul": "Denah Kursi Aula",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Laila dari Ternate membantu panitia acara di sebuah aula. Denah kursi aula digambar pada bidang koordinat. Titik O (0, 0) berada di tengah lorong, tepat di depan panggung. Lorong tengah tidak berisi kursi. Aula ini memiliki 40 kursi. Kursi putih masih tersedia, kursi gelap bersilang sudah dipesan. Baris dengan angka kedua lebih besar lebih jauh dari panggung. Laila memeriksa tiga kursi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 640\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"640\" fill=\"#ffffff\"/><line x1=\"130\" y1=\"86\" x2=\"130\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"194\" y1=\"86\" x2=\"194\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"258\" y1=\"86\" x2=\"258\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"322\" y1=\"86\" x2=\"322\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"386\" y1=\"86\" x2=\"386\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"450\" y1=\"86\" x2=\"450\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"514\" y1=\"86\" x2=\"514\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"578\" y1=\"86\" x2=\"578\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"642\" y1=\"86\" x2=\"642\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"706\" y1=\"86\" x2=\"706\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"770\" y1=\"86\" x2=\"770\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"470\" x2=\"770\" y2=\"470\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"406\" x2=\"770\" y2=\"406\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"342\" x2=\"770\" y2=\"342\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"278\" x2=\"770\" y2=\"278\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"214\" x2=\"770\" y2=\"214\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"150\" x2=\"770\" y2=\"150\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"86\" x2=\"770\" y2=\"86\" stroke=\"#d5dce6\" stroke-width=\"1.5\"/><rect id=\"kursi-min4-1\" x=\"174\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"183\" y1=\"395\" x2=\"205\" y2=\"417\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"183\" y1=\"417\" x2=\"205\" y2=\"395\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect id=\"kursi-min3-1\" x=\"238\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min2-1\" x=\"302\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min1-1\" x=\"366\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-1-1\" x=\"494\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-2-1\" x=\"558\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-3-1\" x=\"622\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-4-1\" x=\"686\" y=\"386\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min4-2\" x=\"174\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min3-2\" x=\"238\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min2-2\" x=\"302\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min1-2\" x=\"366\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"375\" y1=\"331\" x2=\"397\" y2=\"353\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"375\" y1=\"353\" x2=\"397\" y2=\"331\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect id=\"kursi-1-2\" x=\"494\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-2-2\" x=\"558\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-3-2\" x=\"622\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-4-2\" x=\"686\" y=\"322\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min4-3\" x=\"174\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min3-3\" x=\"238\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min2-3\" x=\"302\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min1-3\" x=\"366\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-1-3\" x=\"494\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-2-3\" x=\"558\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"567\" y1=\"267\" x2=\"589\" y2=\"289\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"567\" y1=\"289\" x2=\"589\" y2=\"267\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect id=\"kursi-3-3\" x=\"622\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"631\" y1=\"267\" x2=\"653\" y2=\"289\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"631\" y1=\"289\" x2=\"653\" y2=\"267\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect id=\"kursi-4-3\" x=\"686\" y=\"258\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min4-4\" x=\"174\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min3-4\" x=\"238\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min2-4\" x=\"302\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min1-4\" x=\"366\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-1-4\" x=\"494\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"503\" y1=\"203\" x2=\"525\" y2=\"225\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"503\" y1=\"225\" x2=\"525\" y2=\"203\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect id=\"kursi-2-4\" x=\"558\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-3-4\" x=\"622\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-4-4\" x=\"686\" y=\"194\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min4-5\" x=\"174\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min3-5\" x=\"238\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"247\" y1=\"139\" x2=\"269\" y2=\"161\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"247\" y1=\"161\" x2=\"269\" y2=\"139\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect id=\"kursi-min2-5\" x=\"302\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-min1-5\" x=\"366\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-1-5\" x=\"494\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-2-5\" x=\"558\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-3-5\" x=\"622\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"kursi-4-5\" x=\"686\" y=\"130\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"695\" y1=\"139\" x2=\"717\" y2=\"161\" stroke=\"#ffffff\" stroke-width=\"4\"/><line x1=\"695\" y1=\"161\" x2=\"717\" y2=\"139\" stroke=\"#ffffff\" stroke-width=\"4\"/><line id=\"sumbu-x\" x1=\"118\" y1=\"470\" x2=\"784\" y2=\"470\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"sumbu-y\" x1=\"450\" y1=\"470\" x2=\"450\" y2=\"76\" stroke=\"#111111\" stroke-width=\"4\"/><polygon points=\"802,470 782,460 782,480\" fill=\"#111111\"/><polygon points=\"450,58 440,78 460,78\" fill=\"#111111\"/><text x=\"814\" y=\"479\" font-size=\"26\" font-style=\"italic\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">x</text><text x=\"466\" y=\"66\" font-size=\"26\" font-style=\"italic\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">y</text><text id=\"x-min5\" x=\"130\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">−5</text><text id=\"x-min4\" x=\"194\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">−4</text><text id=\"x-min3\" x=\"258\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">−3</text><text id=\"x-min2\" x=\"322\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">−2</text><text id=\"x-min1\" x=\"386\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">−1</text><text id=\"x-1\" x=\"514\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">1</text><text id=\"x-2\" x=\"578\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">2</text><text id=\"x-3\" x=\"642\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">3</text><text id=\"x-4\" x=\"706\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">4</text><text id=\"x-5\" x=\"770\" y=\"500\" text-anchor=\"middle\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">5</text><text id=\"y-1\" x=\"434\" y=\"414\" text-anchor=\"end\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">1</text><text id=\"y-2\" x=\"434\" y=\"350\" text-anchor=\"end\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">2</text><text id=\"y-3\" x=\"434\" y=\"286\" text-anchor=\"end\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">3</text><text id=\"y-4\" x=\"434\" y=\"222\" text-anchor=\"end\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">4</text><text id=\"y-5\" x=\"434\" y=\"158\" text-anchor=\"end\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">5</text><text id=\"y-6\" x=\"434\" y=\"94\" text-anchor=\"end\" font-size=\"22\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">6</text><circle id=\"titik-o\" cx=\"450\" cy=\"470\" r=\"8\" fill=\"#111111\"/><text id=\"label-o\" x=\"434\" y=\"500\" text-anchor=\"end\" font-size=\"24\" font-weight=\"bold\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">O</text><rect id=\"panggung\" x=\"164\" y=\"514\" width=\"572\" height=\"50\" rx=\"6\" fill=\"#1e3a8a\"/><text x=\"450\" y=\"548\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#ffffff\" font-family=\"Arial, Helvetica, sans-serif\">PANGGUNG</text><rect id=\"legenda-tersedia\" x=\"130\" y=\"594\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"176\" y=\"621\" font-size=\"24\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">Tersedia</text><rect id=\"legenda-pesan\" x=\"330\" y=\"594\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#475569\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"336\" y1=\"600\" x2=\"358\" y2=\"622\" stroke=\"#ffffff\" stroke-width=\"3\"/><line x1=\"336\" y1=\"622\" x2=\"358\" y2=\"600\" stroke=\"#ffffff\" stroke-width=\"3\"/><text x=\"376\" y=\"621\" font-size=\"24\" fill=\"#111111\" font-family=\"Arial, Helvetica, sans-serif\">Sudah dipesan</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Tentukan status setiap kursi berikut!",
+  "pernyataan": [
+   "Kursi pertama berada di (−2, 3).",
+   "Kursi kedua berada 1 baris lebih jauh dari panggung daripada kursi (3, 2), di kolom yang sama.",
+   "Kursi ketiga berada di (1, 4)."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu denahnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali denahnya",
+    "langkah": "Pahami",
+    "ringkas": "Putih tersedia, gelap dipesan",
+    "narasi": "Kita kenali dulu isi denah kursi.",
+    "butir": [
+     {
+      "narasi": "Kursi putih masih tersedia. Kursi gelap bersilang sudah dipesan.",
+      "tanda": [
+       {
+        "kutip": "Kursi putih masih tersedia, kursi gelap bersilang sudah dipesan.",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       }
+      ],
+      "tulis": [
+       "TERSEDIA = kursi putih",
+       "SUDAH DIPESAN = kursi gelap bersilang"
+      ]
+     },
+     {
+      "narasi": "Setiap kursi punya alamat berupa pasangan angka.",
+      "tanda": [
+       {
+        "svg": "titik-o",
+        "alat": "lingkar",
+        "label": "TITIK O"
+       }
+      ]
+     },
+     {
+      "narasi": "Angka pertama menunjukkan kolom, ke kanan atau ke kiri dari lorong tengah."
+     },
+     {
+      "narasi": "Angka kedua menunjukkan baris, makin besar makin jauh dari panggung.",
+      "tulis": [
+       "(x, y) : x = kolom, y = baris",
+       "kanan = positif, kiri = negatif",
+       "y makin besar = makin jauh dari panggung"
+      ],
+      "tanda": [
+       {
+        "kutip": "Baris dengan angka kedua lebih besar lebih jauh dari panggung.",
+        "alat": "garis",
+        "label": "ATURAN BARIS"
+       }
+      ]
+     },
+     {
+      "narasi": "Aula ini punya empat puluh kursi. Jumlah ini tidak kita perlukan, karena yang ditanya hanya status tiap kursi.",
+      "tanda": [
+       {
+        "kutip": "Aula ini memiliki 40 kursi.",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Kursi di kiri lorong",
+    "narasi": "Kita periksa pernyataan pertama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Kita ubah menjadi pertanyaan. Apakah kursi di kolom minus dua, baris tiga, berwarna putih?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Angka pertama adalah minus dua. Artinya kolomnya ada di kiri lorong tengah.",
+      "tulis": [
+       {
+        "label": "① Kolom",
+        "teks": "x = −2 → kiri lorong",
+        "dari": [
+         {
+          "angka": "−2",
+          "kutip": "(−2, 3)"
+         }
+        ],
+        "hasil": {
+         "angka": "−2",
+         "id": "x1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Angka kedua adalah tiga. Artinya barisnya agak jauh dari panggung.",
+      "tulis": [
+       {
+        "label": "② Baris",
+        "teks": "y = 3 → baris tiga",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "(−2, 3)"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "y1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Di denah, dari titik O kita geser ke kiri dua kolom, lalu naik tiga baris. Kita sampai di satu kursi.",
+      "tanda": [
+       {
+        "svg": "x-min2",
+        "alat": "lingkar",
+        "label": "KIRI DUA"
+       },
+       {
+        "svg": "y-3",
+        "alat": "lingkar",
+        "label": "BARIS TIGA"
+       },
+       {
+        "svg": "kursi-min2-3",
+        "alat": "sorot",
+        "label": "KURSI PERTAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kursi itu berwarna putih, tanpa silang. Jadi kursi pertama tersedia.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tersedia",
+        "catatan": "kursi putih"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "(−2, 3) putih → Tersedia",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "(−2, 3)",
+          "kutip": "(−2, 3)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Satu baris lebih jauh",
+    "narasi": "Sekarang pernyataan kedua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Kita ubah menjadi pertanyaan.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kursi ini ada satu baris lebih jauh dari panggung daripada kursi tiga koma dua."
+     },
+     {
+      "narasi": "Apakah kursi itu putih?"
+     },
+     {
+      "narasi": "Kolomnya sama, jadi angka pertamanya tetap tiga.",
+      "tulis": [
+       {
+        "label": "① Kolom",
+        "teks": "kolom sama → x = 3",
+        "dari": [
+         {
+          "angka": "3",
+          "kutip": "(3, 2)"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "x2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu baris lebih jauh dari panggung berarti angka kedua bertambah satu. Dua ditambah satu sama dengan tiga.",
+      "tulis": [
+       {
+        "label": "② Baris",
+        "teks": "y = 2 + 1 = 3",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "(3, 2)"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 baris lebih jauh dari panggung"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "y2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Di denah, dari titik O kita geser ke kanan tiga kolom, lalu naik tiga baris. Kita sampai di satu kursi.",
+      "tanda": [
+       {
+        "svg": "x-3",
+        "alat": "lingkar",
+        "label": "KANAN TIGA"
+       },
+       {
+        "svg": "y-3",
+        "alat": "lingkar",
+        "label": "BARIS TIGA"
+       },
+       {
+        "svg": "kursi-3-3",
+        "alat": "sorot",
+        "label": "KURSI KEDUA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kursi itu berwarna gelap dan bersilang. Jadi kursi kedua sudah dipesan.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Sudah dipesan",
+        "catatan": "kursi gelap"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kursi hasil geser gelap → Sudah dipesan",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Kursi di kanan lorong",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Kita ubah menjadi pertanyaan. Apakah kursi di kolom satu, baris empat, berwarna putih?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Angka pertama adalah satu. Artinya kolomnya ada di kanan lorong tengah.",
+      "tulis": [
+       {
+        "label": "① Kolom",
+        "teks": "x = 1 → kanan lorong",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "(1, 4)"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "x3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Angka kedua adalah empat. Artinya barisnya baris empat dari depan.",
+      "tulis": [
+       {
+        "label": "② Baris",
+        "teks": "y = 4 → baris empat",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "(1, 4)"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "y3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Di denah, dari titik O kita geser ke kanan satu kolom, lalu naik empat baris. Kita sampai di satu kursi.",
+      "tanda": [
+       {
+        "svg": "x-1",
+        "alat": "lingkar",
+        "label": "KANAN SATU"
+       },
+       {
+        "svg": "y-4",
+        "alat": "lingkar",
+        "label": "BARIS EMPAT"
+       },
+       {
+        "svg": "kursi-1-4",
+        "alat": "sorot",
+        "label": "KURSI KETIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kursi itu berwarna gelap dan bersilang. Jadi kursi ketiga sudah dipesan.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Sudah dipesan",
+        "catatan": "kursi gelap"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "(1, 4) gelap → Sudah dipesan",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "(1, 4)",
+          "kutip": "(1, 4)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Minus, urutan, arah",
+    "narasi": "Ada tiga kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, tanda minus terlewat. Kolom minus dua terbaca kolom dua di kanan lorong.",
+      "tulis": [
+       {
+        "teks": "✗ (−2, 3) dibaca (2, 3) → gelap",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "(−2, 3)",
+          "kutip": "(−2, 3)"
+         }
+        ]
+       },
+       {
+        "teks": "✓ x = −2 ada di kiri lorong → putih",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "−2",
+          "kutip": "(−2, 3)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kursi itu gelap, jadi kursi pertama salah dikira sudah dipesan."
+     },
+     {
+      "narasi": "Kedua, angka tertukar. Kursi ketiga ditulis satu koma empat."
+     },
+     {
+      "narasi": "Jika dibaca empat koma satu, kita sampai di kursi putih, sehingga kursi ketiga salah dikira tersedia.",
+      "tulis": [
+       {
+        "teks": "✗ (1, 4) dibaca (4, 1) → putih",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "(1, 4)",
+          "kutip": "(1, 4)"
+         }
+        ]
+       },
+       {
+        "teks": "✓ angka pertama = kolom, angka kedua = baris",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, salah arah. Lebih jauh dari panggung berarti angka kedua bertambah, bukan berkurang. Kalau berkurang, kita sampai di kursi putih.",
+      "tulis": [
+       {
+        "teks": "✗ y = 2 − 1 = 1 → putih",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "(3, 2)"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 baris lebih jauh dari panggung"
+         }
+        ]
+       },
+       {
+        "teks": "✓ y = 2 + 1 = 3 → gelap",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "(3, 2)"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 baris lebih jauh dari panggung"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tersedia, dipesan, dipesan",
+    "narasi": "Jadi jawabannya: kursi pertama tersedia, kursi kedua dan ketiga sudah dipesan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya posisi titik pada koordinat Kartesius. Tipsnya, baca angka pertama sebagai kolom, angka kedua sebagai baris, lalu lihat warna kursinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tersedia · Sudah dipesan · Sudah dipesan",
+        "warna": "biru"
+       },
+       "Konsep: posisi titik pada koordinat Kartesius",
+       {
+        "teks": "Tips: (x, y) → x = kolom, y = baris; lalu cek warna kursi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

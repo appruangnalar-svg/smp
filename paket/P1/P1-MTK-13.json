@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-13",
  "paket": 1,
  "mapel": "Matematika",
@@ -55,17 +55,17 @@
     "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
     "butir": [
      {
-      "jeda": 4,
+      "jeda": 5,
       "narasi": ""
      }
     ]
    },
    {
     "jenis": "baca",
-    "judul": "Arti pasangan",
+    "judul": "Tandai poin penting",
     "langkah": "Pahami",
     "ringkas": "(pertemuan, biaya)",
-    "narasi": "Kita pahami dulu arti setiap pasangan.",
+    "narasi": "Kita pahami dulu soalnya.",
     "butir": [
      {
       "narasi": "Angka pertama adalah banyak pertemuan, angka kedua adalah total biayanya. Misalnya empat pertemuan, biayanya dua ratus empat puluh ribu rupiah.",
@@ -81,20 +81,23 @@
       ]
      },
      {
-      "narasi": "Biaya les terdiri atas biaya tetap per pertemuan dan biaya pendaftaran satu kali. Jadi fungsinya linear, yaitu f x sama dengan a x ditambah b.",
+      "narasi": "Biaya les terdiri atas biaya pendaftaran satu kali dan biaya tetap setiap pertemuan.",
       "tanda": [
        {
         "kutip": "biaya pendaftaran yang dibayar satu kali dan biaya tetap untuk setiap pertemuan",
         "alat": "garis",
         "label": "SYARAT"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Jadi fungsinya linear, yaitu f x sama dengan a x ditambah b.",
       "tulis": [
        {
         "teks": "f(x) = ax + b",
         "warna": "biru"
        },
-       "a = biaya per pertemuan",
+       "a = biaya tiap pertemuan",
        "b = biaya pendaftaran"
       ]
      }
@@ -102,64 +105,328 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Cari a dan b",
+    "judul": "Cari a dulu",
     "langkah": "Hitung",
-    "ringkas": "a dulu, lalu b",
+    "ringkas": "Naik biaya per pertemuan",
     "narasi": "Kita cari a dulu, yaitu kenaikan biaya setiap satu pertemuan.",
     "butir": [
      {
-      "narasi": "Dari empat ke enam pertemuan, bertambah dua pertemuan. Biayanya naik dari dua ratus empat puluh ribu ke tiga ratus tiga puluh ribu, naik sembilan puluh ribu.",
+      "narasi": "Kita tulis dulu yang diketahui dari soal. Empat pertemuan, biayanya dua ratus empat puluh ribu rupiah.",
       "tanda": [
        {
         "kutip": "(4, 240.000),",
-        "alat": "lingkar"
-       },
-       {
-        "kutip": "(6, 330.000),",
-        "alat": "lingkar"
+        "alat": "stabilo",
+        "label": "DATA"
        }
       ],
       "tulis": [
-       "pertemuan: 6 − 4 = 2",
-       "biaya: 330.000 − 240.000 = 90.000"
-      ]
-     },
-     {
-      "narasi": "Jadi setiap satu pertemuan biayanya sembilan puluh ribu dibagi dua, yaitu empat puluh lima ribu rupiah.",
-      "tulis": [
        {
-        "teks": "a = 90.000 : 2 = 45.000",
-        "warna": "hijau"
+        "label": "Diketahui",
+        "teks": "4 pertemuan → 240.000",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "(4, 240.000),"
+         },
+         {
+          "angka": "240.000",
+          "kutip": "(4, 240.000),"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "240.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Masukkan pasangan pertama. Empat puluh lima ribu kali empat sama dengan seratus delapan puluh ribu. Supaya hasilnya dua ratus empat puluh ribu, b harus enam puluh ribu.",
-      "tulis": [
-       "f(4) = 45.000 × 4 + b = 240.000",
-       "180.000 + b = 240.000",
-       {
-        "teks": "b = 60.000",
-        "warna": "hijau"
-       }
-      ]
-     },
-     {
-      "narasi": "Cek dengan pasangan lain. Untuk dua belas pertemuan: lima ratus empat puluh ribu ditambah enam puluh ribu sama dengan enam ratus ribu. Cocok.",
+      "narasi": "Lalu enam pertemuan, biayanya tiga ratus tiga puluh ribu rupiah.",
       "tanda": [
        {
-        "kutip": "(12, 600.000)",
-        "alat": "lingkar"
+        "kutip": "(6, 330.000),",
+        "alat": "stabilo",
+        "label": "DATA"
        }
       ],
       "tulis": [
        {
-        "teks": "f(x) = 45.000x + 60.000",
-        "warna": "biru"
-       },
+        "teks": "6 pertemuan → 330.000",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "(6, 330.000),"
+         },
+         {
+          "angka": "330.000",
+          "kutip": "(6, 330.000),"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "330.000",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: setiap satu pertemuan, biayanya naik berapa rupiah?",
+      "tulis": [
        {
-        "teks": "cek f(12) = 540.000 + 60.000 = 600.000 ✓",
-        "warna": "hijau"
+        "label": "Ditanya",
+        "teks": "naik per pertemuan = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: selisih pertemuan. Dari empat ke enam, bertambah dua pertemuan.",
+      "tulis": [
+       {
+        "label": "① Pertemuan",
+        "teks": "6 − 4 = 2",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d3"
+         },
+         {
+          "angka": "4",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: selisih biaya. Tiga ratus tiga puluh ribu dikurangi dua ratus empat puluh ribu, naik sembilan puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Biaya",
+        "teks": "330.000 − 240.000 = 90.000",
+        "dari": [
+         {
+          "angka": "330.000",
+          "hasil": "d4"
+         },
+         {
+          "angka": "240.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "90.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sembilan puluh ribu itu untuk dua pertemuan. Untuk satu pertemuan, bagi dua. Hasilnya empat puluh lima ribu.",
+      "tulis": [
+       {
+        "label": "③ Per pertemuan",
+        "teks": "90.000 : 2 = 45.000",
+        "dari": [
+         {
+          "angka": "90.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "45.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, biaya naik empat puluh lima ribu rupiah setiap pertemuan. Itulah nilai a.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "a = 45.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari b",
+    "langkah": "Hitung",
+    "ringkas": "b = biaya pendaftaran",
+    "narasi": "Sekarang kita cari b, yaitu biaya pendaftaran.",
+    "butir": [
+     {
+      "narasi": "Kita sudah punya a, yaitu empat puluh lima ribu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "a = 45.000",
+        "hasil": {
+         "angka": "45.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kita pakai pasangan pertama lagi: empat pertemuan, biayanya dua ratus empat puluh ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "(4, 240.000),",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "4 pertemuan → 240.000",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "(4, 240.000),"
+         },
+         {
+          "angka": "240.000",
+          "kutip": "(4, 240.000),"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "240.000",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa biaya pendaftaran, yaitu b?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "b = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: biaya untuk empat pertemuan saja, belum dengan pendaftaran."
+     },
+     {
+      "narasi": "Empat puluh lima ribu dikali empat, hasilnya seratus delapan puluh ribu.",
+      "tulis": [
+       {
+        "label": "① Biaya pertemuan",
+        "teks": "45.000 × 4 = 180.000",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "180.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: total biayanya dua ratus empat puluh ribu."
+     },
+     {
+      "narasi": "Kurangi seratus delapan puluh ribu, sisanya enam puluh ribu. Itulah biaya pendaftaran.",
+      "tulis": [
+       {
+        "label": "② Pendaftaran",
+        "teks": "240.000 − 180.000 = 60.000",
+        "dari": [
+         {
+          "angka": "240.000",
+          "hasil": "d3"
+         },
+         {
+          "angka": "180.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "60.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi a sama dengan empat puluh lima ribu dan b sama dengan enam puluh ribu.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "a = 45.000 ; b = 60.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "60.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, a disebut gradien. Jadi fungsinya: f x sama dengan empat puluh lima ribu x tambah enam puluh ribu.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "45.000 = gradien → f(x) = 45.000x + 60.000"
        }
       ]
      }
@@ -169,21 +436,59 @@
     "jenis": "uji",
     "judul": "Cek setiap opsi",
     "langkah": "Opsi",
-    "ringkas": "Cek lebih dari 1 pasangan",
-    "narasi": "Kita uji setiap opsi dengan data.",
+    "ringkas": "Bandingkan a dan b",
+    "narasi": "Sekarang kita bandingkan a dan b dengan setiap opsi.",
     "butir": [
      {
-      "narasi": "Opsi A sama dengan rumus yang kita temukan. Cocok untuk semua pasangan.",
-      "tanda": [
+      "narasi": "Kita pegang dulu hasil kita: a empat puluh lima ribu, dan b enam puluh ribu.",
+      "tulis": [
        {
-        "opsi": "A",
-        "benar": true,
-        "catatan": "cocok semua pasangan"
+        "label": "Diketahui",
+        "teks": "a = 45.000 ; b = 60.000",
+        "hasil": [
+         {
+          "angka": "45.000",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "60.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Opsi B, nilai a dan b tertukar. Untuk empat pertemuan hasilnya dua ratus delapan puluh lima ribu, padahal harusnya dua ratus empat puluh ribu.",
+      "narasi": "Opsi A: a empat puluh lima ribu dan b enam puluh ribu. Sama persis dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "a dan b sama"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi A",
+        "teks": "a = 45.000 ; b = 60.000 → sama",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "45.000",
+          "opsi": "A"
+         },
+         {
+          "angka": "60.000",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B: a enam puluh ribu dan b empat puluh lima ribu. Nilai a dan b tertukar.",
       "tanda": [
        {
         "opsi": "B",
@@ -192,33 +497,75 @@
        }
       ],
       "tulis": [
-       "B: f(4) = 240.000 + 45.000 = 285.000 ≠ 240.000"
+       {
+        "label": "Opsi B",
+        "teks": "a = 60.000 ≠ 45.000",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "60.000",
+          "opsi": "B"
+         },
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Opsi C, untuk empat pertemuan hasilnya cocok. Tapi untuk enam pertemuan hasilnya tiga ratus empat puluh ribu, padahal harusnya tiga ratus tiga puluh ribu.",
+      "narasi": "Opsi C: a lima puluh ribu. Opsi ini cocok untuk pasangan pertama, tapi a-nya tidak sama.",
       "tanda": [
        {
         "opsi": "C",
         "benar": false,
-        "catatan": "f(6) = 340.000 ≠ 330.000"
+        "catatan": "a tidak sama"
        }
       ],
       "tulis": [
-       "C: f(6) = 300.000 + 40.000 = 340.000 ≠ 330.000"
+       {
+        "label": "Opsi C",
+        "teks": "a = 50.000 ≠ 45.000",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "50.000",
+          "opsi": "C"
+         },
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Opsi D, untuk empat pertemuan juga cocok. Tapi untuk enam pertemuan hasilnya tiga ratus dua puluh ribu, padahal harusnya tiga ratus tiga puluh ribu.",
+      "narasi": "Opsi D: a empat puluh ribu. Sama seperti opsi C, cocok untuk pasangan pertama saja, tapi a-nya salah.",
       "tanda": [
        {
         "opsi": "D",
         "benar": false,
-        "catatan": "f(6) = 320.000 ≠ 330.000"
+        "catatan": "a tidak sama"
        }
       ],
       "tulis": [
-       "D: f(6) = 240.000 + 80.000 = 320.000 ≠ 330.000"
+       {
+        "label": "Opsi D",
+        "teks": "a = 40.000 ≠ 45.000",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "40.000",
+          "opsi": "D"
+         },
+         {
+          "angka": "45.000",
+          "hasil": "d1"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -231,18 +578,115 @@
     "narasi": "Opsi C dan D paling menjebak.",
     "butir": [
      {
-      "narasi": "Kesalahannya, hanya mengecek pasangan pertama. Opsi C dan D sama-sama cocok untuk empat pertemuan.",
+      "narasi": "Kesalahannya, hanya mengecek pasangan pertama. Coba kita lihat opsi C dan D untuk empat pertemuan.",
       "tulis": [
        {
+        "label": "Catatan",
         "teks": "✗ cek 1 pasangan → pilih C atau D",
         "warna": "merah"
        }
       ]
      },
      {
-      "narasi": "Rumus yang benar harus cocok untuk semua pasangan. Minimal cek dua pasangan.",
+      "narasi": "Opsi C, langkah satu: lima puluh ribu dikali empat sama dengan dua ratus ribu.",
       "tulis": [
        {
+        "label": "① Opsi C",
+        "teks": "50.000 × 4 = 200.000",
+        "dari": [
+         {
+          "angka": "50.000",
+          "opsi": "C"
+         },
+         {
+          "angka": "4",
+          "kutip": "(4, 240.000),"
+         }
+        ],
+        "hasil": {
+         "angka": "200.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: dua ratus ribu ditambah empat puluh ribu sama dengan dua ratus empat puluh ribu. Cocok dengan data.",
+      "tulis": [
+       {
+        "label": "② Opsi C",
+        "teks": "200.000 + 40.000 = 240.000",
+        "dari": [
+         {
+          "angka": "200.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "40.000",
+          "opsi": "C"
+         }
+        ],
+        "hasil": {
+         "angka": "240.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D juga begitu. Empat puluh ribu dikali empat sama dengan seratus enam puluh ribu.",
+      "tulis": [
+       {
+        "label": "① Opsi D",
+        "teks": "40.000 × 4 = 160.000",
+        "dari": [
+         {
+          "angka": "40.000",
+          "opsi": "D"
+         },
+         {
+          "angka": "4",
+          "kutip": "(4, 240.000),"
+         }
+        ],
+        "hasil": {
+         "angka": "160.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu seratus enam puluh ribu ditambah delapan puluh ribu sama dengan dua ratus empat puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Opsi D",
+        "teks": "160.000 + 80.000 = 240.000",
+        "dari": [
+         {
+          "angka": "160.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "80.000",
+          "opsi": "D"
+         }
+        ],
+        "hasil": {
+         "angka": "240.000",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Cocok juga, padahal rumusnya salah."
+     },
+     {
+      "narasi": "Rumus yang benar harus cocok untuk semua pasangan. Karena itu cari a dan b dulu, atau cek minimal dua pasangan.",
+      "tulis": [
+       {
+        "label": "Jadi",
         "teks": "✓ cek minimal 2 pasangan",
         "warna": "hijau"
        }
@@ -258,7 +702,7 @@
     "narasi": "Jadi jawabannya A, f x sama dengan empat puluh lima ribu x ditambah enam puluh ribu.",
     "butir": [
      {
-      "narasi": "Konsepnya rumus fungsi linear dari pasangan berurutan. Tipsnya, cari kenaikan per satuan dulu, lalu cari b dari satu pasangan.",
+      "narasi": "Konsepnya rumus fungsi linear dari pasangan berurutan. Tipsnya, bagi kenaikan biaya dengan kenaikan pertemuan, lalu cari b dari satu pasangan.",
       "tulis": [
        {
         "teks": "Jawaban: A · f(x) = 45.000x + 60.000",
@@ -266,7 +710,7 @@
        },
        "Konsep: fungsi linear f(x) = ax + b",
        {
-        "teks": "Tips: a = selisih biaya : selisih pertemuan",
+        "teks": "Tips: naik biaya : naik pertemuan = a",
         "warna": "hijau"
        }
       ]

@@ -1,0 +1,462 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-29",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Latihan Basket Fikri",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Latihan Basket Fikri"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fikri berlatih basket di Palembang. Ia mencatat hasil tembakannya ke ring pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 236\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\"><rect id=\"tabel\" x=\"20\" y=\"10\" width=\"860\" height=\"216\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"20\" y=\"10\" width=\"260\" height=\"54\" fill=\"#fdebd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"47\" text-anchor=\"middle\">Hari</text><rect x=\"280\" y=\"10\" width=\"320\" height=\"54\" fill=\"#fdebd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"440\" y=\"47\" text-anchor=\"middle\">Banyak tembakan</text><rect x=\"600\" y=\"10\" width=\"280\" height=\"54\" fill=\"#fdebd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"740\" y=\"47\" text-anchor=\"middle\">Tembakan masuk</text><rect id=\"hari-senin\" x=\"20\" y=\"64\" width=\"260\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"101\" text-anchor=\"middle\">Senin</text><rect id=\"coba-senin\" x=\"280\" y=\"64\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"440\" y=\"101\" text-anchor=\"middle\">25</text><rect id=\"masuk-senin\" x=\"600\" y=\"64\" width=\"280\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"740\" y=\"101\" text-anchor=\"middle\">14</text><rect id=\"hari-rabu\" x=\"20\" y=\"118\" width=\"260\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"155\" text-anchor=\"middle\">Rabu</text><rect id=\"coba-rabu\" x=\"280\" y=\"118\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"440\" y=\"155\" text-anchor=\"middle\">35</text><rect id=\"masuk-rabu\" x=\"600\" y=\"118\" width=\"280\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"740\" y=\"155\" text-anchor=\"middle\">19</text><rect id=\"hari-jumat\" x=\"20\" y=\"172\" width=\"260\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"209\" text-anchor=\"middle\">Jumat</text><rect id=\"coba-jumat\" x=\"280\" y=\"172\" width=\"320\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"440\" y=\"209\" text-anchor=\"middle\">20</text><rect id=\"masuk-jumat\" x=\"600\" y=\"172\" width=\"280\" height=\"54\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"740\" y=\"209\" text-anchor=\"middle\">15</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berdasarkan tabel, frekuensi relatif tembakan Fikri yang masuk selama tiga hari latihan adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2/5"
+   },
+   {
+    "huruf": "B",
+    "teks": "14/25"
+   },
+   {
+    "huruf": "C",
+    "teks": "3/5"
+   },
+   {
+    "huruf": "D",
+    "teks": "3/4"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Gabungkan tiga hari latihan",
+    "narasi": "Kita cari dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Yang ditanyakan adalah frekuensi relatif tembakan masuk.",
+      "tanda": [
+       {
+        "kutip": "frekuensi relatif",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan, yang dihitung adalah seluruh latihan selama tiga hari, bukan satu hari saja.",
+      "tanda": [
+       {
+        "kutip": "selama tiga hari latihan",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Tabel memuat banyak tembakan dan banyak tembakan yang masuk setiap hari.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Frekuensi relatif membandingkan banyak kejadian yang terjadi dengan banyak seluruh percobaan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "frekuensi relatif = banyak kejadian / banyak percobaan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung gabungannya",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan, lalu bandingkan",
+    "narasi": "Kita hitung bersama.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui."
+     },
+     {
+      "narasi": "Banyak tembakan pada hari Senin, Rabu, dan Jumat adalah dua puluh lima, tiga puluh lima, dan dua puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "tembakan = 25, 35, 20",
+        "dari": [
+         {
+          "angka": "25",
+          "svg": "coba-senin"
+         },
+         {
+          "angka": "35",
+          "svg": "coba-rabu"
+         },
+         {
+          "angka": "20",
+          "svg": "coba-jumat"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "25",
+          "id": "a1",
+          "kotak": false
+         },
+         {
+          "angka": "35",
+          "id": "a2",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "a3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tembakan yang masuk berturut-turut empat belas, sembilan belas, dan lima belas.",
+      "tulis": [
+       {
+        "teks": "masuk = 14, 19, 15",
+        "dari": [
+         {
+          "angka": "14",
+          "svg": "masuk-senin"
+         },
+         {
+          "angka": "19",
+          "svg": "masuk-rabu"
+         },
+         {
+          "angka": "15",
+          "svg": "masuk-jumat"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "14",
+          "id": "m1",
+          "kotak": false
+         },
+         {
+          "angka": "19",
+          "id": "m2",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "m3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa frekuensi relatif tembakan masuk?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "frekuensi relatif masuk = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan semua tembakan. Hasilnya delapan puluh tembakan.",
+      "tulis": [
+       {
+        "label": "① Percobaan",
+        "teks": "25 + 35 + 20 = 80",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "a1"
+         },
+         {
+          "angka": "35",
+          "hasil": "a2"
+         },
+         {
+          "angka": "20",
+          "hasil": "a3"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan tembakan yang masuk. Hasilnya empat puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Masuk",
+        "teks": "14 + 19 + 15 = 48",
+        "dari": [
+         {
+          "angka": "14",
+          "hasil": "m1"
+         },
+         {
+          "angka": "19",
+          "hasil": "m2"
+         },
+         {
+          "angka": "15",
+          "hasil": "m3"
+         }
+        ],
+        "hasil": {
+         "angka": "48",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bandingkan yang masuk dengan seluruh tembakan.",
+      "tulis": [
+       {
+        "label": "③ Bandingkan",
+        "teks": "48/80",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "h2"
+         },
+         {
+          "angka": "80",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "48/80",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: bagi pembilang dan penyebut dengan enam belas. Hasilnya tiga per lima.",
+      "tulis": [
+       {
+        "label": "④ Sederhanakan",
+        "teks": "48/80 = 3/5",
+        "dari": [
+         {
+          "angka": "48/80",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "3/5",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi frekuensi relatif tembakan masuk adalah tiga per lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "frekuensi relatif = 3/5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3/5",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita periksa keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua per lima."
+     },
+     {
+      "narasi": "Ini frekuensi relatif tembakan yang gagal, yaitu tiga puluh dua per delapan puluh."
+     },
+     {
+      "narasi": "Padahal yang ditanya tembakan masuk.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "itu tembakan gagal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat belas per dua puluh lima. Ini hanya data hari Senin. Hari Rabu dan Jumat belum ikut dihitung.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya hari Senin"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga per lima, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "48/80 = 3/5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga per empat. Ini hanya data hari Jumat, yaitu lima belas per dua puluh."
+     },
+     {
+      "narasi": "Hari lain belum ikut dihitung.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "hanya hari Jumat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan ambil satu hari",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya memakai hari dengan hasil terbaik. Soal meminta gabungan tiga hari latihan.",
+      "tulis": [
+       {
+        "teks": "✗ Jumat saja: 15 dari 20",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "masuk-jumat"
+         },
+         {
+          "angka": "20",
+          "svg": "coba-jumat"
+         }
+        ]
+       },
+       {
+        "teks": "✓ tiga hari: 48 dari 80",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membandingkan tembakan masuk dengan tembakan gagal. Pembanding yang benar adalah seluruh tembakan.",
+      "tulis": [
+       {
+        "teks": "✗ 48 : 32",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 48 : 80",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Total masuk per total tembakan",
+    "narasi": "Jadi jawabannya C, tiga per lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya frekuensi relatif. Tipsnya, jumlahkan dulu semua tembakan masuk dan semua percobaan, baru bandingkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 3/5",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "3/5",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: frekuensi relatif",
+       {
+        "teks": "Tips: total masuk : total tembakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

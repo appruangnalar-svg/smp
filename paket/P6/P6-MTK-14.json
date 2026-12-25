@@ -1,0 +1,454 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-14",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 14,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Pola Gelang Manik-Manik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pola Gelang Manik-Manik"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Andi di Makassar dan Rahmat di Pontianak membuat gelang manik-manik dengan pola yang sama. Gambar menunjukkan untaian gelang tahap 1, tahap 2, dan tahap 3 yang dibentangkan lurus."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 400\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"400\" fill=\"#ffffff\"/><g id=\"tahap-1\"><line x1=\"170\" y1=\"80\" x2=\"468\" y2=\"80\" stroke=\"#9a9a9a\" stroke-width=\"3\"/><g id=\"ujung-1\"><circle cx=\"186\" cy=\"80\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"80\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"80\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-1-1\"><circle cx=\"298\" cy=\"80\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"434\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g></g><text id=\"label-tahap-1\" x=\"20\" y=\"90\" font-size=\"28\" fill=\"#1b1b1b\">Tahap 1</text><g id=\"tahap-2\"><line x1=\"170\" y1=\"200\" x2=\"648\" y2=\"200\" stroke=\"#9a9a9a\" stroke-width=\"3\"/><g id=\"ujung-2\"><circle cx=\"186\" cy=\"200\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"200\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"200\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-2-1\"><circle cx=\"298\" cy=\"200\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"434\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-2-2\"><circle cx=\"478\" cy=\"200\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"512\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"546\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"580\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"614\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g></g><text id=\"label-tahap-2\" x=\"20\" y=\"210\" font-size=\"28\" fill=\"#1b1b1b\">Tahap 2</text><g id=\"tahap-3\"><line x1=\"170\" y1=\"320\" x2=\"828\" y2=\"320\" stroke=\"#9a9a9a\" stroke-width=\"3\"/><g id=\"ujung-3\"><circle cx=\"186\" cy=\"320\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"320\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"320\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-3-1\"><circle cx=\"298\" cy=\"320\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"434\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-3-2\"><circle cx=\"478\" cy=\"320\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"512\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"546\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"580\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"614\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-3-3\"><circle cx=\"658\" cy=\"320\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"692\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"726\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"760\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"794\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g></g><text id=\"label-tahap-3\" x=\"20\" y=\"330\" font-size=\"28\" fill=\"#1b1b1b\">Tahap 3</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahap berikutnya mengikuti pola yang sama. Setiap tahap dibuat sebagai satu gelang tersendiri."
+   }
+  ],
+  "pertanyaan": "Andi akan membuat gelang tahap 15 dengan pola yang sama. Banyak manik pada gelang tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "63"
+   },
+   {
+    "huruf": "B",
+    "teks": "73"
+   },
+   {
+    "huruf": "C",
+    "teks": "75"
+   },
+   {
+    "huruf": "D",
+    "teks": "78"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari polanya",
+    "langkah": "Pahami",
+    "ringkas": "Manik ujung dan kelompok",
+    "narasi": "Kita lihat dulu apa yang diminta dan bagaimana susunan manik.",
+    "butir": [
+     {
+      "narasi": "Andi akan membuat gelang tahap lima belas. Kita diminta mencari banyak manik pada gelang itu.",
+      "tanda": [
+       {
+        "kutip": "tahap 15",
+        "alat": "lingkar",
+        "label": "TAHAP DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan gambar. Setiap tahap diawali tiga manik hijau di ujung.",
+      "tanda": [
+       {
+        "svg": "ujung-3",
+        "alat": "lingkar",
+        "label": "MANIK UJUNG"
+       }
+      ]
+     },
+     {
+      "narasi": "Sesudahnya ada kelompok berisi lima manik: satu merah besar dan empat kuning kecil.",
+      "tanda": [
+       {
+        "svg": "kelompok-3-1",
+        "alat": "lingkar",
+        "label": "SATU KELOMPOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak kelompok sama dengan nomor tahap. Tahap satu punya satu kelompok, tahap dua punya dua, tahap tiga punya tiga.",
+      "tanda": [
+       {
+        "svg": "tahap-1",
+        "alat": "sorot",
+        "label": "TAHAP SATU"
+       },
+       {
+        "svg": "tahap-2",
+        "alat": "sorot",
+        "label": "TAHAP DUA"
+       },
+       {
+        "svg": "tahap-3",
+        "alat": "sorot",
+        "label": "TAHAP TIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek di tahap tiga: lima kali tiga kelompok ditambah tiga manik ujung sama dengan delapan belas."
+     },
+     {
+      "narasi": "Cocok dengan gambar. Jadi polanya: lima kali nomor tahap, ditambah tiga.",
+      "tulis": [
+       {
+        "label": "Pola",
+        "teks": "manik = 5 × nomor tahap + 3",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         },
+         {
+          "angka": "3",
+          "svg": "ujung-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung tahap lima belas",
+    "langkah": "Hitung",
+    "ringkas": "Kelompok dikali lima, tambah tiga",
+    "narasi": "Kita hitung dengan pola tadi.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: ada tiga manik di ujung, dan tiap kelompok berisi lima manik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "manik ujung = 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "ujung-3"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "tiap kelompok = 5",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Gelang yang dibuat tahap lima belas, jadi ada lima belas kelompok.",
+      "tulis": [
+       {
+        "teks": "banyak kelompok = 15",
+        "dari": [
+         {
+          "angka": "15",
+          "kutip": "tahap 15"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa banyak manik seluruhnya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "manik seluruhnya = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: lima belas kelompok, masing-masing lima manik. Lima kali lima belas sama dengan tujuh puluh lima.",
+      "tulis": [
+       {
+        "label": "① Semua kelompok",
+        "teks": "5 × 15 = 75",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "15",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "75",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan tiga manik ujung. Tujuh puluh lima ditambah tiga sama dengan tujuh puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Tambah ujung",
+        "teks": "75 + 3 = 78",
+        "dari": [
+         {
+          "angka": "75",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "78",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi gelang tahap lima belas memerlukan tujuh puluh delapan manik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 78 manik",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "78",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam puluh tiga."
+     },
+     {
+      "narasi": "Ini muncul kalau manik merah besar tidak dihitung, sehingga tiap kelompok dianggap empat manik."
+     },
+     {
+      "narasi": "Padahal tiap kelompok lima manik.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "kelompok dianggap empat manik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tujuh puluh tiga. Ini muncul kalau hanya empat belas kelompok dihitung lalu ditambah tiga ujung."
+     },
+     {
+      "narasi": "Padahal tahap lima belas punya lima belas kelompok.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "kelompok kurang satu"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tujuh puluh lima. Ini hanya lima kali lima belas. Tiga manik hijau di ujung lupa dihitung.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "lupa manik ujung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tujuh puluh delapan. Sama dengan hasil kita: tujuh puluh lima ditambah tiga.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "75 + 3 = 78"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Salah hitung kali tambah",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memulai dari delapan manik tahap satu lalu menambah lima belas kali lima.",
+      "tulis": [
+       {
+        "teks": "✗ 8 + 15 × 5 = 83",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "15",
+          "kutip": "tahap 15"
+         },
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dari tahap satu ke tahap lima belas hanya empat belas kali bertambah lima.",
+      "tulis": [
+       {
+        "teks": "✓ 8 + 14 × 5 = 78",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, hanya menghitung semua kelompok dan lupa manik ujung. Manik ujung tetap ada di setiap tahap.",
+      "tulis": [
+       {
+        "teks": "✗ 5 × 15 = 75",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         },
+         {
+          "angka": "15",
+          "kutip": "tahap 15"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 75 + 3 = 78",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "ujung-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lima kali tahap, tambah tiga",
+    "narasi": "Jadi jawabannya D, tujuh puluh delapan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya suku ke-n pola bilangan."
+     },
+     {
+      "narasi": "Tipsnya, pisahkan bagian yang tetap dan bagian yang bertambah, lalu cek pola pada tahap yang ada di gambar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 78",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "78",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: suku ke-n pola bilangan",
+       {
+        "teks": "Tips: pisahkan bagian tetap dan bagian bertambah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

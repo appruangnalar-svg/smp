@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-28",
  "paket": 2,
  "mapel": "Matematika",
@@ -73,20 +73,17 @@
     "narasi": "Kita pahami dulu isi toplesnya.",
     "butir": [
      {
-      "narasi": "Mula-mula ada delapan kelereng merah, lima biru, dan sembilan kuning. Jumlahnya dua puluh dua kelereng.",
+      "narasi": "Di dalam toples ada kelereng merah, biru, dan kuning. Banyaknya ada di tabel.",
       "tanda": [
        {
         "svg": "tabel",
         "alat": "sorot",
         "label": "DATA AWAL"
        }
-      ],
-      "tulis": [
-       "awal: 8 + 5 + 9 = 22 kelereng"
       ]
      },
      {
-      "narasi": "Gilang sudah mengambil empat kelereng dan tidak mengembalikannya. Isinya satu merah dan tiga kuning.",
+      "narasi": "Gilang sudah mengambil empat kelereng dan tidak mengembalikannya. Yang terambil satu merah dan tiga kuning.",
       "tanda": [
        {
         "kutip": "tidak mengembalikannya",
@@ -98,12 +95,6 @@
         "alat": "stabilo",
         "label": "SUDAH DIAMBIL"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "diambil: 1 merah + 3 kuning = 4",
-        "warna": "merah"
-       }
       ]
      },
      {
@@ -114,38 +105,194 @@
         "alat": "lingkar",
         "label": "DITANYA"
        }
-      ],
-      "tulis": [
-       "biru yang diambil: 0"
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung sisa",
+    "judul": "Hitung peluang",
     "langkah": "Hitung",
-    "ringkas": "Kurangi yang terambil saja",
-    "narasi": "Kita hitung isi toples saat Gilang mengambil lagi.",
+    "ringkas": "Kurangi yang terambil",
+    "narasi": "Sekarang kita hitung bersama.",
     "butir": [
      {
-      "narasi": "Sisa semua kelereng: dua puluh dua dikurang empat, sama dengan delapan belas.",
-      "tulis": [
-       "sisa total: 22 − 4 = 18"
-      ]
-     },
-     {
-      "narasi": "Kelereng biru tetap lima, karena tidak ada biru yang terambil.",
-      "tulis": [
-       "sisa biru: 5 − 0 = 5"
-      ]
-     },
-     {
-      "narasi": "Peluang terambil kelereng biru: lima dibagi delapan belas.",
+      "narasi": "Kita tulis dulu yang diketahui dari tabel. Ada delapan merah, lima biru, dan sembilan kuning.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ],
       "tulis": [
        {
+        "label": "Diketahui",
+        "teks": "merah 8 ; biru 5 ; kuning 9",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "jml-merah"
+         },
+         {
+          "angka": "5",
+          "svg": "jml-biru"
+         },
+         {
+          "angka": "9",
+          "svg": "jml-kuning"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang terambil kelereng biru.",
+      "tanda": [
+       {
+        "svg": "jml-biru",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "P(biru) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumus peluang: banyak kejadian yang dicari dibagi banyak semua kemungkinan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "P(A) = n(A) : n(S)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisa kelereng merah. Delapan dikurang satu, sama dengan tujuh.",
+      "tanda": [
+       {
+        "kutip": "1 kelereng merah dan 3 kelereng kuning",
+        "alat": "stabilo",
+        "label": "SUDAH DIAMBIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Sisa merah",
+        "teks": "8 − 1 = 7",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 kelereng merah"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sisa kelereng kuning. Sembilan dikurang tiga, sama dengan enam.",
+      "tulis": [
+       {
+        "label": "② Sisa kuning",
+        "teks": "9 − 3 = 6",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "kutip": "3 kelereng kuning"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sisa semua kelereng. Merah tujuh, biru tetap lima karena tidak terambil, kuning enam. Jumlahnya delapan belas.",
+      "tanda": [
+       {
+        "svg": "jml-biru",
+        "alat": "lingkar",
+        "label": "BIRU TETAP"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Sisa semua",
+        "teks": "7 + 5 + 6 = 18",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "h1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "6",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluang terambil kelereng biru adalah lima per delapan belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
         "teks": "P(biru) = 5/18",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "18",
+          "hasil": "h3"
+         }
+        ]
        }
       ]
      }

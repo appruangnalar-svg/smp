@@ -19,20 +19,62 @@
  "judul": "Hujan di Kampung",
  "lembar": {
   "blok": [
-   {"tipe": "judul", "teks": "Hujan di Kampung"},
-   {"tipe": "paragraf", "teks": "(puisi asli, karya Tim Ruang Nalar)"},
-   {"tipe": "paragraf", "teks": "Awan kelabu menutup langit kampung,"},
-   {"tipe": "paragraf", "teks": "angin membawa bau tanah basah."},
-   {"tipe": "paragraf", "teks": "Anak-anak berlarian di halaman,"},
-   {"tipe": "paragraf", "teks": "tertawa menadah air dari talang."},
-   {"tipe": "paragraf", "teks": "Ibu mengangkat jemuran dengan tergesa,"},
-   {"tipe": "paragraf", "teks": "ayah menutup pintu kandang bebek."},
-   {"tipe": "paragraf", "teks": "Parit kecil di tepi jalan meluap,"},
-   {"tipe": "paragraf", "teks": "mengalirkan daun dan perahu kertas."},
-   {"tipe": "paragraf", "teks": "Hujan menabuh atap seng sepanjang sore,"},
-   {"tipe": "paragraf", "teks": "menyanyikan lagu lama yang menghangatkan rumah."},
-   {"tipe": "paragraf", "teks": "Setelah reda, pelangi menggantung di atas sawah,"},
-   {"tipe": "paragraf", "teks": "dan kampung kembali segar seperti baru dilahirkan."}
+   {
+    "tipe": "judul",
+    "teks": "Hujan di Kampung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Awan kelabu menutup langit kampung,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "angin membawa bau tanah basah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anak-anak berlarian di halaman,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tertawa menadah air dari talang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu mengangkat jemuran dengan tergesa,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "ayah menutup pintu kandang bebek."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Parit kecil di tepi jalan meluap,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "mengalirkan daun dan perahu kertas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hujan menabuh atap seng sepanjang sore,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "menyanyikan lagu lama yang menghangatkan rumah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah reda, pelangi menggantung di atas sawah,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "dan kampung kembali segar seperti baru dilahirkan."
+   }
   ],
   "pertanyaan": "Apa pesan yang ingin disampaikan penulis melalui puisi tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan!",
   "pernyataan": [
@@ -50,7 +92,10 @@
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu puisinya dan pertanyaannya.",
     "butir": [
-     {"jeda": 5, "narasi": ""}
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
     ]
    },
    {
@@ -63,24 +108,45 @@
      {
       "narasi": "Anak-anak tertawa menadah air dan bermain perahu kertas. Hujan digambarkan sebagai hal yang menyenangkan.",
       "tanda": [
-       {"kutip": "tertawa menadah air dari talang.", "alat": "stabilo", "label": "KEGEMBIRAAN"},
-       {"kutip": "mengalirkan daun dan perahu kertas.", "alat": "stabilo", "label": "PERMAINAN SEDERHANA"}
+       {
+        "kutip": "tertawa menadah air dari talang.",
+        "alat": "stabilo",
+        "label": "KEGEMBIRAAN"
+       },
+       {
+        "kutip": "mengalirkan daun dan perahu kertas.",
+        "alat": "stabilo",
+        "label": "PERMAINAN SEDERHANA"
+       }
       ]
      },
      {
       "narasi": "Di akhir puisi, setelah hujan reda, kampung kembali segar. Jadi hujan membawa hal yang baik.",
       "tanda": [
-       {"kutip": "dan kampung kembali segar seperti baru dilahirkan.", "alat": "garis", "label": "KESEGARAN"}
+       {
+        "kutip": "dan kampung kembali segar seperti baru dilahirkan.",
+        "alat": "garis",
+        "label": "KESEGARAN"
+       }
       ],
       "tulis": [
-       {"teks": "isi: hujan → gembira, bermain, kampung segar", "warna": "biru"}
+       {
+        "teks": "isi: hujan → gembira, bermain, kampung segar",
+        "warna": "biru"
+       }
       ]
      },
      {
       "narasi": "Pernyataan benar kalau punya dasar di puisi. Salah kalau bertentangan atau tidak ada dasarnya.",
       "tulis": [
-       {"teks": "BENAR = ada dasar di puisi", "warna": "hijau"},
-       {"teks": "SALAH = bertentangan / tanpa dasar", "warna": "merah"}
+       {
+        "teks": "BENAR = ada dasar di puisi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tanpa dasar",
+        "warna": "merah"
+       }
       ]
      }
     ]
@@ -91,18 +157,27 @@
     "langkah": "P1",
     "ringkas": "Hujan patut disyukuri?",
     "narasi": "Pernyataan satu: hujan patut disambut dengan syukur karena membawa kegembiraan dan kesegaran.",
-    "sasaran": {"pernyataan": 1},
+    "sasaran": {
+     "pernyataan": 1
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah puisi menunjukkan hujan membawa kegembiraan dan kesegaran?",
       "tanda": [
-       {"pernyataan": 1, "alat": "sorot"}
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
       ]
      },
      {
       "narasi": "Ya. Anak-anak tertawa dan kampung menjadi segar sesudahnya, sehingga hujan layak disambut dengan rasa syukur. Jadi pernyataan satu: benar.",
       "tanda": [
-       {"jawab": 1, "label": "Benar", "catatan": "hujan membawa gembira & segar"}
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "hujan membawa gembira & segar"
+       }
       ]
      }
     ]
@@ -113,19 +188,40 @@
     "langkah": "P2",
     "ringkas": "Bahagia dari hal sederhana?",
     "narasi": "Pernyataan dua: kebahagiaan dapat ditemukan dari hal-hal sederhana di sekitar kita.",
-    "sasaran": {"pernyataan": 2},
+    "sasaran": {
+     "pernyataan": 2
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah kegembiraan dalam puisi datang dari hal yang sederhana?",
       "tanda": [
-       {"pernyataan": 2, "alat": "sorot"}
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Ya. Air dari talang, perahu kertas, dan bunyi hujan di atap adalah hal biasa di kampung, tetapi membuat gembira. Jadi pernyataan dua: benar.",
+      "narasi": "Ya."
+     },
+     {
+      "narasi": "Air dari talang, perahu kertas, dan bunyi hujan di atap adalah hal biasa di kampung, tetapi membuat gembira.",
       "tanda": [
-       {"kutip": "mengalirkan daun dan perahu kertas.", "alat": "garis", "label": "HAL SEDERHANA"},
-       {"jawab": 2, "label": "Benar", "catatan": "air talang, perahu kertas"}
+       {
+        "kutip": "mengalirkan daun dan perahu kertas.",
+        "alat": "garis",
+        "label": "HAL SEDERHANA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "air talang, perahu kertas"
+       }
       ]
      }
     ]
@@ -136,19 +232,32 @@
     "langkah": "P3",
     "ringkas": "Dilarang main hujan?",
     "narasi": "Pernyataan tiga: anak-anak sebaiknya dilarang bermain hujan karena merepotkan orang tua.",
-    "sasaran": {"pernyataan": 3},
+    "sasaran": {
+     "pernyataan": 3
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: adakah bagian puisi yang melarang anak bermain hujan atau mengeluh karenanya?",
       "tanda": [
-       {"pernyataan": 3, "alat": "sorot"}
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
       ]
      },
      {
       "narasi": "Tidak ada. Anak-anak justru digambarkan tertawa riang, dan orang tua hanya sibuk menyelamatkan jemuran dan kandang. Jadi pernyataan tiga: salah.",
       "tanda": [
-       {"kutip": "Anak-anak berlarian di halaman,", "alat": "stabilo", "label": "ANAK RIANG"},
-       {"jawab": 3, "label": "Salah", "catatan": "tak ada larangan atau keluhan"}
+       {
+        "kutip": "Anak-anak berlarian di halaman,",
+        "alat": "stabilo",
+        "label": "ANAK RIANG"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "tak ada larangan atau keluhan"
+       }
       ]
      }
     ]
@@ -163,11 +272,21 @@
      {
       "narasi": "Ibu dan ayah tampak tergesa. Ini mudah dikira tanda bahwa hujan merepotkan. Padahal itu hanya gambaran kejadian, bukan pesan penulis.",
       "tanda": [
-       {"kutip": "Ibu mengangkat jemuran dengan tergesa,", "alat": "coret", "label": "BUKAN PESAN"}
+       {
+        "kutip": "Ibu mengangkat jemuran dengan tergesa,",
+        "alat": "coret",
+        "label": "BUKAN PESAN"
+       }
       ],
       "tulis": [
-       {"teks": "✗ kejadian sibuk = pesan hujan merepotkan", "warna": "merah"},
-       {"teks": "✓ pesan dilihat dari suasana keseluruhan", "warna": "hijau"}
+       {
+        "teks": "✗ kejadian sibuk = pesan hujan merepotkan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pesan dilihat dari suasana keseluruhan",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -182,9 +301,15 @@
      {
       "narasi": "Konsepnya menentukan amanat puisi. Tipsnya, lihat suasana yang paling dominan, lalu tanyakan pesan apa yang ingin disampaikan.",
       "tulis": [
-       {"teks": "Jawaban: B · B · S", "warna": "biru"},
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
        "Konsep: amanat puisi",
-       {"teks": "Tips: suasana dominan → pesan", "warna": "hijau"}
+       {
+        "teks": "Tips: suasana dominan → pesan",
+        "warna": "hijau"
+       }
       ]
      }
     ]

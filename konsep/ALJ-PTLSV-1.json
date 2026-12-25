@@ -1,0 +1,245 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-PTLSV-1",
+ "materi": "ALJ-PTLSV",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Pertidaksamaan Linear",
+ "sub": "jawabannya banyak bilangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pertidaksamaan Linear"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jawaban pertidaksamaan bukan satu bilangan, tetapi sekumpulan bilangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tanda > atau < : batasnya tidak ikut."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tanda ≥ atau ≤ : batasnya ikut."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: selesaikan pertidaksamaan berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "5 − 2x ≤ 1"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Pertidaksamaan",
+    "langkah": "Mulai",
+    "ringkas": "Jawabannya banyak",
+    "narasi": "Kalau x lebih dari tiga, x itu berapa? Ternyata banyak sekali.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Titik kosong dan titik penuh",
+    "narasi": "Kita gambar di garis bilangan.",
+    "butir": [
+     {
+      "narasi": "x lebih dari tiga. Tiga tidak ikut, jadi titiknya kosong. Arahnya ke kanan.",
+      "tanda": [
+       {
+        "kutip": "batasnya tidak ikut",
+        "alat": "stabilo",
+        "label": "KOSONG"
+       }
+      ],
+      "gerak": {
+       "bentuk": "garis",
+       "dari": -2,
+       "ke": 6,
+       "batas": 3,
+       "tanda": ">"
+      }
+     },
+     {
+      "narasi": "x lebih dari atau sama dengan tiga. Tiga ikut, jadi titiknya penuh.",
+      "tanda": [
+       {
+        "kutip": "batasnya ikut",
+        "alat": "stabilo",
+        "label": "PENUH"
+       }
+      ],
+      "gerak": {
+       "bentuk": "garis",
+       "dari": -2,
+       "ke": 6,
+       "batas": 3,
+       "tanda": "≥"
+      }
+     },
+     {
+      "narasi": "Ada satu aturan khusus. Dua kurang dari lima. Kalau dikali negatif satu, tandanya terbalik: negatif dua lebih dari negatif lima.",
+      "tulis": [
+       {
+        "teks": "2 < 5 → −2 > −5"
+       },
+       {
+        "teks": "kali/bagi negatif → tanda dibalik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "5 − 2x ≤ 1",
+    "narasi": "Sekarang kita selesaikan.",
+    "butir": [
+     {
+      "narasi": "Kurangi kedua sisi dengan lima. Satu dikurangi lima sama dengan negatif empat.",
+      "tanda": [
+       {
+        "kutip": "5 − 2x ≤ 1",
+        "alat": "sorot",
+        "label": "SOAL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "−2x ≤ 1 − 5",
+        "label": "① Kurangi 5"
+       },
+       {
+        "teks": "−2x ≤ −4"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagi dengan negatif dua. Karena pembaginya negatif, tandanya dibalik.",
+      "tulis": [
+       {
+        "teks": "x ≥ 2",
+        "label": "② Bagi −2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambarnya: titik penuh di dua, arahnya ke kanan.",
+      "gerak": {
+       "bentuk": "garis",
+       "dari": -2,
+       "ke": 6,
+       "batas": 2,
+       "tanda": "≥"
+      }
+     },
+     {
+      "narasi": "Kita uji. x sama dengan tiga, lima dikurangi enam sama dengan negatif satu, benar. x sama dengan nol, hasilnya lima, tidak memenuhi.",
+      "tulis": [
+       {
+        "teks": "x = 3 → −1 ≤ 1 ✓",
+        "warna": "hijau"
+       },
+       {
+        "teks": "x = 0 → 5 ≤ 1 ✗",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "garis",
+       "dari": -2,
+       "ke": 6,
+       "batas": 2,
+       "tanda": "≥",
+       "uji": [
+        [
+         3,
+         true
+        ],
+        [
+         0,
+         false
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lupa membalik tanda",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa membalik tanda saat membagi dengan bilangan negatif.",
+      "tulis": [
+       {
+        "teks": "✗ x ≤ 2",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ x ≥ 2",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, salah mengartikan kata. Paling sedikit artinya lebih dari atau sama dengan. Tidak lebih dari artinya kurang dari atau sama dengan.",
+      "tulis": [
+       {
+        "teks": "paling sedikit → ≥",
+        "warna": "biru"
+       },
+       {
+        "teks": "tidak lebih dari → ≤",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Negatif? Balik tandanya",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Kali atau bagi negatif, balik tandanya. Lalu uji dengan satu bilangan.",
+      "tulis": [
+       {
+        "teks": "kali/bagi negatif → balik tanda",
+        "warna": "biru"
+       },
+       {
+        "teks": "uji satu bilangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

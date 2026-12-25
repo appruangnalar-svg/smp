@@ -1,0 +1,276 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-GEO-LINGK-1",
+ "materi": "GEO-LINGK",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Lingkaran",
+ "sub": "keliling, luas, busur, juring",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Lingkaran, Busur, dan Juring"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "K = 2 × π × r"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "L = π × r × r"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Busur adalah bagian dari keliling. Juring adalah bagian dari luas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: pizza berjari-jari 14 cm dipotong dengan sudut 90°. Berapa panjang busur dan luas juringnya? (π = 22/7)"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"250\" fill=\"#FFF8F0\"/><circle cx=\"210\" cy=\"125\" r=\"105\" fill=\"#FEF3C7\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><path d=\"M210 125 L210 20 A105 105 0 0 1 315 125 Z\" fill=\"#FDBA74\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><path d=\"M210 105 h20 v20\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text id=\"jari\" x=\"262\" y=\"150\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#B91C1C\">14 cm</text><text id=\"sudut\" x=\"249\" y=\"98\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1D4ED8\">90°</text></svg>",
+    "lebar": 0.76
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Lingkaran",
+    "langkah": "Mulai",
+    "ringkas": "Bagian dari lingkaran",
+    "narasi": "Sepotong pizza itu berapa bagian dari pizza utuh?",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Tepi dan daerah",
+    "narasi": "Bedakan dulu dua hal ini.",
+    "butir": [
+     {
+      "narasi": "Keliling adalah panjang tepinya, satu putaran penuh.",
+      "tanda": [
+       {
+        "kutip": "K = 2 × π × r",
+        "alat": "sorot",
+        "label": "KELILING"
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "keliling",
+       "teks": "",
+       "r": "14 cm"
+      }
+     },
+     {
+      "narasi": "Luas adalah seluruh daerah di dalamnya.",
+      "tanda": [
+       {
+        "kutip": "L = π × r × r",
+        "alat": "sorot",
+        "label": "LUAS"
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "luas",
+       "teks": "",
+       "r": "14 cm"
+      }
+     },
+     {
+      "narasi": "Potongan bersudut sembilan puluh derajat adalah seperempat lingkaran, karena satu putaran tiga ratus enam puluh derajat.",
+      "tulis": [
+       {
+        "teks": "90 : 360 = 1/4",
+        "dari": [
+         {
+          "angka": "90",
+          "svg": "sudut"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "juring",
+       "teks": "",
+       "r": "14 cm",
+       "sudut": 90
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Pizza r = 14 cm, 90°",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Keliling pizza utuh, dua kali dua puluh dua per tujuh kali empat belas, sama dengan delapan puluh delapan.",
+      "tulis": [
+       {
+        "teks": "2 × 22/7 × 14 = 88",
+        "label": "① Keliling",
+        "dari": [
+         {
+          "angka": "14",
+          "svg": "jari"
+         }
+        ],
+        "hasil": {
+         "angka": "88",
+         "id": "a"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "keliling",
+       "teks": "88 cm",
+       "r": "14 cm"
+      }
+     },
+     {
+      "narasi": "Busurnya seperempat dari keliling, yaitu dua puluh dua sentimeter.",
+      "tulis": [
+       {
+        "teks": "88 : 4 = 22 cm",
+        "label": "② Busur",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "88",
+          "hasil": "a"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "busur",
+       "teks": "22 cm",
+       "r": "14 cm",
+       "sudut": 90
+      }
+     },
+     {
+      "narasi": "Luas pizza utuh, dua puluh dua per tujuh kali empat belas kali empat belas, sama dengan enam ratus enam belas.",
+      "tulis": [
+       {
+        "teks": "22/7 × 14 × 14 = 616",
+        "label": "③ Luas",
+        "dari": [
+         {
+          "angka": "14",
+          "svg": "jari"
+         }
+        ],
+        "hasil": {
+         "angka": "616",
+         "id": "b"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "luas",
+       "teks": "616 cm²",
+       "r": "14 cm"
+      }
+     },
+     {
+      "narasi": "Juringnya seperempat dari luas, yaitu seratus lima puluh empat sentimeter persegi.",
+      "tulis": [
+       {
+        "teks": "616 : 4 = 154 cm²",
+        "label": "④ Juring",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "616",
+          "hasil": "b"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "lingkaran",
+       "tampil": "juring",
+       "teks": "154 cm²",
+       "r": "14 cm",
+       "sudut": 90
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Diameter bukan jari-jari",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, memakai diameter sebagai jari-jari. Kalau soal memberi diameter, bagi dua dulu.",
+      "tulis": [
+       {
+        "teks": "diameter 28 → r = 14",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, keliling potongan pizza bukan hanya busur. Tambahkan dua jari-jari di sisinya.",
+      "tulis": [
+       {
+        "teks": "✗ keliling potongan = 22",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 22 + 14 + 14 = 50 cm",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Sudut : 360",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cari dulu bagiannya: sudut dibagi tiga ratus enam puluh. Lalu kalikan dengan keliling atau luas.",
+      "tulis": [
+       {
+        "teks": "busur = bagian × keliling",
+        "warna": "biru"
+       },
+       {
+        "teks": "juring = bagian × luas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

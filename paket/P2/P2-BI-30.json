@@ -41,11 +41,11 @@
    },
    {
     "tipe": "paragraf",
-    "teks": "Rizky pun menurut. Malam itu ia mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Sepanjang malam, Denpasar terasa sunyi. Tidak ada suara musik dan tidak ada cahaya lampu dari jalan."
+    "teks": "Rizky pun menurut. Malam itu mereka menonton pawai ogoh-ogoh yang ramai di jalan. Keesokan harinya, sebelum pukul enam pagi, Rizky mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Nyepi pun dimulai. Denpasar terasa sunyi. Tidak ada suara musik dan kendaraan dari jalan."
    },
    {
     "tipe": "paragraf",
-    "teks": "Keesokan paginya, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
+    "teks": "Tak lama kemudian, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
    },
    {
     "tipe": "svg",
@@ -219,7 +219,10 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, jalan banyak kendaraan. Tertukar dengan kenyataan. Gambar satu menunjukkan jalan kosong, dan teks berkata tidak ada satu pun kendaraan lewat.",
+      "narasi": "Opsi A, jalan banyak kendaraan. Tertukar dengan kenyataan."
+     },
+     {
+      "narasi": "Gambar satu menunjukkan jalan kosong, dan teks berkata tidak ada satu pun kendaraan lewat.",
       "tanda": [
        {
         "opsi": "A",
@@ -229,7 +232,10 @@
       ]
      },
      {
-      "narasi": "Opsi B, pecalang berjaga di jalan sepi. Gambar satu menampilkan pecalang berkain poleng, cocok dengan kalimat tentang pecalang dan jalan lengang.",
+      "narasi": "Opsi B, pecalang berjaga di jalan sepi."
+     },
+     {
+      "narasi": "Gambar satu menampilkan pecalang berkain poleng, cocok dengan kalimat tentang pecalang dan jalan lengang.",
       "tanda": [
        {
         "opsi": "B",
@@ -268,7 +274,10 @@
     "narasi": "Opsi A paling menjebak.",
     "butir": [
      {
-      "narasi": "Opsi A terdengar mungkin karena jalan identik dengan kendaraan. Tetapi yang dinilai adalah apa yang tampak di gambar dan tertulis di teks.",
+      "narasi": "Opsi A terdengar mungkin karena jalan identik dengan kendaraan."
+     },
+     {
+      "narasi": "Tetapi yang dinilai adalah apa yang tampak di gambar dan tertulis di teks.",
       "tulis": [
        {
         "teks": "✗ menebak dari kebiasaan sehari-hari",

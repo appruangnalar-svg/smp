@@ -1,0 +1,236 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-10",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 10,
+ "subelemen": "Menjelaskan ide pendukung yang sesuai ide pokok",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Antre Tertib di Kantin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Antre Tertib di Kantin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat bel istirahat berbunyi, kantin sekolah langsung dipenuhi siswa. Semua ingin segera mendapat makanan. Waktu istirahat memang hanya sebentar. Mungkin kalian berpikir menyerobot akan membuat kita lebih cepat. Padahal, kebiasaan itu justru membuat kantin semakin kacau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lihat saja kantin di sebuah sekolah menengah. Dulu, siswa berdesakan di depan meja penjual. Ada yang menyerobot, ada pula yang mendorong temannya. Semangkuk bakso hampir jatuh ke lantai. Penjual pun kebingungan melayani pembeli. Suasana kantin menjadi gaduh dan tidak nyaman. Akibatnya, banyak siswa baru mendapat makanan saat bel masuk hampir berbunyi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#FFF7ED\"/><path d=\"M0,236 H560 V286 q0,14 -14,14 H14 q-14,0 -14,-14z\" fill=\"#D6C3A1\"/><g id=\"papan-kantin-1\"><rect x=\"200\" y=\"18\" width=\"160\" height=\"46\" rx=\"8\" fill=\"#7C2D12\"/><text x=\"280\" y=\"51\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">KANTIN</text></g><g id=\"penjual-bingung\"><rect x=\"420\" y=\"122\" width=\"60\" height=\"44\" rx=\"16\" fill=\"#F97316\"/><circle cx=\"450\" cy=\"98\" r=\"26\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M424,86 q26,-32 52,0z\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"460\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><path d=\"M440,114 q10,-9 20,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M482,94 q5,9 0,13 q-5,-4 0,-13z\" fill=\"#38BDF8\"/><text x=\"500\" y=\"84\" font-size=\"30\" font-weight=\"700\" fill=\"#B91C1C\">?</text></g><g id=\"meja-penjual-1\"><rect x=\"350\" y=\"146\" width=\"200\" height=\"90\" fill=\"#92400E\"/><rect x=\"344\" y=\"138\" width=\"212\" height=\"12\" rx=\"4\" fill=\"#B45309\"/></g><g id=\"mangkuk-miring\"><path d=\"M330,112 L372,100 L378,124 Q370,140 346,138 Q326,134 330,112 Z\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"3\"/><path d=\"M334,112 L371,102\" stroke=\"#F59E0B\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"347\" cy=\"106\" r=\"6\" fill=\"#A16207\"/><circle cx=\"361\" cy=\"103\" r=\"6\" fill=\"#A16207\"/><circle cx=\"322\" cy=\"128\" r=\"5\" fill=\"#F59E0B\"/><circle cx=\"332\" cy=\"160\" r=\"5\" fill=\"#F59E0B\"/></g><g id=\"siswa-mendorong\"><rect x=\"94\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"96\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"120\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M96,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"112\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"128\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M111,161 q9,-8 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M146,190 L186,188\" stroke=\"#FCD9B6\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g id=\"siswa-berdesakan\"><rect x=\"179\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"181\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"205\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M181,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#111827\"/><circle cx=\"197\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"213\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M196,160 q4.5,-5 9,0 q4.5,5 9,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"224\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"226\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"250\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M226,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#7C2D12\"/><circle cx=\"242\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"258\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M241,160 q4.5,-5 9,0 q4.5,5 9,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"269\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"271\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"295\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M271,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"287\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"303\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M286,160 q4.5,-5 9,0 q4.5,5 9,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><text x=\"280\" y=\"288\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 1</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kemudian, pihak sekolah membuat garis kuning di lantai depan meja penjual. Para siswa sepakat berdiri satu baris di belakang garis itu. Setiap pembeli maju sesuai urutan datangnya. Penjual pun tersenyum karena dapat melayani dengan tenang. Sekarang, semua siswa sudah selesai makan sebelum bel masuk berbunyi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#ECFDF5\"/><path d=\"M0,236 H560 V286 q0,14 -14,14 H14 q-14,0 -14,-14z\" fill=\"#D6C3A1\"/><g id=\"papan-kantin-2\"><rect x=\"200\" y=\"18\" width=\"160\" height=\"46\" rx=\"8\" fill=\"#7C2D12\"/><text x=\"280\" y=\"51\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">KANTIN</text></g><g id=\"penjual-tersenyum\"><rect x=\"420\" y=\"122\" width=\"60\" height=\"44\" rx=\"16\" fill=\"#F97316\"/><circle cx=\"450\" cy=\"98\" r=\"26\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M424,86 q26,-32 52,0z\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"460\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><path d=\"M440,108 q10,10 20,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><g id=\"meja-penjual-2\"><rect x=\"350\" y=\"146\" width=\"200\" height=\"90\" fill=\"#92400E\"/><rect x=\"344\" y=\"138\" width=\"212\" height=\"12\" rx=\"4\" fill=\"#B45309\"/></g><g id=\"garis-kuning\"><path d=\"M334,238 H346 V290 H334 Z\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"2\"/></g><g id=\"antrean-tertib\"><rect x=\"19\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"21\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"45\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M21,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"37\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"53\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M36,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"99\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"101\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"125\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M101,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#111827\"/><circle cx=\"117\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"133\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M116,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"179\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"181\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"205\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M181,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#7C2D12\"/><circle cx=\"197\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"213\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M196,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"259\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"261\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"285\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M261,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"277\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"293\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M276,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><text x=\"280\" y=\"288\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 2</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Antre tertib ternyata membuat pelayanan di kantin lebih lancar. Penjual dapat melayani pembeli satu per satu, sehingga pesanan tidak tertukar. Waktu menunggu pun menjadi lebih singkat karena tidak ada yang saling dorong. Dengan begitu, siswa masih punya waktu untuk makan dengan tenang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayo, mulai dari hari ini! Berdirilah di belakang garis antrean dan tunggu giliran kalian. Jangan menyerobot meskipun sedang terburu-buru. Hargai orang yang datang lebih dahulu. Ajak juga teman sekelas untuk ikut tertib. Kantin yang tertib akan membuat waktu istirahat lebih menyenangkan bagi semua orang."
+   }
+  ],
+  "pertanyaan": "Paragraf keempat berisi ide pokok bahwa antre tertib membuat pelayanan di kantin lebih lancar. Manakah ide pendukung yang sesuai dengan ide pokok tersebut?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kantin langsung dipenuhi siswa ketika bel istirahat berbunyi."
+   },
+   {
+    "huruf": "B",
+    "teks": "Semangkuk bakso hampir jatuh ke lantai saat siswa berdesakan."
+   },
+   {
+    "huruf": "C",
+    "teks": "Penjual melayani pembeli satu per satu sehingga pesanan tidak tertukar."
+   },
+   {
+    "huruf": "D",
+    "teks": "Siswa sebaiknya menunggu giliran di belakang garis dan tidak menyerobot."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari ide pokok",
+    "langkah": "Pahami",
+    "ringkas": "Pendukung = penjelas",
+    "narasi": "Kita pahami dulu apa yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Ide pokok paragraf keempat ada di kalimat pertama: antre tertib membuat pelayanan lebih lancar.",
+      "tulis": [
+       "pokok: antre tertib → pelayanan lancar"
+      ],
+      "tanda": [
+       {
+        "kutip": "Antre tertib ternyata membuat pelayanan di kantin lebih lancar.",
+        "alat": "stabilo",
+        "label": "IDE POKOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cari kalimat yang menjelaskan ide itu."
+     },
+     {
+      "narasi": "Kalimat berikutnya menjelaskan alasannya: penjual melayani satu per satu sehingga pesanan tidak tertukar, dan waktu menunggu lebih singkat.",
+      "tanda": [
+       {
+        "kutip": "Penjual dapat melayani pembeli satu per satu, sehingga pesanan tidak tertukar.",
+        "alat": "stabilo",
+        "label": "PENJELAS"
+       },
+       {
+        "kutip": "Waktu menunggu pun menjadi lebih singkat karena tidak ada yang saling dorong.",
+        "alat": "stabilo",
+        "label": "PENJELAS"
+       }
+      ],
+      "tulis": [
+       "pendukung = penjelas ide pokok"
+      ]
+     },
+     {
+      "narasi": "Jadi ide pendukung yang benar harus menjelaskan mengapa pelayanan menjadi lebih lancar.",
+      "tulis": [
+       {
+        "teks": "cari: alasan pelayanan lancar",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Menjelaskan pelayanan lancar?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, kantin penuh saat bel istirahat. Ini keadaan awal di paragraf pertama, bukan penjelas pelayanan yang lancar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "keadaan awal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, bakso hampir jatuh. Ini terjadi sebelum antre tertib, jadi bukan penjelas pelayanan yang lancar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "terjadi sebelum antre"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, penjual melayani satu per satu sehingga pesanan tidak tertukar. Ini menjelaskan mengapa pelayanan menjadi lebih lancar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "satu per satu → lancar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, siswa sebaiknya menunggu giliran. Ini saran, bukan penjelas ide pokok.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "saran, bukan penjelas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada di teks ≠ cocok",
+    "narasi": "Opsi B paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kalimat opsi B memang ada di teks. Tetapi kalimat itu menggambarkan keadaan sebelum antre tertib."
+     },
+     {
+      "narasi": "Ide pendukung harus menjelaskan ide pokok, bukan sekadar ada di teks.",
+      "tulis": [
+       {
+        "teks": "✗ ada di teks = ide pendukung",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ harus menjelaskan ide pokok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan ide pokok",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pendukung yang sesuai dengan ide pokok. Tipsnya, tanyakan pada tiap opsi: apakah ini menjelaskan ide pokok paragraf itu?",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: ide pendukung sesuai ide pokok",
+       {
+        "teks": "Tips: cek, apakah menjelaskan ide pokok?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

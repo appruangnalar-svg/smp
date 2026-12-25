@@ -1,0 +1,821 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-08",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Sewa Sepeda Nabila",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nabila adalah siswa SMP di Padang. Ia menyewa sepeda di sebuah tempat penyewaan. Tempat itu menetapkan biaya tetap di awal. Setelah itu, tarif setiap jam jumlahnya sama. Grafik berikut menunjukkan biaya sewa sepeda untuk beberapa jam pertama."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 720 580\">\n<rect id=\"grafik\" width=\"720\" height=\"580\" rx=\"16\" fill=\"#F0FDF4\"/>\n<line x1=\"255\" y1=\"20\" x2=\"255\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"335\" y1=\"20\" x2=\"335\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"415\" y1=\"20\" x2=\"415\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"495\" y1=\"20\" x2=\"495\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"575\" y1=\"20\" x2=\"575\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"655\" y1=\"20\" x2=\"655\" y2=\"470\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"380\" x2=\"670\" y2=\"380\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"330\" x2=\"670\" y2=\"330\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"280\" x2=\"670\" y2=\"280\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"230\" x2=\"670\" y2=\"230\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"130\" x2=\"670\" y2=\"130\" stroke=\"#94A3B8\" stroke-width=\"2\"/><line x1=\"175\" y1=\"80\" x2=\"670\" y2=\"80\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"470\" x2=\"175\" y2=\"16\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#pa)\"/>\n<line x1=\"175\" y1=\"470\" x2=\"697\" y2=\"470\" stroke=\"#1E1B4B\" stroke-width=\"3\" marker-end=\"url(#pa)\"/>\n<defs><marker id=\"pa\" markerWidth=\"12\" markerHeight=\"12\" refX=\"6\" refY=\"6\" orient=\"auto\"><path d=\"M0,0 L12,6 L0,12 z\" fill=\"#1E1B4B\"/></marker></defs>\n<text x=\"161\" y=\"389\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">20.000</text><text x=\"161\" y=\"339\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">30.000</text><text x=\"161\" y=\"289\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">40.000</text><text x=\"161\" y=\"239\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">50.000</text><text x=\"161\" y=\"189\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">60.000</text><text x=\"161\" y=\"139\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">70.000</text><text x=\"161\" y=\"89\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">80.000</text><text x=\"161\" y=\"490\" font-size=\"26\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1E1B4B\">0</text>\n<text x=\"255\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><text x=\"335\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text><text x=\"415\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><text x=\"495\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><text x=\"575\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text><text x=\"655\" y=\"505\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text>\n<path d=\"M167,440 l16,-10 M167,456 l16,-10\" stroke=\"#1E1B4B\" stroke-width=\"3\"/>\n<line id=\"garis\" x1=\"175\" y1=\"380\" x2=\"655\" y2=\"80\" stroke=\"#1E1B4B\" stroke-width=\"5\"/>\n<g id=\"titik-0\"><circle cx=\"175\" cy=\"380\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-2\"><circle cx=\"335\" cy=\"280\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-4\"><circle cx=\"495\" cy=\"180\" r=\"9\" fill=\"#DC2626\"/></g>\n<g id=\"titik-6\"><circle cx=\"655\" cy=\"80\" r=\"9\" fill=\"#DC2626\"/></g>\n<text x=\"430\" y=\"560\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Lama sewa (jam)</text>\n<text x=\"28\" y=\"250\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\" transform=\"rotate(-90 28 250)\">Biaya Sewa (Rupiah)</text>\n</svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tarif per jam yang sama berlaku untuk jam-jam berikutnya."
+   }
+  ],
+  "pertanyaan": "Berdasarkan informasi tersebut, tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Biaya sewa sepeda bertambah Rp10.000,00 setiap jam.",
+   "Biaya sewa selama 6 jam adalah dua kali biaya sewa selama 3 jam.",
+   "Dengan uang Rp100.000,00, Nabila dapat menyewa sepeda paling lama 10 jam."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Biaya tetap dan tarif",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Tempat sewa menetapkan biaya tetap di awal. Artinya, grafik tidak mulai dari nol, tetapi dari biaya tetap itu.",
+      "tanda": [
+       {
+        "kutip": "Tempat itu menetapkan biaya tetap di awal.",
+        "alat": "garis",
+        "label": "BIAYA TETAP"
+       }
+      ],
+      "tulis": [
+       "Grafik mulai dari biaya tetap, bukan dari nol"
+      ]
+     },
+     {
+      "narasi": "Setelah itu, tarif tiap jam jumlahnya sama. Artinya, biaya naik tetap, dan grafiknya berupa garis lurus yang naik.",
+      "tanda": [
+       {
+        "kutip": "Setelah itu, tarif setiap jam jumlahnya sama.",
+        "alat": "garis",
+        "label": "TARIF SAMA"
+       }
+      ],
+      "tulis": [
+       "Naik tetap tiap jam → garis lurus naik"
+      ]
+     },
+     {
+      "narasi": "Tarif yang sama berlaku untuk jam-jam berikutnya. Jadi pola dari grafik boleh dipakai untuk menghitung sewa yang lebih lama.",
+      "tanda": [
+       {
+        "kutip": "Tarif per jam yang sama berlaku untuk jam-jam berikutnya.",
+        "alat": "stabilo",
+        "label": "POLA SAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai hasil hitungan dari grafik. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai hitungan",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Baca grafiknya",
+    "langkah": "Hitung",
+    "ringkas": "Cari biaya tetap dan tarif",
+    "narasi": "Sekarang kita baca grafiknya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui dari grafik. Pada jam nol, biaya sewa dua puluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "0 jam → 20.000",
+        "dari": [
+         {
+          "angka": "20.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": {
+         "angka": "20.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "TETAP 20.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Itu biaya tetap di awal."
+     },
+     {
+      "narasi": "Pada jam kedua, biaya sewa empat puluh ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "titik-2",
+        "alat": "lingkar",
+        "label": "JAM 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2 jam → 40.000",
+        "dari": [
+         {
+          "angka": "40.000",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "40.000",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: biaya naik berapa setiap satu jam?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik per jam = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dari jam nol ke jam kedua, biaya naik dari dua puluh ribu ke empat puluh ribu.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "40.000 − 20.000 = 20.000",
+        "dari": [
+         {
+          "angka": "40.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "20.000",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "20.000",
+         "id": "h1"
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "alat": "kenaikan",
+        "dari": "titik-0",
+        "ke": "titik-2",
+        "maju": "maju 2 jam",
+        "naik": "naik 20.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Naiknya dua puluh ribu."
+     },
+     {
+      "narasi": "Langkah dua: itu untuk dua jam. Untuk satu jam, bagi dua. Hasilnya sepuluh ribu.",
+      "tulis": [
+       {
+        "label": "② Per jam",
+        "teks": "20.000 : 2 = 10.000",
+        "dari": [
+         {
+          "angka": "20.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "svg": "titik-2"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, biaya sewa naik sepuluh ribu rupiah setiap jam.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 10.000 per jam",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Di kelas, naik per jam ini disebut gradien.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "FUNGSI LINEAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi fungsinya: f x sama dengan sepuluh ribu x tambah dua puluh ribu.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "10.000 = gradien → f(x) = 10.000x + 20.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Cek kenaikan per jam",
+    "narasi": "Pernyataan satu: biaya sewa sepeda bertambah sepuluh ribu rupiah setiap jam.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah biaya sewa naik sepuluh ribu rupiah setiap jam?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari langkah tadi, kita tahu biaya sewa naik sepuluh ribu rupiah setiap jam.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik per jam = 10.000",
+        "hasil": {
+         "angka": "10.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan bilang naiknya sepuluh ribu per jam. Benarkah?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "naik per jam = 10.000 ?",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "Rp10.000,00"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan pernyataan. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "naik 10.000 per jam"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "naik 10.000 per jam → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10.000",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Bandingkan dua biaya sewa",
+    "narasi": "Pernyataan dua: biaya sewa selama enam jam adalah dua kali biaya sewa selama tiga jam.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah biaya enam jam sama dengan dua kali biaya tiga jam?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: dari grafik, biaya sewa enam jam adalah delapan puluh ribu rupiah.",
+      "tanda": [
+       {
+        "svg": "titik-6",
+        "alat": "lingkar",
+        "label": "JAM 6"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "6 jam → 80.000",
+        "dari": [
+         {
+          "angka": "80.000",
+          "svg": "titik-6"
+         }
+        ],
+        "hasil": {
+         "angka": "80.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya tetap dua puluh ribu, dan naik sepuluh ribu setiap jam.",
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "BIAYA TETAP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "awal = 20.000 ; naik per jam = 10.000",
+        "dari": [
+         {
+          "angka": "20.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20.000",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "10.000",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "biaya 6 jam = 2 × biaya 3 jam ?",
+        "dari": [
+         {
+          "angka": "6",
+          "kutip": "6 jam"
+         },
+         {
+          "angka": "2",
+          "kutip": "dua kali"
+         },
+         {
+          "angka": "3",
+          "kutip": "3 jam"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hitung kenaikan untuk tiga jam. Sepuluh ribu kali tiga sama dengan tiga puluh ribu.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "10.000 × 3 = 30.000",
+        "dari": [
+         {
+          "angka": "10.000",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "30.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan biaya tetap. Dua puluh ribu ditambah tiga puluh ribu sama dengan lima puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Biaya 3 jam",
+        "teks": "20.000 + 30.000 = 50.000",
+        "dari": [
+         {
+          "angka": "20.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "30.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "50.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Itu biaya tiga jam."
+     },
+     {
+      "narasi": "Langkah tiga: kalikan dua. Dua kali lima puluh ribu sama dengan seratus ribu.",
+      "tulis": [
+       {
+        "label": "③ Dua kali",
+        "teks": "2 × 50.000 = 100.000",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d5"
+         },
+         {
+          "angka": "50.000",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "100.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus ribu tidak sama dengan delapan puluh ribu, sebab biaya tetap hanya dibayar sekali. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "biaya tetap hanya sekali"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "100.000 ≠ 80.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "100.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "80.000",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Uang cukup untuk berapa jam?",
+    "narasi": "Pernyataan tiga: dengan uang seratus ribu rupiah, Nabila dapat menyewa sepeda paling lama sepuluh jam.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah uang seratus ribu rupiah cukup untuk menyewa sepeda selama sepuluh jam?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diketahui: Nabila punya uang seratus ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "Rp100.000,00",
+        "alat": "stabilo",
+        "label": "UANG NABILA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "uang = 100.000",
+        "dari": [
+         {
+          "angka": "100.000",
+          "kutip": "Rp100.000,00"
+         }
+        ],
+        "hasil": {
+         "angka": "100.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Biaya tetap dua puluh ribu, dan naik sepuluh ribu tiap jam. Tarif yang sama berlaku untuk jam-jam berikutnya.",
+      "tanda": [
+       {
+        "svg": "titik-0",
+        "alat": "lingkar",
+        "label": "BIAYA TETAP"
+       },
+       {
+        "kutip": "Tarif per jam yang sama berlaku untuk jam-jam berikutnya.",
+        "alat": "stabilo",
+        "label": "POLA SAMA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "awal = 20.000 ; naik per jam = 10.000",
+        "dari": [
+         {
+          "angka": "20.000",
+          "svg": "titik-0"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20.000",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "10.000",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "biaya 10 jam = … ?",
+        "dari": [
+         {
+          "angka": "10",
+          "kutip": "10 jam"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "d4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hitung kenaikan selama sepuluh jam. Sepuluh ribu kali sepuluh sama dengan seratus ribu.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "10.000 × 10 = 100.000",
+        "dari": [
+         {
+          "angka": "10.000",
+          "hasil": "d3"
+         },
+         {
+          "angka": "10",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "100.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan biaya tetap. Dua puluh ribu ditambah seratus ribu sama dengan seratus dua puluh ribu.",
+      "tulis": [
+       {
+        "label": "② Biaya 10 jam",
+        "teks": "20.000 + 100.000 = 120.000",
+        "dari": [
+         {
+          "angka": "20.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "100.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "120.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus dua puluh ribu lebih besar dari seratus ribu. Uang Nabila tidak cukup. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "10 jam butuh 120.000"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "120.000 > 100.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "120.000",
+          "hasil": "h2"
+         },
+         {
+          "angka": "100.000",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa biaya tetap",
+    "narasi": "Ada dua jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Jebakan pertama: mengira biaya ikut dua kali lipat kalau jamnya dua kali lipat. Padahal biaya tetap hanya dibayar sekali.",
+      "tulis": [
+       {
+        "teks": "✗ 2 × 50.000 = 100.000 untuk 6 jam",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, hitung biaya enam jam sendiri, atau baca langsung dari grafik. Hasilnya delapan puluh ribu.",
+      "tulis": [
+       {
+        "teks": "✓ biaya 6 jam = 80.000 dari grafik",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jebakan kedua: membagi uang langsung dengan tarif per jam, tanpa mengurangi biaya tetap.",
+      "tulis": [
+       {
+        "teks": "✗ 100.000 : 10.000 = 10 jam",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, kurangi dulu biaya tetap dari uang yang ada.",
+      "tulis": [
+       {
+        "teks": "✓ 100.000 − 20.000 = 80.000",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Baru bagi dengan tarif per jam. Hasilnya delapan jam.",
+      "tulis": [
+       {
+        "teks": "✓ 80.000 : 10.000 = 8 jam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari biaya tetap dan tarif",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya fungsi linear dari grafik. Tipsnya, cari biaya tetap dan tarif tiap jam, lalu hitung langkah demi langkah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: fungsi linear dari grafik",
+       {
+        "teks": "Tips: biaya tetap + tarif per jam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

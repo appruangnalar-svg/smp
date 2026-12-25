@@ -50,7 +50,7 @@
   "opsi": [
    {
     "huruf": "A",
-    "teks": "Keluarga Dina harus membayar tagihan listrik sebesar Rp450.000 setiap bulan."
+    "teks": "Keluarga Dina membayar tagihan listrik sebesar Rp450.000 setiap bulan."
    },
    {
     "huruf": "B",
@@ -187,7 +187,10 @@
     "narasi": "Opsi C paling menjebak.",
     "butir": [
      {
-      "narasi": "Kalimat di opsi C memang ada di teks. Tetapi ide pendukung harus cocok dengan ide pokok, bukan sekadar ada di teks.",
+      "narasi": "Kalimat di opsi C memang ada di teks."
+     },
+     {
+      "narasi": "Tetapi ide pendukung harus cocok dengan ide pokok, bukan sekadar ada di teks.",
       "tulis": [
        {
         "teks": "✗ ada di teks = ide pendukung",

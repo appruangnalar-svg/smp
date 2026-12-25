@@ -1,0 +1,418 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-07",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Aljabar",
+ "subelemen": "Relasi dan Fungsi",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Fungsi",
+  "Bukan Fungsi"
+ ],
+ "kunci": [
+  "Bukan Fungsi",
+  "Bukan Fungsi",
+  "Fungsi"
+ ],
+ "judul": "Golongan Darah Siswa",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Golongan Darah Siswa"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Fikri, siswa di Palembang, membantu petugas UKS mendata golongan darah teman-temannya. Ia menggambar relasi “bergolongan darah” dari himpunan nama siswa ke himpunan golongan darah untuk tiga kelompok."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketiga diagram berikut masih berupa rancangan. Mungkin ada data yang keliru atau belum diisi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 340' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' font-size='26' text-anchor='middle'><g id='diagram-1'><text x='150' y='32' font-weight='bold'>Diagram 1</text><text x='75' y='68' font-size='22'>Nama</text><text x='232' y='68' font-size='22'>Gol. Darah</text><ellipse cx='75' cy='199' rx='60' ry='128' fill='none' stroke='#333' stroke-width='2'/><ellipse cx='232' cy='199' rx='44' ry='128' fill='none' stroke='#333' stroke-width='2'/><text id='d1-ayu' x='70' y='121'>Ayu</text><text id='d1-bagas' x='70' y='179'>Bagas</text><text id='d1-citra' x='70' y='237'>Citra</text><text id='d1-dimas' x='70' y='295'>Dimas</text><text id='d1-gol-a' x='234' y='121'>A</text><text id='d1-gol-b' x='234' y='179'>B</text><text id='d1-gol-ab' x='234' y='237'>AB</text><text id='d1-gol-o' x='234' y='295'>O</text><path id='d1-panah-ayu-a' d='M115 112L209 112M198 107L209 112L198 117' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d1-panah-bagas-b' d='M115 170L209 170M198 165L209 170L198 175' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d1-panah-bagas-ab' d='M115 170L209 228M203 218L209 228L197 227' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d1-panah-citra-o' d='M115 228L209 286M203 276L209 286L197 285' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d1-panah-dimas-o' d='M115 286L209 286M198 281L209 286L198 291' fill='none' stroke='#1f4e9a' stroke-width='2.5'/></g><g id='diagram-2'><text x='450' y='32' font-weight='bold'>Diagram 2</text><text x='375' y='68' font-size='22'>Nama</text><text x='532' y='68' font-size='22'>Gol. Darah</text><ellipse cx='375' cy='199' rx='60' ry='128' fill='none' stroke='#333' stroke-width='2'/><ellipse cx='532' cy='199' rx='44' ry='128' fill='none' stroke='#333' stroke-width='2'/><text id='d2-eka' x='370' y='121'>Eka</text><text id='d2-fani' x='370' y='179'>Fani</text><text id='d2-gilang' x='370' y='237'>Gilang</text><text id='d2-hana' x='370' y='295'>Hana</text><text id='d2-gol-a' x='534' y='121'>A</text><text id='d2-gol-b' x='534' y='179'>B</text><text id='d2-gol-ab' x='534' y='237'>AB</text><text id='d2-gol-o' x='534' y='295'>O</text><path id='d2-panah-eka-a' d='M415 112L509 112M498 107L509 112L498 117' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d2-panah-fani-b' d='M415 170L509 170M498 165L509 170L498 175' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d2-panah-hana-o' d='M415 286L509 286M498 281L509 286L498 291' fill='none' stroke='#1f4e9a' stroke-width='2.5'/></g><g id='diagram-3'><text x='750' y='32' font-weight='bold'>Diagram 3</text><text x='675' y='68' font-size='22'>Nama</text><text x='832' y='68' font-size='22'>Gol. Darah</text><ellipse cx='675' cy='199' rx='60' ry='128' fill='none' stroke='#333' stroke-width='2'/><ellipse cx='832' cy='199' rx='44' ry='128' fill='none' stroke='#333' stroke-width='2'/><text id='d3-intan' x='670' y='121'>Intan</text><text id='d3-joko' x='670' y='179'>Joko</text><text id='d3-kevin' x='670' y='237'>Kevin</text><text id='d3-lia' x='670' y='295'>Lia</text><text id='d3-gol-a' x='834' y='121'>A</text><text id='d3-gol-b' x='834' y='179'>B</text><text id='d3-gol-ab' x='834' y='237'>AB</text><text id='d3-gol-o' x='834' y='295'>O</text><path id='d3-panah-intan-o' d='M715 112L809 286M808 274L809 286L799 279' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d3-panah-joko-o' d='M715 170L809 286M806 274L809 286L798 281' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d3-panah-kevin-a' d='M715 228L809 112M798 117L809 112L806 124' fill='none' stroke='#1f4e9a' stroke-width='2.5'/><path id='d3-panah-lia-b' d='M715 286L809 170M798 175L809 170L806 182' fill='none' stroke='#1f4e9a' stroke-width='2.5'/></g></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Tentukan apakah relasi pada setiap diagram merupakan Fungsi atau Bukan Fungsi!",
+  "pernyataan": [
+   "Relasi pada Diagram 1",
+   "Relasi pada Diagram 2",
+   "Relasi pada Diagram 3"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor tujuh",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu soal dan ketiga diagramnya.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami syarat fungsi",
+    "langkah": "Pahami",
+    "ringkas": "Nama punya satu pasangan",
+    "narasi": "Kita pahami dulu relasinya.",
+    "butir": [
+     {
+      "narasi": "Panah berangkat dari nama siswa menuju golongan darah. Jadi, himpunan asalnya adalah nama siswa.",
+      "tanda": [
+       {
+        "kutip": "dari himpunan nama siswa ke himpunan golongan darah",
+        "alat": "stabilo",
+        "label": "ARAH RELASI"
+       }
+      ],
+      "tulis": [
+       "asal: nama siswa",
+       "kawan: golongan darah"
+      ]
+     },
+     {
+      "narasi": "Fungsi artinya setiap anggota himpunan asal punya tepat satu pasangan. Tepat satu berarti tidak boleh kosong dan tidak boleh lebih.",
+      "tulis": [
+       {
+        "teks": "FUNGSI = setiap nama punya tepat satu panah",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukan fungsi artinya ada nama yang tidak punya panah, atau punya lebih dari satu panah.",
+      "tulis": [
+       {
+        "teks": "BUKAN FUNGSI = ada nama tanpa panah atau berpanah ganda",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu nama saja yang melanggar sudah cukup."
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagram Satu",
+    "langkah": "P1",
+    "ringkas": "Cek panah tiap nama",
+    "narasi": "Kita cek diagram satu.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pertanyaannya, apakah setiap nama di diagram satu punya tepat satu panah?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "diagram-1",
+        "alat": "sorot",
+        "label": "CEK DIAGRAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Ayu, Citra, dan Dimas masing-masing punya satu panah. Namun, Bagas punya dua panah, yaitu ke golongan B dan A B.",
+      "tanda": [
+       {
+        "svg": "d1-panah-bagas-b",
+        "alat": "garis",
+        "label": "PANAH SATU"
+       },
+       {
+        "svg": "d1-panah-bagas-ab",
+        "alat": "garis",
+        "label": "PANAH DUA"
+       },
+       {
+        "svg": "d1-bagas",
+        "alat": "lingkar",
+        "label": "PASANGAN GANDA"
+       }
+      ],
+      "tulis": [
+       "Ayu, Citra, Dimas → satu panah",
+       {
+        "teks": "Bagas → B dan AB",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Bagas punya lebih dari satu pasangan. Jadi, diagram satu bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Bukan Fungsi",
+        "catatan": "Bagas berpanah ganda"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Diagram pertama → Bukan Fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagram Dua",
+    "langkah": "P2",
+    "ringkas": "Ada nama tanpa panah?",
+    "narasi": "Sekarang diagram dua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Pertanyaannya sama. Apakah setiap nama di diagram dua punya tepat satu panah?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "diagram-2",
+        "alat": "sorot",
+        "label": "CEK DIAGRAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Eka, Fani, dan Hana punya satu panah. Akan tetapi, tidak ada panah yang keluar dari Gilang.",
+      "tanda": [
+       {
+        "svg": "d2-gilang",
+        "alat": "lingkar",
+        "label": "TANPA PASANGAN"
+       }
+      ],
+      "tulis": [
+       "Eka, Fani, Hana → satu panah",
+       {
+        "teks": "Gilang → tidak ada panah",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada anggota himpunan asal yang tidak punya pasangan. Jadi, diagram dua bukan fungsi.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Bukan Fungsi",
+        "catatan": "Gilang tanpa pasangan"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Diagram kedua → Bukan Fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagram Tiga",
+    "langkah": "P3",
+    "ringkas": "Semua tepat satu",
+    "narasi": "Terakhir, diagram tiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Kita cek lagi. Apakah setiap nama di diagram tiga punya tepat satu panah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "svg": "diagram-3",
+        "alat": "sorot",
+        "label": "CEK DIAGRAM"
+       }
+      ]
+     },
+     {
+      "narasi": "Intan ke golongan O, Joko ke O, Kevin ke A, dan Lia ke B. Setiap nama punya tepat satu panah.",
+      "tanda": [
+       {
+        "svg": "d3-panah-intan-o",
+        "alat": "garis"
+       },
+       {
+        "svg": "d3-panah-joko-o",
+        "alat": "garis"
+       },
+       {
+        "svg": "d3-panah-kevin-a",
+        "alat": "garis"
+       },
+       {
+        "svg": "d3-panah-lia-b",
+        "alat": "garis"
+       }
+      ],
+      "tulis": [
+       "Intan → O ; Joko → O",
+       "Kevin → A ; Lia → B"
+      ]
+     },
+     {
+      "narasi": "Intan dan Joko sama-sama bergolongan darah O. Itu boleh, karena masing-masing tetap punya satu pasangan.",
+      "tanda": [
+       {
+        "svg": "d3-gol-o",
+        "alat": "lingkar",
+        "label": "BOLEH SAMA"
+       }
+      ],
+      "tulis": [
+       "dua nama ke O → boleh"
+      ]
+     },
+     {
+      "narasi": "Golongan A B tidak mendapat panah. Itu juga boleh, karena syarat fungsi hanya mewajibkan setiap nama berpasangan.",
+      "tanda": [
+       {
+        "svg": "d3-gol-ab",
+        "alat": "lingkar",
+        "label": "BOLEH KOSONG"
+       }
+      ],
+      "tulis": [
+       "AB tanpa panah → boleh"
+      ]
+     },
+     {
+      "narasi": "Semua syarat terpenuhi. Jadi, diagram tiga adalah fungsi.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Fungsi",
+        "catatan": "setiap nama tepat satu"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Diagram ketiga → Fungsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Periksa dari sisi asal",
+    "narasi": "Ada kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menyebut bukan fungsi hanya karena dua nama menuju golongan yang sama.",
+      "tulis": [
+       {
+        "teks": "✗ dua nama ke satu golongan = bukan fungsi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ satu nama ke dua golongan = bukan fungsi",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "d3-gol-o",
+        "alat": "sorot",
+        "label": "BOLEH"
+       },
+       {
+        "svg": "d1-bagas",
+        "alat": "sorot",
+        "label": "DILARANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dilarang adalah satu nama bercabang ke dua golongan."
+     },
+     {
+      "narasi": "Jangan juga menuntut semua golongan darah mendapat panah. Yang wajib mendapat pasangan adalah semua nama.",
+      "tanda": [
+       {
+        "svg": "d3-gol-ab",
+        "alat": "sorot",
+        "label": "BOLEH KOSONG"
+       },
+       {
+        "svg": "d2-gilang",
+        "alat": "sorot",
+        "label": "WAJIB BERPASANGAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ semua golongan harus terpakai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ semua nama harus berpasangan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lihat dari sisi nama",
+    "narasi": "Jadi jawabannya, bukan fungsi, bukan fungsi, dan fungsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya, fungsi memasangkan setiap anggota asal dengan tepat satu anggota kawan. Tipsnya, hitung panah yang keluar dari setiap nama.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Bukan Fungsi / Bukan Fungsi / Fungsi",
+        "warna": "biru"
+       },
+       "Konsep: relasi dan fungsi",
+       {
+        "teks": "Tips: tiap nama harus punya tepat satu panah keluar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

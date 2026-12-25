@@ -1,0 +1,217 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-04-1",
+ "materi": "BI-04",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Bagan dan Urutan",
+ "sub": "dari teks menjadi bagan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bagan dan Urutan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bagan meringkas teks. Perhatikan kata penanda urutannya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tandanya: mula-mula, lalu, setelah itu, terakhir."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembuatan batik tulis dimulai dari menggambar pola di kain. Setelah itu, pola ditutup dengan malam, yaitu lilin batik, memakai canting. Kain lalu dicelup ke pewarna. Terakhir, kain direbus supaya malamnya luruh."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Bagan",
+    "langkah": "Mulai",
+    "ringkas": "Teks jadi bagan",
+    "narasi": "Kalau teksnya panjang, ubah jadi kotak-kotak. Lebih mudah dilihat.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Susun menurut penanda",
+    "narasi": "Ini langkah membatik yang masih acak.",
+    "butir": [
+     {
+      "narasi": "Susun kotaknya menurut kata penanda urutan. Sekarang urutannya jelas.",
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Gambar pola",
+        "Tutup dengan malam",
+        "Celup ke pewarna",
+        "Rebus kain"
+       ],
+       "acak": [
+        2,
+        0,
+        3,
+        1
+       ],
+       "teks": "sudah urut"
+      }
+     },
+     {
+      "narasi": "Kata penandanya: dimulai dari, setelah itu, lalu, dan terakhir.",
+      "tanda": [
+       {
+        "kutip": "dimulai dari",
+        "alat": "stabilo",
+        "label": "1"
+       },
+       {
+        "kutip": "Setelah itu",
+        "alat": "stabilo",
+        "label": "2"
+       },
+       {
+        "kutip": "lalu dicelup",
+        "alat": "stabilo",
+        "label": "3"
+       },
+       {
+        "kutip": "Terakhir",
+        "alat": "stabilo",
+        "label": "4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Isi kotak yang kosong",
+    "narasi": "Sekarang ada satu kotak yang kosong.",
+    "butir": [
+     {
+      "narasi": "Kotak kosongnya di antara menutup pola dan merebus kain.",
+      "tulis": [
+       {
+        "teks": "menutup pola",
+        "label": "Sesudah"
+       },
+       {
+        "teks": "merebus kain",
+        "label": "Sebelum"
+       }
+      ]
+     },
+     {
+      "narasi": "Di teks, sesudah pola ditutup malam, kain dicelup ke pewarna. Itulah isinya.",
+      "tanda": [
+       {
+        "kutip": "Kain lalu dicelup ke pewarna",
+        "alat": "garis",
+        "label": "ISI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "mencelup ke pewarna",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Gambar pola",
+        "Tutup dengan malam",
+        "Celup ke pewarna",
+        "Rebus kain"
+       ],
+       "kosong": 2
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kotak tengah tertukar",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Kotak pertama dan terakhirnya benar, jadi terlihat meyakinkan. Padahal kotak dua dan tiga tertukar.",
+      "tulis": [
+       {
+        "teks": "✗ hanya cek awal dan akhir",
+        "warna": "merah"
+       }
+      ],
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Gambar pola",
+        "Celup ke pewarna",
+        "Tutup dengan malam",
+        "Rebus kain"
+       ],
+       "coret": [
+        1,
+        2
+       ],
+       "baik": false,
+       "teks": "tengahnya tertukar"
+      }
+     },
+     {
+      "narasi": "Kalau dicelup dulu baru ditutup malam, polanya tidak akan muncul. Cek semua kotak satu per satu.",
+      "tulis": [
+       {
+        "teks": "✓ cek semua kotak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Sebelum dan sesudahnya",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Untuk mengisi kotak kosong, lihat kotak sebelum dan sesudahnya, lalu cocokkan dengan teks.",
+      "tulis": [
+       {
+        "teks": "lihat sebelum dan sesudah",
+        "warna": "biru"
+       },
+       {
+        "teks": "cek semua kotak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

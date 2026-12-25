@@ -1,0 +1,507 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-19",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Ukuran Layar Televisi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ukuran Layar Televisi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nabila tinggal di Padang. Ia ingin mengetahui ukuran televisi di rumahnya. Ukuran televisi dinyatakan dengan panjang diagonal layarnya dalam satuan inci."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Layar televisi itu berbentuk persegi panjang. Nabila mengukur lebar layar 75 cm dan tinggi layar 40 cm, seperti pada gambar. Gunakan 1 inci = 2,5 cm."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 500\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"bingkai\" x=\"180\" y=\"20\" width=\"630\" height=\"350\" rx=\"10\" fill=\"#263238\"/><rect id=\"layar\" x=\"195\" y=\"35\" width=\"600\" height=\"320\" fill=\"#e3f2fd\"/><rect x=\"475\" y=\"370\" width=\"40\" height=\"30\" fill=\"#455a64\"/><rect x=\"385\" y=\"400\" width=\"220\" height=\"14\" rx=\"7\" fill=\"#455a64\"/><line id=\"diagonal\" x1=\"195\" y1=\"35\" x2=\"795\" y2=\"355\" stroke=\"#d32f2f\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><line id=\"sisi-tinggi\" x1=\"195\" y1=\"35\" x2=\"195\" y2=\"355\" stroke=\"#1565c0\" stroke-width=\"6\"/><line id=\"sisi-lebar\" x1=\"195\" y1=\"355\" x2=\"795\" y2=\"355\" stroke=\"#1565c0\" stroke-width=\"6\"/><path id=\"siku\" d=\"M195 327 L223 327 L223 355\" fill=\"none\" stroke=\"#263238\" stroke-width=\"4\"/><text id=\"tinggi\" x=\"165\" y=\"205\" font-size=\"34\" text-anchor=\"end\" fill=\"#111\">40 cm</text><text id=\"lebar\" x=\"495\" y=\"462\" font-size=\"34\" text-anchor=\"middle\" fill=\"#111\">75 cm</text><text id=\"tanya\" x=\"610\" y=\"125\" font-size=\"34\" text-anchor=\"middle\" fill=\"#d32f2f\">diagonal = ?</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Ukuran televisi Nabila adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "16 inci"
+   },
+   {
+    "huruf": "B",
+    "teks": "30 inci"
+   },
+   {
+    "huruf": "C",
+    "teks": "34 inci"
+   },
+   {
+    "huruf": "D",
+    "teks": "46 inci"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu soal dan gambarnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Ukuran TV = diagonal",
+    "narasi": "Kita cari dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ukuran televisi adalah panjang diagonal layarnya, dalam satuan inci. Jadi yang kita cari adalah garis miring ini.",
+      "tanda": [
+       {
+        "kutip": "panjang diagonal layarnya dalam satuan inci",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       },
+       {
+        "svg": "diagonal",
+        "alat": "sorot",
+        "label": "DICARI"
+       }
+      ]
+     },
+     {
+      "narasi": "Nabila sudah mengukur lebar dan tinggi layar. Satuannya sentimeter.",
+      "tanda": [
+       {
+        "kutip": "lebar layar 75 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "tinggi layar 40 cm",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada juga aturan untuk mengubah sentimeter menjadi inci.",
+      "tanda": [
+       {
+        "kutip": "1 inci = 2,5 cm",
+        "alat": "garis",
+        "label": "UBAH SATUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Layarnya persegi panjang, jadi sudutnya siku-siku. Lebar, tinggi, dan diagonal membentuk segitiga siku-siku. Diagonal menjadi sisi miringnya.",
+      "tanda": [
+       {
+        "kutip": "persegi panjang",
+        "alat": "lingkar",
+        "label": "BENTUK"
+       },
+       {
+        "svg": "siku",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "diagonal² = lebar² + tinggi²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung diagonalnya",
+    "langkah": "Hitung",
+    "ringkas": "Pythagoras, lalu ubah satuan",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Lebar layar tujuh puluh lima sentimeter dan tinggi layar empat puluh sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "lebar = 75 cm ; tinggi = 40 cm",
+        "dari": [
+         {
+          "angka": "75",
+          "kutip": "75 cm"
+         },
+         {
+          "angka": "40",
+          "kutip": "40 cm"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "75",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "40",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Satu inci sama dengan dua koma lima sentimeter.",
+      "tulis": [
+       {
+        "teks": "1 inci = 2,5 cm",
+        "dari": [
+         {
+          "angka": "1",
+          "kutip": "1 inci"
+         },
+         {
+          "angka": "2,5",
+          "kutip": "2,5 cm"
+         }
+        ],
+        "hasil": {
+         "angka": "2,5",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah ukuran televisi dalam inci.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "ukuran televisi = … inci ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, kuadratkan lebarnya. Tujuh puluh lima kuadrat adalah lima ribu enam ratus dua puluh lima.",
+      "tulis": [
+       {
+        "label": "① Lebar",
+        "teks": "75² = 5.625",
+        "dari": [
+         {
+          "angka": "75",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "5.625",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, kuadratkan tingginya. Empat puluh kuadrat adalah seribu enam ratus.",
+      "tulis": [
+       {
+        "label": "② Tinggi",
+        "teks": "40² = 1.600",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "1.600",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga, jumlahkan. Hasilnya tujuh ribu dua ratus dua puluh lima. Ini adalah kuadrat diagonal.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "5.625 + 1.600 = 7.225",
+        "dari": [
+         {
+          "angka": "5.625",
+          "hasil": "h1"
+         },
+         {
+          "angka": "1.600",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "7.225",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat, tarik akarnya. Akar dari tujuh ribu dua ratus dua puluh lima adalah delapan puluh lima.",
+      "tulis": [
+       {
+        "label": "④ Akar",
+        "teks": "diagonal = √7.225 = 85 cm",
+        "dari": [
+         {
+          "angka": "7.225",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "85",
+         "id": "h4"
+        }
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "diagonal",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi diagonalnya delapan puluh lima sentimeter."
+     },
+     {
+      "narasi": "Langkah lima, ubah ke inci. Delapan puluh lima dibagi dua koma lima sama dengan tiga puluh empat.",
+      "tulis": [
+       {
+        "label": "⑤ Inci",
+        "teks": "85 : 2,5 = 34",
+        "dari": [
+         {
+          "angka": "85",
+          "hasil": "h4"
+         },
+         {
+          "angka": "2,5",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "34",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi ukuran televisi Nabila tiga puluh empat inci.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "ukuran televisi = 34 inci",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "34",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam belas inci. Ini hanya tinggi layar yang diubah ke inci. Itu bukan diagonal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya tinggi: 40 : 2,5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga puluh inci. Ini hanya lebar layar yang diubah ke inci. Diagonal pasti lebih panjang daripada lebar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya lebar: 75 : 2,5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga puluh empat inci, sama dengan hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "85 : 2,5 = 34"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, empat puluh enam inci."
+     },
+     {
+      "narasi": "Ini muncul kalau lebar dan tinggi langsung dijumlahkan, lalu diubah ke inci."
+     },
+     {
+      "narasi": "Padahal diagonal bukan jumlah kedua sisi.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "sisi langsung dijumlah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kuadratkan dulu, ubah satuan",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, langsung menjumlahkan lebar dan tinggi. Yang benar, jumlahkan kuadratnya, lalu tarik akarnya.",
+      "tanda": [
+       {
+        "svg": "diagonal",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ diagonal = 75 + 40",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "75",
+          "svg": "lebar"
+         },
+         {
+          "angka": "40",
+          "svg": "tinggi"
+         }
+        ]
+       },
+       {
+        "teks": "✓ diagonal² = 75² + 40²",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "75",
+          "svg": "lebar"
+         },
+         {
+          "angka": "40",
+          "svg": "tinggi"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa mengubah satuan. Delapan puluh lima itu masih dalam sentimeter, padahal yang ditanya inci.",
+      "tanda": [
+       {
+        "kutip": "inci = 2,5",
+        "alat": "lingkar",
+        "label": "SATUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ ukuran = 85 inci",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 85 : 2,5 = 34 inci",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2,5",
+          "kutip": "2,5 cm"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Diagonal dulu, baru inci",
+    "narasi": "Jadi jawabannya C, tiga puluh empat inci.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras. Tipsnya, cari diagonal dalam sentimeter, lalu bagi dengan dua koma lima.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 34 inci",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "34",
+          "opsi": "C"
+         }
+        ]
+       },
+       "Konsep: teorema Pythagoras",
+       {
+        "teks": "Tips: cari diagonal (cm), lalu : 2,5",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2,5",
+          "kutip": "2,5 cm"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

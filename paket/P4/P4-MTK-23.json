@@ -1,0 +1,1019 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-23",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 23,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C"
+ ],
+ "judul": "Kolam Ikan Trapesium",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Intan di Banjarmasin dan Asep di Tasikmalaya sama-sama memelihara ikan di kolam. Kolam keduanya berbentuk prisma dengan penampang depan berbentuk trapesium, seperti pada gambar. Kedalaman kolam sama dengan tinggi trapesium."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 470\">\n<g id=\"kolam-intan\"><text x=\"215\" y=\"80\" font-size=\"28\" text-anchor=\"middle\" fill=\"#111\">Kolam Intan</text><polygon points=\"50,200 250,200 380,140 180,140\" fill=\"#E2E8F0\" stroke=\"#334155\" stroke-width=\"3\"/><polygon points=\"250,200 380,140 340,230 210,290\" fill=\"#94A3B8\" stroke=\"#334155\" stroke-width=\"3\"/></g>\n<g id=\"penampang-intan\"><polygon points=\"50,200 250,200 210,290 90,290\" fill=\"#CBD5E1\" stroke=\"#334155\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-intan\"><text id=\"sisi-intan\" x=\"215\" y=\"350\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Sisi sejajar 5 m dan 3 m</text><text id=\"dalam-intan\" x=\"215\" y=\"388\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Kedalaman 2 m</text><text id=\"panjang-intan\" x=\"215\" y=\"426\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Panjang kolam 10 m</text></g>\n<g id=\"kolam-asep\"><text x=\"685\" y=\"80\" font-size=\"28\" text-anchor=\"middle\" fill=\"#111\">Kolam Asep</text><polygon points=\"530,200 770,200 840,168 600,168\" fill=\"#DCFCE7\" stroke=\"#14532D\" stroke-width=\"3\"/><polygon points=\"770,200 840,168 800,258 730,290\" fill=\"#86EFAC\" stroke=\"#14532D\" stroke-width=\"3\"/></g>\n<g id=\"penampang-asep\"><polygon points=\"530,200 770,200 730,290 570,290\" fill=\"#BBF7D0\" stroke=\"#14532D\" stroke-width=\"3\"/></g>\n<g id=\"ukuran-asep\"><text id=\"sisi-asep\" x=\"685\" y=\"350\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Sisi sejajar 6 m dan 4 m</text><text id=\"dalam-asep\" x=\"685\" y=\"388\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Kedalaman 2 m</text><text id=\"panjang-asep\" x=\"685\" y=\"426\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">Panjang kolam 5 m</text></g>\n</svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap kolam dapat berisi air sampai penuh. Dinding dan dasar kolam dianggap sangat tipis, sehingga ukuran pada gambar adalah ukuran bagian dalam kolam."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mula-mula kolam Intan kosong. Intan mengisinya sampai penuh memakai pompa yang mengalirkan 500 liter air setiap menit tanpa berhenti. Setelah kolam penuh, Intan menebar bibit ikan sebanyak 25 ekor untuk setiap 1 m³ air kolam. Bagaimana kondisi kolam Intan?"
+   }
+  ],
+  "pertanyaan": "Pilihlah semua jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Volume kolam Intan adalah 80 m³."
+   },
+   {
+    "huruf": "B",
+    "teks": "Kolam Intan yang penuh memuat 8.000 liter air."
+   },
+   {
+    "huruf": "C",
+    "teks": "Pompa memerlukan waktu 2 jam 40 menit untuk mengisi kolam Intan sampai penuh."
+   },
+   {
+    "huruf": "D",
+    "teks": "Banyak bibit ikan yang ditebar Intan adalah 4.000 ekor."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Hanya kolam Intan",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Soal ini hanya memakai kolam Intan. Kolam Asep tidak kita pakai.",
+      "tanda": [
+       {
+        "svg": "kolam-intan",
+        "alat": "sorot",
+        "label": "KOLAM INTAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Penampang depan kolam berbentuk trapesium. Kedalaman kolam sama dengan tinggi trapesium.",
+      "tanda": [
+       {
+        "svg": "penampang-intan",
+        "alat": "sorot",
+        "label": "PENAMPANG"
+       },
+       {
+        "kutip": "Kedalaman kolam sama dengan tinggi trapesium",
+        "alat": "garis",
+        "label": "TINGGI TRAPESIUM"
+       }
+      ],
+      "tulis": [
+       "Alas prisma = trapesium",
+       "Panjang kolam = tinggi prisma"
+      ]
+     },
+     {
+      "narasi": "Mula-mula kolam kosong, jadi pompa harus mengisi seluruh volume kolam.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula kolam Intan kosong",
+        "alat": "stabilo",
+        "label": "KOLAM KOSONG"
+       }
+      ],
+      "tulis": [
+       "Isi pompa = seluruh volume kolam"
+      ]
+     },
+     {
+      "narasi": "Pompa mengalirkan lima ratus liter setiap menit. Bibit ikan ditebar dua puluh lima ekor untuk setiap satu meter kubik air.",
+      "tanda": [
+       {
+        "kutip": "500 liter air setiap menit",
+        "alat": "lingkar",
+        "label": "POMPA"
+       },
+       {
+        "kutip": "25 ekor untuk setiap 1 m³ air kolam",
+        "alat": "lingkar",
+        "label": "BIBIT IKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pompa: 500 L/menit",
+        "dari": [
+         {
+          "angka": "500",
+          "kutip": "500 liter air setiap menit"
+         }
+        ]
+       },
+       {
+        "teks": "ikan: 25 per 1 m³",
+        "dari": [
+         {
+          "angka": "25",
+          "kutip": "25 ekor"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 m³ air kolam"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jawaban benarnya lebih dari satu, jadi keempat opsi kita cek semua.",
+      "tanda": [
+       {
+        "kutip": "Jawaban benar lebih dari satu.",
+        "alat": "garis",
+        "label": "CEK SEMUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Luas penampang kolam",
+    "langkah": "Hitung",
+    "ringkas": "Luas trapesium dulu",
+    "narasi": "Pertama, kita hitung luas penampang kolam Intan, yaitu trapesium.",
+    "butir": [
+     {
+      "narasi": "Sisi sejajar trapesium lima meter dan tiga meter. Tinggi trapesium sama dengan kedalaman kolam, yaitu dua meter.",
+      "tanda": [
+       {
+        "svg": "sisi-intan",
+        "alat": "lingkar",
+        "label": "SISI SEJAJAR"
+       },
+       {
+        "svg": "dalam-intan",
+        "alat": "lingkar",
+        "label": "KEDALAMAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisi sejajar = 5 ; 3",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "sisi-intan"
+         },
+         {
+          "angka": "3",
+          "svg": "sisi-intan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "tinggi = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "dalam-intan"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: berapa luas trapesium?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "L trapesium = … ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan"
+      }
+     },
+     {
+      "narasi": "Rumus luas trapesium: setengah kali jumlah sisi sejajar kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = 1/2 × (a + b) × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan"
+      }
+     },
+     {
+      "narasi": "Langkah satu: masukkan angkanya. Sisi sejajar lima dan tiga, tinggi dua.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "L = 1/2 × (5 + 3) × 2",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlah sisi sejajar. Lima ditambah tiga sama dengan delapan.",
+      "tulis": [
+       {
+        "label": "② Jumlah sisi",
+        "teks": "5 + 3 = 8",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kali tinggi. Delapan kali dua sama dengan enam belas.",
+      "tulis": [
+       {
+        "label": "③ Kali tinggi",
+        "teks": "8 × 2 = 16",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: kali setengah, artinya dibagi dua. Enam belas dibagi dua sama dengan delapan.",
+      "tulis": [
+       {
+        "label": "④ Bagi dua",
+        "teks": "16 : 2 = 8",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi luas trapesium delapan meter persegi.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "L trapesium = 8 m²",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume kolam Intan",
+    "langkah": "Hitung",
+    "ringkas": "Volume prisma, lalu liter",
+    "narasi": "Sekarang kita hitung volume kolam Intan, lalu kita ubah ke liter.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, luas alas prisma delapan meter persegi. Panjang kolam sepuluh meter, dan satu meter kubik sama dengan seribu liter.",
+      "tanda": [
+       {
+        "svg": "panjang-intan",
+        "alat": "lingkar",
+        "label": "PANJANG KOLAM"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "L alas = 8 ; panjang = 10",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "panjang-intan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "10",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "1 m³ = 1.000 liter",
+        "hasil": {
+         "angka": "1.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan"
+      }
+     },
+     {
+      "narasi": "Yang ditanya: berapa volume kolam Intan?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V kolam = … ?"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan"
+      }
+     },
+     {
+      "narasi": "Rumus volume prisma: luas alas kali tinggi prisma. Tinggi prisma di sini adalah panjang kolam.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = L alas × tinggi prisma"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan"
+      }
+     },
+     {
+      "narasi": "Langkah satu: delapan kali sepuluh sama dengan delapan puluh meter kubik.",
+      "tulis": [
+       {
+        "label": "① Volume",
+        "teks": "8 × 10 = 80",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ubah ke liter. Delapan puluh kali seribu sama dengan delapan puluh ribu liter.",
+      "tulis": [
+       {
+        "label": "② Ke liter",
+        "teks": "80 × 1.000 = 80.000",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "h1"
+         },
+         {
+          "angka": "1.000",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "80.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kolam memuat delapan puluh meter kubik, atau delapan puluh ribu liter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V = 80 m³ = 80.000 liter",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "h1"
+         },
+         {
+          "angka": "80.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "kolam",
+       "satuan": "m",
+       "a": 5,
+       "b": 3,
+       "t": 2,
+       "p": 10,
+       "nama": "Kolam Intan",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Volume kolam",
+    "narasi": "Opsi A: volume kolam Intan adalah delapan puluh meter kubik.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah volume kolam Intan delapan puluh meter kubik?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, volume kolam delapan puluh meter kubik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "V = 80",
+        "hasil": {
+         "angka": "80",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A juga bilang delapan puluh. Kita cocokkan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "V = 80 ?",
+        "dari": [
+         {
+          "angka": "80",
+          "kutip": "80 m³"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sama persis. Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "V = 80 m³"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "80 = 80 → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "d1"
+         },
+         {
+          "angka": "80",
+          "kutip": "80 m³"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Isi dalam liter",
+    "narasi": "Opsi B: kolam Intan yang penuh memuat delapan ribu liter air.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: benarkah kolam penuh memuat delapan ribu liter?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, kolam memuat delapan puluh ribu liter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "isi kolam = 80.000",
+        "hasil": {
+         "angka": "80.000",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B bilang delapan ribu liter. Kita cocokkan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "isi kolam = 8.000 liter ?",
+        "dari": [
+         {
+          "angka": "8.000",
+          "kutip": "8.000 liter"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan puluh ribu tidak sama dengan delapan ribu. Satu meter kubik itu seribu liter. Opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "yang benar 80.000 L"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "80.000 ≠ 8.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "80.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "8.000",
+          "kutip": "8.000 liter"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Lama mengisi",
+    "narasi": "Opsi C: pompa memerlukan waktu dua jam empat puluh menit untuk mengisi kolam Intan sampai penuh.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa lama pompa mengisi kolam sampai penuh?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, kolam memuat delapan puluh ribu liter. Pompa mengalirkan lima ratus liter setiap menit.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "isi kolam = 80.000 ; pompa = 500 per menit",
+        "dari": [
+         {
+          "angka": "500",
+          "kutip": "500 liter air setiap menit"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "80.000",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "500",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C bilang dua jam empat puluh menit. Kita hitung dulu lamanya dalam menit.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "waktu = 2 jam 40 menit ?",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 jam 40 menit"
+         },
+         {
+          "angka": "40",
+          "kutip": "2 jam 40 menit"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: delapan puluh ribu dibagi lima ratus sama dengan seratus enam puluh menit.",
+      "tulis": [
+       {
+        "label": "① Menit",
+        "teks": "80.000 : 500 = 160",
+        "dari": [
+         {
+          "angka": "80.000",
+          "hasil": "d1"
+         },
+         {
+          "angka": "500",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "160",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: satu jam enam puluh menit."
+     },
+     {
+      "narasi": "Seratus enam puluh dibagi enam puluh sama dengan dua jam, sisa empat puluh menit.",
+      "tulis": [
+       {
+        "label": "② Ke jam",
+        "teks": "160 : 60 = 2 sisa 40",
+        "dari": [
+         {
+          "angka": "160",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "h2"
+         },
+         {
+          "angka": "40",
+          "id": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya dua jam empat puluh menit, sama dengan opsi C. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "tepat 160 menit"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "2 jam 40 menit → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "h2"
+         },
+         {
+          "angka": "40",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Banyak bibit ikan",
+    "narasi": "Opsi D: banyak bibit ikan yang ditebar Intan adalah empat ribu ekor.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa ekor bibit ikan untuk kolam yang penuh?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan tadi, volume kolam delapan puluh meter kubik. Tiap satu meter kubik ditebar dua puluh lima ekor.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "V = 80 ; ikan = 25 per m³",
+        "dari": [
+         {
+          "angka": "25",
+          "kutip": "25 ekor"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "80",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "25",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D bilang empat ribu ekor. Kita hitung banyak ikan dulu.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "banyak ikan = 4.000 ?",
+        "dari": [
+         {
+          "angka": "4.000",
+          "kutip": "4.000 ekor"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan puluh kali dua puluh lima sama dengan dua ribu ekor.",
+      "tulis": [
+       {
+        "label": "① Banyak ikan",
+        "teks": "80 × 25 = 2.000",
+        "dari": [
+         {
+          "angka": "80",
+          "hasil": "d1"
+         },
+         {
+          "angka": "25",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua ribu bukan empat ribu. Empat ribu muncul kalau lupa setengah pada luas trapesium. Opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "yang benar 2.000 ekor"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "2.000 ≠ 4.000 → Salah",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2.000",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4.000",
+          "kutip": "4.000 ekor"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa setengah",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang lupa mengalikan setengah pada rumus luas trapesium. Akibatnya volume menjadi dua kali lipat.",
+      "tulis": [
+       {
+        "teks": "✗ (5 + 3) × 2 × 10 = 160 m³",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 1/2 × (5 + 3) × 2 × 10 = 80 m³",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Trapesium dulu, lalu prisma",
+    "narasi": "Jadi jawabannya opsi A dan opsi C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya volume prisma trapesium dan perubahan satuan. Tipsnya, hitung luas trapesium dulu, lalu kalikan dengan panjang kolam.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan C",
+        "warna": "biru"
+       },
+       "Konsep: volume prisma + konversi satuan",
+       {
+        "teks": "Tips: L trapesium × panjang, lalu 1 m³ = 1.000 L",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

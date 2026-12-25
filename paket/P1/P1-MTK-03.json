@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-03",
  "paket": 1,
  "mapel": "Matematika",
@@ -8,16 +8,38 @@
  "subelemen": "Bilangan Real",
  "level": "Penalaran",
  "bentuk": "Kategori",
- "labels": ["Mungkin", "Tidak Mungkin"],
- "kunci": ["Mungkin", "Mungkin", "Tidak Mungkin"],
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Mungkin",
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
  "judul": "Pengikut Akun UMKM Kerajinan",
  "lembar": {
   "blok": [
-   {"tipe": "judul", "teks": "Pengikut Akun UMKM Kerajinan"},
-   {"tipe": "paragraf", "teks": "Wayan di Singaraja dan Fikri di Palembang sama-sama menyukai kerajinan tangan. Mereka mengikuti perkembangan empat akun UMKM kerajinan di media sosial. Setiap akun mengadakan promosi untuk menambah jumlah pengikutnya."},
-   {"tipe": "paragraf", "teks": "Berikut ini infografis jumlah pengikut awal dan persentase kenaikan pengikut tiap akun setelah promosi."},
-   {"tipe": "svg", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 470\" font-family=\"Arial, Helvetica, sans-serif\">\n<rect id=\"semua\" width=\"900\" height=\"470\" rx=\"22\" fill=\"#EEF2FF\"/>\n<g id=\"akun-tenun\"><rect x=\"30\" y=\"24\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"86\" r=\"38\" fill=\"#7C3AED\"/><text x=\"92\" y=\"100\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">T</text><text x=\"150\" y=\"98\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Tenun</text>\n<g id=\"awal-tenun\"><text x=\"60\" y=\"166\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text x=\"60\" y=\"204\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">8.000</text></g><g id=\"naik-tenun\"><text x=\"300\" y=\"166\" font-size=\"26\" fill=\"#475569\">Naik</text><text x=\"300\" y=\"204\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">25%</text></g></g>\n<g id=\"akun-ukir\"><rect x=\"465\" y=\"24\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"527\" cy=\"86\" r=\"38\" fill=\"#B45309\"/><text x=\"527\" y=\"100\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">U</text><text x=\"585\" y=\"98\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Ukir</text>\n<g id=\"awal-ukir\"><text x=\"495\" y=\"166\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text x=\"495\" y=\"204\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">12.000</text></g><g id=\"naik-ukir\"><text x=\"735\" y=\"166\" font-size=\"26\" fill=\"#475569\">Naik</text><text x=\"735\" y=\"204\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12%</text></g></g>\n<g id=\"akun-anyaman\"><rect x=\"30\" y=\"246\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"308\" r=\"38\" fill=\"#15803D\"/><text x=\"92\" y=\"322\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text><text x=\"150\" y=\"320\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Anyaman</text>\n<g id=\"awal-anyaman\"><text x=\"60\" y=\"388\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text x=\"60\" y=\"426\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">6.400</text></g><g id=\"naik-anyaman\"><text x=\"300\" y=\"388\" font-size=\"26\" fill=\"#475569\">Naik</text><text x=\"300\" y=\"426\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">50%</text></g></g>\n<g id=\"akun-gerabah\"><rect x=\"465\" y=\"246\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"527\" cy=\"308\" r=\"38\" fill=\"#C2410C\"/><text x=\"527\" y=\"322\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">G</text><text x=\"585\" y=\"320\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Gerabah</text>\n<g id=\"awal-gerabah\"><text x=\"495\" y=\"388\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text x=\"495\" y=\"426\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">15.000</text></g><g id=\"naik-gerabah\"><text x=\"735\" y=\"388\" font-size=\"26\" fill=\"#475569\">Naik</text><text x=\"735\" y=\"426\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">8%</text></g></g>\n</svg>"},
-   {"tipe": "paragraf", "teks": "Setelah promosi, jumlah pengikut tiap akun bertambah sesuai persentase kenaikan yang dihitung dari jumlah pengikut awalnya."}
+   {
+    "tipe": "judul",
+    "teks": "Pengikut Akun UMKM Kerajinan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Wayan di Singaraja dan Fikri di Palembang sama-sama menyukai kerajinan tangan. Mereka mengikuti perkembangan empat akun UMKM kerajinan di media sosial. Setiap akun mengadakan promosi untuk menambah jumlah pengikutnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Berikut ini infografis jumlah pengikut awal dan persentase kenaikan pengikut tiap akun setelah promosi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 470\" font-family=\"Arial, Helvetica, sans-serif\">\n<rect id=\"semua\" width=\"900\" height=\"470\" rx=\"22\" fill=\"#EEF2FF\"/>\n<g id=\"akun-tenun\"><rect x=\"30\" y=\"24\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"86\" r=\"38\" fill=\"#7C3AED\"/><text x=\"92\" y=\"100\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">T</text><text x=\"150\" y=\"98\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Tenun</text>\n<g id=\"awal-tenun\"><text x=\"60\" y=\"166\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text id=\"angka-awal-tenun\" x=\"60\" y=\"204\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">8.000</text></g><g id=\"naik-tenun\"><text x=\"300\" y=\"166\" font-size=\"26\" fill=\"#475569\">Naik</text><text id=\"angka-naik-tenun\" x=\"300\" y=\"204\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">25%</text></g></g>\n<g id=\"akun-ukir\"><rect x=\"465\" y=\"24\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"527\" cy=\"86\" r=\"38\" fill=\"#B45309\"/><text x=\"527\" y=\"100\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">U</text><text x=\"585\" y=\"98\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Ukir</text>\n<g id=\"awal-ukir\"><text x=\"495\" y=\"166\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text id=\"angka-awal-ukir\" x=\"495\" y=\"204\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">12.000</text></g><g id=\"naik-ukir\"><text x=\"735\" y=\"166\" font-size=\"26\" fill=\"#475569\">Naik</text><text id=\"angka-naik-ukir\" x=\"735\" y=\"204\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">12%</text></g></g>\n<g id=\"akun-anyaman\"><rect x=\"30\" y=\"246\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"308\" r=\"38\" fill=\"#15803D\"/><text x=\"92\" y=\"322\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text><text x=\"150\" y=\"320\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Anyaman</text>\n<g id=\"awal-anyaman\"><text x=\"60\" y=\"388\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text id=\"angka-awal-anyaman\" x=\"60\" y=\"426\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">6.400</text></g><g id=\"naik-anyaman\"><text x=\"300\" y=\"388\" font-size=\"26\" fill=\"#475569\">Naik</text><text id=\"angka-naik-anyaman\" x=\"300\" y=\"426\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">50%</text></g></g>\n<g id=\"akun-gerabah\"><rect x=\"465\" y=\"246\" width=\"405\" height=\"200\" rx=\"18\" fill=\"#fff\" stroke=\"#C7D2FE\" stroke-width=\"3\"/><circle cx=\"527\" cy=\"308\" r=\"38\" fill=\"#C2410C\"/><text x=\"527\" y=\"322\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">G</text><text x=\"585\" y=\"320\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">Akun Gerabah</text>\n<g id=\"awal-gerabah\"><text x=\"495\" y=\"388\" font-size=\"26\" fill=\"#475569\">Pengikut awal</text><text id=\"angka-awal-gerabah\" x=\"495\" y=\"426\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">15.000</text></g><g id=\"naik-gerabah\"><text x=\"735\" y=\"388\" font-size=\"26\" fill=\"#475569\">Naik</text><text id=\"angka-naik-gerabah\" x=\"735\" y=\"426\" font-size=\"34\" font-weight=\"700\" fill=\"#1E1B4B\">8%</text></g></g>\n</svg>"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah promosi, jumlah pengikut tiap akun bertambah sesuai persentase kenaikan yang dihitung dari jumlah pengikut awalnya."
+   }
   ],
   "pertanyaan": "Fikri hanya akan memilih satu akun yang pengikutnya setelah promosi lebih dari 10.000. Tentukan apakah setiap pernyataan tentang akun yang dipilih Fikri Mungkin atau Tidak Mungkin!",
   "pernyataan": [
@@ -34,7 +56,12 @@
     "langkah": "Soal",
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor tiga. Baca dulu soalnya baik-baik.",
-    "butir": [{"jeda": 5, "narasi": ""}]
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
    },
    {
     "jenis": "baca",
@@ -46,75 +73,697 @@
      {
       "narasi": "Mungkin artinya ada minimal satu akun yang memenuhi semua syarat. Tidak Mungkin artinya tidak ada satu pun akun yang memenuhi.",
       "tulis": [
-       {"teks": "MUNGKIN = ada minimal 1 akun yang memenuhi semua syarat", "warna": "hijau"},
-       {"teks": "TIDAK MUNGKIN = tidak ada akun yang memenuhi", "warna": "merah"}
+       {
+        "teks": "MUNGKIN = ada minimal 1 akun yang memenuhi semua syarat",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK MUNGKIN = tidak ada akun yang memenuhi",
+        "warna": "merah"
+       }
       ]
      },
      {
       "narasi": "Syarat Fikri, pengikut setelah promosi harus lebih dari sepuluh ribu. Tepat sepuluh ribu belum cukup.",
-      "tanda": [{"kutip": "lebih dari 10.000", "alat": "lingkar", "label": "SYARAT"}],
-      "tulis": [{"teks": "Syarat: pengikut setelah promosi > 10.000", "warna": "biru"}]
+      "tanda": [
+       {
+        "kutip": "lebih dari 10.000",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Syarat: pengikut setelah promosi > 10.000",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "10.000"
+         }
+        ]
+       }
+      ]
      },
      {
-      "narasi": "Persentase kenaikan dihitung dari pengikut awal. Jadi pengikut baru sama dengan pengikut awal ditambah pertambahannya.",
-      "tanda": [{"kutip": "dihitung dari jumlah pengikut awalnya", "alat": "stabilo", "label": "PATOKAN"}],
-      "tulis": ["baru = awal + (% × awal)"]
+      "narasi": "Persentase kenaikan dihitung dari pengikut awal. Pengikut baru adalah pengikut awal ditambah pertambahannya.",
+      "tanda": [
+       {
+        "kutip": "dihitung dari jumlah pengikut awalnya",
+        "alat": "stabilo",
+        "label": "PATOKAN"
+       }
+      ],
+      "tulis": [
+       "pengikut baru: awal lalu ditambah pertambahan"
+      ]
      },
      {
       "narasi": "Rencananya, cari dulu akun yang lolos syarat Fikri. Lalu cek tiap pernyataan hanya pada akun yang lolos.",
       "tulis": [
-       {"teks": "Rencana: 1) cari akun yang lolos", "warna": "biru"},
-       {"teks": "2) cek pernyataan pada akun itu", "warna": "biru"}
+       {
+        "teks": "Rencana: ① cari akun yang lolos",
+        "warna": "biru"
+       },
+       {
+        "teks": "② cek pernyataan pada akun itu",
+        "warna": "biru"
+       }
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung pengikut baru",
+    "judul": "Hitung akun Tenun",
     "langkah": "Hitung",
-    "ringkas": "Siapa yang lolos?",
-    "narasi": "Kita hitung pengikut baru keempat akun.",
+    "ringkas": "Lolos atau tidak?",
+    "narasi": "Kita hitung pengikut baru keempat akun, mulai dari Tenun.",
     "butir": [
      {
-      "narasi": "Tenun awalnya delapan ribu, naik dua puluh lima persen, yaitu dua ribu. Totalnya sepuluh ribu, tepat sepuluh ribu. Belum lebih, jadi Tenun tidak lolos.",
-      "tanda": [{"svg": "akun-tenun", "alat": "sorot", "label": "TENUN"}],
+      "narasi": "Diketahui: akun Tenun naik dua puluh lima persen, dengan pengikut awal delapan ribu.",
       "tulis": [
-       "Tenun: 25% × 8.000 = 2.000 → total 10.000",
-       {"teks": "✗ 10.000 tidak > 10.000", "warna": "merah"}
+       {
+        "label": "Diketahui",
+        "teks": "naik = 25% ; awal = 8.000",
+        "dari": [
+         {
+          "angka": "25",
+          "svg": "angka-naik-tenun"
+         },
+         {
+          "angka": "8.000",
+          "svg": "angka-awal-tenun"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "25",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "akun-tenun",
+        "alat": "sorot",
+        "label": "TENUN"
+       }
       ]
      },
      {
-      "narasi": "Ukir awalnya dua belas ribu, naik dua belas persen, yaitu seribu empat ratus empat puluh. Totalnya tiga belas ribu empat ratus empat puluh, jadi lolos.",
-      "tanda": [{"svg": "akun-ukir", "alat": "sorot", "label": "UKIR"}],
+      "narasi": "Ditanya: pengikut barunya, lebih dari sepuluh ribu atau tidak?",
       "tulis": [
-       "Ukir: 12% × 12.000 = 1.440 → total 13.440",
-       {"teks": "✓ 13.440 > 10.000", "warna": "hijau"}
+       {
+        "label": "Ditanya",
+        "teks": "baru > 10.000 ?",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "10.000"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Anyaman awalnya enam ribu empat ratus, naik lima puluh persen, yaitu tiga ribu dua ratus. Totalnya sembilan ribu enam ratus, jadi tidak lolos.",
-      "tanda": [{"svg": "akun-anyaman", "alat": "sorot", "label": "ANYAMAN"}],
+      "narasi": "Langkah satu: cari satu persen dulu. Delapan ribu dibagi seratus sama dengan delapan puluh.",
       "tulis": [
-       "Anyaman: 50% × 6.400 = 3.200 → total 9.600",
-       {"teks": "✗ 9.600 < 10.000", "warna": "merah"}
+       {
+        "label": "① 1%",
+        "teks": "8.000 : 100 = 80",
+        "dari": [
+         {
+          "angka": "8.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h1"
+        }
+       }
       ]
      },
      {
-      "narasi": "Gerabah awalnya lima belas ribu, naik delapan persen, yaitu seribu dua ratus. Totalnya enam belas ribu dua ratus, jadi lolos.",
-      "tanda": [{"svg": "akun-gerabah", "alat": "sorot", "label": "GERABAH"}],
+      "narasi": "Langkah dua: kalikan dengan persennya. Dua puluh lima kali delapan puluh sama dengan dua ribu.",
       "tulis": [
-       "Gerabah: 8% × 15.000 = 1.200 → total 16.200",
-       {"teks": "✓ 16.200 > 10.000", "warna": "hijau"}
+       {
+        "label": "② Tambah",
+        "teks": "25 × 80 = 2.000",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "d1"
+         },
+         {
+          "angka": "80",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "2.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan ke pengikut awal. Delapan ribu ditambah dua ribu sama dengan sepuluh ribu.",
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "8.000 + 2.000 = 10.000",
+        "dari": [
+         {
+          "angka": "8.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2.000",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Totalnya sepuluh ribu, tepat sama dengan batas. Belum lebih dari sepuluh ribu, jadi Tenun tidak lolos.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "10.000 tidak > 10.000 → tidak lolos",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10.000",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10.000",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung akun Ukir",
+    "langkah": "Hitung",
+    "ringkas": "Lolos atau tidak?",
+    "narasi": "Berikutnya akun Ukir.",
+    "butir": [
+     {
+      "narasi": "Diketahui: akun Ukir naik dua belas persen, dengan pengikut awal dua belas ribu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik = 12% ; awal = 12.000",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "angka-naik-ukir"
+         },
+         {
+          "angka": "12.000",
+          "svg": "angka-awal-ukir"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "12.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "akun-ukir",
+        "alat": "sorot",
+        "label": "UKIR"
+       }
+      ]
+     },
+     {
+      "narasi": "Ditanya: pengikut barunya, lebih dari sepuluh ribu atau tidak?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "baru > 10.000 ?",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "10.000"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari satu persen dulu. Dua belas ribu dibagi seratus sama dengan seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "① 1%",
+        "teks": "12.000 : 100 = 120",
+        "dari": [
+         {
+          "angka": "12.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kalikan dengan persennya. Dua belas kali seratus dua puluh sama dengan seribu empat ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "② Tambah",
+        "teks": "12 × 120 = 1.440",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "120",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "1.440",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan ke pengikut awal."
+     },
+     {
+      "narasi": "Dua belas ribu ditambah seribu empat ratus empat puluh sama dengan tiga belas ribu empat ratus empat puluh.",
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "12.000 + 1.440 = 13.440",
+        "dari": [
+         {
+          "angka": "12.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1.440",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "13.440",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga belas ribu empat ratus empat puluh lebih dari sepuluh ribu. Jadi Ukir lolos.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "13.440 > 10.000 → lolos",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13.440",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10.000",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung akun Anyaman",
+    "langkah": "Hitung",
+    "ringkas": "Lolos atau tidak?",
+    "narasi": "Berikutnya akun Anyaman.",
+    "butir": [
+     {
+      "narasi": "Diketahui: akun Anyaman naik lima puluh persen, dengan pengikut awal enam ribu empat ratus.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik = 50% ; awal = 6.400",
+        "dari": [
+         {
+          "angka": "50",
+          "svg": "angka-naik-anyaman"
+         },
+         {
+          "angka": "6.400",
+          "svg": "angka-awal-anyaman"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "50",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "6.400",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "akun-anyaman",
+        "alat": "sorot",
+        "label": "ANYAMAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Ditanya: pengikut barunya, lebih dari sepuluh ribu atau tidak?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "baru > 10.000 ?",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "10.000"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari satu persen dulu. Enam ribu empat ratus dibagi seratus sama dengan enam puluh empat.",
+      "tulis": [
+       {
+        "label": "① 1%",
+        "teks": "6.400 : 100 = 64",
+        "dari": [
+         {
+          "angka": "6.400",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "64",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kalikan dengan persennya. Lima puluh kali enam puluh empat sama dengan tiga ribu dua ratus.",
+      "tulis": [
+       {
+        "label": "② Tambah",
+        "teks": "50 × 64 = 3.200",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d1"
+         },
+         {
+          "angka": "64",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "3.200",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan ke pengikut awal."
+     },
+     {
+      "narasi": "Enam ribu empat ratus ditambah tiga ribu dua ratus sama dengan sembilan ribu enam ratus.",
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "6.400 + 3.200 = 9.600",
+        "dari": [
+         {
+          "angka": "6.400",
+          "hasil": "d2"
+         },
+         {
+          "angka": "3.200",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "9.600",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan ribu enam ratus kurang dari sepuluh ribu. Jadi Anyaman tidak lolos, walau pertambahannya besar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "9.600 < 10.000 → tidak lolos",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9.600",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10.000",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung akun Gerabah",
+    "langkah": "Hitung",
+    "ringkas": "Lolos atau tidak?",
+    "narasi": "Terakhir akun Gerabah.",
+    "butir": [
+     {
+      "narasi": "Diketahui: akun Gerabah naik delapan persen, dengan pengikut awal lima belas ribu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "naik = 8% ; awal = 15.000",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "angka-naik-gerabah"
+         },
+         {
+          "angka": "15.000",
+          "svg": "angka-awal-gerabah"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "15.000",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "akun-gerabah",
+        "alat": "sorot",
+        "label": "GERABAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Ditanya: pengikut barunya, lebih dari sepuluh ribu atau tidak?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "baru > 10.000 ?",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "10.000"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari satu persen dulu. Lima belas ribu dibagi seratus sama dengan seratus lima puluh.",
+      "tulis": [
+       {
+        "label": "① 1%",
+        "teks": "15.000 : 100 = 150",
+        "dari": [
+         {
+          "angka": "15.000",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kalikan dengan persennya. Delapan kali seratus lima puluh sama dengan seribu dua ratus.",
+      "tulis": [
+       {
+        "label": "② Tambah",
+        "teks": "8 × 150 = 1.200",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         },
+         {
+          "angka": "150",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "1.200",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: tambahkan ke pengikut awal. Lima belas ribu ditambah seribu dua ratus sama dengan enam belas ribu dua ratus.",
+      "tulis": [
+       {
+        "label": "③ Total",
+        "teks": "15.000 + 1.200 = 16.200",
+        "dari": [
+         {
+          "angka": "15.000",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1.200",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "16.200",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Enam belas ribu dua ratus lebih dari sepuluh ribu. Jadi Gerabah lolos.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "16.200 > 10.000 → lolos",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "16.200",
+          "hasil": "h3"
+         },
+         {
+          "angka": "10.000",
+          "hasil": "d3"
+         }
+        ]
+       }
       ]
      },
      {
       "narasi": "Jadi akun yang mungkin dipilih Fikri hanya Ukir dan Gerabah.",
       "tanda": [
-       {"svg": "akun-ukir", "alat": "sorot"},
-       {"svg": "akun-gerabah", "alat": "sorot", "label": "KANDIDAT"}
+       {
+        "svg": "akun-ukir",
+        "alat": "sorot"
+       },
+       {
+        "svg": "akun-gerabah",
+        "alat": "sorot",
+        "label": "KANDIDAT"
+       }
       ],
-      "tulis": [{"teks": "Kandidat Fikri: Ukir dan Gerabah", "warna": "biru"}]
+      "tulis": [
+       {
+        "teks": "Kandidat Fikri: Ukir dan Gerabah",
+        "warna": "biru"
+       }
+      ]
      }
     ]
    },
@@ -124,25 +773,125 @@
     "langkah": "P1",
     "ringkas": "Awal terbanyak?",
     "narasi": "Pernyataan satu: pengikut awal paling banyak.",
-    "sasaran": {"pernyataan": 1},
+    "sasaran": {
+     "pernyataan": 1
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: adakah akun lolos yang pengikut awalnya paling banyak?",
-      "tanda": [{"pernyataan": 1, "alat": "sorot"}],
-      "tulis": ["Cek: kandidat dengan awal terbanyak?"]
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
      },
      {
-      "narasi": "Pengikut awal terbanyak dimiliki Gerabah, yaitu lima belas ribu. Gerabah juga lolos syarat, totalnya enam belas ribu dua ratus.",
-      "tanda": [{"svg": "awal-gerabah", "alat": "sorot", "label": "TERBANYAK"}],
+      "narasi": "Diketahui pengikut awal: Tenun delapan ribu, Ukir dua belas ribu.",
+      "tanda": [
+       {
+        "svg": "semua",
+        "alat": "sorot",
+        "label": "PENGIKUT AWAL"
+       }
+      ],
       "tulis": [
-       "awal terbanyak = Gerabah 15.000",
-       {"teks": "total 16.200 > 10.000 ✓", "warna": "biru"}
+       {
+        "label": "Diketahui",
+        "teks": "awal: Tenun 8.000 ; Ukir 12.000",
+        "dari": [
+         {
+          "angka": "8.000",
+          "svg": "angka-awal-tenun"
+         },
+         {
+          "angka": "12.000",
+          "svg": "angka-awal-ukir"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Anyaman enam ribu empat ratus, Gerabah lima belas ribu. Ditanya: adakah akun lolos yang awalnya paling banyak?",
+      "tulis": [
+       {
+        "teks": "Anyaman 6.400 ; Gerabah 15.000",
+        "dari": [
+         {
+          "angka": "6.400",
+          "svg": "angka-awal-anyaman"
+         },
+         {
+          "angka": "15.000",
+          "svg": "angka-awal-gerabah"
+         }
+        ],
+        "hasil": {
+         "angka": "15.000",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "ada akun lolos dengan awal terbanyak ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang terbesar lima belas ribu, milik Gerabah.",
+      "tulis": [
+       {
+        "label": "① Terbanyak",
+        "teks": "terbanyak = Gerabah 15.000",
+        "dari": [
+         {
+          "angka": "15.000",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Gerabah juga lolos syarat, totalnya enam belas ribu dua ratus. Itu lebih dari sepuluh ribu.",
+      "tanda": [
+       {
+        "svg": "awal-gerabah",
+        "alat": "sorot",
+        "label": "TERBANYAK"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Lolos",
+        "teks": "Gerabah: 16.200 > 10.000 ✓",
+        "dari": [
+         {
+          "angka": "10.000",
+          "kutip": "10.000"
+         }
+        ]
+       }
       ]
      },
      {
       "narasi": "Satu contoh yang memenuhi semua syarat sudah cukup. Jadi pernyataan satu Mungkin.",
-      "tanda": [{"jawab": 1, "label": "Mungkin", "catatan": "contoh: Gerabah"}],
-      "tulis": [{"teks": "✓ Mungkin (Gerabah)", "warna": "hijau"}]
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Mungkin",
+        "catatan": "contoh: Gerabah"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "ada contoh: Gerabah → Mungkin",
+        "warna": "hijau"
+       }
+      ]
      }
     ]
    },
@@ -152,25 +901,99 @@
     "langkah": "P2",
     "ringkas": "Naik lebih dari 10%?",
     "narasi": "Pernyataan dua: kenaikan lebih dari sepuluh persen.",
-    "sasaran": {"pernyataan": 2},
+    "sasaran": {
+     "pernyataan": 2
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: adakah akun lolos yang kenaikannya lebih dari sepuluh persen?",
-      "tanda": [{"pernyataan": 2, "alat": "sorot"}],
-      "tulis": ["Cek: kandidat dengan naik > 10%?"]
-     },
-     {
-      "narasi": "Ukir naik dua belas persen, lebih dari sepuluh persen. Ukir juga lolos syarat, totalnya tiga belas ribu empat ratus empat puluh.",
-      "tanda": [{"svg": "naik-ukir", "alat": "sorot", "label": "KENAIKAN"}],
-      "tulis": [
-       "Ukir: 12% > 10%",
-       {"teks": "total 13.440 > 10.000 ✓", "warna": "biru"}
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Ada satu contoh yang memenuhi semua syarat. Jadi pernyataan dua Mungkin.",
-      "tanda": [{"jawab": 2, "label": "Mungkin", "catatan": "contoh: Ukir"}],
-      "tulis": [{"teks": "✓ Mungkin (Ukir)", "warna": "hijau"}]
+      "narasi": "Diketahui: Ukir termasuk akun yang lolos, dan naik dua belas persen.",
+      "tanda": [
+       {
+        "svg": "akun-ukir",
+        "alat": "sorot",
+        "label": "UKIR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Ukir termasuk akun yang lolos"
+       },
+       {
+        "teks": "naik Ukir = 12%",
+        "dari": [
+         {
+          "angka": "12%",
+          "svg": "angka-naik-ukir"
+         }
+        ],
+        "hasil": {
+         "angka": "12%",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "naik > 10% ?",
+        "dari": [
+         {
+          "angka": "10%",
+          "kutip": "10%"
+         }
+        ],
+        "hasil": {
+         "angka": "10%",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua belas persen lebih dari sepuluh persen.",
+      "tulis": [
+       {
+        "label": "① Naik",
+        "teks": "Ukir: 12% > 10% ✓",
+        "dari": [
+         {
+          "angka": "12%",
+          "hasil": "d1"
+         },
+         {
+          "angka": "10%",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Ada satu contoh yang memenuhi semua syarat, yaitu Ukir. Jadi pernyataan dua Mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Mungkin",
+        "catatan": "contoh: Ukir"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Ukir lolos dan naik lebih → Mungkin",
+        "warna": "hijau"
+       }
+      ]
      }
     ]
    },
@@ -180,39 +1003,179 @@
     "langkah": "P3",
     "ringkas": "Tambah lebih dari 2.000?",
     "narasi": "Pernyataan tiga: bertambah lebih dari dua ribu pengikut.",
-    "sasaran": {"pernyataan": 3},
+    "sasaran": {
+     "pernyataan": 3
+    },
     "butir": [
      {
-      "narasi": "Yang kita cek: adakah akun lolos yang pertambahannya lebih dari dua ribu? Untuk Tidak Mungkin, semua akun harus dicek.",
-      "tanda": [{"pernyataan": 3, "alat": "sorot"}],
-      "tulis": ["Cek SEMUA akun: lolos dan tambah > 2.000?"]
-     },
-     {
-      "narasi": "Akun yang lolos hanya Ukir dan Gerabah. Pertambahan Ukir seribu empat ratus empat puluh, Gerabah seribu dua ratus. Keduanya tidak lebih dari dua ribu.",
+      "narasi": "Yang kita cek: adakah akun lolos yang pertambahannya lebih dari dua ribu? Untuk Tidak Mungkin, keempat akun harus dicek.",
       "tanda": [
-       {"svg": "akun-ukir", "alat": "sorot"},
-       {"svg": "akun-gerabah", "alat": "sorot", "label": "LOLOS"}
-      ],
-      "tulis": [
-       {"teks": "Ukir: +1.440 ✗", "warna": "merah"},
-       {"teks": "Gerabah: +1.200 ✗", "warna": "merah"}
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Anyaman bertambah tiga ribu dua ratus, tapi totalnya tidak lolos. Tenun bertambah dua ribu, tidak lebih dari dua ribu, dan juga tidak lolos.",
+      "narasi": "Diketahui: yang lolos hanya Ukir dan Gerabah. Pertambahan Ukir seribu empat ratus empat puluh, Gerabah seribu dua ratus.",
       "tanda": [
-       {"svg": "naik-anyaman", "alat": "sorot", "label": "TIDAK LOLOS"},
-       {"svg": "naik-tenun", "alat": "sorot"}
+       {
+        "svg": "akun-ukir",
+        "alat": "sorot"
+       },
+       {
+        "svg": "akun-gerabah",
+        "alat": "sorot",
+        "label": "LOLOS"
+       }
       ],
       "tulis": [
-       "Anyaman: +3.200, tapi total 9.600 ✗",
-       "Tenun: +2.000 tidak > 2.000, total 10.000 ✗"
+       {
+        "label": "Diketahui",
+        "teks": "lolos: Ukir dan Gerabah"
+       },
+       "tidak lolos: Tenun dan Anyaman",
+       {
+        "teks": "tambah: Ukir 1.440 ; Gerabah 1.200",
+        "hasil": [
+         {
+          "angka": "1.440",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "1.200",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Ditanya: adakah akun lolos dengan pertambahan lebih dari dua ribu?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "lolos dan tambah > 2.000 ?",
+        "dari": [
+         {
+          "angka": "2.000",
+          "kutip": "2.000 pengikut"
+         }
+        ],
+        "hasil": {
+         "angka": "2.000",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tenun tidak lolos, karena totalnya tepat sepuluh ribu. Jadi Tenun tidak bisa dipilih.",
+      "tanda": [
+       {
+        "svg": "akun-tenun",
+        "alat": "sorot",
+        "label": "TENUN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Tenun",
+        "teks": "tidak lolos ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Ukir lolos, tapi pertambahannya seribu empat ratus empat puluh. Itu kurang dari dua ribu.",
+      "tanda": [
+       {
+        "svg": "akun-ukir",
+        "alat": "sorot",
+        "label": "UKIR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Ukir",
+        "teks": "1.440 < 2.000 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1.440",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2.000",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Anyaman bertambah paling banyak, tapi totalnya kurang dari sepuluh ribu. Jadi tidak lolos.",
+      "tanda": [
+       {
+        "svg": "akun-anyaman",
+        "alat": "sorot",
+        "label": "ANYAMAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Anyaman",
+        "teks": "tidak lolos ✗",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Gerabah lolos, tapi pertambahannya seribu dua ratus. Itu kurang dari dua ribu.",
+      "tanda": [
+       {
+        "svg": "akun-gerabah",
+        "alat": "sorot",
+        "label": "GERABAH"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Gerabah",
+        "teks": "1.200 < 2.000 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "1.200",
+          "hasil": "d2"
+         },
+         {
+          "angka": "2.000",
+          "hasil": "d3"
+         }
+        ]
+       }
       ]
      },
      {
       "narasi": "Keempat akun sudah dicek dan tidak ada yang memenuhi semua syarat. Jadi pernyataan tiga Tidak Mungkin.",
-      "tanda": [{"jawab": 3, "label": "Tidak Mungkin", "catatan": "semua akun gagal"}],
-      "tulis": [{"teks": "✗ Tidak Mungkin (4 akun gagal)", "warna": "merah"}]
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Mungkin",
+        "catatan": "semua akun gagal"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "semua akun gagal → Tidak Mungkin",
+        "warna": "merah"
+       }
+      ]
      }
     ]
    },
@@ -226,15 +1189,27 @@
      {
       "narasi": "Pertama, Tenun totalnya tepat sepuluh ribu. Syaratnya lebih dari sepuluh ribu, jadi tepat sepuluh ribu tidak cukup.",
       "tulis": [
-       {"teks": "✗ 10.000 dianggap lolos", "warna": "merah"},
-       {"teks": "✓ lebih dari ≠ sama dengan", "warna": "hijau"}
+       {
+        "teks": "✗ 10.000 dianggap lolos",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ lebih dari ≠ sama dengan",
+        "warna": "hijau"
+       }
       ]
      },
      {
       "narasi": "Kedua, Anyaman pertambahannya paling besar. Tapi pengikut awalnya kecil, sehingga totalnya tidak sampai sepuluh ribu dan tidak bisa dipilih.",
       "tulis": [
-       {"teks": "✗ tambah besar, pasti lolos", "warna": "merah"},
-       {"teks": "✓ cek dulu jumlah akhirnya", "warna": "hijau"}
+       {
+        "teks": "✗ tambah besar, pasti lolos",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek dulu jumlah akhirnya",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -247,11 +1222,20 @@
     "narasi": "Jadi jawabannya: Mungkin, Mungkin, lalu Tidak Mungkin.",
     "butir": [
      {
-      "narasi": "Konsepnya persentase kenaikan dan syarat pemilihan. Tipsnya, cari dulu akun yang lolos syarat. Untuk Mungkin cukup satu contoh, untuk Tidak Mungkin cek semua akun.",
+      "narasi": "Konsepnya persentase kenaikan dan syarat pemilihan. Tipsnya, cari dulu akun yang lolos syarat."
+     },
+     {
+      "narasi": "Untuk Mungkin cukup satu contoh, untuk Tidak Mungkin cek semua akun.",
       "tulis": [
-       {"teks": "Jawaban: Mungkin, Mungkin, Tidak Mungkin", "warna": "biru"},
+       {
+        "teks": "Jawaban: Mungkin, Mungkin, Tidak Mungkin",
+        "warna": "biru"
+       },
        "Konsep: persentase kenaikan + syarat",
-       {"teks": "Tips: cari kandidat dulu, baru cek pernyataan", "warna": "hijau"}
+       {
+        "teks": "Tips: cari kandidat dulu, baru cek pernyataan",
+        "warna": "hijau"
+       }
       ]
      }
     ]

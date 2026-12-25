@@ -1,0 +1,266 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-23",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 23,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Teks Sastra: Puisi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tepat",
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "judul": "Peron Nomor Dua",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peron Nomor Dua"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peron masih basah oleh sisa gerimis,\nbangku kayu memeluk koper-koper lelah.\nRel memanjang, dua garis yang tak pernah bertemu,\ntetapi selalu berjalan bersama."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayah merapikan kerah bajuku,\ntangannya kasar, suaranya dijaga tetap terang.\n“Jangan lupa makan,” katanya,\ndan kalimat pendek itu lebih panjang daripada gerbong."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peluit memotong percakapan.\nKereta menelan satu demi satu lambaian,\nsedangkan Ayah tetap berdiri,\nmengecil di jendela, membesar di dadaku."
+   }
+  ],
+  "pertanyaan": "Tentukan Tepat atau Tidak Tepat penjelasan makna larik puisi berikut!",
+  "pernyataan": [
+   "Larik “dan kalimat pendek itu lebih panjang daripada gerbong” berarti pesan singkat Ayah menyimpan perhatian yang besar.",
+   "Larik “mengecil di jendela, membesar di dadaku” berarti Ayah tampak makin jauh, tetapi rasa sayang kepadanya makin kuat.",
+   "Larik “Kereta menelan satu demi satu lambaian” berarti para pengantar ikut naik ke dalam kereta."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 23",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tiga. Baca dulu puisi dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Makna kiasan",
+    "langkah": "Pahami",
+    "ringkas": "Jangan diartikan apa adanya",
+    "narasi": "Kita pahami dulu cara membaca kiasan.",
+    "butir": [
+     {
+      "narasi": "Kiasan tidak diartikan apa adanya. Kita cari maksudnya dari larik di sekitarnya.",
+      "tulis": [
+       "baca larik di sekitarnya",
+       "cari maksudnya, bukan arti harfiah"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Pendek, tetapi panjang",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apa maksud kalimat pendek itu lebih panjang daripada gerbong?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalimat Ayah hanya tiga kata. Tetapi isinya perhatian kepada anak yang akan pergi jauh.",
+      "tanda": [
+       {
+        "kutip": "“Jangan lupa makan,” katanya,",
+        "alat": "stabilo",
+        "label": "KALIMAT PENDEK"
+       },
+       {
+        "kutip": "dan kalimat pendek itu lebih panjang daripada gerbong.",
+        "alat": "stabilo",
+        "label": "KIASAN"
+       }
+      ],
+      "tulis": [
+       "panjang = besar maknanya"
+      ]
+     },
+     {
+      "narasi": "Penjelasannya sesuai. Jadi pernyataan satu tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tepat",
+        "catatan": "perhatian yang besar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Mengecil dan membesar",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apa maksud mengecil di jendela, membesar di dadaku?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kereta menjauh, jadi Ayah tampak makin kecil. Tetapi rasa sayang di dalam hati makin kuat.",
+      "tanda": [
+       {
+        "kutip": "mengecil di jendela",
+        "alat": "stabilo",
+        "label": "TAMPAK MENJAUH"
+       },
+       {
+        "kutip": "membesar di dadaku",
+        "alat": "stabilo",
+        "label": "RASA SAYANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Penjelasannya sesuai. Jadi pernyataan dua tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tepat",
+        "catatan": "jauh di mata, dekat di hati"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Kereta tidak benar-benar menelan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah para pengantar ikut naik ke kereta?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Maksudnya, lambaian itu tidak terlihat lagi karena keretanya bergerak pergi. Ayah pun tetap berdiri di peron.",
+      "tanda": [
+       {
+        "kutip": "Kereta menelan satu demi satu lambaian",
+        "alat": "stabilo",
+        "label": "KIASAN"
+       },
+       {
+        "kutip": "sedangkan Ayah tetap berdiri",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga tidak tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Tepat",
+        "catatan": "lambaian tidak terlihat lagi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan harfiah",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kata menelan bukan berarti masuk ke dalam. Cocokkan dengan larik berikutnya.",
+      "tulis": [
+       {
+        "teks": "✗ menelan = orangnya ikut naik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ menelan = tidak terlihat lagi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tepat · Tepat · Tidak Tepat",
+    "narasi": "Jadi jawabannya Tepat, Tepat, Tidak Tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya makna bahasa kias. Tipsnya, ganti kiasannya dengan kata biasa, lalu cek apakah cocok.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tepat · Tepat · Tidak Tepat",
+        "warna": "biru"
+       },
+       "Konsep: makna bahasa kias",
+       {
+        "teks": "Tips: ganti kiasan dengan kata biasa",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

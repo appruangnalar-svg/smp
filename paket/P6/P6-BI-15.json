@@ -1,0 +1,400 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-15",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 15,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Perahu Baca Arus Cerita",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Perahu Baca Arus Cerita"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Buku kini datang lewat sungai! Perahu Baca Arus Cerita adalah perpustakaan terapung yang menyusuri Sungai Kapuas, Kalimantan Barat. Dahulu, anak-anak di tiga dusun tepi sungai harus menempuh perjalanan jauh ke kota untuk meminjam buku. Karena itu, para pemuda desa mengubah sebuah perahu kayu tua menjadi ruang baca yang nyaman."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Naik dan Membaca"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di dalam perahu tersedia buku cerita, komik sains, dan buku keterampilan. Pengunjung boleh membaca di tempat atau membawa pulang dua buku selama satu minggu. Semua layanan gratis. Setiap kunjungan juga diisi kegiatan mendongeng bersama relawan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jadwal Singgah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perahu singgah di Dusun Hilir setiap Senin, Dusun Tengah setiap Rabu, dan Dusun Hulu setiap Jumat pukul 14.00–17.00 WIB. Jika air sungai terlalu tinggi, perahu tidak berangkat demi keselamatan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Pembaca Terus Bertambah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sejak Januari, jumlah buku yang dipinjam terus naik setiap bulan. Pada bulan April, jumlahnya sudah lebih dari dua kali lipat jumlah pada bulan Januari."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 530' font-family='Arial, Helvetica, sans-serif'><rect id='semua-diagram' x='0' y='0' width='900' height='530' rx='14' fill='#eef6fb'/><text id='judul-diagram' x='450' y='48' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>Jumlah Buku yang Dipinjam per Bulan</text><path d='M110 440 L860 440' stroke='#12303f' stroke-width='3'/><text x='96' y='449' text-anchor='end' font-size='24' fill='#12303f'>0</text><path d='M110 382.5 L860 382.5' stroke='#b9cfda' stroke-width='2'/><text x='96' y='391.5' text-anchor='end' font-size='24' fill='#12303f'>50</text><path d='M110 325 L860 325' stroke='#b9cfda' stroke-width='2'/><text x='96' y='334' text-anchor='end' font-size='24' fill='#12303f'>100</text><path d='M110 267.5 L860 267.5' stroke='#b9cfda' stroke-width='2'/><text x='96' y='276.5' text-anchor='end' font-size='24' fill='#12303f'>150</text><path d='M110 210 L860 210' stroke='#b9cfda' stroke-width='2'/><text x='96' y='219' text-anchor='end' font-size='24' fill='#12303f'>200</text><path d='M110 152.5 L860 152.5' stroke='#b9cfda' stroke-width='2'/><text x='96' y='161.5' text-anchor='end' font-size='24' fill='#12303f'>250</text><path d='M110 95 L860 95' stroke='#b9cfda' stroke-width='2'/><text x='96' y='104' text-anchor='end' font-size='24' fill='#12303f'>300</text><rect id='batang-jan' x='160' y='302' width='110' height='138' fill='#1f7a8c'/><text id='nilai-jan' x='215' y='290' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>120</text><text id='bulan-jan' x='215' y='480' text-anchor='middle' font-size='28' fill='#12303f'>Januari</text><rect id='batang-feb' x='340' y='267.5' width='110' height='172.5' fill='#1f7a8c'/><text id='nilai-feb' x='395' y='255.5' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>150</text><text id='bulan-feb' x='395' y='480' text-anchor='middle' font-size='28' fill='#12303f'>Februari</text><rect id='batang-mar' x='520' y='210' width='110' height='230' fill='#1f7a8c'/><text id='nilai-mar' x='575' y='198' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>200</text><text id='bulan-mar' x='575' y='480' text-anchor='middle' font-size='28' fill='#12303f'>Maret</text><rect id='batang-apr' x='700' y='141' width='110' height='299' fill='#1f7a8c'/><text id='nilai-apr' x='755' y='129' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>260</text><text id='bulan-apr' x='755' y='480' text-anchor='middle' font-size='28' fill='#12303f'>April</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Berbagi Cerita"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Punya buku yang sudah selesai dibaca? Sumbangkan melalui relawan di perahu. Kamu juga dapat mendaftar sebagai relawan pendongeng. Satu buku darimu dapat membuka dunia baru bagi pembaca lain. Ayo, singgah, membaca, dan berbagi!"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan berikut tentang kesesuaian diagram dengan isi brosur!",
+  "pernyataan": [
+   "Diagram memperjelas teks karena menunjukkan jumlah buku yang dipinjam di setiap dusun.",
+   "Batang diagram yang semakin tinggi sesuai dengan keterangan teks tentang jumlah peminjaman setiap bulan.",
+   "Data Januari dan April pada diagram mendukung keterangan teks tentang kenaikan lebih dari dua kali lipat."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu brosur dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cocokkan diagram dan teks",
+    "langkah": "Pahami",
+    "ringkas": "Arti Benar dan Salah",
+    "narasi": "Kita akan mencocokkan diagram dengan teks.",
+    "butir": [
+     {
+      "narasi": "Benar berarti pernyataan cocok dengan diagram dan teks. Salah berarti ada bagian yang tidak cocok.",
+      "tulis": [
+       "BENAR = cocok dengan diagram dan teks",
+       "SALAH = ada yang tidak cocok"
+      ]
+     },
+     {
+      "narasi": "Baca dulu judul diagramnya. Yang ditampilkan adalah jumlah buku yang dipinjam per bulan.",
+      "tanda": [
+       {
+        "svg": "judul-diagram",
+        "alat": "sorot",
+        "label": "JUDUL DIAGRAM"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Per dusun atau per bulan?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah diagram menunjukkan jumlah buku di setiap dusun?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat tulisan di bawah batang. Isinya nama bulan, yaitu Januari sampai April.",
+      "tanda": [
+       {
+        "svg": "bulan-jan",
+        "alat": "sorot",
+        "label": "BULAN"
+       },
+       {
+        "svg": "bulan-apr",
+        "alat": "sorot",
+        "label": "BULAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Nama dusun hanya ada di bagian jadwal. Jumlah buku tiap dusun tidak disebutkan.",
+      "tanda": [
+       {
+        "kutip": "Dusun Hilir setiap Senin, Dusun Tengah setiap Rabu",
+        "alat": "garis",
+        "label": "HANYA JADWAL"
+       }
+      ],
+      "tulis": [
+       "Diagram: per bulan, bukan per dusun"
+      ]
+     },
+     {
+      "narasi": "Diagram menampilkan data per bulan. Jadi pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "data per bulan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Lihat tinggi batang",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah tinggi batang cocok dengan keterangan teks?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Menurut teks, jumlah buku yang dipinjam terus naik setiap bulan.",
+      "tanda": [
+       {
+        "kutip": "terus naik setiap bulan",
+        "alat": "stabilo",
+        "label": "DATA TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Di diagram, setiap batang lebih tinggi daripada batang sebelumnya.",
+      "tanda": [
+       {
+        "svg": "batang-jan",
+        "alat": "sorot"
+       },
+       {
+        "svg": "batang-feb",
+        "alat": "sorot"
+       },
+       {
+        "svg": "batang-mar",
+        "alat": "sorot"
+       },
+       {
+        "svg": "batang-apr",
+        "alat": "sorot",
+        "label": "TERTINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "120 < 150 < 200 < 260",
+        "dari": [
+         {
+          "angka": "120",
+          "svg": "nilai-jan"
+         },
+         {
+          "angka": "150",
+          "svg": "nilai-feb"
+         },
+         {
+          "angka": "200",
+          "svg": "nilai-mar"
+         },
+         {
+          "angka": "260",
+          "svg": "nilai-apr"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dan diagram sama-sama menunjukkan kenaikan. Jadi pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "naik setiap bulan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Hitung dua kali Januari",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kenaikan lebih dari dua kali lipat terlihat di diagram?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks membandingkan bulan April dengan bulan Januari.",
+      "tanda": [
+       {
+        "kutip": "lebih dari dua kali lipat jumlah pada bulan Januari",
+        "alat": "stabilo",
+        "label": "DATA TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada bulan Januari ada seratus dua puluh buku. Dua kali lipatnya dua ratus empat puluh buku.",
+      "tanda": [
+       {
+        "svg": "nilai-jan",
+        "alat": "lingkar",
+        "label": "JANUARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "2 × 120 = 240",
+        "dari": [
+         {
+          "angka": "120",
+          "svg": "nilai-jan"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Pada bulan April ada dua ratus enam puluh buku. Jumlah ini lebih besar daripada dua ratus empat puluh.",
+      "tanda": [
+       {
+        "svg": "nilai-apr",
+        "alat": "lingkar",
+        "label": "APRIL"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "260 > 240",
+        "dari": [
+         {
+          "angka": "260",
+          "svg": "nilai-apr"
+         },
+         {
+          "angka": "240",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram mendukung keterangan teks. Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "260 lebih dari 240"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Baca keterangan sumbunya",
+    "narasi": "Jangan hanya melihat ada diagramnya.",
+    "butir": [
+     {
+      "narasi": "Diagram yang bagus belum tentu memuat data yang disebut di pernyataan. Baca dulu judul dan keterangan di bawah batang.",
+      "tulis": [
+       {
+        "teks": "✗ Ada diagram → pasti memuat semua data",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek judul dan keterangan batang",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah, Benar, Benar",
+    "narasi": "Jadi jawabannya Salah, Benar, Benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai kesesuaian diagram dengan teks. Tipsnya, cocokkan judul, keterangan batang, dan angkanya satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah, Benar, Benar",
+        "warna": "biru"
+       },
+       "Konsep: kesesuaian diagram dan teks",
+       {
+        "teks": "Tips: cek judul, keterangan, angka",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

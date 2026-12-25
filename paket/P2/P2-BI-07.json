@@ -165,7 +165,10 @@
     "narasi": "Opsi A paling menjebak.",
     "butir": [
      {
-      "narasi": "Rem, helm, dan tempat parkir memang disebut di teks. Tapi itu hanya detail pendukung. Tujuan penulis adalah ajakan yang diulang di awal dan akhir.",
+      "narasi": "Rem, helm, dan tempat parkir memang disebut di teks. Tapi itu hanya detail pendukung."
+     },
+     {
+      "narasi": "Tujuan penulis adalah ajakan yang diulang di awal dan akhir.",
       "tulis": [
        {
         "teks": "✗ detail yang muncul = tujuan",

@@ -37,11 +37,11 @@
    },
    {
     "tipe": "paragraf",
-    "teks": "Rizky pun menurut. Malam itu ia mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Sepanjang malam, Denpasar terasa sunyi. Tidak ada suara musik dan tidak ada cahaya lampu dari jalan."
+    "teks": "Rizky pun menurut. Malam itu mereka menonton pawai ogoh-ogoh yang ramai di jalan. Keesokan harinya, sebelum pukul enam pagi, Rizky mematikan ponselnya, dan Ibu Wayan memadamkan semua lampu di rumah. Nyepi pun dimulai. Denpasar terasa sunyi. Tidak ada suara musik dan kendaraan dari jalan."
    },
    {
     "tipe": "paragraf",
-    "teks": "Keesokan paginya, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
+    "teks": "Tak lama kemudian, Rizky mengintip dari pagar. Seorang pecalang berkain poleng berjalan di jalan yang lengang. Tidak ada satu pun kendaraan yang lewat."
    },
    {
     "tipe": "svg",
@@ -86,15 +86,15 @@
   "opsi": [
    {
     "huruf": "A",
-    "teks": "Nyepi adalah hari untuk tenang dan merenung, bukan hari yang membosankan."
+    "teks": "Nyepi membuat orang tenang dan dapat merenung."
    },
    {
     "huruf": "B",
-    "teks": "Nyepi hanya boleh dijalani oleh umat Hindu."
+    "teks": "Nyepi terasa membosankan karena tidak ada hiburan."
    },
    {
     "huruf": "C",
-    "teks": "Rumah sakit harus tutup selama Nyepi berlangsung."
+    "teks": "Rumah sakit ikut tutup selama Nyepi berlangsung."
    },
    {
     "huruf": "D",
@@ -125,7 +125,7 @@
     "narasi": "Kita bandingkan pemahaman Rizky sebelum dan sesudah malam Nyepi.",
     "butir": [
      {
-      "narasi": "Sebelumnya, Rizky mengira Nyepi itu membosankan, karena tidak ada lampu dan televisi.",
+      "narasi": "Sebelumnya, Rizky mengira Nyepi itu membosankan, karena warga tidak bepergian dan tidak mencari hiburan.",
       "tanda": [
        {
         "kutip": "“Nyepi pasti membosankan,” keluh Rizky.",
@@ -173,7 +173,7 @@
       ]
      },
      {
-      "narasi": "Opsi B, hanya umat Hindu. Bertentangan, karena Wayan berkata aturan Nyepi berlaku untuk semua orang di Bali, termasuk Rizky.",
+      "narasi": "Opsi B, Nyepi terasa membosankan. Itu pikiran Rizky sebelumnya. Setelah menjalani malam Nyepi, ia justru merasa tenang.",
       "tanda": [
        {
         "opsi": "B",
@@ -183,7 +183,7 @@
       ]
      },
      {
-      "narasi": "Opsi C, rumah sakit harus tutup. Bertentangan, karena Wayan menjelaskan rumah sakit tetap buka untuk merawat pasien.",
+      "narasi": "Opsi C, rumah sakit ikut tutup. Bertentangan, karena Wayan menjelaskan rumah sakit tetap buka untuk merawat pasien.",
       "tanda": [
        {
         "opsi": "C",
@@ -208,18 +208,18 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Waspadai kata 'hanya'",
-    "narasi": "Dua opsi memakai kata yang sama.",
+    "ringkas": "Pikiran lama ≠ pemahaman baru",
+    "narasi": "Opsi B paling menjebak.",
     "butir": [
      {
-      "narasi": "Opsi B dan opsi D memakai kata hanya, sehingga terlalu mutlak. Cek apakah cerita benar-benar membatasi seperti itu.",
+      "narasi": "Opsi B adalah pikiran Rizky sebelum menjalani malam Nyepi. Soal menanyakan apa yang dipahami sesudahnya.",
       "tulis": [
        {
-        "teks": "✗ 'hanya' tanpa bukti",
+        "teks": "✗ pikiran awal tokoh = jawaban",
         "warna": "merah"
        },
        {
-        "teks": "✓ cek: ada di teks atau tidak?",
+        "teks": "✓ cek: ini pikiran sesudah kejadian?",
         "warna": "hijau"
        }
       ]

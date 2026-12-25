@@ -188,27 +188,34 @@
       ]
      },
      {
-      "narasi": "Teks satu meminta siswa menyeberang di tempat yang aman. Teks dua meminta siswa memakai helm dan memeriksa rem. Contoh Sari ada di kedua teks.",
+      "narasi": "Teks satu meminta siswa menyeberang di tempat yang aman.",
+      "tulis": [
+       {
+        "teks": "Teks 1: menyeberang aman",
+        "warna": "hijau"
+       }
+      ],
       "tanda": [
        {
         "kutip": "menyeberang di tempat yang aman",
         "alat": "stabilo",
         "label": "TEKS 1"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Teks dua meminta siswa memakai helm dan memeriksa rem. Contoh Sari ada di kedua teks.",
+      "tulis": [
+       {
+        "teks": "Teks 2: helm & rem",
+        "warna": "hijau"
+       }
+      ],
+      "tanda": [
        {
         "kutip": "harus memakai helm, memeriksa rem",
         "alat": "stabilo",
         "label": "TEKS 2"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "Teks 1: menyeberang aman",
-        "warna": "hijau"
-       },
-       {
-        "teks": "Teks 2: helm & rem",
-        "warna": "hijau"
        }
       ]
      },
@@ -244,27 +251,34 @@
       ]
      },
      {
-      "narasi": "Teks dua menyebut bahwa untuk jarak yang jauh, berjalan kaki memerlukan waktu jauh lebih lama. Teks satu hanya menyarankan jalan kaki bagi siswa yang tinggal dekat.",
+      "narasi": "Teks dua menyebut bahwa untuk jarak yang jauh, berjalan kaki memerlukan waktu jauh lebih lama.",
+      "tulis": [
+       {
+        "teks": "jalan kaki lebih lama untuk jarak jauh",
+        "warna": "merah"
+       }
+      ],
       "tanda": [
        {
         "kutip": "Jika berjalan kaki, waktu yang dibutuhkan jauh lebih lama.",
         "alat": "stabilo",
         "label": "BERTENTANGAN"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Teks satu hanya menyarankan jalan kaki bagi siswa yang tinggal dekat.",
+      "tulis": [
+       {
+        "teks": "Teks 1: hanya untuk yang dekat, bukan SEMUA",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
        {
         "kutip": "siswa yang tinggal dekat dengan sekolah sebaiknya berjalan kaki",
         "alat": "garis",
         "label": "HANYA YANG DEKAT"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "jalan kaki lebih lama untuk jarak jauh",
-        "warna": "merah"
-       },
-       {
-        "teks": "Teks 1: hanya untuk yang dekat, bukan SEMUA",
-        "warna": "merah"
        }
       ]
      },
@@ -288,7 +302,10 @@
     "narasi": "Pernyataan tiga paling menjebak.",
     "butir": [
      {
-      "narasi": "Pendapat Bimo terdengar masuk akal karena Teks satu memang membahas manfaat jalan kaki. Tapi teks hanya menyarankannya untuk rumah yang dekat, bukan untuk semua siswa.",
+      "narasi": "Pendapat Bimo terdengar masuk akal karena Teks satu memang membahas manfaat jalan kaki."
+     },
+     {
+      "narasi": "Tapi teks hanya menyarankannya untuk rumah yang dekat, bukan untuk semua siswa.",
       "tulis": [
        {
         "teks": "✗ teks memuji jalan kaki → semua siswa",
@@ -310,7 +327,10 @@
     "narasi": "Jadi jawabannya: sesuai, sesuai, tidak sesuai.",
     "butir": [
      {
-      "narasi": "Konsepnya menilai kesesuaian pendapat dengan isi dua teks. Tipsnya, cocokkan pendapat dengan kedua teks, dan waspadai kata yang terlalu mutlak seperti semua.",
+      "narasi": "Konsepnya menilai kesesuaian pendapat dengan isi dua teks."
+     },
+     {
+      "narasi": "Tipsnya, cocokkan pendapat dengan kedua teks, dan waspadai kata yang terlalu mutlak seperti semua.",
       "tulis": [
        {
         "teks": "Jawaban: S · S · TS",

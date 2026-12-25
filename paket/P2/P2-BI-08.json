@@ -232,7 +232,13 @@
       ]
      },
      {
-      "narasi": "Teks satu menyebut siswa tidak membutuhkan bahan bakar. Teks dua menyebut sepeda tidak memerlukan bahan bakar. Kata yang dipakai berbeda, tapi maknanya sama.",
+      "narasi": "Teks satu menyebut siswa tidak membutuhkan bahan bakar. Teks dua menyebut sepeda tidak memerlukan bahan bakar.",
+      "tulis": [
+       {
+        "teks": "membutuhkan = memerlukan (sama makna)",
+        "warna": "hijau"
+       }
+      ],
       "tanda": [
        {
         "kutip": "siswa tidak membutuhkan bahan bakar atau tempat parkir",
@@ -244,13 +250,10 @@
         "alat": "stabilo",
         "label": "TEKS 2"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "membutuhkan = memerlukan (sama makna)",
-        "warna": "hijau"
-       }
       ]
+     },
+     {
+      "narasi": "Kata yang dipakai berbeda, tapi maknanya sama."
      },
      {
       "narasi": "Kedua teks mendukung. Jadi pernyataan tiga: benar.",
@@ -272,12 +275,17 @@
     "narasi": "Pernyataan satu paling menjebak.",
     "butir": [
      {
-      "narasi": "Kedua teks sama-sama menyebut waktu sekitar lima belas menit. Tapi jaraknya berbeda jauh, karena bersepeda menempuh jarak lebih panjang dalam waktu yang sama.",
+      "narasi": "Kedua teks sama-sama menyebut waktu sekitar lima belas menit.",
       "tulis": [
        {
         "teks": "✗ sama-sama 15 menit → jarak sama",
         "warna": "merah"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Tapi jaraknya berbeda jauh, karena bersepeda menempuh jarak lebih panjang dalam waktu yang sama.",
+      "tulis": [
        {
         "teks": "✓ cek jaraknya: 1 km vs 3 km",
         "warna": "hijau"

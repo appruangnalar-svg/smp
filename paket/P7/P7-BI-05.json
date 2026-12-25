@@ -1,0 +1,309 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-05",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 5,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Hubungan sebab dan akibat",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Membuat Telur Asin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Membuat Telur Asin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Telur asin sering menjadi lauk untuk nasi hangat. Makanan ini dapat dibuat sendiri di rumah dengan bahan yang mudah ditemukan. Siapkan sepuluh butir telur bebek, 500 gram garam, 1,5 liter air, amplas halus, stoples kaca, dan kantong plastik bersih."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertama, pilih telur yang masih segar dan tidak retak. Caranya, masukkan telur ke dalam air. Telur segar akan tenggelam, sedangkan telur yang sudah lama akan mengapung. Kedua, cuci telur, lalu gosok cangkangnya perlahan dengan amplas halus. Langkah ini membuka pori-pori cangkang sehingga garam lebih mudah meresap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketiga, rebus air, lalu masukkan garam sambil diaduk sampai larut. Tunggu sampai larutan itu benar-benar dingin. Larutan yang masih panas dapat membuat cangkang telur retak. Keempat, susun telur di dalam stoples dan tuangkan larutan garam sampai semua telur terendam. Letakkan kantong plastik berisi air di atas telur agar telur tidak mengapung. Kelima, tutup stoples dan simpan di tempat yang teduh. Tulis tanggal mulai perendaman pada stoples agar kamu tidak lupa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lama perendaman memengaruhi rasa telur. Perhatikan tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 280' font-family='Arial, Helvetica, sans-serif'><g id='tabel'><rect x='0' y='0' width='430' height='70' fill='#B45309'/><text x='215' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Lama perendaman</text><rect x='430' y='0' width='470' height='70' fill='#B45309'/><text x='665' y='45' text-anchor='middle' font-size='28' font-weight='700' fill='#ffffff'>Rasa telur</text><g id='r7'><g id='r7-1'><rect x='0' y='70' width='430' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='215' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>7 hari</text></g><g id='r7-2'><rect x='430' y='70' width='470' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='665' y='115' text-anchor='middle' font-size='28' fill='#0F172A'>sedikit asin</text></g></g><g id='r10'><g id='r10-1'><rect x='0' y='140' width='430' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='215' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>10 hari</text></g><g id='r10-2'><rect x='430' y='140' width='470' height='70' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><text x='665' y='185' text-anchor='middle' font-size='28' fill='#0F172A'>asin sedang</text></g></g><g id='r14'><g id='r14-1'><rect x='0' y='210' width='430' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='215' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>14 hari</text></g><g id='r14-2'><rect x='430' y='210' width='470' height='70' fill='#FFF7ED' stroke='#94A3B8' stroke-width='2'/><text x='665' y='255' text-anchor='middle' font-size='28' fill='#0F172A'>sangat asin</text></g></g></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keenam, keluarkan telur, cuci bersih, lalu rebus dengan api kecil sampai matang. Jangan memakan telur asin yang masih mentah. Buang telur yang berbau busuk. Telur asin mengandung banyak garam, jadi makanlah secukupnya."
+   }
+  ],
+  "pertanyaan": "Mengapa cangkang telur digosok dengan amplas halus?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Supaya telur terlihat lebih mengilap."
+   },
+   {
+    "huruf": "B",
+    "teks": "Agar telur tidak mengapung saat direndam."
+   },
+   {
+    "huruf": "C",
+    "teks": "Supaya cangkang menjadi lebih kuat ketika direbus."
+   },
+   {
+    "huruf": "D",
+    "teks": "Agar pori-pori cangkang terbuka dan garam lebih mudah meresap."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sebabnya",
+    "langkah": "Pahami",
+    "ringkas": "Kata “sehingga”",
+    "narasi": "Kita cari kalimat tentang amplas.",
+    "butir": [
+     {
+      "narasi": "Cangkang telur digosok dengan amplas halus pada langkah kedua.",
+      "tanda": [
+       {
+        "kutip": "gosok cangkangnya perlahan dengan amplas halus",
+        "alat": "stabilo",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya ada di kalimat berikutnya. Pori-pori cangkang terbuka, sehingga garam lebih mudah meresap.",
+      "tanda": [
+       {
+        "kutip": "membuka pori-pori cangkang sehingga garam lebih mudah meresap",
+        "alat": "stabilo",
+        "label": "ALASAN"
+       }
+      ],
+      "tulis": [
+       "digosok → pori terbuka → garam meresap"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: lebih mengilap",
+    "langkah": "A",
+    "ringkas": "Tidak ada di teks",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah tujuannya supaya telur mengilap?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks tidak menyebut soal mengilap. Yang disebut adalah pori-pori cangkang."
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak disebut di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: tidak mengapung",
+    "langkah": "B",
+    "ringkas": "Itu fungsi kantong air",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah tujuannya supaya telur tidak mengapung?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukan. Yang menahan telur agar tidak mengapung adalah kantong plastik berisi air.",
+      "tanda": [
+       {
+        "kutip": "Letakkan kantong plastik berisi air di atas telur agar telur tidak mengapung.",
+        "alat": "stabilo",
+        "label": "ALASAN LAIN"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya tertukar. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "itu fungsi kantong air"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: lebih kuat",
+    "langkah": "C",
+    "ringkas": "Justru menipis",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah tujuannya supaya cangkang lebih kuat?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Menggosok cangkang membuka pori-porinya, bukan menguatkannya."
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "pori dibuka, bukan dikuatkan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: garam meresap",
+    "langkah": "D",
+    "ringkas": "Sesuai kalimatnya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah tujuannya supaya garam lebih mudah meresap?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Ini sama dengan alasan yang kita temukan tadi.",
+      "tanda": [
+       {
+        "kutip": "garam lebih mudah meresap",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "pori terbuka, garam meresap"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Alasan langkah lain",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Opsi B adalah alasan yang benar, tetapi untuk langkah yang berbeda. Cocokkan sebab dengan langkahnya.",
+      "tulis": [
+       {
+        "teks": "✗ amplas → agar tidak mengapung",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ amplas → agar garam meresap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "D",
+    "narasi": "Jadi jawabannya D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya hubungan sebab dan akibat. Tipsnya, baca kalimat di dekat kata sehingga dan agar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D",
+        "warna": "biru"
+       },
+       "Konsep: hubungan sebab dan akibat",
+       {
+        "teks": "Tips: cari kata sehingga, agar, karena",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

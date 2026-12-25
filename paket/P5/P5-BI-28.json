@@ -1,0 +1,478 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-28",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 28,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Mengidentifikasi perubahan pada unsur intrinsik (pemahaman tokoh) dalam teks",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Amplop Merah Akong",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Amplop Merah Akong"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi hari pertama Imlek di Singkawang terasa ramai. Aroma jeruk dan dupa memenuhi ruangan. Lampion merah bergoyang di depan rumah Akong. Mei Lin duduk di ruang tamu sambil memandang meja. Di sana ada sepiring kue keranjang dan setumpuk amplop merah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Akong, angpau Mei Lin yang mana?\" tanyanya tidak sabar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Yang paling atas, Cucuku,\" jawab Akong sambil tersenyum."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mei Lin membuka amplop itu. Isinya hanya selembar uang kecil. Ia mendengus kecewa karena sudah berharap bisa membeli sepatu baru."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 500\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"g1-latar\" x=\"0\" y=\"0\" width=\"900\" height=\"500\" fill=\"#fff4dc\"/><rect x=\"0\" y=\"440\" width=\"900\" height=\"60\" fill=\"#e6cfa6\"/><text x=\"20\" y=\"42\" font-size=\"30\" font-weight=\"bold\" fill=\"#333333\">Ilustrasi 1</text><rect id=\"g1-meja\" x=\"420\" y=\"300\" width=\"460\" height=\"26\" fill=\"#8a5a33\"/><rect x=\"440\" y=\"326\" width=\"18\" height=\"114\" fill=\"#6e4526\"/><rect x=\"842\" y=\"326\" width=\"18\" height=\"114\" fill=\"#6e4526\"/><g id=\"g1-kue-keranjang\"><ellipse cx=\"540\" cy=\"296\" rx=\"80\" ry=\"12\" fill=\"#f2f2f2\" stroke=\"#999999\" stroke-width=\"2\"/><rect x=\"500\" y=\"262\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#8b4a2b\"/><rect x=\"510\" y=\"232\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#a65a32\"/></g><text x=\"440\" y=\"205\" font-size=\"26\" fill=\"#333333\">kue keranjang</text><g id=\"g1-tumpukan-amplop\"><rect x=\"715\" y=\"264\" width=\"76\" height=\"36\" fill=\"#d62828\"/><rect x=\"722\" y=\"244\" width=\"76\" height=\"36\" fill=\"#c41f1f\"/><rect x=\"729\" y=\"224\" width=\"76\" height=\"36\" fill=\"#d62828\"/><rect x=\"755\" y=\"236\" width=\"24\" height=\"10\" fill=\"#f2c230\"/></g><text x=\"690\" y=\"205\" font-size=\"26\" fill=\"#333333\">amplop merah</text><g id=\"g1-mei-lin\"><rect x=\"170\" y=\"222\" width=\"80\" height=\"140\" rx=\"18\" fill=\"#3b6fb6\"/><rect x=\"178\" y=\"362\" width=\"26\" height=\"78\" fill=\"#333333\"/><rect x=\"216\" y=\"362\" width=\"26\" height=\"78\" fill=\"#333333\"/><circle cx=\"210\" cy=\"165\" r=\"52\" fill=\"#2b2b2b\"/><circle cx=\"210\" cy=\"175\" r=\"45\" fill=\"#f3c9a0\"/><g id=\"g1-wajah-cemberut\"><circle cx=\"195\" cy=\"170\" r=\"4\" fill=\"#222222\"/><circle cx=\"225\" cy=\"170\" r=\"4\" fill=\"#222222\"/><path d=\"M190 203 Q210 187 230 203\" fill=\"none\" stroke=\"#222222\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><line x1=\"250\" y1=\"250\" x2=\"312\" y2=\"292\" stroke=\"#f3c9a0\" stroke-width=\"16\" stroke-linecap=\"round\"/><g id=\"g1-amplop-terbuka\"><rect x=\"300\" y=\"272\" width=\"64\" height=\"84\" fill=\"#d62828\"/><rect x=\"310\" y=\"258\" width=\"44\" height=\"30\" fill=\"#bfe3b4\" stroke=\"#6a9a5f\" stroke-width=\"2\"/></g></g><text x=\"150\" y=\"480\" font-size=\"26\" fill=\"#333333\">Mei Lin</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Cuma segini?\" bisiknya kepada Ibu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu menggeleng pelan. \"Perhatikan Akong dulu,\" katanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tak lama kemudian, Aping datang bersama ibunya. Baju Aping sudah kekecilan. Ia tampak malu-malu. Akong mengambil sebuah amplop dari tumpukan dan menyerahkannya kepada anak itu. \"Semoga sehat dan pintar, ya,\" ucap Akong. Mata ibu Aping berkaca-kaca."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu berbisik bahwa Akong menyiapkan amplop untuk semua anak di gang itu. Uangnya disisihkan dari uang pensiun selama berbulan-bulan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mei Lin terdiam. Ia menatap amplopnya sendiri dan menemukan tulisan tangan Akong di dalamnya, \"Rajin belajar, ya.\" Pipinya memanas. \"Akong, maaf tadi Mei Lin mengeluh,\" katanya pelan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Akong tertawa kecil. \"Angpau itu doa, bukan hanya uang.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mei Lin mengambil satu amplop merah kosong dari meja. Wajahnya kini cerah. Ia memasukkan sebagian uangnya, lalu berlari ke teras tempat Aping bermain dan memberikan amplop itu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 500\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"g2-latar\" x=\"0\" y=\"0\" width=\"900\" height=\"500\" fill=\"#e9f4ff\"/><rect x=\"0\" y=\"440\" width=\"900\" height=\"60\" fill=\"#d9c8a5\"/><text x=\"20\" y=\"42\" font-size=\"30\" font-weight=\"bold\" fill=\"#333333\">Ilustrasi 2</text><rect id=\"g2-pintu\" x=\"730\" y=\"140\" width=\"140\" height=\"300\" fill=\"#a0522d\"/><line x1=\"450\" y1=\"0\" x2=\"450\" y2=\"55\" stroke=\"#555555\" stroke-width=\"3\"/><g id=\"g2-lampion\"><rect x=\"430\" y=\"55\" width=\"40\" height=\"10\" fill=\"#f2c230\"/><ellipse cx=\"450\" cy=\"105\" rx=\"42\" ry=\"46\" fill=\"#d62828\"/><rect x=\"430\" y=\"146\" width=\"40\" height=\"10\" fill=\"#f2c230\"/><line x1=\"450\" y1=\"156\" x2=\"450\" y2=\"185\" stroke=\"#f2c230\" stroke-width=\"4\"/></g><line x1=\"800\" y1=\"0\" x2=\"800\" y2=\"55\" stroke=\"#555555\" stroke-width=\"3\"/><g id=\"g2-lampion-kanan\"><rect x=\"780\" y=\"55\" width=\"40\" height=\"10\" fill=\"#f2c230\"/><ellipse cx=\"800\" cy=\"105\" rx=\"42\" ry=\"46\" fill=\"#d62828\"/><rect x=\"780\" y=\"146\" width=\"40\" height=\"10\" fill=\"#f2c230\"/></g><g id=\"g2-mei-lin\"><rect x=\"200\" y=\"252\" width=\"80\" height=\"140\" rx=\"18\" fill=\"#3b6fb6\"/><rect x=\"208\" y=\"392\" width=\"26\" height=\"48\" fill=\"#333333\"/><rect x=\"246\" y=\"392\" width=\"26\" height=\"48\" fill=\"#333333\"/><circle cx=\"240\" cy=\"195\" r=\"52\" fill=\"#2b2b2b\"/><circle cx=\"240\" cy=\"205\" r=\"45\" fill=\"#f3c9a0\"/><circle cx=\"225\" cy=\"200\" r=\"4\" fill=\"#222222\"/><circle cx=\"255\" cy=\"200\" r=\"4\" fill=\"#222222\"/><path d=\"M222 220 Q240 238 258 220\" fill=\"none\" stroke=\"#222222\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"282\" x2=\"425\" y2=\"318\" stroke=\"#f3c9a0\" stroke-width=\"16\" stroke-linecap=\"round\"/></g><g id=\"g2-aping\"><rect x=\"572\" y=\"308\" width=\"56\" height=\"84\" rx=\"12\" fill=\"#e0a030\"/><rect x=\"578\" y=\"392\" width=\"18\" height=\"48\" fill=\"#333333\"/><rect x=\"604\" y=\"392\" width=\"18\" height=\"48\" fill=\"#333333\"/><circle cx=\"600\" cy=\"262\" r=\"36\" fill=\"#2b2b2b\"/><circle cx=\"600\" cy=\"272\" r=\"34\" fill=\"#f3c9a0\"/><circle cx=\"590\" cy=\"268\" r=\"3\" fill=\"#222222\"/><circle cx=\"610\" cy=\"268\" r=\"3\" fill=\"#222222\"/><path d=\"M590 284 Q600 295 610 284\" fill=\"none\" stroke=\"#222222\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"576\" y1=\"336\" x2=\"470\" y2=\"326\" stroke=\"#f3c9a0\" stroke-width=\"14\" stroke-linecap=\"round\"/></g><g id=\"g2-amplop-kecil\"><rect x=\"420\" y=\"296\" width=\"50\" height=\"64\" fill=\"#d62828\"/><circle cx=\"445\" cy=\"318\" r=\"8\" fill=\"#f2c230\"/></g><text x=\"180\" y=\"480\" font-size=\"26\" fill=\"#333333\">Mei Lin</text><text x=\"560\" y=\"480\" font-size=\"26\" fill=\"#333333\">Aping</text></svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Bagaimana perubahan sikap Mei Lin dari awal sampai akhir cerita?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Dari kecewa dan mengeluh menjadi menyesal dan mau berbagi."
+   },
+   {
+    "huruf": "B",
+    "teks": "Dari gembira menjadi marah kepada Akong karena hadiahnya sedikit."
+   },
+   {
+    "huruf": "C",
+    "teks": "Dari malu menjadi bangga atas hadiah yang diterimanya."
+   },
+   {
+    "huruf": "D",
+    "teks": "Dari acuh tak acuh menjadi takut kepada Ibu."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu cerita dan pertanyaannya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sikap awal dan akhir",
+    "langkah": "Pahami",
+    "ringkas": "Sikap Mei Lin berubah",
+    "narasi": "Kita lihat dulu apa yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Soal ini bertanya tentang perubahan sikap Mei Lin dari awal sampai akhir cerita.",
+      "tulis": [
+       "Cari: sikap awal → pemicu → sikap akhir"
+      ]
+     },
+     {
+      "narasi": "Jadi kita cari sikap awalnya, pemicunya, lalu sikap akhirnya."
+     },
+     {
+      "narasi": "Di awal, Mei Lin kecewa karena isi amplopnya kecil. Ia sudah berharap bisa membeli sepatu baru.",
+      "tanda": [
+       {
+        "kutip": "Ia mendengus kecewa karena sudah berharap bisa membeli sepatu baru.",
+        "alat": "stabilo",
+        "label": "SIKAP AWAL"
+       },
+       {
+        "kutip": "kecewa",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "Awal: kecewa dan mengeluh"
+      ]
+     },
+     {
+      "narasi": "Perubahan terjadi setelah ia tahu uang Akong disisihkan berbulan-bulan untuk semua anak di gang.",
+      "tanda": [
+       {
+        "kutip": "disisihkan dari uang pensiun selama berbulan-bulan",
+        "alat": "stabilo",
+        "label": "PEMICU"
+       }
+      ],
+      "tulis": [
+       "Pemicu: kerja keras dan kebaikan Akong"
+      ]
+     },
+     {
+      "narasi": "Di akhir, Mei Lin meminta maaf dan memberikan sebagian uangnya kepada Aping.",
+      "tanda": [
+       {
+        "kutip": "maaf tadi Mei Lin mengeluh",
+        "alat": "stabilo",
+        "label": "MENYESAL"
+       },
+       {
+        "kutip": "memasukkan sebagian uangnya",
+        "alat": "stabilo",
+        "label": "BERBAGI"
+       }
+      ],
+      "tulis": [
+       "Akhir: menyesal dan mau berbagi"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Awal dan akhir cocok",
+    "narasi": "Kita cek opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: sikap awal Mei Lin kecewa dan mengeluh, sikap akhirnya menyesal dan mau berbagi. Kita cek keduanya.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: awal cocok? akhir cocok?"
+      ]
+     },
+     {
+      "narasi": "Di awal, Mei Lin mendengus kecewa dan bertanya cuma segini. Itu cocok dengan kecewa dan mengeluh.",
+      "tanda": [
+       {
+        "kutip": "Cuma segini?",
+        "alat": "stabilo",
+        "label": "MENGELUH"
+       }
+      ],
+      "tulis": [
+       "Awal ✓ kecewa, mengeluh"
+      ]
+     },
+     {
+      "narasi": "Di akhir, ia meminta maaf dan berbagi uang. Itu cocok dengan menyesal dan mau berbagi. Opsi A benar.",
+      "tanda": [
+       {
+        "kutip": "maaf tadi Mei Lin mengeluh",
+        "alat": "stabilo",
+        "label": "MENYESAL"
+       },
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "awal dan akhir cocok"
+       }
+      ],
+      "tulis": [
+       "Akhir ✓ menyesal, berbagi",
+       {
+        "label": "Jadi",
+        "teks": "opsi A → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Gembira dan marah?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Mei Lin awalnya gembira, lalu marah kepada Akong. Kita cek apakah itu ada di cerita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: gembira? marah?"
+      ]
+     },
+     {
+      "narasi": "Di awal Mei Lin tidak gembira, ia kecewa. Di akhir ia justru meminta maaf kepada Akong, bukan marah.",
+      "tanda": [
+       {
+        "kutip": "Ia mendengus kecewa",
+        "alat": "stabilo",
+        "label": "BUKAN GEMBIRA"
+       },
+       {
+        "kutip": "maaf tadi Mei Lin mengeluh",
+        "alat": "stabilo",
+        "label": "BUKAN MARAH"
+       }
+      ],
+      "tulis": [
+       "Awal ✗ gembira",
+       "Akhir ✗ marah"
+      ]
+     },
+     {
+      "narasi": "Opsi B bertentangan dengan cerita, jadi salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "bertentangan dengan teks"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi B → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Malu muncul di tengah",
+    "narasi": "Lanjut ke opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Mei Lin awalnya malu, lalu bangga atas hadiahnya. Kita cek urutannya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: awal malu? akhir bangga?"
+      ]
+     },
+     {
+      "narasi": "Mei Lin memang malu, tetapi itu terjadi di tengah cerita. Pipinya memanas setelah ia membaca tulisan Akong.",
+      "tanda": [
+       {
+        "kutip": "Pipinya memanas.",
+        "alat": "stabilo",
+        "label": "TENGAH CERITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Di awal ia kecewa, bukan malu.",
+      "tulis": [
+       "Malu = tengah cerita, bukan awal"
+      ]
+     },
+     {
+      "narasi": "Di akhir ia juga tidak membanggakan hadiah, tetapi berbagi. Urutan pada opsi C tertukar, jadi salah.",
+      "tanda": [
+       {
+        "kutip": "berlari ke teras tempat Aping bermain",
+        "alat": "stabilo",
+        "label": "BERBAGI"
+       },
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "urutan tertukar"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi C → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Takut pada Ibu?",
+    "narasi": "Terakhir opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: Mei Lin awalnya acuh tak acuh, lalu takut kepada Ibu. Kita cek bukti di cerita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ],
+      "tulis": [
+       "Cek: acuh? takut Ibu?"
+      ]
+     },
+     {
+      "narasi": "Di awal Mei Lin justru berharap banyak karena ingin membeli sepatu. Ibu hanya menyuruhnya memperhatikan Akong, dengan tenang.",
+      "tanda": [
+       {
+        "kutip": "berharap bisa membeli sepatu baru",
+        "alat": "stabilo",
+        "label": "BERHARAP"
+       },
+       {
+        "kutip": "Perhatikan Akong dulu",
+        "alat": "stabilo",
+        "label": "IBU TENANG"
+       }
+      ],
+      "tulis": [
+       "Awal ✗ acuh",
+       "Ibu ✗ menakutkan"
+      ]
+     },
+     {
+      "narasi": "Tidak ada bagian yang menunjukkan Mei Lin takut kepada Ibu. Opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "opsi D → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cocokkan awal dan akhir",
+    "narasi": "Ada satu jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Opsi C memakai kata malu, yang memang ada di cerita."
+     },
+     {
+      "narasi": "Tetapi letaknya di tengah, bukan di awal, dan akhirnya tidak cocok.",
+      "tulis": [
+       {
+        "teks": "✗ awal malu → akhir bangga",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ awal kecewa → akhir menyesal, berbagi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Cara amannya, cocokkan sikap awal dan sikap akhir sekaligus. Jangan memilih opsi yang cocok di satu bagian saja.",
+      "tulis": [
+       "Awal DAN akhir harus cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kecewa → menyesal, berbagi",
+    "narasi": "Jadi jawabannya A.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan sikap tokoh. Tipsnya, tandai sikap awal, cari pemicu di tengah, lalu tandai sikap akhir.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A",
+        "warna": "biru"
+       },
+       "Konsep: perubahan sikap tokoh",
+       {
+        "teks": "Tips: awal → pemicu → akhir",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

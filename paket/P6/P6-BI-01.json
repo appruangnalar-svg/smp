@@ -1,0 +1,241 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-01",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "subelemen": "Mengidentifikasi makna penggunaan istilah bidang tertentu dalam teks",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C",
+  "D"
+ ],
+ "judul": "Printer 3D untuk Kaki Palsu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Printer 3D untuk Kaki Palsu"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#FFF7ED\"/><rect x=\"150\" y=\"40\" width=\"14\" height=\"230\" fill=\"#475569\"/><rect x=\"436\" y=\"40\" width=\"14\" height=\"230\" fill=\"#475569\"/><rect x=\"150\" y=\"40\" width=\"300\" height=\"14\" fill=\"#475569\"/><rect x=\"230\" y=\"54\" width=\"140\" height=\"22\" rx=\"6\" fill=\"#F97316\"/><rect x=\"291\" y=\"76\" width=\"18\" height=\"34\" fill=\"#334155\"/><polygon points=\"291,110 309,110 300,128\" fill=\"#334155\"/><rect x=\"190\" y=\"258\" width=\"220\" height=\"14\" fill=\"#94A3B8\"/><rect x=\"250\" y=\"226\" width=\"100\" height=\"32\" fill=\"#FDBA74\" stroke=\"#C2410C\" stroke-width=\"2\"/><rect x=\"262\" y=\"196\" width=\"76\" height=\"30\" fill=\"#FDBA74\" stroke=\"#C2410C\" stroke-width=\"2\"/><rect x=\"274\" y=\"166\" width=\"52\" height=\"30\" fill=\"#FDBA74\" stroke=\"#C2410C\" stroke-width=\"2\"/><text x=\"300\" y=\"322\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#431407\">Printer mencetak lapis demi lapis</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di Yogyakarta, sekelompok mahasiswa dan dokter membuat kaki palsu dengan printer 3D. Kaki palsu itu ditujukan bagi warga yang kehilangan sebagian tungkainya. Banyak dari mereka sulit membeli produk buatan pabrik yang harganya mahal. Pembuatan dengan printer 3D lebih cepat dan dapat disesuaikan dengan bentuk tubuh pemakai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Proses ini memakai beberapa istilah penting. Pertama, soket, yaitu bagian kaki palsu yang membungkus sisa tungkai. Kedua, filamen, yaitu benang plastik yang dilelehkan printer, bahan baku pencetakan, atau bahan penyusun objek lapis demi lapis. Ketiga, pemindai, yaitu alat yang merekam bentuk sisa tungkai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teknologi cetak tiga dimensi sudah dikenal sejak tahun 1980-an. Kini alat itu semakin murah dan mudah dipakai di berbagai bidang, termasuk kesehatan. Sekolah, bengkel, dan rumah sakit pun mulai memanfaatkannya untuk membuat berbagai perangkat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pembuatan kaki palsu berlangsung dalam beberapa tahap. Mula-mula, petugas memindai sisa tungkai pasien. Kemudian, mahasiswa membuat desain digital kaki palsu di komputer. Setelah itu, printer mencetak soket lapis demi lapis. Terakhir, dokter mencoba soket itu pada pasien. Biaya pembuatan dapat ditekan karena bahan cetaknya murah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hasil cetakan ringan dan dapat diubah bentuknya bila kurang pas. Kaki palsu cetak juga mudah diperbaiki karena desainnya tersimpan di komputer. Dengan begitu, pemakai merasa lebih nyaman saat berjalan. Para pembuatnya berharap teknologi ini dapat menjangkau lebih banyak warga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Pasien: orang yang menerima perawatan dari dokter."
+   }
+  ],
+  "pertanyaan": "Apa yang dimaksud dengan istilah filamen pada teks tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Benang plastik yang dilelehkan printer."
+   },
+   {
+    "huruf": "B",
+    "teks": "Bagian kaki palsu yang membungkus sisa tungkai."
+   },
+   {
+    "huruf": "C",
+    "teks": "Bahan baku pencetakan."
+   },
+   {
+    "huruf": "D",
+    "teks": "Bahan penyusun objek lapis demi lapis."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari istilahnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari kata 'yaitu'",
+    "narasi": "Kita cari dulu di mana istilah filamen dijelaskan.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya arti istilah filamen.",
+      "tanda": [
+       {
+        "kutip": "istilah filamen pada teks tersebut",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Penulis menjelaskan istilah dengan kata yaitu."
+     },
+     {
+      "narasi": "Ini kalimatnya: filamen, yaitu benang plastik yang dilelehkan printer, bahan baku pencetakan, atau bahan penyusun objek lapis demi lapis.",
+      "tulis": [
+       {
+        "teks": "filamen = benang plastik / bahan baku / bahan penyusun",
+        "warna": "biru"
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "filamen, yaitu benang plastik yang dilelehkan printer, bahan baku pencetakan, atau bahan penyusun objek lapis demi lapis",
+        "alat": "stabilo",
+        "label": "ARTI FILAMEN"
+       }
+      ]
+     },
+     {
+      "narasi": "Di paragraf yang sama ada dua istilah lain yang juga dijelaskan. Jangan sampai tertukar.",
+      "tanda": [
+       {
+        "kutip": "soket, yaitu bagian kaki palsu yang membungkus sisa tungkai",
+        "alat": "garis",
+        "label": "ISTILAH LAIN"
+       },
+       {
+        "kutip": "pemindai, yaitu alat yang merekam bentuk sisa tungkai",
+        "alat": "garis",
+        "label": "ISTILAH LAIN"
+       }
+      ],
+      "tulis": [
+       "soket = bagian yang membungkus tungkai",
+       "pemindai = alat perekam bentuk"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Istilah mana punya siapa?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, benang plastik yang dilelehkan printer. Ini tertulis sebagai arti filamen.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "arti filamen"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, bagian kaki palsu yang membungkus sisa tungkai. Ini arti soket, bukan filamen.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "arti soket"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, bahan baku pencetakan. Ini juga tertulis sebagai arti filamen.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "arti filamen"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, bahan penyusun objek lapis demi lapis. Ini juga tertulis sebagai arti filamen.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "arti filamen"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tiga istilah berdekatan",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Tiga istilah dijelaskan berurutan dalam satu paragraf, sehingga artinya mudah tertukar. Satu istilah juga punya tiga arti yang sama benar.",
+      "tulis": [
+       {
+        "teks": "✗ ambil arti dari kalimat sebelah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari kalimat yang memuat filamen",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kata 'yaitu' = penjelasan",
+    "narasi": "Jadi jawabannya opsi A, opsi C, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya memahami istilah dalam teks. Tipsnya, cari kata penanda penjelasan seperti yaitu, adalah, atau artinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, C, dan D",
+        "warna": "biru"
+       },
+       "Konsep: makna istilah dalam teks",
+       {
+        "teks": "Tips: cari kata 'yaitu', 'adalah'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

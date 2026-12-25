@@ -1,0 +1,556 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-11",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Tas dan Dompet Anyaman Dina",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tas dan Dompet Anyaman Dina"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dina tinggal di Lampung. Ia membuat tas dan dompet anyaman dari daun pandan dan tali. Bahan untuk satu buah barang tertera pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 330\"><rect width=\"900\" height=\"330\" rx=\"16\" fill=\"#ffffff\"/><text x=\"450\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#334155\">Bahan untuk satu buah</text><g id=\"kol-bahan\"><rect x=\"40\" y=\"64\" width=\"340\" height=\"70\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"210\" y=\"109\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" font-weight=\"bold\" fill=\"#1f2937\">Bahan</text></g><g id=\"kol-tas\"><rect x=\"380\" y=\"64\" width=\"240\" height=\"70\" fill=\"#fde68a\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"500\" y=\"109\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" font-weight=\"bold\" fill=\"#1f2937\">Tas</text></g><g id=\"kol-dompet\"><rect x=\"620\" y=\"64\" width=\"240\" height=\"70\" fill=\"#bbf7d0\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"740\" y=\"109\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" font-weight=\"bold\" fill=\"#1f2937\">Dompet</text></g><g id=\"baris-pandan\"><rect x=\"40\" y=\"134\" width=\"340\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"210\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">Daun pandan (lembar)</text></g><g id=\"sel-tas-pandan\"><rect x=\"380\" y=\"134\" width=\"240\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"500\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">6</text></g><g id=\"sel-dompet-pandan\"><rect x=\"620\" y=\"134\" width=\"240\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"740\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">2</text></g><g id=\"baris-tali\"><rect x=\"40\" y=\"214\" width=\"340\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"210\" y=\"264\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">Tali (meter)</text></g><g id=\"sel-tas-tali\"><rect x=\"380\" y=\"214\" width=\"240\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"500\" y=\"264\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">4</text></g><g id=\"sel-dompet-tali\"><rect x=\"620\" y=\"214\" width=\"240\" height=\"80\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"740\" y=\"264\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"30\" fill=\"#1f2937\">1</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dina memiliki 46 lembar daun pandan dan 28 meter tali. Semua bahan itu habis terpakai untuk membuat tas dan dompet."
+   }
+  ],
+  "pertanyaan": "Banyak tas yang dibuat Dina adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5 buah"
+   },
+   {
+    "huruf": "B",
+    "teks": "6 buah"
+   },
+   {
+    "huruf": "C",
+    "teks": "8 buah"
+   },
+   {
+    "huruf": "D",
+    "teks": "13 buah"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Bahan Dina",
+    "langkah": "Pahami",
+    "ringkas": "Tabel dan dua persediaan",
+    "narasi": "Kita cari informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Dina membuat dua barang, yaitu tas dan dompet. Tabel menunjukkan bahan untuk satu buah.",
+      "tanda": [
+       {
+        "svg": "kol-tas",
+        "alat": "sorot",
+        "label": "TAS"
+       },
+       {
+        "svg": "kol-dompet",
+        "alat": "sorot",
+        "label": "DOMPET"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu tas memakai enam lembar daun pandan dan empat meter tali.",
+      "tanda": [
+       {
+        "svg": "sel-tas-pandan",
+        "alat": "stabilo",
+        "label": "BAHAN TAS"
+       },
+       {
+        "svg": "sel-tas-tali",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu dompet memakai dua lembar daun pandan dan satu meter tali.",
+      "tanda": [
+       {
+        "svg": "sel-dompet-pandan",
+        "alat": "stabilo",
+        "label": "BAHAN DOMPET"
+       },
+       {
+        "svg": "sel-dompet-tali",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Persediaan Dina empat puluh enam lembar daun pandan dan dua puluh delapan meter tali.",
+      "tanda": [
+       {
+        "kutip": "46 lembar daun pandan",
+        "alat": "stabilo",
+        "label": "PERSEDIAAN"
+       },
+       {
+        "kutip": "28 meter tali",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua bahan habis terpakai. Artinya, kedua persediaan dipakai tepat sampai nol.",
+      "tanda": [
+       {
+        "kutip": "habis terpakai",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah banyak tas, bukan banyak dompet.",
+      "tanda": [
+       {
+        "kutip": "Banyak tas yang dibuat Dina",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari banyak tas",
+    "langkah": "Hitung",
+    "ringkas": "Samakan dulu bahan dompet",
+    "narasi": "Kita pakai cara menyamakan bahan dompet.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Persediaan daun pandan dan tali.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "pandan = 46 ; tali = 28",
+        "dari": [
+         {
+          "angka": "46",
+          "kutip": "46 lembar daun pandan"
+         },
+         {
+          "angka": "28",
+          "kutip": "28 meter tali"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "46",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "28",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bahan satu tas, yaitu enam lembar pandan dan empat meter tali.",
+      "tulis": [
+       {
+        "teks": "tas: pandan 6 ; tali 4",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "sel-tas-pandan"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-tas-tali"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya, ada berapa tas?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "tas = … buah ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Kita lipat duakan persediaan tali, jadi dua kali dua puluh delapan sama dengan lima puluh enam.",
+      "tulis": [
+       {
+        "label": "① Tali ×2",
+        "teks": "2 × 28 = 56",
+        "dari": [
+         {
+          "angka": "28",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "56",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dengan begitu, dompet memakai dua meter tali, sama dengan dua lembar pandannya."
+     },
+     {
+      "narasi": "Langkah dua. Tali satu tas juga dilipat duakan. Empat meter menjadi delapan meter.",
+      "tulis": [
+       {
+        "label": "② Tas ×2",
+        "teks": "2 × 4 = 8",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Sekarang tas memakai delapan meter tali, tetapi hanya enam lembar pandan. Selisih satu tas adalah dua.",
+      "tulis": [
+       {
+        "label": "③ Selisih tas",
+        "teks": "8 − 6 = 2",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Total tali yang sudah dilipat duakan adalah lima puluh enam, sedangkan pandan empat puluh enam. Selisih totalnya sepuluh.",
+      "tulis": [
+       {
+        "label": "④ Selisih total",
+        "teks": "56 − 46 = 10",
+        "dari": [
+         {
+          "angka": "56",
+          "hasil": "h1"
+         },
+         {
+          "angka": "46",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih total ini hanya berasal dari tas, sebab dompet tidak menimbulkan selisih."
+     },
+     {
+      "narasi": "Langkah lima, sepuluh dibagi dua sama dengan lima tas.",
+      "tulis": [
+       {
+        "label": "⑤ Banyak tas",
+        "teks": "10 : 2 = 5",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "h4"
+         },
+         {
+          "angka": "2",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, Dina membuat lima buah tas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "warna": "hijau",
+        "teks": "tas = 5 buah",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kaitkan ke SPLDV",
+    "langkah": "Hitung",
+    "ringkas": "Ini disebut SPLDV",
+    "narasi": "Cara nalar tadi bisa dikaitkan dengan pelajaran di sekolah.",
+    "butir": [
+     {
+      "narasi": "Soal ini sistem persamaan linear dua variabel. Misalkan x banyak tas dan y banyak dompet.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "6x + 2y = 46",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "sel-tas-pandan"
+         },
+         {
+          "angka": "2",
+          "svg": "sel-dompet-pandan"
+         },
+         {
+          "angka": "46",
+          "kutip": "46 lembar daun pandan"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Persediaan daun pandan menjadi persamaan pertama."
+     },
+     {
+      "narasi": "Persediaan tali menjadi persamaan kedua. Nilai x sama dengan lima dan y sama dengan delapan memenuhi keduanya.",
+      "tulis": [
+       {
+        "gaya": "rumus",
+        "teks": "4x + y = 28",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "sel-tas-tali"
+         },
+         {
+          "angka": "28",
+          "kutip": "28 meter tali"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima buah."
+     },
+     {
+      "narasi": "Dengan delapan dompet, pandannya tiga puluh ditambah enam belas, sama dengan empat puluh enam."
+     },
+     {
+      "narasi": "Talinya dua puluh tambah delapan sama dengan dua puluh delapan. Keduanya habis.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "5 tas, 8 dompet: bahan habis"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam buah. Ini angka bahan satu tas pada tabel, bukan hasil hitungan."
+     },
+     {
+      "narasi": "Kalau enam tas, tali tersisa empat sehingga dompetnya empat, dan pandan menjadi empat puluh empat, tidak habis.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "6 hanya angka pandan tas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, delapan buah. Angka ini banyak dompet, padahal yang ditanya tas.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "itu banyak dompet"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga belas buah. Ini jumlah tas dan dompet, yaitu lima ditambah delapan. Yang ditanya hanya tas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "jumlah tas dan dompet"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Periksa yang ditanya",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti setelah menemukan banyak dompet. Yang ditanya adalah tas.",
+      "tulis": [
+       {
+        "warna": "merah",
+        "teks": "✗ tas = 8 buah",
+        "dari": [
+         {
+          "angka": "8",
+          "opsi": "C"
+         }
+        ]
+       },
+       {
+        "warna": "hijau",
+        "teks": "✓ tas = 5 buah",
+        "dari": [
+         {
+          "angka": "5",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira selisih total sudah jawaban. Selisih itu harus dibagi selisih satu tas.",
+      "tulis": [
+       {
+        "warna": "merah",
+        "teks": "✗ tas = 56 − 46 = 10"
+       },
+       {
+        "warna": "hijau",
+        "teks": "✓ tas = 10 : 2 = 5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Samakan bahan, bandingkan",
+    "narasi": "Jadi jawabannya A, lima buah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sistem persamaan linear dua variabel."
+     },
+     {
+      "narasi": "Tipsnya, samakan bahan salah satu barang, lalu bandingkan selisih total dengan selisih satu barang lain.",
+      "tulis": [
+       {
+        "warna": "biru",
+        "teks": "Jawaban: A · 5 buah",
+        "dari": [
+         {
+          "angka": "5",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: SPLDV dalam kehidupan sehari-hari",
+       {
+        "warna": "hijau",
+        "teks": "Tips: samakan satu bahan, lalu bandingkan"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

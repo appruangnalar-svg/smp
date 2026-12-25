@@ -1,0 +1,228 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BIL-AKAR-1",
+ "materi": "BIL-AKAR",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Bentuk Akar",
+ "sub": "keluarkan yang berpasangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bentuk Akar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bentuk akar bisa disederhanakan jika di dalamnya ada faktor kuadrat."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "√(a × b) = √a × √b"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Akar yang sama boleh dijumlah: 2√3 + 3√3 = 5√3."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: sederhanakan bentuk berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "√12 + √27"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Bentuk akar",
+    "langkah": "Mulai",
+    "ringkas": "Yang berpasangan keluar",
+    "narasi": "Akar dua belas tambah akar dua puluh tujuh. Bisa disederhanakan.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Sepasang keluar satu",
+    "narasi": "Kita pecah dulu isinya.",
+    "butir": [
+     {
+      "narasi": "Dua belas sama dengan dua kali dua kali tiga. Dua yang berpasangan keluar menjadi satu dua. Tiga tetap di dalam.",
+      "tulis": [
+       {
+        "teks": "√12 = 2√3",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "akar",
+       "n": 12,
+       "faktor": [
+        2,
+        2,
+        3
+       ],
+       "pasang": [
+        [
+         0,
+         1
+        ]
+       ],
+       "teks": "2√3"
+      }
+     },
+     {
+      "narasi": "Alasannya, akar dari dua kali dua adalah dua.",
+      "tanda": [
+       {
+        "kutip": "√(a × b) = √a × √b",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "√12 = √4 × √3 = 2√3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "√12 + √27",
+    "narasi": "Sekarang kita hitung.",
+    "butir": [
+     {
+      "narasi": "Akar dua belas sudah kita dapat, dua akar tiga.",
+      "tulis": [
+       {
+        "teks": "√12 = 2√3",
+        "label": "① Pertama",
+        "hasil": {
+         "angka": "2√3",
+         "id": "a"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh tujuh sama dengan tiga kali tiga kali tiga. Sepasang keluar, satu tinggal di dalam.",
+      "tulis": [
+       {
+        "teks": "√27 = 3√3",
+        "label": "② Kedua",
+        "hasil": {
+         "angka": "3√3",
+         "id": "b"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "akar",
+       "n": 27,
+       "faktor": [
+        3,
+        3,
+        3
+       ],
+       "pasang": [
+        [
+         0,
+         1
+        ]
+       ],
+       "teks": "3√3"
+      }
+     },
+     {
+      "narasi": "Akarnya sama, jadi angka di depannya dijumlah. Dua tambah tiga sama dengan lima.",
+      "tulis": [
+       {
+        "teks": "2√3 + 3√3 = 5√3",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2√3",
+          "hasil": "a"
+         },
+         {
+          "angka": "3√3",
+          "hasil": "b"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Akar tidak bisa dipisah",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, menjumlah isi akarnya. Akar dua belas tambah akar dua puluh tujuh bukan akar tiga puluh sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ √12 + √27 = √39",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memisahkan akar dari penjumlahan. Akar dari sembilan tambah enam belas adalah akar dua puluh lima, yaitu lima, bukan tujuh.",
+      "tulis": [
+       {
+        "teks": "✗ √(9 + 16) = 3 + 4 = 7",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ √25 = 5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Sederhanakan, lalu jumlahkan",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Keluarkan yang berpasangan. Jumlahkan hanya kalau akarnya sama.",
+      "tulis": [
+       {
+        "teks": "sepasang keluar satu",
+        "warna": "biru"
+       },
+       {
+        "teks": "akar sama → boleh dijumlah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

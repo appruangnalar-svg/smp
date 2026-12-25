@@ -1,0 +1,457 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-28",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 28,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Peluang Kupon Hadiah Tanpa Pengembalian",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Cut Nisa dari Banda Aceh mengikuti undian kupon hadiah di acara sekolah. Sebuah wadah berisi kupon hadiah dengan banyak kupon tiap jenis seperti pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect id=\"kepala\" x=\"100\" y=\"10\" width=\"700\" height=\"60\" fill=\"#e5e7eb\" stroke=\"#374151\" stroke-width=\"2\"/><text x=\"200\" y=\"51\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#111827\">Jenis kupon</text><text x=\"625\" y=\"51\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#111827\">Banyak kupon</text><g id=\"isi-tabel\"><rect id=\"baris-payung\" x=\"100\" y=\"70\" width=\"700\" height=\"60\" fill=\"#ffffff\" stroke=\"#374151\" stroke-width=\"2\"/><rect x=\"125\" y=\"84\" width=\"50\" height=\"32\" rx=\"6\" fill=\"#fb923c\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"200\" y=\"111\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111827\">Payung</text><text id=\"n-payung\" x=\"625\" y=\"111\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#111827\">10</text><rect id=\"baris-termos\" x=\"100\" y=\"130\" width=\"700\" height=\"60\" fill=\"#ffffff\" stroke=\"#374151\" stroke-width=\"2\"/><rect x=\"125\" y=\"144\" width=\"50\" height=\"32\" rx=\"6\" fill=\"#38bdf8\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"200\" y=\"171\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111827\">Termos</text><text id=\"n-termos\" x=\"625\" y=\"171\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#111827\">8</text><rect id=\"baris-tas\" x=\"100\" y=\"190\" width=\"700\" height=\"60\" fill=\"#ffffff\" stroke=\"#374151\" stroke-width=\"2\"/><rect x=\"125\" y=\"204\" width=\"50\" height=\"32\" rx=\"6\" fill=\"#a3e635\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"200\" y=\"231\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" fill=\"#111827\">Tas</text><text id=\"n-tas\" x=\"625\" y=\"231\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"28\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#111827\">6</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cut Nisa mengambil 1 kupon secara acak, ternyata kupon payung, dan tidak mengembalikannya. Setelah itu, ia mengambil 1 kupon lagi secara acak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Peluang kupon kedua yang terambil juga kupon payung adalah ...."
+   }
+  ],
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5/12"
+   },
+   {
+    "huruf": "B",
+    "teks": "9/23"
+   },
+   {
+    "huruf": "C",
+    "teks": "10/23"
+   },
+   {
+    "huruf": "D",
+    "teks": "3/8"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami isi wadah",
+    "langkah": "Pahami",
+    "ringkas": "Kupon tidak dikembalikan",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Pertama, lihat isi wadah pada tabel. Ada kupon payung, termos, dan tas.",
+      "tanda": [
+       {
+        "svg": "isi-tabel",
+        "alat": "sorot",
+        "label": "ISI WADAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, kupon yang terambil tidak dikembalikan. Artinya isi wadah berkurang setelah pengambilan pertama.",
+      "tanda": [
+       {
+        "kutip": "tidak mengembalikannya",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Ketiga, satu kupon payung sudah keluar dari wadah. Yang ditanya adalah peluang kupon kedua juga kupon payung.",
+      "tanda": [
+       {
+        "kutip": "ternyata kupon payung",
+        "alat": "stabilo",
+        "label": "TERAMBIL"
+       },
+       {
+        "kutip": "kupon kedua yang terambil juga kupon payung",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat rumus peluang. Peluang kejadian sama dengan banyak hasil yang diinginkan dibagi banyak semua hasil yang mungkin.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "P(A) = n(A) / n(S)"
+       },
+       {
+        "gaya": "rumus",
+        "teks": "n(A) = diinginkan ; n(S) = semua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung peluangnya",
+    "langkah": "Hitung",
+    "ringkas": "Payung dan total sama-sama berkurang",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Di wadah ada sepuluh kupon payung, delapan kupon termos, dan enam kupon tas.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "payung = 10 ; termos = 8 ; tas = 6",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "n-payung"
+         },
+         {
+          "angka": "8",
+          "svg": "n-termos"
+         },
+         {
+          "angka": "6",
+          "svg": "n-tas"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang kupon kedua juga kupon payung.",
+      "tanda": [
+       {
+        "kutip": "kupon kedua yang terambil juga kupon payung",
+        "alat": "lingkar",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "P(payung kedua) = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan kupon payung dan kupon termos. Sepuluh ditambah delapan sama dengan delapan belas.",
+      "tulis": [
+       {
+        "label": "① Payung+termos",
+        "teks": "10 + 8 = 18",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan kupon tas. Delapan belas ditambah enam sama dengan dua puluh empat, itulah isi wadah mula-mula.",
+      "tulis": [
+       {
+        "label": "② Semua",
+        "teks": "18 + 6 = 24",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "24",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: hitung kupon payung yang tersisa. Satu payung sudah keluar, jadi sepuluh dikurangi satu sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "③ Payung sisa",
+        "teks": "10 − 1 = 9",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 kupon secara acak"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: hitung semua kupon yang tersisa. Dua puluh empat dikurangi satu sama dengan dua puluh tiga.",
+      "tulis": [
+       {
+        "label": "④ Semua sisa",
+        "teks": "24 − 1 = 23",
+        "dari": [
+         {
+          "angka": "24",
+          "hasil": "h2"
+         },
+         {
+          "angka": "1",
+          "kutip": "1 kupon secara acak"
+         }
+        ],
+        "hasil": {
+         "angka": "23",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: masukkan ke rumus peluang. Kupon payung yang diinginkan ada sembilan, semua kupon yang mungkin ada dua puluh tiga.",
+      "tulis": [
+       {
+        "label": "⑤ Ganti",
+        "teks": "P(payung) = 9/23",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h3"
+         },
+         {
+          "angka": "23",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "9/23",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluang kupon kedua juga kupon payung adalah sembilan per dua puluh tiga.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "P(payung) = 9/23",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9/23",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima per dua belas."
+     },
+     {
+      "narasi": "Ini sama dengan sepuluh per dua puluh empat, muncul kalau tidak ada kupon yang dikurangkan."
+     },
+     {
+      "narasi": "Padahal satu kupon payung sudah keluar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "10/24, tidak dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sembilan per dua puluh tiga. Kupon payung berkurang satu, semua kupon juga berkurang satu."
+     },
+     {
+      "narasi": "Ini sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "9/23"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, sepuluh per dua puluh tiga. Ini muncul kalau hanya jumlah semua kupon yang dikurangi."
+     },
+     {
+      "narasi": "Padahal kupon payung juga berkurang satu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "payung lupa dikurangi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, sembilan per dua puluh empat, sama dengan tiga per delapan."
+     },
+     {
+      "narasi": "Ini muncul kalau hanya kupon payung yang dikurangi. Padahal jumlah semua kupon juga berkurang.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "total lupa dikurangi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Dua-duanya berkurang",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengurangi kupon payung. Padahal payung yang terambil tidak kembali, jadi banyak payung ikut berkurang.",
+      "tulis": [
+       {
+        "teks": "✗ P(payung) = 10/23",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "n-payung"
+         }
+        ]
+       },
+       {
+        "teks": "✓ P(payung) = 9/23",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa mengurangi jumlah semua kupon. Padahal wadah kini berisi satu kupon lebih sedikit.",
+      "tulis": [
+       {
+        "teks": "✗ P(payung) = 9/24",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ P(payung) = 9/23",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kurangi pembilang dan penyebut",
+    "narasi": "Jadi jawabannya B, sembilan per dua puluh tiga.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang tanpa pengembalian. Tipsnya, kupon yang keluar tidak kembali, jadi kupon jenis itu dan semua kupon sama-sama berkurang.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 9/23",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "9/23",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: peluang tanpa pengembalian",
+       {
+        "teks": "Tips: kurangi jenisnya dan total",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

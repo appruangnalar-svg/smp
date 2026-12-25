@@ -1,0 +1,224 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-10-1",
+ "materi": "BI-10",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Kesesuaian Isi dan Gambar",
+ "sub": "cek setiap bagian",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Kesesuaian Isi dan Gambar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gambar yang baik cocok dengan teks di semua bagian."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Taman Kota Melati buka setiap hari pukul 06.00 sampai 18.00. Di dalamnya ada kolam ikan dan jalur lari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gambar"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"Lexend, sans-serif\"><rect width=\"420\" height=\"240\" fill=\"#FFF8F0\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"228\" rx=\"14\" fill=\"#DCFCE7\" stroke=\"#1E1B4B\" stroke-width=\"3\"/><rect x=\"6\" y=\"6\" width=\"408\" height=\"46\" rx=\"14\" fill=\"#15803D\"/><text x=\"210\" y=\"38\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\">TAMAN KOTA MELATI</text><ellipse cx=\"110\" cy=\"140\" rx=\"72\" ry=\"40\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><path d=\"M84 138 q16 -14 32 0 q-16 14 -32 0 l-12 -9 v18 z\" fill=\"#F97316\"/><path d=\"M128 154 q10 -9 20 0 q-10 9 -20 0 l-8 -6 v12 z\" fill=\"#FDE047\"/><path d=\"M215 176 C250 90 320 90 398 96\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"24\" stroke-linecap=\"butt\"/><path d=\"M215 176 C250 90 320 90 398 96\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"9 8\"/><text id=\"g1\" x=\"110\" y=\"202\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">kolam ikan</text><text id=\"g2\" x=\"318\" y=\"146\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#1E1B4B\">jalur lari</text><text id=\"g3\" x=\"300\" y=\"206\" font-size=\"20\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#DC2626\">Buka 06.00–20.00</text></svg>",
+    "lebar": 0.92
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Kesesuaian",
+    "langkah": "Mulai",
+    "ringkas": "Cocok semua atau tidak?",
+    "narasi": "Sekilas gambarnya sudah pas. Coba lihat lebih teliti.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Dua jenis penilaian",
+    "narasi": "Bedakan dulu apa yang dinilai.",
+    "butir": [
+     {
+      "narasi": "Ada penilaian bahasa, yaitu kata dan kalimatnya. Ada penilaian tampilan, yaitu warna dan gambarnya.",
+      "gerak": {
+       "bentuk": "pilah",
+       "kotak": [
+        "Tampilan",
+        "Bahasa"
+       ],
+       "kartu": [
+        [
+         "Kalimatnya singkat dan jelas",
+         1
+        ],
+        [
+         "Warnanya cerah",
+         0
+        ],
+        [
+         "Pilihan katanya sopan",
+         1
+        ],
+        [
+         "Gambarnya menarik",
+         0
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Untuk kesesuaian, bandingkan teks dan gambar bagian demi bagian.",
+      "tulis": [
+       {
+        "teks": "cek bagian demi bagian",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Teks dan gambar taman",
+    "narasi": "Sekarang kita cek satu per satu.",
+    "butir": [
+     {
+      "narasi": "Kolam ikan ada di teks, ada juga di gambar. Cocok.",
+      "tanda": [
+       {
+        "kutip": "kolam ikan",
+        "alat": "stabilo",
+        "label": "TEKS"
+       },
+       {
+        "svg": "g1",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kolam ikan ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Jalur lari juga ada di keduanya. Cocok.",
+      "tanda": [
+       {
+        "kutip": "jalur lari",
+        "alat": "stabilo",
+        "label": "TEKS"
+       },
+       {
+        "svg": "g2",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "jalur lari ✓",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang jam bukanya. Di teks sampai pukul delapan belas, di gambar sampai pukul dua puluh. Tidak cocok.",
+      "tanda": [
+       {
+        "kutip": "06.00 sampai 18.00",
+        "alat": "stabilo",
+        "label": "TEKS"
+       },
+       {
+        "svg": "g3",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "jam buka: 18.00 ≠ 20.00",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu salah, semua salah",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, dua bagian cocok lalu langsung dianggap sesuai semua. Padahal satu bagian saja salah, gambarnya belum sesuai.",
+      "tulis": [
+       {
+        "teks": "✗ 2 dari 3 cocok = sesuai",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, ditanya bahasanya, malah menjawab warnanya.",
+      "tulis": [
+       {
+        "teks": "✗ bahasanya baik karena",
+        "warna": "merah"
+       },
+       {
+        "teks": "warnanya cerah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Bandingkan angkanya juga",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cek semua bagian, terutama angka, waktu, dan nama.",
+      "tulis": [
+       {
+        "teks": "angka, waktu, nama",
+        "warna": "biru"
+       },
+       {
+        "teks": "semua bagian harus cocok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-22",
  "paket": 2,
  "mapel": "Matematika",
@@ -106,25 +106,43 @@
         "alat": "garis",
         "label": "YANG DITANYA"
        }
-      ],
-      "tulis": [
-       {
-        "teks": "Ditanya: AB + AC + BC + CD",
-        "warna": "merah"
-       }
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Hitung",
-    "langkah": "Hitung",
-    "ringkas": "Kongruen → AD → CD → total",
-    "narasi": "Kita hitung langkah demi langkah.",
+    "judul": "Cari panjang AD",
+    "langkah": "AD",
+    "ringkas": "Kongruen: AD sama DB",
+    "narasi": "Pertama, kita cari panjang A D.",
     "butir": [
      {
-      "narasi": "Segitiga A C D dan B C D sama-sama siku-siku di D. Sisi miringnya sama, dan sisi C D dipakai bersama. Jadi keduanya kongruen.",
+      "narasi": "Kita tulis dulu yang diketahui, yaitu sisi A B lima puluh sentimeter. Yang kita cari adalah panjang A D.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "AB = 50",
+        "dari": [
+         {
+          "angka": "50",
+          "kutip": "50 cm"
+         }
+        ],
+        "hasil": {
+         "angka": "50",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "label": "Ditanya",
+        "teks": "AD = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Segitiga A C D dan B C D sama-sama siku-siku di D.",
       "tanda": [
        {
         "svg": "segitiga-acd",
@@ -135,49 +153,419 @@
         "svg": "segitiga-bcd",
         "alat": "sorot"
        }
-      ],
-      "tulis": [
-       "AC = BC (sisi miring)",
-       "CD = CD (dipakai bersama)",
-       "△ACD ≅ △BCD"
       ]
      },
      {
-      "narasi": "Karena kongruen, A D sama dengan D B. Keduanya setengah dari A B, yaitu lima puluh dibagi dua, sama dengan dua puluh lima sentimeter.",
+      "narasi": "Sisi miringnya sama, dan sisi C D dipakai bersama. Jadi keduanya kongruen.",
+      "tulis": [
+       {
+        "label": "① Kongruen",
+        "teks": "AC = BC ; CD = CD → △ACD ≅ △BCD"
+       }
+      ]
+     },
+     {
+      "narasi": "Karena kongruen, A D sama dengan D B.",
       "tanda": [
        {
         "svg": "sisi-ab",
         "alat": "sorot",
         "label": "AD = DB"
        }
-      ],
-      "tulis": [
-       "AD = DB = 50 : 2 = 25 cm"
       ]
      },
      {
-      "narasi": "Tiang C D dicari dengan Pythagoras pada segitiga A C D. Enam puluh lima kuadrat dikurangi dua puluh lima kuadrat sama dengan tiga ribu enam ratus. Akarnya enam puluh.",
+      "narasi": "Keduanya setengah dari A B, jadi lima puluh dibagi dua sama dengan dua puluh lima.",
+      "tulis": [
+       {
+        "label": "② Setengah",
+        "teks": "AD = 50 : 2 = 25",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi A D dan D B sama-sama dua puluh lima sentimeter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "AD = DB = 25 cm",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari tiang CD",
+    "langkah": "CD",
+    "ringkas": "Pythagoras pada ACD",
+    "narasi": "Selanjutnya, kita cari panjang tiang C D.",
+    "butir": [
+     {
+      "narasi": "Diketahui sisi miring A C enam puluh lima sentimeter, dan A D dua puluh lima sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "AC = 65 ; AD = 25",
+        "dari": [
+         {
+          "angka": "65",
+          "kutip": "65 cm"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "65",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "25",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari adalah tiang C D.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "CD = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Segitiga A C D siku-siku di D, jadi kita pakai Pythagoras.",
+      "tanda": [
+       {
+        "svg": "siku-d",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Kuadrat salah satu sisi siku-siku sama dengan kuadrat sisi miring dikurangi kuadrat sisi siku-siku yang lain.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "CD² = AC² − AD²"
+       }
+      ]
+     },
+     {
+      "narasi": "Masukkan angkanya. A C diganti enam puluh lima, dan A D diganti dua puluh lima.",
+      "tulis": [
+       {
+        "label": "① Ganti",
+        "teks": "CD² = 65² − 25²",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "d1"
+         },
+         {
+          "angka": "25",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hitung enam puluh lima kuadrat."
+     },
+     {
+      "narasi": "Enam puluh lima kali enam puluh lima sama dengan empat ribu dua ratus dua puluh lima.",
+      "tulis": [
+       {
+        "label": "② Kuadrat",
+        "teks": "65² = 4.225",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "4.225",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu dua puluh lima kuadrat. Dua puluh lima kali dua puluh lima sama dengan enam ratus dua puluh lima.",
+      "tulis": [
+       {
+        "label": "③ Kuadrat",
+        "teks": "25² = 625",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "625",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kurangkan keduanya."
+     },
+     {
+      "narasi": "Empat ribu dua ratus dua puluh lima dikurangi enam ratus dua puluh lima sama dengan tiga ribu enam ratus.",
+      "tulis": [
+       {
+        "label": "④ Kurang",
+        "teks": "4.225 − 625 = 3.600",
+        "dari": [
+         {
+          "angka": "4.225",
+          "hasil": "h1"
+         },
+         {
+          "angka": "625",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "3.600",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Itu nilai C D kuadrat. Sekarang tarik akarnya. Akar tiga ribu enam ratus adalah enam puluh.",
+      "tulis": [
+       {
+        "label": "⑤ Akar",
+        "teks": "CD = √3.600 = 60",
+        "dari": [
+         {
+          "angka": "3.600",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tiang C D panjangnya enam puluh sentimeter.",
       "tanda": [
        {
         "svg": "tiang-cd",
         "alat": "sorot",
-        "label": "CD = ?"
+        "label": "TIANG CD"
        }
       ],
       "tulis": [
-       "CD² = 65² − 25² = 4.225 − 625 = 3.600",
        {
+        "label": "Jadi",
         "teks": "CD = 60 cm",
-        "warna": "biru"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlahkan semua batang",
+    "langkah": "Total",
+    "ringkas": "Jumlahkan empat batang",
+    "narasi": "Terakhir, kita jumlahkan semua batang bambu.",
+    "butir": [
+     {
+      "narasi": "Diketahui: A C dan B C masing-masing enam puluh lima, A B lima puluh, dan C D enam puluh sentimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "AC = BC = 65 ; AB = 50",
+        "dari": [
+         {
+          "angka": "65",
+          "kutip": "65 cm"
+         },
+         {
+          "angka": "50",
+          "kutip": "50 cm"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "65",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "50",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "CD = 60",
+        "hasil": {
+         "angka": "60",
+         "id": "d3",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Total bambu: enam puluh lima ditambah enam puluh lima, ditambah lima puluh, ditambah enam puluh. Hasilnya dua ratus empat puluh sentimeter.",
+      "narasi": "Yang ditanya total bambu.",
       "tulis": [
        {
-        "teks": "Total = 65 + 65 + 50 + 60 = 240 cm",
-        "warna": "hijau"
+        "label": "Ditanya",
+        "teks": "total bambu = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Mulai dari dua sisi yang sama panjang. Enam puluh lima ditambah enam puluh lima sama dengan seratus tiga puluh.",
+      "tanda": [
+       {
+        "svg": "sisi-ac",
+        "alat": "sorot",
+        "label": "AC DAN BC"
+       },
+       {
+        "svg": "sisi-bc",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Dua sisi",
+        "teks": "65 + 65 = 130",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "d1"
+         },
+         {
+          "angka": "65",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "130",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tambahkan sisi alas A B. Seratus tiga puluh ditambah lima puluh sama dengan seratus delapan puluh.",
+      "tanda": [
+       {
+        "svg": "sisi-ab",
+        "alat": "sorot",
+        "label": "ALAS AB"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Tambah AB",
+        "teks": "130 + 50 = 180",
+        "dari": [
+         {
+          "angka": "130",
+          "hasil": "h1"
+         },
+         {
+          "angka": "50",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "180",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Terakhir, tambahkan tiang C D. Seratus delapan puluh ditambah enam puluh sama dengan dua ratus empat puluh.",
+      "tanda": [
+       {
+        "svg": "tiang-cd",
+        "alat": "sorot",
+        "label": "TIANG CD"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Tambah CD",
+        "teks": "180 + 60 = 240",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "h2"
+         },
+         {
+          "angka": "60",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi seluruh bambu yang diperlukan Arya dua ratus empat puluh sentimeter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 240 cm",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "h3"
+         }
+        ]
        }
       ]
      }
@@ -201,7 +589,10 @@
       ]
      },
      {
-      "narasi": "Opsi B, dua ratus dua puluh, muncul kalau tiang dihitung dengan pengurangan, enam puluh lima kurang dua puluh lima sama dengan empat puluh. Itu salah, harus memakai Pythagoras.",
+      "narasi": "Opsi B, dua ratus dua puluh, muncul kalau tiang dihitung dengan pengurangan."
+     },
+     {
+      "narasi": "Enam puluh lima dikurangi dua puluh lima sama dengan empat puluh. Itu salah, harus memakai Pythagoras.",
       "tanda": [
        {
         "opsi": "B",
@@ -221,7 +612,10 @@
       ]
      },
      {
-      "narasi": "Opsi D, tiga ratus, muncul kalau tiang C D dihitung dua kali, satu untuk tiap segitiga. Padahal tiangnya hanya satu batang.",
+      "narasi": "Opsi D, tiga ratus, muncul kalau tiang C D dihitung dua kali, satu untuk tiap segitiga."
+     },
+     {
+      "narasi": "Padahal tiangnya hanya satu batang.",
       "tanda": [
        {
         "opsi": "D",
@@ -240,7 +634,10 @@
     "narasi": "Ini jebakan yang sering terjadi.",
     "butir": [
      {
-      "narasi": "Jangan mengurangkan panjang sisi begitu saja untuk mencari tiang. Tiang dicari dengan Pythagoras, dan jangan lupa tiang C D ikut dijumlahkan.",
+      "narasi": "Jangan mengurangkan panjang sisi begitu saja untuk mencari tiang."
+     },
+     {
+      "narasi": "Tiang dicari dengan Pythagoras, dan jangan lupa tiang C D ikut dijumlahkan.",
       "tulis": [
        {
         "teks": "✗ CD = 65 − 25 = 40",

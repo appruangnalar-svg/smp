@@ -1,0 +1,325 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P3-MTK-17",
+ "paket": 3,
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Jaring-jaring Kerucut",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan jaring-jaring kerucut berikut. Jaring-jaring terdiri atas satu juring dan satu lingkaran."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 670\">\n<path id=\"juring\" d=\"M450,40 L138.2,220 A360,360 0 0 0 761.8,220 Z\" fill=\"#BFDBFE\" stroke=\"none\"/>\n<circle id=\"lingkaran\" cx=\"450\" cy=\"520\" r=\"120\" fill=\"#FED7AA\" stroke=\"none\"/>\n<line id=\"tepi-2\" x1=\"450\" y1=\"40\" x2=\"138.2\" y2=\"220\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"tepi-3\" x1=\"450\" y1=\"40\" x2=\"761.8\" y2=\"220\" stroke=\"#111\" stroke-width=\"3\"/>\n<path id=\"busur-4\" d=\"M138.2,220 A360,360 0 0 0 761.8,220\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/>\n<circle id=\"keliling-5\" cx=\"450\" cy=\"520\" r=\"120\" fill=\"none\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"jari-1\" x1=\"450\" y1=\"520\" x2=\"570\" y2=\"520\" stroke=\"#111\" stroke-width=\"3\"/>\n<circle cx=\"450\" cy=\"520\" r=\"5\" fill=\"#111\"/>\n<circle cx=\"294\" cy=\"130\" r=\"20\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"294\" y=\"140\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">2</text>\n<circle cx=\"606\" cy=\"130\" r=\"20\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"606\" y=\"140\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">3</text>\n<circle cx=\"681.4\" cy=\"315.8\" r=\"20\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"681.4\" y=\"325.8\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">4</text>\n<circle cx=\"520\" cy=\"520\" r=\"20\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"520\" y=\"530\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">1</text>\n<circle cx=\"365.1\" cy=\"604.9\" r=\"20\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"365.1\" y=\"614.9\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">5</text>\n</svg>",
+    "lebar": 0.6
+   }
+  ],
+  "pertanyaan": "Jika jaring-jaring tersebut dilipat menjadi kerucut, garis nomor 2 akan berhimpit dengan garis nomor ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "1"
+   },
+   {
+    "huruf": "B",
+    "teks": "3"
+   },
+   {
+    "huruf": "C",
+    "teks": "4"
+   },
+   {
+    "huruf": "D",
+    "teks": "5"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bagiannya",
+    "langkah": "Pahami",
+    "ringkas": "Juring dan lingkaran",
+    "narasi": "Kita kenali dulu bagian jaring-jaring kerucut.",
+    "butir": [
+     {
+      "narasi": "Juring, yaitu bagian lingkaran berbentuk kipas, yang berwarna biru akan menjadi selimut kerucut.",
+      "tulis": [
+       "juring = selimut · lingkaran = alas"
+      ],
+      "tanda": [
+       {
+        "svg": "juring",
+        "alat": "sorot",
+        "label": "SELIMUT"
+       },
+       {
+        "svg": "lingkaran",
+        "alat": "sorot",
+        "label": "ALAS"
+       }
+      ]
+     },
+     {
+      "narasi": "Lingkaran yang berwarna oranye akan menjadi alas kerucut."
+     },
+     {
+      "narasi": "Yang dicari: saat dilipat, garis nomor dua akan berhimpit dengan garis nomor berapa.",
+      "tanda": [
+       {
+        "kutip": "garis nomor 2",
+        "alat": "lingkar",
+        "label": "YANG DICARI"
+       },
+       {
+        "svg": "tepi-2",
+        "alat": "lingkar",
+        "label": "GARIS 2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Lipat dalam pikiran",
+    "langkah": "Lipat",
+    "ringkas": "Juring jadi selimut",
+    "narasi": "Kita bayangkan jaring-jaring ini dilipat.",
+    "butir": [
+     {
+      "narasi": "Juring digulung dengan menyatukan kedua tepi lurusnya. Tepi lurus nomor dua bertemu tepi lurus nomor tiga. Keduanya menjadi satu garis pelukis, yaitu garis miring dari puncak ke tepi alas.",
+      "tanda": [
+       {
+        "svg": "tepi-2",
+        "alat": "sorot",
+        "label": "TEPI LURUS"
+       },
+       {
+        "svg": "tepi-3",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tepi lurus 2 dan 3 menyatu = garis pelukis",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "tepi-2"
+         },
+         {
+          "angka": "3",
+          "svg": "tepi-3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-kerucut",
+       "lipat": [
+        0,
+        1
+       ]
+      }
+     },
+     {
+      "narasi": "Busur juring melingkari alas. Jadi busur nomor empat menjadi keliling alas, yaitu garis lengkung nomor lima.",
+      "tanda": [
+       {
+        "svg": "busur-4",
+        "alat": "sorot",
+        "label": "BUSUR"
+       },
+       {
+        "svg": "keliling-5",
+        "alat": "sorot",
+        "label": "KELILING ALAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "busur 4 = keliling alas 5",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "busur-4"
+         },
+         {
+          "angka": "5",
+          "svg": "keliling-5"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring-kerucut",
+       "lipat": [
+        1,
+        1
+       ],
+       "tanda": "busur"
+      }
+     },
+     {
+      "narasi": "Garis nomor satu berada di dalam lingkaran alas. Garis itu jari-jari alas, bukan tepi juring.",
+      "tanda": [
+       {
+        "svg": "jari-1",
+        "alat": "lingkar",
+        "label": "JARI-JARI ALAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "garis 1 = jari-jari alas",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "jari-1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Garis mana yang menyatu?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Garis nomor satu adalah jari-jari alas di dalam lingkaran."
+     },
+     {
+      "narasi": "Garis ini bukan tepi juring, jadi tidak berhimpit dengan garis nomor dua.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "1 = jari-jari alas"
+       }
+      ]
+     },
+     {
+      "narasi": "Garis nomor tiga adalah tepi lurus juring yang satunya."
+     },
+     {
+      "narasi": "Saat dilipat, tepi dua dan tepi tiga berhimpit menjadi satu garis pelukis.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "2 dan 3 menyatu"
+       }
+      ]
+     },
+     {
+      "narasi": "Busur nomor empat berhimpit dengan keliling alas, bukan dengan garis nomor dua."
+     },
+     {
+      "narasi": "Di gambar datar busur itu hanya bersebelahan dengan garis nomor dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4 = keliling alas"
+       }
+      ]
+     },
+     {
+      "narasi": "Garis nomor lima adalah keliling lingkaran alas. Bagian ini bertemu busur nomor empat, bukan garis nomor dua.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "5 bertemu busur 4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tepi bertemu tepi",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih busur nomor empat karena di gambar datar busur itu terlihat menempel pada garis nomor dua.",
+      "tulis": [
+       {
+        "teks": "✗ pilih 4 karena terlihat menempel",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "busur-4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal yang menyatu saat dilipat adalah dua tepi lurus juring.",
+      "tulis": [
+       {
+        "teks": "✓ tepi lurus bertemu tepi lurus",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Dua tepi lurus menyatu",
+    "narasi": "Jadi jawabannya B, garis nomor tiga.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jaring-jaring kerucut. Tipsnya, bayangkan juring digulung: dua tepi lurusnya menyatu, busurnya melingkari alas.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · garis nomor 3",
+        "warna": "biru"
+       },
+       "Konsep: jaring-jaring kerucut",
+       {
+        "teks": "Tips: gulung juring, tepi lurus menyatu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

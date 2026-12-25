@@ -1,0 +1,241 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-05-2",
+ "materi": "BI-05",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 2,
+ "judul": "Tokoh, Watak, dan Amanat",
+ "sub": "lihat dari perbuatannya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tokoh, Watak, dan Amanat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Watak dilihat dari ucapan dan tindakan tokoh. Amanat adalah pelajaran dari cerita."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Raka bertubuh kecil dan berambut ikal. Sepulang sekolah, ia menemukan dompet di halte. “Pemiliknya pasti sedang bingung,” gumamnya. Raka menunggu hampir satu jam sampai seorang ibu datang tergopoh-gopoh. Ia menyerahkan dompet itu dan menolak imbalan. “Syukurlah, uang ini untuk menebus obat anak saya,” kata ibu itu lega."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Watak dan amanat",
+    "langkah": "Mulai",
+    "ringkas": "Bukan dari wajahnya",
+    "narasi": "Raka itu anak seperti apa? Penulis tidak menyebutnya langsung.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Perbuatan menunjukkan watak",
+    "narasi": "Kita pasangkan perbuatan dan wataknya.",
+    "butir": [
+     {
+      "narasi": "Mengembalikan dompet menunjukkan jujur. Memikirkan pemiliknya, peduli. Menunggu satu jam, sabar.",
+      "gerak": {
+       "bentuk": "cocok",
+       "judul": [
+        "perbuatan",
+        "watak"
+       ],
+       "kiri": [
+        "mengembalikan dompet",
+        "memikirkan pemiliknya",
+        "menunggu hampir satu jam"
+       ],
+       "kanan": [
+        "jujur",
+        "peduli",
+        "sabar"
+       ],
+       "pasang": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         2
+        ]
+       ]
+      }
+     },
+     {
+      "narasi": "Amanat dicari dari perbuatan tokoh dan akibatnya.",
+      "tulis": [
+       {
+        "teks": "perbuatan → akibat → amanat",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Watak",
+    "langkah": "Watak",
+    "ringkas": "Apa watak Raka?",
+    "narasi": "Kita cari buktinya di teks.",
+    "butir": [
+     {
+      "narasi": "Ia menyerahkan dompet dan menolak imbalan. Itu bukti bahwa Raka jujur dan tulus.",
+      "tanda": [
+       {
+        "kutip": "menyerahkan dompet itu dan menolak imbalan",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "jujur, tulus",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Ucapannya juga bukti. Ia memikirkan perasaan pemiliknya, jadi ia peduli.",
+      "tanda": [
+       {
+        "kutip": "Pemiliknya pasti sedang bingung",
+        "alat": "stabilo",
+        "label": "UCAPAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "peduli",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Amanat",
+    "langkah": "Amanat",
+    "ringkas": "Apa pesannya?",
+    "narasi": "Sekarang kita cari amanatnya.",
+    "butir": [
+     {
+      "narasi": "Perbuatannya mengembalikan dompet. Akibatnya, ibu itu bisa menebus obat anaknya.",
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Raka mengembalikan dompet",
+        "Ibu bisa menebus obat",
+        "Kejujuran menolong orang lain"
+       ],
+       "panah": [
+        "akibatnya",
+        "pesannya"
+       ],
+       "tanpaNomor": true
+      }
+     },
+     {
+      "narasi": "Jadi amanatnya, kejujuran kita bisa sangat berarti bagi orang lain.",
+      "tanda": [
+       {
+        "kutip": "uang ini untuk menebus obat anak saya",
+        "alat": "garis",
+        "label": "AKIBAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "amanat: kejujuran berarti",
+        "warna": "hijau"
+       },
+       {
+        "teks": "bagi orang lain",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ciri fisik bukan watak",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, bertubuh kecil dan berambut ikal itu ciri fisik, bukan watak.",
+      "tanda": [
+       {
+        "kutip": "bertubuh kecil dan berambut ikal",
+        "alat": "stabilo",
+        "label": "FISIK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ watak: bertubuh kecil",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memilih nasihat yang terdengar baik, tapi tidak ada di cerita. Misalnya, rajinlah belajar.",
+      "tulis": [
+       {
+        "teks": "✗ amanat: rajinlah belajar",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Harus ada buktinya",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Watak dan amanat harus punya bukti di teks: ucapan, tindakan, atau akibatnya.",
+      "tulis": [
+       {
+        "teks": "watak ← ucapan, tindakan",
+        "warna": "biru"
+       },
+       {
+        "teks": "amanat ← perbuatan + akibat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

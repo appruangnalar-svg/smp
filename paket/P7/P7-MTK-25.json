@@ -1,0 +1,570 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-25",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 25,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Survei Olahraga Favorit",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Andi menyurvei sebagian siswa di sekolahnya di Makassar. Setiap responden memilih tepat satu olahraga favorit. Hasilnya tampak pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 320\"><text id=\"judul-tabel\" x=\"500\" y=\"38\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Olahraga Favorit Responden</text><rect x=\"10\" y=\"60\" width=\"980\" height=\"240\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"2\"/><rect id=\"kol-kelas\" x=\"10\" y=\"60\" width=\"140\" height=\"240\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"80\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Kelas</text><rect id=\"kol-bola\" x=\"150\" y=\"60\" width=\"170\" height=\"240\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"235\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Sepak bola</text><rect id=\"kol-bulu\" x=\"320\" y=\"60\" width=\"180\" height=\"240\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"410\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Bulu tangkis</text><rect id=\"kol-basket\" x=\"500\" y=\"60\" width=\"160\" height=\"240\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"580\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Basket</text><rect id=\"kol-voli\" x=\"660\" y=\"60\" width=\"160\" height=\"240\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"740\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Voli</text><rect id=\"kol-jml\" x=\"820\" y=\"60\" width=\"170\" height=\"240\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"905\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\">Jumlah</text><rect id=\"baris-7\" x=\"10\" y=\"120\" width=\"980\" height=\"60\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text id=\"kelas-7\" x=\"80\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">VII</text><text id=\"n7-bola\" x=\"235\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">12</text><text id=\"n7-bulu\" x=\"410\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">8</text><text id=\"n7-basket\" x=\"580\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">6</text><text id=\"n7-voli\" x=\"740\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">4</text><text id=\"n7-jml\" x=\"905\" y=\"159\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">30</text><rect id=\"baris-8\" x=\"10\" y=\"180\" width=\"980\" height=\"60\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text id=\"kelas-8\" x=\"80\" y=\"219\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">VIII</text><text id=\"n8-bola\" x=\"235\" y=\"219\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">14</text><text id=\"n8-bulu\" x=\"410\" y=\"219\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">10</text><text id=\"n8-basket\" x=\"580\" y=\"219\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">9</text><text id=\"n8-voli\" x=\"740\" y=\"219\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">7</text><text id=\"n8-jml\" x=\"905\" y=\"219\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">40</text><rect id=\"baris-9\" x=\"10\" y=\"240\" width=\"980\" height=\"60\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text id=\"kelas-9\" x=\"80\" y=\"279\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">IX</text><text id=\"n9-bola\" x=\"235\" y=\"279\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">6</text><text id=\"n9-bulu\" x=\"410\" y=\"279\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">5</text><text id=\"n9-basket\" x=\"580\" y=\"279\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">7</text><text id=\"n9-voli\" x=\"740\" y=\"279\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">2</text><text id=\"n9-jml\" x=\"905\" y=\"279\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\">20</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Pertanyaan yang dapat dijawab hanya dengan data pada tabel tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Berapa banyak responden perempuan yang memilih bulu tangkis?"
+   },
+   {
+    "huruf": "B",
+    "teks": "Olahraga apa yang menjadi favorit kedua para pemilih sepak bola?"
+   },
+   {
+    "huruf": "C",
+    "teks": "Di kelas mana persentase responden yang memilih basket paling besar?"
+   },
+   {
+    "huruf": "D",
+    "teks": "Berapa banyak siswa di seluruh sekolah Andi yang memilih voli?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca soal dan tabelnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diminta",
+    "langkah": "Pahami",
+    "ringkas": "Cek isi data dulu",
+    "narasi": "Kita pahami dulu survei Andi.",
+    "butir": [
+     {
+      "narasi": "Andi hanya menyurvei sebagian siswa di sekolahnya. Jadi data ini bukan data seluruh siswa.",
+      "tanda": [
+       {
+        "kutip": "sebagian siswa",
+        "alat": "stabilo",
+        "label": "HANYA SEBAGIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap responden memilih tepat satu olahraga favorit. Tidak ada pilihan kedua.",
+      "tanda": [
+       {
+        "kutip": "tepat satu olahraga favorit",
+        "alat": "garis",
+        "label": "SATU PILIHAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Tabelnya memuat kelas, jenis olahraga, banyak pemilih, dan jumlah responden. Tidak ada data lain.",
+      "tanda": [
+       {
+        "svg": "kol-kelas",
+        "alat": "sorot",
+        "label": "DATA KELAS"
+       },
+       {
+        "svg": "kol-jml",
+        "alat": "sorot",
+        "label": "DATA JUMLAH"
+       }
+      ],
+      "tulis": [
+       "Ada: kelas, olahraga, banyak pemilih, jumlah"
+      ]
+     },
+     {
+      "narasi": "Kita cari pertanyaan yang bisa dijawab hanya dengan data pada tabel. Tiap opsi kita uji satu per satu.",
+      "tanda": [
+       {
+        "kutip": "hanya dengan data pada tabel",
+        "alat": "stabilo",
+        "label": "SYARAT"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi A",
+    "langkah": "A",
+    "ringkas": "Jenis kelamin tidak ada",
+    "narasi": "Kita uji opsi A.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: banyak responden perempuan yang memilih bulu tangkis bisa dicari dari tabel. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kolom bulu tangkis hanya mencatat banyak pemilih tiap kelas. Tabel tidak membedakan laki-laki dan perempuan.",
+      "tanda": [
+       {
+        "svg": "kol-bulu",
+        "alat": "sorot",
+        "label": "TANPA JENIS KELAMIN"
+       }
+      ],
+      "tulis": [
+       "Data jenis kelamin: tidak ada"
+      ]
+     },
+     {
+      "narasi": "Pertanyaan ini butuh data jenis kelamin. Jadi opsi A tidak bisa dijawab.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada data jenis kelamin"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "A"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi B",
+    "langkah": "B",
+    "ringkas": "Pilihan kedua tidak ada",
+    "narasi": "Sekarang opsi B.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: favorit kedua para pemilih sepak bola bisa dicari dari tabel. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap responden hanya memilih satu olahraga. Pemilih sepak bola tidak ditanya pilihan keduanya.",
+      "tanda": [
+       {
+        "svg": "kol-bola",
+        "alat": "sorot",
+        "label": "SATU PILIHAN"
+       },
+       {
+        "kutip": "tepat satu olahraga favorit",
+        "alat": "garis"
+       }
+      ],
+      "tulis": [
+       "Data pilihan kedua: tidak ada"
+      ]
+     },
+     {
+      "narasi": "Banyaknya pemilih olahraga lain tidak menunjukkan pilihan kedua para pemilih sepak bola. Jadi opsi B tidak bisa dijawab.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "pilihan kedua tidak didata"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "B"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi C",
+    "langkah": "C",
+    "ringkas": "Persen bisa dihitung",
+    "narasi": "Lanjut ke opsi C.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: kelas dengan persentase pemilih basket terbesar bisa ditentukan dari tabel. Kita buktikan dengan menghitungnya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kelas tujuh: enam pemilih basket dari tiga puluh responden.",
+      "tanda": [
+       {
+        "svg": "kol-basket",
+        "alat": "sorot",
+        "label": "BASKET"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "VII: basket 6 dari 30",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "n7-basket"
+         },
+         {
+          "angka": "30",
+          "svg": "n7-jml"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "30",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kelas delapan: sembilan pemilih dari empat puluh responden.",
+      "tulis": [
+       {
+        "teks": "VIII: basket 9 dari 40",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "n8-basket"
+         },
+         {
+          "angka": "40",
+          "svg": "n8-jml"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "9",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "40",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kelas sembilan: tujuh pemilih dari dua puluh responden.",
+      "tulis": [
+       {
+        "teks": "IX: basket 7 dari 20",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "n9-basket"
+         },
+         {
+          "angka": "20",
+          "svg": "n9-jml"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "7",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "kelas dengan persen basket terbesar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Kelas tujuh: enam per tiga puluh sama dengan dua puluh persen.",
+      "tanda": [
+       {
+        "svg": "baris-7",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① VII",
+        "teks": "6 : 30 = 20 %",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "d1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kelas delapan: sembilan per empat puluh sama dengan dua puluh dua koma lima persen.",
+      "tanda": [
+       {
+        "svg": "baris-8",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② VIII",
+        "teks": "9 : 40 = 22,5 %",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d3"
+         },
+         {
+          "angka": "40",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "22,5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kelas sembilan: tujuh per dua puluh sama dengan tiga puluh lima persen.",
+      "tanda": [
+       {
+        "svg": "baris-9",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ IX",
+        "teks": "7 : 20 = 35 %",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "d5"
+         },
+         {
+          "angka": "20",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "35",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Persentase terbesar ada di kelas sembilan. Pertanyaan ini terjawab, jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "bisa dihitung dari tabel"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "kelas IX, yaitu 35 %",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "35",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "C"
+    }
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek opsi D",
+    "langkah": "D",
+    "ringkas": "Bukan seluruh sekolah",
+    "narasi": "Terakhir opsi D.",
+    "butir": [
+     {
+      "narasi": "Klaimnya: banyak pemilih voli di seluruh sekolah bisa dicari dari tabel. Benarkah?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kolom voli hanya berisi pilihan responden. Siswa yang tidak disurvei tidak diketahui pilihannya.",
+      "tanda": [
+       {
+        "svg": "kol-voli",
+        "alat": "sorot",
+        "label": "HANYA RESPONDEN"
+       },
+       {
+        "kutip": "sebagian siswa",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       "Tabel: sebagian siswa, bukan seluruh sekolah"
+      ]
+     },
+     {
+      "narasi": "Kita hanya bisa menghitung pemilih voli di antara responden. Jadi opsi D tidak bisa dijawab.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "data hanya sebagian siswa"
+       }
+      ]
+     }
+    ],
+    "sasaran": {
+     "opsi": "D"
+    }
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Persen dan sampel",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira data responden sama dengan data seluruh sekolah. Padahal Andi hanya menyurvei sebagian siswa.",
+      "tanda": [
+       {
+        "svg": "kol-jml",
+        "alat": "sorot",
+        "label": "RESPONDEN SAJA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ responden = seluruh sekolah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ data hanya berlaku untuk responden",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menyamakan banyak pemilih dengan persentase. Pemilih basket terbanyak ada di kelas delapan, tetapi persentase terbesar ada di kelas sembilan.",
+      "tanda": [
+       {
+        "svg": "n8-basket",
+        "alat": "lingkar",
+        "label": "TERBANYAK"
+       },
+       {
+        "svg": "n9-basket",
+        "alat": "lingkar",
+        "label": "PERSEN TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ terbanyak pasti persen terbesar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ bandingkan dengan jumlah responden",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sesuaikan pertanyaan dengan data",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Pertanyaan yang baik bisa dijawab oleh data yang tersedia. Cek dulu apa yang dicatat dan siapa yang disurvei.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: pertanyaan harus sesuai isi data",
+       "Tips: cek isi data dan siapa respondennya"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

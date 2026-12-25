@@ -1,0 +1,327 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-17",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 17,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyusun prediksi berdasarkan unsur intrinsik dalam teks (pengandaian)",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Bangku Cadangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Bangku Cadangan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Namaku tidak disebut lagi. Pak Frans hanya membacakan enam nama pemain inti tim voli putri. Aku, Elsa, kembali duduk di bangku cadangan. Padahal, hampir setiap sore aku berlatih di lapangan dekat pantai di Ambon. Kulempar handukku ke dalam tas. Suara peluit wasit terdengar nyaring, tetapi rasanya bukan untukku."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Duduk di sini membosankan,” gerutuku. Merry, kapten tim kami, menyodorkan sebuah buku tulis. “Kalau begitu, tolong catat ke mana lawan sering memukul bola,” katanya. Dengan setengah hati, kuterima buku itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Set pertama dimulai. Awalnya aku hanya mencoret-coret. Lama-lama aku melihat sesuatu yang tidak disadari teman-temanku di lapangan. Pemain lawan bernomor tujuh hampir selalu memukul bola ke sudut kiri belakang. Kutulis, lalu kuhitung. Delapan dari sepuluh pukulannya jatuh di sana. Kami kalah pada set itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat jeda, kutunjukkan catatanku dengan ragu. Merry membacanya, lalu menggeser posisi dua pemain belakang. Pada set berikutnya, pukulan nomor tujuh berkali-kali dapat ditahan. Penonton bersorak. Tanpa sadar, aku ikut berdiri dan berteriak memberi semangat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami akhirnya menang. Merry berlari ke bangku cadangan dan memelukku. “Matamu ikut bermain hari ini,” katanya. Pak Frans mengangguk kepadaku. Dadaku terasa hangat. Kutatap bangku kayu itu. Ternyata, dari sinilah lapangan terlihat paling jelas."
+   }
+  ],
+  "pertanyaan": "Seandainya Elsa tidak menunjukkan catatannya saat jeda, apa yang kemungkinan terjadi? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Pemain lawan bernomor tujuh berhenti memukul ke sudut kiri belakang."
+   },
+   {
+    "huruf": "B",
+    "teks": "Elsa langsung dipilih menjadi pemain inti pada set berikutnya."
+   },
+   {
+    "huruf": "C",
+    "teks": "Posisi dua pemain belakang tidak digeser."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pukulan ke sudut kiri belakang masih sering menghasilkan angka bagi lawan."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu cerpen dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa akibat catatan itu?",
+    "langkah": "Pahami",
+    "ringkas": "Ikuti rangkaian peristiwanya",
+    "narasi": "Kita lihat dulu apa yang terjadi berkat catatan Elsa.",
+    "butir": [
+     {
+      "narasi": "Setelah membaca catatan itu, Merry menggeser posisi dua pemain belakang.",
+      "tanda": [
+       {
+        "kutip": "menggeser posisi dua pemain belakang",
+        "alat": "stabilo",
+        "label": "AKIBAT 1"
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu pukulan nomor tujuh dapat ditahan.",
+      "tanda": [
+       {
+        "kutip": "pukulan nomor tujuh berkali-kali dapat ditahan",
+        "alat": "stabilo",
+        "label": "AKIBAT 2"
+       }
+      ],
+      "tulis": [
+       "catatan → posisi digeser → pukulan ditahan"
+      ]
+     },
+     {
+      "narasi": "Kalau catatannya tidak ditunjukkan, rangkaian ini kemungkinan tidak terjadi.",
+      "tulis": [
+       "tanpa catatan → posisi tetap"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: lawan berhenti",
+    "langkah": "A",
+    "ringkas": "Tidak berhubungan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah pemain nomor tujuh akan berhenti memukul ke sudut kiri?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Pukulan itu justru berhasil, jadi tidak ada alasan baginya untuk berhenti.",
+      "tanda": [
+       {
+        "kutip": "Delapan dari sepuluh pukulannya jatuh di sana.",
+        "alat": "stabilo",
+        "label": "MASIH BERHASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak ada alasan berhenti"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: jadi pemain inti",
+    "langkah": "B",
+    "ringkas": "Tidak didukung cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Elsa akan langsung menjadi pemain inti?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada petunjuknya. Pak Frans sudah menentukan enam pemain inti.",
+      "tanda": [
+       {
+        "kutip": "Pak Frans hanya membacakan enam nama pemain inti",
+        "alat": "garis",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada petunjuk di cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: posisi tetap",
+    "langkah": "C",
+    "ringkas": "Akibat pertama hilang",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah posisi dua pemain belakang tidak digeser?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Merry menggeser mereka setelah membaca catatan. Tanpa catatan, ia tidak tahu arah pukulan lawan.",
+      "tanda": [
+       {
+        "kutip": "Merry membacanya, lalu menggeser",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "digeser karena catatan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: pukulan sulit ditahan",
+    "langkah": "D",
+    "ringkas": "Akibat kedua hilang",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah pukulan ke sudut kiri masih sering menghasilkan angka?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Kalau posisi pemain tetap, sudut itu masih kosong seperti pada set pertama.",
+      "tanda": [
+       {
+        "kutip": "Kami kalah pada set itu.",
+        "alat": "stabilo",
+        "label": "SET PERTAMA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "sudut kiri tetap terbuka"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Prediksi perlu bukti",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan memilih yang terdengar seru. Pilih yang bersambung dengan peristiwa di cerita.",
+      "tulis": [
+       {
+        "teks": "✗ pilih yang mengejutkan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ikuti sebab dan akibat di cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C dan D",
+    "narasi": "Jadi jawabannya C dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan peristiwa. Tipsnya, buat rantai sebab akibat, lalu putus di bagian yang diubah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: prediksi berdasarkan peristiwa",
+       {
+        "teks": "Tips: buat rantai sebab akibat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

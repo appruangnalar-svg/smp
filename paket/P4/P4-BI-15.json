@@ -1,0 +1,328 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-15",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 15,
+ "subelemen": "Menilai kesesuaian pendukung visual",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Brosur Museum Geologi Bandung",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Museum Geologi Bandung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menelusuri jejak bumi, dari batu hingga fosil."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 420\"><rect x=\"10\" y=\"10\" width=\"880\" height=\"400\" rx=\"14\" fill=\"#FFFBEB\" stroke=\"#78350F\" stroke-width=\"3\"/><g id=\"ruang-1\"><rect x=\"30\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#FDE68A\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"165\" y=\"100\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Batuan</text><text x=\"165\" y=\"130\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">dan Mineral</text></g><g id=\"ruang-2\"><rect x=\"315\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#BAE6FD\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"450\" y=\"100\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Gunung Api</text><text x=\"450\" y=\"130\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">dan Gempa</text></g><g id=\"ruang-3\"><rect x=\"600\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#BBF7D0\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"735\" y=\"115\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Fosil</text></g><g id=\"loket\"><rect x=\"30\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#E5E7EB\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"165\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Loket</text></g><g id=\"pintu-keluar\"><rect x=\"315\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#E5E7EB\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"450\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Pintu Keluar</text></g><g id=\"ruang-4\"><rect x=\"600\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#FBCFE8\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"735\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Sumber Daya</text></g><g id=\"nomor-1\"><circle cx=\"60\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"60\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">1</text></g><g id=\"nomor-2\"><circle cx=\"345\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"345\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">2</text></g><g id=\"nomor-3\"><circle cx=\"630\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"630\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">3</text></g><g id=\"nomor-4\"><circle cx=\"630\" cy=\"282\" r=\"22\" fill=\"#B45309\"/><text x=\"630\" y=\"290\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">4</text></g><path id=\"jalur\" d=\"M165,250 L165,164 L735,164 L735,252 M645,364 L572,364\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"5\" stroke-dasharray=\"12 8\"/><polygon points=\"312,152 312,176 328,164\" fill=\"#DC2626\"/><polygon points=\"597,152 597,176 613,164\" fill=\"#DC2626\"/><polygon points=\"722,250 748,250 735,268\" fill=\"#DC2626\"/><polygon points=\"574,351 574,377 556,364\" fill=\"#DC2626\"/><text id=\"label-jalur\" x=\"450\" y=\"229\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#DC2626\">Jalur kunjungan</text><rect id=\"semua-denah\" x=\"10\" y=\"10\" width=\"880\" height=\"400\" fill=\"none\"/></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Museum Geologi terletak di Jalan Diponegoro, Kota Bandung. Di sini pengunjung dapat mengenal bumi yang kita tempati melalui koleksi batuan, mineral, dan fosil. Penjelasan tiap koleksi disusun sederhana sehingga cocok untuk pelajar dan keluarga. Museum ini nyaman dikunjungi saat libur sekolah maupun akhir pekan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi Empat Ruang Pamer"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruang pertama adalah Ruang Batuan dan Mineral. Di sini pengunjung mengenal batuan beku, batuan sedimen, dan batuan malihan. Selanjutnya, Ruang Gunung Api dan Gempa menjelaskan mengapa gunung meletus dan bumi bergetar. Ruang Fosil memamerkan sisa makhluk hidup masa lampau yang membatu. Terakhir, Ruang Sumber Daya menunjukkan manfaat bahan tambang bagi kehidupan sehari-hari. Setiap ruang memiliki penjelasan singkat di dekat koleksi."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Tips Berkunjung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ikuti jalur kunjungan pada denah agar tidak ada ruang yang terlewat. Mulailah dari loket, lalu menuju ruang bernomor satu sampai ruang bernomor empat. Tersedia pemandu yang siap menjawab pertanyaan pengunjung. Pengunjung dimohon tidak menyentuh koleksi yang dilindungi kaca. Bawalah buku catatan untuk mencatat hal menarik."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Berkunjung!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Belajar tentang bumi tidak harus membosankan. Ajak teman dan keluarga untuk menemukan keajaiban di bawah kaki kita. Dengan memahami bumi, kita juga belajar menjaganya. Mari jadikan kunjungan berikutnya lebih bermakna."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi kunjungan: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Mengapa dalam brosur disertakan denah museum? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Membantu pengunjung mengetahui letak setiap ruang pamer.",
+   "Menunjukkan urutan ruang yang sebaiknya dikunjungi.",
+   "Menunjukkan jumlah koleksi yang dimiliki tiap ruang pamer."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Perhatikan brosur, terutama denahnya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Perhatikan denah",
+    "langkah": "Pahami",
+    "ringkas": "Denah = isi gambarnya",
+    "narasi": "Kita perhatikan dulu denah di brosur.",
+    "butir": [
+     {
+      "narasi": "Denah menampilkan loket, empat ruang pamer bernomor, dan pintu keluar.",
+      "tanda": [
+       {
+        "svg": "semua-denah",
+        "alat": "sorot",
+        "label": "DENAH MUSEUM"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada panah putus-putus sebagai jalur kunjungan. Nomor ruang menunjukkan urutannya.",
+      "tanda": [
+       {
+        "svg": "jalur",
+        "alat": "sorot",
+        "label": "JALUR"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan isi dan fungsi denah. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi denah",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak ada di denah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Letak ruang?",
+    "narasi": "Pernyataan satu: membantu pengunjung mengetahui letak setiap ruang pamer.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah denah menunjukkan posisi tiap ruang pamer?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Keempat ruang pamer digambar pada posisinya masing-masing dan diberi nama.",
+      "tanda": [
+       {
+        "svg": "ruang-1",
+        "alat": "sorot",
+        "label": "RUANG 1"
+       },
+       {
+        "svg": "ruang-2",
+        "alat": "sorot",
+        "label": "RUANG 2"
+       },
+       {
+        "svg": "ruang-3",
+        "alat": "sorot",
+        "label": "RUANG 3"
+       },
+       {
+        "svg": "ruang-4",
+        "alat": "sorot",
+        "label": "RUANG 4"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "posisi tiap ruang tergambar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Urutan kunjungan?",
+    "narasi": "Pernyataan dua: menunjukkan urutan ruang yang sebaiknya dikunjungi.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah denah menunjukkan urutan kunjungan?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Nomor satu sampai empat dan panah jalur menunjukkan urutan kunjungan. Teks juga meminta pengunjung mengikuti jalur itu.",
+      "tanda": [
+       {
+        "svg": "jalur",
+        "alat": "sorot",
+        "label": "URUTAN"
+       },
+       {
+        "kutip": "Ikuti jalur kunjungan pada denah agar tidak ada ruang yang terlewat.",
+        "alat": "stabilo",
+        "label": "PETUNJUK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "nomor dan jalur = urutan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Jumlah koleksi?",
+    "narasi": "Pernyataan tiga: menunjukkan jumlah koleksi yang dimiliki tiap ruang pamer.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah denah memuat jumlah koleksi?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Denah hanya memuat nama ruang, nomor, loket, pintu keluar, dan jalur. Tidak ada keterangan jumlah koleksi.",
+      "tanda": [
+       {
+        "svg": "semua-denah",
+        "alat": "sorot",
+        "label": "TANPA JUMLAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks pun hanya menyebut jenis koleksi tiap ruang, bukan jumlahnya. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "kutip": "Ruang Fosil memamerkan sisa makhluk hidup masa lampau yang membatu.",
+        "alat": "stabilo",
+        "label": "JENIS SAJA"
+       },
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "tidak ada jumlah koleksi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Denah bukan daftar koleksi",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kedengarannya wajar karena museum punya banyak koleksi. Padahal denah hanya menunjukkan tata ruang, bukan jumlah isinya.",
+      "tulis": [
+       {
+        "teks": "✗ denah memuat semua informasi",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek isi denah satu per satu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Fungsi pendukung visual",
+    "narasi": "Jadi jawabannya: benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai pendukung visual dalam teks. Tipsnya, tanyakan: informasi apa yang disajikan oleh denah itu?",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
+       "Konsep: fungsi pendukung visual",
+       {
+        "teks": "Tips: denah menunjukkan informasi apa?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

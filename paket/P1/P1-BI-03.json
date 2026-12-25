@@ -7,20 +7,55 @@
  "subelemen": "Menilai ketepatan penggunaan bahasa",
  "level": "Evaluasi dan Apresiasi",
  "bentuk": "Kategori",
- "labels": ["Tepat", "Tidak Tepat"],
- "kunci": ["Tepat", "Tidak Tepat", "Tidak Tepat"],
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tepat",
+  "Tidak Tepat",
+  "Tidak Tepat"
+ ],
  "judul": "Drone Penyemprot Pupuk di Sawah",
  "lembar": {
   "blok": [
-   {"tipe": "judul", "teks": "Drone Penyemprot Pupuk di Sawah"},
-   {"tipe": "svg", "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 600 340'><rect width='600' height='340' rx='18' fill='#E0F2FE'/><rect y='220' width='600' height='120' rx='18' fill='#A3E635'/><path d='M0,250 H600 M0,280 H600 M0,310 H600' stroke='#65A30D' stroke-width='3'/><path d='M250,100 L190,80 M350,100 L410,80' stroke='#334155' stroke-width='6'/><ellipse cx='190' cy='76' rx='40' ry='6' fill='#94A3B8'/><ellipse cx='410' cy='76' rx='40' ry='6' fill='#94A3B8'/><rect x='250' y='90' width='100' height='36' rx='14' fill='#334155'/><rect x='275' y='126' width='50' height='30' rx='6' fill='#0EA5E9'/><path d='M285,158 L255,215 M300,158 L300,215 M315,158 L345,215' stroke='#0369A1' stroke-width='4' stroke-dasharray='8 6'/><text x='300' y='318' font-size='22' font-weight='700' text-anchor='middle' fill='#14532D'>Drone pemupuk</text></svg>", "lebar": 0.55},
-   {"tipe": "paragraf", "teks": "Petani di Karawang, Jawa Barat, kini mulai memakai drone untuk memupuk sawah. Drone adalah pesawat kecil tanpa awak yang dikendalikan dari jauh. Karawang dikenal sebagai lumbung padi, sehingga cara bertani yang lebih efisien sangat dibutuhkan. Pada musim tanam lalu, sebuah kelompok tani di sana mencoba drone untuk memupuk sawah mereka. Pemupukan satu petak yang biasanya memakan waktu berjam-jam kini selesai dalam hitungan menit."},
-   {"tipe": "paragraf", "teks": "Sebelum terbang, petugas melakukan pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah. Hasil peta dimasukkan ke dalam sistem drone. Saat terbang, drone memakai GPS, yaitu sistem penentu posisi melalui satelit, agar jalurnya lurus dan tidak ada bagian sawah yang terlewat. Pupuk cair dari tangki disemprotkan melalui nozel secara merata."},
-   {"tipe": "paragraf", "teks": "Cara kerjanya dimulai dari pemetaan lahan. Setelah itu, petani mengisi tangki dengan pupuk cair. Kemudian, drone diterbangkan mengikuti jalur yang sudah diatur. Terakhir, petugas memeriksa hasil semprotan di seluruh petak sawah."},
-   {"tipe": "paragraf", "teks": "Menurut pengurus kelompok tani, pemupukan dengan drone lebih hemat tenaga dan mengurangi pupuk yang terbuang. Meski begitu, drone tidak bisa dipakai saat angin bertiup kencang karena semprotan dapat meleset dari sasaran."},
-   {"tipe": "paragraf", "teks": "Petugas juga perlu dilatih agar mahir mengendalikan drone. Pelatihan mencakup cara membaca peta, mengisi baterai, dan menjaga keselamatan orang di sekitar sawah. Dengan begitu, teknologi ini diharapkan dapat dipakai lebih luas oleh petani lain."},
-   {"tipe": "paragraf", "teks": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan."},
-   {"tipe": "paragraf", "teks": "Raka dan Sinta membaca berita mengenai drone penyemprot pupuk di sawah. Mereka sepakat bahwa berita itu mudah dipahami oleh pembaca umum."}
+   {
+    "tipe": "judul",
+    "teks": "Drone Penyemprot Pupuk di Sawah"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 600 340'><rect width='600' height='340' rx='18' fill='#E0F2FE'/><rect y='220' width='600' height='120' rx='18' fill='#A3E635'/><path d='M0,250 H600 M0,280 H600 M0,310 H600' stroke='#65A30D' stroke-width='3'/><path d='M250,100 L190,80 M350,100 L410,80' stroke='#334155' stroke-width='6'/><ellipse cx='190' cy='76' rx='40' ry='6' fill='#94A3B8'/><ellipse cx='410' cy='76' rx='40' ry='6' fill='#94A3B8'/><rect x='250' y='90' width='100' height='36' rx='14' fill='#334155'/><rect x='275' y='126' width='50' height='30' rx='6' fill='#0EA5E9'/><path d='M285,158 L255,215 M300,158 L300,215 M315,158 L345,215' stroke='#0369A1' stroke-width='4' stroke-dasharray='8 6'/><text x='300' y='318' font-size='22' font-weight='700' text-anchor='middle' fill='#14532D'>Drone pemupuk</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Petani di Karawang, Jawa Barat, kini mulai memakai drone untuk memupuk sawah. Drone adalah pesawat kecil tanpa awak yang dikendalikan dari jauh. Karawang dikenal sebagai lumbung padi, sehingga cara bertani yang lebih efisien sangat dibutuhkan. Pada musim tanam lalu, sebuah kelompok tani di sana mencoba drone untuk memupuk sawah mereka. Pemupukan satu petak yang biasanya memakan waktu berjam-jam kini selesai dalam hitungan menit."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebelum terbang, petugas melakukan pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah. Hasil peta dimasukkan ke dalam sistem drone. Saat terbang, drone memakai GPS, yaitu sistem penentu posisi melalui satelit, agar jalurnya lurus dan tidak ada bagian sawah yang terlewat. Pupuk cair dari tangki disemprotkan melalui nozel secara merata."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya dimulai dari pemetaan lahan. Setelah itu, petani mengisi tangki dengan pupuk cair. Kemudian, drone diterbangkan mengikuti jalur yang sudah diatur. Terakhir, petugas memeriksa hasil semprotan di seluruh petak sawah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menurut pengurus kelompok tani, pemupukan dengan drone lebih hemat tenaga dan mengurangi pupuk yang terbuang. Meski begitu, drone tidak bisa dipakai saat angin bertiup kencang karena semprotan dapat meleset dari sasaran."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Petugas juga perlu dilatih agar mahir mengendalikan drone. Pelatihan mencakup cara membaca peta, mengisi baterai, dan menjaga keselamatan orang di sekitar sawah. Dengan begitu, teknologi ini diharapkan dapat dipakai lebih luas oleh petani lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Raka dan Sinta membaca berita mengenai drone penyemprot pupuk di sawah. Mereka sepakat bahwa berita itu mudah dipahami oleh pembaca umum."
+   }
   ],
   "pertanyaan": "Mengapa berita itu dapat dipahami Raka dan Sinta? Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan berdasarkan isi teks!",
   "pernyataan": [
@@ -37,7 +72,12 @@
     "langkah": "Soal",
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor tiga. Baca dulu teks dan pertanyaannya.",
-    "butir": [{"jeda": 5, "narasi": ""}]
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
    },
    {
     "jenis": "baca",
@@ -48,13 +88,25 @@
     "butir": [
      {
       "narasi": "Yang ditanya alasan berita itu mudah dipahami Raka dan Sinta, dilihat dari penggunaan bahasanya.",
-      "tanda": [{"kutip": "mudah dipahami oleh pembaca umum", "alat": "lingkar", "label": "YANG DINILAI"}]
+      "tanda": [
+       {
+        "kutip": "mudah dipahami oleh pembaca umum",
+        "alat": "lingkar",
+        "label": "YANG DINILAI"
+       }
+      ]
      },
      {
       "narasi": "Tepat kalau pernyataan sesuai dengan isi teks. Tidak tepat kalau tidak sesuai atau bertentangan dengan teks.",
       "tulis": [
-       {"teks": "TEPAT = sesuai isi teks", "warna": "hijau"},
-       {"teks": "TIDAK TEPAT = tidak sesuai / bertentangan", "warna": "merah"}
+       {
+        "teks": "TEPAT = sesuai isi teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK TEPAT = tidak sesuai / bertentangan",
+        "warna": "merah"
+       }
       ]
      }
     ]
@@ -65,23 +117,48 @@
     "langkah": "P1",
     "ringkas": "Istilah dijelaskan di kalimat?",
     "narasi": "Pernyataan satu: istilah drone, pemetaan lahan, dan GPS diberi penjelasan di dalam kalimat.",
-    "sasaran": {"pernyataan": 1},
+    "sasaran": {
+     "pernyataan": 1
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah ketiga istilah itu dijelaskan langsung di dalam kalimat?",
-      "tanda": [{"pernyataan": 1, "alat": "sorot"}]
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Drone dijelaskan dengan kata adalah. Pemetaan lahan dan GPS dijelaskan dengan kata yaitu.",
       "tanda": [
-       {"kutip": "Drone adalah pesawat kecil tanpa awak", "alat": "stabilo", "label": "DRONE"},
-       {"kutip": "pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah", "alat": "stabilo", "label": "PEMETAAN LAHAN"},
-       {"kutip": "GPS, yaitu sistem penentu posisi melalui satelit", "alat": "stabilo", "label": "GPS"}
+       {
+        "kutip": "Drone adalah pesawat kecil tanpa awak",
+        "alat": "stabilo",
+        "label": "DRONE"
+       },
+       {
+        "kutip": "pemetaan lahan, yaitu proses mengukur batas, luas, dan bentuk sawah",
+        "alat": "stabilo",
+        "label": "PEMETAAN LAHAN"
+       },
+       {
+        "kutip": "GPS, yaitu sistem penentu posisi melalui satelit",
+        "alat": "stabilo",
+        "label": "GPS"
+       }
       ]
      },
      {
       "narasi": "Ketiganya dijelaskan di dalam kalimat. Jadi pernyataan satu: tepat.",
-      "tanda": [{"jawab": 1, "label": "Tepat", "catatan": "ketiganya dijelaskan langsung"}]
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tepat",
+        "catatan": "ketiganya dijelaskan langsung"
+       }
+      ]
      }
     ]
    },
@@ -91,23 +168,49 @@
     "langkah": "P2",
     "ringkas": "Semua pakai 'yaitu'?",
     "narasi": "Pernyataan dua: setiap istilah khusus dijelaskan dengan kata yaitu.",
-    "sasaran": {"pernyataan": 2},
+    "sasaran": {
+     "pernyataan": 2
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah semua istilah khusus memakai kata yaitu?",
-      "tanda": [{"pernyataan": 2, "alat": "sorot"}]
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Tidak. Drone dijelaskan dengan kata adalah. Nozel dijelaskan lewat glosarium, bukan lewat kata yaitu.",
       "tanda": [
-       {"kutip": "Drone adalah", "alat": "garis", "label": "PAKAI ADALAH"},
-       {"kutip": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan.", "alat": "stabilo", "label": "GLOSARIUM"}
+       {
+        "kutip": "Drone adalah",
+        "alat": "garis",
+        "label": "PAKAI ADALAH"
+       },
+       {
+        "kutip": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan.",
+        "alat": "stabilo",
+        "label": "GLOSARIUM"
+       }
       ],
-      "tulis": [{"teks": "drone → adalah · nozel → glosarium", "warna": "merah"}]
+      "tulis": [
+       {
+        "teks": "drone → adalah · nozel → glosarium",
+        "warna": "merah"
+       }
+      ]
      },
      {
       "narasi": "Kata setiap membuat pernyataan ini terlalu mutlak. Jadi pernyataan dua: tidak tepat.",
-      "tanda": [{"jawab": 2, "label": "Tidak Tepat", "catatan": "ada yang pakai adalah, glosarium"}]
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak Tepat",
+        "catatan": "ada yang pakai adalah, glosarium"
+       }
+      ]
      }
     ]
    },
@@ -117,22 +220,43 @@
     "langkah": "P3",
     "ringkas": "Hanya di glosarium?",
     "narasi": "Pernyataan tiga: penjelasan istilah hanya ditulis dalam glosarium di akhir teks.",
-    "sasaran": {"pernyataan": 3},
+    "sasaran": {
+     "pernyataan": 3
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah glosarium satu-satunya tempat istilah dijelaskan?",
-      "tanda": [{"pernyataan": 3, "alat": "sorot"}]
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
      },
      {
       "narasi": "Glosarium memang ada, tetapi isinya hanya kata nozel. Istilah lain, seperti GPS, dijelaskan di dalam kalimat.",
       "tanda": [
-       {"kutip": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan.", "alat": "stabilo", "label": "HANYA NOZEL"},
-       {"kutip": "GPS, yaitu sistem penentu posisi melalui satelit", "alat": "stabilo", "label": "DI KALIMAT"}
+       {
+        "kutip": "Glosarium: Nozel: lubang kecil pada alat untuk menyemprotkan cairan.",
+        "alat": "stabilo",
+        "label": "HANYA NOZEL"
+       },
+       {
+        "kutip": "GPS, yaitu sistem penentu posisi melalui satelit",
+        "alat": "stabilo",
+        "label": "DI KALIMAT"
+       }
       ]
      },
      {
       "narasi": "Kata hanya membuat pernyataan ini salah. Jadi pernyataan tiga: tidak tepat.",
-      "tanda": [{"jawab": 3, "label": "Tidak Tepat", "catatan": "juga dijelaskan di kalimat"}]
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Tepat",
+        "catatan": "juga dijelaskan di kalimat"
+       }
+      ]
      }
     ]
    },
@@ -146,8 +270,14 @@
      {
       "narasi": "Keduanya memakai kata mutlak, yaitu setiap dan hanya. Kalau hanya satu contoh melenceng, pernyataannya sudah tidak tepat.",
       "tulis": [
-       {"teks": "✗ pilih tepat karena terdengar masuk akal", "warna": "merah"},
-       {"teks": "✓ uji kata 'setiap' dan 'hanya' dengan bukti teks", "warna": "hijau"}
+       {
+        "teks": "✗ pilih tepat karena terdengar masuk akal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ uji kata 'setiap' dan 'hanya' dengan bukti teks",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -162,9 +292,15 @@
      {
       "narasi": "Konsepnya menilai penggunaan bahasa dalam teks. Tipsnya, waspadai kata setiap dan hanya, lalu cocokkan dengan bukti di teks.",
       "tulis": [
-       {"teks": "Jawaban: T · TT · TT", "warna": "biru"},
+       {
+        "teks": "Jawaban: T · TT · TT",
+        "warna": "biru"
+       },
        "Konsep: menilai penggunaan bahasa",
-       {"teks": "Tips: curigai kata 'setiap' & 'hanya'", "warna": "hijau"}
+       {
+        "teks": "Tips: curigai kata 'setiap' & 'hanya'",
+        "warna": "hijau"
+       }
       ]
      }
     ]

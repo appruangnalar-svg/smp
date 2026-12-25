@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-04",
  "paket": 1,
  "mapel": "Matematika",
@@ -32,10 +32,22 @@
   ],
   "pertanyaan": "Ruth akan menguji sampel yang paling ringan dan kadar airnya paling sedikit. Sampel yang diuji Ruth adalah ....",
   "opsi": [
-   {"huruf": "A", "teks": "Sampel A"},
-   {"huruf": "B", "teks": "Sampel B"},
-   {"huruf": "C", "teks": "Sampel C"},
-   {"huruf": "D", "teks": "Sampel D"}
+   {
+    "huruf": "A",
+    "teks": "Sampel A"
+   },
+   {
+    "huruf": "B",
+    "teks": "Sampel B"
+   },
+   {
+    "huruf": "C",
+    "teks": "Sampel C"
+   },
+   {
+    "huruf": "D",
+    "teks": "Sampel D"
+   }
   ]
  },
  "bahas": {
@@ -47,7 +59,10 @@
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
     "butir": [
-     {"jeda": 4, "narasi": ""}
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
     ]
    },
    {
@@ -60,16 +75,27 @@
      {
       "narasi": "Sampel yang dipilih harus memenuhi dua syarat sekaligus: paling ringan dan kadar airnya paling sedikit.",
       "tanda": [
-       {"kutip": "paling ringan dan kadar airnya paling sedikit", "alat": "garis", "label": "DUA SYARAT"}
+       {
+        "kutip": "paling ringan dan kadar airnya paling sedikit",
+        "alat": "garis",
+        "label": "DUA SYARAT"
+       }
       ],
       "tulis": [
-       {"teks": "Syarat: berat terkecil DAN air tersedikit", "warna": "biru"}
+       {
+        "teks": "Syarat: berat terkecil DAN air tersedikit",
+        "warna": "biru"
+       }
       ]
      },
      {
       "narasi": "Datanya ada di tabel ini. Kita bandingkan berat dan kadar airnya.",
       "tanda": [
-       {"svg": "tabel", "alat": "sorot", "label": "DATA"}
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
       ]
      }
     ]
@@ -84,39 +110,145 @@
      {
       "narasi": "Pertama, berat. Supaya mudah dibandingkan, samakan banyak angka di belakang koma menjadi dua.",
       "tanda": [
-       {"svg": "kol-berat", "alat": "sorot", "label": "BERAT"}
+       {
+        "svg": "kol-berat",
+        "alat": "sorot",
+        "label": "BERAT"
+       }
       ],
       "tulis": [
-       "A 245,60 · B 245,06",
-       "C 244,95 · D 245,50"
+       {
+        "teks": "A 245,6 → 245,60 · B 245,06",
+        "dari": [
+         {
+          "angka": "245,6",
+          "svg": "berat-A"
+         },
+         {
+          "angka": "245,06",
+          "svg": "berat-B"
+         }
+        ]
+       },
+       {
+        "teks": "C 244,95 · D 245,5 → 245,50",
+        "dari": [
+         {
+          "angka": "244,95",
+          "svg": "berat-C"
+         },
+         {
+          "angka": "245,5",
+          "svg": "berat-D"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Bagian bulatnya dulu. Sampel C dua ratus empat puluh empat, yang lain dua ratus empat puluh lima. Jadi sampel C paling ringan.",
-      "tanda": [
-       {"svg": "berat-C", "alat": "lingkar", "label": "TERINGAN"}
-      ],
+      "narasi": "Bagian bulatnya dulu. Sampel C dua ratus empat puluh empat, yang lain dua ratus empat puluh lima.",
       "tulis": [
-       {"teks": "244 < 245 → C teringan", "warna": "hijau"}
+       {
+        "teks": "244 < 245 → C teringan",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "244",
+          "svg": "berat-C"
+         },
+         {
+          "angka": "245",
+          "svg": "berat-A"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "berat-C",
+        "alat": "lingkar",
+        "label": "TERINGAN"
+       }
       ]
+     },
+     {
+      "narasi": "Jadi sampel C paling ringan."
      },
      {
       "narasi": "Kedua, kadar air. Samakan juga banyak angka di belakang koma menjadi dua.",
       "tanda": [
-       {"svg": "kol-air", "alat": "sorot", "label": "KADAR AIR"}
+       {
+        "svg": "kol-air",
+        "alat": "sorot",
+        "label": "KADAR AIR"
+       }
       ],
       "tulis": [
-       "A 187,40 · B 186,75",
-       "C 186,70 · D 190,00"
+       {
+        "teks": "A 187,4 → 187,40 · B 186,75",
+        "dari": [
+         {
+          "angka": "187,4",
+          "svg": "air-A"
+         },
+         {
+          "angka": "186,75",
+          "svg": "air-B"
+         }
+        ],
+        "hasil": {
+         "angka": "186,75",
+         "id": "a1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "C 186,7 → 186,70 · D 190 → 190,00",
+        "dari": [
+         {
+          "angka": "186,7",
+          "svg": "air-C"
+         },
+         {
+          "angka": "190",
+          "svg": "air-D"
+         }
+        ],
+        "hasil": {
+         "angka": "186,70",
+         "id": "a2",
+         "kotak": false
+        }
+       }
       ]
      },
      {
-      "narasi": "Sampel A dan D bulatnya lebih besar, jadi tinggal B dan C. Keduanya seratus delapan puluh enam, jadi lihat desimalnya. Tujuh puluh lebih kecil dari tujuh puluh lima.",
+      "narasi": "Sampel A dan D bulatnya lebih besar, jadi tinggal B dan C.",
       "tanda": [
-       {"svg": "air-C", "alat": "lingkar", "label": "AIR TERSEDIKIT"}
-      ],
+       {
+        "svg": "air-C",
+        "alat": "lingkar",
+        "label": "AIR TERSEDIKIT"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya seratus delapan puluh enam, jadi lihat desimalnya. Tujuh puluh lebih kecil dari tujuh puluh lima.",
       "tulis": [
-       {"teks": "186,70 < 186,75 → C tersedikit", "warna": "hijau"}
+       {
+        "teks": "186,70 < 186,75 → C tersedikit",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "186,70",
+          "hasil": "a2"
+         },
+         {
+          "angka": "186,75",
+          "hasil": "a1"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -131,25 +263,41 @@
      {
       "narasi": "Sampel A beratnya dua ratus empat puluh lima koma enam, justru yang terberat. Tidak memenuhi.",
       "tanda": [
-       {"opsi": "A", "benar": false, "catatan": "berat paling besar"}
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "berat paling besar"
+       }
       ]
      },
      {
       "narasi": "Sampel B kadar airnya cukup sedikit, tapi beratnya bukan yang paling ringan. Sampel C masih lebih ringan.",
       "tanda": [
-       {"opsi": "B", "benar": false, "catatan": "bukan yang teringan"}
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "bukan yang teringan"
+       }
       ]
      },
      {
       "narasi": "Sampel C paling ringan dan kadar airnya juga paling sedikit. Dua syarat terpenuhi.",
       "tanda": [
-       {"opsi": "C", "benar": true, "catatan": "teringan & air tersedikit"}
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "teringan & air tersedikit"
+       }
       ]
      },
      {
       "narasi": "Sampel D kadar airnya seratus sembilan puluh mililiter, yang terbanyak. Tidak memenuhi.",
       "tanda": [
-       {"opsi": "D", "benar": false, "catatan": "air paling banyak"}
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "air paling banyak"
+       }
       ]
      }
     ]
@@ -162,15 +310,58 @@
     "narasi": "Ini jebakan paling sering di soal desimal.",
     "butir": [
      {
-      "narasi": "Banyak yang mengira dua ratus empat puluh empat koma sembilan lima lebih besar dari dua ratus empat puluh lima koma nol enam, karena sembilan puluh lima lebih besar dari enam.",
+      "narasi": "Banyak yang mengira dua ratus empat puluh empat koma sembilan lima lebih besar dari dua ratus empat puluh lima koma nol enam.",
       "tulis": [
-       {"teks": "✗ 244,95 > 245,06 (karena 95 > 6)", "warna": "merah"}
+       {
+        "teks": "✗ 244,95 > 245,06 (karena 95 > 6)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "244,95",
+          "svg": "berat-C"
+         },
+         {
+          "angka": "245,06",
+          "svg": "berat-B"
+         }
+        ]
+       }
       ]
+     },
+     {
+      "narasi": "Alasannya, sembilan puluh lima lebih besar dari enam."
      },
      {
       "narasi": "Yang benar, bandingkan bagian bulatnya dulu. Kalau bulatnya beda, desimal tidak perlu dilihat.",
       "tulis": [
-       {"teks": "✓ 244 < 245 → 244,95 < 245,06", "warna": "hijau"}
+       {
+        "teks": "✓ bulatnya: 244 < 245",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "244",
+          "svg": "berat-C"
+         },
+         {
+          "angka": "245",
+          "svg": "berat-B"
+         }
+        ]
+       },
+       {
+        "teks": "→ 244,95 < 245,06",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "244,95",
+          "svg": "berat-C"
+         },
+         {
+          "angka": "245,06",
+          "svg": "berat-B"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -185,9 +376,15 @@
      {
       "narasi": "Konsepnya membandingkan bilangan desimal. Tipsnya, bandingkan bagian bulat dulu, lalu samakan banyak desimal dan bandingkan dari kiri.",
       "tulis": [
-       {"teks": "Jawaban: C · Sampel C", "warna": "biru"},
+       {
+        "teks": "Jawaban: C · Sampel C",
+        "warna": "biru"
+       },
        "Konsep: membandingkan bilangan desimal",
-       {"teks": "Tips: bulat dulu, lalu samakan desimal", "warna": "hijau"}
+       {
+        "teks": "Tips: bulat dulu, lalu samakan desimal",
+        "warna": "hijau"
+       }
       ]
      }
     ]

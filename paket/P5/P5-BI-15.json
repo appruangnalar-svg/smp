@@ -1,0 +1,359 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-15",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 15,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Ekowisata Mangrove Teluk Lestari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ekowisata Mangrove Teluk Lestari"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selamat datang di Ekowisata Mangrove Teluk Lestari, Bali! Dahulu, sebagian pesisir ini gundul dan terkikis ombak. Warga desa lalu menanam bakau sedikit demi sedikit. Kini kawasan ini kembali hijau dan menjadi tempat belajar bagi pengunjung. Akar bakau membantu menahan lumpur dan meredam gelombang. Ikan kecil dan kepiting pun berlindung di sela-selanya."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi dan Belajar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mulailah dari Loket. Susuri jembatan kayu menuju Pos Belajar Akar. Di sana, pemandu dari desa mengenalkan jenis mangrove dan cara akarnya bernapas di lumpur. Lanjutkan ke Menara Pandang untuk mengamati burung air. Jarak jalan kaki dari Loket ke menara hanya sekitar empat ratus meter."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ikut Menanam"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dari Pos Belajar, berbeloklah ke Dermaga Kano. Peserta akan naik kano menuju Kebun Bibit. Di sana, setiap peserta menanam satu bibit bakau. Bibit itu dirawat bersama oleh kelompok warga. Kegiatan ini cocok untuk keluarga dan rombongan sekolah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 620' font-family='Arial, Helvetica, sans-serif'><rect id='peta-latar' x='0' y='0' width='900' height='620' fill='#eaf5ea'/><text id='judul-peta' x='40' y='48' text-anchor='start' font-size='30' font-weight='bold' fill='#1f2d24'>PETA KAWASAN</text><path id='jalur-loket-belajar' d='M150 430 L400 330' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-belajar-menara' d='M400 330 L400 130' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-belajar-dermaga' d='M400 330 L660 330' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-kano' d='M660 330 Q790 250 730 140' fill='none' stroke='#1565c0' stroke-width='10' stroke-dasharray='18 12'/><circle id='pos-loket' cx='150' cy='430' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-belajar' cx='400' cy='330' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-menara' cx='400' cy='130' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-dermaga' cx='660' cy='330' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-kebun' cx='730' cy='140' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><text id='nama-loket' x='150' y='478' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Loket</text><text id='nama-belajar' x='440' y='422' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Pos Belajar Akar</text><text id='nama-menara' x='400' y='92' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Menara Pandang</text><text id='nama-dermaga' x='660' y='382' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Dermaga Kano</text><text id='nama-kebun' x='730' y='100' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Kebun Bibit</text><text id='jarak-loket-belajar' x='250' y='356' text-anchor='middle' font-size='28' fill='#1f2d24'>150 m</text><text id='jarak-belajar-menara' x='420' y='230' text-anchor='start' font-size='28' fill='#1f2d24'>250 m</text><text id='jarak-belajar-dermaga' x='530' y='310' text-anchor='middle' font-size='28' fill='#1f2d24'>200 m</text><text id='jarak-kano' x='778' y='265' text-anchor='start' font-size='28' fill='#1f2d24'>300 m</text><rect id='legenda' x='30' y='505' width='840' height='90' rx='10' fill='#ffffff' stroke='#555555' stroke-width='2'/><path id='legenda-kayu' d='M55 550 L135 550' fill='none' stroke='#8a5a2b' stroke-width='10'/><text id='teks-kayu' x='155' y='560' text-anchor='start' font-size='28' fill='#1f2d24'>Jembatan kayu (jalan kaki)</text><path id='legenda-kano' d='M590 550 L680 550' fill='none' stroke='#1565c0' stroke-width='10' stroke-dasharray='18 12'/><text id='teks-kano' x='700' y='560' text-anchor='start' font-size='28' fill='#1f2d24'>Jalur kano</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "judul",
+    "teks": "Info Kunjungan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Buka setiap hari pukul 08.00–17.00 Wita. Jadwal kano mengikuti pasang surut air laut, jadi tanyakan dulu di Loket. Tiket masuk Rp20.000 per orang. Paket tanam bibit Rp35.000 per orang, sudah termasuk tiket masuk dan kano. Sebagian uang tiket dipakai untuk membeli bibit dan merawat jembatan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jaga Bersama"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bawalah botol minum sendiri. Jangan membuang sampah atau mematahkan ranting. Setiap kunjunganmu ikut menjaga pesisir kita. Ayo, datang dan tanam harapan!"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap pernyataan berikut tentang kesesuaian peta dengan isi brosur!",
+  "pernyataan": [
+   "Angka jarak pada peta sesuai dengan keterangan teks tentang jarak dari Loket ke Menara Pandang.",
+   "Keterangan garis pada peta membantu pembaca membedakan rute jalan kaki dan rute kano yang disebut dalam teks.",
+   "Peta sesuai dengan teks karena menunjukkan bahwa Kebun Bibit dapat dicapai melalui jembatan kayu."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu brosur dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cocokkan peta dan teks",
+    "langkah": "Pahami",
+    "ringkas": "Arti Benar dan Salah",
+    "narasi": "Kita akan mencocokkan peta dengan teks.",
+    "butir": [
+     {
+      "narasi": "Benar berarti pernyataan cocok dengan peta dan teks. Salah berarti ada bagian yang tidak cocok.",
+      "tulis": [
+       "BENAR = cocok dengan peta dan teks",
+       "SALAH = ada yang tidak cocok"
+      ]
+     },
+     {
+      "narasi": "Lihat keterangan di bawah peta. Garis utuh cokelat berarti jembatan kayu. Garis putus-putus biru berarti jalur kano.",
+      "tanda": [
+       {
+        "svg": "legenda",
+        "alat": "sorot",
+        "label": "KUNCI PETA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Jumlahkan dua jarak",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah jarak di peta cocok dengan jarak yang ditulis dalam teks?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Menurut teks, jarak jalan kaki dari Loket ke menara sekitar empat ratus meter.",
+      "tanda": [
+       {
+        "kutip": "sekitar empat ratus meter",
+        "alat": "stabilo",
+        "label": "DATA TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Di peta, rute itu lewat Pos Belajar dan terdiri dari dua ruas. Kita jumlahkan jaraknya.",
+      "tanda": [
+       {
+        "svg": "jalur-loket-belajar",
+        "alat": "sorot",
+        "label": "RUAS SATU"
+       },
+       {
+        "svg": "jalur-belajar-menara",
+        "alat": "sorot",
+        "label": "RUAS DUA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "150 m + 250 m = 400 m",
+        "dari": [
+         {
+          "angka": "150",
+          "svg": "jarak-loket-belajar"
+         },
+         {
+          "angka": "250",
+          "svg": "jarak-belajar-menara"
+         }
+        ],
+        "hasil": {
+         "angka": "400",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya empat ratus meter, sama dengan teks. Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "150 + 250 = 400"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Baca keterangan garis",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah keterangan garis membantu membedakan cara menuju tiap tempat?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut jembatan kayu dan kano.",
+      "tanda": [
+       {
+        "kutip": "Susuri jembatan kayu menuju Pos Belajar Akar.",
+        "alat": "stabilo",
+        "label": "JALAN KAKI"
+       },
+       {
+        "kutip": "Peserta akan naik kano menuju Kebun Bibit.",
+        "alat": "stabilo",
+        "label": "NAIK KANO"
+       }
+      ]
+     },
+     {
+      "narasi": "Peta membedakan keduanya dengan garis utuh dan garis putus-putus, lengkap dengan keterangannya.",
+      "tanda": [
+       {
+        "svg": "legenda-kayu",
+        "alat": "sorot",
+        "label": "GARIS UTUH"
+       },
+       {
+        "svg": "legenda-kano",
+        "alat": "sorot",
+        "label": "PUTUS PUTUS"
+       }
+      ]
+     },
+     {
+      "narasi": "Pembaca bisa langsung melihat rute mana yang ditempuh dengan kano. Jadi pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "dua garis berbeda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Telusuri garis ke Kebun",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Kebun Bibit bisa dicapai lewat jembatan kayu?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Telusuri garis yang menuju Kebun Bibit. Satu-satunya garis ke sana adalah garis putus-putus, yaitu jalur kano.",
+      "tanda": [
+       {
+        "svg": "jalur-kano",
+        "alat": "sorot",
+        "label": "JALUR KANO"
+       },
+       {
+        "svg": "pos-kebun",
+        "alat": "lingkar",
+        "label": "TUJUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks juga mengatakan peserta naik kano menuju Kebun Bibit. Jembatan kayu hanya sampai dermaga.",
+      "tanda": [
+       {
+        "kutip": "naik kano menuju Kebun Bibit",
+        "alat": "stabilo",
+        "label": "BUKTI TEKS"
+       }
+      ],
+      "tulis": [
+       "Loket → Pos → Dermaga → (kano) → Kebun"
+      ]
+     },
+     {
+      "narasi": "Peta dan teks sama-sama menunjukkan jalur kano. Jadi pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "harus naik kano"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek jenis garisnya",
+    "narasi": "Jangan hanya melihat ada garis yang tersambung.",
+    "butir": [
+     {
+      "narasi": "Semua tempat memang tersambung di peta, tetapi jenis garisnya berbeda. Selalu baca keterangan peta.",
+      "tulis": [
+       {
+        "teks": "✗ Tersambung → bisa jalan kaki",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Cek garis: utuh atau putus-putus",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Benar, Salah",
+    "narasi": "Jadi jawabannya Benar, Benar, Salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai kesesuaian peta dengan teks. Tipsnya, cocokkan jarak, keterangan garis, dan jalurnya satu per satu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Benar, Salah",
+        "warna": "biru"
+       },
+       "Konsep: kesesuaian peta dan teks",
+       {
+        "teks": "Tips: cek jarak, legenda, jalur",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

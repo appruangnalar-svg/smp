@@ -1,0 +1,458 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-14",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 14,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Display Kaleng Toko",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Display Kaleng Toko"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Anisa di Serang dan Arya di Yogyakarta bekerja di toko swalayan yang berbeda. Keduanya menyusun kaleng susu yang sama ukurannya sebagai display. Susunan tahap 1, tahap 2, dan tahap 3 terlihat pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 390\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"390\" fill=\"#ffffff\"/><g id=\"tahap-1\"><rect x=\"70\" y=\"291\" width=\"88\" height=\"12\" fill=\"#8a6d4b\"/><g id=\"pendek-1\"><circle cx=\"92\" cy=\"270\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"92\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"92\" cy=\"226\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"92\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-1-1\"><circle cx=\"136\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"136\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"136\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"136\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"136\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"136\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g></g><text id=\"label-tahap-1\" x=\"114\" y=\"350\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 1</text><g id=\"tahap-2\"><rect x=\"350\" y=\"291\" width=\"132\" height=\"12\" fill=\"#8a6d4b\"/><g id=\"pendek-2\"><circle cx=\"372\" cy=\"270\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"372\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"372\" cy=\"226\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"372\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-2-1\"><circle cx=\"416\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"416\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"416\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"416\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"416\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"416\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-2-2\"><circle cx=\"460\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"460\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"460\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"460\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"460\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"460\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g></g><text id=\"label-tahap-2\" x=\"416\" y=\"350\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 2</text><g id=\"tahap-3\"><rect x=\"630\" y=\"291\" width=\"176\" height=\"12\" fill=\"#8a6d4b\"/><g id=\"pendek-3\"><circle cx=\"652\" cy=\"270\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"652\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"652\" cy=\"226\" r=\"19\" fill=\"#f2b84b\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"652\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-3-1\"><circle cx=\"696\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"696\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"696\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"696\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-3-2\"><circle cx=\"740\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"740\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"740\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"740\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"740\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"740\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g><g id=\"tinggi-3-3\"><circle cx=\"784\" cy=\"270\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"784\" cy=\"261\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"784\" cy=\"226\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"784\" cy=\"217\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/><circle cx=\"784\" cy=\"182\" r=\"19\" fill=\"#4f8fd9\" stroke=\"#1f3a5f\" stroke-width=\"2\"/><ellipse cx=\"784\" cy=\"173\" rx=\"11\" ry=\"4\" fill=\"#ffffff\" opacity=\"0.55\"/></g></g><text id=\"label-tahap-3\" x=\"718\" y=\"350\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 3</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahap berikutnya disusun dengan pola yang sama. Setiap tahap dibuat sebagai satu display tersendiri."
+   }
+  ],
+  "pertanyaan": "Anisa akan menyusun display tahap 12 dengan pola yang sama. Banyak kaleng pada display tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "36"
+   },
+   {
+    "huruf": "B",
+    "teks": "38"
+   },
+   {
+    "huruf": "C",
+    "teks": "39"
+   },
+   {
+    "huruf": "D",
+    "teks": "41"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari polanya",
+    "langkah": "Pahami",
+    "ringkas": "Kolom pendek dan kolom tinggi",
+    "narasi": "Kita lihat dulu apa yang diminta dan bagaimana susunannya.",
+    "butir": [
+     {
+      "narasi": "Anisa akan menyusun display tahap dua belas. Kita diminta mencari banyak kaleng pada tahap itu.",
+      "tanda": [
+       {
+        "kutip": "tahap 12",
+        "alat": "lingkar",
+        "label": "TAHAP DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang lihat gambar. Setiap tahap punya satu kolom pendek berisi dua kaleng. Di sebelahnya ada kolom tinggi berisi tiga kaleng.",
+      "tanda": [
+       {
+        "svg": "pendek-3",
+        "alat": "lingkar",
+        "label": "KOLOM PENDEK"
+       },
+       {
+        "svg": "tinggi-3-1",
+        "alat": "lingkar",
+        "label": "KOLOM TINGGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Banyak kolom tinggi sama dengan nomor tahap. Tahap satu punya satu, tahap dua punya dua, tahap tiga punya tiga.",
+      "tanda": [
+       {
+        "svg": "tahap-1",
+        "alat": "sorot",
+        "label": "SATU KOLOM"
+       },
+       {
+        "svg": "tahap-2",
+        "alat": "sorot",
+        "label": "DUA KOLOM"
+       },
+       {
+        "svg": "tahap-3",
+        "alat": "sorot",
+        "label": "TIGA KOLOM"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek di tahap tiga: dua kaleng ditambah tiga kolom berisi tiga kaleng, hasilnya sebelas."
+     },
+     {
+      "narasi": "Cocok dengan gambar. Jadi polanya: dua ditambah tiga kali nomor tahap.",
+      "tulis": [
+       {
+        "label": "Pola",
+        "teks": "kaleng = 2 + 3 × nomor tahap",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "pendek-3"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-3-1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung tahap dua belas",
+    "langkah": "Hitung",
+    "ringkas": "Kolom tinggi, lalu tambah dua",
+    "narasi": "Kita hitung dengan pola tadi.",
+    "butir": [
+     {
+      "narasi": "Yang diketahui: kolom pendek berisi dua kaleng, dan tiap kolom tinggi berisi tiga kaleng.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "kolom pendek = 2",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "pendek-3"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "tiap kolom tinggi = 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "tinggi-3-1"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Tahap yang diminta adalah tahap dua belas, jadi ada dua belas kolom tinggi.",
+      "tulis": [
+       {
+        "teks": "kolom tinggi = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap 12"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa banyak kaleng seluruhnya?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "kaleng seluruhnya = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua belas kolom tinggi, masing-masing tiga kaleng. Dua belas kali tiga sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "① Kolom tinggi",
+        "teks": "12 × 3 = 36",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan dua kaleng dari kolom pendek. Tiga puluh enam ditambah dua sama dengan tiga puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Tambah pendek",
+        "teks": "36 + 2 = 38",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "38",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi display tahap dua belas memerlukan tiga puluh delapan kaleng.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = 38 kaleng",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "38",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga puluh enam. Ini hanya dua belas kali tiga. Kolom pendek berisi dua kaleng lupa dihitung.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "lupa kolom pendek"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga puluh delapan. Sama dengan hasil kita: tiga puluh enam ditambah dua.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "36 + 2 = 38"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga puluh sembilan."
+     },
+     {
+      "narasi": "Ini muncul kalau kolom pendek dianggap berisi tiga kaleng, sehingga terhitung tiga belas kolom berisi tiga."
+     },
+     {
+      "narasi": "Padahal kolom pendek hanya dua kaleng.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "kolom pendek bukan 3"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, empat puluh satu."
+     },
+     {
+      "narasi": "Ini muncul kalau tahap satu yang lima kaleng ditambah dua belas kali tiga."
+     },
+     {
+      "narasi": "Padahal dari tahap satu ke tahap dua belas hanya sebelas kali bertambah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tambahnya 11 kali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Lupa pendek, salah hitung tambah",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, hanya menghitung kolom tinggi dan lupa kolom pendek. Kolom pendek tetap ada di setiap tahap.",
+      "tulis": [
+       {
+        "teks": "✗ 12 × 3 = 36",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap 12"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-3-1"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 2 + 12 × 3 = 38",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "pendek-3"
+         },
+         {
+          "angka": "12",
+          "kutip": "tahap 12"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-3-1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memulai dari lima lalu menambah dua belas kali."
+     },
+     {
+      "narasi": "Dari tahap satu ke tahap dua belas hanya sebelas kali bertambah tiga.",
+      "tulis": [
+       {
+        "teks": "✗ 5 + 12 × 3 = 41",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "12",
+          "kutip": "tahap 12"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-3-1"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 5 + 11 × 3 = 38",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-3-1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tiga kali tahap, tambah dua",
+    "narasi": "Jadi jawabannya B, tiga puluh delapan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya suku ke-n pola bilangan."
+     },
+     {
+      "narasi": "Tipsnya, pisahkan bagian yang tetap dan bagian yang bertambah, lalu cek pola pada tahap yang ada di gambar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 38",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "38",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: suku ke-n pola bilangan",
+       {
+        "teks": "Tips: pisahkan bagian tetap dan bagian bertambah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

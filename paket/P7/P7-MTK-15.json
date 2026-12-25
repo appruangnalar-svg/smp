@@ -1,0 +1,928 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-15",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 15,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Rak Pot Bunga Bertingkat",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Rak Pot Bunga Bertingkat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Frans di Kupang dan Lintang di Semarang menata pot bunga bertingkat di taman. Keduanya memakai pola rak yang sama. Gambar menunjukkan rak tahap 1, tahap 2, dan tahap 3."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 370\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"370\" fill=\"#ffffff\"/><g id=\"rak-1\"><g id=\"tingkat-1-1\"><rect x=\"148\" y=\"128\" width=\"42\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"169\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"169\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M155 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"153\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-1-2\"><rect x=\"127\" y=\"184\" width=\"84\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"148\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"148\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M134 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"132\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"190\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"190\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M176 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"174\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-1-3\"><rect x=\"106\" y=\"240\" width=\"126\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"127\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"127\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M113 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"111\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"169\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"169\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M155 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"153\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"211\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"211\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M197 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"195\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-1-4\"><rect x=\"85\" y=\"296\" width=\"168\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"106\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"106\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M92 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"90\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"148\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"148\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M134 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"132\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"190\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"190\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M176 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"174\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"232\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"232\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M218 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"216\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g></g><text id=\"label-tahap-1\" x=\"169\" y=\"345\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 1</text><g id=\"rak-2\"><g id=\"tingkat-2-1\"><rect x=\"366\" y=\"128\" width=\"84\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"387\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"387\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M373 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"371\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"429\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"429\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M415 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"413\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-2-2\"><rect x=\"345\" y=\"184\" width=\"126\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"366\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"366\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M352 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"350\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"408\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"408\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M394 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"392\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"450\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"450\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M436 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"434\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-2-3\"><rect x=\"324\" y=\"240\" width=\"168\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"345\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"345\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M331 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"329\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"387\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"387\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M373 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"371\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"429\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"429\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M415 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"413\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"471\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"471\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M457 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"455\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-2-4\"><rect x=\"303\" y=\"296\" width=\"210\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"324\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"324\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M310 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"308\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"366\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"366\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M352 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"350\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"408\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"408\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M394 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"392\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"450\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"450\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M436 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"434\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"492\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"492\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M478 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"476\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g></g><text id=\"label-tahap-2\" x=\"408\" y=\"345\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 2</text><g id=\"rak-3\"><g id=\"tingkat-3-1\"><rect x=\"626\" y=\"128\" width=\"126\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"647\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"647\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M633 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"631\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"689\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"689\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M675 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"673\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"731\" cy=\"87\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"731\" cy=\"87\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M717 102h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"715\" y=\"96\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-3-2\"><rect x=\"605\" y=\"184\" width=\"168\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"626\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"626\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M612 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"610\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"668\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"668\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M654 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"652\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"710\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"710\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M696 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"694\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"752\" cy=\"143\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"752\" cy=\"143\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M738 158h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"736\" y=\"152\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-3-3\"><rect x=\"584\" y=\"240\" width=\"210\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"605\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"605\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M591 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"589\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"647\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"647\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M633 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"631\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"689\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"689\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M675 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"673\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"731\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"731\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M717 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"715\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"773\" cy=\"199\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"773\" cy=\"199\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M759 214h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"757\" y=\"208\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g><g id=\"tingkat-3-4\"><rect x=\"563\" y=\"296\" width=\"252\" height=\"6\" fill=\"#7a5c3a\"/><circle cx=\"584\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"584\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M570 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"568\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"626\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"626\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M612 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"610\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"668\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"668\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M654 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"652\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"710\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"710\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M696 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"694\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"752\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"752\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M738 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"736\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/><circle cx=\"794\" cy=\"255\" r=\"9\" fill=\"#e0607e\"/><circle cx=\"794\" cy=\"255\" r=\"3\" fill=\"#ffd54a\"/><path d=\"M780 270h28l-4 26h-20z\" fill=\"#c4683c\" stroke=\"#6b3a22\" stroke-width=\"2\"/><rect x=\"778\" y=\"264\" width=\"32\" height=\"7\" fill=\"#a8542e\"/></g></g><text id=\"label-tahap-3\" x=\"689\" y=\"345\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1b\">Tahap 3</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahap berikutnya mengikuti pola yang sama. Setiap tahap dibuat sebagai satu rak tersendiri, dan setiap rak diisi penuh dengan pot."
+   }
+  ],
+  "pertanyaan": "Lintang memiliki 250 pot. Ia akan membuat satu rak untuk setiap tahap, mulai dari tahap 1 sampai tahap 9. Tentukan setiap pernyataan berikut Benar atau Salah!",
+  "pernyataan": [
+   "Pot yang dimiliki Lintang cukup untuk membuat semua rak tersebut.",
+   "Untuk juga membuat rak tahap 10 setelah semua rak itu selesai, Lintang harus menambah paling sedikit 30 pot.",
+   "Jika satu karung media tanam cukup untuk mengisi 8 pot, maka 29 karung cukup untuk mengisi semua pot pada rak tahap 1 sampai tahap 9."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Benar, Salah, dan polanya",
+    "narasi": "Kita pahami dulu arti pilihan dan datanya.",
+    "butir": [
+     {
+      "narasi": "Di soal ini kita memilih Benar atau Salah. Benar berarti pernyataan sesuai hasil hitung.",
+      "tulis": [
+       "BENAR = sesuai hasil hitung"
+      ],
+      "tanda": [
+       {
+        "kutip": "Benar atau Salah",
+        "alat": "stabilo",
+        "label": "PILIH SATU"
+       }
+      ]
+     },
+     {
+      "narasi": "Salah berarti ada bagian yang tidak sesuai.",
+      "tulis": [
+       "SALAH = ada yang tidak sesuai"
+      ]
+     },
+     {
+      "narasi": "Setiap tahap dibuat sebagai rak sendiri. Jadi pot dari semua rak yang dibuat harus dijumlahkan.",
+      "tanda": [
+       {
+        "kutip": "Setiap tahap dibuat sebagai satu rak tersendiri",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Lintang punya dua ratus lima puluh pot. Ia membuat rak mulai dari tahap satu sampai tahap sembilan.",
+      "tanda": [
+       {
+        "kutip": "250 pot",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       },
+       {
+        "kutip": "mulai dari tahap 1 sampai tahap 9",
+        "alat": "stabilo",
+        "label": "RENTANG TAHAP"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari gambar, tahap satu berisi sepuluh pot, tahap dua empat belas, dan tahap tiga delapan belas. Banyaknya naik secara teratur.",
+      "tanda": [
+       {
+        "svg": "rak-1",
+        "alat": "sorot",
+        "label": "TAHAP SATU"
+       },
+       {
+        "svg": "rak-2",
+        "alat": "sorot",
+        "label": "TAHAP DUA"
+       },
+       {
+        "svg": "rak-3",
+        "alat": "sorot",
+        "label": "TAHAP TIGA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Pola",
+        "teks": "10 → 14 → 18",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "rak-1"
+         },
+         {
+          "angka": "14",
+          "svg": "rak-2"
+         },
+         {
+          "angka": "18",
+          "svg": "rak-3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tiap tahap bertambah empat pot, yaitu satu pot di setiap tingkat.",
+      "tulis": [
+       {
+        "teks": "tiap tahap + 4",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "rak-2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Rak sembilan dan sepuluh",
+    "langkah": "Hitung",
+    "ringkas": "Lompat dari tahap satu",
+    "narasi": "Pertama kita cari banyak pot pada rak tahap sembilan dan tahap sepuluh.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu. Tahap satu berisi sepuluh pot, dan tiap tahap bertambah empat pot.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "U₁ = 10 ; tiap tahap + 4",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "rak-1"
+         },
+         {
+          "angka": "4",
+          "svg": "rak-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "tahap dicari = 9",
+        "dari": [
+         {
+          "angka": "9",
+          "kutip": "mulai dari tahap 1 sampai tahap 9"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari: pot pada tahap sembilan dan tahap sepuluh. Kita singkat menjadi U sembilan dan U sepuluh.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "U₉ , U₁₀ = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dari tahap satu ke tahap sembilan, banyak pertambahannya sembilan dikurangi satu, yaitu delapan kali.",
+      "tulis": [
+       {
+        "label": "① Kali tambah",
+        "teks": "9 − 1 = 8",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: delapan kali bertambah empat pot. Delapan kali empat sama dengan tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "② Tambahan",
+        "teks": "8 × 4 = 32",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sepuluh ditambah tiga puluh dua sama dengan empat puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Tahap sembilan",
+        "teks": "10 + 32 = 42",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "32",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "42",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: tahap sepuluh bertambah empat lagi. Empat ditambah empat puluh dua sama dengan empat puluh enam.",
+      "tulis": [
+       {
+        "label": "④ Tahap sepuluh",
+        "teks": "4 + 42 = 46",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "42",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "46",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi rak tahap sembilan berisi empat puluh dua pot, dan rak tahap sepuluh empat puluh enam pot.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "U₉ = 42 ; U₁₀ = 46",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "h3"
+         },
+         {
+          "angka": "46",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlah sembilan rak",
+    "langkah": "Hitung",
+    "ringkas": "Banyak rak kali rata-rata",
+    "narasi": "Berikutnya kita jumlahkan pot semua rak dari tahap satu sampai sembilan.",
+    "butir": [
+     {
+      "narasi": "Rak pertama berisi sepuluh pot, dan rak terakhir empat puluh dua pot.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "U₁ = 10 ; U₉ = 42",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "rak-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "10",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "42",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "banyak rak = 9",
+        "dari": [
+         {
+          "angka": "9",
+          "kutip": "mulai dari tahap 1 sampai tahap 9"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari: jumlah pot sembilan rak. Kita singkat menjadi S sembilan.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "S₉ = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: pot bertambah sama banyak, jadi rata-rata semua rak sama dengan rata-rata rak pertama dan terakhir."
+     },
+     {
+      "narasi": "Jumlah kedua rak itu lima puluh dua.",
+      "tulis": [
+       {
+        "label": "① Dua ujung",
+        "teks": "10 + 42 = 52",
+        "dari": [
+         {
+          "angka": "10",
+          "hasil": "d1"
+         },
+         {
+          "angka": "42",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "52",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: lima puluh dua dibagi dua sama dengan dua puluh enam pot.",
+      "tulis": [
+       {
+        "label": "② Rata-rata",
+        "teks": "52 : 2 = 26",
+        "dari": [
+         {
+          "angka": "52",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "26",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: sembilan rak, masing-masing rata-rata dua puluh enam."
+     },
+     {
+      "narasi": "Sembilan kali dua puluh enam sama dengan dua ratus tiga puluh empat.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "9 × 26 = 234",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d3"
+         },
+         {
+          "angka": "26",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "234",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi sembilan rak memerlukan dua ratus tiga puluh empat pot.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "S₉ = 234 pot",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "234",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan pertama",
+    "langkah": "P1",
+    "ringkas": "Pot cukup semua rak?",
+    "narasi": "Kita mulai dari pernyataan pertama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: apakah pot milik Lintang cukup untuk membuat semua rak itu?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: persediaan dua ratus lima puluh pot, sedangkan sembilan rak memerlukan dua ratus tiga puluh empat pot.",
+      "tanda": [
+       {
+        "kutip": "250 pot",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "persediaan = 250 ; perlu = 234",
+        "dari": [
+         {
+          "angka": "250",
+          "kutip": "250 pot"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "250",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "234",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek sisanya. Dua ratus lima puluh dikurangi dua ratus tiga puluh empat sama dengan enam belas.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "persediaan ≥ perlu ?"
+       },
+       {
+        "label": "① Sisa",
+        "teks": "250 − 234 = 16",
+        "dari": [
+         {
+          "angka": "250",
+          "hasil": "e1"
+         },
+         {
+          "angka": "234",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Masih ada sisa enam belas pot, jadi persediaan cukup. Pernyataan pertama Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "234 kurang dari 250"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa 16 pot → cukup → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "g1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan kedua",
+    "langkah": "P2",
+    "ringkas": "Tambah paling sedikit berapa?",
+    "narasi": "Sekarang pernyataan kedua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: untuk juga membuat rak tahap sepuluh, Lintang harus menambah paling sedikit tiga puluh pot.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: sisa pot ada enam belas, sedangkan rak tahap sepuluh memerlukan empat puluh enam pot.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "sisa = 16 ; U₁₀ = 46",
+        "hasil": [
+         {
+          "angka": "16",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "46",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicek: berapa pot yang masih kurang?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "pot kurang = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: empat puluh enam dikurangi enam belas sama dengan tiga puluh.",
+      "tulis": [
+       {
+        "label": "① Kekurangan",
+        "teks": "46 − 16 = 30",
+        "dari": [
+         {
+          "angka": "46",
+          "hasil": "e2"
+         },
+         {
+          "angka": "16",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kurang dari tiga puluh pot tidak akan cukup, dan tiga puluh pot sudah pas. Pernyataan kedua Benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "kurangnya tepat 30 pot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "paling sedikit 30 pot → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "g1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan ketiga",
+    "langkah": "P3",
+    "ringkas": "Karung media cukup?",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: dua puluh sembilan karung media tanam cukup untuk semua pot, kalau satu karung mengisi delapan pot.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: satu karung mengisi delapan pot, ada dua puluh sembilan karung, dan potnya dua ratus tiga puluh empat.",
+      "tanda": [
+       {
+        "kutip": "8 pot",
+        "alat": "lingkar",
+        "label": "ISI KARUNG"
+       },
+       {
+        "kutip": "29 karung",
+        "alat": "lingkar",
+        "label": "BANYAK KARUNG"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "per karung = 8 pot ; karung = 29",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8 pot"
+         },
+         {
+          "angka": "29",
+          "kutip": "29 karung"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "29",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "semua pot = 234",
+        "hasil": {
+         "angka": "234",
+         "id": "e3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicek: apakah karung itu bisa mengisi semua pot?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "pot terisi ≥ semua pot ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua puluh sembilan kali delapan sama dengan dua ratus tiga puluh dua pot.",
+      "tulis": [
+       {
+        "label": "① Pot terisi",
+        "teks": "29 × 8 = 232",
+        "dari": [
+         {
+          "angka": "29",
+          "hasil": "e2"
+         },
+         {
+          "angka": "8",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "232",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan. Dua ratus tiga puluh dua kurang dari dua ratus tiga puluh empat.",
+      "tulis": [
+       {
+        "label": "② Bandingkan",
+        "teks": "232 < 234",
+        "dari": [
+         {
+          "angka": "232",
+          "hasil": "g1"
+         },
+         {
+          "angka": "234",
+          "hasil": "e3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Masih ada dua pot yang belum terisi, jadi karungnya kurang. Pernyataan ketiga Salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "232 kurang dari 234"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "karung kurang → Salah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bulatkan karung ke atas",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira jumlah semua rak sama dengan sembilan kali rak terbesar. Hasilnya terlalu besar.",
+      "tulis": [
+       {
+        "teks": "✗ 9 × 42 = 378",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9",
+          "kutip": "mulai dari tahap 1 sampai tahap 9"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 9 × 26 = 234",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "kutip": "mulai dari tahap 1 sampai tahap 9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, membulatkan banyak karung ke bawah."
+     },
+     {
+      "narasi": "Pot yang tersisa tetap perlu media, jadi karung harus dibulatkan ke atas menjadi tiga puluh.",
+      "tulis": [
+       {
+        "teks": "✗ 234 : 8 → cukup 29 karung",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8 pot"
+         },
+         {
+          "angka": "29",
+          "kutip": "29 karung"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 30 × 8 = 240 ≥ 234",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8 pot"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlahkan, lalu cek bahan",
+    "narasi": "Jadi jawabannya: pernyataan satu Benar, pernyataan dua Benar, pernyataan tiga Salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jumlah suku pada deret dan kecukupan bahan. Tipsnya, hitung kebutuhan dulu, lalu bandingkan dengan bahan yang ada.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Benar · Salah",
+        "warna": "biru"
+       },
+       "Konsep: jumlah n suku (deret) dan kecukupan bahan",
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "jumlah = banyak suku × (suku awal + suku akhir) : 2"
+       },
+       {
+        "teks": "Tips: hitung kebutuhan, lalu bandingkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

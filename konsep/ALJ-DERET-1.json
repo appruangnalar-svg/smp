@@ -1,0 +1,298 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-ALJ-DERET-1",
+ "materi": "ALJ-DERET",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "judul": "Deret Aritmetika",
+ "sub": "jumlah n suku pertama",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Deret Aritmetika"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Deret adalah jumlah dari suku-suku barisan."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "Sₙ = n/2 × (a + Uₙ)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "a = suku pertama, Uₙ = suku terakhir, n = banyak suku"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Contoh: baris pertama ada 4 kursi. Tiap baris berikutnya bertambah 2 kursi. Berapa jumlah kursi pada 10 baris?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Deret",
+    "langkah": "Mulai",
+    "ringkas": "Menjumlah dengan cepat",
+    "narasi": "Empat tambah enam tambah delapan, sampai sepuluh baris. Ada cara cepatnya.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Dibalik lalu ditumpuk",
+    "narasi": "Kita coba lima baris dulu.",
+    "butir": [
+     {
+      "narasi": "Kursinya empat, enam, delapan, sepuluh, dua belas. Tingginya berbeda-beda.",
+      "gerak": {
+       "bentuk": "deret",
+       "data": [
+        4,
+        6,
+        8,
+        10,
+        12
+       ]
+      }
+     },
+     {
+      "narasi": "Buat susunan yang sama, dibalik, lalu tumpuk di atasnya. Sekarang semua kolom sama tinggi, yaitu enam belas.",
+      "tulis": [
+       {
+        "teks": "4 + 12 = 16",
+        "label": "Tiap kolom"
+       }
+      ],
+      "gerak": {
+       "bentuk": "deret",
+       "data": [
+        4,
+        6,
+        8,
+        10,
+        12
+       ],
+       "balik": true
+      }
+     },
+     {
+      "narasi": "Lima kolom kali enam belas sama dengan delapan puluh. Tapi itu dua susunan, jadi dibagi dua.",
+      "tulis": [
+       {
+        "teks": "5 × 16 : 2 = 40",
+        "label": "Jumlah"
+       }
+      ]
+     },
+     {
+      "narasi": "Itulah rumusnya. Setengah n, kali suku pertama tambah suku terakhir.",
+      "tanda": [
+       {
+        "kutip": "Sₙ = n/2 × (a + Uₙ)",
+        "alat": "sorot",
+        "label": "RUMUS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Sₙ = n/2 × (a + Uₙ)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "10 baris kursi",
+    "narasi": "Sekarang untuk sepuluh baris.",
+    "butir": [
+     {
+      "narasi": "Suku pertamanya empat, bedanya dua, dan banyak barisnya sepuluh.",
+      "tulis": [
+       {
+        "teks": "a = 4, b = 2, n = 10",
+        "label": "① Data",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "ada 4 kursi"
+         },
+         {
+          "angka": "2",
+          "kutip": "bertambah 2 kursi"
+         },
+         {
+          "angka": "10",
+          "kutip": "10 baris"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "a"
+         },
+         {
+          "angka": "10",
+          "id": "n"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Cari dulu baris terakhir. Sembilan kali dua sama dengan delapan belas.",
+      "tulis": [
+       {
+        "teks": "9 × 2 = 18",
+        "label": "② Kali",
+        "hasil": {
+         "angka": "18",
+         "id": "k"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu empat tambah delapan belas sama dengan dua puluh dua.",
+      "tulis": [
+       {
+        "teks": "U₁₀ = 4 + 18 = 22",
+        "label": "③ Terakhir",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "a"
+         },
+         {
+          "angka": "18",
+          "hasil": "k"
+         }
+        ],
+        "hasil": {
+         "angka": "22",
+         "id": "u"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Masukkan ke rumus. Lima kali dua puluh enam sama dengan seratus tiga puluh.",
+      "tulis": [
+       {
+        "teks": "10/2 × (4 + 22) = 130",
+        "label": "④ Jumlah",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "a"
+         },
+         {
+          "angka": "22",
+          "hasil": "u"
+         }
+        ],
+        "hasil": {
+         "angka": "130",
+         "id": "s"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi jumlah kursinya seratus tiga puluh.",
+      "tanda": [
+       {
+        "kutip": "jumlah kursi pada 10 baris",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "S₁₀ = 130 kursi",
+        "label": "Jadi",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "130",
+          "hasil": "s"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Suku atau jumlah?",
+    "narasi": "Hati-hati, dua hal ini sering tertukar.",
+    "butir": [
+     {
+      "narasi": "Dua puluh dua adalah kursi di baris kesepuluh saja, bukan jumlah semuanya.",
+      "tulis": [
+       {
+        "teks": "✗ jumlah = 22",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "U n artinya suku ke-n. S n artinya jumlah dari awal sampai suku ke-n.",
+      "tulis": [
+       {
+        "teks": "U₁₀ = 22 (satu baris)",
+        "warna": "biru"
+       },
+       {
+        "teks": "S₁₀ = 130 (semua baris)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Awal + akhir, kali n, bagi 2",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Suku awal tambah suku akhir, kali banyak suku, lalu bagi dua.",
+      "tanda": [
+       {
+        "kutip": "Sₙ = n/2 × (a + Uₙ)",
+        "alat": "sorot",
+        "label": "INGAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "(awal + akhir) × n : 2",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

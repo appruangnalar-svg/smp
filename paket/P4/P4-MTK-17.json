@@ -1,0 +1,419 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-17",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Jaring-jaring Prisma Segilima",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan jaring-jaring prisma segilima berikut. Segilima nomor 6 dan segilima nomor 7 adalah alas dan tutup prisma, sedangkan persegi panjang nomor 1 sampai 5 adalah sisi tegaknya."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 680\">\n<g id=\"sisi-1\"><rect x=\"100\" y=\"260\" width=\"140\" height=\"170\" fill=\"#BFDBFE\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"345\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"170\" y=\"355\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">1</text></g>\n<g id=\"sisi-2\"><rect x=\"240\" y=\"260\" width=\"140\" height=\"170\" fill=\"#BBF7D0\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"310\" cy=\"345\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"310\" y=\"355\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">2</text></g>\n<g id=\"sisi-3\"><rect x=\"380\" y=\"260\" width=\"140\" height=\"170\" fill=\"#FDE68A\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"345\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"450\" y=\"355\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">3</text></g>\n<g id=\"sisi-4\"><rect x=\"520\" y=\"260\" width=\"140\" height=\"170\" fill=\"#FBCFE8\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"590\" cy=\"345\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"590\" y=\"355\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">4</text></g>\n<g id=\"sisi-5\"><rect x=\"660\" y=\"260\" width=\"140\" height=\"170\" fill=\"#DDD6FE\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"730\" cy=\"345\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"730\" y=\"355\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">5</text></g>\n<g id=\"segilima-6\"><polygon points=\"380,260 520,260 563.3,126.9 450,44.5 336.7,126.9\" fill=\"#FED7AA\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"164\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"450\" y=\"174\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">6</text></g>\n<g id=\"segilima-7\"><polygon points=\"660,430 800,430 843.3,563.1 730,645.5 616.7,563.1\" fill=\"#A7F3D0\" stroke=\"#111\" stroke-width=\"3\"/><circle cx=\"730\" cy=\"526\" r=\"22\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"730\" y=\"536\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">7</text></g>\n<line id=\"rusuk-6-3\" x1=\"380\" y1=\"260\" x2=\"520\" y2=\"260\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"rusuk-kiri-bawah\" x1=\"380\" y1=\"260\" x2=\"336.7\" y2=\"126.9\" stroke=\"#111\" stroke-width=\"3\"/>\n<line id=\"rusuk-tanda\" x1=\"336.7\" y1=\"126.9\" x2=\"450\" y2=\"44.5\" stroke=\"#DC2626\" stroke-width=\"7\"/>\n</svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Jika jaring-jaring tersebut dilipat menjadi prisma segilima, rusuk bergaris merah pada segilima nomor 6 akan berhimpit dengan rusuk sisi tegak nomor ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "1"
+   },
+   {
+    "huruf": "B",
+    "teks": "2"
+   },
+   {
+    "huruf": "C",
+    "teks": "3"
+   },
+   {
+    "huruf": "D",
+    "teks": "4"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bagiannya",
+    "langkah": "Pahami",
+    "ringkas": "Sisi tegak dan segilima",
+    "narasi": "Kita kenali dulu bagian jaring-jaring prisma segilima.",
+    "butir": [
+     {
+      "narasi": "Lima persegi panjang berurutan adalah sisi tegak. Dua segilima adalah alas dan tutup prisma.",
+      "tanda": [
+       {
+        "svg": "sisi-1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-4",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sisi-5",
+        "alat": "sorot",
+        "label": "SISI TEGAK"
+       },
+       {
+        "svg": "segilima-6",
+        "alat": "sorot",
+        "label": "SEGILIMA"
+       },
+       {
+        "svg": "segilima-7",
+        "alat": "sorot",
+        "label": "SEGILIMA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "sisi tegak = 1 sampai 5",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "sisi-1"
+         },
+         {
+          "angka": "5",
+          "svg": "sisi-5"
+         }
+        ]
+       },
+       {
+        "teks": "segilima = 6 dan 7 (alas, tutup)",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "segilima-6"
+         },
+         {
+          "angka": "7",
+          "svg": "segilima-7"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari: rusuk merah pada segilima enam akan berhimpit dengan sisi tegak nomor berapa.",
+      "tanda": [
+       {
+        "kutip": "rusuk bergaris merah",
+        "alat": "lingkar",
+        "label": "YANG DICARI"
+       },
+       {
+        "svg": "rusuk-tanda",
+        "alat": "lingkar",
+        "label": "RUSUK MERAH"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Lipat dalam pikiran",
+    "langkah": "Lipat",
+    "ringkas": "Ikuti pojoknya",
+    "narasi": "Kita bayangkan jaring-jaring ini dilipat.",
+    "butir": [
+     {
+      "narasi": "Lima sisi tegak melingkari prisma seperti cincin. Sisi satu bersebelahan dengan sisi dua, dan sisi lima bersambung kembali ke sisi satu.",
+      "tanda": [
+       {
+        "svg": "sisi-1",
+        "alat": "sorot",
+        "label": "SISI 1"
+       },
+       {
+        "svg": "sisi-5",
+        "alat": "sorot",
+        "label": "SISI 5"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "urutan keliling: 1 - 2 - 3",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "sisi-1"
+         },
+         {
+          "angka": "2",
+          "svg": "sisi-2"
+         },
+         {
+          "angka": "3",
+          "svg": "sisi-3"
+         }
+        ]
+       },
+       {
+        "teks": "dilanjutkan: 4 - 5 - 1",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "sisi-4"
+         },
+         {
+          "angka": "5",
+          "svg": "sisi-5"
+         },
+         {
+          "angka": "1",
+          "svg": "sisi-1"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "prisma-segilima",
+       "lipat": [
+        0,
+        0.8
+       ]
+      }
+     },
+     {
+      "narasi": "Segilima enam menempel pada sisi tiga lewat rusuk bawahnya. Pojok kiri bawah segilima adalah pojok bersama sisi dua dan sisi tiga, jadi rusuk kiri bawah menempel pada sisi dua.",
+      "tanda": [
+       {
+        "svg": "rusuk-6-3",
+        "alat": "lingkar",
+        "label": "SISI 3"
+       },
+       {
+        "svg": "rusuk-kiri-bawah",
+        "alat": "lingkar",
+        "label": "SISI 2"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "rusuk bawah = sisi 3",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "sisi-3"
+         }
+        ]
+       },
+       {
+        "teks": "rusuk kiri bawah = sisi 2",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "sisi-2"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "prisma-segilima",
+       "lipat": [
+        0.8,
+        0.92
+       ],
+       "rusuk": [
+        "6"
+       ],
+       "kata": "rusuk "
+      }
+     },
+     {
+      "narasi": "Rusuk merah bersambung di ujung atas rusuk kiri bawah. Di pojok itu hanya bertemu sisi dua dan sisi satu. Rusuk kiri bawah milik sisi dua, jadi rusuk merah milik sisi satu.",
+      "tanda": [
+       {
+        "svg": "rusuk-tanda",
+        "alat": "lingkar",
+        "label": "RUSUK MERAH"
+       },
+       {
+        "svg": "sisi-1",
+        "alat": "sorot",
+        "label": "SISI 1"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pojok atas rusuk kiri bawah = sisi 2 dan sisi 1",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "sisi-2"
+         },
+         {
+          "angka": "1",
+          "svg": "sisi-1"
+         }
+        ]
+       },
+       {
+        "teks": "rusuk merah = sisi 1",
+        "warna": "hijau"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "jaring",
+       "model": "prisma-segilima",
+       "lipat": [
+        0.92,
+        1
+       ],
+       "rusuk": [
+        "6",
+        "1"
+       ],
+       "kata": "rusuk ",
+       "yaw": 1.15,
+       "pit": 0.6
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Rusuk mana ke sisi mana?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Dari sisi tiga ke kiri: sisi tiga, sisi dua, lalu sisi satu. Jadi rusuk merah berhimpit dengan sisi satu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "merah = sisi 1"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi dua menempel pada rusuk kiri bawah, bukan rusuk merah. Di gambar rusuk merah memang terlihat dekat dengan sisi dua.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "2 = rusuk kiri bawah"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi tiga sudah menempel pada rusuk bawah segilima. Rusuk merah bukan rusuk itu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "3 = rusuk bawah"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi empat ada di sebelah kanan sisi tiga, jadi menempel pada rusuk kanan bawah segilima. Itu bukan rusuk merah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "4 = rusuk kanan bawah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung urutannya",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih sisi dua karena di gambar datar rusuk merah terlihat dekat dengan sisi dua.",
+      "tulis": [
+       {
+        "teks": "✗ pilih sisi yang terlihat dekat",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal sisi dua sudah menempel pada rusuk di bawah rusuk merah.",
+      "tulis": [
+       {
+        "teks": "✓ urutkan rusuk mulai dari sisi 3",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "sisi-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Ikuti urutan keliling",
+    "narasi": "Jadi jawabannya A, sisi nomor satu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jaring-jaring prisma segilima. Tipsnya, mulai dari rusuk yang sudah menempel, lalu hitung rusuk berikutnya searah dengan urutan sisi tegak.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · sisi nomor 1",
+        "warna": "biru"
+       },
+       "Konsep: jaring-jaring prisma segilima",
+       {
+        "teks": "Tips: urutkan rusuk segilima seperti sisi tegak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

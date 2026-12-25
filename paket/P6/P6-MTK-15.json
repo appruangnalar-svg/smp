@@ -1,0 +1,1050 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-15",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 15,
+ "elemen": "Aljabar",
+ "subelemen": "Barisan dan Deret",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Pola Gelang Manik-Manik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pola Gelang Manik-Manik"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Andi di Makassar dan Rahmat di Pontianak membuat gelang manik-manik dengan pola yang sama. Gambar menunjukkan untaian gelang tahap 1, tahap 2, dan tahap 3 yang dibentangkan lurus."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 400\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"400\" fill=\"#ffffff\"/><g id=\"tahap-1\"><line x1=\"170\" y1=\"80\" x2=\"468\" y2=\"80\" stroke=\"#9a9a9a\" stroke-width=\"3\"/><g id=\"ujung-1\"><circle cx=\"186\" cy=\"80\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"80\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"80\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-1-1\"><circle cx=\"298\" cy=\"80\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"434\" cy=\"80\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g></g><text id=\"label-tahap-1\" x=\"20\" y=\"90\" font-size=\"28\" fill=\"#1b1b1b\">Tahap 1</text><g id=\"tahap-2\"><line x1=\"170\" y1=\"200\" x2=\"648\" y2=\"200\" stroke=\"#9a9a9a\" stroke-width=\"3\"/><g id=\"ujung-2\"><circle cx=\"186\" cy=\"200\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"200\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"200\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-2-1\"><circle cx=\"298\" cy=\"200\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"434\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-2-2\"><circle cx=\"478\" cy=\"200\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"512\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"546\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"580\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"614\" cy=\"200\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g></g><text id=\"label-tahap-2\" x=\"20\" y=\"210\" font-size=\"28\" fill=\"#1b1b1b\">Tahap 2</text><g id=\"tahap-3\"><line x1=\"170\" y1=\"320\" x2=\"828\" y2=\"320\" stroke=\"#9a9a9a\" stroke-width=\"3\"/><g id=\"ujung-3\"><circle cx=\"186\" cy=\"320\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"320\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"320\" r=\"13\" fill=\"#2e8b57\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-3-1\"><circle cx=\"298\" cy=\"320\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"434\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-3-2\"><circle cx=\"478\" cy=\"320\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"512\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"546\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"580\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"614\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g><g id=\"kelompok-3-3\"><circle cx=\"658\" cy=\"320\" r=\"17\" fill=\"#d94f4f\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"692\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"726\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"760\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/><circle cx=\"794\" cy=\"320\" r=\"12\" fill=\"#f2c94c\" stroke=\"#3b2a4a\" stroke-width=\"2\"/></g></g><text id=\"label-tahap-3\" x=\"20\" y=\"330\" font-size=\"28\" fill=\"#1b1b1b\">Tahap 3</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tahap berikutnya mengikuti pola yang sama. Setiap tahap dibuat sebagai satu gelang tersendiri."
+   }
+  ],
+  "pertanyaan": "Rahmat memiliki persediaan 400 manik. Ia membuat satu gelang untuk setiap tahap dari tahap 4 sampai tahap 12, dan setiap gelang harus selesai penuh. Tentukan setiap pernyataan berikut Benar atau Salah!",
+  "pernyataan": [
+   "Persediaan Rahmat cukup untuk membuat semua gelang itu.",
+   "Setelah semua gelang itu selesai, sisa manik cukup untuk membuat satu gelang tahap 3.",
+   "Jika gelang tahap 4 tidak dibuat, sisa manik setelah gelang tahap 5 sampai tahap 12 selesai cukup untuk membuat satu gelang tahap 3."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Benar, Salah, dan polanya",
+    "narasi": "Kita pahami dulu arti pilihan dan datanya.",
+    "butir": [
+     {
+      "narasi": "Di soal ini kita memilih Benar atau Salah. Benar berarti pernyataan sesuai hasil hitung.",
+      "tulis": [
+       "BENAR = sesuai hasil hitung"
+      ],
+      "tanda": [
+       {
+        "kutip": "Benar atau Salah",
+        "alat": "lingkar",
+        "label": "PILIH SATU"
+       }
+      ]
+     },
+     {
+      "narasi": "Salah berarti ada bagian yang tidak sesuai.",
+      "tulis": [
+       "SALAH = ada yang tidak sesuai"
+      ]
+     },
+     {
+      "narasi": "Setiap tahap dibuat sebagai gelang sendiri. Jadi manik dari semua gelang yang dibuat harus dijumlahkan.",
+      "tanda": [
+       {
+        "kutip": "Setiap tahap dibuat sebagai satu gelang tersendiri.",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Rahmat punya empat ratus manik.",
+      "tanda": [
+       {
+        "kutip": "400 manik",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia membuat satu gelang untuk tiap tahap dari tahap empat sampai tahap dua belas, dan tiap gelang harus selesai penuh.",
+      "tanda": [
+       {
+        "kutip": "tahap 4 sampai tahap 12",
+        "alat": "stabilo",
+        "label": "RENTANG TAHAP"
+       },
+       {
+        "kutip": "setiap gelang harus selesai penuh",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari gambar, tahap satu ada delapan manik, tahap dua tiga belas, dan tahap tiga delapan belas.",
+      "tulis": [
+       {
+        "label": "Pola",
+        "teks": "8 → 13 → 18",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "tahap-1"
+         },
+         {
+          "angka": "13",
+          "svg": "tahap-2"
+         },
+         {
+          "angka": "18",
+          "svg": "tahap-3"
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "svg": "tahap-1",
+        "alat": "sorot",
+        "label": "TAHAP SATU"
+       },
+       {
+        "svg": "tahap-2",
+        "alat": "sorot",
+        "label": "TAHAP DUA"
+       },
+       {
+        "svg": "tahap-3",
+        "alat": "sorot",
+        "label": "TAHAP TIGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiap tahap bertambah satu kelompok berisi lima manik.",
+      "tulis": [
+       {
+        "teks": "manik = 5 × nomor tahap + 3",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         },
+         {
+          "angka": "3",
+          "svg": "ujung-3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Manik tiap gelang",
+    "langkah": "Hitung",
+    "ringkas": "Tahap empat, dua belas, tiga",
+    "narasi": "Pertama kita cari banyak manik pada tiga gelang yang akan dipakai.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu. Ada tiga manik di ujung, dan tiap kelompok berisi lima manik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "ujung = 3 ; tiap kelompok = 5",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "ujung-3"
+         },
+         {
+          "angka": "5",
+          "svg": "kelompok-3-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang kita cari: banyak manik gelang tahap empat, tahap dua belas, dan tahap tiga."
+     },
+     {
+      "narasi": "Kita singkat menjadi U empat, U dua belas, dan U tiga.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "U₄ , U₁₂ , U₃ = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: gelang tahap empat punya empat kelompok. Lima kali empat sama dengan dua puluh.",
+      "tulis": [
+       {
+        "label": "① Kelompok U₄",
+        "teks": "5 × 4 = 20",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "4",
+          "kutip": "tahap 4 sampai tahap 12"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan tiga manik ujung. Dua puluh ditambah tiga sama dengan dua puluh tiga.",
+      "tulis": [
+       {
+        "label": "② Isi U₄",
+        "teks": "20 + 3 = 23",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "23",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: gelang tahap dua belas punya dua belas kelompok. Lima kali dua belas sama dengan enam puluh.",
+      "tulis": [
+       {
+        "label": "③ Kelompok U₁₂",
+        "teks": "5 × 12 = 60",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "12",
+          "kutip": "tahap 4 sampai tahap 12"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: tambahkan tiga manik ujung. Enam puluh ditambah tiga sama dengan enam puluh tiga.",
+      "tulis": [
+       {
+        "label": "④ Isi U₁₂",
+        "teks": "60 + 3 = 63",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h3"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "63",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: gelang tahap tiga punya tiga kelompok. Lima kali tiga sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "⑤ Kelompok U₃",
+        "teks": "5 × 3 = 15",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "3",
+          "pernyataan": 2
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam: tambahkan tiga manik ujung. Lima belas ditambah tiga sama dengan delapan belas.",
+      "tulis": [
+       {
+        "label": "⑥ Isi U₃",
+        "teks": "15 + 3 = 18",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h5"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi tahap empat memakai dua puluh tiga manik, tahap dua belas enam puluh tiga, dan tahap tiga delapan belas.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "U₄ = 23 ; U₁₂ = 63 ; U₃ = 18",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "23",
+          "hasil": "h2"
+         },
+         {
+          "angka": "63",
+          "hasil": "h4"
+         },
+         {
+          "angka": "18",
+          "hasil": "h6"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlah semua gelang",
+    "langkah": "Hitung",
+    "ringkas": "Banyak gelang kali rata-rata",
+    "narasi": "Berikutnya kita jumlahkan manik semua gelang dari tahap empat sampai tahap dua belas.",
+    "butir": [
+     {
+      "narasi": "Dari hitungan tadi, gelang tahap empat memakai dua puluh tiga manik, dan gelang tahap dua belas enam puluh tiga manik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "U₄ = 23 ; U₁₂ = 63",
+        "hasil": [
+         {
+          "angka": "23",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "63",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari: jumlah manik untuk semua gelang itu.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jumlah semua gelang = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dari tahap empat sampai tahap dua belas, selisih nomornya dua belas dikurangi empat sama dengan delapan.",
+      "tulis": [
+       {
+        "label": "① Selisih nomor",
+        "teks": "12 − 4 = 8",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "tahap 4 sampai tahap 12"
+         },
+         {
+          "angka": "4",
+          "kutip": "tahap 4 sampai tahap 12"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kedua ujung ikut dihitung, jadi banyak gelang delapan ditambah satu sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "② Banyak gelang",
+        "teks": "8 + 1 = 9",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: manik naik sama rata, jadi rata-rata semua gelang sama dengan rata-rata gelang pertama dan terakhir."
+     },
+     {
+      "narasi": "Jumlah keduanya: dua puluh tiga ditambah enam puluh tiga sama dengan delapan puluh enam.",
+      "tulis": [
+       {
+        "label": "③ Dua ujung",
+        "teks": "23 + 63 = 86",
+        "dari": [
+         {
+          "angka": "23",
+          "hasil": "d1"
+         },
+         {
+          "angka": "63",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "86",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: rata-ratanya delapan puluh enam dibagi dua, yaitu empat puluh tiga manik.",
+      "tulis": [
+       {
+        "label": "④ Rata-rata",
+        "teks": "86 : 2 = 43",
+        "dari": [
+         {
+          "angka": "86",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "43",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima: sembilan gelang, masing-masing rata-rata empat puluh tiga."
+     },
+     {
+      "narasi": "Sembilan kali empat puluh tiga sama dengan tiga ratus delapan puluh tujuh.",
+      "tulis": [
+       {
+        "label": "⑤ Jumlah",
+        "teks": "9 × 43 = 387",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h2"
+         },
+         {
+          "angka": "43",
+          "hasil": "h4"
+         }
+        ],
+        "hasil": {
+         "angka": "387",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi semua gelang dari tahap empat sampai tahap dua belas memerlukan tiga ratus delapan puluh tujuh manik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jumlah = 387 manik",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "387",
+          "hasil": "h5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan pertama",
+    "langkah": "P1",
+    "ringkas": "Persediaan cukup semua gelang?",
+    "narasi": "Kita mulai dari pernyataan pertama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: apakah persediaan Rahmat cukup untuk membuat semua gelang dari tahap empat sampai tahap dua belas?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: persediaan Rahmat empat ratus manik. Semua gelang itu memerlukan tiga ratus delapan puluh tujuh manik.",
+      "tanda": [
+       {
+        "kutip": "400 manik",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "persediaan = 400 ; perlu = 387",
+        "dari": [
+         {
+          "angka": "400",
+          "kutip": "400 manik"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "400",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "387",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek apakah cukup. Empat ratus dikurangi tiga ratus delapan puluh tujuh sama dengan tiga belas.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "persediaan ≥ perlu ?"
+       },
+       {
+        "label": "① Sisa",
+        "teks": "400 − 387 = 13",
+        "dari": [
+         {
+          "angka": "400",
+          "hasil": "e1"
+         },
+         {
+          "angka": "387",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sisanya tiga belas, tidak minus. Jadi persediaan cukup, dan pernyataan pertama Benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "387 kurang dari 400"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa 13 ≥ 0 → cukup → Benar",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "g1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan kedua",
+    "langkah": "P2",
+    "ringkas": "Sisa cukup gelang tahap tiga?",
+    "narasi": "Sekarang pernyataan kedua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Klaimnya: setelah semua gelang itu selesai, apakah sisa manik cukup untuk satu gelang tahap tiga?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Buktinya: persediaan empat ratus manik, dan semua gelang tadi memakai tiga ratus delapan puluh tujuh manik.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "persediaan = 400 ; terpakai = 387",
+        "dari": [
+         {
+          "angka": "400",
+          "kutip": "400 manik"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "400",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "387",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "400 manik",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Gelang tahap tiga butuh delapan belas manik.",
+      "tulis": [
+       {
+        "teks": "U₃ = 18",
+        "hasil": {
+         "angka": "18",
+         "id": "e3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicek: apakah sisa manik mencapai kebutuhan gelang tahap tiga?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa ≥ U₃ ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisa manik adalah empat ratus dikurangi tiga ratus delapan puluh tujuh, yaitu tiga belas.",
+      "tulis": [
+       {
+        "label": "① Sisa",
+        "teks": "400 − 387 = 13",
+        "dari": [
+         {
+          "angka": "400",
+          "hasil": "e1"
+         },
+         {
+          "angka": "387",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bandingkan. Tiga belas kurang dari delapan belas.",
+      "tulis": [
+       {
+        "label": "② Bandingkan",
+        "teks": "13 < 18",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "g1"
+         },
+         {
+          "angka": "18",
+          "hasil": "e3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Gelang tahap tiga memang lebih kecil dari gelang yang lain, tetapi sisa manik tetap kurang."
+     },
+     {
+      "narasi": "Sisa tiga belas hanya pas untuk gelang tahap dua. Pernyataan kedua Salah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa kurang → Salah",
+        "warna": "merah"
+       }
+      ],
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "13 kurang dari 18"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan ketiga",
+    "langkah": "P3",
+    "ringkas": "Tahap empat dilewati",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Pada klaim ini, gelang tahap empat tidak dibuat.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah tahap lima sampai dua belas, cukupkah sisanya untuk satu gelang tahap tiga?"
+     },
+     {
+      "narasi": "Buktinya: persediaan empat ratus manik, dan semua gelang tadi memakai tiga ratus delapan puluh tujuh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "persediaan = 400 ; terpakai = 387",
+        "dari": [
+         {
+          "angka": "400",
+          "kutip": "400 manik"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "400",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "387",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "tanda": [
+       {
+        "kutip": "400 manik",
+        "alat": "lingkar",
+        "label": "PERSEDIAAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Gelang tahap empat memakai dua puluh tiga, dan gelang tahap tiga delapan belas.",
+      "tulis": [
+       {
+        "teks": "U₄ = 23 ; U₃ = 18",
+        "hasil": [
+         {
+          "angka": "23",
+          "id": "e3",
+          "kotak": false
+         },
+         {
+          "angka": "18",
+          "id": "e4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicek: apakah sisa baru mencapai kebutuhan gelang tahap tiga?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisa baru ≥ U₃ ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: kalau semua gelang dibuat, sisanya empat ratus dikurangi tiga ratus delapan puluh tujuh, yaitu tiga belas.",
+      "tulis": [
+       {
+        "label": "① Sisa awal",
+        "teks": "400 − 387 = 13",
+        "dari": [
+         {
+          "angka": "400",
+          "hasil": "e1"
+         },
+         {
+          "angka": "387",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "g1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: gelang tahap empat tidak dibuat, jadi dua puluh tiga manik tidak terpakai."
+     },
+     {
+      "narasi": "Sisa baru tiga belas ditambah dua puluh tiga sama dengan tiga puluh enam.",
+      "tulis": [
+       {
+        "label": "② Sisa baru",
+        "teks": "13 + 23 = 36",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "g1"
+         },
+         {
+          "angka": "23",
+          "hasil": "e3"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "g2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bandingkan. Tiga puluh enam lebih dari delapan belas.",
+      "tulis": [
+       {
+        "label": "③ Bandingkan",
+        "teks": "36 > 18",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "g2"
+         },
+         {
+          "angka": "18",
+          "hasil": "e4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sisa baru cukup untuk gelang tahap tiga, jadi pernyataan ketiga Benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "36 lebih dari 18"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisa baru lebih → Benar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jumlah bukan kali suku terakhir",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira jumlah semua gelang sama dengan sembilan kali manik gelang terakhir. Hasilnya terlalu besar, karena gelang awal lebih sedikit.",
+      "tulis": [
+       {
+        "teks": "✗ 9 × 63 = 567",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 9 × 43 = 387",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa bahwa gelang tahap empat batal dibuat. Dua puluh tiga manik itu kembali menjadi sisa.",
+      "tulis": [
+       {
+        "teks": "✗ sisa tetap 13 → Salah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 13 + 23 = 36 → cukup",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung jumlah, bandingkan persediaan",
+    "narasi": "Jadi jawabannya: pernyataan satu Benar, pernyataan dua Salah, pernyataan tiga Benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jumlah suku pada deret dan kecukupan bahan. Caranya memakai rumus jumlah suku. Tipsnya, bandingkan hasilnya dengan persediaan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: jumlah n suku (deret) dan kecukupan bahan",
+       {
+        "label": "Catatan",
+        "gaya": "rumus",
+        "teks": "jumlah = banyak suku : 2 × (suku awal + suku akhir)"
+       },
+       {
+        "teks": "Tips: bandingkan hasil dengan persediaan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

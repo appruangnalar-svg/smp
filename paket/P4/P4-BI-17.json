@@ -1,0 +1,325 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-BI-17",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 17,
+ "subelemen": "Menyusun prediksi berdasarkan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Formulir di Laci",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Formulir di Laci"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nurul melompat kegirangan di halaman sekolahnya di Ternate. Namanya tertulis di papan pengumuman. Ia terpilih mengikuti pelatihan robotika di Makassar selama tiga bulan. “Aku pasti berangkat!” serunya kepada Bu Salma. Formulir persetujuan langsung ia masukkan ke dalam tas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di rumah, adiknya, Ical, duduk di ambang pintu dengan buku terbuka. “Kak, nanti siapa yang membacakan soal untukku?” tanyanya. Penglihatan Ical kurang jelas, sehingga setiap malam Nurul membacakan pelajarannya. Ibu baru pulang dari pasar setelah isya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam itu Nurul membuka formulir, menutupnya, lalu membukanya lagi. Ia membayangkan meja penuh kabel dan robot kecil. Ia juga membayangkan Ical mengeja sendirian di bawah lampu. Formulir itu akhirnya ia simpan di laci."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Esoknya Nurul bertanya banyak hal kepada Bu Salma. Kapan batas akhirnya? Adakah buku pelajaran berhuruf besar? Bolehkah ia menelepon adiknya setiap malam? “Masih ada waktu lima hari,” kata Bu Salma sambil mencatat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Nurul merekam suaranya. Ia membacakan satu bab IPA pelan-pelan, lalu memutarnya di depan Ical. Ical tertawa. “Suara Kakak seperti penyiar radio.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nurul ikut tertawa. Ia menarik laci, mengambil formulir, dan meletakkannya di atas meja. Bolpoinnya sudah terbuka, tetapi tempat tanda tangan masih kosong."
+   }
+  ],
+  "pertanyaan": "Apa yang kemungkinan terjadi apabila Nurul akhirnya berangkat ke Makassar? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Ical berhenti belajar karena tidak ada lagi yang dapat membantunya."
+   },
+   {
+    "huruf": "B",
+    "teks": "Ical belajar dengan mendengarkan rekaman suara Nurul."
+   },
+   {
+    "huruf": "C",
+    "teks": "Nurul berusaha menghubungi Ical dari Makassar pada malam hari."
+   },
+   {
+    "huruf": "D",
+    "teks": "Ibu berhenti berdagang di pasar agar dapat menggantikan Nurul."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu cerita dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari petunjuknya",
+    "langkah": "Pahami",
+    "ringkas": "Lihat persiapan Nurul",
+    "narasi": "Cerita berhenti sebelum Nurul memutuskan. Kita cari petunjuk dari persiapannya.",
+    "butir": [
+     {
+      "narasi": "Nurul menyiapkan tiga hal: buku berhuruf besar, telepon setiap malam, dan rekaman suara.",
+      "tanda": [
+       {
+        "kutip": "Adakah buku pelajaran berhuruf besar?",
+        "alat": "stabilo",
+        "label": "PERSIAPAN 1"
+       },
+       {
+        "kutip": "Bolehkah ia menelepon adiknya setiap malam?",
+        "alat": "stabilo",
+        "label": "PERSIAPAN 2"
+       },
+       {
+        "kutip": "Sore itu Nurul merekam suaranya.",
+        "alat": "stabilo",
+        "label": "PERSIAPAN 3"
+       }
+      ],
+      "tulis": [
+       "Petunjuk: buku, telepon, rekaman"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: Ical berhenti belajar",
+    "langkah": "A",
+    "ringkas": "Bertentangan dengan persiapan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Ical akan berhenti belajar?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Nurul sudah menyiapkan cara supaya Ical tetap bisa belajar. Ical pun senang mendengar rekamannya.",
+      "tanda": [
+       {
+        "kutip": "Ical tertawa.",
+        "alat": "garis",
+        "label": "MAU MENDENGAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini bertentangan dengan petunjuk. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "sudah ada persiapan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: rekaman suara",
+    "langkah": "B",
+    "ringkas": "Ada petunjuknya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Ical akan memakai rekaman Nurul?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Nurul merekam satu bab IPA dan sudah mencobanya di depan Ical.",
+      "tanda": [
+       {
+        "kutip": "Ia membacakan satu bab IPA pelan-pelan, lalu memutarnya di depan Ical.",
+        "alat": "stabilo",
+        "label": "PETUNJUK"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini didukung cerita. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "rekaman sudah dicoba"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: menghubungi Ical",
+    "langkah": "C",
+    "ringkas": "Ada petunjuknya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul akan berusaha menghubungi Ical?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia sudah bertanya apakah boleh menelepon adiknya setiap malam.",
+      "tanda": [
+       {
+        "kutip": "Bolehkah ia menelepon adiknya setiap malam?",
+        "alat": "stabilo",
+        "label": "PETUNJUK"
+       }
+      ]
+     },
+     {
+      "narasi": "Prediksi ini juga didukung cerita. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "ingin menelepon adiknya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: Ibu berhenti berdagang",
+    "langkah": "D",
+    "ringkas": "Tidak ada petunjuk",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Ibu akan berhenti berdagang?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Cerita hanya menyebut Ibu pulang setelah isya. Tidak ada rencana berhenti berdagang.",
+      "tanda": [
+       {
+        "kutip": "Ibu baru pulang dari pasar setelah isya.",
+        "alat": "garis",
+        "label": "HANYA INI"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada petunjuknya. Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tidak ada petunjuk"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Prediksi perlu petunjuk",
+    "narasi": "Opsi A dan D terdengar mungkin terjadi.",
+    "butir": [
+     {
+      "narasi": "Prediksi yang baik berangkat dari petunjuk cerita, bukan dari perkiraan kita sendiri.",
+      "tulis": [
+       {
+        "teks": "✗ Mungkin terjadi → pilih",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Ada petunjuk di cerita → pilih",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "B dan C",
+    "narasi": "Jadi jawabannya B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan unsur cerita. Tipsnya, tandai persiapan tokoh karena itu petunjuk kelanjutannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari unsur cerita",
+       {
+        "teks": "Tips: persiapan tokoh = petunjuk",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

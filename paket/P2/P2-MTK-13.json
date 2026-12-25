@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-13",
  "paket": 2,
  "mapel": "Matematika",
@@ -8,41 +8,45 @@
  "subelemen": "Fungsi",
  "level": "Aplikasi",
  "bentuk": "PG",
- "kunci": "A",
- "judul": "Tarif Ojek Daring",
+ "kunci": "C",
+ "judul": "Lilin Saat Listrik Padam",
  "lembar": {
   "blok": [
    {
+    "tipe": "judul",
+    "teks": "Lilin Saat Listrik Padam"
+   },
+   {
     "tipe": "paragraf",
-    "teks": "Wayan tinggal di Singaraja dan sering memakai ojek daring \"Ojek Buleleng\". Tarif ojek tersebut terdiri atas tarif awal yang sama untuk setiap perjalanan ditambah tarif per kilometer yang tetap. Wayan menuliskan jarak perjalanan dan tarif yang ia bayar dalam bentuk himpunan pasangan berurutan sebagai berikut."
+    "teks": "Listrik di rumah Wayan di Singaraja padam. Wayan menyalakan sebatang lilin yang baru, lalu mencatat tinggi lilin setelah menyala beberapa jam. Lilin itu memendek dengan laju tetap."
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 800 230\">\n<rect x=\"20\" y=\"30\" width=\"760\" height=\"180\" rx=\"22\" fill=\"#5EEAD4\"/><rect x=\"45\" y=\"50\" width=\"710\" height=\"140\" rx=\"14\" fill=\"#FFFBEB\"/>\n<circle cx=\"70\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"125\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"180\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"235\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"290\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"345\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"400\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"455\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"510\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"565\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"620\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/><circle cx=\"675\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"6\"/>\n<text x=\"400\" y=\"100\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#EA580C\">Catatan Tarif Ojek Daring Wayan</text>\n<g id=\"himpunan\"><text x=\"58\" y=\"160\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">{</text>\n<text id=\"pasang-1\" x=\"150\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(2, 11.000),</text><text id=\"pasang-2\" x=\"300\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(4, 16.000),</text><text id=\"pasang-3\" x=\"460\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(6, 21.000),</text><text id=\"pasang-4\" x=\"620\" y=\"160\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">(10, 31.000)</text>\n<text x=\"722\" y=\"160\" font-size=\"30\" font-weight=\"700\" fill=\"#1E1B4B\">}</text></g>\n</svg>",
-    "lebar": 0.9
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 330' font-family='Arial, Helvetica, sans-serif'><rect id='semua-lilin' x='10' y='10' width='780' height='310' rx='18' fill='#FFF7ED'/><path d='M40 255 L760 255' stroke='#78350F' stroke-width='5'/><g id='lilin-1'><rect x='106' y='87' width='48' height='168' rx='6' fill='#FDBA74' stroke='#9A3412' stroke-width='3'/><path d='M130 87 l0 -10' stroke='#1F2937' stroke-width='4'/><ellipse cx='130' cy='67' rx='7' ry='12' fill='#F59E0B'/></g><text id='tinggi-1' x='168' y='181.0' font-size='28' font-weight='700' fill='#1E1B4B'>21 cm</text><text id='jam-1' x='130' y='295' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>2 jam</text><g id='lilin-2'><rect x='286' y='135' width='48' height='120' rx='6' fill='#FDBA74' stroke='#9A3412' stroke-width='3'/><path d='M310 135 l0 -10' stroke='#1F2937' stroke-width='4'/><ellipse cx='310' cy='115' rx='7' ry='12' fill='#F59E0B'/></g><text id='tinggi-2' x='348' y='205.0' font-size='28' font-weight='700' fill='#1E1B4B'>15 cm</text><text id='jam-2' x='310' y='295' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>4 jam</text><g id='lilin-3'><rect x='466' y='159' width='48' height='96' rx='6' fill='#FDBA74' stroke='#9A3412' stroke-width='3'/><path d='M490 159 l0 -10' stroke='#1F2937' stroke-width='4'/><ellipse cx='490' cy='139' rx='7' ry='12' fill='#F59E0B'/></g><text id='tinggi-3' x='528' y='217.0' font-size='28' font-weight='700' fill='#1E1B4B'>12 cm</text><text id='jam-3' x='490' y='295' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>5 jam</text><g id='lilin-4'><rect x='646' y='207' width='48' height='48' rx='6' fill='#FDBA74' stroke='#9A3412' stroke-width='3'/><path d='M670 207 l0 -10' stroke='#1F2937' stroke-width='4'/><ellipse cx='670' cy='187' rx='7' ry='12' fill='#F59E0B'/></g><text id='tinggi-4' x='708' y='241.0' font-size='28' font-weight='700' fill='#1E1B4B'>6 cm</text><text id='jam-4' x='670' y='295' font-size='28' font-weight='700' text-anchor='middle' fill='#1E1B4B'>7 jam</text></svg>",
+    "lebar": 0.95
    },
    {
     "tipe": "paragraf",
-    "teks": "Catatan tersebut ditulis dalam bentuk (jarak dalam kilometer (km), tarif dalam rupiah). Sebagai contoh, (2, 11.000) memiliki arti bahwa perjalanan sejauh 2 km dikenakan tarif sebesar Rp11.000,00."
+    "teks": "Catatan itu dapat ditulis sebagai himpunan pasangan berurutan (lama menyala dalam jam, tinggi lilin dalam cm), yaitu {(2, 21), (4, 15), (5, 12), (7, 6)}."
    }
   ],
-  "pertanyaan": "Jika x adalah jarak perjalanan dalam km, rumus fungsi f(x) yang menyatakan tarif ojek daring adalah ....",
+  "pertanyaan": "Jika x adalah lama lilin menyala dalam jam, rumus fungsi f(x) yang menyatakan tinggi lilin dalam cm adalah ....",
   "opsi": [
    {
     "huruf": "A",
-    "teks": "f(x) = 2.500x + 6.000"
+    "teks": "f(x) = 3x + 15"
    },
    {
     "huruf": "B",
-    "teks": "f(x) = 3.000x + 5.000"
+    "teks": "f(x) = 21 − 3x"
    },
    {
     "huruf": "C",
-    "teks": "f(x) = 5.500x"
+    "teks": "f(x) = 27 − 3x"
    },
    {
     "huruf": "D",
-    "teks": "f(x) = 2.500x + 11.000"
+    "teks": "f(x) = 27 − 6x"
    }
   ]
  },
@@ -56,7 +60,7 @@
     "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
     "butir": [
      {
-      "jeda": 4,
+      "jeda": 5,
       "narasi": ""
      }
     ]
@@ -65,35 +69,201 @@
     "jenis": "baca",
     "judul": "Arti pasangan",
     "langkah": "Pahami",
-    "ringkas": "(km, tarif)",
+    "ringkas": "Tingginya berkurang",
     "narasi": "Kita pahami dulu arti setiap pasangan.",
     "butir": [
      {
-      "narasi": "Angka pertama adalah jarak dalam kilometer, angka kedua adalah tarifnya. Misalnya dua kilometer tarifnya sebelas ribu rupiah.",
+      "narasi": "Angka pertama lama menyala, angka kedua tinggi lilin. Setelah dua jam, tingginya dua puluh satu sentimeter.",
       "tanda": [
        {
-        "kutip": "(2, 11.000) memiliki arti bahwa perjalanan sejauh 2 km dikenakan tarif sebesar Rp11.000,00.",
-        "alat": "stabilo",
-        "label": "CARA MEMBACA"
+        "svg": "jam-1",
+        "alat": "sorot",
+        "label": "LAMA"
+       },
+       {
+        "svg": "tinggi-1",
+        "alat": "sorot",
+        "label": "TINGGI"
        }
       ],
       "tulis": [
-       "(x, f(x)) = (jarak, tarif)"
+       "(x, f(x)) = (jam, tinggi)"
       ]
      },
      {
-      "narasi": "Tarif awal tetap, tarif per kilometer juga tetap. Jadi fungsinya linear, berbentuk f x sama dengan a x ditambah b. Kita cari a dan b.",
+      "narasi": "Makin lama menyala, lilin makin pendek. Jadi nilai fungsinya turun.",
       "tanda": [
        {
-        "svg": "himpunan",
+        "svg": "semua-lilin",
         "alat": "sorot",
-        "label": "DATA"
+        "label": "MAKIN PENDEK"
        }
       ],
       "tulis": [
+       "x naik → f(x) turun"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari turun per jam",
+    "langkah": "Hitung",
+    "ringkas": "Turun berapa tiap jam?",
+    "narasi": "Kita cari dulu lilin memendek berapa sentimeter setiap jam.",
+    "butir": [
+     {
+      "narasi": "Setelah dua jam, tingginya dua puluh satu sentimeter.",
+      "tulis": [
        {
-        "teks": "f(x) = ax + b → cari a dan b",
-        "warna": "biru"
+        "teks": "2 jam → 21 cm",
+        "label": "Diketahui",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "jam-1"
+         },
+         {
+          "angka": "21",
+          "svg": "tinggi-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "21",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah empat jam, tingginya lima belas sentimeter.",
+      "tulis": [
+       {
+        "teks": "4 jam → 15 cm",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "jam-2"
+         },
+         {
+          "angka": "15",
+          "svg": "tinggi-2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "15",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: turun berapa setiap satu jam?",
+      "tulis": [
+       {
+        "teks": "turun per jam = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: tingginya berkurang dari dua puluh satu ke lima belas. Turunnya enam sentimeter.",
+      "tulis": [
+       {
+        "teks": "21 − 15 = 6",
+        "label": "① Turun",
+        "dari": [
+         {
+          "angka": "21",
+          "hasil": "d2"
+         },
+         {
+          "angka": "15",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: selisih waktunya dua jam.",
+      "tulis": [
+       {
+        "teks": "4 − 2 = 2",
+        "label": "② Waktu",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d3"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: enam sentimeter dibagi dua jam, hasilnya tiga sentimeter setiap jam.",
+      "tulis": [
+       {
+        "teks": "6 : 2 = 3",
+        "label": "③ Per jam",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, lilin memendek tiga sentimeter setiap jam.",
+      "tulis": [
+       {
+        "teks": "turun 3 cm per jam",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h3"
+         }
+        ],
+        "warna": "hijau"
        }
       ]
      }
@@ -101,63 +271,175 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Cari a dan b",
+    "judul": "Cari tinggi mula-mula",
     "langkah": "Hitung",
-    "ringkas": "a = tarif per km",
-    "narasi": "Kita cari a dulu, yaitu kenaikan tarif tiap satu kilometer.",
+    "ringkas": "Kembalikan yang terbakar",
+    "narasi": "Sekarang kita cari tinggi lilin sebelum dinyalakan.",
     "butir": [
      {
-      "narasi": "Dari dua ke empat kilometer, jarak naik dua. Tarifnya naik dari sebelas ribu ke enam belas ribu, naik lima ribu.",
-      "tanda": [
-       {
-        "svg": "pasang-1",
-        "alat": "lingkar"
-       },
-       {
-        "svg": "pasang-2",
-        "alat": "lingkar"
-       }
-      ],
-      "tulis": [
-       "jarak: 4 − 2 = 2 km",
-       "tarif: 16.000 − 11.000 = 5.000"
-      ]
-     },
-     {
-      "narasi": "Jadi tiap satu kilometer naik lima ribu dibagi dua, yaitu dua ribu lima ratus rupiah.",
+      "narasi": "Lilin memendek tiga sentimeter setiap jam.",
       "tulis": [
        {
-        "teks": "a = 5.000 : 2 = 2.500",
-        "warna": "hijau"
+        "teks": "turun per jam = 3",
+        "label": "Diketahui",
+        "hasil": {
+         "angka": "3",
+         "id": "d1",
+         "kotak": false
+        }
        }
       ]
      },
      {
-      "narasi": "Masukkan pasangan pertama. Dua ribu lima ratus kali dua sama dengan lima ribu. Supaya hasilnya sebelas ribu, b harus enam ribu.",
+      "narasi": "Setelah dua jam, tingginya dua puluh satu sentimeter.",
       "tulis": [
-       "f(2) = 2.500 × 2 + b = 11.000",
-       "5.000 + b = 11.000",
        {
-        "teks": "b = 6.000",
-        "warna": "hijau"
+        "teks": "2 jam → 21 cm",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "jam-1"
+         },
+         {
+          "angka": "21",
+          "svg": "tinggi-1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "21",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
        }
       ]
      },
      {
-      "narasi": "Cek dengan pasangan lain. Untuk sepuluh kilometer: dua puluh lima ribu ditambah enam ribu sama dengan tiga puluh satu ribu. Cocok.",
-      "tanda": [
-       {
-        "svg": "pasang-4",
-        "alat": "lingkar"
-       }
-      ],
+      "narasi": "Yang ditanya: tinggi lilin mula-mula.",
       "tulis": [
        {
-        "teks": "f(x) = 2.500x + 6.000",
-        "warna": "biru"
-       },
+        "teks": "tinggi awal = … ?",
+        "label": "Ditanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: selama dua jam, yang terbakar tiga kali dua, yaitu enam sentimeter.",
+      "tulis": [
        {
-        "teks": "cek f(10) = 25.000 + 6.000 = 31.000 ✓",
+        "teks": "3 × 2 = 6",
+        "label": "① Terbakar",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tambahkan lagi ke tinggi sekarang. Dua puluh satu tambah enam sama dengan dua puluh tujuh.",
+      "tulis": [
+       {
+        "teks": "21 + 6 = 27",
+        "label": "② Awal",
+        "dari": [
+         {
+          "angka": "21",
+          "hasil": "d3"
+         },
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "27",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek dengan tujuh jam. Tiga kali tujuh sama dengan dua puluh satu.",
+      "tulis": [
+       {
+        "teks": "3 × 7 = 21",
+        "label": "③ Cek",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "d1"
+         },
+         {
+          "angka": "7",
+          "svg": "jam-4"
+         }
+        ],
+        "hasil": {
+         "angka": "21",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh tujuh dikurangi dua puluh satu sama dengan enam. Cocok dengan gambar.",
+      "tulis": [
+       {
+        "teks": "27 − 21 = 6",
+        "label": "④ Cek",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "h2"
+         },
+         {
+          "angka": "21",
+          "hasil": "h3"
+         },
+         {
+          "angka": "6",
+          "svg": "tinggi-4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, tinggi awal dua puluh tujuh, lalu berkurang tiga setiap jam."
+     },
+     {
+      "narasi": "Fungsinya f x sama dengan dua puluh tujuh kurang tiga x.",
+      "tulis": [
+       {
+        "teks": "f(x) = 27 − 3x",
+        "label": "Jadi",
+        "dari": [
+         {
+          "angka": "27",
+          "hasil": "h2"
+         },
+         {
+          "angka": "3",
+          "hasil": "d1"
+         }
+        ],
         "warna": "hijau"
        }
       ]
@@ -168,46 +450,46 @@
     "jenis": "uji",
     "judul": "Cek setiap opsi",
     "langkah": "Opsi",
-    "ringkas": "Cek lebih dari 1 pasangan",
-    "narasi": "Kita uji setiap opsi dengan data.",
+    "ringkas": "Cocokkan dua angkanya",
+    "narasi": "Kita cocokkan setiap opsi dengan hasil tadi.",
     "butir": [
      {
-      "narasi": "Opsi A cocok untuk semua pasangan. Dua kilometer sebelas ribu, empat kilometer enam belas ribu, sepuluh kilometer tiga puluh satu ribu.",
+      "narasi": "Opsi A bertanda tambah. Artinya lilin makin tinggi, padahal lilin makin pendek.",
       "tanda": [
        {
         "opsi": "A",
-        "benar": true,
-        "catatan": "cocok semua pasangan"
+        "benar": false,
+        "catatan": "lilin tidak bertambah tinggi"
        }
       ]
      },
      {
-      "narasi": "Opsi B cocok untuk dua kilometer, hasilnya sebelas ribu. Tapi untuk empat kilometer hasilnya tujuh belas ribu, padahal harusnya enam belas ribu.",
+      "narasi": "Opsi B memakai dua puluh satu sebagai tinggi awal. Padahal itu tinggi setelah dua jam.",
       "tanda": [
        {
         "opsi": "B",
         "benar": false,
-        "catatan": "f(4) = 17.000 ≠ 16.000"
+        "catatan": "21 itu setelah 2 jam"
        }
       ]
      },
      {
-      "narasi": "Opsi C juga cocok untuk dua kilometer. Tapi untuk empat kilometer hasilnya dua puluh dua ribu, padahal harusnya enam belas ribu.",
+      "narasi": "Opsi C memakai tinggi awal dua puluh tujuh dan turun tiga setiap jam. Cocok.",
       "tanda": [
        {
         "opsi": "C",
-        "benar": false,
-        "catatan": "f(4) = 22.000 ≠ 16.000"
+        "benar": true,
+        "catatan": "awal 27, turun 3"
        }
       ]
      },
      {
-      "narasi": "Opsi D, untuk dua kilometer hasilnya enam belas ribu. Padahal harusnya sebelas ribu. Tidak cocok sejak pasangan pertama.",
+      "narasi": "Opsi D memakai turun enam. Padahal enam sentimeter itu untuk dua jam.",
       "tanda": [
        {
         "opsi": "D",
         "benar": false,
-        "catatan": "f(2) = 16.000 ≠ 11.000"
+        "catatan": "6 cm itu untuk 2 jam"
        }
       ]
      }
@@ -217,23 +499,18 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Cek minimal 2 pasangan",
-    "narasi": "Opsi B dan C paling menjebak.",
+    "ringkas": "Data pertama bukan awal",
+    "narasi": "Awas, data pertama bukan tinggi mula-mula.",
     "butir": [
      {
-      "narasi": "Kesalahannya, hanya mengecek pasangan pertama. Opsi B dan C sama-sama cocok untuk dua kilometer, tapi gagal di pasangan kedua.",
+      "narasi": "Dua puluh satu adalah tinggi setelah dua jam menyala. Tinggi awal adalah saat x sama dengan nol.",
       "tulis": [
        {
-        "teks": "✗ cek 1 pasangan → pilih B atau C",
+        "teks": "✗ data pertama = nilai awal",
         "warna": "merah"
-       }
-      ]
-     },
-     {
-      "narasi": "Rumus yang benar harus cocok untuk semua pasangan. Minimal cek dua pasangan.",
-      "tulis": [
+       },
        {
-        "teks": "✓ cek minimal 2 pasangan",
+        "teks": "✓ nilai awal = saat x = 0",
         "warna": "hijau"
        }
       ]
@@ -244,19 +521,19 @@
     "jenis": "jawab",
     "judul": "Jawaban",
     "langkah": "Jawaban",
-    "ringkas": "a dulu, baru b",
-    "narasi": "Jadi jawabannya A, f x sama dengan dua ribu lima ratus x ditambah enam ribu.",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C.",
     "butir": [
      {
-      "narasi": "Konsepnya rumus fungsi linear dari pasangan berurutan. Tipsnya, cari kenaikan per satuan dulu, lalu cari b dari satu pasangan.",
+      "narasi": "Konsepnya fungsi linear yang turun. Tipsnya, kalau nilainya berkurang, angka di depan x bertanda kurang.",
       "tulis": [
        {
-        "teks": "Jawaban: A · f(x) = 2.500x + 6.000",
+        "teks": "Jawaban: C",
         "warna": "biru"
        },
-       "Konsep: fungsi linear f(x) = ax + b",
+       "Konsep: fungsi linear turun",
        {
-        "teks": "Tips: a = selisih tarif : selisih jarak",
+        "teks": "Tips: nilai turun → tanda kurang",
         "warna": "hijau"
        }
       ]

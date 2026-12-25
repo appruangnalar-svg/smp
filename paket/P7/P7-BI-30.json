@@ -1,0 +1,362 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-30",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 30,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Menilai kesesuaian antara ilustrasi dengan isi teks",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Pot Bunga Pak Karta",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pot Bunga Pak Karta"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Gilang dan Putri bermain bola di gang. Tendangan Gilang terlalu keras. Bola melambung melewati pagar, memantul, lalu kembali ke gang. Terdengar bunyi “prang!” dari halaman Pak Karta."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gilang mengintip dari balik pagar sambil memeluk bola. Jantungnya berdebar kencang. Sebuah pot tanah liat pecah di halaman. Bunga melati di dalamnya tergeletak. “Ayo pulang. Pak Karta sedang pergi. Tidak ada yang tahu,” bisiknya dengan wajah pucat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><g id='g1-latar'><rect width='900' height='460' rx='16' fill='#E0F2FE'/><path d='M0 376 L900 376 L900 444 Q900 460 884 460 L16 460 Q0 460 0 444 Z' fill='#BBF7D0'/></g><rect x='590' y='130' width='270' height='230' fill='#FEF3C7' stroke='#B45309' stroke-width='3'/><path d='M566 136 L725 46 L884 136 Z' fill='#B91C1C'/><rect x='740' y='220' width='76' height='140' fill='#92400E'/><circle cx='802' cy='292' r='5' fill='#FDE68A'/><rect x='626' y='196' width='78' height='66' fill='#BAE6FD' stroke='#B45309' stroke-width='5'/><rect x='724' y='348' width='108' height='14' fill='#A8A29E'/><rect x='710' y='362' width='136' height='14' fill='#A8A29E'/><g id='g1-putri'><g transform='translate(92 290) scale(0.9)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#D9A47A'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#D9A47A'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><path d='M-26 72 L26 72 L36 120 L-36 120 Z' fill='#9D174D'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#F472B6'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><path d='M-37 -56 Q-46 -14 -30 -14 L-26 -48 Z M37 -56 Q46 -14 30 -14 L26 -48 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-7 -34 L9 -34' stroke='#7F1D1D' stroke-width='4' stroke-linecap='round'/></g></g><g id='g1-gilang'><g transform='translate(210 282) scale(0.95)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#2563EB'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><ellipse cx='1' cy='-32' rx='6' ry='8' fill='#7F1D1D'/></g></g><g id='g1-bola'><circle cx='212' cy='318' r='30' fill='#ffffff' stroke='#111827' stroke-width='4'/><path d='M212 304 l13 10 l-5 15 l-16 0 l-5 -15 Z' fill='#111827'/><path d='M178 288 Q172 322 198 334 M244 288 Q252 322 228 334' stroke='#D9A47A' stroke-width='13' fill='none' stroke-linecap='round'/></g><g id='g1-pagar'><path d='M14 412 L14 364 L28 348 L42 364 L42 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M50 412 L50 364 L64 348 L78 364 L78 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M86 412 L86 364 L100 348 L114 364 L114 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M122 412 L122 364 L136 348 L150 364 L150 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M158 412 L158 364 L172 348 L186 364 L186 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M194 412 L194 364 L208 348 L222 364 L222 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M230 412 L230 364 L244 348 L258 364 L258 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M266 412 L266 364 L280 348 L294 364 L294 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M302 412 L302 364 L316 348 L330 364 L330 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M338 412 L338 364 L352 348 L366 364 L366 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M374 412 L374 364 L388 348 L402 364 L402 412 Z' fill='#D6A76C' stroke='#92400E' stroke-width='3'/><path d='M8 376 L412 376 M8 400 L412 400' stroke='#92400E' stroke-width='7'/></g><g id='g1-pot'><path d='M476 392 l18 -44 l26 14 l-8 30 Z M522 392 l12 -26 l30 8 l4 18 Z M450 392 l8 -18 l16 18 Z' fill='#C2410C' stroke='#7C2D12' stroke-width='3'/><ellipse cx='516' cy='394' rx='66' ry='11' fill='#78350F'/><path d='M530 386 Q580 362 624 378' stroke='#15803D' stroke-width='7' fill='none'/><ellipse cx='566' cy='360' rx='13' ry='7' fill='#16A34A' transform='rotate(-30 566 360)'/><ellipse cx='592' cy='360' rx='13' ry='7' fill='#16A34A' transform='rotate(20 592 360)'/><ellipse cx='610' cy='384' rx='13' ry='7' fill='#16A34A' transform='rotate(40 610 384)'/><circle cx='582' cy='380' r='8' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><circle cx='624' cy='374' r='8' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><circle cx='604' cy='358' r='8' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/></g><rect x='42' y='427' width='100' height='34' rx='9' fill='#ffffff' opacity='.93'/><text x='92' y='452' text-anchor='middle' font-size='26' font-weight='700' fill='#1E1B4B'>Putri</text><rect x='156' y='427' width='116' height='34' rx='9' fill='#ffffff' opacity='.93'/><text x='214' y='452' text-anchor='middle' font-size='26' font-weight='700' fill='#1E1B4B'>Gilang</text><rect x='14' y='14' width='160' height='42' rx='10' fill='#ffffff'/><text x='94' y='44' text-anchor='middle' font-size='27' font-weight='700' fill='#1E1B4B'>Ilustrasi 1</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Kita tahu,” jawab Putri pelan. Gilang terdiam, tetapi tetap melangkah pulang. Bola yang biasanya ia pantulkan sepanjang jalan kini hanya ia dekap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malamnya, Gilang sulit tidur. Kata-kata Putri terus terngiang. Ia juga teringat Pak Karta menyirami melati itu setiap pagi. Melati itu ditanam oleh mendiang istri Pak Karta."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keesokan harinya, Gilang mengecat kaleng bekas dengan warna kuning. Putri membantunya mengisi tanah. Mereka lalu mendatangi rumah Pak Karta. “Maaf, Pak. Saya yang memecahkan pot Bapak. Kemarin saya takut mengaku,” kata Gilang dengan suara bergetar sambil menyerahkan kaleng itu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' font-family='Arial, Helvetica, sans-serif'><g id='g2-latar'><rect width='900' height='460' rx='16' fill='#E0F2FE'/><path d='M0 376 L900 376 L900 444 Q900 460 884 460 L16 460 Q0 460 0 444 Z' fill='#BBF7D0'/></g><rect x='590' y='130' width='270' height='230' fill='#FEF3C7' stroke='#B45309' stroke-width='3'/><path d='M566 136 L725 46 L884 136 Z' fill='#B91C1C'/><rect x='740' y='220' width='76' height='140' fill='#92400E'/><circle cx='802' cy='292' r='5' fill='#FDE68A'/><rect x='626' y='196' width='78' height='66' fill='#BAE6FD' stroke='#B45309' stroke-width='5'/><rect x='724' y='348' width='108' height='14' fill='#A8A29E'/><rect x='710' y='362' width='136' height='14' fill='#A8A29E'/><g id='g2-putri'><g transform='translate(210 284) scale(0.92)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#D9A47A'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#D9A47A'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><path d='M-26 72 L26 72 L36 120 L-36 120 Z' fill='#9D174D'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#F472B6'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><path d='M-37 -56 Q-46 -14 -30 -14 L-26 -48 Z M37 -56 Q46 -14 30 -14 L26 -48 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-10 -36 Q1 -26 12 -36' stroke='#7F1D1D' stroke-width='4' fill='none' stroke-linecap='round'/></g><g transform='translate(232 322) scale(.8)'><path d='M0 0 Q-6 -24 -16 -40 M0 0 Q4 -30 2 -50 M0 0 Q12 -22 24 -34' stroke='#15803D' stroke-width='6' fill='none'/><circle cx='-17' cy='-44' r='9' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><circle cx='2' cy='-55' r='9' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/><circle cx='26' cy='-38' r='9' fill='#ffffff' stroke='#94A3B8' stroke-width='2'/></g><path d='M188 292 Q192 326 224 326 M232 290 L240 320' stroke='#D9A47A' stroke-width='13' fill='none' stroke-linecap='round'/></g><g id='g2-gilang'><g transform='translate(360 282) scale(0.95)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#334155'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#2563EB'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-7 -34 L9 -34' stroke='#7F1D1D' stroke-width='4' stroke-linecap='round'/></g><path d='M384 288 L436 300' stroke='#D9A47A' stroke-width='14' stroke-linecap='round'/></g><g id='g2-kaleng'><path d='M430 274 L486 274 L480 336 L436 336 Z' fill='#FACC15' stroke='#A16207' stroke-width='4'/><ellipse cx='458' cy='274' rx='28' ry='8' fill='#78350F' stroke='#A16207' stroke-width='4'/></g><g id='g2-pak-karta'><g transform='translate(556 270) scale(1.05)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#1F2937'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#1F2937'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#0F766E'/><rect x='-9' y='-26' width='18' height='20' fill='#C98F63'/><circle cx='0' cy='-52' r='34' fill='#C98F63'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#E5E7EB'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-10 -36 Q1 -26 12 -36' stroke='#7F1D1D' stroke-width='4' fill='none' stroke-linecap='round'/></g><path d='M530 276 L484 304' stroke='#C98F63' stroke-width='14' stroke-linecap='round'/><path d='M541 194 q8 -7 16 0 M563 194 q8 -7 16 0' stroke='#E5E7EB' stroke-width='5' fill='none'/></g><rect x='150' y='425' width='100' height='34' rx='9' fill='#ffffff' opacity='.93'/><text x='200' y='450' text-anchor='middle' font-size='26' font-weight='700' fill='#1E1B4B'>Putri</text><rect x='302' y='425' width='116' height='34' rx='9' fill='#ffffff' opacity='.93'/><text x='360' y='450' text-anchor='middle' font-size='26' font-weight='700' fill='#1E1B4B'>Gilang</text><rect x='474' y='425' width='164' height='34' rx='9' fill='#ffffff' opacity='.93'/><text x='556' y='450' text-anchor='middle' font-size='26' font-weight='700' fill='#1E1B4B'>Pak Karta</text><rect x='14' y='14' width='160' height='42' rx='10' fill='#ffffff'/><text x='94' y='44' text-anchor='middle' font-size='27' font-weight='700' fill='#1E1B4B'>Ilustrasi 2</text></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Karta menatap kaleng kuning itu, lalu tersenyum. “Pot bisa diganti, Nak. Kejujuranmu lebih berharga,” katanya. Bertiga mereka menanam kembali melati itu. Sejak saat itu, Gilang ikut menyiraminya setiap sore."
+   }
+  ],
+  "pertanyaan": "Pernyataan yang menunjukkan kesesuaian antara ilustrasi dan isi cerita adalah .... (Pilih dua jawaban!)",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Ilustrasi 1 menampilkan Gilang mengintip dari balik pagar sambil memeluk bola."
+   },
+   {
+    "huruf": "B",
+    "teks": "Ilustrasi 1 menampilkan pot tanah liat yang masih utuh di halaman."
+   },
+   {
+    "huruf": "C",
+    "teks": "Ilustrasi 2 menampilkan Gilang menerima kaleng kuning dari Pak Karta."
+   },
+   {
+    "huruf": "D",
+    "teks": "Ilustrasi 2 menampilkan Pak Karta tersenyum saat Gilang menyerahkan kaleng kuning."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu cerita dan kedua ilustrasinya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cocokkan gambar dan cerita",
+    "langkah": "Pahami",
+    "ringkas": "Detail demi detail",
+    "narasi": "Kita amati dulu kedua ilustrasinya.",
+    "butir": [
+     {
+      "narasi": "Ilustrasi satu menunjukkan Gilang di balik pagar, dan pot yang pecah di halaman.",
+      "tanda": [
+       {
+        "svg": "g1-gilang",
+        "alat": "sorot",
+        "label": "GILANG"
+       },
+       {
+        "svg": "g1-pot",
+        "alat": "sorot",
+        "label": "POT PECAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Ilustrasi dua menunjukkan Gilang menyerahkan kaleng kuning kepada Pak Karta.",
+      "tanda": [
+       {
+        "svg": "g2-kaleng",
+        "alat": "sorot",
+        "label": "KALENG KUNING"
+       },
+       {
+        "svg": "g2-pak-karta",
+        "alat": "sorot",
+        "label": "PAK KARTA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: mengintip",
+    "langkah": "A",
+    "ringkas": "Cocok dengan paragraf dua",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Gilang mengintip dari balik pagar sambil memeluk bola?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Gambar dan ceritanya sama.",
+      "tanda": [
+       {
+        "svg": "g1-bola",
+        "alat": "sorot",
+        "label": "MEMELUK BOLA"
+       },
+       {
+        "kutip": "Gilang mengintip dari balik pagar sambil memeluk bola.",
+        "alat": "stabilo",
+        "label": "COCOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "cocok dengan paragraf dua"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: pot utuh",
+    "langkah": "B",
+    "ringkas": "Potnya pecah",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah potnya masih utuh?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Di gambar dan di cerita, potnya sudah pecah.",
+      "tanda": [
+       {
+        "svg": "g1-pot",
+        "alat": "sorot",
+        "label": "SUDAH PECAH"
+       },
+       {
+        "kutip": "Sebuah pot tanah liat pecah di halaman.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "potnya sudah pecah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: menerima kaleng",
+    "langkah": "C",
+    "ringkas": "Siapa yang menyerahkan?",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Gilang menerima kaleng dari Pak Karta?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Terbalik. Gilang yang menyerahkan, dan Pak Karta yang menerima.",
+      "tanda": [
+       {
+        "svg": "g2-gilang",
+        "alat": "sorot",
+        "label": "MENYERAHKAN"
+       },
+       {
+        "kutip": "sambil menyerahkan kaleng itu",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "pemberi dan penerima tertukar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: Pak Karta tersenyum",
+    "langkah": "D",
+    "ringkas": "Cocok dengan akhir cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Pak Karta tersenyum saat Gilang menyerahkan kaleng kuning?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Senyumnya tampak di gambar, dan juga disebut di cerita.",
+      "tanda": [
+       {
+        "svg": "g2-pak-karta",
+        "alat": "sorot",
+        "label": "TERSENYUM"
+       },
+       {
+        "kutip": "Pak Karta menatap kaleng kuning itu, lalu tersenyum.",
+        "alat": "stabilo",
+        "label": "COCOK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "cocok dengan cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pemberi dan penerima",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Benda dan tokoh di opsi C sudah benar, tetapi perannya tertukar. Cek siapa melakukan apa.",
+      "tulis": [
+       {
+        "teks": "✗ tokohnya ada → cocok",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tokoh dan perannya harus cocok",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "A dan D",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesesuaian ilustrasi dengan cerita. Tipsnya, cek siapa, melakukan apa, dan bagaimana wajahnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: kesesuaian ilustrasi dengan cerita",
+       {
+        "teks": "Tips: cek siapa, apa, dan wajahnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

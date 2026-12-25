@@ -1,0 +1,319 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-27",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 27,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Perasaan Para Pembaca",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Putri Mandalika"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu, di Pulau Lombok, hiduplah seorang putri bernama Mandalika. Ia tidak hanya cantik, tetapi juga ramah dan peduli kepada rakyatnya. Kabar tentang kebaikannya tersebar ke banyak kerajaan. Para pangeran pun berdatangan untuk melamarnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mandalika menjadi gelisah. Jika ia memilih satu pangeran, pangeran lain mengancam akan mengangkat senjata. Ia membayangkan sawah terbakar, rumah hancur, dan anak-anak kehilangan orang tua. Berhari-hari ia bersemadi untuk memohon petunjuk."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah mendapat petunjuk, Mandalika mengundang semua pangeran dan rakyat ke Pantai Seger sebelum fajar. Ribuan orang datang sambil membawa obor. Para pangeran yakin sang putri akan menyebut nama calon suaminya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mandalika berdiri di atas batu karang dan memandang mereka dengan penuh kasih. “Aku tidak akan menjadi milik satu orang,” serunya. “Aku ingin menjadi milik kalian semua. Jangan ada darah yang tumpah karena aku.” Sesudah berkata demikian, ia terjun ke laut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"fajar\" width=\"900\" height=\"230\" fill=\"#FBD9B5\"/><circle id=\"matahari\" cx=\"710\" cy=\"230\" r=\"85\" fill=\"#F59E42\"/><rect id=\"laut\" y=\"230\" width=\"900\" height=\"190\" fill=\"#3B82A0\"/><path id=\"karang\" d=\"M190 370 L245 245 L310 215 L385 250 L450 370 Z\" fill=\"#57534E\"/><g id=\"putri\"><circle cx=\"312\" cy=\"98\" r=\"25\" fill=\"#8D5B3E\"/><path d=\"M312 125 L265 217 L360 217 Z\" fill=\"#B91C5C\"/><path d=\"M298 143 L245 105 M326 143 L382 105\" stroke=\"#8D5B3E\" stroke-width=\"11\" stroke-linecap=\"round\"/></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Orang-orang berteriak dan berlari untuk menolongnya. Mereka menyelam dan mencari di sela karang, tetapi sang putri tidak ditemukan. Tak lama kemudian, muncul cacing laut berwarna-warni dalam jumlah yang sangat banyak. Rakyat percaya bahwa cacing yang disebut nyale itu adalah jelmaan Mandalika. Para pangeran tertunduk malu dan membatalkan niat untuk berperang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Hingga kini, untuk mengenang sang putri, masyarakat Sasak berkumpul di pantai setiap tahun dan menangkap nyale. Tradisi itu dinamakan Bau Nyale, yang dalam bahasa Sasak berarti menangkap nyale."
+   }
+  ],
+  "pertanyaan": "Tiga siswa memberikan tanggapan setelah membaca cerita tersebut. Tentukan Benar jika respons emosional siswa sesuai dengan peristiwa dalam cerita, atau Salah jika tidak sesuai!",
+  "pernyataan": [
+   "Baiq: “Saya terharu karena Mandalika lebih memikirkan keselamatan rakyat daripada hidupnya sendiri.”",
+   "Gede: “Saya kesal kepada Mandalika karena ia tidak peduli jika rakyatnya menjadi korban perang.”",
+   "Rani: “Saya bangga kepada para pangeran karena sejak awal mereka dengan bijaksana berusaha mencegah perang.”"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu cerita dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami respons pembaca",
+    "langkah": "Pahami",
+    "ringkas": "Cek perasaan dan alasan",
+    "narasi": "Ada tiga pembaca yang menyampaikan perasaannya.",
+    "butir": [
+     {
+      "narasi": "Benar berarti perasaan dan alasannya sesuai dengan peristiwa di teks. Salah berarti alasannya bertentangan atau tertukar dengan isi teks.",
+      "tulis": [
+       "BENAR = perasaan + alasan sesuai teks",
+       "SALAH = alasan tidak sesuai teks"
+      ]
+     },
+     {
+      "narasi": "Konflik utamanya ada di sini. Mandalika terjepit antara pilihannya dan ancaman perang.",
+      "tanda": [
+       {
+        "kutip": "Jika ia memilih satu pangeran, pangeran lain mengancam akan mengangkat senjata.",
+        "alat": "stabilo",
+        "label": "KONFLIK"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "ia berkorban demi rakyat",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pantaskah Baiq terharu? Kita cek apakah Mandalika memang mendahulukan keselamatan rakyat.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Mandalika membayangkan penderitaan rakyat jika perang terjadi.",
+      "tanda": [
+       {
+        "kutip": "Ia membayangkan sawah terbakar, rumah hancur, dan anak-anak kehilangan orang tua.",
+        "alat": "stabilo",
+        "label": "KEPEDULIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu ia mengorbankan dirinya agar tidak ada darah yang tumpah.",
+      "tanda": [
+       {
+        "kutip": "Jangan ada darah yang tumpah karena aku.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "rela berkorban → pantas terharu"
+      ]
+     },
+     {
+      "narasi": "Perasaan dan alasan Baiq sesuai dengan teks. Jadi, pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "ia berkorban demi rakyat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "bertentangan: ia peduli",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Gede kesal karena mengira Mandalika tidak peduli. Benarkah ia tidak peduli?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Sejak awal, teks menyebut Mandalika peduli kepada rakyatnya.",
+      "tanda": [
+       {
+        "kutip": "peduli kepada rakyatnya",
+        "alat": "lingkar",
+        "label": "FAKTA CERITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia juga gelisah dan bersemadi berhari-hari demi mencari jalan keluar.",
+      "tanda": [
+       {
+        "kutip": "Berhari-hari ia bersemadi untuk memohon petunjuk.",
+        "alat": "stabilo",
+        "label": "USAHA"
+       }
+      ],
+      "tulis": [
+       "alasan Gede: tidak peduli",
+       "teks: peduli"
+      ]
+     },
+     {
+      "narasi": "Alasan Gede bertentangan dengan teks. Jadi, pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "bertentangan: ia peduli"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "tertukar: putri yang mencegah",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Rani bangga karena mengira para pangeran mencegah perang sejak awal. Siapa yang sebenarnya mencegah perang?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada awalnya, para pangeran justru menjadi sumber ancaman perang.",
+      "tanda": [
+       {
+        "kutip": "pangeran lain mengancam akan mengangkat senjata",
+        "alat": "stabilo",
+        "label": "SUMBER ANCAMAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Mereka baru membatalkan perang sesudah Mandalika berkorban. Jadi, peran tokohnya tertukar.",
+      "tanda": [
+       {
+        "kutip": "Para pangeran tertunduk malu dan membatalkan niat untuk berperang.",
+        "alat": "stabilo",
+        "label": "DI AKHIR"
+       }
+      ],
+      "tulis": [
+       "awal: mengancam",
+       "akhir: batal perang setelah putri berkorban"
+      ]
+     },
+     {
+      "narasi": "Alasan Rani tidak sesuai dengan teks. Jadi, pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "tertukar: putri yang mencegah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Akhir bukan awal",
+    "narasi": "Jangan terkecoh oleh akhir cerita.",
+    "butir": [
+     {
+      "narasi": "Para pangeran memang batal berperang. Namun, itu terjadi di akhir dan karena pengorbanan Mandalika. Bukan karena mereka bijaksana sejak awal.",
+      "tulis": [
+       {
+        "teks": "✗ pangeran bijaksana sejak awal",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pangeran sadar setelah putri berkorban",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Salah, Salah",
+    "narasi": "Jadi jawabannya benar, salah, dan salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya respons emosional terhadap konflik tokoh. Tipsnya, jangan hanya menilai kata perasaannya. Cek juga alasan sesudah kata karena.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Salah, Salah",
+        "warna": "biru"
+       },
+       "Konsep: respons emosional pembaca",
+       {
+        "teks": "Tips: cek alasan sesudah kata karena",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-13",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 13,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Ekowisata Mangrove Teluk Lestari",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ekowisata Mangrove Teluk Lestari"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Selamat datang di Ekowisata Mangrove Teluk Lestari, Bali! Dahulu, sebagian pesisir ini gundul dan terkikis ombak. Warga desa lalu menanam bakau sedikit demi sedikit. Kini kawasan ini kembali hijau dan menjadi tempat belajar bagi pengunjung. Akar bakau membantu menahan lumpur dan meredam gelombang. Ikan kecil dan kepiting pun berlindung di sela-selanya."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi dan Belajar"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Mulailah dari Loket. Susuri jembatan kayu menuju Pos Belajar Akar. Di sana, pemandu dari desa mengenalkan jenis mangrove dan cara akarnya bernapas di lumpur. Lanjutkan ke Menara Pandang untuk mengamati burung air. Jarak jalan kaki dari Loket ke menara hanya sekitar empat ratus meter."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ikut Menanam"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dari Pos Belajar, berbeloklah ke Dermaga Kano. Peserta akan naik kano menuju Kebun Bibit. Di sana, setiap peserta menanam satu bibit bakau. Bibit itu dirawat bersama oleh kelompok warga. Kegiatan ini cocok untuk keluarga dan rombongan sekolah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 620' font-family='Arial, Helvetica, sans-serif'><rect id='peta-latar' x='0' y='0' width='900' height='620' fill='#eaf5ea'/><text id='judul-peta' x='40' y='48' text-anchor='start' font-size='30' font-weight='bold' fill='#1f2d24'>PETA KAWASAN</text><path id='jalur-loket-belajar' d='M150 430 L400 330' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-belajar-menara' d='M400 330 L400 130' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-belajar-dermaga' d='M400 330 L660 330' fill='none' stroke='#8a5a2b' stroke-width='10'/><path id='jalur-kano' d='M660 330 Q790 250 730 140' fill='none' stroke='#1565c0' stroke-width='10' stroke-dasharray='18 12'/><circle id='pos-loket' cx='150' cy='430' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-belajar' cx='400' cy='330' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-menara' cx='400' cy='130' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-dermaga' cx='660' cy='330' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><circle id='pos-kebun' cx='730' cy='140' r='18' fill='#2e7d4f' stroke='#ffffff' stroke-width='4'/><text id='nama-loket' x='150' y='478' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Loket</text><text id='nama-belajar' x='440' y='422' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Pos Belajar Akar</text><text id='nama-menara' x='400' y='92' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Menara Pandang</text><text id='nama-dermaga' x='660' y='382' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Dermaga Kano</text><text id='nama-kebun' x='730' y='100' text-anchor='middle' font-size='28' font-weight='bold' fill='#1f2d24'>Kebun Bibit</text><text id='jarak-loket-belajar' x='250' y='356' text-anchor='middle' font-size='28' fill='#1f2d24'>150 m</text><text id='jarak-belajar-menara' x='420' y='230' text-anchor='start' font-size='28' fill='#1f2d24'>250 m</text><text id='jarak-belajar-dermaga' x='530' y='310' text-anchor='middle' font-size='28' fill='#1f2d24'>200 m</text><text id='jarak-kano' x='778' y='265' text-anchor='start' font-size='28' fill='#1f2d24'>300 m</text><rect id='legenda' x='30' y='505' width='840' height='90' rx='10' fill='#ffffff' stroke='#555555' stroke-width='2'/><path id='legenda-kayu' d='M55 550 L135 550' fill='none' stroke='#8a5a2b' stroke-width='10'/><text id='teks-kayu' x='155' y='560' text-anchor='start' font-size='28' fill='#1f2d24'>Jembatan kayu (jalan kaki)</text><path id='legenda-kano' d='M590 550 L680 550' fill='none' stroke='#1565c0' stroke-width='10' stroke-dasharray='18 12'/><text id='teks-kano' x='700' y='560' text-anchor='start' font-size='28' fill='#1f2d24'>Jalur kano</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "judul",
+    "teks": "Info Kunjungan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Buka setiap hari pukul 08.00–17.00 Wita. Jadwal kano mengikuti pasang surut air laut, jadi tanyakan dulu di Loket. Tiket masuk Rp20.000 per orang. Paket tanam bibit Rp35.000 per orang, sudah termasuk tiket masuk dan kano. Sebagian uang tiket dipakai untuk membeli bibit dan merawat jembatan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jaga Bersama"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bawalah botol minum sendiri. Jangan membuang sampah atau mematahkan ranting. Setiap kunjunganmu ikut menjaga pesisir kita. Ayo, datang dan tanam harapan!"
+   }
+  ],
+  "pertanyaan": "Manakah pernyataan yang menunjukkan fokus utama brosur tersebut? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kisah pesisir Teluk Lestari yang dahulu gundul dan terkikis ombak."
+   },
+   {
+    "huruf": "B",
+    "teks": "Daftar harga tiket dan jam buka kawasan wisata Teluk Lestari."
+   },
+   {
+    "huruf": "C",
+    "teks": "Ajakan berwisata sambil belajar mengenal mangrove di Teluk Lestari."
+   },
+   {
+    "huruf": "D",
+    "teks": "Ajakan ikut menjaga pesisir melalui kunjungan dan penanaman bakau."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu brosur dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari benang merahnya",
+    "langkah": "Pahami",
+    "ringkas": "Fokus utama, bukan rincian",
+    "narasi": "Kita cari dulu benang merah brosur ini.",
+    "butir": [
+     {
+      "narasi": "Fokus utama adalah hal yang didukung oleh sebagian besar isi brosur. Rincian kecil hanya muncul di satu bagian.",
+      "tulis": [
+       "FOKUS UTAMA = didukung banyak bagian",
+       "RINCIAN = hanya satu bagian"
+      ]
+     },
+     {
+      "narasi": "Lihat judul kecilnya. Ada ajakan menjelajah dan belajar, ikut menanam, lalu menjaga bersama.",
+      "tanda": [
+       {
+        "kutip": "Jelajahi dan Belajar",
+        "alat": "stabilo",
+        "label": "BELAJAR"
+       },
+       {
+        "kutip": "Ikut Menanam",
+        "alat": "stabilo",
+        "label": "MENANAM"
+       },
+       {
+        "kutip": "Jaga Bersama",
+        "alat": "stabilo",
+        "label": "MENJAGA"
+       }
+      ],
+      "tulis": [
+       "Benang merah: wisata, belajar, menjaga"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: kisah dulu",
+    "langkah": "A",
+    "ringkas": "Latar belakang saja",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah kisah pesisir yang dulu gundul menjadi fokus seluruh brosur?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kisah itu memang ada, tetapi hanya di bagian pembuka sebagai latar belakang.",
+      "tanda": [
+       {
+        "kutip": "Dahulu, sebagian pesisir ini gundul dan terkikis ombak.",
+        "alat": "garis",
+        "label": "LATAR SAJA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi A bukan fokus utama.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya latar belakang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: harga dan jam",
+    "langkah": "B",
+    "ringkas": "Rincian pendukung",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah harga tiket dan jam buka menjadi isi terpenting?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Harga dan jam buka hanya ada di bagian info. Gunanya membantu orang yang ingin datang.",
+      "tanda": [
+       {
+        "kutip": "Buka setiap hari pukul 08.00–17.00 Wita.",
+        "alat": "garis",
+        "label": "RINCIAN"
+       },
+       {
+        "kutip": "Tiket masuk Rp20.000 per orang.",
+        "alat": "garis",
+        "label": "RINCIAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi opsi B hanya rincian pendukung.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya rincian pendukung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: wisata belajar",
+    "langkah": "C",
+    "ringkas": "Didukung banyak bagian",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah brosur ini mengajak orang berwisata sambil belajar?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kawasan ini disebut tempat belajar. Di pos, pemandu juga mengenalkan jenis mangrove.",
+      "tanda": [
+       {
+        "kutip": "menjadi tempat belajar bagi pengunjung",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "pemandu dari desa mengenalkan jenis mangrove",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ajakan ini didukung pembuka dan bagian jelajah. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "wisata sekaligus belajar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: menjaga pesisir",
+    "langkah": "D",
+    "ringkas": "Ajakan di banyak bagian",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah brosur ini mengajak orang ikut menjaga pesisir?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Peserta menanam bibit, lalu penutup brosur mengatakan setiap kunjungan ikut menjaga pesisir.",
+      "tanda": [
+       {
+        "kutip": "setiap peserta menanam satu bibit bakau",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       },
+       {
+        "kutip": "Setiap kunjunganmu ikut menjaga pesisir kita.",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Ajakan menjaga terasa dari tengah sampai akhir. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "menanam dan menjaga"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada belum tentu utama",
+    "narasi": "Ada satu jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Informasi yang ada di teks belum tentu fokus utamanya. Tanyakan, apakah banyak bagian mendukungnya.",
+      "tulis": [
+       {
+        "teks": "✗ Ada di teks → pasti fokus utama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Didukung banyak bagian → fokus utama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C dan D",
+    "narasi": "Jadi jawabannya C dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menentukan fokus utama teks. Tipsnya, lihat judul, judul kecil, dan kalimat ajakan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: fokus utama teks",
+       {
+        "teks": "Tips: cek judul, judul kecil, ajakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

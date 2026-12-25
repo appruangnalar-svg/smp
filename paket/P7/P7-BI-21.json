@@ -1,0 +1,293 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-21",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 21,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Merefleksikan pengetahuan baru dari teks dalam kehidupan sehari-hari",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Ekor Koko",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Ekor Koko"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Koko, seekor cicak muda, bersembunyi di balik bingkai foto. Sudah dua hari ia tidak mau keluar. Ekornya putus ketika ia lolos dari terkaman kucing. “Aku jelek tanpa ekor,” gumamnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Lihat, ekorku paling panjang di rumah ini!” seru Lela dari dekat lampu. Ia berlari ke sana kemari di dinding. Ia tidak memperhatikan kucing yang sedang mengintai di bawahnya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nenek Cicak merayap mendekati Koko. “Kamu tidak perlu malu,” katanya lembut. “Ekor cicak memang dapat dilepaskan saat terancam. Potongan ekor itu masih bergerak beberapa saat, sehingga pemangsa mengejarnya. Berkat ekormu, kamu selamat.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Apakah ekorku akan tumbuh lagi?” tanya Koko. “Ya, tetapi perlu waktu berminggu-minggu,” jawab Nenek Cicak. “Tubuhmu juga memerlukan banyak tenaga karena sebagian cadangan lemak tersimpan di ekor. Jadi, makanlah nyamuk yang cukup.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tiba-tiba kucing itu bersiap melompat. “Lela, naik!” teriak Koko sambil keluar dari persembunyiannya. Suaranya nyaring, padahal kakinya gemetar. Lela terkejut, lalu berlari ke langit-langit. Cakar kucing hanya mengenai dinding."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Terima kasih, Koko. Tadi aku terlalu sibuk memamerkan ekorku,” kata Lela dengan malu. Malam itu, Koko tidak bersembunyi lagi. Ia berburu nyamuk bersama Lela di dekat lampu. Ekornya memang belum tumbuh, tetapi hatinya sudah ringan."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap penerapan pengetahuan dari cerita tersebut dalam kehidupan sehari-hari!",
+  "pernyataan": [
+   "Ekor cicak boleh ditarik untuk bermain karena ekor barunya langsung tumbuh.",
+   "Cicak yang ekornya putus tidak perlu disambung ekornya karena ekor itu dapat tumbuh lagi.",
+   "Cicak di rumah dapat membantu mengurangi nyamuk karena nyamuk termasuk makanannya."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 21",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh satu. Baca dulu fabel dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pengetahuan dalam cerita",
+    "langkah": "Pahami",
+    "ringkas": "Fakta tentang cicak",
+    "narasi": "Fabel ini juga memuat pengetahuan tentang cicak.",
+    "butir": [
+     {
+      "narasi": "Ekor cicak dapat lepas saat terancam, dan tumbuh lagi setelah berminggu-minggu.",
+      "tanda": [
+       {
+        "kutip": "dapat dilepaskan saat terancam",
+        "alat": "stabilo",
+        "label": "FAKTA 1"
+       },
+       {
+        "kutip": "perlu waktu berminggu-minggu",
+        "alat": "stabilo",
+        "label": "FAKTA 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Cicak juga makan nyamuk.",
+      "tanda": [
+       {
+        "kutip": "makanlah nyamuk yang cukup",
+        "alat": "stabilo",
+        "label": "FAKTA 3"
+       }
+      ],
+      "tulis": [
+       "ekor lepas saat terancam",
+       "tumbuh lagi, tetapi lama",
+       "cicak makan nyamuk"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Cek kata “langsung”",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah ekor baru langsung tumbuh, sehingga boleh ditarik?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Ekor perlu berminggu-minggu untuk tumbuh, dan cicak memerlukan banyak tenaga.",
+      "tanda": [
+       {
+        "kutip": "perlu waktu berminggu-minggu",
+        "alat": "stabilo",
+        "label": "TIDAK LANGSUNG"
+       },
+       {
+        "kutip": "memerlukan banyak tenaga",
+        "alat": "stabilo",
+        "label": "MERUGIKAN CICAK"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan satu salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "tumbuhnya lama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Tumbuh dengan sendirinya",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah ekor yang putus tidak perlu disambung?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Menurut Nenek Cicak, ekor itu akan tumbuh lagi, walau perlu waktu.",
+      "tanda": [
+       {
+        "kutip": "“Apakah ekorku akan tumbuh lagi?”",
+        "alat": "stabilo",
+        "label": "PERTANYAAN"
+       },
+       {
+        "kutip": "“Ya, tetapi perlu waktu berminggu-minggu,”",
+        "alat": "stabilo",
+        "label": "JAWABAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "ekor tumbuh lagi sendiri"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Manfaat cicak",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah cicak dapat membantu mengurangi nyamuk?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Dalam cerita, Koko dan Lela berburu nyamuk di dekat lampu.",
+      "tanda": [
+       {
+        "kutip": "berburu nyamuk bersama Lela",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "cicak memakan nyamuk"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tumbuh lagi bukan berarti boleh",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Ekor cicak memang tumbuh lagi. Tetapi melepas ekor tetap menguras tenaganya.",
+      "tulis": [
+       {
+        "teks": "✗ ekor tumbuh lagi → boleh ditarik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ekor tumbuh lagi, tetapi lama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Salah · Benar · Benar",
+    "narasi": "Jadi jawabannya salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menerapkan pengetahuan dari teks. Tipsnya, pisahkan faktanya dari ceritanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Salah · Benar · Benar",
+        "warna": "biru"
+       },
+       "Konsep: menerapkan pengetahuan dari teks",
+       {
+        "teks": "Tips: pisahkan fakta dari cerita",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

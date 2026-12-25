@@ -1,0 +1,359 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-11",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Usia Kakak dan Adik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Usia Kakak dan Adik"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melati tinggal di Pekanbaru. Ia mempunyai seorang adik. Jumlah usia Melati dan adiknya adalah 29 tahun. Melati lebih tua 5 tahun daripada adiknya."
+   }
+  ],
+  "pertanyaan": "Berapa usia Melati 4 tahun lagi?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "12 tahun."
+   },
+   {
+    "huruf": "B",
+    "teks": "17 tahun."
+   },
+   {
+    "huruf": "C",
+    "teks": "21 tahun."
+   },
+   {
+    "huruf": "D",
+    "teks": "24 tahun."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Catat jumlah dan selisih",
+    "langkah": "Pahami",
+    "ringkas": "Tulis dua persamaan!",
+    "narasi": "Kita baca soalnya dengan teliti.",
+    "butir": [
+     {
+      "narasi": "Jumlah usia Melati dan adiknya dua puluh sembilan tahun.",
+      "tanda": [
+       {
+        "kutip": "Jumlah usia Melati dan adiknya adalah 29 tahun.",
+        "alat": "stabilo",
+        "label": "JUMLAH USIA"
+       }
+      ]
+     },
+     {
+      "narasi": "Melati lebih tua lima tahun, jadi selisih usia mereka lima tahun.",
+      "tanda": [
+       {
+        "kutip": "Melati lebih tua 5 tahun daripada adiknya.",
+        "alat": "stabilo",
+        "label": "SELISIH USIA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya bukan usia sekarang, tapi usia Melati empat tahun lagi.",
+      "tanda": [
+       {
+        "kutip": "Berapa usia Melati 4 tahun lagi?",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari usia Melati",
+    "langkah": "Hitung",
+    "ringkas": "Tambah selisih, bagi dua",
+    "narasi": "Kita hitung dengan cara nalar.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Jumlah usia Melati dan adiknya dua puluh sembilan tahun.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jumlah usia = 29",
+        "dari": [
+         {
+          "angka": "29",
+          "kutip": "29 tahun"
+         }
+        ],
+        "hasil": {
+         "angka": "29",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih usia mereka lima tahun, Melati lebih tua.",
+      "tulis": [
+       {
+        "teks": "selisih usia = 5",
+        "dari": [
+         {
+          "angka": "5",
+          "kutip": "5 tahun"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: usia Melati empat tahun lagi.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "usia Melati 4 tahun lagi = … ?",
+        "dari": [
+         {
+          "angka": "4",
+          "kutip": "4 tahun lagi"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: andaikan adik sama tua dengan Melati. Jumlah usia bertambah lima, menjadi tiga puluh empat.",
+      "tulis": [
+       {
+        "label": "① Samakan",
+        "teks": "29 + 5 = 34",
+        "dari": [
+         {
+          "angka": "29",
+          "hasil": "d1"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "34",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Itu dua kali usia Melati."
+     },
+     {
+      "narasi": "Langkah dua: bagi dua. Usia Melati sekarang tujuh belas tahun.",
+      "tulis": [
+       {
+        "label": "② Usia sekarang",
+        "teks": "34 : 2 = 17",
+        "dari": [
+         {
+          "angka": "34",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "17",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: empat tahun lagi, tambahkan empat. Hasilnya dua puluh satu.",
+      "tulis": [
+       {
+        "label": "③ Tambah",
+        "teks": "17 + 4 = 21",
+        "dari": [
+         {
+          "angka": "17",
+          "hasil": "h2"
+         },
+         {
+          "angka": "4",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "21",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi usia Melati empat tahun lagi adalah dua puluh satu tahun.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "usia = 21 tahun → opsi C",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "21",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua belas, itu usia adik sekarang, bukan usia Melati.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "usia adik sekarang"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tujuh belas, itu usia Melati sekarang. Belum ditambah empat tahun.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "belum ditambah 4"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh satu, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "17 + 4"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua puluh empat, muncul kalau jumlah usia dikurangi selisihnya. Hasil itu sebenarnya dua kali usia adik.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "29 − 5 = 2 × usia adik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Baca yang ditanya",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, berhenti di usia sekarang dan lupa menambah empat tahun.",
+      "tulis": [
+       {
+        "teks": "✗ berhenti di m = 17",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ baca lagi yang ditanya: m + 4",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira usia Melati sama dengan jumlah dikurangi selisih.",
+      "tulis": [
+       {
+        "teks": "✗ 29 − 5 = 24 (itu dua kali usia adik)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jumlah + selisih = 2 × usia kakak",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlah dan selisih usia",
+    "narasi": "Jadi jawabannya C, dua puluh satu tahun.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sistem persamaan linear dua variabel. Tipsnya, jumlah ditambah selisih sama dengan dua kali yang lebih tua.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 21 tahun",
+        "warna": "biru"
+       },
+       "Konsep: SPLDV",
+       {
+        "teks": "Tips: jumlah + selisih = 2 × yang lebih tua",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

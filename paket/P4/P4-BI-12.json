@@ -1,0 +1,333 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-12",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 12,
+ "subelemen": "Menilai ketepatan ilustrasi dengan isi teks",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Antre Tertib di Kantin",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Antre Tertib di Kantin"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat bel istirahat berbunyi, kantin sekolah langsung dipenuhi siswa. Semua ingin segera mendapat makanan. Waktu istirahat memang hanya sebentar. Mungkin kalian berpikir menyerobot akan membuat kita lebih cepat. Padahal, kebiasaan itu justru membuat kantin semakin kacau."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lihat saja kantin di sebuah sekolah menengah. Dulu, siswa berdesakan di depan meja penjual. Ada yang menyerobot, ada pula yang mendorong temannya. Semangkuk bakso hampir jatuh ke lantai. Penjual pun kebingungan melayani pembeli. Suasana kantin menjadi gaduh dan tidak nyaman. Akibatnya, banyak siswa baru mendapat makanan saat bel masuk hampir berbunyi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#FFF7ED\"/><path d=\"M0,236 H560 V286 q0,14 -14,14 H14 q-14,0 -14,-14z\" fill=\"#D6C3A1\"/><g id=\"papan-kantin-1\"><rect x=\"200\" y=\"18\" width=\"160\" height=\"46\" rx=\"8\" fill=\"#7C2D12\"/><text x=\"280\" y=\"51\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">KANTIN</text></g><g id=\"penjual-bingung\"><rect x=\"420\" y=\"122\" width=\"60\" height=\"44\" rx=\"16\" fill=\"#F97316\"/><circle cx=\"450\" cy=\"98\" r=\"26\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M424,86 q26,-32 52,0z\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"460\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><path d=\"M440,114 q10,-9 20,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M482,94 q5,9 0,13 q-5,-4 0,-13z\" fill=\"#38BDF8\"/><text x=\"500\" y=\"84\" font-size=\"30\" font-weight=\"700\" fill=\"#B91C1C\">?</text></g><g id=\"meja-penjual-1\"><rect x=\"350\" y=\"146\" width=\"200\" height=\"90\" fill=\"#92400E\"/><rect x=\"344\" y=\"138\" width=\"212\" height=\"12\" rx=\"4\" fill=\"#B45309\"/></g><g id=\"mangkuk-miring\"><path d=\"M330,112 L372,100 L378,124 Q370,140 346,138 Q326,134 330,112 Z\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"3\"/><path d=\"M334,112 L371,102\" stroke=\"#F59E0B\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"347\" cy=\"106\" r=\"6\" fill=\"#A16207\"/><circle cx=\"361\" cy=\"103\" r=\"6\" fill=\"#A16207\"/><circle cx=\"322\" cy=\"128\" r=\"5\" fill=\"#F59E0B\"/><circle cx=\"332\" cy=\"160\" r=\"5\" fill=\"#F59E0B\"/></g><g id=\"siswa-mendorong\"><rect x=\"94\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"96\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"120\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M96,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"112\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"128\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M111,161 q9,-8 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><path d=\"M146,190 L186,188\" stroke=\"#FCD9B6\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g id=\"siswa-berdesakan\"><rect x=\"179\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"181\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"205\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M181,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#111827\"/><circle cx=\"197\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"213\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M196,160 q4.5,-5 9,0 q4.5,5 9,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"224\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"226\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"250\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M226,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#7C2D12\"/><circle cx=\"242\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"258\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M241,160 q4.5,-5 9,0 q4.5,5 9,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"269\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"271\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"295\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M271,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"287\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"303\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M286,160 q4.5,-5 9,0 q4.5,5 9,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><text x=\"280\" y=\"288\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 1</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kemudian, pihak sekolah membuat garis kuning di lantai depan meja penjual. Para siswa sepakat berdiri satu baris di belakang garis itu. Setiap pembeli maju sesuai urutan datangnya. Penjual pun tersenyum karena dapat melayani dengan tenang. Sekarang, semua siswa sudah selesai makan sebelum bel masuk berbunyi."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" rx=\"14\" fill=\"#ECFDF5\"/><path d=\"M0,236 H560 V286 q0,14 -14,14 H14 q-14,0 -14,-14z\" fill=\"#D6C3A1\"/><g id=\"papan-kantin-2\"><rect x=\"200\" y=\"18\" width=\"160\" height=\"46\" rx=\"8\" fill=\"#7C2D12\"/><text x=\"280\" y=\"51\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">KANTIN</text></g><g id=\"penjual-tersenyum\"><rect x=\"420\" y=\"122\" width=\"60\" height=\"44\" rx=\"16\" fill=\"#F97316\"/><circle cx=\"450\" cy=\"98\" r=\"26\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M424,86 q26,-32 52,0z\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"460\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><path d=\"M440,108 q10,10 20,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><g id=\"meja-penjual-2\"><rect x=\"350\" y=\"146\" width=\"200\" height=\"90\" fill=\"#92400E\"/><rect x=\"344\" y=\"138\" width=\"212\" height=\"12\" rx=\"4\" fill=\"#B45309\"/></g><g id=\"garis-kuning\"><path d=\"M334,238 H346 V290 H334 Z\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"2\"/></g><g id=\"antrean-tertib\"><rect x=\"19\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"21\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"45\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M21,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"37\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"53\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M36,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"99\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"101\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"125\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M101,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#111827\"/><circle cx=\"117\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"133\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M116,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"179\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"181\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"205\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M181,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#7C2D12\"/><circle cx=\"197\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"213\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M196,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/><rect x=\"259\" y=\"168\" width=\"52\" height=\"46\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"261\" y=\"212\" width=\"48\" height=\"36\" rx=\"6\" fill=\"#2563EB\"/><circle cx=\"285\" cy=\"146\" r=\"24\" fill=\"#FCD9B6\" stroke=\"#B45309\" stroke-width=\"2\"/><path d=\"M261,138 q24,-34 48,0 q-22,-8 -48,0z\" fill=\"#3F2A1D\"/><circle cx=\"277\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><circle cx=\"293\" cy=\"147\" r=\"3.5\" fill=\"#111\"/><path d=\"M276,157 q9,9 18,0\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"3\"/></g><text x=\"280\" y=\"288\" font-size=\"22\" text-anchor=\"middle\" fill=\"#374151\">Gambar 2</text></svg>",
+    "lebar": 0.6
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Antre tertib ternyata membuat pelayanan di kantin lebih lancar. Penjual dapat melayani pembeli satu per satu, sehingga pesanan tidak tertukar. Waktu menunggu pun menjadi lebih singkat karena tidak ada yang saling dorong. Dengan begitu, siswa masih punya waktu untuk makan dengan tenang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ayo, mulai dari hari ini! Berdirilah di belakang garis antrean dan tunggu giliran kalian. Jangan menyerobot meskipun sedang terburu-buru. Hargai orang yang datang lebih dahulu. Ajak juga teman sekelas untuk ikut tertib. Kantin yang tertib akan membuat waktu istirahat lebih menyenangkan bagi semua orang."
+   }
+  ],
+  "pertanyaan": "Apakah ilustrasi sudah sesuai dengan isi teks? Klik pilihan Benar atau Salah untuk setiap pernyataan berdasarkan ilustrasi dan isi teks!",
+  "pernyataan": [
+   "Gambar 1 sesuai dengan teks karena penjual tampak tenang melayani pembeli.",
+   "Gambar 2 sesuai dengan teks karena siswa berdiri satu baris di belakang garis kuning.",
+   "Gambar 1 sesuai dengan teks karena semangkuk bakso hampir jatuh saat siswa berdesakan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Perhatikan teks dan kedua gambarnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cocokkan gambar dan teks",
+    "langkah": "Pahami",
+    "ringkas": "Benar = semua cocok",
+    "narasi": "Soal ini menilai kesesuaian gambar dengan teks.",
+    "butir": [
+     {
+      "narasi": "Pernyataan benar kalau semua bagiannya cocok dengan gambar dan teks. Kalau ada satu bagian yang tidak cocok, pernyataan itu salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = gambar cocok dengan teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = ada bagian tidak cocok",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar pertama menunjukkan kantin sebelum ada antrean. Ada siswa berdesakan, semangkuk bakso, dan penjual.",
+      "tanda": [
+       {
+        "svg": "siswa-berdesakan",
+        "alat": "sorot",
+        "label": "GAMBAR SATU"
+       },
+       {
+        "svg": "mangkuk-miring",
+        "alat": "sorot"
+       },
+       {
+        "svg": "penjual-bingung",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar kedua menunjukkan kantin sesudah ada garis kuning dan antrean.",
+      "tanda": [
+       {
+        "svg": "garis-kuning",
+        "alat": "sorot",
+        "label": "GAMBAR DUA"
+       },
+       {
+        "svg": "antrean-tertib",
+        "alat": "sorot"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Penjual tenang?",
+    "narasi": "Pernyataan satu: penjual tampak tenang melayani pembeli.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah penjual di gambar pertama tampak tenang, dan apa kata teks?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di gambar pertama, wajah penjual cemas dan ada tanda tanya di dekatnya. Teks menyebut penjual kebingungan melayani pembeli.",
+      "tanda": [
+       {
+        "svg": "penjual-bingung",
+        "alat": "lingkar",
+        "label": "PENJUAL BINGUNG",
+        "warna": "merah"
+       },
+       {
+        "kutip": "Penjual pun kebingungan melayani pembeli.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar dan teks sama-sama menunjukkan penjual bingung, bukan tenang. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "penjual bingung, bukan tenang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Berdiri di belakang garis?",
+    "narasi": "Pernyataan dua: siswa berdiri satu baris di belakang garis kuning.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah di gambar kedua siswa berbaris di belakang garis kuning, dan apakah teks mendukungnya?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di gambar kedua, ada garis kuning di lantai dan siswa berdiri satu baris di belakangnya. Teks menyebut hal yang sama.",
+      "tanda": [
+       {
+        "svg": "garis-kuning",
+        "alat": "lingkar",
+        "label": "GARIS KUNING",
+        "warna": "hijau"
+       },
+       {
+        "svg": "antrean-tertib",
+        "alat": "lingkar",
+        "label": "SATU BARIS",
+        "warna": "hijau"
+       },
+       {
+        "kutip": "Para siswa sepakat berdiri satu baris di belakang garis itu.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Gambar dan teks cocok. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "satu baris, di belakang garis"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Bakso hampir jatuh?",
+    "narasi": "Pernyataan tiga: semangkuk bakso hampir jatuh saat siswa berdesakan.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah gambar pertama menunjukkan bakso hampir jatuh saat siswa berdesakan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di gambar pertama, mangkuk bakso miring di tepi meja dan kuahnya menetes, sementara siswa berdesakan. Teks menyebut hal yang sama.",
+      "tanda": [
+       {
+        "svg": "mangkuk-miring",
+        "alat": "lingkar",
+        "label": "HAMPIR JATUH",
+        "warna": "merah"
+       },
+       {
+        "svg": "siswa-berdesakan",
+        "alat": "lingkar",
+        "label": "BERDESAKAN"
+       },
+       {
+        "kutip": "Semangkuk bakso hampir jatuh ke lantai.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua bagian cocok dengan gambar dan teks. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "bakso miring, siswa berdesakan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sebelum atau sesudah?",
+    "narasi": "Pernyataan satu paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kata tenang memang ada di teks. Tetapi kata itu untuk keadaan sesudah antre, sedangkan gambar pertama menunjukkan keadaan sebelum antre.",
+      "tulis": [
+       {
+        "teks": "✗ kata ada di teks → cocok",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek: sebelum atau sesudah?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan gambar & teks",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai kesesuaian ilustrasi dengan isi teks. Tipsnya, periksa setiap bagian pernyataan pada gambar dan pada teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: kesesuaian ilustrasi dan teks",
+       {
+        "teks": "Tips: cek tiap bagian kalimat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

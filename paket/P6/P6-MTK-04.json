@@ -1,0 +1,440 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-04",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Panjang Potongan Kabel",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Panjang Potongan Kabel"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lintang, seorang siswa di Semarang, membantu ayahnya memasang lampu hias. Ia memotong kabel menjadi empat potongan dan mencatat panjangnya pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 360\"><rect id=\"tabel\" x=\"100\" y=\"20\" width=\"700\" height=\"325\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"100\" y=\"20\" width=\"700\" height=\"65\" fill=\"#dbeafe\" stroke=\"#333\" stroke-width=\"2\"/><text id=\"kepala-kabel\" x=\"275\" y=\"63\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Kabel</text><text id=\"kepala-panjang\" x=\"625\" y=\"63\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Panjang (meter)</text><rect id=\"baris-p\" x=\"100\" y=\"85\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"128\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">P</text><text id=\"panjang-p\" x=\"625\" y=\"128\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">√3</text><rect id=\"baris-q\" x=\"100\" y=\"150\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"193\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">Q</text><text id=\"panjang-q\" x=\"625\" y=\"193\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">1,5</text><rect id=\"baris-r\" x=\"100\" y=\"215\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"258\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">R</text><text id=\"panjang-r\" x=\"625\" y=\"258\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">√2</text><rect id=\"baris-s\" x=\"100\" y=\"280\" width=\"700\" height=\"65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"275\" y=\"323\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">S</text><text id=\"panjang-s\" x=\"625\" y=\"323\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#111\">1,6</text><line x1=\"450\" y1=\"20\" x2=\"450\" y2=\"345\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Urutan potongan kabel dari yang terpendek ke terpanjang adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Q, S, R, P"
+   },
+   {
+    "huruf": "B",
+    "teks": "R, P, Q, S"
+   },
+   {
+    "huruf": "C",
+    "teks": "R, Q, S, P"
+   },
+   {
+    "huruf": "D",
+    "teks": "P, S, Q, R"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang dicari?",
+    "langkah": "Pahami",
+    "ringkas": "Akar dan desimal dicampur",
+    "narasi": "Kita pahami dulu soalnya.",
+    "butir": [
+     {
+      "narasi": "Tabel ini berisi panjang empat potongan kabel dalam satuan meter.",
+      "tanda": [
+       {
+        "svg": "tabel",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita diminta mengurutkan dari yang terpendek. Jadi, panjang yang paling kecil ada di urutan pertama.",
+      "tanda": [
+       {
+        "kutip": "terpendek",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua panjang dalam bentuk akar dan dua panjang dalam bentuk desimal. Keduanya perlu dibandingkan.",
+      "tanda": [
+       {
+        "svg": "panjang-p",
+        "alat": "lingkar",
+        "label": "BENTUK AKAR"
+       },
+       {
+        "svg": "panjang-r",
+        "alat": "lingkar",
+        "label": "BENTUK AKAR"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Kuadratkan semuanya",
+    "langkah": "Hitung",
+    "ringkas": "Kuadratkan, lalu bandingkan",
+    "narasi": "Sekarang kita bandingkan panjang kabelnya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis panjang keempat kabel.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "P = √3 ; Q = 1,5",
+        "dari": [
+         {
+          "angka": "√3",
+          "svg": "panjang-p"
+         },
+         {
+          "angka": "1,5",
+          "svg": "panjang-q"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "√3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "1,5",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "R = √2 ; S = 1,6",
+        "dari": [
+         {
+          "angka": "√2",
+          "svg": "panjang-r"
+         },
+         {
+          "angka": "1,6",
+          "svg": "panjang-s"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "√2",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "1,6",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah urutan dari yang terpendek.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "urutan terpendek → terpanjang = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Bentuk akar sulit dibandingkan langsung dengan desimal, jadi kita kuadratkan semua panjang."
+     },
+     {
+      "narasi": "Semua panjang positif, sehingga urutannya tidak berubah. Mulai dari yang desimal.",
+      "tulis": [
+       {
+        "label": "① Kuadrat",
+        "teks": "1,5² = 2,25 ; 1,6² = 2,56",
+        "dari": [
+         {
+          "angka": "1,5",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1,6",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2,25",
+          "id": "h1"
+         },
+         {
+          "angka": "2,56",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kuadrat dari bentuk akar adalah bilangan di dalam akarnya.",
+      "tulis": [
+       {
+        "label": "② Akar",
+        "teks": "(√2)² = 2 ; (√3)² = 3",
+        "dari": [
+         {
+          "angka": "√2",
+          "hasil": "d3"
+         },
+         {
+          "angka": "√3",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang urutkan dari yang terkecil."
+     },
+     {
+      "narasi": "Dua adalah kuadrat panjang R, dua koma dua lima milik Q, dan dua koma lima enam milik S.",
+      "tulis": [
+       {
+        "label": "③ Urutkan",
+        "teks": "2 < 2,25 < 2,56",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "panjang-r"
+         },
+         {
+          "angka": "2,25",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2,56",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Terakhir, tiga milik P. Tiga lebih besar daripada dua koma lima enam.",
+      "tulis": [
+       {
+        "teks": "2,56 < 3",
+        "dari": [
+         {
+          "angka": "2,56",
+          "hasil": "h2"
+         },
+         {
+          "angka": "3",
+          "svg": "panjang-p"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi urutan dari yang terpendek adalah R, Q, S, lalu P.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "R, Q, S, P",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A salah. Urutan ini muncul kalau tanda akar diabaikan, sehingga akar dua dibaca dua dan akar tiga dibaca tiga."
+     },
+     {
+      "narasi": "Padahal akar dua kurang dari satu koma lima.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tanda akar diabaikan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B salah. Urutan ini muncul kalau semua bentuk akar dikira lebih pendek daripada desimal."
+     },
+     {
+      "narasi": "Padahal akar tiga lebih panjang daripada satu koma enam.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "akar tiga lebih dari satu koma enam"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C berisi R, Q, S, P. Urutan ini cocok dengan urutan kuadratnya, jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "urutan kuadratnya cocok"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D salah. Ini urutan dari yang terpanjang ke yang terpendek, jadi arahnya terbalik.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "urutannya terbalik"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan abaikan tanda akar",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengabaikan tanda akar, sehingga akar dua dibaca dua. Padahal akar dua lebih kecil daripada satu koma lima.",
+      "tulis": [
+       {
+        "teks": "✗ tanda akar diabaikan: √2 = 2",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "√2",
+          "svg": "panjang-r"
+         },
+         {
+          "angka": "2",
+          "svg": "panjang-r"
+         }
+        ]
+       },
+       {
+        "teks": "✓ √2 < 1,5 karena 2 < 2,25",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "√2",
+          "svg": "panjang-r"
+         },
+         {
+          "angka": "1,5",
+          "svg": "panjang-q"
+         },
+         {
+          "angka": "2",
+          "svg": "panjang-r"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira bentuk akar selalu lebih kecil daripada desimal. Padahal akar tiga lebih besar daripada satu koma enam.",
+      "tulis": [
+       {
+        "teks": "✗ bentuk akar selalu lebih kecil",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ √3 > 1,6 karena 3 > 2,56",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "√3",
+          "svg": "panjang-p"
+         },
+         {
+          "angka": "1,6",
+          "svg": "panjang-s"
+         },
+         {
+          "angka": "3",
+          "svg": "panjang-p"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kuadratkan, lalu bandingkan",
+    "narasi": "Jadi jawabannya C, yaitu R, Q, S, P.",
+    "butir": [
+     {
+      "narasi": "Konsepnya membandingkan bentuk akar dengan desimal. Tipsnya, kuadratkan semua panjang. Karena semuanya positif, urutannya tidak berubah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: membandingkan akar dan desimal",
+       {
+        "teks": "Tips: kuadratkan semua, lalu bandingkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

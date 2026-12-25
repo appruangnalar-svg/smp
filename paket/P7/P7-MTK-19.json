@@ -1,0 +1,603 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-19",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Peta Desa Bima",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Peta Desa Bima"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bima membuat peta desanya pada kertas berpetak. Rumah Bima dan pasar digambar sebagai dua titik. Letak kedua titik dibaca dari angka pada sumbu mendatar dan sumbu tegak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Satu petak pada peta mewakili 300 m. Bima berjalan lurus dari rumah ke pasar, seperti garis pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 670\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\"><rect x=\"60\" y=\"30\" width=\"720\" height=\"540\" fill=\"#f1f8e9\"/><g id=\"petak\" stroke=\"#90a4ae\" stroke-width=\"2\"><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"570\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"570\"/><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"570\"/><line x1=\"330\" y1=\"30\" x2=\"330\" y2=\"570\"/><line x1=\"420\" y1=\"30\" x2=\"420\" y2=\"570\"/><line x1=\"510\" y1=\"30\" x2=\"510\" y2=\"570\"/><line x1=\"600\" y1=\"30\" x2=\"600\" y2=\"570\"/><line x1=\"690\" y1=\"30\" x2=\"690\" y2=\"570\"/><line x1=\"780\" y1=\"30\" x2=\"780\" y2=\"570\"/><line x1=\"60\" y1=\"570\" x2=\"780\" y2=\"570\"/><line x1=\"60\" y1=\"480\" x2=\"780\" y2=\"480\"/><line x1=\"60\" y1=\"390\" x2=\"780\" y2=\"390\"/><line x1=\"60\" y1=\"300\" x2=\"780\" y2=\"300\"/><line x1=\"60\" y1=\"210\" x2=\"780\" y2=\"210\"/><line x1=\"60\" y1=\"120\" x2=\"780\" y2=\"120\"/><line x1=\"60\" y1=\"30\" x2=\"780\" y2=\"30\"/></g><line id=\"garis\" x1=\"150\" y1=\"480\" x2=\"420\" y2=\"120\" stroke=\"#d32f2f\" stroke-width=\"6\"/><circle id=\"rumah\" cx=\"150\" cy=\"480\" r=\"13\" fill=\"#1565c0\"/><circle id=\"pasar\" cx=\"420\" cy=\"120\" r=\"13\" fill=\"#ef6c00\"/><text id=\"nama-rumah\" x=\"175\" y=\"525\" font-size=\"28\" fill=\"#111\">Rumah Bima</text><text id=\"nama-pasar\" x=\"445\" y=\"112\" font-size=\"28\" fill=\"#111\">Pasar</text><text id=\"kolom-0\" x=\"60\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">0</text><text id=\"kolom-1\" x=\"150\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">1</text><text id=\"kolom-2\" x=\"240\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">2</text><text id=\"kolom-3\" x=\"330\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">3</text><text id=\"kolom-4\" x=\"420\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">4</text><text id=\"kolom-5\" x=\"510\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">5</text><text id=\"kolom-6\" x=\"600\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">6</text><text id=\"kolom-7\" x=\"690\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">7</text><text id=\"kolom-8\" x=\"780\" y=\"610\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">8</text><text id=\"baris-0\" x=\"40\" y=\"579\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">0</text><text id=\"baris-1\" x=\"40\" y=\"489\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">1</text><text id=\"baris-2\" x=\"40\" y=\"399\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">2</text><text id=\"baris-3\" x=\"40\" y=\"309\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">3</text><text id=\"baris-4\" x=\"40\" y=\"219\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">4</text><text id=\"baris-5\" x=\"40\" y=\"129\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">5</text><text id=\"baris-6\" x=\"40\" y=\"39\" font-size=\"26\" text-anchor=\"end\" fill=\"#111\">6</text><text id=\"skala\" x=\"420\" y=\"655\" font-size=\"26\" text-anchor=\"middle\" fill=\"#111\">1 petak = 300 m</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Jarak sebenarnya dari rumah Bima ke pasar adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "300 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "1.200 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "2.100 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "1.500 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca soal dan peta berpetaknya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Jarak lurus dua titik",
+    "narasi": "Kita cari dulu informasi pentingnya.",
+    "butir": [
+     {
+      "narasi": "Bima berjalan lurus dari rumah ke pasar.",
+      "tanda": [
+       {
+        "kutip": "berjalan lurus",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       },
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "DICARI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi yang dicari adalah panjang garis lurus antara dua titik itu, dalam satuan meter."
+     },
+     {
+      "narasi": "Satu petak mewakili tiga ratus meter. Ini nanti dipakai untuk mengubah petak menjadi meter.",
+      "tanda": [
+       {
+        "kutip": "Satu petak pada peta mewakili 300 m",
+        "alat": "garis",
+        "label": "SKALA"
+       }
+      ]
+     },
+     {
+      "narasi": "Letak rumah dan pasar dibaca dari angka pada sumbu mendatar dan sumbu tegak.",
+      "tanda": [
+       {
+        "svg": "rumah",
+        "alat": "lingkar",
+        "label": "RUMAH"
+       },
+       {
+        "svg": "pasar",
+        "alat": "lingkar",
+        "label": "PASAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Selisih letak mendatar dan selisih letak tegak membentuk segitiga siku-siku. Garis dari rumah ke pasar adalah sisi miringnya.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "miring² = mendatar² + tegak²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari selisih letak",
+    "langkah": "Hitung",
+    "ringkas": "Baca titik, cari selisih",
+    "narasi": "Pertama kita cari berapa petak ke samping dan berapa petak ke atas.",
+    "butir": [
+     {
+      "narasi": "Rumah Bima berada di angka satu pada sumbu mendatar. Pasar berada di angka empat.",
+      "tanda": [
+       {
+        "svg": "kolom-1",
+        "alat": "lingkar",
+        "label": "MENDATAR"
+       },
+       {
+        "svg": "kolom-4",
+        "alat": "lingkar",
+        "label": "MENDATAR"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "mendatar: 1 → 4",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "kolom-1"
+         },
+         {
+          "angka": "4",
+          "svg": "kolom-4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Pada sumbu tegak, rumah berada di angka satu dan pasar di angka lima.",
+      "tanda": [
+       {
+        "svg": "baris-1",
+        "alat": "lingkar",
+        "label": "TEGAK"
+       },
+       {
+        "svg": "baris-5",
+        "alat": "lingkar",
+        "label": "TEGAK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tegak: 1 → 5",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "baris-1"
+         },
+         {
+          "angka": "5",
+          "svg": "baris-5"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah jarak sebenarnya dari rumah ke pasar.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "jarak = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, selisih mendatar. Empat dikurangi satu sama dengan tiga petak.",
+      "tulis": [
+       {
+        "label": "① Mendatar",
+        "teks": "4 − 1 = 3",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d2"
+         },
+         {
+          "angka": "1",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, selisih tegak. Lima dikurangi satu sama dengan empat petak.",
+      "tulis": [
+       {
+        "label": "② Tegak",
+        "teks": "5 − 1 = 4",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d4"
+         },
+         {
+          "angka": "1",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h2"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung jaraknya",
+    "langkah": "Hitung",
+    "ringkas": "Pythagoras, lalu skala",
+    "narasi": "Sekarang kita hitung panjang sisi miringnya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Tiga petak ke samping, empat petak ke atas, dan satu petak sama dengan tiga ratus meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "mendatar = 3 petak ; tegak = 4 petak",
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "e1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "e2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "1 petak = 300 m",
+        "dari": [
+         {
+          "angka": "300",
+          "kutip": "Satu petak pada peta mewakili 300 m"
+         }
+        ],
+        "hasil": {
+         "angka": "300",
+         "id": "e3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga, kuadratkan selisih mendatar. Tiga kuadrat adalah sembilan.",
+      "tulis": [
+       {
+        "label": "③ Mendatar",
+        "teks": "3² = 9",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "e1"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "f1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat, kuadratkan selisih tegak. Empat kuadrat adalah enam belas.",
+      "tulis": [
+       {
+        "label": "④ Tegak",
+        "teks": "4² = 16",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "e2"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "f2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima, jumlahkan. Sembilan ditambah enam belas sama dengan dua puluh lima.",
+      "tulis": [
+       {
+        "label": "⑤ Jumlah",
+        "teks": "9 + 16 = 25",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "f1"
+         },
+         {
+          "angka": "16",
+          "hasil": "f2"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "f3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah enam, tarik akarnya. Akar dua puluh lima adalah lima. Jadi jaraknya lima petak.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "⑥ Akar",
+        "teks": "√25 = 5",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "f3"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "f4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tujuh, ubah petak menjadi meter. Lima petak dikali tiga ratus meter sama dengan seribu lima ratus meter.",
+      "tulis": [
+       {
+        "label": "⑦ Meter",
+        "teks": "5 × 300 = 1.500",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "f4"
+         },
+         {
+          "angka": "300",
+          "hasil": "e3"
+         }
+        ],
+        "hasil": {
+         "angka": "1.500",
+         "id": "f5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi jarak rumah Bima ke pasar seribu lima ratus meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jarak = 1.500 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.500",
+          "hasil": "f5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga ratus meter. Ini hanya satu petak, yaitu selisih empat petak dan tiga petak."
+     },
+     {
+      "narasi": "Padahal selisih itu bukan jarak.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "selisih 4 − 3 = 1 petak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seribu dua ratus meter. Ini muncul kalau hanya selisih tegak yang dipakai, yaitu empat petak."
+     },
+     {
+      "narasi": "Padahal geseran mendatar ikut menambah jarak.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya tegak: 4 × 300"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua ribu seratus meter."
+     },
+     {
+      "narasi": "Ini muncul kalau tiga petak dan empat petak dijumlahkan, menjadi tujuh petak."
+     },
+     {
+      "narasi": "Padahal sisi miring lebih pendek daripada jumlah kedua sisi tegaknya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "3 + 4 = 7 petak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seribu lima ratus meter, sama dengan hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "5 petak × 300 = 1.500"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Akar dulu, baru skala",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menjumlahkan langsung kedua selisih. Yang benar, jumlahkan kuadratnya, lalu tarik akar.",
+      "tanda": [
+       {
+        "svg": "garis",
+        "alat": "sorot",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ jarak = 3 + 4 = 7 petak",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jarak = √(3² + 4²) = 5 petak",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa mengubah petak menjadi meter. Lima itu masih petak. Kalikan dulu dengan tiga ratus meter.",
+      "tanda": [
+       {
+        "svg": "skala",
+        "alat": "lingkar",
+        "label": "SKALA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ jarak = 5 m",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 5 × 300 = 1.500 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "300",
+          "svg": "skala"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Selisih, Pythagoras, skala",
+    "narasi": "Jadi jawabannya D, seribu lima ratus meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya teorema Pythagoras untuk jarak dua titik. Tipsnya, cari selisih mendatar dan tegak, hitung sisi miringnya, lalu kalikan dengan skala.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 1.500 m",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "1.500",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: Pythagoras, jarak dua titik",
+       {
+        "teks": "Tips: selisih → akar → × skala",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

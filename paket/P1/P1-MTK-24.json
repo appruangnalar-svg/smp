@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-24",
  "paket": 1,
  "mapel": "Matematika",
@@ -8,8 +8,15 @@
  "subelemen": "Pengukuran",
  "level": "Penalaran",
  "bentuk": "Kategori",
- "labels": ["Mungkin", "Tidak Mungkin"],
- "kunci": ["Tidak Mungkin", "Mungkin", "Mungkin"],
+ "labels": [
+  "Mungkin",
+  "Tidak Mungkin"
+ ],
+ "kunci": [
+  "Tidak Mungkin",
+  "Mungkin",
+  "Mungkin"
+ ],
  "judul": "Bak Penampung Air",
  "lembar": {
   "blok": [
@@ -19,7 +26,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 640 460'><g id=\"bak-x\"><text x='160' y='110' font-size='28' text-anchor='middle' fill='#111'>Bak X</text><polygon points='60,170 90,140 290,140 260,170' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='260,170 290,140 290,330 260,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='60' y='170' width='200' height='190' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id=\"ukuran-x\"><text x='160' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='160' y='444' font-size='26' text-anchor='middle' fill='#111'>1,2 m x 50 cm x 6 dm</text></g><g id=\"bak-y\"><text x='470' y='80' font-size='28' text-anchor='middle' fill='#111'>Bak Y</text><polygon points='360,140 390,110 610,110 580,140' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='580,140 610,110 610,330 580,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='360' y='140' width='220' height='220' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id=\"ukuran-y\"><text x='470' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='470' y='444' font-size='26' text-anchor='middle' fill='#111'>1,5 m x 8 dm x 40 cm</text></g></svg>",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 640 460'><g id='bak-x'><text x='160' y='110' font-size='28' text-anchor='middle' fill='#111'>Bak X</text><polygon points='60,170 90,140 290,140 260,170' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='260,170 290,140 290,330 260,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='60' y='170' width='200' height='190' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id='ukuran-x'><text x='160' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='160' y='444' font-size='26' text-anchor='middle' fill='#111'>1,2 m x 50 cm x 6 dm</text></g><g id='bak-y'><text x='470' y='80' font-size='28' text-anchor='middle' fill='#111'>Bak Y</text><polygon points='360,140 390,110 610,110 580,140' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><polygon points='580,140 610,110 610,330 580,360' fill='#BFDBFE' stroke='#1D4ED8' stroke-width='3'/><rect x='360' y='140' width='220' height='220' fill='#93C5FD' stroke='#1D4ED8' stroke-width='3'/></g><g id='ukuran-y'><text x='470' y='410' font-size='26' text-anchor='middle' fill='#111'>Ukuran bak</text><text x='470' y='444' font-size='26' text-anchor='middle' fill='#111'>1,5 m x 8 dm x 40 cm</text></g></svg>",
     "lebar": 0.75
    },
    {
@@ -43,7 +50,10 @@
     "ringkas": "Baca dulu, ya!",
     "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
     "butir": [
-     {"jeda": 6, "narasi": ""}
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
     ]
    },
    {
@@ -56,8 +66,15 @@
      {
       "narasi": "Ember Paulus dua belas liter, ember Ratna lima belas liter.",
       "tanda": [
-       {"kutip": "Ember Paulus berukuran 12 liter", "alat": "stabilo"},
-       {"kutip": "ember Ratna berukuran 15 liter", "alat": "stabilo", "label": "UKURAN EMBER"}
+       {
+        "kutip": "Ember Paulus berukuran 12 liter",
+        "alat": "stabilo"
+       },
+       {
+        "kutip": "ember Ratna berukuran 15 liter",
+        "alat": "stabilo",
+        "label": "UKURAN EMBER"
+       }
       ],
       "tulis": [
        "Paulus: 12 L · Ratna: 15 L"
@@ -66,8 +83,16 @@
      {
       "narasi": "Syarat pertama, air di kedua bak habis tanpa sisa. Syarat kedua, semua ember terisi penuh.",
       "tanda": [
-       {"kutip": "tidak ada air yang tersisa", "alat": "garis", "label": "SYARAT 1"},
-       {"kutip": "Semua ember yang dibawa terisi penuh", "alat": "garis", "label": "SYARAT 2"}
+       {
+        "kutip": "tidak ada air yang tersisa",
+        "alat": "garis",
+        "label": "SYARAT 1"
+       },
+       {
+        "kutip": "Semua ember yang dibawa terisi penuh",
+        "alat": "garis",
+        "label": "SYARAT 2"
+       }
       ],
       "tulis": [
        "S1: bak habis · S2: ember penuh"
@@ -76,55 +101,508 @@
      {
       "narasi": "Syarat ketiga, Paulus dan Ratna sama-sama mengambil air dari bak X dan bak Y.",
       "tanda": [
-       {"kutip": "masing-masing mengambil air dari bak X dan bak Y", "alat": "lingkar", "label": "SYARAT 3"}
+       {
+        "kutip": "masing-masing mengambil air dari bak X dan bak Y",
+        "alat": "lingkar",
+        "label": "SYARAT 3"
+       }
       ],
       "tulis": [
-       {"teks": "S3: masing-masing ambil dari X dan Y", "warna": "merah"}
+       {
+        "teks": "S3: masing-masing ambil dari X dan Y",
+        "warna": "merah"
+       }
       ]
      },
      {
       "narasi": "Mungkin berarti ada pembagian yang memenuhi semua syarat. Tidak mungkin berarti tidak ada satu pun.",
       "tulis": [
-       {"teks": "MUNGKIN = ada pembagian yang memenuhi semua syarat", "warna": "hijau"},
-       {"teks": "TIDAK MUNGKIN = tidak ada satu pun", "warna": "merah"}
+       {
+        "teks": "MUNGKIN = ada pembagian yang memenuhi semua syarat",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK MUNGKIN = tidak ada satu pun",
+        "warna": "merah"
+       }
       ]
      }
     ]
    },
    {
     "jenis": "hitung",
-    "judul": "Volume kedua bak",
+    "judul": "Volume bak X",
     "langkah": "Hitung",
     "ringkas": "1 dm³ = 1 liter",
-    "narasi": "Kita hitung isi kedua bak dalam liter.",
+    "narasi": "Kita hitung isi bak X dulu.",
     "butir": [
      {
-      "narasi": "Ubah ukuran bak X ke desimeter: dua belas, lima, dan enam. Hasil kalinya tiga ratus enam puluh liter.",
+      "narasi": "Kita tulis dulu ukuran bak X dari gambar: satu koma dua meter, lima puluh sentimeter, dan enam desimeter.",
       "tanda": [
-       {"svg": "ukuran-x", "alat": "lingkar", "label": "UBAH KE dm"}
+       {
+        "svg": "ukuran-x",
+        "alat": "sorot",
+        "label": "UKURAN BAK X"
+       }
       ],
       "tulis": [
-       "1 dm³ = 1 liter",
-       "X: 12 dm × 5 dm × 6 dm",
-       {"teks": "V X = 360 liter", "warna": "biru"}
+       {
+        "label": "Diketahui",
+        "teks": "1,2 m ; 50 cm ; 6 dm",
+        "dari": [
+         {
+          "angka": "1,2",
+          "svg": "ukuran-x"
+         },
+         {
+          "angka": "50",
+          "svg": "ukuran-x"
+         },
+         {
+          "angka": "6",
+          "svg": "ukuran-x"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1,2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "50",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Ubah ukuran bak Y ke desimeter: lima belas, delapan, dan empat. Hasil kalinya empat ratus delapan puluh liter.",
-      "tanda": [
-       {"svg": "ukuran-y", "alat": "lingkar", "label": "UBAH KE dm"}
-      ],
+      "narasi": "Yang ditanya: berapa liter isi bak X?",
       "tulis": [
-       "Y: 15 dm × 8 dm × 4 dm",
-       {"teks": "V Y = 480 liter", "warna": "biru"}
+       {
+        "label": "Ditanya",
+        "teks": "volume X = … liter ?"
+       }
       ]
      },
      {
-      "narasi": "Untuk tiap bak, air Paulus ditambah air Ratna harus sama dengan isi bak. Banyak ember keduanya harus bilangan bulat.",
+      "narasi": "Bak berbentuk balok, jadi volumenya panjang kali lebar kali tinggi.",
+      "tanda": [
+       {
+        "svg": "bak-x",
+        "alat": "sorot",
+        "label": "BALOK"
+       }
+      ],
       "tulis": [
-       "tiap bak: 12 × (ember P) + 15 × (ember R) = isi bak",
-       "ember: bilangan bulat, minimal 1"
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = p × l × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 12,
+       "l": 5,
+       "t": 6,
+       "satuan": "dm",
+       "nama": "Bak X"
+      }
+     },
+     {
+      "narasi": "Samakan satuan ke desimeter, karena satu desimeter kubik sama dengan satu liter. Satu koma dua meter kali sepuluh, sama dengan dua belas desimeter.",
+      "tulis": [
+       {
+        "label": "① Panjang",
+        "teks": "1,2 m × 10 = 12 dm",
+        "dari": [
+         {
+          "angka": "1,2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 12,
+       "l": 5,
+       "t": 6,
+       "satuan": "dm",
+       "nama": "Bak X"
+      }
+     },
+     {
+      "narasi": "Lima puluh sentimeter dibagi sepuluh, sama dengan lima desimeter.",
+      "tulis": [
+       {
+        "label": "② Lebar",
+        "teks": "50 cm : 10 = 5 dm",
+        "dari": [
+         {
+          "angka": "50",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 12,
+       "l": 5,
+       "t": 6,
+       "satuan": "dm",
+       "nama": "Bak X"
+      }
+     },
+     {
+      "narasi": "Sekarang masukkan angkanya. Panjang kali lebar dulu: dua belas kali lima, sama dengan enam puluh.",
+      "tulis": [
+       {
+        "label": "③ Alas",
+        "teks": "12 × 5 = 60",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "h2"
+        }
+       }
       ]
+     },
+     {
+      "narasi": "Lalu kalikan dengan tinggi: enam puluh kali enam, sama dengan tiga ratus enam puluh.",
+      "tulis": [
+       {
+        "label": "④ Volume",
+        "teks": "60 × 6 = 360",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "h2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "360",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume bak X tiga ratus enam puluh desimeter kubik, yaitu tiga ratus enam puluh liter.",
+      "tanda": [
+       {
+        "svg": "bak-x",
+        "alat": "sorot",
+        "label": "BAK X"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V X = 360 dm³ = 360 liter",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "360",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 12,
+       "l": 5,
+       "t": 6,
+       "satuan": "dm",
+       "nama": "Bak X",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Volume bak Y",
+    "langkah": "Hitung",
+    "ringkas": "1 dm³ = 1 liter",
+    "narasi": "Kita hitung isi bak Y dulu.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu ukuran bak Y dari gambar: satu koma lima meter, delapan desimeter, dan empat puluh sentimeter.",
+      "tanda": [
+       {
+        "svg": "ukuran-y",
+        "alat": "sorot",
+        "label": "UKURAN BAK Y"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "1,5 m ; 8 dm ; 40 cm",
+        "dari": [
+         {
+          "angka": "1,5",
+          "svg": "ukuran-y"
+         },
+         {
+          "angka": "8",
+          "svg": "ukuran-y"
+         },
+         {
+          "angka": "40",
+          "svg": "ukuran-y"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1,5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "40",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa liter isi bak Y?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "volume Y = … liter ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya masih sama seperti tadi.",
+      "tanda": [
+       {
+        "svg": "bak-y",
+        "alat": "sorot",
+        "label": "BALOK"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "V = p × l × t"
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 15,
+       "l": 8,
+       "t": 4,
+       "satuan": "dm",
+       "nama": "Bak Y"
+      }
+     },
+     {
+      "narasi": "Samakan satuan ke desimeter, karena satu desimeter kubik sama dengan satu liter. Satu koma lima meter kali sepuluh, sama dengan lima belas desimeter.",
+      "tulis": [
+       {
+        "label": "① Panjang",
+        "teks": "1,5 m × 10 = 15 dm",
+        "dari": [
+         {
+          "angka": "1,5",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h1"
+        }
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 15,
+       "l": 8,
+       "t": 4,
+       "satuan": "dm",
+       "nama": "Bak Y"
+      }
+     },
+     {
+      "narasi": "Empat puluh sentimeter dibagi sepuluh, sama dengan empat desimeter.",
+      "tulis": [
+       {
+        "label": "② Tinggi",
+        "teks": "40 cm : 10 = 4 dm",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 15,
+       "l": 8,
+       "t": 4,
+       "satuan": "dm",
+       "nama": "Bak Y"
+      }
+     },
+     {
+      "narasi": "Sekarang masukkan angkanya. Panjang kali lebar dulu: lima belas kali delapan, sama dengan seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "③ Alas",
+        "teks": "15 × 8 = 120",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu kalikan dengan tinggi: seratus dua puluh kali empat, sama dengan empat ratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "④ Volume",
+        "teks": "120 × 4 = 480",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "480",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi volume bak Y empat ratus delapan puluh desimeter kubik, yaitu empat ratus delapan puluh liter.",
+      "tanda": [
+       {
+        "svg": "bak-y",
+        "alat": "sorot",
+        "label": "BAK Y"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "V Y = 480 dm³ = 480 liter",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "480",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ],
+      "tiga_d": {
+       "bentuk": "balok",
+       "p": 15,
+       "l": 8,
+       "t": 4,
+       "satuan": "dm",
+       "nama": "Bak Y",
+       "isi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cara mengecek",
+    "langkah": "Hitung",
+    "ringkas": "Sisa harus habis dibagi",
+    "narasi": "Sekarang kita tentukan cara mengeceknya.",
+    "butir": [
+     {
+      "narasi": "Data ini masih sama seperti tadi.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "Paulus: 12 L ; Ratna: 15 L",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "Ember Paulus berukuran 12 liter"
+         },
+         {
+          "angka": "15",
+          "kutip": "ember Ratna berukuran 15 liter"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Untuk tiap bak, air Paulus ditambah air Ratna harus sama dengan isi bak.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "isi bak = air Paulus + air Ratna"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau satu orang sudah mengambil bagiannya, sisanya harus habis dibagi ukuran ember yang lain.",
+      "tulis": [
+       {
+        "label": "Catatan",
+        "teks": "sisa harus habis dibagi ukuran ember"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau tidak habis, ada ember yang tidak penuh."
      }
     ]
    },
@@ -134,31 +612,150 @@
     "langkah": "P1",
     "ringkas": "Sisa Ratna pas?",
     "narasi": "Pernyataan satu: Paulus mengambil delapan belas ember air dari bak X.",
-    "sasaran": {"pernyataan": 1},
+    "sasaran": {
+     "pernyataan": 1
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: kalau Paulus mengambil sebanyak itu, apakah sisanya pas untuk ember Ratna?",
       "tanda": [
-       {"pernyataan": 1, "alat": "sorot"}
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Paulus mengambil delapan belas kali dua belas, sama dengan dua ratus enam belas liter. Sisa bak X seratus empat puluh empat liter untuk Ratna.",
-      "tanda": [
-       {"svg": "bak-x", "alat": "sorot", "label": "VOLUME BAK X"}
-      ],
+      "narasi": "Paulus mengambil delapan belas ember, dan tiap ember dua belas liter.",
       "tulis": [
-       "Paulus X: 18 × 12 = 216 L",
-       "sisa X: 360 − 216 = 144 L"
+       {
+        "label": "Diketahui",
+        "teks": "Paulus: 18 ember × 12 L",
+        "dari": [
+         {
+          "angka": "18",
+          "pernyataan": 1
+         },
+         {
+          "angka": "12",
+          "kutip": "Ember Paulus berukuran 12 liter"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "18",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "12",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "sisa X pas untuk ember Ratna ?"
+       }
       ]
      },
      {
-      "narasi": "Seratus empat puluh empat dibagi lima belas hasilnya sembilan koma enam, tidak bulat. Ember Ratna tidak bisa penuh semua. Jadi pernyataan satu: tidak mungkin.",
+      "narasi": "Air Paulus dari bak X: delapan belas kali dua belas, sama dengan dua ratus enam belas liter.",
       "tanda": [
-       {"jawab": 1, "label": "Tidak Mungkin", "catatan": "144 : 15 tidak bulat"}
+       {
+        "svg": "bak-x",
+        "alat": "sorot",
+        "label": "BAK X"
+       }
       ],
       "tulis": [
-       {"teks": "144 : 15 = 9,6 → tidak bulat ✗", "warna": "merah"}
+       {
+        "label": "① Air Paulus",
+        "teks": "18 × 12 = 216",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "216",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi bak X tiga ratus enam puluh liter."
+     },
+     {
+      "narasi": "Dikurangi dua ratus enam belas, sisanya seratus empat puluh empat liter untuk Ratna.",
+      "tulis": [
+       {
+        "label": "② Sisa X",
+        "teks": "360 − 216 = 144",
+        "dari": [
+         {
+          "angka": "216",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "144",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ember Ratna lima belas liter. Seratus empat puluh empat dibagi lima belas hasilnya sembilan koma enam, tidak bulat.",
+      "tulis": [
+       {
+        "label": "③ Ember Ratna",
+        "teks": "144 : 15 = 9,6",
+        "dari": [
+         {
+          "angka": "144",
+          "hasil": "h2"
+         },
+         {
+          "angka": "15",
+          "kutip": "ember Ratna berukuran 15 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "9,6",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Ember Ratna tidak bisa penuh semua, apa pun pembagian di bak Y. Jadi pernyataan satu: tidak mungkin.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak Mungkin",
+        "catatan": "144 : 15 tidak bulat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "9,6 tidak bulat → Tidak Mungkin",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "9,6",
+          "hasil": "h3"
+         }
+        ]
+       }
       ]
      }
     ]
@@ -169,41 +766,205 @@
     "langkah": "P2",
     "ringkas": "Cari 1 contoh",
     "narasi": "Pernyataan dua: Ratna mengambil dua belas ember dari bak X dan enam belas ember dari bak Y.",
-    "sasaran": {"pernyataan": 2},
+    "sasaran": {
+     "pernyataan": 2
+    },
     "butir": [
      {
       "narasi": "Untuk menunjukkan mungkin, cukup tunjukkan satu pembagian yang memenuhi semua syarat.",
       "tanda": [
-       {"pernyataan": 2, "alat": "sorot"}
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Bak X: Ratna dua belas kali lima belas, sama dengan seratus delapan puluh liter. Sisanya seratus delapan puluh liter untuk Paulus, tepat lima belas ember.",
-      "tanda": [
-       {"svg": "bak-x", "alat": "sorot"}
-      ],
+      "narasi": "Ratna mengambil dua belas ember dari bak X dan enam belas ember dari bak Y.",
       "tulis": [
-       "Ratna X: 12 × 15 = 180 L",
-       {"teks": "sisa X: 180 L = 15 × 12 ✓", "warna": "hijau"}
+       {
+        "label": "Diketahui",
+        "teks": "Ratna: 12 ember X ; 16 ember Y",
+        "dari": [
+         {
+          "angka": "12",
+          "pernyataan": 2
+         },
+         {
+          "angka": "16",
+          "pernyataan": 2
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "16",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Bak Y: Ratna enam belas kali lima belas, sama dengan dua ratus empat puluh liter. Sisanya dua ratus empat puluh liter untuk Paulus, tepat dua puluh ember.",
-      "tanda": [
-       {"svg": "bak-y", "alat": "sorot"}
-      ],
+      "narasi": "Ditanya: apakah sisa di kedua bak pas untuk ember Paulus?",
       "tulis": [
-       "Ratna Y: 16 × 15 = 240 L",
-       {"teks": "sisa Y: 240 L = 20 × 12 ✓", "warna": "hijau"}
+       {
+        "label": "Ditanya",
+        "teks": "sisa X dan Y pas untuk ember Paulus ?"
+       }
       ]
      },
      {
-      "narasi": "Semua bak habis, semua ember penuh, dan keduanya mengambil dari kedua bak. Jadi pernyataan dua: mungkin.",
+      "narasi": "Bak X, air Ratna: dua belas kali lima belas, sama dengan seratus delapan puluh liter.",
       "tanda": [
-       {"jawab": 2, "label": "Mungkin", "catatan": "sisa pas untuk Paulus"}
+       {
+        "svg": "bak-x",
+        "alat": "sorot",
+        "label": "BAK X"
+       }
       ],
       "tulis": [
-       {"teks": "S1 ✓ · S2 ✓ · S3 ✓", "warna": "hijau"}
+       {
+        "label": "① Ratna X",
+        "teks": "12 × 15 = 180",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "15",
+          "kutip": "ember Ratna berukuran 15 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "180",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi bak X tiga ratus enam puluh liter. Dikurangi seratus delapan puluh, sisanya seratus delapan puluh liter untuk Paulus.",
+      "tulis": [
+       {
+        "label": "② Sisa X",
+        "teks": "360 − 180 = 180",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus delapan puluh dibagi dua belas, sama dengan lima belas ember. Tepat habis.",
+      "tulis": [
+       {
+        "label": "③ Paulus X",
+        "teks": "180 : 12 = 15",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "Ember Paulus berukuran 12 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bak Y, air Ratna: enam belas kali lima belas, sama dengan dua ratus empat puluh liter.",
+      "tanda": [
+       {
+        "svg": "bak-y",
+        "alat": "sorot",
+        "label": "BAK Y"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Ratna Y",
+        "teks": "16 × 15 = 240",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "d2"
+         },
+         {
+          "angka": "15",
+          "kutip": "ember Ratna berukuran 15 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi bak Y empat ratus delapan puluh liter."
+     },
+     {
+      "narasi": "Dikurangi dua ratus empat puluh, sisanya dua ratus empat puluh liter untuk Paulus.",
+      "tulis": [
+       {
+        "label": "⑤ Sisa Y",
+        "teks": "480 − 240 = 240",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua ratus empat puluh dibagi dua belas, sama dengan dua puluh ember. Tepat habis.",
+      "tulis": [
+       {
+        "label": "⑥ Paulus Y",
+        "teks": "240 : 12 = 20",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "Ember Paulus berukuran 12 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bak habis, semua ember penuh, dan keduanya mengambil dari kedua bak. Jadi pernyataan dua: mungkin.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Mungkin",
+        "catatan": "sisa pas untuk Paulus"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "S1 ✓ · S2 ✓ · S3 ✓ → Mungkin",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -214,41 +975,197 @@
     "langkah": "P3",
     "ringkas": "Cek kedua bak",
     "narasi": "Pernyataan tiga: Paulus mengambil dua puluh lima ember dari bak X dan tiga puluh lima ember dari bak Y.",
-    "sasaran": {"pernyataan": 3},
+    "sasaran": {
+     "pernyataan": 3
+    },
     "butir": [
      {
       "narasi": "Yang kita cek: apakah sisa air di kedua bak pas untuk ember Ratna?",
       "tanda": [
-       {"pernyataan": 3, "alat": "sorot"}
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
       ]
      },
      {
-      "narasi": "Bak X: Paulus dua puluh lima kali dua belas, sama dengan tiga ratus liter. Sisanya enam puluh liter untuk Ratna, tepat empat ember.",
-      "tanda": [
-       {"svg": "bak-x", "alat": "sorot"}
-      ],
+      "narasi": "Paulus mengambil dua puluh lima ember dari bak X dan tiga puluh lima ember dari bak Y.",
       "tulis": [
-       "Paulus X: 25 × 12 = 300 L",
-       {"teks": "sisa X: 60 L = 4 × 15 ✓", "warna": "hijau"}
+       {
+        "label": "Diketahui",
+        "teks": "Paulus: 25 ember X ; 35 ember Y",
+        "dari": [
+         {
+          "angka": "25",
+          "pernyataan": 3
+         },
+         {
+          "angka": "35",
+          "pernyataan": 3
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "25",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "35",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "label": "Ditanya",
+        "teks": "sisa X dan Y pas untuk ember Ratna ?"
+       }
       ]
      },
      {
-      "narasi": "Bak Y: Paulus tiga puluh lima kali dua belas, sama dengan empat ratus dua puluh liter. Sisanya enam puluh liter untuk Ratna, tepat empat ember.",
+      "narasi": "Bak X, air Paulus: dua puluh lima kali dua belas, sama dengan tiga ratus liter.",
       "tanda": [
-       {"svg": "bak-y", "alat": "sorot"}
+       {
+        "svg": "bak-x",
+        "alat": "sorot",
+        "label": "BAK X"
+       }
       ],
       "tulis": [
-       "Paulus Y: 35 × 12 = 420 L",
-       {"teks": "sisa Y: 60 L = 4 × 15 ✓", "warna": "hijau"}
+       {
+        "label": "① Paulus X",
+        "teks": "25 × 12 = 300",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12",
+          "kutip": "Ember Paulus berukuran 12 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "300",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi bak X tiga ratus enam puluh liter. Dikurangi tiga ratus, sisanya enam puluh liter untuk Ratna.",
+      "tulis": [
+       {
+        "label": "② Sisa X",
+        "teks": "360 − 300 = 60",
+        "dari": [
+         {
+          "angka": "300",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Enam puluh dibagi lima belas, sama dengan empat ember. Tepat habis.",
+      "tulis": [
+       {
+        "label": "③ Ratna X",
+        "teks": "60 : 15 = 4",
+        "dari": [
+         {
+          "angka": "15",
+          "kutip": "ember Ratna berukuran 15 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Bak Y, air Paulus: tiga puluh lima kali dua belas, sama dengan empat ratus dua puluh liter.",
+      "tanda": [
+       {
+        "svg": "bak-y",
+        "alat": "sorot",
+        "label": "BAK Y"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "④ Paulus Y",
+        "teks": "35 × 12 = 420",
+        "dari": [
+         {
+          "angka": "35",
+          "hasil": "d2"
+         },
+         {
+          "angka": "12",
+          "kutip": "Ember Paulus berukuran 12 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "420",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Isi bak Y empat ratus delapan puluh liter. Dikurangi empat ratus dua puluh, sisanya enam puluh liter untuk Ratna.",
+      "tulis": [
+       {
+        "label": "⑤ Sisa Y",
+        "teks": "480 − 420 = 60",
+        "dari": [
+         {
+          "angka": "420",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Enam puluh dibagi lima belas, sama dengan empat ember. Tepat habis.",
+      "tulis": [
+       {
+        "label": "⑥ Ratna Y",
+        "teks": "60 : 15 = 4",
+        "dari": [
+         {
+          "angka": "15",
+          "kutip": "ember Ratna berukuran 15 liter"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h4"
+        }
+       }
       ]
      },
      {
       "narasi": "Kedua bak habis, semua ember penuh, dan keduanya mendapat air dari bak X dan bak Y. Jadi pernyataan tiga: mungkin.",
       "tanda": [
-       {"jawab": 3, "label": "Mungkin", "catatan": "kedua bak pas habis"}
+       {
+        "jawab": 3,
+        "label": "Mungkin",
+        "catatan": "kedua bak pas habis"
+       }
       ],
       "tulis": [
-       {"teks": "S1 ✓ · S2 ✓ · S3 ✓", "warna": "hijau"}
+       {
+        "label": "Jadi",
+        "teks": "S1 ✓ · S2 ✓ · S3 ✓ → Mungkin",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -263,8 +1180,14 @@
      {
       "narasi": "Jangan berhenti setelah satu bak cocok. Kedua bak harus habis, dan sisanya harus pas di ember pasangannya.",
       "tulis": [
-       {"teks": "✗ bak X cocok → langsung mungkin", "warna": "merah"},
-       {"teks": "✓ cek bak X dan bak Y, sisa harus bulat", "warna": "hijau"}
+       {
+        "teks": "✗ bak X cocok → langsung mungkin",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek bak X dan bak Y, sisa harus bulat",
+        "warna": "hijau"
+       }
       ]
      }
     ]
@@ -279,9 +1202,15 @@
      {
       "narasi": "Konsepnya volume balok dan pembagian habis. Tipsnya, hitung sisa air tiap bak, lalu cek apakah sisanya habis dibagi ukuran ember.",
       "tulis": [
-       {"teks": "Jawaban: TM · M · M", "warna": "biru"},
+       {
+        "teks": "Jawaban: TM · M · M",
+        "warna": "biru"
+       },
        "Konsep: volume balok + pembagian habis",
-       {"teks": "Tips: hitung sisa, cek habis dibagi ember", "warna": "hijau"}
+       {
+        "teks": "Tips: hitung sisa, cek habis dibagi ember",
+        "warna": "hijau"
+       }
       ]
      }
     ]

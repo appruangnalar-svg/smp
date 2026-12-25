@@ -1,0 +1,260 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-BI-26",
+ "paket": 7,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 26,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Putri Tandampalik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Putri Tandampalik"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dahulu, di Kerajaan Luwu, Sulawesi Selatan, hiduplah Putri Tandampalik. Raja Bone mengirim utusan untuk melamarnya bagi sang putra mahkota. Datu Luwu bimbang. Adat melarang putrinya menikah dengan orang dari luar Luwu. Namun, jika lamaran ditolak, perang dapat terjadi. Demi keselamatan rakyat, ia menerima lamaran itu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebelum pernikahan berlangsung, sang putri terserang penyakit kulit yang menular. Dengan berat hati, Datu Luwu mengasingkannya agar rakyat tidak tertular. Sang putri berlayar bersama beberapa pengawal sampai tiba di sebuah pulau. Pulau itu mereka namai Wajo."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di sana, sang putri hidup sederhana. Ia ikut menanam, memasak, dan mengumpulkan kayu bersama para pengawalnya. Suatu hari, seekor kerbau putih mendekat dan menjilati kulitnya. Sejak itu, penyakitnya berangsur sembuh. Ia pun melarang para pengawalnya menyembelih kerbau putih."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 420' font-family='Arial, Helvetica, sans-serif'><rect width='900' height='420' rx='16' fill='#E0F2FE'/><rect y='200' width='900' height='90' fill='#38BDF8'/><path d='M0 214 q40 -12 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0' stroke='#BAE6FD' stroke-width='4' fill='none'/><path id='pulau' d='M0 290 Q240 236 480 270 T900 262 L900 404 Q900 420 884 420 L16 420 Q0 420 0 404 Z' fill='#86EFAC'/><g><path d='M96 214 L236 214 L214 244 L120 244 Z' fill='#92400E'/><path d='M166 212 L166 112' stroke='#78350F' stroke-width='6'/><path d='M172 120 L226 200 L172 200 Z' fill='#FEF3C7'/><path d='M160 130 L112 200 L160 200 Z' fill='#FDE68A'/></g><path d='M780 300 Q770 200 800 120' stroke='#92400E' stroke-width='18' fill='none'/><path d='M800 118 Q749.6 110 716 128' stroke='#15803D' stroke-width='16' fill='none' stroke-linecap='round'/><path d='M800 118 Q764 56 740 74' stroke='#15803D' stroke-width='16' fill='none' stroke-linecap='round'/><path d='M800 118 Q808.4 42 814 60' stroke='#15803D' stroke-width='16' fill='none' stroke-linecap='round'/><path d='M800 118 Q844.4 76 874 94' stroke='#15803D' stroke-width='16' fill='none' stroke-linecap='round'/><path d='M800 118 Q842 130 870 148' stroke='#15803D' stroke-width='16' fill='none' stroke-linecap='round'/><g id='putri'><g transform='translate(380 276) scale(0.92)'><rect x='-22' y='78' width='17' height='74' rx='7' fill='#D9A47A'/><rect x='5' y='78' width='17' height='74' rx='7' fill='#D9A47A'/><rect x='-26' y='146' width='24' height='12' rx='6' fill='#1F2937'/><rect x='3' y='146' width='24' height='12' rx='6' fill='#1F2937'/><path d='M-26 72 L26 72 L36 120 L-36 120 Z' fill='#9D174D'/><rect x='-29' y='-12' width='58' height='98' rx='20' fill='#DB2777'/><rect x='-9' y='-26' width='18' height='20' fill='#D9A47A'/><circle cx='0' cy='-52' r='34' fill='#D9A47A'/><path d='M-36 -50 Q-38 -92 0 -92 Q38 -92 36 -50 Q30 -70 10 -72 Q-20 -70 -28 -58 Z' fill='#1F2937'/><path d='M-37 -56 Q-46 -14 -30 -14 L-26 -48 Z M37 -56 Q46 -14 30 -14 L26 -48 Z' fill='#1F2937'/><circle cx='-11' cy='-50' r='4' fill='#1F2937'/><circle cx='13' cy='-50' r='4' fill='#1F2937'/><path d='M-10 -36 Q1 -26 12 -36' stroke='#7F1D1D' stroke-width='4' fill='none' stroke-linecap='round'/></g><path d='M352 198 Q380 182 408 198' stroke='#FACC15' stroke-width='8' fill='none'/><path d='M346 344 L414 344 L424 402 L336 402 Z' fill='#9D174D'/><path d='M402 282 L448 306' stroke='#D9A47A' stroke-width='13' stroke-linecap='round'/></g><g id='kerbau' transform='translate(560 312)'><rect x='-52' y='34' width='20' height='52' rx='8' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><rect x='-20' y='38' width='18' height='48' rx='8' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><rect x='34' y='38' width='18' height='48' rx='8' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><rect x='60' y='34' width='20' height='52' rx='8' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><ellipse cx='14' cy='8' rx='84' ry='44' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><path d='M96 0 q22 20 12 48' stroke='#94A3B8' stroke-width='6' fill='none'/><path d='M-84 -46 Q-128 -60 -132 -96 M-62 -46 Q-28 -62 -30 -98' stroke='#64748B' stroke-width='12' fill='none' stroke-linecap='round'/><ellipse cx='-76' cy='-16' rx='34' ry='40' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><ellipse cx='-88' cy='10' rx='24' ry='16' fill='#FBCFE8'/><circle cx='-90' cy='-24' r='5' fill='#111827'/><circle cx='-64' cy='-24' r='5' fill='#111827'/></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Suatu ketika, Putra Mahkota Bone tersesat saat berburu dan sampai di pulau itu. Ia terkesan oleh kelembutan sang putri. Setelah pulang, ia mengirim utusan yang membawa keris pusaka sebagai tanda lamaran. Sang putri berkata, “Bawalah keris itu kepada ayahku. Jika Ayah menerimanya, aku pun bersedia.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Datu Luwu terharu mendengar putrinya telah sembuh. Ia menerima keris itu. Putri Tandampalik dan putra mahkota akhirnya menikah. Kedua kerajaan pun hidup damai."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah setiap prediksi berikut berdasarkan rangkaian peristiwa dalam cerita!",
+  "pernyataan": [
+   "Seandainya sang putri tidak terserang penyakit, ia kemungkinan besar tidak diasingkan ke pulau.",
+   "Seandainya Putra Mahkota Bone tidak tersesat saat berburu, ia kemungkinan besar tetap bertemu sang putri di pulau itu.",
+   "Seandainya Datu Luwu menolak lamaran Raja Bone sejak awal, perang mungkin terjadi."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu cerita dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari sebab dan akibat",
+    "langkah": "Pahami",
+    "ringkas": "Ubah sebabnya, lihat akibatnya",
+    "narasi": "Setiap pernyataan mengubah satu peristiwa.",
+    "butir": [
+     {
+      "narasi": "Kita cari dulu sebabnya di cerita. Kalau sebabnya hilang, akibatnya kemungkinan juga hilang.",
+      "tulis": [
+       "sebab hilang → akibat hilang"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Mengapa diasingkan?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Kalau sang putri tidak sakit, apakah ia kemungkinan tidak diasingkan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Ia diasingkan supaya rakyat tidak tertular penyakitnya.",
+      "tanda": [
+       {
+        "kutip": "mengasingkannya agar rakyat tidak tertular",
+        "alat": "stabilo",
+        "label": "SEBABNYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa penyakit, tidak ada alasan mengasingkannya. Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "diasingkan karena penyakit"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Mengapa sampai di pulau?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Kalau putra mahkota tidak tersesat, apakah ia tetap bertemu sang putri di pulau?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Kemungkinan besar tidak. Ia sampai di pulau itu karena tersesat, bukan karena sengaja datang.",
+      "tanda": [
+       {
+        "kutip": "tersesat saat berburu dan sampai di pulau itu",
+        "alat": "stabilo",
+        "label": "SEBABNYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "sampai di sana karena tersesat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Mengapa lamaran diterima?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Kalau Datu Luwu menolak lamaran, apakah perang mungkin terjadi?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya. Cerita menyebut perang dapat terjadi jika lamaran itu ditolak.",
+      "tanda": [
+       {
+        "kutip": "jika lamaran ditolak, perang dapat terjadi",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "tertulis di paragraf pertama"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek sebabnya di teks",
+    "narasi": "Ada satu jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menebak dari cerita lain yang mirip. Sebab dan akibatnya sudah tertulis di teks.",
+      "tulis": [
+       {
+        "teks": "✗ tebak dari cerita lain",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cari sebab di teks ini",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar · Salah · Benar",
+    "narasi": "Jadi jawabannya benar, salah, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya prediksi berdasarkan rangkaian peristiwa. Tipsnya, tanyakan, mengapa peristiwa itu terjadi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Salah · Benar",
+        "warna": "biru"
+       },
+       "Konsep: prediksi dari rangkaian peristiwa",
+       {
+        "teks": "Tips: tanya: mengapa itu terjadi?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

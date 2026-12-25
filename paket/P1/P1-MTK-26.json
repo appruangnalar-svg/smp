@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P1-MTK-26",
  "paket": 1,
  "mapel": "Matematika",
@@ -102,56 +102,562 @@
    },
    {
     "jenis": "hitung",
-    "judul": "Urutkan data",
+    "judul": "Cari nilai tengah",
     "langkah": "Hitung",
-    "ringkas": "Urutkan, cari tengah",
-    "narasi": "Kita urutkan datanya dulu, lalu cari nilai tengahnya.",
+    "ringkas": "Turus, lalu cari tengah",
+    "narasi": "Kita hitung median langkah demi langkah.",
     "butir": [
      {
-      "narasi": "Kita baca semua nilai dari malam pertama sampai malam kedua belas. Tujuh, enam, delapan, sembilan, enam, tujuh, delapan, lima, sembilan, delapan, tujuh, delapan.",
+      "narasi": "Kita tulis dulu yang diketahui. Yohanes mencatat tidurnya selama dua belas malam, jadi ada dua belas data.",
       "tanda": [
        {
-        "svg": "kelompok-1",
-        "alat": "sorot"
-       },
-       {
-        "svg": "kelompok-2",
-        "alat": "sorot"
-       },
-       {
-        "svg": "kelompok-3",
-        "alat": "sorot",
-        "label": "12 DATA"
+        "kutip": "12 malam berturut-turut",
+        "alat": "stabilo",
+        "label": "BANYAK DATA"
        }
       ],
       "tulis": [
-       "7, 6, 8, 9, 6, 7, 8, 5, 9, 8, 7, 8"
-      ]
-     },
-     {
-      "narasi": "Sekarang urutkan dari yang terkecil. Lima, enam, enam, tujuh, tujuh, tujuh, delapan, delapan, delapan, delapan, sembilan, sembilan.",
-      "tulis": [
        {
-        "teks": "5, 6, 6, 7, 7, 7, 8, 8, 8, 8, 9, 9",
-        "warna": "biru"
+        "label": "Diketahui",
+        "teks": "banyak data = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "12 malam berturut-turut"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "tumbuh": true
+      }
      },
      {
-      "narasi": "Banyak datanya dua belas, jumlahnya genap. Jadi mediannya adalah rata-rata dua data di tengah, yaitu data keenam dan data ketujuh.",
+      "narasi": "Yang ditanya adalah median jam tidur.",
       "tulis": [
-       "n = 12 (genap) → data ke-6 dan ke-7"
-      ]
-     },
-     {
-      "narasi": "Data keenam adalah tujuh, data ketujuh adalah delapan. Tujuh ditambah delapan dibagi dua, hasilnya tujuh koma lima.",
-      "tulis": [
-       "(7 + 8) ÷ 2 = 7,5",
        {
+        "label": "Ditanya",
+        "teks": "median = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah satu: hitung berapa kali tiap nilai muncul. Lima jam muncul satu kali, enam jam dua kali, tujuh jam tiga kali.",
+      "tanda": [
+       {
+        "svg": "h8",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h5",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h6",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h11",
+        "alat": "sorot",
+        "label": "5, 6, 7"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Turus",
+        "teks": "5 → 1 kali ; 6 → 2 kali ; 7 → 3 kali",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "h8"
+         },
+         {
+          "angka": "6",
+          "svg": "h2"
+         },
+         {
+          "angka": "7",
+          "svg": "h1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "k5"
+         },
+         {
+          "angka": "2",
+          "id": "k6"
+         },
+         {
+          "angka": "7",
+          "id": "v7",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "k7"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "aktif": [
+        5,
+        6,
+        7
+       ]
+      }
+     },
+     {
+      "narasi": "Delapan jam muncul empat kali, dan sembilan jam dua kali.",
+      "tanda": [
+       {
+        "svg": "h3",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h7",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h10",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h12",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h4",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h9",
+        "alat": "sorot",
+        "label": "8, 9"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "8 → 4 kali ; 9 → 2 kali",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "h3"
+         },
+         {
+          "angka": "9",
+          "svg": "h4"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "k8"
+         },
+         {
+          "angka": "8",
+          "id": "v8",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "k9"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "sudah": [
+        5,
+        6,
+        7
+       ],
+       "aktif": [
+        8,
+        9
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: banyak data dua belas, genap. Dua belas dibagi dua sama dengan enam, jadi mediannya ada di data keenam dan data ketujuh.",
+      "tulis": [
+       {
+        "label": "② Tengah",
+        "teks": "12 ÷ 2 = 6",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "dari": 12,
+       "tengah": true
+      }
+     },
+     {
+      "narasi": "Langkah tiga: cari data keenam. Satu tambah dua tambah tiga sama dengan enam, jadi data keenam adalah tujuh. Data ketujuh adalah nilai berikutnya, yaitu delapan.",
+      "tulis": [
+       {
+        "label": "③ Data ke-6",
+        "teks": "1 + 2 + 3 = 6",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "k5"
+         },
+         {
+          "angka": "2",
+          "hasil": "k6"
+         },
+         {
+          "angka": "3",
+          "hasil": "k7"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "dari": 12,
+       "tengah": true,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Langkah empat: jumlahkan dua data tengah. Tujuh tambah delapan sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "④ Jumlah",
+        "teks": "7 + 8 = 15",
+        "dari": [
+         {
+          "angka": "7",
+          "hasil": "v7"
+         },
+         {
+          "angka": "8",
+          "hasil": "v8"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "dari": 12,
+       "tengah": true,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Langkah lima: bagi dua. Lima belas dibagi dua sama dengan tujuh koma lima.",
+      "tulis": [
+       {
+        "label": "⑤ Median",
+        "teks": "15 ÷ 2 = 7,5",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "7,5",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "dari": 12,
+       "tengah": true,
+       "tetap": true,
+       "median": "7,5"
+      }
+     },
+     {
+      "narasi": "Jadi, median jam tidur Yohanes adalah tujuh koma lima jam.",
+      "tulis": [
+       {
+        "label": "Jadi",
         "teks": "median = 7,5 jam",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "7,5",
+          "hasil": "h4"
+         }
+        ]
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        7,
+        6,
+        8,
+        9,
+        6,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        8
+       ],
+       "nama": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "dari": 12,
+       "tengah": true,
+       "tetap": true,
+       "median": "7,5",
+       "tunda": 0
+      }
      }
     ]
    },
@@ -234,7 +740,7 @@
     "narasi": "Jadi jawabannya B, tujuh koma lima jam.",
     "butir": [
      {
-      "narasi": "Konsepnya median untuk banyak data genap. Tipsnya, urutkan dulu, lalu rata-ratakan dua data tengah.",
+      "narasi": "Konsepnya median untuk banyak data genap. Tipsnya, cari dua data tengah, lalu rata-ratakan.",
       "tulis": [
        {
         "teks": "Jawaban: B · 7,5 jam",
@@ -242,7 +748,7 @@
        },
        "Konsep: median, banyak data genap",
        {
-        "teks": "Tips: urutkan, lalu rata-rata dua data tengah",
+        "teks": "Tips: cari dua data tengah, lalu rata-ratakan",
         "warna": "hijau"
        }
       ]

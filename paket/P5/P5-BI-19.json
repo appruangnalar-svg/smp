@@ -1,0 +1,394 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-BI-19",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 19,
+ "elemen": "Pemahaman Inferensial",
+ "subelemen": "Menyusun inferensi/kesimpulan berdasarkan unsur intrinsik dalam teks",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "D"
+ ],
+ "judul": "Kesimpulan dari Fabel Tukik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Tala dan Gori di Pantai Malam"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam itu pasir pantai bergetar pelan. Dari dua sarang yang berdekatan, tukik-tukik kecil naik ke permukaan. Tala keluar dari sarang di bawah pohon ketapang. Pasir di sarangnya sejuk. Gori keluar dari sarang di tempat terbuka. Pasir di sarangnya hangat karena disinari matahari sepanjang hari."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "\"Ayo, kita berlomba ke laut!\" seru Gori. \"Aku pasti sampai lebih dulu. Aku tidak perlu bertanya kepada siapa pun.\" Tanpa menoleh, ia merayap ke arah cahaya terang di belakang pantai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tala tidak ikut berlari. Ia diam dan memperhatikan sekelilingnya. \"Tunggu, Gori,\" katanya. \"Cahaya itu datang dari darat. Di sebelah sana permukaan air berkilau karena memantulkan cahaya bulan. Laut pasti ke arah sana.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Kepiting yang kebetulan lewat membenarkan. \"Cahaya terang itu lampu penginapan. Tukik sering tersesat karena mengejarnya. Kalian menetas pada malam hari sebab pasir di siang hari terlalu panas dan banyak pemangsa berkeliaran.\" Ia menambahkan, \"Panas pasir juga memengaruhi kalian. Sarang yang hangat menghasilkan lebih banyak tukik betina, sedangkan sarang yang sejuk menghasilkan lebih banyak tukik jantan. Pasir yang terlalu panas bahkan membuat telur tidak menetas.\""
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gori terdiam. Ia malu, lalu berbalik arah. \"Maaf, tadi aku terlalu yakin pada diriku sendiri,\" katanya. Keduanya merayap bersama menuju ombak."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ketika ombak pertama menyapu tubuh mereka, Tala tersenyum. \"Memperhatikan dulu tidak membuat kita lambat,\" katanya. \"Justru kita selamat.\""
+   }
+  ],
+  "pertanyaan": "Kesimpulan yang tepat berdasarkan unsur intrinsik dalam fabel tersebut adalah .... (Pilih dua jawaban.)",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Sikap Gori yang terlalu yakin pada dirinya sendiri sempat membuatnya salah arah."
+   },
+   {
+    "huruf": "B",
+    "teks": "Gori berbalik arah karena Pak Kepiting memarahinya."
+   },
+   {
+    "huruf": "C",
+    "teks": "Tala lebih berhasil daripada Gori karena sarangnya lebih sejuk."
+   },
+   {
+    "huruf": "D",
+    "teks": "Ketelitian Tala dalam mengamati sekitar membuatnya dapat menunjukkan arah laut yang benar."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu bacaan dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diminta?",
+    "langkah": "Pahami",
+    "ringkas": "Pilih dua kesimpulan",
+    "narasi": "Kita lihat dulu apa yang diminta soal.",
+    "butir": [
+     {
+      "narasi": "Soal meminta dua kesimpulan yang tepat. Kesimpulan harus bisa dibuktikan dari tokoh, watak, dan peristiwa dalam cerita.",
+      "tanda": [
+       {
+        "kutip": "Pilih dua jawaban",
+        "alat": "garis",
+        "label": "DUA JAWABAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi setiap opsi kita uji dengan bukti dari cerita. Kalau tidak ada buktinya, atau bertentangan, opsi itu salah.",
+      "tulis": [
+       "BENAR = ada bukti di cerita",
+       "SALAH = tidak ada / bertentangan / tertukar"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Gori terlalu yakin",
+    "narasi": "Kita mulai dari opsi A.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: sikap Gori yang terlalu yakin pada dirinya sempat membuatnya salah arah. Kita cek apakah cerita mendukung.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti satu: Gori berkata tidak perlu bertanya kepada siapa pun. Itu tanda ia terlalu yakin.",
+      "tanda": [
+       {
+        "kutip": "Aku tidak perlu bertanya kepada siapa pun.",
+        "alat": "stabilo",
+        "label": "SIKAP GORI"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti dua: ia langsung menuju cahaya terang di belakang pantai. Pak Kepiting menyebut cahaya itu lampu penginapan, bukan laut.",
+      "tanda": [
+       {
+        "kutip": "ia merayap ke arah cahaya terang di belakang pantai",
+        "alat": "stabilo",
+        "label": "ARAH SALAH"
+       },
+       {
+        "kutip": "Cahaya terang itu lampu penginapan.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: opsi A benar. Ucapan dan tindakan Gori mendukungnya.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "Didukung ucapan dan tindakan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Dimarahi Pak Kepiting?",
+    "narasi": "Sekarang opsi B.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: Gori berbalik arah karena Pak Kepiting memarahinya. Kita cari kata marah atau bentakan di cerita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Pak Kepiting hanya membenarkan Tala dan menjelaskan. Tidak ada kalimat yang menunjukkan ia marah.",
+      "tanda": [
+       {
+        "kutip": "Pak Kepiting yang kebetulan lewat membenarkan.",
+        "alat": "stabilo",
+        "label": "HANYA MEMBENARKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Gori berbalik karena malu dan sadar akan kesalahannya sendiri.",
+      "tanda": [
+       {
+        "kutip": "Gori terdiam. Ia malu, lalu berbalik arah.",
+        "alat": "stabilo",
+        "label": "SADAR SENDIRI"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: opsi B salah. Alasan yang disebut tidak ada di cerita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "Kemarahan tidak ada di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Karena sarang sejuk?",
+    "narasi": "Lanjut ke opsi C.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: Tala lebih berhasil karena sarangnya lebih sejuk. Memang sarang Tala sejuk, tetapi kita periksa apakah itu penyebabnya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       },
+       {
+        "kutip": "Pasir di sarangnya sejuk.",
+        "alat": "stabilo",
+        "label": "FAKTA"
+       }
+      ]
+     },
+     {
+      "narasi": "Menurut Pak Kepiting, panas pasir memengaruhi jumlah betina dan jantan, dan bisa menggagalkan telur menetas.",
+      "tanda": [
+       {
+        "kutip": "Panas pasir juga memengaruhi kalian.",
+        "alat": "stabilo",
+        "label": "PENGARUH SUHU"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada yang menyebut pengaruhnya pada kecerdasan atau ketelitian."
+     },
+     {
+      "narasi": "Tala berhasil karena ia diam dan memperhatikan sekelilingnya.",
+      "tanda": [
+       {
+        "kutip": "Ia diam dan memperhatikan sekelilingnya.",
+        "alat": "stabilo",
+        "label": "PENYEBAB SEBENARNYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: opsi C salah. Fakta sarang sejuk dikaitkan dengan sebab yang dikarang sendiri.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Sebab-akibat dikarang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Tala teliti",
+    "narasi": "Terakhir opsi D.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Klaim: ketelitian Tala membuatnya dapat menunjukkan arah laut yang benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti satu: Tala memperhatikan sekeliling dulu. Bukti dua: ia melihat air berkilau memantulkan bulan, lalu menyebut arah laut.",
+      "tanda": [
+       {
+        "kutip": "Ia diam dan memperhatikan sekelilingnya.",
+        "alat": "stabilo",
+        "label": "TELITI"
+       },
+       {
+        "kutip": "Laut pasti ke arah sana.",
+        "alat": "stabilo",
+        "label": "ARAH BENAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Bukti tiga: setelah itu Gori berbalik dan keduanya menuju ombak bersama.",
+      "tanda": [
+       {
+        "kutip": "Keduanya merayap bersama menuju ombak.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Putusan: opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "Teliti, arah laut benar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Fakta bukan sebab; jangan mengarang",
+    "narasi": "Ada dua jebakan pada soal ini.",
+    "butir": [
+     {
+      "narasi": "Pertama, mencampur fakta sains dengan watak tokoh. Suhu sarang memengaruhi jumlah jantan dan betina, bukan keberhasilan.",
+      "tulis": [
+       {
+        "teks": "✗ sarang sejuk → Tala lebih berhasil",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Tala berhasil karena teliti",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menambah tindakan tokoh yang tidak ada, misalnya Pak Kepiting memarahi Gori.",
+      "tulis": [
+       {
+        "teks": "✗ Pak Kepiting marah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Pak Kepiting menjelaskan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bukti dulu, baru simpulkan",
+    "narasi": "Jadi jawabannya A dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan dari watak dan peristiwa. Tipsnya, cari bukti di teks dan jangan menambah hal yang tidak ditulis.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A dan D",
+        "warna": "biru"
+       },
+       "Konsep: inferensi dari unsur intrinsik",
+       {
+        "teks": "Tips: tiap opsi harus punya bukti di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

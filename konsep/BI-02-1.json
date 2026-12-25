@@ -1,0 +1,209 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-02-1",
+ "materi": "BI-02",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Latar dari Kosakata",
+ "sub": "waktu, tempat, suasana",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Latar dari Kosakata"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Latar sering tidak disebut langsung. Kita menebaknya dari kata-kata penanda."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Azan magrib baru saja terdengar dari surau di tepi sungai. Jangkrik mulai bersahutan. Pak Rahman menambatkan perahunya, lalu berjalan pulang lewat jembatan bambu. Walau lelah, hatinya cerah seperti pagi."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Latar",
+    "langkah": "Mulai",
+    "ringkas": "Tidak ditulis, tapi terasa",
+    "narasi": "Penulis tidak menulis jam berapa. Tapi kita bisa tahu.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Kata penanda",
+    "narasi": "Bayangkan suasananya.",
+    "butir": [
+     {
+      "narasi": "Matahari terbenam, azan magrib terdengar, jangkrik bersahutan. Kita langsung tahu, ini petang.",
+      "gerak": {
+       "bentuk": "langit",
+       "tanda": [
+        "azan magrib",
+        "jangkrik bersahutan"
+       ],
+       "teks": "waktu: petang"
+      }
+     },
+     {
+      "narasi": "Latar ada tiga: waktu, tempat, dan suasana. Masing-masing punya kata penanda sendiri.",
+      "tulis": [
+       {
+        "teks": "waktu, tempat, suasana",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Kapan dan di mana?",
+    "narasi": "Sekarang kita cari di teks.",
+    "butir": [
+     {
+      "narasi": "Penanda waktu: azan magrib dan jangkrik. Jadi waktunya petang.",
+      "tanda": [
+       {
+        "kutip": "Azan magrib",
+        "alat": "stabilo",
+        "label": "WAKTU"
+       },
+       {
+        "kutip": "Jangkrik mulai bersahutan",
+        "alat": "stabilo",
+        "label": "WAKTU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "waktu: petang",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Penanda tempat: tepi sungai, perahu, dan jembatan bambu. Jadi tempatnya di tepi sungai.",
+      "tanda": [
+       {
+        "kutip": "tepi sungai",
+        "alat": "stabilo",
+        "label": "TEMPAT"
+       },
+       {
+        "kutip": "perahunya",
+        "alat": "stabilo",
+        "label": "TEMPAT"
+       },
+       {
+        "kutip": "jembatan bambu",
+        "alat": "stabilo",
+        "label": "TEMPAT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tempat: tepi sungai",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kiasan bukan latar",
+    "narasi": "Hati-hati dengan jebakan ini.",
+    "butir": [
+     {
+      "narasi": "Ada kata pagi di teks. Tapi itu perumpamaan untuk hati Pak Rahman, bukan waktu kejadian.",
+      "tanda": [
+       {
+        "kutip": "cerah seperti pagi",
+        "alat": "stabilo",
+        "label": "KIASAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ waktu: pagi",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Cirinya ada kata seperti. Yang dibicarakan perasaannya, bukan langitnya.",
+      "tulis": [
+       {
+        "teks": "seperti … → kiasan",
+        "warna": "biru"
+       }
+      ],
+      "gerak": {
+       "bentuk": "pilah",
+       "kotak": [
+        "Kiasan",
+        "Penanda latar"
+       ],
+       "kartu": [
+        [
+         "azan magrib",
+         1
+        ],
+        [
+         "hati cerah seperti pagi",
+         0
+        ],
+        [
+         "jangkrik bersahutan",
+         1
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Cari yang nyata",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Cari kata yang benar-benar terjadi di cerita, lalu kumpulkan lebih dari satu penanda.",
+      "tulis": [
+       {
+        "teks": "nyata, bukan kiasan",
+        "warna": "biru"
+       },
+       {
+        "teks": "minimal 2 penanda",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

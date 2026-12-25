@@ -1,0 +1,339 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-15",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 15,
+ "subelemen": "Menilai kesesuaian pendukung visual",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Infografis Waspada Cuaca Ekstrem",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Waspada Cuaca Ekstrem"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kenali tandanya, siapkan diri, selamatkan keluarga."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 300\"><rect x=\"15\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><rect x=\"235\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><rect x=\"455\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><rect x=\"675\" y=\"15\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#F0F9FF\" stroke=\"#0C4A6E\" stroke-width=\"3\"/><g id=\"ikon-hujan\"><circle cx=\"90\" cy=\"100\" r=\"26\" fill=\"#94A3B8\"/><circle cx=\"120\" cy=\"88\" r=\"32\" fill=\"#94A3B8\"/><circle cx=\"150\" cy=\"102\" r=\"24\" fill=\"#94A3B8\"/><rect x=\"90\" y=\"100\" width=\"60\" height=\"26\" fill=\"#94A3B8\"/><line x1=\"95\" y1=\"140\" x2=\"88\" y2=\"165\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"140\" x2=\"113\" y2=\"165\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"145\" y1=\"140\" x2=\"138\" y2=\"165\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"108\" y1=\"172\" x2=\"101\" y2=\"197\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"133\" y1=\"172\" x2=\"126\" y2=\"197\" stroke=\"#0284C7\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g id=\"ikon-angin\"><path d=\"M270,100 h90 q22,0 22,-18 q0,-16 -18,-16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M270,130 h120 q24,0 24,20 q0,18 -20,18\" fill=\"none\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M270,160 h70\" fill=\"none\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g id=\"ikon-petir\"><circle cx=\"530\" cy=\"100\" r=\"26\" fill=\"#64748B\"/><circle cx=\"560\" cy=\"88\" r=\"32\" fill=\"#64748B\"/><circle cx=\"590\" cy=\"102\" r=\"24\" fill=\"#64748B\"/><rect x=\"530\" y=\"100\" width=\"60\" height=\"26\" fill=\"#64748B\"/><polygon points=\"565,118 540,158 558,158 548,190 584,144 564,144 576,118\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"3\"/></g><g id=\"ikon-gelombang\"><path d=\"M705,130 q18,-24 37,0 t37,0 t37,0 t37,0\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M705,160 q18,-24 37,0 t37,0 t37,0 t37,0\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M705,190 q18,-24 37,0 t37,0 t37,0 t37,0\" fill=\"none\" stroke=\"#0369A1\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><text id=\"label-hujan\" x=\"120\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Hujan Lebat</text><text id=\"label-angin\" x=\"340\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Angin Kencang</text><text id=\"label-petir\" x=\"560\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Petir</text><text id=\"label-gelombang\" x=\"780\" y=\"256\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0C4A6E\">Gelombang Tinggi</text><rect id=\"semua-ikon\" x=\"15\" y=\"15\" width=\"870\" height=\"270\" fill=\"none\"/></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cuaca ekstrem, seperti hujan lebat dan angin kencang, dapat terjadi kapan saja di wilayah Indonesia. Kondisi ini berbahaya karena dapat menyebabkan banjir, pohon tumbang, dan kecelakaan di laut. Karena itu, setiap orang perlu memahami jenis cuaca ekstrem dan cara menghadapinya."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Pantau Peringatan Dini"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca secara berkala. Peringatan itu memakai warna dari tingkat terendah sampai tertinggi: kuning berarti waspada, oranye berarti siaga, dan merah berarti awas. Semakin tinggi tingkatnya, semakin besar dampak yang mungkin terjadi, sehingga kita harus semakin bersiap. Informasi resmi dapat dilihat melalui situs dan aplikasi BMKG."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Langkah Selamat"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Saat hujan lebat, jauhi bantaran sungai dan daerah rendah. Saat angin kencang, jauhi pohon tua dan papan reklame. Saat petir, jangan berteduh di bawah pohon dan segera masuk ke bangunan yang kokoh. Saat gelombang tinggi, tunda pelayaran sampai kondisi laut aman."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Siaga!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Siapkan tas siaga berisi senter, obat-obatan, dan dokumen penting. Kesiapan sejak dini dapat mengurangi risiko korban. Pastikan seluruh anggota keluarga tahu tempat berkumpul yang aman. Jangan menyebarkan kabar yang belum jelas sumbernya. Periksa informasi dari sumber resmi, lalu bagikan kepada keluarga dan tetangga."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi resmi: bmkg.go.id"
+   }
+  ],
+  "pertanyaan": "Mengapa dalam infografis disertakan ikon pada setiap jenis cuaca ekstrem? Klik pada pilihan Benar atau Salah untuk setiap pernyataan berdasarkan isi teks!",
+  "pernyataan": [
+   "Untuk membantu pembaca mengenali jenis cuaca ekstrem yang dibahas.",
+   "Untuk menunjukkan daerah yang sedang mengalami cuaca ekstrem.",
+   "Agar pembaca tidak perlu lagi membaca penjelasan langkah keselamatan."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Perhatikan infografis, terutama ikon-ikonnya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Perhatikan ikon",
+    "langkah": "Pahami",
+    "ringkas": "Ikon = gambar jenis cuaca",
+    "narasi": "Kita perhatikan dulu ikon di infografis.",
+    "butir": [
+     {
+      "narasi": "Ada empat ikon: hujan lebat, angin kencang, petir, dan gelombang tinggi. Tiap ikon diberi nama di bawahnya.",
+      "tanda": [
+       {
+        "svg": "semua-ikon",
+        "alat": "sorot",
+        "label": "EMPAT IKON"
+       }
+      ]
+     },
+     {
+      "narasi": "Ikon hanya menggambarkan jenis cuaca. Penjelasan langkah keselamatan ada di bagian teks.",
+      "tanda": [
+       {
+        "kutip": "Langkah Selamat",
+        "alat": "stabilo",
+        "label": "LANGKAH DI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan fungsi ikon di infografis. Kalau tidak sesuai, salah.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai fungsi ikon",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = tidak sesuai",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Mengenali jenis?",
+    "narasi": "Pernyataan satu: untuk membantu pembaca mengenali jenis cuaca ekstrem yang dibahas.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah ikon membantu pembaca mengenali jenis cuacanya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ya.",
+      "tanda": [
+       {
+        "svg": "ikon-hujan",
+        "alat": "sorot",
+        "label": "HUJAN"
+       },
+       {
+        "svg": "ikon-angin",
+        "alat": "sorot",
+        "label": "ANGIN"
+       },
+       {
+        "svg": "ikon-petir",
+        "alat": "sorot",
+        "label": "PETIR"
+       },
+       {
+        "svg": "ikon-gelombang",
+        "alat": "sorot",
+        "label": "GELOMBANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Awan dan tetes air untuk hujan, garis lengkung untuk angin, kilat untuk petir, dan ombak untuk gelombang."
+     },
+     {
+      "narasi": "Namanya tertulis di bawah ikon."
+     },
+     {
+      "narasi": "Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "ikon + nama jenis cuaca"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Menunjukkan daerah?",
+    "narasi": "Pernyataan dua: untuk menunjukkan daerah yang sedang mengalami cuaca ekstrem.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah infografis menunjukkan daerah yang sedang terdampak?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Ikon hanya menggambarkan jenis cuaca. Tidak ada peta dan tidak ada nama daerah yang sedang terdampak.",
+      "tanda": [
+       {
+        "svg": "semua-ikon",
+        "alat": "sorot",
+        "label": "TANPA DAERAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks juga hanya menyebut cuaca ekstrem dapat terjadi di wilayah Indonesia secara umum.",
+      "tanda": [
+       {
+        "kutip": "dapat terjadi kapan saja di wilayah Indonesia",
+        "alat": "stabilo",
+        "label": "SECARA UMUM"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "tidak ada peta atau daerah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Menggantikan teks?",
+    "narasi": "Pernyataan tiga: agar pembaca tidak perlu lagi membaca penjelasan langkah keselamatan.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah ikon sudah cukup menjelaskan apa yang harus dilakukan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Ikon hanya menunjukkan jenis cuaca. Cara menghadapinya hanya dijelaskan di bagian teks.",
+      "tanda": [
+       {
+        "svg": "semua-ikon",
+        "alat": "sorot",
+        "label": "HANYA JENIS"
+       },
+       {
+        "kutip": "Saat hujan lebat, jauhi bantaran sungai dan daerah rendah.",
+        "alat": "stabilo",
+        "label": "LANGKAH DI TEKS"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "langkah hanya ada di teks"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Gambar ≠ pengganti teks",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kedengarannya masuk akal karena gambar mudah dilihat. Padahal gambar hanya pendukung dan tidak menggantikan penjelasan tertulis.",
+      "tulis": [
+       {
+        "teks": "✗ gambar menggantikan teks",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ gambar = pendukung, teks = penjelasan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Fungsi pendukung visual",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai pendukung visual dalam teks. Tipsnya, tanyakan: informasi apa yang disajikan ikon itu?",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: fungsi pendukung visual",
+       {
+        "teks": "Tips: ikon membantu informasi apa?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

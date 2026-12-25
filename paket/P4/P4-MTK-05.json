@@ -1,0 +1,378 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-05",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 5,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Penduduk dan Luas Kota",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Siti tinggal di Cirebon. Ia membaca data tentang sebuah kota kecil. Jumlah penduduknya 4,75 × 10⁵ jiwa dan luas wilayahnya 3,7 × 10¹ km²."
+   }
+  ],
+  "pertanyaan": "Jumlah penduduk kota tersebut jika ditulis dalam bentuk biasa adalah ...",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "4.750 jiwa"
+   },
+   {
+    "huruf": "B",
+    "teks": "47.500 jiwa"
+   },
+   {
+    "huruf": "C",
+    "teks": "4.750.000 jiwa"
+   },
+   {
+    "huruf": "D",
+    "teks": "475.000 jiwa"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang ditanya?",
+    "langkah": "Pahami",
+    "ringkas": "Ubah ke bentuk biasa",
+    "narasi": "Kita lihat dulu pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah jumlah penduduk dalam bentuk biasa, bukan bentuk notasi ilmiah.",
+      "tanda": [
+       {
+        "kutip": "bentuk biasa",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "bentuk biasa = tanpa pangkat sepuluh",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah penduduk ditulis empat koma tujuh lima kali sepuluh pangkat lima jiwa. Inilah data yang kita pakai.",
+      "tanda": [
+       {
+        "kutip": "4,75 × 10⁵ jiwa",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas wilayah tidak ditanya. Jadi data luas tidak kita pakai.",
+      "tanda": [
+       {
+        "kutip": "3,7 × 10¹ km²",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Ubah ke bentuk biasa",
+    "langkah": "Hitung",
+    "ringkas": "Geser koma ke kanan",
+    "narasi": "Sekarang kita ubah bentuknya.",
+    "butir": [
+     {
+      "narasi": "Kita ambil jumlah penduduk: empat koma tujuh lima kali sepuluh pangkat lima.",
+      "tanda": [
+       {
+        "kutip": "4,75 × 10⁵",
+        "alat": "lingkar",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "penduduk = 4,75 × 10⁵",
+        "dari": [
+         {
+          "angka": "4,75",
+          "kutip": "4,75 × 10⁵"
+         },
+         {
+          "angka": "10⁵",
+          "kutip": "4,75 × 10⁵"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4,75",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "10⁵",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: jumlah penduduk itu kalau ditulis dalam bentuk biasa berapa?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "penduduk bentuk biasa = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sepuluh pangkat lima artinya lima buah sepuluh dikalikan. Hasilnya seratus ribu.",
+      "tulis": [
+       {
+        "label": "① Pangkat",
+        "teks": "10⁵ = 10 × 10 × 10 × 10 × 10 = 100.000",
+        "dari": [
+         {
+          "angka": "10⁵",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "100.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: kalikan empat koma tujuh lima dengan seratus ribu. Caranya, geser koma lima tempat ke kanan.",
+      "tulis": [
+       {
+        "label": "② Kali",
+        "teks": "4,75 × 100.000 = 475.000",
+        "dari": [
+         {
+          "angka": "4,75",
+          "hasil": "d1"
+         },
+         {
+          "angka": "100.000",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "475.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua geseran pertama melewati angka tujuh dan lima, lalu tiga geseran sisanya diisi nol."
+     },
+     {
+      "narasi": "Jadi jumlah penduduknya empat ratus tujuh puluh lima ribu jiwa.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "penduduk = 475.000 jiwa",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "475.000",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek banyak geseran koma",
+    "narasi": "Kita cek keempat opsi satu per satu.",
+    "butir": [
+     {
+      "narasi": "Opsi A, empat ribu tujuh ratus lima puluh. Itu hasil kalau koma hanya digeser tiga tempat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "koma geser 3 tempat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi A",
+        "teks": "4.750 ≠ 475.000",
+        "dari": [
+         {
+          "angka": "4.750",
+          "opsi": "A"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat puluh tujuh ribu lima ratus. Itu hasil kalau koma hanya digeser empat tempat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "koma geser 4 tempat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi B",
+        "teks": "47.500 ≠ 475.000",
+        "dari": [
+         {
+          "angka": "47.500",
+          "opsi": "B"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat juta tujuh ratus lima puluh ribu. Itu hasil kalau koma digeser enam tempat, terlalu jauh.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "koma geser 6 tempat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi C",
+        "teks": "4.750.000 ≠ 475.000",
+        "dari": [
+         {
+          "angka": "4.750.000",
+          "opsi": "C"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, empat ratus tujuh puluh lima ribu. Sama dengan hasil hitungan kita, karena koma digeser lima tempat. Ini sesuai.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "koma geser 5 tempat"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Opsi D",
+        "teks": "475.000 = 475.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "475.000",
+          "opsi": "D"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Geser sebanyak pangkatnya",
+    "narasi": "Ada dua jebakan di sini.",
+    "butir": [
+     {
+      "narasi": "Pertama, salah menghitung banyak geseran koma. Banyaknya geseran harus sama dengan pangkat sepuluh.",
+      "tulis": [
+       {
+        "teks": "✗ geser 4 atau 6 tempat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pangkat 5 → geser 5 tempat",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menggeser koma ke kiri. Pangkat positif berarti koma bergeser ke kanan, sehingga bilangannya menjadi besar.",
+      "tulis": [
+       {
+        "teks": "✗ 4,75 → 0,0000475",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pangkat positif → ke kanan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pangkat lima, geser lima",
+    "narasi": "Jadi jawabannya D, empat ratus tujuh puluh lima ribu jiwa.",
+    "butir": [
+     {
+      "narasi": "Konsepnya mengubah notasi ilmiah menjadi bentuk biasa."
+     },
+     {
+      "narasi": "Tipsnya, geser koma ke kanan sebanyak pangkat sepuluh, lalu isi tempat kosong dengan nol.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 475.000 jiwa",
+        "warna": "biru"
+       },
+       "Konsep: notasi ilmiah ke bentuk biasa",
+       {
+        "teks": "Tips: geser koma sebanyak pangkat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-22",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Kekongruenan dan Kesebangunan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Mengukur Lebar Sungai",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Mengukur Lebar Sungai"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dina ingin mengukur lebar sungai di dekat rumahnya di Lampung. Ia berdiri di titik A di tepi sungai, tepat di seberang pohon di titik P. Garis AP tegak lurus dengan tepi sungai. Dina berjalan menyusuri tepi sungai dari A ke B sejauh 12 m, lalu menancapkan patok di B. Ia terus berjalan lurus ke C sejauh 6 m. Dari C, Dina berjalan tegak lurus menjauhi sungai sampai di titik D, sehingga P, B, dan D segaris. Panjang CD adalah 9 m, seperti tampak pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 430\" role=\"img\"><rect id=\"sungai\" x=\"20\" y=\"138\" width=\"560\" height=\"162\" fill=\"#dbeeff\"/><line x1=\"20\" y1=\"138\" x2=\"580\" y2=\"138\" stroke=\"#7a5a2b\" stroke-width=\"4\"/><line x1=\"20\" y1=\"300\" x2=\"580\" y2=\"300\" stroke=\"#7a5a2b\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"96\" r=\"24\" fill=\"#4c9a4c\"/><rect x=\"96\" y=\"118\" width=\"8\" height=\"20\" fill=\"#7a5a2b\"/><line id=\"sisi-ap\" x1=\"100\" y1=\"138\" x2=\"100\" y2=\"300\" stroke=\"#1f3a5f\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><line id=\"sisi-ab\" x1=\"100\" y1=\"300\" x2=\"208\" y2=\"300\" stroke=\"#c0392b\" stroke-width=\"5\"/><line id=\"sisi-bc\" x1=\"208\" y1=\"300\" x2=\"262\" y2=\"300\" stroke=\"#e67e22\" stroke-width=\"5\"/><line id=\"sisi-cd\" x1=\"262\" y1=\"300\" x2=\"262\" y2=\"381\" stroke=\"#1f3a5f\" stroke-width=\"4\"/><line id=\"garis-pd\" x1=\"100\" y1=\"138\" x2=\"262\" y2=\"381\" stroke=\"#555\" stroke-width=\"3\"/><polyline id=\"sudut-a\" points=\"100,284 116,284 116,300\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><polyline id=\"sudut-c\" points=\"246,300 246,316 262,316\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><circle id=\"titik-p\" cx=\"100\" cy=\"138\" r=\"6\" fill=\"#000\"/><circle id=\"titik-a\" cx=\"100\" cy=\"300\" r=\"6\" fill=\"#000\"/><circle id=\"titik-b\" cx=\"208\" cy=\"300\" r=\"6\" fill=\"#000\"/><circle id=\"titik-c\" cx=\"262\" cy=\"300\" r=\"6\" fill=\"#000\"/><circle id=\"titik-d\" cx=\"262\" cy=\"381\" r=\"6\" fill=\"#000\"/><text x=\"130\" y=\"134\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">P</text><text x=\"70\" y=\"336\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">A</text><text x=\"218\" y=\"286\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">B</text><text x=\"272\" y=\"286\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">C</text><text x=\"278\" y=\"408\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">D</text><text id=\"ukuran-ab\" x=\"154\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">12 m</text><text id=\"ukuran-bc\" x=\"236\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">6 m</text><text id=\"ukuran-cd\" x=\"278\" y=\"350\" text-anchor=\"start\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">9 m</text><text id=\"ukuran-ap\" x=\"86\" y=\"225\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#000\">? m</text></svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Lebar sungai tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "8 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "18 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "24 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "27 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua segitiga sebangun",
+    "narasi": "Kita lihat dulu apa yang diminta dan bentuk apa yang terbentuk.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah lebar sungai. Pada gambar, lebar sungai adalah panjang garis A P.",
+      "tanda": [
+       {
+        "kutip": "Lebar sungai tersebut",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "sisi-ap",
+        "alat": "sorot",
+        "label": "LEBAR SUNGAI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua segitiga, yaitu segitiga A B P dan segitiga C B D."
+     },
+     {
+      "narasi": "Keduanya punya sudut siku-siku, di A dan di C.",
+      "tanda": [
+       {
+        "svg": "sudut-a",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       },
+       {
+        "svg": "sudut-c",
+        "alat": "lingkar",
+        "label": "SIKU-SIKU"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut di B pada kedua segitiga sama besar, karena bertolak belakang. Dua sudut sama, jadi kedua segitiga sebangun.",
+      "tanda": [
+       {
+        "svg": "titik-b",
+        "alat": "sorot",
+        "label": "BERTOLAK BELAKANG"
+       }
+      ],
+      "tulis": [
+       "△ABP ∼ △CBD (sudutnya sama)"
+      ]
+     },
+     {
+      "narasi": "Sisi yang bersesuaian: A B dengan C B, dan A P dengan C D. Perbandingannya sama.",
+      "tanda": [
+       {
+        "kutip": "Panjang CD adalah 9 m",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "AB ↔ CB  ;  AP ↔ CD"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari skala, lalu lebar",
+    "langkah": "Hitung",
+    "ringkas": "Skala, lalu kalikan",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. A B dua belas meter, C B enam meter, dan C D sembilan meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "AB = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "ukuran-ab"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "BC = 6",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "ukuran-bc"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "d2",
+         "kotak": false
+        }
+       },
+       {
+        "teks": "CD = 9",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "ukuran-cd"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa panjang A P?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "AP = … m ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari skala dari sisi yang bersesuaian."
+     },
+     {
+      "narasi": "A B dibagi C B, yaitu dua belas dibagi enam, sama dengan dua.",
+      "tulis": [
+       {
+        "label": "① Skala",
+        "teks": "12 : 6 = 2",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: A P adalah C D dikali skala. Sembilan kali dua sama dengan delapan belas.",
+      "tulis": [
+       {
+        "label": "② Lebar",
+        "teks": "9 × 2 = 18",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d3"
+         },
+         {
+          "angka": "2",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "18",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi lebar sungai adalah delapan belas meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "AP = 18 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "18",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk asal opsi yang salah.",
+    "butir": [
+     {
+      "narasi": "Opsi A, delapan meter. Ini muncul kalau perbandingannya dibalik, yaitu dua belas kali enam dibagi sembilan."
+     },
+     {
+      "narasi": "Padahal A P lebih panjang dari C D, karena A B lebih panjang dari C B.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "perbandingan terbalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, delapan belas meter, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "9 × 2 = 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh empat meter. Ini muncul kalau skala dikali A B, bukan dikali C D."
+     },
+     {
+      "narasi": "Padahal A P berpasangan dengan C D.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "skala dikali CD, bukan AB"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua puluh tujuh meter. Ini muncul kalau semua ukuran dijumlahkan. Padahal sisi yang bersesuaian itu sebanding, bukan dijumlah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "sebanding, bukan dijumlah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pasangkan sisi dengan benar",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memasangkan sisi yang tidak bersesuaian. A B harus dipasangkan dengan C B, bukan dengan C D.",
+      "tulis": [
+       {
+        "teks": "✗ 12 : 9",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "ukuran-ab"
+         },
+         {
+          "angka": "9",
+          "svg": "ukuran-cd"
+         }
+        ]
+       },
+       {
+        "teks": "✓ 12 : 6",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "ukuran-ab"
+         },
+         {
+          "angka": "6",
+          "svg": "ukuran-bc"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menjumlahkan semua ukuran yang ada. Pada bangun sebangun, sisinya dibandingkan lalu dikali skala.",
+      "tulis": [
+       {
+        "teks": "✗ 12 + 6 + 9 = 27",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "ukuran-ab"
+         },
+         {
+          "angka": "6",
+          "svg": "ukuran-bc"
+         },
+         {
+          "angka": "9",
+          "svg": "ukuran-cd"
+         }
+        ]
+       },
+       {
+        "teks": "✓ sisi sebanding → kalikan skala",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Skala dari sisi bersesuaian",
+    "narasi": "Jadi jawabannya B, delapan belas meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya kesebangunan segitiga. Tipsnya, cari dua segitiga yang sudutnya sama, cari skala dari sisi yang bersesuaian, lalu kalikan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 18 m",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "18",
+          "opsi": "B"
+         }
+        ]
+       },
+       "Konsep: kesebangunan segitiga",
+       {
+        "teks": "Tips: sudut sama → cari skala → kalikan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

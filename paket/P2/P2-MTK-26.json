@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-26",
  "paket": 2,
  "mapel": "Matematika",
@@ -22,7 +22,7 @@
    },
    {
     "tipe": "svg",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 460'><rect width='900' height='460' fill='#E0F2FE'/><text x='490' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>LANGKAH HARIAN NABILA SELAMA 14 HARI</text><line x1='90' y1='370' x2='880' y2='370' stroke='#93C5FD' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='320' x2='880' y2='320' stroke='#93C5FD' stroke-width='2'/><text x='78' y='328' font-size='22' text-anchor='end' fill='#475569'>2</text><line x1='90' y1='270' x2='880' y2='270' stroke='#93C5FD' stroke-width='2'/><text x='78' y='278' font-size='22' text-anchor='end' fill='#475569'>4</text><line x1='90' y1='220' x2='880' y2='220' stroke='#93C5FD' stroke-width='2'/><text x='78' y='228' font-size='22' text-anchor='end' fill='#475569'>6</text><line x1='90' y1='170' x2='880' y2='170' stroke='#93C5FD' stroke-width='2'/><text x='78' y='178' font-size='22' text-anchor='end' fill='#475569'>8</text><line x1='90' y1='120' x2='880' y2='120' stroke='#93C5FD' stroke-width='2'/><text x='78' y='128' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='70' x2='880' y2='70' stroke='#93C5FD' stroke-width='2'/><text x='78' y='78' font-size='22' text-anchor='end' fill='#475569'>12</text><g id=\"h1\"><rect x='100' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='120' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='120' y='398' font-size='22' text-anchor='middle' fill='#374151'>1</text><g id=\"h2\"><rect x='156' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='176' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='176' y='398' font-size='22' text-anchor='middle' fill='#374151'>2</text><g id=\"h3\"><rect x='212' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='232' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='232' y='398' font-size='22' text-anchor='middle' fill='#374151'>3</text><g id=\"h4\"><rect x='268' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='288' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='288' y='398' font-size='22' text-anchor='middle' fill='#374151'>4</text><g id=\"h5\"><rect x='324' y='245' width='40' height='125' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='344' y='237' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>5</text></g><text x='344' y='398' font-size='22' text-anchor='middle' fill='#374151'>5</text><g id=\"h6\"><rect x='380' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='400' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='400' y='398' font-size='22' text-anchor='middle' fill='#374151'>6</text><g id=\"h7\"><rect x='436' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='456' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='456' y='398' font-size='22' text-anchor='middle' fill='#374151'>7</text><g id=\"h8\"><rect x='492' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='512' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='512' y='398' font-size='22' text-anchor='middle' fill='#374151'>8</text><g id=\"h9\"><rect x='548' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='568' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='568' y='398' font-size='22' text-anchor='middle' fill='#374151'>9</text><g id=\"h10\"><rect x='604' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='624' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='624' y='398' font-size='22' text-anchor='middle' fill='#374151'>10</text><g id=\"h11\"><rect x='660' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='680' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='680' y='398' font-size='22' text-anchor='middle' fill='#374151'>11</text><g id=\"h12\"><rect x='716' y='95' width='40' height='275' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='736' y='87' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>11</text></g><text x='736' y='398' font-size='22' text-anchor='middle' fill='#374151'>12</text><g id=\"h13\"><rect x='772' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='792' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='792' y='398' font-size='22' text-anchor='middle' fill='#374151'>13</text><g id=\"h14\"><rect x='828' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='848' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='848' y='398' font-size='22' text-anchor='middle' fill='#374151'>14</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Langkah (ribu)</text><text x='484' y='440' font-size='24' font-weight='700' text-anchor='middle' fill='#374151'>Hari ke-</text></svg>",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif' viewBox='0 0 900 460'><rect width='900' height='460' fill='#E0F2FE'/><text x='490' y='36' font-size='24' font-weight='700' text-anchor='middle' fill='#475569'>LANGKAH HARIAN NABILA SELAMA 14 HARI</text><line x1='90' y1='370' x2='880' y2='370' stroke='#93C5FD' stroke-width='2'/><text x='78' y='378' font-size='22' text-anchor='end' fill='#475569'>0</text><line x1='90' y1='320' x2='880' y2='320' stroke='#93C5FD' stroke-width='2'/><text x='78' y='328' font-size='22' text-anchor='end' fill='#475569'>2</text><line x1='90' y1='270' x2='880' y2='270' stroke='#93C5FD' stroke-width='2'/><text x='78' y='278' font-size='22' text-anchor='end' fill='#475569'>4</text><line x1='90' y1='220' x2='880' y2='220' stroke='#93C5FD' stroke-width='2'/><text x='78' y='228' font-size='22' text-anchor='end' fill='#475569'>6</text><line x1='90' y1='170' x2='880' y2='170' stroke='#93C5FD' stroke-width='2'/><text x='78' y='178' font-size='22' text-anchor='end' fill='#475569'>8</text><line x1='90' y1='120' x2='880' y2='120' stroke='#93C5FD' stroke-width='2'/><text x='78' y='128' font-size='22' text-anchor='end' fill='#475569'>10</text><line x1='90' y1='70' x2='880' y2='70' stroke='#93C5FD' stroke-width='2'/><text x='78' y='78' font-size='22' text-anchor='end' fill='#475569'>12</text><g id='h1'><rect x='100' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='120' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='120' y='398' font-size='22' text-anchor='middle' fill='#374151'>1</text><g id='h2'><rect x='156' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='176' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='176' y='398' font-size='22' text-anchor='middle' fill='#374151'>2</text><g id='h3'><rect x='212' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='232' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='232' y='398' font-size='22' text-anchor='middle' fill='#374151'>3</text><g id='h4'><rect x='268' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='288' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='288' y='398' font-size='22' text-anchor='middle' fill='#374151'>4</text><g id='h5'><rect x='324' y='245' width='40' height='125' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='344' y='237' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>5</text></g><text x='344' y='398' font-size='22' text-anchor='middle' fill='#374151'>5</text><g id='h6'><rect x='380' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='400' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='400' y='398' font-size='22' text-anchor='middle' fill='#374151'>6</text><g id='h7'><rect x='436' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='456' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='456' y='398' font-size='22' text-anchor='middle' fill='#374151'>7</text><g id='h8'><rect x='492' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='512' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='512' y='398' font-size='22' text-anchor='middle' fill='#374151'>8</text><g id='h9'><rect x='548' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='568' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='568' y='398' font-size='22' text-anchor='middle' fill='#374151'>9</text><g id='h10'><rect x='604' y='170' width='40' height='200' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='624' y='162' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>8</text></g><text x='624' y='398' font-size='22' text-anchor='middle' fill='#374151'>10</text><g id='h11'><rect x='660' y='195' width='40' height='175' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='680' y='187' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>7</text></g><text x='680' y='398' font-size='22' text-anchor='middle' fill='#374151'>11</text><g id='h12'><rect x='716' y='95' width='40' height='275' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='736' y='87' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>11</text></g><text x='736' y='398' font-size='22' text-anchor='middle' fill='#374151'>12</text><g id='h13'><rect x='772' y='220' width='40' height='150' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='792' y='212' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>6</text></g><text x='792' y='398' font-size='22' text-anchor='middle' fill='#374151'>13</text><g id='h14'><rect x='828' y='145' width='40' height='225' fill='#60A5FA' stroke='#1D4ED8' stroke-width='2'/><text x='848' y='137' font-size='22' font-weight='700' text-anchor='middle' fill='#111'>9</text></g><text x='848' y='398' font-size='22' text-anchor='middle' fill='#374151'>14</text><text x='30' y='220' font-size='24' font-weight='700' text-anchor='middle' fill='#374151' transform='rotate(-90 30 220)'>Langkah (ribu)</text><text x='484' y='440' font-size='24' font-weight='700' text-anchor='middle' fill='#374151'>Hari ke-</text></svg>",
     "lebar": 1
    }
   ],
@@ -85,7 +85,7 @@
       ]
      },
      {
-      "narasi": "Perhatikan satuannya. Angka pada diagram dalam ribu langkah.",
+      "narasi": "Perhatikan satuannya. Angka pada diagram dalam ribu langkah, jadi delapan ribu berarti delapan ribu langkah.",
       "tanda": [
        {
         "kutip": "satuan ribu langkah",
@@ -94,7 +94,15 @@
        }
       ],
       "tulis": [
-       "angka 8 di diagram = 8.000 langkah"
+       {
+        "teks": "8 ribu = 8.000 langkah",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "h2"
+         }
+        ]
+       }
       ]
      },
      {
@@ -144,12 +152,40 @@
       "tulis": [
        {
         "teks": "8 → 4 kali",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "h2"
+         }
+        ]
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        6,
+        8,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        6,
+        8,
+        7,
+        11,
+        6,
+        9
+       ],
+       "aktif": [
+        8
+       ]
+      }
      },
      {
-      "narasi": "Tujuh ribu muncul tiga kali. Enam ribu juga muncul tiga kali.",
+      "narasi": "Tujuh ribu muncul tiga kali.",
       "tanda": [
        {
         "svg": "h3",
@@ -166,24 +202,250 @@
        }
       ],
       "tulis": [
-       "7 → 3 kali · 6 → 3 kali"
-      ]
+       {
+        "teks": "7 → 3 kali",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "h3"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        6,
+        8,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        6,
+        8,
+        7,
+        11,
+        6,
+        9
+       ],
+       "sudah": [
+        8
+       ],
+       "aktif": [
+        7
+       ]
+      }
      },
      {
-      "narasi": "Sembilan ribu muncul dua kali. Lima ribu dan sebelas ribu masing-masing hanya sekali.",
+      "narasi": "Enam ribu juga muncul tiga kali.",
+      "tanda": [
+       {
+        "svg": "h1",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h9",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h13",
+        "alat": "sorot",
+        "label": "6 RIBU: 3×"
+       }
+      ],
       "tulis": [
-       "9 → 2 kali",
-       "5 dan 11 → 1 kali"
-      ]
+       {
+        "teks": "6 → 3 kali",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "h1"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        6,
+        8,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        6,
+        8,
+        7,
+        11,
+        6,
+        9
+       ],
+       "sudah": [
+        8,
+        7
+       ],
+       "aktif": [
+        6
+       ]
+      }
+     },
+     {
+      "narasi": "Sembilan ribu muncul dua kali.",
+      "tanda": [
+       {
+        "svg": "h6",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h14",
+        "alat": "sorot",
+        "label": "9 RIBU: 2×"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "9 → 2 kali",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "h6"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        6,
+        8,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        6,
+        8,
+        7,
+        11,
+        6,
+        9
+       ],
+       "sudah": [
+        8,
+        7,
+        6
+       ],
+       "aktif": [
+        9
+       ]
+      }
+     },
+     {
+      "narasi": "Lima ribu dan sebelas ribu masing-masing hanya sekali.",
+      "tanda": [
+       {
+        "svg": "h5",
+        "alat": "sorot"
+       },
+       {
+        "svg": "h12",
+        "alat": "sorot",
+        "label": "SEKALI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "5 dan 11 → 1 kali",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "h5"
+         },
+         {
+          "angka": "11",
+          "svg": "h12"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        6,
+        8,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        6,
+        8,
+        7,
+        11,
+        6,
+        9
+       ],
+       "sudah": [
+        8,
+        7,
+        6,
+        9
+       ],
+       "aktif": [
+        5,
+        11
+       ]
+      }
      },
      {
       "narasi": "Yang paling sering muncul adalah delapan ribu langkah.",
       "tulis": [
        {
+        "label": "Jadi",
         "teks": "modus = 8 ribu = 8.000 langkah",
-        "warna": "hijau"
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "8",
+          "svg": "h2"
+         }
+        ]
        }
-      ]
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        6,
+        8,
+        7,
+        8,
+        5,
+        9,
+        8,
+        7,
+        6,
+        8,
+        7,
+        11,
+        6,
+        9
+       ],
+       "sudah": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+       ],
+       "menang": 8
+      }
      }
     ]
    },
@@ -248,7 +510,13 @@
       "tulis": [
        {
         "teks": "✗ batang tertinggi = 11 ribu",
-        "warna": "merah"
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "11",
+          "svg": "h12"
+         }
+        ]
        },
        {
         "teks": "✓ modus = nilai yang muncul terbanyak",

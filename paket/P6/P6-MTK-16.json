@@ -1,0 +1,393 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-16",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 16,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Sudut Berpelurus dan Bertolak Belakang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan gambar berikut. Garis AB dan garis CD berpotongan di titik O."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 700\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"32\" fill=\"#111111\"><line id=\"garis-ab\" x1=\"150\" y1=\"350\" x2=\"750\" y2=\"350\" stroke=\"#111111\" stroke-width=\"4\"/><line id=\"garis-cd\" x1=\"300\" y1=\"90.2\" x2=\"600\" y2=\"609.8\" stroke=\"#111111\" stroke-width=\"4\"/><path id=\"busur-aoc\" d=\"M380 350 A70 70 0 0 1 415 289.4\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><path id=\"busur-aod\" d=\"M390 350 A60 60 0 0 0 480 402\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\"/><text id=\"nilai-aoc\" x=\"344\" y=\"296\" text-anchor=\"middle\">60°</text><text id=\"nilai-aod\" x=\"385\" y=\"468\" text-anchor=\"middle\">(2x−10)°</text><text id=\"titik-a\" x=\"112\" y=\"362\" text-anchor=\"middle\">A</text><text id=\"titik-b\" x=\"788\" y=\"362\" text-anchor=\"middle\">B</text><text id=\"titik-c\" x=\"288\" y=\"68\" text-anchor=\"middle\">C</text><text id=\"titik-d\" x=\"618\" y=\"655\" text-anchor=\"middle\">D</text><text id=\"titik-o\" x=\"474\" y=\"388\" text-anchor=\"middle\">O</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Nilai x adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "35"
+   },
+   {
+    "huruf": "B",
+    "teks": "55"
+   },
+   {
+    "huruf": "C",
+    "teks": "60"
+   },
+   {
+    "huruf": "D",
+    "teks": "65"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali sudutnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua garis berpotongan",
+    "narasi": "Kita perhatikan gambarnya dulu.",
+    "butir": [
+     {
+      "narasi": "Garis AB dan garis CD berpotongan di titik O. Perpotongan itu membentuk empat sudut.",
+      "tanda": [
+       {
+        "kutip": "Garis AB dan garis CD berpotongan di titik O.",
+        "alat": "stabilo",
+        "label": "POIN PENTING"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut AOC besarnya sudah diketahui. Sudut AOD memuat x.",
+      "tanda": [
+       {
+        "svg": "busur-aoc",
+        "alat": "lingkar",
+        "label": "DIKETAHUI"
+       },
+       {
+        "svg": "busur-aod",
+        "alat": "lingkar",
+        "label": "MEMUAT X"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari adalah nilai x.",
+      "tanda": [
+       {
+        "kutip": "Nilai x adalah ....",
+        "alat": "garis",
+        "label": "DITANYA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari nilai x",
+    "langkah": "Hitung",
+    "ringkas": "Pelurus lalu bertolak belakang",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui. Sudut AOC besarnya enam puluh derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "∠AOC = 60°",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "nilai-aoc"
+         }
+        ],
+        "hasil": {
+         "angka": "60",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut AOD besarnya dua x dikurangi sepuluh derajat.",
+      "tulis": [
+       {
+        "teks": "∠AOD = (2x−10)°",
+        "dari": [
+         {
+          "angka": "2x−10",
+          "svg": "nilai-aod"
+         }
+        ],
+        "hasil": {
+         "angka": "2x−10",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah nilai x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu. Sudut AOC dan sudut BOC berpelurus, jumlahnya seratus delapan puluh derajat."
+     },
+     {
+      "narasi": "Maka sudut BOC adalah seratus delapan puluh dikurangi enam puluh.",
+      "tulis": [
+       {
+        "label": "① Pelurus",
+        "teks": "∠BOC = 180 − 60 = 120",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua. Sudut AOD dan sudut BOC bertolak belakang, jadi besarnya sama.",
+      "tulis": [
+       {
+        "label": "② Samakan",
+        "teks": "2x−10 = 120",
+        "dari": [
+         {
+          "angka": "2x−10",
+          "hasil": "d2"
+         },
+         {
+          "angka": "120",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga. Kedua ruas ditambah sepuluh. Dua x sama dengan seratus tiga puluh.",
+      "tulis": [
+       {
+        "label": "③ Tambah",
+        "teks": "2x = 120 + 10 = 130",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "h1"
+         },
+         {
+          "angka": "10",
+          "svg": "nilai-aod"
+         }
+        ],
+        "hasil": {
+         "angka": "130",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat. Kedua ruas dibagi dua. Kita dapat x sama dengan enam puluh lima.",
+      "tulis": [
+       {
+        "label": "④ Bagi",
+        "teks": "x = 130 : 2 = 65",
+        "dari": [
+         {
+          "angka": "130",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "svg": "nilai-aod"
+         }
+        ],
+        "hasil": {
+         "angka": "65",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilai x adalah enam puluh lima.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 65",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek semua pilihan, termasuk asal jawaban yang salah.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga puluh lima. Ini muncul kalau sudut AOD disamakan dengan sudut AOC. Padahal keduanya bersebelahan.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "AOD disamakan dengan AOC"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima puluh lima. Ini muncul kalau dua x dikurangi sepuluh ditulis menjadi dua x ditambah sepuluh. Tandanya terbalik.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tanda dibalik"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam puluh. Ini muncul kalau dua x langsung disamakan dengan seratus dua puluh, sehingga pengurang sepuluh terlupakan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "pengurang sepuluh terlupakan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam puluh lima."
+     },
+     {
+      "narasi": "Kita cek, dua kali enam puluh lima dikurangi sepuluh sama dengan seratus dua puluh."
+     },
+     {
+      "narasi": "Cocok dengan sudut BOC.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "2×65−10 = 120"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bersebelahan bukan sama besar",
+    "narasi": "Ada kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menyamakan sudut AOD dengan sudut AOC. Keduanya bersebelahan, jadi jumlahnya seratus delapan puluh derajat, bukan sama besar.",
+      "tulis": [
+       {
+        "teks": "✗ 2x−10 = 60",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2x−10",
+          "svg": "nilai-aod"
+         },
+         {
+          "angka": "60",
+          "svg": "nilai-aoc"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, sudut AOD bertolak belakang dengan sudut BOC. Besar keduanya sama.",
+      "tulis": [
+       {
+        "teks": "✓ 2x−10 = ∠BOC",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2x−10",
+          "svg": "nilai-aod"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Nilai x sudah ketemu",
+    "narasi": "Jadi jawabannya D, enam puluh lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sudut berpelurus dan sudut bertolak belakang. Tipsnya, cari dulu sudut di sebelah sudut yang diketahui.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 65",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "65",
+          "opsi": "D"
+         }
+        ]
+       },
+       "Konsep: sudut berpelurus dan bertolak belakang",
+       {
+        "teks": "Tips: berpelurus jumlahnya 180°, bertolak belakang sama besar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

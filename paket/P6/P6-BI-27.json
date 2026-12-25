@@ -1,0 +1,314 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-27",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 27,
+ "elemen": "Membaca",
+ "subelemen": "Evaluasi dan Apresiasi",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Perasaan Para Pembaca",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Pekerja di Dataran Kedu"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada masa Dinasti Syailendra, para pekerja membangun candi besar dari batu andesit di Dataran Kedu, Magelang. Udara pagi terasa sejuk, dan kabut tipis menutupi lembah. Wirya, remaja dari desa di kaki bukit, ikut ayahnya, Ki Sarpa, yang menjadi tukang batu. Mula-mula, Wirya ditugaskan mengangkut batu andesit dari sungai. Punggungnya pegal, tetapi ia tidak mengeluh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setelah beberapa pekan, Ki Sarpa mulai mengajarinya memahat relief. Wirya belajar membuat garis halus pada batu di sela waktu istirahat. Ia berlatih setiap sore sampai jari-jarinya lecet. Hatinya sangat senang."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 420\" font-family=\"Arial, Helvetica, sans-serif\"><rect id=\"langit\" width=\"900\" height=\"420\" fill=\"#E0F2FE\"/><rect id=\"tanah\" y=\"360\" width=\"900\" height=\"60\" fill=\"#A3A380\"/><path id=\"candi\" d=\"M150 360 L150 300 L250 300 L250 245 L350 245 L350 190 L550 190 L550 245 L650 245 L650 300 L750 300 L750 360 Z\" fill=\"#78716C\"/><path id=\"stupa\" d=\"M400 190 Q450 90 500 190 Z\" fill=\"#57534E\"/><rect id=\"tiang\" x=\"447\" y=\"60\" width=\"6\" height=\"45\" fill=\"#57534E\"/><rect id=\"batu\" x=\"40\" y=\"320\" width=\"70\" height=\"40\" fill=\"#6B7280\"/><circle id=\"pekerja\" cx=\"810\" cy=\"320\" r=\"16\" fill=\"#8D5B3E\"/></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Suatu malam, hujan deras turun tanpa henti. Tanah di lereng menjadi licin dan berlumpur. Pagi harinya, sebagian susunan batu di lereng runtuh. Para pekerja terdiam. Banyak yang patah semangat dan ingin pulang ke desa."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Wirya sedih melihat kerja berbulan-bulan hilang begitu saja. Namun, Ki Sarpa tetap tenang. “Batu yang runtuh bisa disusun lagi,” katanya. “Kita hanya perlu dasar yang lebih kuat.” Sebagian pekerja tetap pulang, tetapi lebih banyak yang memilih tinggal. Wirya tidak ikut pulang. Ia membantu ayahnya memperkuat dasar dan menyusun batu kembali. Mereka bekerja dari pagi hingga petang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada musim hujan berikutnya, susunan itu tetap kokoh. Bertahun-tahun kemudian, candi itu selesai. Wirya memandang stupa di puncaknya dengan bangga. Namun, tidak ada yang mencatat nama para pekerja. Candi itu kini dikenal sebagai Borobudur."
+   }
+  ],
+  "pertanyaan": "Tiga siswa memberikan tanggapan setelah membaca cerita tersebut. Tentukan Benar jika respons emosional siswa sesuai dengan peristiwa dalam cerita, atau Salah jika tidak sesuai!",
+  "pernyataan": [
+   "Dina: “Saya kagum kepada Ki Sarpa karena ia tetap tenang dan menguatkan para pekerja saat batu runtuh.”",
+   "Raka: “Saya prihatin karena para pekerja sudah bekerja keras, tetapi nama mereka tidak dicatat.”",
+   "Sari: “Saya kecewa kepada Wirya karena ia ikut pulang bersama pekerja yang menyerah.”"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu cerita dan soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami respons pembaca",
+    "langkah": "Pahami",
+    "ringkas": "Cek perasaan dan alasan",
+    "narasi": "Ada tiga pembaca yang menyampaikan perasaannya.",
+    "butir": [
+     {
+      "narasi": "Benar berarti perasaan dan alasannya sesuai dengan peristiwa di teks. Salah berarti alasannya bertentangan dengan isi teks.",
+      "tulis": [
+       "BENAR = perasaan + alasan sesuai teks",
+       "SALAH = alasan tidak sesuai teks"
+      ]
+     },
+     {
+      "narasi": "Konflik utamanya ada di sini. Hasil kerja berbulan-bulan runtuh dalam semalam.",
+      "tanda": [
+       {
+        "kutip": "Pagi harinya, sebagian susunan batu di lereng runtuh.",
+        "alat": "stabilo",
+        "label": "KONFLIK"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "ia tenang dan menguatkan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Pantaskah Dina kagum? Kita cek apakah Ki Sarpa memang tenang dan menguatkan pekerja.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut sikap Ki Sarpa saat semua orang terdiam.",
+      "tanda": [
+       {
+        "kutip": "Namun, Ki Sarpa tetap tenang.",
+        "alat": "stabilo",
+        "label": "SIKAP"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia juga mengajak semangat dengan kata-katanya.",
+      "tanda": [
+       {
+        "kutip": "Kita hanya perlu dasar yang lebih kuat.",
+        "alat": "stabilo",
+        "label": "UCAPAN"
+       }
+      ],
+      "tulis": [
+       "tenang + menguatkan → pantas kagum"
+      ]
+     },
+     {
+      "narasi": "Perasaan dan alasan Dina sesuai dengan teks. Jadi, pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "ia tenang dan menguatkan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "kerja keras tapi tak tercatat",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Pantaskah Raka prihatin? Kita cek apakah nama para pekerja memang tidak dicatat.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Para pekerja sudah bekerja keras, dari mengangkut batu sampai menyusunnya kembali.",
+      "tanda": [
+       {
+        "kutip": "Punggungnya pegal, tetapi ia tidak mengeluh.",
+        "alat": "stabilo",
+        "label": "KERJA KERAS"
+       }
+      ]
+     },
+     {
+      "narasi": "Namun, di akhir cerita nama mereka tidak tercatat.",
+      "tanda": [
+       {
+        "kutip": "tidak ada yang mencatat nama para pekerja",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "kerja keras + tak tercatat → prihatin"
+      ]
+     },
+     {
+      "narasi": "Perasaan dan alasan Raka sesuai dengan teks. Jadi, pernyataan dua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "kerja keras tapi tak tercatat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "bertentangan: Wirya bertahan",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Sari kecewa karena mengira Wirya ikut pulang. Benarkah Wirya pulang?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut sebagian pekerja pulang. Namun, Wirya tidak termasuk di antara mereka.",
+      "tanda": [
+       {
+        "kutip": "Wirya tidak ikut pulang.",
+        "alat": "lingkar",
+        "label": "FAKTA CERITA"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia justru tinggal dan membantu ayahnya.",
+      "tanda": [
+       {
+        "kutip": "Ia membantu ayahnya memperkuat dasar dan menyusun batu kembali.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "alasan Sari: ikut pulang",
+       "teks: tidak ikut pulang"
+      ]
+     },
+     {
+      "narasi": "Alasan Sari bertentangan dengan teks. Jadi, pernyataan tiga salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "bertentangan: Wirya bertahan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pekerja tidak sama",
+    "narasi": "Jangan menyamakan semua pekerja.",
+    "butir": [
+     {
+      "narasi": "Sebagian pekerja memang pulang. Namun, itu tidak berarti Wirya ikut pulang. Selalu cek tokoh yang dimaksud.",
+      "tulis": [
+       {
+        "teks": "✗ pekerja pulang = Wirya pulang",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Wirya tinggal bersama ayahnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Benar, Salah",
+    "narasi": "Jadi jawabannya benar, benar, dan salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya respons emosional terhadap konflik tokoh. Tipsnya, jangan hanya menilai kata perasaannya. Cek juga alasan sesudah kata karena.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Benar, Salah",
+        "warna": "biru"
+       },
+       "Konsep: respons emosional pembaca",
+       {
+        "teks": "Tips: cek alasan sesudah kata karena",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

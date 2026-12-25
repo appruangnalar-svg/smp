@@ -88,7 +88,10 @@
       ]
      },
      {
-      "narasi": "Kalau Ata Polo tidak iri, rantai itu tidak dimulai. Tidak ada ilmu hitam, tidak ada panen gagal, dan tidak ada kabar bohong.",
+      "narasi": "Kalau Ata Polo tidak iri, rantai itu tidak dimulai."
+     },
+     {
+      "narasi": "Tidak ada ilmu hitam, tidak ada panen gagal, dan tidak ada kabar bohong.",
       "tulis": [
        {
         "teks": "tidak iri → tak ada ilmu hitam → tak ada kabar",
@@ -131,13 +134,18 @@
       ]
      },
      {
-      "narasi": "Panen gagal karena ilmu hitam yang ditebar Ata Polo, dan ilmu itu ditebar karena iri. Tanpa iri, panen tidak gagal. Jadi pernyataan satu: benar.",
+      "narasi": "Panen gagal karena ilmu hitam yang ditebar Ata Polo, dan ilmu itu ditebar karena iri.",
       "tanda": [
        {
         "kutip": "Tanaman pun layu dan panen gagal.",
         "alat": "stabilo",
         "label": "AKIBAT IRI"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa iri, panen tidak gagal. Jadi pernyataan satu: benar.",
+      "tanda": [
        {
         "jawab": 1,
         "label": "Benar",
@@ -167,13 +175,18 @@
       ]
      },
      {
-      "narasi": "Warga menjauh karena percaya kabar dari Ata Polo. Kabar itu lahir dari iri. Tanpa iri, kabar itu tidak ada. Jadi pernyataan dua: benar.",
+      "narasi": "Warga menjauh karena percaya kabar dari Ata Polo. Kabar itu lahir dari iri.",
       "tanda": [
        {
         "kutip": "Sebagian warga percaya dan mulai menjauhi Ata Bupu.",
         "alat": "stabilo",
         "label": "AKIBAT KABAR"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa iri, kabar itu tidak ada. Jadi pernyataan dua: benar.",
+      "tanda": [
        {
         "jawab": 2,
         "label": "Benar",
@@ -203,13 +216,18 @@
       ]
      },
      {
-      "narasi": "Tidak. Ata Bupu sudah merawat Nuwa dan Muri sejak awal cerita, sebelum Ata Polo berbuat apa pun. Jadi pernyataan tiga: salah.",
+      "narasi": "Tidak. Ata Bupu sudah merawat Nuwa dan Muri sejak awal cerita, sebelum Ata Polo berbuat apa pun.",
       "tanda": [
        {
         "kutip": "Mereka merawat dua anak yatim piatu, Nuwa dan Muri, seperti anak sendiri.",
         "alat": "stabilo",
         "label": "SUDAH LAMA"
-       },
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi pernyataan tiga: salah.",
+      "tanda": [
        {
         "jawab": 3,
         "label": "Salah",

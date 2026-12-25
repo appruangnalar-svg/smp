@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-16",
  "paket": 2,
  "mapel": "Matematika",
@@ -104,11 +104,74 @@
     "narasi": "Kita susun persamaannya.",
     "butir": [
      {
-      "narasi": "Karena sama besar, dua x tambah lima belas sama dengan empat x kurang dua puluh lima.",
+      "narasi": "Kita tulis dulu yang diketahui dari gambar. Sudut A O C adalah dua x tambah lima belas.",
       "tanda": [
        {
         "svg": "sudut-aoc",
-        "alat": "sorot"
+        "alat": "lingkar",
+        "label": "SUDUT AOC"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "∠AOC = 2x + 15",
+        "dari": [
+         {
+          "angka": "2x + 15",
+          "svg": "sudut-aoc"
+         }
+        ],
+        "hasil": {
+         "angka": "2x + 15",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut B O D adalah empat x kurang dua puluh lima.",
+      "tanda": [
+       {
+        "svg": "sudut-bod",
+        "alat": "lingkar",
+        "label": "SUDUT BOD"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "∠BOD = 4x − 25",
+        "dari": [
+         {
+          "angka": "4x − 25",
+          "svg": "sudut-bod"
+         }
+        ],
+        "hasil": {
+         "angka": "4x − 25",
+         "id": "d2",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa nilai x?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut bertolak belakang sama besar. Jadi sudut A O C sama dengan sudut B O D.",
+      "tanda": [
+       {
+        "svg": "sudut-aoc",
+        "alat": "sorot",
+        "label": "SAMA BESAR"
        },
        {
         "svg": "sudut-bod",
@@ -116,26 +179,89 @@
        }
       ],
       "tulis": [
-       "2x + 15 = 4x − 25"
+       {
+        "label": "Rumus",
+        "teks": "∠AOC = ∠BOD",
+        "gaya": "rumus"
+       }
       ]
      },
      {
-      "narasi": "Pindahkan suku x ke satu ruas dan angka ke ruas lain. Lima belas tambah dua puluh lima sama dengan empat x kurang dua x, yaitu empat puluh sama dengan dua x.",
+      "narasi": "Langkah satu: samakan kedua sudut. Dua x tambah lima belas sama dengan empat x kurang dua puluh lima.",
       "tulis": [
-       "15 + 25 = 4x − 2x",
-       "40 = 2x"
+       {
+        "label": "① Samakan",
+        "teks": "2x + 15 = 4x − 25",
+        "dari": [
+         {
+          "angka": "2x + 15",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4x − 25",
+          "hasil": "d2"
+         }
+        ]
+       }
       ]
      },
      {
-      "narasi": "Bagi dua, maka x sama dengan dua puluh. Cek: dua kali dua puluh tambah lima belas sama dengan lima puluh lima, dan empat kali dua puluh kurang dua puluh lima juga lima puluh lima. Cocok.",
+      "narasi": "Langkah dua: pindahkan minus dua puluh lima ke kiri menjadi tambah dua puluh lima."
+     },
+     {
+      "narasi": "Lima belas tambah dua puluh lima sama dengan empat puluh.",
       "tulis": [
        {
-        "teks": "x = 40 : 2 = 20",
-        "warna": "hijau"
-       },
+        "label": "② Angka",
+        "teks": "15 + 25 = 40",
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: pindahkan dua x ke kanan menjadi kurang dua x. Empat x kurang dua x sama dengan dua x.",
+      "tulis": [
        {
-        "teks": "cek: 55° = 55° ✓",
-        "warna": "hijau"
+        "label": "③ Suku x",
+        "teks": "4x − 2x = 2x"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang empat puluh sama dengan dua x. Langkah empat: bagi dua, maka x sama dengan dua puluh.",
+      "tulis": [
+       {
+        "label": "④ Nilai x",
+        "teks": "40 : 2 = 20",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilai x sama dengan dua puluh. Kalau dimasukkan, kedua sudut sama-sama lima puluh lima derajat. Cocok.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 20 → kedua sudut 55° ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h2"
+         }
+        ]
        }
       ]
      }
@@ -149,7 +275,7 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, lima, muncul kalau angkanya dikurangkan, bukan dijumlahkan. Dua puluh lima kurang lima belas sama dengan sepuluh, jadi x sama dengan lima.",
+      "narasi": "Opsi A, lima, muncul kalau lima belas dan dua puluh lima malah dikurangkan, hasilnya sepuluh. Lalu dibagi dua, jadi lima.",
       "tanda": [
        {
         "opsi": "A",
@@ -164,12 +290,12 @@
        {
         "opsi": "B",
         "benar": true,
-        "catatan": "2x = 40 → x = 20"
+        "catatan": "40 = 2x → x = 20"
        }
       ]
      },
      {
-      "narasi": "Opsi C, empat puluh, muncul kalau berhenti di dua x sama dengan empat puluh dan lupa membagi dua.",
+      "narasi": "Opsi C, empat puluh, muncul kalau berhenti di empat puluh sama dengan dua x dan lupa membagi dua.",
       "tanda": [
        {
         "opsi": "C",

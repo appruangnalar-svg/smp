@@ -1,0 +1,330 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-03",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 3,
+ "subelemen": "Menilai ketepatan penggunaan bahasa dalam teks (pendapat tokoh pembaca)",
+ "level": "Evaluasi dan Apresiasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "kunci": [
+  "Tepat",
+  "Tepat",
+  "Tidak Tepat"
+ ],
+ "judul": "Panel Surya di Atap Sekolah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Panel Surya di Atap Sekolah"
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 340\"><rect width=\"600\" height=\"340\" rx=\"18\" fill=\"#EEF2FF\"/><circle cx=\"500\" cy=\"62\" r=\"30\" fill=\"#FBBF24\"/><path d=\"M500,16 v14 M500,94 v14 M454,62 h14 M532,62 h14\" stroke=\"#FBBF24\" stroke-width=\"5\"/><rect x=\"90\" y=\"190\" width=\"420\" height=\"110\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"3\"/><path d=\"M70,190 L150,120 H450 L530,190 Z\" fill=\"#CBD5E1\" stroke=\"#64748B\" stroke-width=\"3\"/><path d=\"M175,176 L200,138 H280 L270,176 Z\" fill=\"#1E3A8A\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><path d=\"M290,176 L300,138 H380 L390,176 Z\" fill=\"#1E3A8A\" stroke=\"#E2E8F0\" stroke-width=\"2\"/><rect x=\"130\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"275\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"420\" y=\"220\" width=\"50\" height=\"40\" fill=\"#E2E8F0\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"40\" fill=\"#BBF7D0\"/><text x=\"300\" y=\"334\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Panel surya di atap</text></svg>",
+    "lebar": 0.55
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kupang, ibu kota Nusa Tenggara Timur, dikenal memiliki musim kemarau yang panjang dan banyak hari cerah. Kondisi ini mendorong sejumlah sekolah memasang panel surya di atap gedung. Listrik dari panel itu dipakai untuk lampu, kipas angin, dan komputer di ruang belajar. Pemasangan dilakukan oleh teknisi bersama pihak sekolah. Dengan cara ini, sekolah dapat menghemat biaya listrik setiap bulan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Panel surya bekerja dengan bantuan beberapa komponen. Komponen utamanya adalah sel fotovoltaik, yaitu lapisan bahan penangkap cahaya matahari. Listrik yang dihasilkan masih berupa arus searah. Karena itu, dibutuhkan inverter, yaitu alat pengubah arus searah menjadi arus bolak-balik atau penyesuai listrik untuk peralatan sekolah. Kelebihan listrik pada siang hari disimpan dalam baterai litium, yaitu penyimpan listrik cadangan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Gagasan mengubah cahaya menjadi listrik sudah lama ada. Salah satu penemunya adalah Edmond Becquerel, ilmuwan asal Prancis yang menemukan efek fotovoltaik pada tahun 1839."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Cara kerjanya berlangsung dalam beberapa tahap. Mula-mula, sel fotovoltaik menangkap cahaya matahari. Kemudian, sel itu menghasilkan arus searah. Setelah itu, inverter mengubah arus searah menjadi arus bolak-balik. Terakhir, listrik dialirkan ke lampu dan komputer di kelas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perawatan panel tidak sulit. Petugas sekolah membersihkan debu dari permukaan panel secara berkala agar cahaya tetap terserap dengan baik. Sekolah juga mengajak siswa mengamati cara kerja panel dalam pelajaran IPA. Dengan begitu, siswa memahami manfaat cahaya matahari sebagai sumber listrik sejak dini."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Glosarium: Arus searah: aliran listrik yang bergerak ke satu arah saja."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Yohanes dan Maria membaca berita tentang panel surya di sekolah. Yohanes menilai bahwa istilah teknis dalam berita itu dijelaskan melalui kalimat penjelas. Maria menilai bahwa glosarium dalam berita itu hanya memuat satu istilah. Keduanya sepakat bahwa berita itu mudah dipahami."
+   }
+  ],
+  "pertanyaan": "Periksa pendapat Yohanes dan Maria dengan isi teks! Klik pada pilihan Tepat atau Tidak Tepat untuk setiap pernyataan!",
+  "pernyataan": [
+   "Pendapat Yohanes sesuai dengan isi teks, sebab istilah sel fotovoltaik dan inverter dijelaskan dalam kalimat penjelas.",
+   "Pendapat Maria sesuai dengan isi teks, sebab glosarium dalam teks hanya memuat satu istilah.",
+   "Istilah inverter dijelaskan dalam glosarium, sedangkan istilah arus searah dijelaskan dalam kalimat penjelas."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Periksa pendapat tokoh",
+    "narasi": "Kita pahami dulu yang ditanyakan.",
+    "butir": [
+     {
+      "narasi": "Yang diperiksa adalah pendapat Yohanes dan Maria tentang cara teks menjelaskan istilah.",
+      "tanda": [
+       {
+        "kutip": "istilah teknis dalam berita itu dijelaskan melalui kalimat penjelas",
+        "alat": "stabilo",
+        "label": "PENDAPAT YOHANES"
+       },
+       {
+        "kutip": "glosarium dalam berita itu hanya memuat satu istilah",
+        "alat": "stabilo",
+        "label": "PENDAPAT MARIA"
+       }
+      ]
+     },
+     {
+      "narasi": "Tepat kalau pernyataan sesuai dengan isi teks. Tidak tepat kalau tidak sesuai.",
+      "tulis": [
+       {
+        "teks": "TEPAT = sesuai isi teks",
+        "warna": "hijau"
+       },
+       {
+        "teks": "TIDAK TEPAT = tidak sesuai teks",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Pendapat tokoh harus dicek ke teks, bukan langsung dipercaya."
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Dijelaskan dengan 'yaitu'?",
+    "narasi": "Pernyataan satu: pendapat Yohanes sesuai isi teks, sebab sel fotovoltaik dan inverter dijelaskan dalam kalimat penjelas.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah dua istilah itu benar dijelaskan lewat kalimat penjelas?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya langsung diikuti kata yaitu, lalu artinya.",
+      "tanda": [
+       {
+        "kutip": "sel fotovoltaik, yaitu",
+        "alat": "stabilo",
+        "label": "DIJELASKAN"
+       },
+       {
+        "kutip": "inverter, yaitu",
+        "alat": "stabilo",
+        "label": "DIJELASKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "sel & inverter → kata 'yaitu'",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pendapat Yohanes sesuai dengan teks. Pernyataan satu: tepat.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tepat",
+        "catatan": "dijelaskan dengan 'yaitu'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Glosarium hanya satu istilah?",
+    "narasi": "Pernyataan dua: pendapat Maria sesuai isi teks, sebab glosarium hanya memuat satu istilah.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa istilah yang tertulis di glosarium?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Glosarium di akhir teks hanya memuat satu istilah, yaitu arus searah. Tidak ada istilah lain di sana.",
+      "tanda": [
+       {
+        "kutip": "Glosarium: Arus searah: aliran listrik yang bergerak ke satu arah saja.",
+        "alat": "stabilo",
+        "label": "HANYA SATU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "glosarium = arus searah saja",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pendapat Maria sesuai dengan teks. Pernyataan dua: tepat.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tepat",
+        "catatan": "glosarium hanya satu istilah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Cara menjelaskan tertukar?",
+    "narasi": "Pernyataan tiga: inverter dijelaskan dalam glosarium, sedangkan arus searah dalam kalimat penjelas.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah cara menjelaskan kedua istilah itu sudah benar, atau tertukar?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Arus searah dijelaskan di glosarium. Inverter dijelaskan dalam kalimat dengan kata yaitu. Jadi dalam pernyataan ini, caranya tertukar.",
+      "tanda": [
+       {
+        "kutip": "Glosarium: Arus searah: aliran listrik yang bergerak ke satu arah saja.",
+        "alat": "stabilo",
+        "label": "GLOSARIUM"
+       },
+       {
+        "kutip": "inverter, yaitu alat pengubah arus searah menjadi arus bolak-balik",
+        "alat": "stabilo",
+        "label": "KALIMAT PENJELAS"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "arus searah → glosarium",
+        "warna": "biru"
+       },
+       {
+        "teks": "inverter → 'yaitu'",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan itu bertentangan dengan teks. Pernyataan tiga: tidak tepat.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Tidak Tepat",
+        "catatan": "cara menjelaskan tertukar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Istilah benar, cara tertukar",
+    "narasi": "Pernyataan tiga paling menjebak.",
+    "butir": [
+     {
+      "narasi": "Kedua istilah dalam pernyataan tiga memang ada di teks, sehingga terasa benar.",
+      "tulis": [
+       {
+        "teks": "✗ istilahnya ada → pernyataan benar",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal cara menjelaskannya ditukar, jadi harus dicek ke teks.",
+      "tulis": [
+       {
+        "teks": "✓ cek istilah DAN cara menjelaskannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek pendapat ke teks",
+    "narasi": "Jadi jawabannya: tepat, tepat, tidak tepat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menilai ketepatan penggunaan bahasa. Tipsnya, cek setiap pendapat dan setiap cara penjelasan satu per satu ke teks.",
+      "tulis": [
+       {
+        "teks": "Jawaban: T · T · TT",
+        "warna": "biru"
+       },
+       "Konsep: menilai penggunaan bahasa",
+       {
+        "teks": "Tips: cek istilah & caranya ke teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Evaluasi dan Apresiasi"
+}

@@ -1,0 +1,403 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-16",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 16,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Jumlah Sudut Segitiga",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan segitiga ABC berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 640 360\">\n<polygon id=\"segitiga\" points=\"226.6,58.7 70,330 550,330\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<text x=\"212\" y=\"44\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">A</text>\n<text x=\"32\" y=\"358\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">B</text>\n<text x=\"556\" y=\"358\" font-size=\"32\" font-weight=\"700\" fill=\"#111\">C</text>\n<g id=\"sudut-a\"><path d=\"M196.6,110.7 A60,60 0 0 0 272.6,97.3\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3\"/><text x=\"185\" y=\"176\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(2x + 30)°</text></g>\n<g id=\"sudut-b\"><path d=\"M130,330 A60,60 0 0 0 100,278\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"3\"/><text x=\"140\" y=\"306\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(3x − 15)°</text></g>\n<g id=\"sudut-c\"><path d=\"M480,330 A70,70 0 0 1 496.4,285\" fill=\"none\" stroke=\"#16A34A\" stroke-width=\"3\"/><text x=\"335\" y=\"310\" font-size=\"28\" font-weight=\"700\" fill=\"#111\">(x + 15)°</text></g>\n</svg>",
+    "lebar": 0.75
+   }
+  ],
+  "pertanyaan": "Nilai x yang tepat adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "55°"
+   },
+   {
+    "huruf": "B",
+    "teks": "40°"
+   },
+   {
+    "huruf": "C",
+    "teks": "25°"
+   },
+   {
+    "huruf": "D",
+    "teks": "10°"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bangunnya",
+    "langkah": "Pahami",
+    "ringkas": "Segitiga: jumlah sudut 180°",
+    "narasi": "Kita kenali dulu bangun pada soal.",
+    "butir": [
+     {
+      "narasi": "Ini segitiga A B C, dan ketiga sudutnya memuat x.",
+      "tanda": [
+       {
+        "kutip": "segitiga ABC",
+        "alat": "stabilo",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah ketiga sudut dalam sebuah segitiga selalu seratus delapan puluh derajat. Ini berlaku untuk segitiga apa pun.",
+      "tanda": [
+       {
+        "svg": "segitiga",
+        "alat": "stabilo",
+        "label": "JUMLAH SUDUT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "segitiga: jumlah 3 sudut = 180°",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung x",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan tiga sudut",
+    "narasi": "Kita susun persamaannya.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui dari gambar.",
+      "tanda": [
+       {
+        "svg": "sudut-a",
+        "alat": "sorot",
+        "label": "SUDUT A, B"
+       },
+       {
+        "svg": "sudut-b",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut A adalah dua x tambah tiga puluh, dan sudut B adalah tiga x kurang lima belas.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "∠A = 2x + 30 ; ∠B = 3x − 15",
+        "dari": [
+         {
+          "angka": "2x + 30",
+          "svg": "sudut-a"
+         },
+         {
+          "angka": "3x − 15",
+          "svg": "sudut-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2x + 30",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "3x − 15",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut C adalah x tambah lima belas.",
+      "tanda": [
+       {
+        "svg": "sudut-c",
+        "alat": "lingkar",
+        "label": "SUDUT C"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "∠C = x + 15",
+        "dari": [
+         {
+          "angka": "x + 15",
+          "svg": "sudut-c"
+         }
+        ],
+        "hasil": {
+         "angka": "x + 15",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: berapa nilai x?",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlah ketiga sudut dalam sebuah segitiga selalu seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "svg": "segitiga",
+        "alat": "stabilo",
+        "label": "JUMLAH SUDUT"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "teks": "∠A + ∠B + ∠C = 180°",
+        "gaya": "rumus",
+        "hasil": {
+         "angka": "180",
+         "id": "d4",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan ketiga sudut."
+     },
+     {
+      "narasi": "Dua x tambah tiga puluh, tiga x kurang lima belas, dan x tambah lima belas, jumlahnya seratus delapan puluh.",
+      "tulis": [
+       {
+        "label": "① Jumlahkan",
+        "teks": "(2x + 30) + (3x − 15) + (x + 15) = 180",
+        "dari": [
+         {
+          "angka": "2x + 30",
+          "hasil": "d1"
+         },
+         {
+          "angka": "3x − 15",
+          "hasil": "d2"
+         },
+         {
+          "angka": "x + 15",
+          "hasil": "d3"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: gabungkan suku sejenis. Dua x, tiga x, dan x menjadi enam x, dan angkanya menjadi tiga puluh.",
+      "tulis": [
+       {
+        "label": "② Gabung",
+        "teks": "6x + 30 = 180"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: pindahkan tiga puluh ke kanan menjadi minus tiga puluh."
+     },
+     {
+      "narasi": "Seratus delapan puluh kurang tiga puluh sama dengan seratus lima puluh.",
+      "tulis": [
+       {
+        "label": "③ Pindah",
+        "teks": "180 − 30 = 150",
+        "dari": [
+         {
+          "angka": "180",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "150",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: bagi enam. Seratus lima puluh dibagi enam sama dengan dua puluh lima.",
+      "tulis": [
+       {
+        "label": "④ Nilai x",
+        "teks": "150 : 6 = 25",
+        "dari": [
+         {
+          "angka": "150",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "25",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi x sama dengan dua puluh lima."
+     },
+     {
+      "narasi": "Cek: sudutnya delapan puluh, enam puluh, dan empat puluh derajat, jumlahnya seratus delapan puluh. Cocok.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = 25 → 80° + 60° + 40° = 180° ✓",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "25",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima puluh lima, muncul kalau jumlahnya dianggap tiga ratus enam puluh derajat."
+     },
+     {
+      "narasi": "Padahal jumlah sudut segitiga seratus delapan puluh derajat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dianggap jumlah 360°"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, empat puluh, adalah besar sudut C. Padahal yang ditanyakan nilai x.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "itu besar sudut, bukan x"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh lima, sesuai hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "150 : 6 = 25"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, sepuluh, muncul kalau jumlahnya dianggap sembilan puluh derajat."
+     },
+     {
+      "narasi": "Padahal sembilan puluh derajat adalah besar satu sudut siku-siku, bukan jumlah sudut segitiga.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "dianggap jumlah 90°"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang ditanya nilai x",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih besar salah satu sudut, bukan nilai x. Setelah dapat x, baca lagi apa yang ditanyakan soal.",
+      "tulis": [
+       {
+        "teks": "✗ besar sudut C = 40° → jawab 40",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ yang ditanya nilai x = 25",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jumlah sudut = 180°",
+    "narasi": "Jadi jawabannya C, dua puluh lima.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jumlah sudut dalam segitiga. Tipsnya, setelah dapat x, hitung ketiga sudut dan pastikan jumlahnya seratus delapan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · x = 25",
+        "warna": "biru"
+       },
+       "Konsep: jumlah sudut segitiga = 180°",
+       {
+        "teks": "Tips: cek ulang jumlahnya 180°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

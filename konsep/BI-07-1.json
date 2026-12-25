@@ -1,0 +1,220 @@
+{
+ "versi": "konsep-smp-0.2",
+ "jenis_video": "konsep",
+ "id": "K-BI-07-1",
+ "materi": "BI-07",
+ "mapel": "Bahasa Indonesia",
+ "nomor": 1,
+ "judul": "Memprediksi Peristiwa",
+ "sub": "ubah sebabnya, lihat akibatnya",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Memprediksi Peristiwa"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Prediksi harus berdasarkan isi teks, bukan tebakan bebas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Teks"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Setiap sore, Nenek Ijah menyiram kebun cabainya. Suatu hari, pompa airnya rusak. Tanaman cabai pun layu sehingga nenek tidak bisa berjualan di pasar. Dimas, cucunya, lalu membawa pompa itu ke bengkel."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pertanyaan: Apa yang terjadi jika pompa air tidak rusak?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Prediksi",
+    "langkah": "Mulai",
+    "ringkas": "Ubah satu, lihat sisanya",
+    "narasi": "Bagaimana kalau pompanya tidak rusak? Ceritanya jadi berbeda.",
+    "butir": [
+     {
+      "jeda": 2,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "konsep",
+    "judul": "Konsep",
+    "langkah": "Konsep",
+    "ringkas": "Seperti deretan kartu",
+    "narasi": "Peristiwa itu saling terhubung.",
+    "butir": [
+     {
+      "narasi": "Pompa rusak, cabai layu, nenek tidak berjualan. Ini rantai kejadiannya.",
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Pompa rusak",
+        "Cabai layu",
+        "Nenek tidak berjualan"
+       ],
+       "panah": [
+        "akibatnya",
+        "sehingga"
+       ],
+       "tanpaNomor": true
+      }
+     },
+     {
+      "narasi": "Kalau kartu pertama diubah, kartu di belakangnya ikut berubah.",
+      "tulis": [
+       {
+        "teks": "sebab berubah → akibat berubah",
+        "warna": "biru"
+       }
+      ],
+      "gerak": {
+       "bentuk": "alur",
+       "kartu": [
+        "Pompa rusak",
+        "Cabai layu",
+        "Nenek tidak berjualan"
+       ],
+       "coret": [
+        0,
+        1,
+        2
+       ],
+       "ganti": {
+        "0": "Pompa baik",
+        "1": "Cabai segar",
+        "2": "Nenek berjualan"
+       },
+       "tanpaNomor": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "contoh",
+    "judul": "Contoh",
+    "langkah": "Contoh",
+    "ringkas": "Jika pompa tidak rusak",
+    "narasi": "Sekarang kita jawab.",
+    "butir": [
+     {
+      "narasi": "Sebab yang diubah adalah pompa rusak.",
+      "tanda": [
+       {
+        "kutip": "pompa airnya rusak",
+        "alat": "lingkar",
+        "label": "DIUBAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pompa rusak → baik",
+        "label": "Diubah"
+       }
+      ]
+     },
+     {
+      "narasi": "Akibatnya cabai layu dan nenek tidak berjualan. Keduanya tidak akan terjadi.",
+      "tanda": [
+       {
+        "kutip": "Tanaman cabai pun layu",
+        "alat": "stabilo",
+        "label": "IKUT"
+       },
+       {
+        "kutip": "nenek tidak bisa berjualan",
+        "alat": "stabilo",
+        "label": "IKUT"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cabai tidak layu",
+        "label": "Ikut"
+       },
+       {
+        "teks": "nenek bisa berjualan",
+        "label": "Jadi",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Tapi kebiasaan nenek menyiram setiap sore sudah ada sejak awal. Itu tidak ikut berubah.",
+      "tanda": [
+       {
+        "kutip": "Setiap sore, Nenek Ijah menyiram",
+        "alat": "garis",
+        "label": "TETAP"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "menyiram tiap sore: tetap",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan mengarang",
+    "narasi": "Ada dua jebakan yang sering muncul.",
+    "butir": [
+     {
+      "narasi": "Pertama, menambah cerita sendiri. Nenek menjadi pengusaha cabai terkaya. Tidak ada dasarnya di teks.",
+      "tulis": [
+       {
+        "teks": "✗ nenek jadi pengusaha kaya",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, menganggap semuanya berubah. Dimas tetap cucu nenek. Yang berubah hanya yang bergantung pada pompa.",
+      "tulis": [
+       {
+        "teks": "✗ semua peristiwa berubah",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "ingat",
+    "judul": "Ingat",
+    "langkah": "Ingat",
+    "ringkas": "Hanya yang bergantung",
+    "narasi": "Ingat ya.",
+    "butir": [
+     {
+      "narasi": "Temukan sebab yang diubah, lalu ikuti akibatnya saja. Yang lain tetap.",
+      "tulis": [
+       {
+        "teks": "ikuti rantai akibatnya",
+        "warna": "biru"
+       },
+       {
+        "teks": "harus ada dasarnya di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

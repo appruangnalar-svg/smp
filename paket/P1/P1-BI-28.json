@@ -78,7 +78,7 @@
   "opsi": [
    {
     "huruf": "A",
-    "teks": "Kue kacang hanya enak dimakan pada hari Natal."
+    "teks": "Kue kacang lebih enak jika dimakan bersama keluarga sendiri."
    },
    {
     "huruf": "B",
@@ -86,11 +86,11 @@
    },
    {
     "huruf": "C",
-    "teks": "Setiap keluarga wajib membagikan kue kepada semua tetangga."
+    "teks": "Kue Natal sebaiknya dibagikan kepada tetangga yang ikut merayakan."
    },
    {
     "huruf": "D",
-    "teks": "Tetangga yang tidak merayakan Natal pasti menolak kue pemberian."
+    "teks": "Tetangga yang tidak merayakan Natal biasanya menolak kue pemberian."
    }
   ]
  },
@@ -160,7 +160,7 @@
     "narasi": "Kita cek keempat opsi.",
     "butir": [
      {
-      "narasi": "Opsi A, kue kacang hanya enak saat Natal. Hal ini tidak dibicarakan di cerita.",
+      "narasi": "Opsi A, kue kacang lebih enak dimakan bersama keluarga sendiri. Hal ini tidak dibicarakan di cerita.",
       "tanda": [
        {
         "opsi": "A",
@@ -180,17 +180,20 @@
       ]
      },
      {
-      "narasi": "Opsi C memakai kata wajib. Mama hanya berbagi, dan tidak ada aturan keharusan.",
+      "narasi": "Opsi C, kue dibagikan kepada tetangga yang ikut merayakan."
+     },
+     {
+      "narasi": "Ini bertentangan, karena Pak Rahman tidak merayakan Natal, tetapi ia juga diberi kue.",
       "tanda": [
        {
         "opsi": "C",
         "benar": false,
-        "catatan": "terlalu mutlak"
+        "catatan": "Pak Rahman juga diberi"
        }
       ]
      },
      {
-      "narasi": "Opsi D, tetangga pasti menolak. Ini justru pikiran Kezia sebelumnya, dan bertentangan dengan sikap Pak Rahman.",
+      "narasi": "Opsi D, tetangga yang tidak merayakan biasanya menolak. Ini justru pikiran Kezia sebelumnya, dan bertentangan dengan sikap Pak Rahman.",
       "tanda": [
        {
         "opsi": "D",

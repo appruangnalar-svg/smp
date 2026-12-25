@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-MTK-06",
  "paket": 2,
  "mapel": "Matematika",
@@ -127,7 +127,7 @@
         "label": "BENTUK SAMA"
        },
        {
-        "kutip": "2a²b",
+        "kutip": "+ 2a²b",
         "alat": "stabilo",
         "label": "BENTUK SAMA"
        }
@@ -169,7 +169,10 @@
       ]
      },
      {
-      "narasi": "Pada minus tiga a b kuadrat, yang berpangkat dua adalah b. Pada dua a kuadrat b, yang berpangkat dua adalah a.",
+      "narasi": "Pada minus tiga a b kuadrat, yang berpangkat dua adalah b.",
+      "tulis": [
+       "−3ab² → a¹, b²"
+      ],
       "tanda": [
        {
         "kutip": "− 3ab²",
@@ -177,13 +180,15 @@
         "label": "PANGKAT DUA: B"
        },
        {
-        "kutip": "2a²b",
+        "kutip": "+ 2a²b",
         "alat": "stabilo",
         "label": "PANGKAT DUA: A"
        }
-      ],
+      ]
+     },
+     {
+      "narasi": "Pada dua a kuadrat b, yang berpangkat dua adalah a.",
       "tulis": [
-       "−3ab² → a¹, b²",
        "2a²b → a², b¹",
        {
         "teks": "pangkatnya beda → tidak sejenis",
@@ -232,7 +237,7 @@
         "warna": "merah"
        },
        {
-        "kutip": "4ab",
+        "kutip": "+ 4ab",
         "alat": "stabilo",
         "label": "ADA VARIABEL"
        }

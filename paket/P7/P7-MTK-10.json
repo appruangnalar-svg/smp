@@ -1,0 +1,324 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P7-MTK-10",
+ "paket": 7,
+ "mapel": "Matematika",
+ "nomor": 10,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Penyelesaian Persamaan pada Garis Bilangan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan persamaan berikut, dengan x bilangan bulat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 110' font-family='Arial, Helvetica, sans-serif' font-size='48' text-anchor='middle' fill='#111'><g id='ruas-kiri'><text id='suku-2x' x='290' y='75'>2x</text><text x='370' y='75'>+</text><text id='suku-5' x='445' y='75'>5</text></g><text id='tanda-sama' x='530' y='75'>=</text><text id='angka-min1' x='625' y='75'>−1</text></svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Garis bilangan yang menunjukkan penyelesaian persamaan tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='24' text-anchor='middle' fill='#111'><g id='garis-a'><path d='M50 50H850M90 40V60M150 40V60M210 40V60M270 40V60M330 40V60M390 40V60M450 40V60M510 40V60M570 40V60M630 40V60M690 40V60M750 40V60M810 40V60' stroke='#111' stroke-width='3'/><path d='M36 50L56 41V59ZM864 50L844 41V59Z'/><text x='90' y='104'>−6</text><text x='150' y='104'>−5</text><text x='210' y='104'>−4</text><text x='270' y='104'>−3</text><text x='330' y='104'>−2</text><text x='390' y='104'>−1</text><text x='450' y='104'>0</text><text x='510' y='104'>1</text><text x='570' y='104'>2</text><text x='630' y='104'>3</text><text x='690' y='104'>4</text><text x='750' y='104'>5</text><text x='810' y='104'>6</text></g><circle id='titik-a' cx='630' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='24' text-anchor='middle' fill='#111'><g id='garis-b'><path d='M50 50H850M90 40V60M150 40V60M210 40V60M270 40V60M330 40V60M390 40V60M450 40V60M510 40V60M570 40V60M630 40V60M690 40V60M750 40V60M810 40V60' stroke='#111' stroke-width='3'/><path d='M36 50L56 41V59ZM864 50L844 41V59Z'/><text x='90' y='104'>−6</text><text x='150' y='104'>−5</text><text x='210' y='104'>−4</text><text x='270' y='104'>−3</text><text x='330' y='104'>−2</text><text x='390' y='104'>−1</text><text x='450' y='104'>0</text><text x='510' y='104'>1</text><text x='570' y='104'>2</text><text x='630' y='104'>3</text><text x='690' y='104'>4</text><text x='750' y='104'>5</text><text x='810' y='104'>6</text></g><circle id='titik-b' cx='270' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='24' text-anchor='middle' fill='#111'><g id='garis-c'><path d='M50 50H850M90 40V60M150 40V60M210 40V60M270 40V60M330 40V60M390 40V60M450 40V60M510 40V60M570 40V60M630 40V60M690 40V60M750 40V60M810 40V60' stroke='#111' stroke-width='3'/><path d='M36 50L56 41V59ZM864 50L844 41V59Z'/><text x='90' y='104'>−6</text><text x='150' y='104'>−5</text><text x='210' y='104'>−4</text><text x='270' y='104'>−3</text><text x='330' y='104'>−2</text><text x='390' y='104'>−1</text><text x='450' y='104'>0</text><text x='510' y='104'>1</text><text x='570' y='104'>2</text><text x='630' y='104'>3</text><text x='690' y='104'>4</text><text x='750' y='104'>5</text><text x='810' y='104'>6</text></g><circle id='titik-c' cx='90' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 130' font-family='Arial, Helvetica, sans-serif' font-size='24' text-anchor='middle' fill='#111'><g id='garis-d'><path d='M50 50H850M90 40V60M150 40V60M210 40V60M270 40V60M330 40V60M390 40V60M450 40V60M510 40V60M570 40V60M630 40V60M690 40V60M750 40V60M810 40V60' stroke='#111' stroke-width='3'/><path d='M36 50L56 41V59ZM864 50L844 41V59Z'/><text x='90' y='104'>−6</text><text x='150' y='104'>−5</text><text x='210' y='104'>−4</text><text x='270' y='104'>−3</text><text x='330' y='104'>−2</text><text x='390' y='104'>−1</text><text x='450' y='104'>0</text><text x='510' y='104'>1</text><text x='570' y='104'>2</text><text x='630' y='104'>3</text><text x='690' y='104'>4</text><text x='750' y='104'>5</text><text x='810' y='104'>6</text></g><circle id='titik-d' cx='570' cy='50' r='13' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='5'/></svg>"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Cari x, lalu letakkan",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Ada persamaan linear satu variabel. Persamaan ini berbentuk dua x ditambah lima sama dengan minus satu.",
+      "tanda": [
+       {
+        "svg": "ruas-kiri",
+        "alat": "sorot",
+        "label": "RUAS KIRI"
+       },
+       {
+        "svg": "angka-min1",
+        "alat": "sorot",
+        "label": "RUAS KANAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita diminta mencari nilai x lebih dulu. Setelah itu kita letakkan nilai x itu pada garis bilangan.",
+      "tulis": [
+       "titik pada garis = nilai x"
+      ]
+     },
+     {
+      "narasi": "Pada garis bilangan, bilangan negatif ada di sebelah kiri nol. Bilangan positif ada di sebelah kanan nol."
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Selesaikan persamaan",
+    "langkah": "Hitung",
+    "ringkas": "Pindahkan, lalu bagi",
+    "narasi": "Kita cari dulu nilai x.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui dari soal.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "2x + 5 = −1",
+        "dari": [
+         {
+          "angka": "2",
+          "svg": "suku-2x"
+         },
+         {
+          "angka": "5",
+          "svg": "suku-5"
+         },
+         {
+          "angka": "−1",
+          "svg": "angka-min1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "−1",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah nilai x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, kurangi kedua ruas dengan lima. Ruas kiri tersisa dua x, ruas kanan menjadi minus enam.",
+      "tulis": [
+       {
+        "label": "① Kurangi",
+        "teks": "2x = −1 − 5 = −6",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d1"
+         },
+         {
+          "angka": "−1",
+          "hasil": "d3"
+         },
+         {
+          "angka": "5",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "−6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, bagi kedua ruas dengan dua. Hasilnya minus tiga.",
+      "tulis": [
+       {
+        "label": "② Bagi",
+        "teks": "x = −6 ÷ 2 = −3",
+        "dari": [
+         {
+          "angka": "−6",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "−3",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi nilai x adalah minus tiga. Titiknya harus di sebelah kiri nol.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "x = −3",
+        "dari": [
+         {
+          "angka": "−3",
+          "hasil": "h2"
+         }
+        ],
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek letak titik",
+    "narasi": "Kita cari titik di minus tiga.",
+    "butir": [
+     {
+      "narasi": "Opsi A, titiknya di sebelah kanan nol, yaitu di angka tiga. Padahal nilai x negatif, jadi letaknya salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Di kanan nol"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, titiknya di minus tiga. Ini sama dengan nilai x hasil perhitungan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Tepat di minus tiga"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, titiknya di minus enam. Ini muncul kalau lupa membagi dengan dua.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Lupa membagi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, titiknya di angka dua. Ini muncul kalau lima dipindah ruas tanpa mengubah tandanya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Salah pindah ruas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tanda saat pindah ruas",
+    "narasi": "Jebakan terbesar ada pada tanda saat memindahkan bilangan.",
+    "butir": [
+     {
+      "narasi": "Bilangan lima ada di ruas kiri dan bertanda tambah. Salah jika dipindah ke kanan tetap bertanda tambah.",
+      "tulis": [
+       {
+        "teks": "✗ 2x = −1 + 5 = 4",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, saat pindah ruas tanda berubah. Tambah lima menjadi kurang lima di ruas kanan.",
+      "tulis": [
+       {
+        "teks": "✓ 2x = −1 − 5 = −6",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Titik di minus tiga",
+    "narasi": "Jadi jawabannya B, titik di minus tiga.",
+    "butir": [
+     {
+      "narasi": "Konsepnya persamaan linear satu variabel. Tipsnya, cari nilai x lebih dulu, lalu letakkan titiknya pada garis bilangan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · titik di −3",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "−3",
+          "svg": "titik-b"
+         }
+        ]
+       },
+       "Konsep: persamaan linear satu variabel",
+       {
+        "teks": "Tips: cari x dulu, lalu letakkan titik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

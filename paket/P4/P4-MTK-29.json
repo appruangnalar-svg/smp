@@ -1,0 +1,587 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-MTK-29",
+ "paket": 4,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Perwakilan Lomba Dina",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Perwakilan Lomba Dina"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dina bersekolah di sebuah SMP di Lampung. Kelasnya diminta mengirim satu perwakilan untuk lomba cerdas cermat. Para pendaftar dikelompokkan menurut bidang dan jenis kelamin. Banyak pendaftar tercatat pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 560 240\"><g id=\"tabel-wakil\"><rect x=\"20\" y=\"20\" width=\"520\" height=\"194\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><rect x=\"20\" y=\"20\" width=\"520\" height=\"50\" fill=\"#FDE68A\"/><text x=\"120\" y=\"53\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Bidang</text><text x=\"340\" y=\"53\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Putra</text><text x=\"470\" y=\"53\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Putri</text><g id=\"baris-mat\"><rect x=\"20\" y=\"70\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"120\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Matematika</text><text id=\"sel-mat-putra\" x=\"340\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text><g id=\"sel-mat-putri\"><rect x=\"410\" y=\"70\" width=\"120\" height=\"48\" fill=\"none\"/><text x=\"470\" y=\"102\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></g></g><g id=\"baris-ipa\"><rect x=\"20\" y=\"118\" width=\"520\" height=\"48\" fill=\"#fff\"/><text x=\"120\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">IPA</text><text id=\"sel-ipa-putra\" x=\"340\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">6</text><g id=\"sel-ipa-putri\"><rect x=\"410\" y=\"118\" width=\"120\" height=\"48\" fill=\"none\"/><text x=\"470\" y=\"150\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></g></g><g id=\"baris-bahasa\"><rect x=\"20\" y=\"166\" width=\"520\" height=\"48\" fill=\"#F8FAFC\"/><text x=\"120\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">Bahasa</text><text id=\"sel-bahasa-putra\" x=\"340\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><g id=\"sel-bahasa-putri\"><rect x=\"410\" y=\"166\" width=\"120\" height=\"48\" fill=\"none\"/><text x=\"470\" y=\"198\" font-size=\"26\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></g></g></g></svg>",
+    "lebar": 0.65
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Wali kelas akan memilih satu pendaftar secara acak sebagai perwakilan. Setiap pendaftar memiliki peluang yang sama untuk terpilih."
+   }
+  ],
+  "pertanyaan": "Berapakah peluang yang terpilih adalah siswa putri yang mendaftar bidang Matematika atau IPA?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">10</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">9</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">17</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">19</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">17</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">30</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Putri dan bidang tertentu",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Pendaftar dipilih secara acak. Jadi setiap pendaftar punya peluang yang sama.",
+      "tanda": [
+       {
+        "kutip": "memilih satu pendaftar secara acak",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ],
+      "tulis": [
+       "dipilih acak → peluang sama"
+      ]
+     },
+     {
+      "narasi": "Data pendaftar ada di tabel, dibagi menurut bidang dan jenis kelamin.",
+      "tanda": [
+       {
+        "svg": "tabel-wakil",
+        "alat": "sorot",
+        "label": "DATA"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang dicari harus memenuhi dua syarat sekaligus: putri, dan bidangnya Matematika atau IPA.",
+      "tanda": [
+       {
+        "kutip": "siswa putri yang mendaftar bidang Matematika atau IPA",
+        "alat": "stabilo",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       "dicari: putri DAN (Matematika atau IPA)"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung semua pendaftar",
+    "langkah": "Hitung",
+    "ringkas": "Putra + putri = semua",
+    "narasi": "Pertama, kita cari banyak semua pendaftar.",
+    "butir": [
+     {
+      "narasi": "Putra yang mendaftar: empat, enam, dan tiga.",
+      "tanda": [
+       {
+        "svg": "sel-mat-putra",
+        "alat": "sorot",
+        "label": "PUTRA"
+       },
+       {
+        "svg": "sel-ipa-putra",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sel-bahasa-putra",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "putra: 4 ; 6 ; 3",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "sel-mat-putra"
+         },
+         {
+          "angka": "6",
+          "svg": "sel-ipa-putra"
+         },
+         {
+          "angka": "3",
+          "svg": "sel-bahasa-putra"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "3",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Putri yang mendaftar: lima, empat, dan delapan.",
+      "tanda": [
+       {
+        "svg": "sel-mat-putri",
+        "alat": "sorot",
+        "label": "PUTRI"
+       },
+       {
+        "svg": "sel-ipa-putri",
+        "alat": "sorot"
+       },
+       {
+        "svg": "sel-bahasa-putri",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "putri: 5 ; 4 ; 8",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "sel-mat-putri"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-ipa-putri"
+         },
+         {
+          "angka": "8",
+          "svg": "sel-bahasa-putri"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: banyak semua pendaftar.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "semua pendaftar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan putra. Empat tambah enam tambah tiga, hasilnya tiga belas.",
+      "tulis": [
+       {
+        "label": "① Putra",
+        "teks": "4 + 6 + 3 = 13",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         },
+         {
+          "angka": "3",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "13",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan putri. Lima tambah empat tambah delapan, hasilnya tujuh belas.",
+      "tulis": [
+       {
+        "label": "② Putri",
+        "teks": "5 + 4 + 8 = 17",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d4"
+         },
+         {
+          "angka": "4",
+          "hasil": "d5"
+         },
+         {
+          "angka": "8",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "17",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan putra dan putri. Tiga belas tambah tujuh belas, hasilnya tiga puluh.",
+      "tulis": [
+       {
+        "label": "③ Semua",
+        "teks": "13 + 17 = 30",
+        "dari": [
+         {
+          "angka": "13",
+          "hasil": "h1"
+         },
+         {
+          "angka": "17",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi semua pendaftar ada tiga puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "semua pendaftar = 30",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung peluangnya",
+    "langkah": "Hitung",
+    "ringkas": "Kejadian : semua pendaftar",
+    "narasi": "Sekarang kita hitung peluang yang diminta.",
+    "butir": [
+     {
+      "narasi": "Kita ambil putri bidang Matematika dan putri bidang IPA. Banyaknya lima dan empat.",
+      "tanda": [
+       {
+        "svg": "sel-mat-putri",
+        "alat": "sorot",
+        "label": "PUTRI MTK"
+       },
+       {
+        "svg": "sel-ipa-putri",
+        "alat": "sorot",
+        "label": "PUTRI IPA"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "putri Mat = 5 ; putri IPA = 4",
+        "dari": [
+         {
+          "angka": "5",
+          "svg": "sel-mat-putri"
+         },
+         {
+          "angka": "4",
+          "svg": "sel-ipa-putri"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Semua pendaftar ada tiga puluh, dari hitungan tadi.",
+      "tulis": [
+       {
+        "teks": "semua = 30",
+        "hasil": {
+         "angka": "30",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang yang terpilih putri bidang Matematika atau IPA.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "peluang = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya: peluang sama dengan banyak kejadian dibagi banyak semua kemungkinan.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "peluang = banyak kejadian : banyak semua"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: banyak kejadian. Lima tambah empat, sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "① Kejadian",
+        "teks": "5 + 4 = 9",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ganti ke rumus. Sembilan dibagi tiga puluh, disederhanakan menjadi tiga per sepuluh.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "9 : 30 = 3/10",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "3/10",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluangnya tiga per sepuluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "peluang = 3/10",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3/10",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga per sepuluh, sesuai hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "9/30 = 3/10"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sembilan per tujuh belas, muncul kalau pembaginya hanya jumlah putri, yaitu tujuh belas."
+     },
+     {
+      "narasi": "Padahal yang dipilih dari semua pendaftar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "dibagi jumlah putri"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, sembilan belas per tiga puluh, muncul kalau putra ikut dihitung pada bidang Matematika dan IPA.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "putra ikut dihitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tujuh belas per tiga puluh, muncul kalau semua putri dihitung. Bidang Bahasa ikut terhitung padahal tidak diminta.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "putri bidang Bahasa ikut"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Penuhi dua syarat sekaligus",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, hanya memakai satu syarat atau membagi dengan jumlah kelompok tertentu.",
+      "tulis": [
+       {
+        "teks": "✗ hanya putri, atau hanya bidangnya",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Padahal kejadian harus memenuhi kedua syarat, dan pembaginya selalu seluruh pendaftar.",
+      "tulis": [
+       {
+        "teks": "✓ putri DAN bidang cocok; bagi total 30",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Peluang = 3/10",
+    "narasi": "Jadi jawabannya A, tiga per sepuluh.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang kejadian sederhana. Tipsnya, cari sel tabel yang memenuhi semua syarat, jumlahkan, lalu bagi dengan seluruh pendaftar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 3/10",
+        "warna": "biru"
+       },
+       "Konsep: peluang = banyak kejadian : seluruh pendaftar",
+       {
+        "teks": "Tips: pembagi selalu total semua data",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

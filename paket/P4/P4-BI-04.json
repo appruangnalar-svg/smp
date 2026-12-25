@@ -1,0 +1,235 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-04",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 4,
+ "subelemen": "Mengidentifikasi informasi penting yang tersurat",
+ "level": "Pemahaman Tekstual",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Membuat Tempe Sederhana",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "MEMBUAT TEMPE SEDERHANA"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Tempe adalah makanan khas Indonesia yang dibuat dari kedelai. Kedelai difermentasi dengan ragi tempe sehingga tumbuh kapang putih yang merekatkan biji-bijinya. Tempe mengandung protein nabati dan harganya terjangkau. Tempe dapat dibuat sendiri di rumah dengan peralatan sederhana. Proses pembuatannya memerlukan kesabaran, tetapi hasilnya dapat langsung diolah menjadi berbagai lauk."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Alat dan bahan: 1. Kedelai kering sebanyak 500 gram; 2. Ragi tempe; 3. Panci; 4. Saringan; 5. Daun pisang atau kantong plastik; 6. Tusuk gigi."
+   },
+   {
+    "tipe": "judul",
+    "teks": "LANGKAH MEMBUAT TEMPE"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "1. REBUS KEDELAI. Gunakan panci yang bersih. Cuci kedelai sampai bersih, lalu rebus selama 30 menit. Setelah itu, rendam kedelai dalam air rebusan selama semalam."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "2. KUPAS KULIT. Kupas kulit ari kedelai dengan tangan agar ragi mudah menempel pada biji. Kulit ari adalah lapisan tipis yang membungkus biji kedelai."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "3. TIRISKAN. Rebus kembali kedelai selama 30 menit, lalu tiriskan dengan saringan sampai dingin dan tidak terlalu basah."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "4. TABURI RAGI. Taburkan ragi tempe pada kedelai yang sudah dingin, lalu aduk sampai merata. Ragi yang menempel merata membuat kapang tumbuh merata."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "5. BUNGKUS. Masukkan kedelai ke dalam daun pisang atau kantong plastik, lalu padatkan. Lubangi bungkus dengan tusuk gigi agar udara dapat masuk dan kapang dapat tumbuh."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "6. FERMENTASI. Simpan bungkusan di tempat hangat selama 1 sampai 2 hari. Tempe sudah jadi jika seluruh biji tertutup kapang putih dan terasa padat."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox='0 0 900 520' xmlns='http://www.w3.org/2000/svg' font-family='Arial, Helvetica, sans-serif'><g id='langkah-1'><rect x='20' y='20' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='95' r='36' fill='#2e7d32'/><text x='75' y='108' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>1</text><text x='130' y='85' font-size='30' font-weight='bold' fill='#1b3d1d'>REBUS</text><text x='130' y='125' font-size='26' fill='#1b3d1d'>Rebus 30 menit</text></g><g id='langkah-2'><rect x='460' y='20' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='95' r='36' fill='#2e7d32'/><text x='515' y='108' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>2</text><text x='570' y='85' font-size='30' font-weight='bold' fill='#1b3d1d'>KUPAS</text><text x='570' y='125' font-size='26' fill='#1b3d1d'>Buang kulit ari</text></g><g id='langkah-3'><rect x='20' y='190' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='265' r='36' fill='#2e7d32'/><text x='75' y='278' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>3</text><text x='130' y='255' font-size='30' font-weight='bold' fill='#1b3d1d'>TIRISKAN</text><text x='130' y='295' font-size='26' fill='#1b3d1d'>Rebus lagi, tiriskan</text></g><g id='langkah-4'><rect x='460' y='190' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='265' r='36' fill='#2e7d32'/><text x='515' y='278' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>4</text><text x='570' y='255' font-size='30' font-weight='bold' fill='#1b3d1d'>RAGI</text><text x='570' y='295' font-size='26' fill='#1b3d1d'>Taburkan, aduk rata</text></g><g id='langkah-5'><rect x='20' y='360' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='75' cy='435' r='36' fill='#2e7d32'/><text x='75' y='448' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>5</text><text x='130' y='425' font-size='30' font-weight='bold' fill='#1b3d1d'>BUNGKUS</text><text x='130' y='465' font-size='26' fill='#1b3d1d'>Lubangi bungkusnya</text></g><g id='langkah-6'><rect x='460' y='360' width='420' height='150' rx='16' fill='#eaf6ea' stroke='#2e7d32' stroke-width='3'/><circle cx='515' cy='435' r='36' fill='#2e7d32'/><text x='515' y='448' text-anchor='middle' font-size='38' font-weight='bold' fill='#ffffff'>6</text><text x='570' y='425' font-size='30' font-weight='bold' fill='#1b3d1d'>FERMENTASI</text><text x='570' y='465' font-size='26' fill='#1b3d1d'>Simpan 1-2 hari</text></g></svg>",
+    "lebar": 0.8
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Keterangan: Fermentasi adalah proses perubahan bahan makanan oleh mikroorganisme, misalnya kapang."
+   }
+  ],
+  "pertanyaan": "Apa saja alat dan bahan yang dibutuhkan untuk membuat tempe berdasarkan isi teks tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kedelai kering."
+   },
+   {
+    "huruf": "B",
+    "teks": "Ragi tempe."
+   },
+   {
+    "huruf": "C",
+    "teks": "Garam dapur."
+   },
+   {
+    "huruf": "D",
+    "teks": "Daun pisang atau kantong plastik."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu teks dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari daftar bahan",
+    "langkah": "Pahami",
+    "ringkas": "Alat dan bahan",
+    "narasi": "Kita cari daftar alat dan bahan di teks.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah alat dan bahan yang dibutuhkan untuk membuat tempe.",
+      "tanda": [
+       {
+        "kutip": "alat dan bahan yang dibutuhkan untuk membuat tempe",
+        "alat": "lingkar",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Daftarnya tertulis jelas di bagian alat dan bahan. Ada kedelai kering, ragi tempe, dan daun pisang atau kantong plastik.",
+      "tanda": [
+       {
+        "kutip": "1. Kedelai kering sebanyak 500 gram; 2. Ragi tempe; 3. Panci; 4. Saringan; 5. Daun pisang atau kantong plastik; 6. Tusuk gigi.",
+        "alat": "stabilo",
+        "label": "DAFTAR BAHAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "bahan: kedelai, ragi, daun pisang/plastik",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Tertulis di daftar?",
+    "narasi": "Kita cek keempat opsi dengan daftar di teks.",
+    "butir": [
+     {
+      "narasi": "Opsi A, kedelai kering. Tertulis di daftar dan menjadi bahan utama tempe.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "ada di daftar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, ragi tempe. Juga tertulis di daftar, dan dipakai untuk menumbuhkan kapang.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "ada di daftar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, garam dapur. Garam tidak disebut di bagian mana pun dalam teks, jadi tidak ada dasarnya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "tidak ada di teks"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, daun pisang atau kantong plastik. Tertulis di daftar dan dipakai untuk membungkus kedelai.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "ada di daftar"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Masuk akal belum tentu tertulis",
+    "narasi": "Ini jebakan di soal ini.",
+    "butir": [
+     {
+      "narasi": "Garam sering dipakai di dapur, jadi opsi C terasa wajar. Tapi soal meminta jawaban berdasarkan isi teks.",
+      "tulis": [
+       {
+        "teks": "✗ biasa dipakai → pasti benar",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cocokkan dengan daftar di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cocokkan dengan daftar",
+    "narasi": "Jadi jawabannya opsi A, opsi B, dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya informasi tersurat. Tipsnya, cari bagian teks yang sesuai pertanyaan, lalu cocokkan satu per satu dengan opsi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, dan D",
+        "warna": "biru"
+       },
+       "Konsep: informasi tersurat",
+       {
+        "teks": "Tips: cocokkan opsi dengan daftar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Tekstual"
+}

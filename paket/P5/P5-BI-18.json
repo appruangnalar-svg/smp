@@ -1,0 +1,361 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "paket": 5,
+ "mapel": "Bahasa Indonesia",
+ "id": "P5-BI-18",
+ "nomor": 18,
+ "elemen": "Evaluasi dan Apresiasi",
+ "subelemen": "Merefleksikan peristiwa dari teks dalam kehidupan sehari-hari",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Sebelum Subuh Berakhir",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sebelum Subuh Berakhir"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Subuh itu aku berdiri di pematang sawah yang baru dipanen di Pamekasan. Di depanku, Bapak melatih sepasang sapi kerapannya, Jala dan Jali. Kang Sahri, sang joki, berdiri di atas kaleles, alat dari kayu yang ditarik kedua sapi itu. Debu mengepul di belakang mereka, dan tanah bergetar pelan di bawah kakiku."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku cemberut. Teman-temanku sedang bermain bola di lapangan desa, sedangkan aku disuruh merawat sapi. \"Sapi itu bisa merasakan hati kita,\" kata Bapak sambil mengusap punggung Jala. Menurutku, itu hanya alasan agar aku tidak ikut bermain. Bapak memang tidak pernah membentakku. Ia hanya menepuk bahuku, lalu menunggu."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Dengan malas, aku memberi pakan, mengelap tanduk, dan menyiram kaki kedua sapi. Air dari ember terasa dingin di sela jariku. Namun, ketika Jali mendengus dan menjilat tanganku, kesalku perlahan hilang. Aku tertawa kecil. Ternyata sapi itu mengenaliku. Dari kejauhan, Bapak memperhatikan kami dan tersenyum tipis."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menjelang magrib, angin membawa bau jerami dan asap tungku dari dapur Ibu. Bapak memeriksa tali sapi satu per satu. \"Sabtu depan ada karapan di kecamatan,\" katanya. \"Kalau kamu mau, kamu boleh menuntun Jala dan Jali masuk arena.\" Dadaku berdebar kencang, antara takut dan bangga. Aku membayangkan bunyi saronen yang mengiringi mereka. \"Mau, Pak,\" jawabku mantap. Malam itu, aku justru tidak sabar menunggu subuh."
+   }
+  ],
+  "pertanyaan": "Pelajaran dari sikap tokoh aku yang dapat diterapkan dalam kehidupan sehari-hari adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Pekerjaan yang tidak kita sukai sebaiknya ditinggalkan agar waktu bermain kita tidak berkurang."
+   },
+   {
+    "huruf": "B",
+    "teks": "Tugas yang terasa berat dapat menjadi menyenangkan jika dikerjakan dengan sungguh-sungguh."
+   },
+   {
+    "huruf": "C",
+    "teks": "Merawat hewan peliharaan lebih baik diserahkan kepada orang lain agar kita tidak kesal."
+   },
+   {
+    "huruf": "D",
+    "teks": "Nasihat orang tua hanya perlu dituruti jika kita sudah setuju dengan alasannya."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 18",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca cerpennya baik-baik dulu.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari pelajarannya",
+    "langkah": "Pahami",
+    "ringkas": "Sikap tokoh, lalu pelajaran",
+    "narasi": "Soal ini meminta kita menarik pelajaran dari cerita untuk kehidupan sehari-hari.",
+    "butir": [
+     {
+      "narasi": "Kita lihat dulu sikap tokoh aku. Awalnya ia kesal, tetapi tetap mengerjakan tugas merawat sapi.",
+      "tanda": [
+       {
+        "kutip": "Aku cemberut.",
+        "alat": "stabilo",
+        "label": "AWAL"
+       },
+       {
+        "kutip": "Dengan malas, aku memberi pakan, mengelap tanduk, dan menyiram kaki kedua sapi.",
+        "alat": "stabilo",
+        "label": "TETAP DIKERJAKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah dikerjakan, kesalnya hilang dan ia menjadi senang. Itulah inti pelajaran yang akan kita cocokkan dengan opsi.",
+      "tanda": [
+       {
+        "kutip": "kesalku perlahan hilang",
+        "alat": "stabilo",
+        "label": "PERUBAHAN"
+       },
+       {
+        "kutip": "Malam itu, aku justru tidak sabar menunggu subuh.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ],
+      "tulis": [
+       "Inti: tugas berat → dikerjakan → menyenangkan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Berlawanan dengan cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi A: apakah pekerjaan yang tidak disukai sebaiknya ditinggalkan?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tokoh aku tidak meninggalkan tugasnya. Ia justru mengerjakannya, dan akhirnya senang. Opsi ini berlawanan dengan cerita.",
+      "tanda": [
+       {
+        "kutip": "Dengan malas, aku memberi pakan",
+        "alat": "stabilo",
+        "label": "TETAP DIKERJAKAN"
+       }
+      ],
+      "tulis": [
+       "tokoh aku tidak meninggalkan tugas"
+      ]
+     },
+     {
+      "narasi": "Pelajaran ini tidak sesuai dengan cerita. Opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "Berlawanan: tugas tetap dikerjakan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Sesuai cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi B: apakah tugas yang berat bisa menjadi menyenangkan jika dikerjakan sungguh-sungguh?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tokoh aku mengerjakan tugas dengan malas, lalu kesalnya hilang dan ia senang.",
+      "tulis": [
+       "tugas berat → dikerjakan → senang"
+      ],
+      "tanda": [
+       {
+        "kutip": "kesalku perlahan hilang",
+        "alat": "stabilo",
+        "label": "PERUBAHAN"
+       },
+       {
+        "kutip": "Malam itu, aku justru tidak sabar menunggu subuh.",
+        "alat": "stabilo",
+        "label": "HASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Pelajaran itu bisa kita terapkan, misalnya pada tugas rumah."
+     },
+     {
+      "narasi": "Opsi ini cocok dengan cerita dan berguna dalam kehidupan sehari-hari. Opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Sesuai cerita dan berguna"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Tidak ada di cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi C: apakah merawat hewan peliharaan lebih baik diserahkan kepada orang lain?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Cerita tidak menyarankan itu. Tokoh aku justru menjadi dekat dengan sapi setelah merawatnya sendiri.",
+      "tanda": [
+       {
+        "kutip": "Ternyata sapi itu mengenaliku.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ],
+      "tulis": [
+       "merawat sendiri → dekat dengan sapi"
+      ]
+     },
+     {
+      "narasi": "Pelajaran ini tidak ada di cerita dan malah berlawanan. Opsi C salah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "Tidak ada di cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Tidak sesuai cerita",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Opsi D: apakah nasihat orang tua hanya dituruti jika kita sudah setuju?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Tokoh aku mengira alasan Bapak hanya akal-akalan, tetapi ia tetap mengerjakannya. Hasilnya baik. Opsi ini tidak sesuai dengan cerita.",
+      "tanda": [
+       {
+        "kutip": "Menurutku, itu hanya alasan agar aku tidak ikut bermain.",
+        "alat": "stabilo",
+        "label": "TIDAK SETUJU"
+       }
+      ],
+      "tulis": [
+       "tidak setuju, tetap dikerjakan"
+      ]
+     },
+     {
+      "narasi": "Cerita tidak mendukung pelajaran ini. Opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "Tidak sesuai: tetap menurut"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pilih yang sesuai cerita",
+    "narasi": "Ada dua jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memilih opsi yang terdengar menyenangkan tetapi bertentangan dengan cerita, seperti meninggalkan pekerjaan.",
+      "tulis": [
+       {
+        "teks": "✗ tinggalkan yang tidak disukai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ kerjakan, lalu rasakan hasilnya",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, memilih pelajaran yang tidak berasal dari peristiwa dalam cerita. Pelajaran harus bisa ditelusuri ke teks.",
+      "tulis": [
+       {
+        "teks": "✗ opsi tanpa dasar di teks",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ opsi yang ada buktinya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Pelajaran dari perubahan sikap",
+    "narasi": "Jadi jawabannya B.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merefleksikan peristiwa cerita dalam kehidupan sehari-hari. Tipsnya, temukan perubahan sikap tokoh, lalu pilih pelajaran yang berasal dari perubahan itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B",
+        "warna": "biru"
+       },
+       "Konsep: refleksi peristiwa cerita",
+       {
+        "teks": "Tips: pelajaran harus ada dasar di teks",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

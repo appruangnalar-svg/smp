@@ -1,0 +1,347 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-BI-14",
+ "paket": 6,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 14,
+ "elemen": "Membaca",
+ "subelemen": "Pemahaman Inferensial",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Perahu Baca Arus Cerita",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Perahu Baca Arus Cerita"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Buku kini datang lewat sungai! Perahu Baca Arus Cerita adalah perpustakaan terapung yang menyusuri Sungai Kapuas, Kalimantan Barat. Dahulu, anak-anak di tiga dusun tepi sungai harus menempuh perjalanan jauh ke kota untuk meminjam buku. Karena itu, para pemuda desa mengubah sebuah perahu kayu tua menjadi ruang baca yang nyaman."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Naik dan Membaca"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di dalam perahu tersedia buku cerita, komik sains, dan buku keterampilan. Pengunjung boleh membaca di tempat atau membawa pulang dua buku selama satu minggu. Semua layanan gratis. Setiap kunjungan juga diisi kegiatan mendongeng bersama relawan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jadwal Singgah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Perahu singgah di Dusun Hilir setiap Senin, Dusun Tengah setiap Rabu, dan Dusun Hulu setiap Jumat pukul 14.00–17.00 WIB. Jika air sungai terlalu tinggi, perahu tidak berangkat demi keselamatan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Pembaca Terus Bertambah"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sejak Januari, jumlah buku yang dipinjam terus naik setiap bulan. Pada bulan April, jumlahnya sudah lebih dari dua kali lipat jumlah pada bulan Januari."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 530' font-family='Arial, Helvetica, sans-serif'><rect id='semua-diagram' x='0' y='0' width='900' height='530' rx='14' fill='#eef6fb'/><text id='judul-diagram' x='450' y='48' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>Jumlah Buku yang Dipinjam per Bulan</text><path d='M110 440 L860 440' stroke='#12303f' stroke-width='3'/><text x='96' y='449' text-anchor='end' font-size='24' fill='#12303f'>0</text><path d='M110 382.5 L860 382.5' stroke='#b9cfda' stroke-width='2'/><text x='96' y='391.5' text-anchor='end' font-size='24' fill='#12303f'>50</text><path d='M110 325 L860 325' stroke='#b9cfda' stroke-width='2'/><text x='96' y='334' text-anchor='end' font-size='24' fill='#12303f'>100</text><path d='M110 267.5 L860 267.5' stroke='#b9cfda' stroke-width='2'/><text x='96' y='276.5' text-anchor='end' font-size='24' fill='#12303f'>150</text><path d='M110 210 L860 210' stroke='#b9cfda' stroke-width='2'/><text x='96' y='219' text-anchor='end' font-size='24' fill='#12303f'>200</text><path d='M110 152.5 L860 152.5' stroke='#b9cfda' stroke-width='2'/><text x='96' y='161.5' text-anchor='end' font-size='24' fill='#12303f'>250</text><path d='M110 95 L860 95' stroke='#b9cfda' stroke-width='2'/><text x='96' y='104' text-anchor='end' font-size='24' fill='#12303f'>300</text><rect id='batang-jan' x='160' y='302' width='110' height='138' fill='#1f7a8c'/><text id='nilai-jan' x='215' y='290' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>120</text><text id='bulan-jan' x='215' y='480' text-anchor='middle' font-size='28' fill='#12303f'>Januari</text><rect id='batang-feb' x='340' y='267.5' width='110' height='172.5' fill='#1f7a8c'/><text id='nilai-feb' x='395' y='255.5' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>150</text><text id='bulan-feb' x='395' y='480' text-anchor='middle' font-size='28' fill='#12303f'>Februari</text><rect id='batang-mar' x='520' y='210' width='110' height='230' fill='#1f7a8c'/><text id='nilai-mar' x='575' y='198' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>200</text><text id='bulan-mar' x='575' y='480' text-anchor='middle' font-size='28' fill='#12303f'>Maret</text><rect id='batang-apr' x='700' y='141' width='110' height='299' fill='#1f7a8c'/><text id='nilai-apr' x='755' y='129' text-anchor='middle' font-size='30' font-weight='bold' fill='#12303f'>260</text><text id='bulan-apr' x='755' y='480' text-anchor='middle' font-size='28' fill='#12303f'>April</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Berbagi Cerita"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Punya buku yang sudah selesai dibaca? Sumbangkan melalui relawan di perahu. Kamu juga dapat mendaftar sebagai relawan pendongeng. Satu buku darimu dapat membuka dunia baru bagi pembaca lain. Ayo, singgah, membaca, dan berbagi!"
+   }
+  ],
+  "pertanyaan": "Simpulan yang tepat berdasarkan brosur tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Perahu Baca tetap singgah sesuai jadwal meskipun air sungai tinggi."
+   },
+   {
+    "huruf": "B",
+    "teks": "Buku di Perahu Baca dibaca di tempat dan tidak boleh dibawa pulang."
+   },
+   {
+    "huruf": "C",
+    "teks": "Perahu Baca memudahkan warga dusun tepi sungai mendapatkan buku bacaan."
+   },
+   {
+    "huruf": "D",
+    "teks": "Pengunjung perlu menyumbangkan buku dahulu sebelum boleh meminjam buku."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu brosur dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa itu simpulan?",
+    "langkah": "Pahami",
+    "ringkas": "Gabungkan beberapa bukti",
+    "narasi": "Kita pahami dulu yang diminta.",
+    "butir": [
+     {
+      "narasi": "Simpulan ditarik dari bukti di teks. Simpulan tidak boleh bertentangan dengan teks dan tidak boleh berlebihan.",
+      "tulis": [
+       "SIMPULAN = didukung bukti teks",
+       "Cek: bertentangan? berlebihan?"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A: tetap singgah",
+    "langkah": "A",
+    "ringkas": "Cek syaratnya",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah perahu tetap singgah meskipun air sungai tinggi?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks menyebut sebaliknya. Perahu tidak berangkat jika air sungai terlalu tinggi.",
+      "tanda": [
+       {
+        "kutip": "Jika air sungai terlalu tinggi, perahu tidak berangkat demi keselamatan.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi A bertentangan dengan teks. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "perahu tidak berangkat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: baca di perahu",
+    "langkah": "B",
+    "ringkas": "Boleh dibawa pulang",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah buku tidak boleh dibawa pulang?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks mengatakan pengunjung boleh membawa pulang dua buku selama satu minggu.",
+      "tanda": [
+       {
+        "kutip": "membawa pulang dua buku selama satu minggu",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B bertentangan dengan teks. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "boleh dibawa pulang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: lebih mudah dapat buku",
+    "langkah": "C",
+    "ringkas": "Bandingkan dulu dan kini",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah warga dusun menjadi lebih mudah mendapatkan buku?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dahulu, anak-anak harus pergi jauh ke kota untuk meminjam buku.",
+      "tanda": [
+       {
+        "kutip": "harus menempuh perjalanan jauh ke kota",
+        "alat": "garis",
+        "label": "DAHULU"
+       }
+      ]
+     },
+     {
+      "narasi": "Sekarang, perahu singgah di dusun mereka dan semua layanannya gratis.",
+      "tanda": [
+       {
+        "kutip": "Perahu singgah di Dusun Hilir setiap Senin",
+        "alat": "stabilo",
+        "label": "SEKARANG"
+       },
+       {
+        "kutip": "Semua layanan gratis.",
+        "alat": "stabilo",
+        "label": "GRATIS"
+       }
+      ],
+      "tulis": [
+       "Dahulu: jauh ke kota",
+       "Sekarang: perahu datang, gratis"
+      ]
+     },
+     {
+      "narasi": "Bukti dahulu dan sekarang mendukung simpulan ini. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "perahu datang ke dusun"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: menyumbang dahulu",
+    "langkah": "D",
+    "ringkas": "Hanya ajakan",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Benarkah pengunjung perlu menyumbang buku sebelum meminjam?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Menyumbang buku hanya ajakan bagi yang punya buku selesai dibaca. Semua layanan tetap gratis.",
+      "tanda": [
+       {
+        "kutip": "Punya buku yang sudah selesai dibaca?",
+        "alat": "garis",
+        "label": "AJAKAN"
+       },
+       {
+        "kutip": "Semua layanan gratis.",
+        "alat": "stabilo",
+        "label": "TANPA SYARAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Teks tidak menyebut syarat itu. Jadi opsi D salah.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "ajakan, bukan syarat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ajakan bukan syarat",
+    "narasi": "Bedakan ajakan dan keharusan.",
+    "butir": [
+     {
+      "narasi": "Brosur sering memuat ajakan. Ajakan boleh diikuti, tetapi tidak sama dengan syarat yang harus dipenuhi.",
+      "tulis": [
+       {
+        "teks": "✗ Diajak menyumbang → harus menyumbang",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Diajak menyumbang → boleh, tidak wajib",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "C",
+    "narasi": "Jadi jawabannya C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyimpulkan isi teks. Tipsnya, cari bukti untuk setiap opsi sebelum memilih.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C",
+        "warna": "biru"
+       },
+       "Konsep: menyimpulkan isi teks",
+       {
+        "teks": "Tips: cari bukti untuk tiap opsi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

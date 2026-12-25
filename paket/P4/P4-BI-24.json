@@ -1,0 +1,326 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-24",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 24,
+ "subelemen": "Menentukan pesan atau amanat",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Sebelum Sabit Datang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Sebelum Sabit Datang"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "(puisi asli, karya Tim Ruang Nalar)"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Padi menguning membentang seperti hamparan emas,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "bulir-bulirnya merunduk dibelai angin sore."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Bapak menyusuri pematang pelan-pelan,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "menimang setangkai padi dengan mata berbinar."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Orang-orangan sawah berdiri berjaga,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "pipit-pipit berputar, tak berani hinggap."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Air parit mulai ditutup satu per satu,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "agar tanah mengering sebelum sabit datang."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ibu menyiapkan caping dan tali pengikat,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "anak-anak menghitung hari menuju panen."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kulihat padi yang paling berisi"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "justru yang paling dalam menunduk,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "sementara yang hampa tegak menantang langit,"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "tak tahu dirinya kosong."
+   }
+  ],
+  "pertanyaan": "Apa pesan yang ingin disampaikan penulis melalui puisi tersebut? Klik pada pilihan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Kelebihan sebaiknya ditunjukkan setinggi-tingginya agar dihormati orang.",
+   "Orang yang memiliki banyak kelebihan sebaiknya tetap rendah hati.",
+   "Hasil kerja yang baik perlu disambut dengan persiapan yang matang."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu puisinya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Isi dan pesan puisi",
+    "langkah": "Pahami",
+    "ringkas": "Persiapan + padi menunduk",
+    "narasi": "Amanat harus kita cari dari isi puisi, terutama gambaran padi dan sikap tokoh.",
+    "butir": [
+     {
+      "narasi": "Pertama, kita lihat persiapan keluarga petani sebelum panen.",
+      "tanda": [
+       {
+        "kutip": "Air parit mulai ditutup satu per satu,",
+        "alat": "stabilo",
+        "label": "PERSIAPAN"
+       },
+       {
+        "kutip": "Ibu menyiapkan caping dan tali pengikat,",
+        "alat": "stabilo"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, padi yang paling berisi justru paling dalam menunduk. Itu gambaran sikap rendah hati.",
+      "tanda": [
+       {
+        "kutip": "Kulihat padi yang paling berisi",
+        "alat": "garis"
+       },
+       {
+        "kutip": "justru yang paling dalam menunduk,",
+        "alat": "garis",
+        "label": "BERISI = MENUNDUK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi: persiapan matang; yang berisi justru menunduk",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Pernyataan benar kalau sesuai dengan isi puisi. Salah kalau bertentangan atau tidak ada dasarnya.",
+      "tulis": [
+       {
+        "teks": "BENAR = sesuai isi puisi",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tanpa dasar",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Pamer kelebihan?",
+    "narasi": "Pernyataan satu: kelebihan sebaiknya ditunjukkan setinggi-tingginya agar dihormati orang.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah puisi menganjurkan menonjolkan kelebihan?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak. Padi yang paling berisi justru paling dalam menunduk, jadi pernyataan ini bertentangan. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "kutip": "justru yang paling dalam menunduk,",
+        "alat": "garis",
+        "label": "MENUNDUK"
+       },
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "bertentangan dengan padi menunduk"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Berisi tetap rendah hati?",
+    "narasi": "Pernyataan dua: orang yang memiliki banyak kelebihan sebaiknya tetap rendah hati.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah puisi menggambarkan yang berisi tetap rendah hati?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Padi yang paling berisi justru menunduk, seperti orang berkelebihan yang tetap rendah hati. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "kutip": "Kulihat padi yang paling berisi",
+        "alat": "stabilo",
+        "label": "PADI BERISI"
+       },
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "berisi tetapi menunduk"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Perlu persiapan?",
+    "narasi": "Pernyataan tiga: hasil kerja yang baik perlu disambut dengan persiapan yang matang.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: adakah dasar di puisi tentang persiapan sebelum panen?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada. Air parit ditutup serta caping dan tali disiapkan sebelum sabit datang. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "kutip": "agar tanah mengering sebelum sabit datang.",
+        "alat": "stabilo",
+        "label": "SEBELUM PANEN"
+       },
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "ada persiapan matang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Nasihat bagus ≠ amanat",
+    "narasi": "Ini jebakan di soal amanat.",
+    "butir": [
+     {
+      "narasi": "Pernyataan satu terdengar seperti nasihat agar percaya diri.",
+      "tulis": [
+       {
+        "teks": "✗ kedengaran percaya diri = amanat",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Tetapi amanat harus sejalan dengan isi puisi, dan puisi ini justru memuji padi yang menunduk.",
+      "tulis": [
+       {
+        "teks": "✓ amanat harus sejalan dengan isi puisi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Amanat dari isi puisi",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menentukan amanat puisi. Tipsnya, cari gambaran yang menonjol dan sikap tokoh, lalu cocokkan setiap pernyataan dengannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: amanat puisi",
+       {
+        "teks": "Tips: gambaran menonjol + sikap tokoh",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

@@ -1,0 +1,317 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P4-BI-16",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 16,
+ "subelemen": "Menjelaskan perubahan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Benar"
+ ],
+ "judul": "Formulir di Laci",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Formulir di Laci"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nurul melompat kegirangan di halaman sekolahnya di Ternate. Namanya tertulis di papan pengumuman. Ia terpilih mengikuti pelatihan robotika di Makassar selama tiga bulan. “Aku pasti berangkat!” serunya kepada Bu Salma. Formulir persetujuan langsung ia masukkan ke dalam tas."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Di rumah, adiknya, Ical, duduk di ambang pintu dengan buku terbuka. “Kak, nanti siapa yang membacakan soal untukku?” tanyanya. Penglihatan Ical kurang jelas, sehingga setiap malam Nurul membacakan pelajarannya. Ibu baru pulang dari pasar setelah isya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Malam itu Nurul membuka formulir, menutupnya, lalu membukanya lagi. Ia membayangkan meja penuh kabel dan robot kecil. Ia juga membayangkan Ical mengeja sendirian di bawah lampu. Formulir itu akhirnya ia simpan di laci."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Esoknya Nurul bertanya banyak hal kepada Bu Salma. Kapan batas akhirnya? Adakah buku pelajaran berhuruf besar? Bolehkah ia menelepon adiknya setiap malam? “Masih ada waktu lima hari,” kata Bu Salma sambil mencatat."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Nurul merekam suaranya. Ia membacakan satu bab IPA pelan-pelan, lalu memutarnya di depan Ical. Ical tertawa. “Suara Kakak seperti penyiar radio.”"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nurul ikut tertawa. Ia menarik laci, mengambil formulir, dan meletakkannya di atas meja. Bolpoinnya sudah terbuka, tetapi tempat tanda tangan masih kosong."
+   }
+  ],
+  "pertanyaan": "Bagaimana perubahan perasaan Nurul dari awal sampai akhir cerita? Tentukan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Pada awal cerita, Nurul yakin akan mengikuti pelatihan di Makassar.",
+   "Nurul menjadi ragu karena tidak lagi tertarik pada robotika.",
+   "Pada akhir cerita, Nurul belum memutuskan, tetapi sudah mencari jalan keluar."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu cerita dan soalnya.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ikuti perasaannya",
+    "langkah": "Pahami",
+    "ringkas": "Yakin, ragu, mencari jalan",
+    "narasi": "Kita ikuti perasaan Nurul dari awal sampai akhir.",
+    "butir": [
+     {
+      "narasi": "Di awal, Nurul gembira dan sangat yakin.",
+      "tanda": [
+       {
+        "kutip": "Aku pasti berangkat!",
+        "alat": "stabilo",
+        "label": "AWAL"
+       }
+      ],
+      "tulis": [
+       "Awal: yakin"
+      ]
+     },
+     {
+      "narasi": "Setelah pertanyaan Ical, ia membuka dan menutup formulir berulang kali.",
+      "tanda": [
+       {
+        "kutip": "membuka formulir, menutupnya, lalu membukanya lagi",
+        "alat": "stabilo",
+        "label": "TENGAH"
+       }
+      ],
+      "tulis": [
+       "Tengah: ragu"
+      ]
+     },
+     {
+      "narasi": "Di akhir, formulir sudah di atas meja, tetapi belum ditandatangani.",
+      "tanda": [
+       {
+        "kutip": "tempat tanda tangan masih kosong",
+        "alat": "stabilo",
+        "label": "AKHIR"
+       }
+      ],
+      "tulis": [
+       "Akhir: belum memutuskan"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan satu",
+    "langkah": "P1",
+    "ringkas": "Lihat ucapannya",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul yakin sejak awal?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia berseru pasti berangkat dan langsung menyimpan formulirnya di dalam tas.",
+      "tanda": [
+       {
+        "kutip": "Formulir persetujuan langsung ia masukkan ke dalam tas.",
+        "alat": "stabilo",
+        "label": "BUKTI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ucapan dan tindakannya menunjukkan yakin. Jadi pernyataan satu benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "pasti berangkat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan dua",
+    "langkah": "P2",
+    "ringkas": "Apa sebab ragunya?",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul ragu karena tidak lagi tertarik pada robotika?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ia masih membayangkan meja penuh kabel dan robot kecil. Berarti ia tetap tertarik.",
+      "tanda": [
+       {
+        "kutip": "Ia membayangkan meja penuh kabel dan robot kecil.",
+        "alat": "stabilo",
+        "label": "MASIH TERTARIK"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang membuatnya ragu adalah Ical, adiknya.",
+      "tanda": [
+       {
+        "kutip": "membayangkan Ical mengeja sendirian",
+        "alat": "stabilo",
+        "label": "SEBAB RAGU"
+       }
+      ]
+     },
+     {
+      "narasi": "Sebabnya keliru. Jadi pernyataan dua salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "ragu karena Ical"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan tiga",
+    "langkah": "P3",
+    "ringkas": "Perhatikan akhir cerita",
+    "narasi": "",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah Nurul sudah memutuskan?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanda tangannya belum ada, jadi keputusan belum diambil.",
+      "tanda": [
+       {
+        "kutip": "tempat tanda tangan masih kosong",
+        "alat": "stabilo",
+        "label": "BELUM MEMUTUSKAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Namun, ia sudah bertanya tentang buku berhuruf besar dan mencoba merekam suara.",
+      "tanda": [
+       {
+        "kutip": "Adakah buku pelajaran berhuruf besar?",
+        "alat": "garis",
+        "label": "JALAN KELUAR"
+       },
+       {
+        "kutip": "Sore itu Nurul merekam suaranya.",
+        "alat": "garis",
+        "label": "JALAN KELUAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bagiannya cocok. Jadi pernyataan tiga benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "belum tanda tangan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Akhir cerita bisa terbuka",
+    "narasi": "Tidak semua cerita berakhir dengan keputusan.",
+    "butir": [
+     {
+      "narasi": "Bolpoin yang terbuka mudah dikira tanda setuju. Padahal tempat tanda tangannya masih kosong.",
+      "tulis": [
+       {
+        "teks": "✗ Bolpoin terbuka → sudah setuju",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ Tanda tangan kosong → belum memutuskan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Salah, Benar",
+    "narasi": "Jadi jawabannya Benar, Salah, Benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan perasaan tokoh. Tipsnya, cari sebab perubahan dan baca kalimat terakhir dengan teliti.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar, Salah, Benar",
+        "warna": "biru"
+       },
+       "Konsep: perubahan perasaan tokoh",
+       {
+        "teks": "Tips: cari sebabnya, cek akhirnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

@@ -1,0 +1,590 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P5-MTK-06",
+ "paket": 5,
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Menjumlahkan dan Mengurangkan Bentuk Aljabar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Diketahui dua bentuk aljabar berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "A = 6p − 5q + 2"
+   },
+   {
+    "tipe": "rumus",
+    "teks": "B = 4p + 3q − 9"
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+  "pernyataan": [
+   "Hasil dari A + B adalah 10p − 2q − 7.",
+   "Koefisien p pada hasil A − B adalah 2.",
+   "Konstanta pada hasil A − B adalah −7."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami soalnya",
+    "langkah": "Pahami",
+    "ringkas": "Dua bentuk aljabar",
+    "narasi": "Kita kenali dulu soalnya.",
+    "butir": [
+     {
+      "narasi": "Ada dua bentuk aljabar, yaitu A dan B. Setiap pernyataan bertanya tentang hasil jumlah atau hasil kurangnya.",
+      "tanda": [
+       {
+        "kutip": "A = 6p − 5q + 2",
+        "alat": "stabilo",
+        "label": "BENTUK A"
+       },
+       {
+        "kutip": "B = 4p + 3q − 9",
+        "alat": "stabilo",
+        "label": "BENTUK B"
+       }
+      ]
+     },
+     {
+      "narasi": "Ingat istilahnya. Koefisien adalah bilangan di depan variabel. Konstanta adalah suku yang tidak memiliki variabel.",
+      "tanda": [
+       {
+        "kutip": "Koefisien",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       },
+       {
+        "kutip": "Konstanta",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ]
+     },
+     {
+      "narasi": "Benar artinya pernyataan cocok dengan hasil hitungan kita. Salah artinya tidak cocok.",
+      "tulis": [
+       "BENAR = cocok dengan hasil hitungan",
+       "SALAH = tidak cocok"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Jumlah dan kurang",
+    "langkah": "Hitung",
+    "ringkas": "Gabungkan suku sejenis",
+    "narasi": "Kita hitung bersama. Yang boleh digabung hanya suku sejenis.",
+    "butir": [
+     {
+      "narasi": "Kita tulis yang diketahui, yaitu bentuk A dan bentuk B.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = 6p − 5q + 2",
+        "dari": [
+         {
+          "angka": "6p",
+          "kutip": "6p"
+         },
+         {
+          "angka": "5q",
+          "kutip": "5q"
+         },
+         {
+          "angka": "2",
+          "kutip": "+ 2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6p",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "5q",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "2",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       },
+       {
+        "teks": "B = 4p + 3q − 9",
+        "dari": [
+         {
+          "angka": "4p",
+          "kutip": "4p"
+         },
+         {
+          "angka": "3q",
+          "kutip": "3q"
+         },
+         {
+          "angka": "9",
+          "kutip": "− 9"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "4p",
+          "id": "d4",
+          "kotak": false
+         },
+         {
+          "angka": "3q",
+          "id": "d5",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d6",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya adalah hasil jumlah, lalu suku p dan konstanta pada hasil kurang.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "A + B = … ?"
+       },
+       {
+        "teks": "A − B: suku p dan konstanta = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu, jumlahkan suku p. Enam p ditambah empat p sama dengan sepuluh p.",
+      "tulis": [
+       {
+        "label": "① Jumlah p",
+        "teks": "6p + 4p = 10p",
+        "dari": [
+         {
+          "angka": "6p",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4p",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "10p",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua, jumlahkan suku q. Minus lima q ditambah tiga q sama dengan minus dua q.",
+      "tulis": [
+       {
+        "label": "② Jumlah q",
+        "teks": "−5q + 3q = −2q",
+        "dari": [
+         {
+          "angka": "5q",
+          "hasil": "d2"
+         },
+         {
+          "angka": "3q",
+          "hasil": "d5"
+         }
+        ],
+        "hasil": {
+         "angka": "−2q",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga, jumlahkan konstanta. Dua ditambah minus sembilan sama dengan minus tujuh.",
+      "tulis": [
+       {
+        "label": "③ Konstanta",
+        "teks": "2 + (−9) = −7",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d3"
+         },
+         {
+          "angka": "9",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "−7",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat, kurangkan suku p. Enam p dikurangi empat p sama dengan dua p.",
+      "tulis": [
+       {
+        "label": "④ Kurang p",
+        "teks": "6p − 4p = 2p",
+        "dari": [
+         {
+          "angka": "6p",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4p",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "2p",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah lima, kurangkan konstanta. Dua dikurangi minus sembilan sama artinya dengan dua ditambah sembilan, yaitu sebelas.",
+      "tulis": [
+       {
+        "label": "⑤ Kurang",
+        "teks": "2 − (−9) = 11",
+        "dari": [
+         {
+          "angka": "2",
+          "hasil": "d3"
+         },
+         {
+          "angka": "9",
+          "hasil": "d6"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, hasil jumlahnya adalah sepuluh p dikurangi dua q dikurangi tujuh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "A + B = 10p + (−2q) + (−7)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "10p",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−2q",
+          "hasil": "h2"
+         },
+         {
+          "angka": "−7",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Cek hasil jumlah",
+    "narasi": "Kita cek pernyataan pertama.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Apakah hasil A ditambah B sama dengan sepuluh p dikurangi dua q dikurangi tujuh?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Bandingkan dengan hitungan kita. Suku p, suku q, dan konstantanya sama semua.",
+      "tanda": [
+       {
+        "kutip": "10p − 2q − 7",
+        "alat": "garis",
+        "label": "DICEK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "klaim: 10p − 2q − 7 ✓ sama",
+        "dari": [
+         {
+          "angka": "10p",
+          "pernyataan": 1
+         },
+         {
+          "angka": "2q",
+          "pernyataan": 1
+         },
+         {
+          "angka": "7",
+          "pernyataan": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, pernyataan pertama benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "ketiga suku cocok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Cek koefisien p",
+    "narasi": "Sekarang pernyataan kedua.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Apakah koefisien p pada hasil A dikurangi B adalah dua?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Dari hitungan kita, suku p hasil pengurangannya adalah dua p. Bilangan di depan p adalah dua.",
+      "tanda": [
+       {
+        "kutip": "6p",
+        "alat": "stabilo",
+        "label": "DATA"
+       },
+       {
+        "kutip": "4p",
+        "alat": "stabilo",
+        "label": "DATA"
+       }
+      ],
+      "tulis": [
+       "suku p pada A − B = 2p",
+       {
+        "teks": "koefisien p = 2 ✓",
+        "dari": [
+         {
+          "angka": "2",
+          "pernyataan": 2
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, pernyataan kedua benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "6p − 4p = 2p"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Cek pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Hati-hati tanda minus",
+    "narasi": "Terakhir, pernyataan ketiga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Apakah konstanta pada hasil A dikurangi B adalah minus tujuh?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot",
+        "label": "KLAIM"
+       }
+      ]
+     },
+     {
+      "narasi": "Konstanta A adalah dua, konstanta B minus sembilan. Dua dikurangi minus sembilan sama dengan sebelas.",
+      "tanda": [
+       {
+        "kutip": "+ 2",
+        "alat": "lingkar",
+        "label": "KONSTANTA A"
+       },
+       {
+        "kutip": "− 9",
+        "alat": "lingkar",
+        "label": "KONSTANTA B"
+       }
+      ],
+      "tulis": [
+       "konstanta A − B = 11",
+       {
+        "teks": "klaim: −7 ✗",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "−7",
+          "pernyataan": 3
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, pernyataan ketiga salah. Minus tujuh adalah konstanta hasil penjumlahan.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "seharusnya 11"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tanda ikut berubah",
+    "narasi": "Kesalahan paling sering ada pada tanda saat mengurangkan.",
+    "butir": [
+     {
+      "narasi": "Yang salah, tanda minus pada sembilan dibiarkan, sehingga dua dikurangi sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ 2 − 9 = −7",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "+ 2"
+         },
+         {
+          "angka": "9",
+          "kutip": "− 9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang benar, seluruh suku B dikurangkan. Mengurangi minus sembilan sama dengan menambah sembilan.",
+      "tulis": [
+       {
+        "teks": "✓ 2 − (−9) = 11",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "+ 2"
+         },
+         {
+          "angka": "9",
+          "kutip": "− 9"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Benar, Benar, Salah",
+    "narasi": "Jadi jawabannya benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya penjumlahan dan pengurangan bentuk aljabar. Tipsnya, beri kurung pada bentuk yang dikurangkan, lalu gabungkan suku sejenis.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Benar · Benar · Salah",
+        "warna": "biru"
+       },
+       "Konsep: jumlah dan kurang bentuk aljabar",
+       {
+        "teks": "Tips: beri kurung, gabungkan suku sejenis",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

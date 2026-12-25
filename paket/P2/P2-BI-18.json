@@ -1,5 +1,5 @@
 {
- "versi_format": "bahas-smp-0.7",
+ "versi_format": "bahas-smp-0.8",
  "id": "P2-BI-18",
  "paket": 2,
  "mapel": "Bahasa Indonesia",
@@ -7,56 +7,56 @@
  "subelemen": "Merefleksikan peristiwa dalam kehidupan sehari-hari",
  "level": "Evaluasi dan Apresiasi",
  "bentuk": "PG",
- "kunci": "A",
- "judul": "Kuda di Ujung Kain",
+ "kunci": "B",
+ "judul": "Angin Kita",
  "lembar": {
   "blok": [
    {
     "tipe": "judul",
-    "teks": "Kuda di Ujung Kain"
+    "teks": "Angin Kita"
    },
    {
     "tipe": "paragraf",
-    "teks": "Siang itu, Rambu Dai duduk di bawah kolong rumah panggung di Sumba. Angin berembus pelan melewati kolong yang teduh. Di depannya, Nenek sedang mengikat helai-helai benang kapas dengan tali daun gebang. Ikatan-ikatan itu akan membentuk motif kuda pada kain ikat."
+    "teks": "Naufal dan Gita sudah bersahabat sejak kelas satu. Sore itu, di Pantai Pangandaran, keduanya menyiapkan layang-layang besar untuk festival dua hari lagi. Mereka tertawa sambil memasang ekor dari kertas warna-warni."
    },
    {
     "tipe": "paragraf",
-    "teks": "“Sudah dua bulan, Nek, tapi kainnya belum jadi juga,” keluh Dai. Selama ini ia hanya menonton."
+    "teks": "“Rangkanya harus ringan supaya cepat naik,” kata Naufal. Gita menggeleng. “Angin di sini kencang. Rangkanya harus kuat supaya tidak patah.” Keduanya merasa benar. Mereka berhenti berbicara dan menggulung benang masing-masing. Hanya suara ombak yang terdengar."
    },
    {
     "tipe": "paragraf",
-    "teks": "Nenek tersenyum. Benang yang sudah diikat akan dicelup ke dalam nila agar menjadi biru, lalu ke dalam rendaman akar mengkudu agar menjadi merah. Pencelupan itu diulang berkali-kali. Setelah kering, benang itu baru ditenun menjadi selembar kain. “Warna yang dibuat dengan sabar akan bertahan lama,” kata Nenek."
+    "teks": "Keesokan harinya mereka membuat layang-layang sendiri-sendiri. Layang-layang Naufal melesat naik, tetapi rangkanya patah ketika angin bertambah kencang. Layang-layang Gita tetap utuh, tetapi terlalu berat untuk naik tinggi."
    },
    {
     "tipe": "paragraf",
-    "teks": "Dai mendengus, lalu bangkit hendak bermain bersama teman-temannya. Namun, langkahnya terhenti. Ia melihat jari Nenek yang keriput masih cekatan bekerja. Kain itu akan dipakai pada pesta adat keluarga bulan depan."
+    "teks": "Mereka duduk di pasir dengan jarak tiga langkah. Naufal memungut patahan bambunya. “Punyamu cepat naik,” kata Gita pelan. “Punyamu tidak patah,” jawab Naufal."
    },
    {
     "tipe": "paragraf",
-    "teks": "Dai kembali duduk. “Nek, boleh aku coba?” Nenek menyodorkan seutas tali. Ikatan pertama Dai miring dan jarinya perih. Nenek tidak marah. Ia membetulkannya pelan-pelan. “Ulangi lagi,” katanya."
+    "teks": "Gita bergeser mendekat. Malam itu, di bawah lampu teras, mereka merakit rangka baru. Bagian tengahnya memakai bambu tebal, sedangkan kedua sayapnya memakai bambu yang diraut tipis."
    },
    {
     "tipe": "paragraf",
-    "teks": "Sejak hari itu, Dai tidak lagi mengeluh. Sepulang sekolah ia langsung duduk di samping Nenek. Ketika kain akhirnya selesai, deretan kuda tampak gagah berwarna merah dan biru. Di ujungnya ada seekor kuda kecil buatan Dai yang agak miring. Nenek sengaja membiarkannya. Dai tersenyum bangga."
+    "teks": "Pada hari festival, layang-layang itu naik perlahan, lalu bertahan di langit sampai siang. Di ekornya tertulis sebuah nama dengan dua tulisan tangan yang berbeda: Angin Kita."
    }
   ],
-  "pertanyaan": "Sikap Dai pada akhir cerita dapat diteladani dalam kehidupan sehari-hari oleh siswa yang ...",
+  "pertanyaan": "Pelajaran dari peristiwa dalam cerita tersebut paling tepat diterapkan oleh siswa yang ...",
   "opsi": [
    {
     "huruf": "A",
-    "teks": "tetap berlatih dengan sabar meskipun hasil belajarnya belum sempurna."
+    "teks": "mengikuti usul teman yang paling sering berbicara dalam rapat kelas."
    },
    {
     "huruf": "B",
-    "teks": "berhenti mencoba ketika hasil pekerjaannya masih salah."
+    "teks": "menggabungkan dua usul setelah menimbang kelebihan dan kekurangannya."
    },
    {
     "huruf": "C",
-    "teks": "menunggu temannya menyelesaikan tugas kelompok."
+    "teks": "mengerjakan tugas sendiri-sendiri supaya tidak terjadi perbedaan pendapat."
    },
    {
     "huruf": "D",
-    "teks": "memilih kegiatan yang cepat selesai agar tidak bosan."
+    "teks": "menghindari teman yang berbeda pendapat sampai tugas kelompok dikumpulkan."
    }
   ]
  },
@@ -67,114 +67,203 @@
     "judul": "Soal nomor 18",
     "langkah": "Soal",
     "ringkas": "Baca dulu, ya!",
-    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu ceritanya dan pertanyaannya.",
+    "narasi": "Pembahasan soal nomor delapan belas. Baca dulu cerita dan soalnya.",
     "butir": [
      {
-      "jeda": 6,
+      "jeda": 5,
       "narasi": ""
      }
     ]
    },
    {
     "jenis": "baca",
-    "judul": "Sikap Dai di akhir",
+    "judul": "Peristiwa dan hasilnya",
     "langkah": "Pahami",
-    "ringkas": "Sikap → teladan",
-    "narasi": "Kita cari sikap Dai di akhir cerita, lalu kita hubungkan dengan kehidupan sehari-hari.",
+    "ringkas": "Dua ide menjadi satu",
+    "narasi": "Kita cari dulu tindakan yang membuahkan hasil baik.",
     "butir": [
      {
-      "narasi": "Di tengah cerita, ikatan pertama Dai miring dan jarinya perih. Hasilnya belum sempurna.",
+      "narasi": "Bambu tebal berasal dari ide Gita, dan bambu tipis berasal dari ide Naufal.",
       "tanda": [
        {
-        "kutip": "Ikatan pertama Dai miring dan jarinya perih",
+        "kutip": "Bagian tengahnya memakai bambu tebal, sedangkan kedua sayapnya memakai bambu yang diraut tipis.",
         "alat": "stabilo",
-        "label": "BELUM SEMPURNA"
+        "label": "DUA IDE"
        }
       ],
       "tulis": [
-       "awal belajar: hasil miring"
+       "Ide Gita (kuat) + ide Naufal (ringan)"
       ]
      },
      {
-      "narasi": "Namun, Dai tidak lagi mengeluh. Sepulang sekolah ia langsung duduk di samping Nenek untuk terus belajar.",
+      "narasi": "Hasilnya, layang-layang itu naik dan bertahan sampai siang.",
       "tanda": [
        {
-        "kutip": "Dai tidak lagi mengeluh",
-        "alat": "stabilo",
-        "label": "SIKAP AKHIR"
-       },
-       {
-        "kutip": "Sepulang sekolah ia langsung duduk di samping Nenek",
-        "alat": "stabilo",
-        "label": "TERUS BERLATIH"
-       }
-      ],
-      "tulis": [
-       {
-        "teks": "akhir: sabar, tidak mengeluh, terus berlatih",
-        "warna": "biru"
-       }
-      ]
-     },
-     {
-      "narasi": "Hasilnya, kain selesai dan Dai bangga pada kuda kecil buatannya, walaupun agak miring.",
-      "tanda": [
-       {
-        "kutip": "Dai tersenyum bangga",
+        "kutip": "bertahan di langit sampai siang",
         "alat": "stabilo",
         "label": "HASIL"
        }
-      ],
-      "tulis": [
-       "sabar berlatih → bangga pada hasilnya"
       ]
      }
     ]
    },
    {
-    "jenis": "uji",
-    "judul": "Cek setiap opsi",
-    "langkah": "Opsi",
-    "ringkas": "Cocok dengan sikap Dai?",
-    "narasi": "Kita cek keempat opsi dengan sikap Dai: sabar dan terus berlatih.",
+    "jenis": "pernyataan",
+    "judul": "Opsi A: usul paling sering",
+    "langkah": "A",
+    "ringkas": "Bukan karena banyak bicara",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "A"
+    },
     "butir": [
      {
-      "narasi": "Opsi A, tetap berlatih dengan sabar walau hasilnya belum sempurna. Ini sama dengan Dai yang tetap berlatih walau ikatannya miring.",
+      "narasi": "Apakah mereka memilih usul orang yang paling sering berbicara?",
       "tanda": [
        {
         "opsi": "A",
-        "benar": true,
-        "catatan": "sabar dan terus berlatih"
+        "alat": "sorot"
        }
       ]
      },
      {
-      "narasi": "Opsi B, berhenti mencoba ketika salah. Ini kebalikan Dai, yang tidak berhenti walau ikatannya miring.",
+      "narasi": "Rangka baru dipilih dari hasil percobaan, bukan dari siapa yang banyak berbicara."
+     },
+     {
+      "narasi": "Tidak sesuai cerita. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "tidak sesuai cerita"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B: menggabungkan usul",
+    "langkah": "B",
+    "ringkas": "Sesuai peristiwa",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah mereka menggabungkan dua usul setelah menimbangnya?",
       "tanda": [
        {
         "opsi": "B",
-        "benar": false,
-        "catatan": "Dai tidak berhenti"
+        "alat": "sorot"
        }
       ]
      },
      {
-      "narasi": "Opsi C, hanya menunggu orang lain bekerja. Itu seperti Dai di awal, yang hanya menonton. Itu bukan sikap akhirnya.",
+      "narasi": "Mereka melihat kelebihan dan kekurangan kedua layang-layang, lalu memakai bagian terbaiknya.",
+      "tanda": [
+       {
+        "kutip": "Punyamu cepat naik",
+        "alat": "stabilo",
+        "label": "KELEBIHAN"
+       },
+       {
+        "kutip": "Punyamu tidak patah",
+        "alat": "stabilo",
+        "label": "KELEBIHAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Tindakan ini sama dengan cerita. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "dua ide digabung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C: sendiri-sendiri",
+    "langkah": "C",
+    "ringkas": "Itu yang gagal",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah bekerja sendiri-sendiri memberi hasil baik?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Saat membuat sendiri-sendiri, kedua layang-layang punya masalah.",
+      "tanda": [
+       {
+        "kutip": "mereka membuat layang-layang sendiri-sendiri",
+        "alat": "garis",
+        "label": "CARA YANG GAGAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Cara ini justru gagal. Jadi opsi C salah.",
       "tanda": [
        {
         "opsi": "C",
         "benar": false,
-        "catatan": "itu sikap awal Dai"
+        "catatan": "cara yang gagal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D: menghindar",
+    "langkah": "D",
+    "ringkas": "Berlawanan dengan akhir",
+    "narasi": "",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Apakah mereka terus saling menghindar?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
        }
       ]
      },
      {
-      "narasi": "Opsi D, memilih kegiatan yang cepat selesai. Dai di awal memang mengeluh karena kain lama selesai. Di akhir, ia justru sabar menjalani prosesnya.",
+      "narasi": "Gita justru bergeser mendekat, lalu mereka bekerja bersama.",
+      "tanda": [
+       {
+        "kutip": "Gita bergeser mendekat.",
+        "alat": "stabilo",
+        "label": "MENDEKAT"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini berlawanan dengan cerita. Jadi opsi D salah.",
       "tanda": [
        {
         "opsi": "D",
         "benar": false,
-        "catatan": "bertentangan dengan sikap akhir"
+        "catatan": "mereka justru mendekat"
        }
       ]
      }
@@ -184,18 +273,18 @@
     "jenis": "jebakan",
     "judul": "Awas jebakan",
     "langkah": "Jebakan",
-    "ringkas": "Sikap akhir, bukan awal",
-    "narasi": "Hati-hati memilih sikap yang diteladani.",
+    "ringkas": "Ambil dari yang berhasil",
+    "narasi": "Pelajaran bukan sekadar yang terjadi di cerita.",
     "butir": [
      {
-      "narasi": "Opsi C dan D mirip sikap Dai di awal cerita. Padahal yang ditanyakan sikap Dai di akhir cerita.",
+      "narasi": "Bekerja sendiri-sendiri memang terjadi, tetapi hasilnya kurang baik. Ambil pelajaran dari tindakan yang membuahkan hasil.",
       "tulis": [
        {
-        "teks": "✗ memilih sikap Dai di awal cerita",
+        "teks": "✗ Terjadi di cerita → pelajaran",
         "warna": "merah"
        },
        {
-        "teks": "✓ pilih sikap tokoh di akhir cerita",
+        "teks": "✓ Tindakan yang berhasil → pelajaran",
         "warna": "hijau"
        }
       ]
@@ -206,19 +295,19 @@
     "jenis": "jawab",
     "judul": "Jawaban",
     "langkah": "Jawaban",
-    "ringkas": "Sikap akhir → teladan",
-    "narasi": "Jadi jawabannya A.",
+    "ringkas": "B",
+    "narasi": "Jadi jawabannya B.",
     "butir": [
      {
-      "narasi": "Konsepnya merefleksikan peristiwa cerita dalam kehidupan sehari-hari. Tipsnya, cari sikap tokoh di akhir cerita, lalu cocokkan dengan keadaan nyata.",
+      "narasi": "Konsepnya merefleksikan peristiwa cerita. Tipsnya, cari tindakan yang membuahkan hasil baik, lalu cocokkan dengan kehidupan nyata.",
       "tulis": [
        {
-        "teks": "Jawaban: A",
+        "teks": "Jawaban: B",
         "warna": "biru"
        },
-       "Konsep: refleksi cerita ke kehidupan nyata",
+       "Konsep: refleksi peristiwa cerita",
        {
-        "teks": "Tips: sikap akhir tokoh = teladan",
+        "teks": "Tips: tindakan + hasil = pelajaran",
         "warna": "hijau"
        }
       ]

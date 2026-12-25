@@ -1,0 +1,508 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "P6-MTK-26",
+ "paket": 6,
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Penjualan Pempek Harian",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Penjualan Pempek Harian"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Arya dari Yogyakarta dan Siti dari Cirebon membantu mencatat penjualan pempek di dua toko, yaitu Toko Musi dan Toko Ampera. Diagram batang berikut menunjukkan banyak porsi pempek yang terjual setiap hari selama tujuh hari, dari Senin sampai Minggu."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg viewBox=\"0 0 900 590\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"590\" fill=\"#ffffff\"/><rect id=\"legenda-musi\" x=\"80\" y=\"14\" width=\"28\" height=\"28\" fill=\"#2b6cb0\"/><text id=\"teks-legenda-musi\" x=\"118\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Toko Musi</text><rect id=\"legenda-ampera\" x=\"330\" y=\"14\" width=\"28\" height=\"28\" fill=\"#dd6b20\"/><text id=\"teks-legenda-ampera\" x=\"368\" y=\"40\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Toko Ampera</text><text id=\"judul-sumbu-y\" x=\"8\" y=\"84\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Porsi</text><line x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-0\" x=\"62\" y=\"529\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">0</text><line x1=\"70\" y1=\"420\" x2=\"880\" y2=\"420\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-20\" x=\"62\" y=\"429\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">20</text><line x1=\"70\" y1=\"320\" x2=\"880\" y2=\"320\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-40\" x=\"62\" y=\"329\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">40</text><line x1=\"70\" y1=\"220\" x2=\"880\" y2=\"220\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-60\" x=\"62\" y=\"229\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">60</text><line x1=\"70\" y1=\"120\" x2=\"880\" y2=\"120\" stroke=\"#cfcfcf\" stroke-width=\"1\"/><text id=\"sumbu-y-80\" x=\"62\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">80</text><line id=\"sumbu-x\" x1=\"70\" y1=\"520\" x2=\"880\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><line id=\"garis-sumbu-y\" x1=\"70\" y1=\"120\" x2=\"70\" y2=\"520\" stroke=\"#333\" stroke-width=\"2\"/><g id=\"seri-musi\"><rect id=\"batang-musi-sen\" x=\"84\" y=\"245\" width=\"42\" height=\"275\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-sen\" x=\"105\" y=\"237\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">55</text><rect id=\"batang-musi-sel\" x=\"198\" y=\"320\" width=\"42\" height=\"200\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-sel\" x=\"219\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text><rect id=\"batang-musi-rab\" x=\"312\" y=\"220\" width=\"42\" height=\"300\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-rab\" x=\"333\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">60</text><rect id=\"batang-musi-kam\" x=\"426\" y=\"320\" width=\"42\" height=\"200\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-kam\" x=\"447\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text><rect id=\"batang-musi-jum\" x=\"540\" y=\"245\" width=\"42\" height=\"275\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-jum\" x=\"561\" y=\"237\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">55</text><rect id=\"batang-musi-sab\" x=\"654\" y=\"220\" width=\"42\" height=\"300\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-sab\" x=\"675\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">60</text><rect id=\"batang-musi-min\" x=\"768\" y=\"320\" width=\"42\" height=\"200\" fill=\"#2b6cb0\"/><text id=\"nilai-musi-min\" x=\"789\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text></g><g id=\"seri-ampera\"><rect id=\"batang-ampera-sen\" x=\"130\" y=\"295\" width=\"42\" height=\"225\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-sen\" x=\"151\" y=\"287\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">45</text><rect id=\"batang-ampera-sel\" x=\"244\" y=\"220\" width=\"42\" height=\"300\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-sel\" x=\"265\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">60</text><rect id=\"batang-ampera-rab\" x=\"358\" y=\"270\" width=\"42\" height=\"250\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-rab\" x=\"379\" y=\"262\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">50</text><rect id=\"batang-ampera-kam\" x=\"472\" y=\"170\" width=\"42\" height=\"350\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-kam\" x=\"493\" y=\"162\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">70</text><rect id=\"batang-ampera-jum\" x=\"586\" y=\"320\" width=\"42\" height=\"200\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-jum\" x=\"607\" y=\"312\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">40</text><rect id=\"batang-ampera-sab\" x=\"700\" y=\"195\" width=\"42\" height=\"325\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-sab\" x=\"721\" y=\"187\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">65</text><rect id=\"batang-ampera-min\" x=\"814\" y=\"245\" width=\"42\" height=\"275\" fill=\"#dd6b20\"/><text id=\"nilai-ampera-min\" x=\"835\" y=\"237\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#1a1a1a\">55</text></g><text id=\"hari-sen\" x=\"128\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sen</text><text id=\"hari-sel\" x=\"242\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sel</text><text id=\"hari-rab\" x=\"356\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Rab</text><text id=\"hari-kam\" x=\"470\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Kam</text><text id=\"hari-jum\" x=\"584\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Jum</text><text id=\"hari-sab\" x=\"698\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Sab</text><text id=\"hari-min\" x=\"812\" y=\"558\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"26\" fill=\"#1a1a1a\">Min</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Arya mengamati penjualan pempek di Toko Musi. Modus penjualan harian Toko Musi adalah ... porsi.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "40"
+   },
+   {
+    "huruf": "B",
+    "teks": "50"
+   },
+   {
+    "huruf": "C",
+    "teks": "55"
+   },
+   {
+    "huruf": "D",
+    "teks": "60"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Apa yang diminta?",
+    "langkah": "Pahami",
+    "ringkas": "Modus = paling sering",
+    "narasi": "Kita lihat dulu apa yang diminta.",
+    "butir": [
+     {
+      "narasi": "Soal meminta modus penjualan harian Toko Musi.",
+      "tanda": [
+       {
+        "kutip": "Modus penjualan harian Toko Musi",
+        "alat": "stabilo",
+        "label": "DITANYA"
+       },
+       {
+        "svg": "seri-musi",
+        "alat": "sorot",
+        "label": "TOKO MUSI"
+       },
+       {
+        "svg": "seri-ampera",
+        "alat": "coret",
+        "label": "PENGECOH"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi kita hanya melihat batang biru, dan batang jingga milik Toko Ampera tidak dipakai."
+     },
+     {
+      "narasi": "Modus adalah nilai yang paling sering muncul. Jadi kita hitung berapa kali setiap nilai muncul pada batang Toko Musi.",
+      "tulis": [
+       "Modus = nilai yang paling sering muncul"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung kemunculan",
+    "langkah": "Hitung",
+    "ringkas": "Hitung tiap nilai",
+    "narasi": "Kita catat nilai tiap batang biru, lalu hitung kemunculannya.",
+    "butir": [
+     {
+      "narasi": "Yang ditanya adalah modus penjualan Toko Musi.",
+      "tanda": [
+       {
+        "svg": "seri-musi",
+        "alat": "sorot",
+        "label": "BATANG BIRU"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "modus = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "nama": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum",
+        "Sab",
+        "Min"
+       ],
+       "judul": "Toko Musi",
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Langkah satu: nilai empat puluh muncul pada hari Selasa, Kamis, dan Minggu. Jadi muncul tiga kali.",
+      "tanda": [
+       {
+        "svg": "nilai-musi-sel",
+        "alat": "sorot",
+        "label": "TIGA KALI"
+       },
+       {
+        "svg": "nilai-musi-kam",
+        "alat": "sorot"
+       },
+       {
+        "svg": "nilai-musi-min",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Nilai 40",
+        "teks": "40 muncul 3 kali",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "nilai-musi-sel"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "aktif": [
+        40
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: nilai lima puluh lima muncul pada hari Senin dan Jumat. Jadi muncul dua kali.",
+      "tanda": [
+       {
+        "svg": "nilai-musi-sen",
+        "alat": "sorot",
+        "label": "DUA KALI"
+       },
+       {
+        "svg": "nilai-musi-jum",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Nilai 55",
+        "teks": "55 muncul 2 kali",
+        "dari": [
+         {
+          "angka": "55",
+          "svg": "nilai-musi-sen"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "sudah": [
+        40
+       ],
+       "aktif": [
+        55
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah tiga: nilai enam puluh muncul pada hari Rabu dan Sabtu. Jadi muncul dua kali.",
+      "tanda": [
+       {
+        "svg": "nilai-musi-rab",
+        "alat": "sorot",
+        "label": "DUA KALI"
+       },
+       {
+        "svg": "nilai-musi-sab",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "③ Nilai 60",
+        "teks": "60 muncul 2 kali",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "nilai-musi-rab"
+         }
+        ],
+        "hasil": {
+         "angka": "2",
+         "id": "h3"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "sudah": [
+        40,
+        55
+       ],
+       "aktif": [
+        60
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah empat: cek apakah semua hari sudah terhitung. Tiga ditambah dua ditambah dua sama dengan tujuh hari, jadi lengkap.",
+      "tulis": [
+       {
+        "label": "④ Cek",
+        "teks": "3 + 2 + 2 = 7",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "2",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "7",
+         "id": "h4"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "sudah": [
+        40,
+        55,
+        60
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi nilai yang paling sering muncul adalah empat puluh.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "modus = 40 → A",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "40",
+          "opsi": "A"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        55,
+        40,
+        60,
+        40,
+        55,
+        60,
+        40
+       ],
+       "sudah": [
+        40,
+        55,
+        60
+       ],
+       "menang": 40
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Asal opsi yang salah",
+    "narasi": "Sekarang kita cek semua opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, empat puluh. Nilai ini muncul tiga kali, paling sering dibanding nilai lain.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "muncul 3 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima puluh. Tidak ada batang Toko Musi yang bernilai lima puluh, jadi tidak mungkin menjadi modus.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tidak ada datanya"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, lima puluh lima. Nilai ini hanya muncul dua kali, kalah dari empat puluh.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "hanya 2 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam puluh. Ini batang tertinggi, tetapi hanya muncul dua kali. Modus bukan nilai terbesar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "tertinggi, bukan modus"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Paling sering, bukan tertinggi",
+    "narasi": "Ada dua kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, memilih batang yang paling tinggi. Modus bukan nilai terbesar, tetapi nilai yang paling sering muncul.",
+      "tulis": [
+       {
+        "teks": "✗ modus = 60 (tertinggi)",
+        "warna": "merah",
+        "dari": [
+         {
+          "angka": "60",
+          "svg": "nilai-musi-rab"
+         }
+        ]
+       },
+       {
+        "teks": "✓ modus = 40 (paling sering)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "40",
+          "svg": "nilai-musi-sel"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, ikut membaca batang jingga milik Toko Ampera. Padahal yang ditanya hanya Toko Musi.",
+      "tanda": [
+       {
+        "svg": "seri-ampera",
+        "alat": "coret",
+        "label": "BUKAN DIPAKAI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "✗ memakai data Toko Ampera",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ hanya batang biru Toko Musi",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung kemunculan",
+    "narasi": "Jadi jawabannya A, empat puluh porsi.",
+    "butir": [
+     {
+      "narasi": "Konsepnya modus. Tipsnya, hitung kemunculan setiap nilai, lalu pilih yang paling sering.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 40",
+        "warna": "biru",
+        "dari": [
+         {
+          "angka": "40",
+          "opsi": "A"
+         }
+        ]
+       },
+       "Konsep: modus = paling sering muncul",
+       {
+        "teks": "Tips: hitung kemunculan tiap nilai",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

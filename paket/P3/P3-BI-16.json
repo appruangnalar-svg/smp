@@ -1,0 +1,311 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P3-BI-16",
+ "paket": 3,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 16,
+ "subelemen": "Menjelaskan perubahan unsur intrinsik",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Irama di Batang Kuantan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Irama di Batang Kuantan"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pagi itu, aku berdiri di tepi Batang Kuantan, Kuantan Singingi. Air sungai berkilau diterpa matahari. Di depanku ada jalur milik kampung kami. Perahu panjang itu dibuat dari satu batang kayu dan akan dipakai pada lomba pacu jalur. Ini kali pertama aku, Rafi, menjadi anak pacu bersama puluhan pendayung lain."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Aku bangga karena tubuhku paling kuat. Saat latihan, aku mendayung sekuat tenaga. Namun, jalur malah oleng ke kiri dan ke kanan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "“Rafi, jangan terlalu cepat!” seru Pak Amran, tukang concang yang berdiri di bagian depan jalur. Aku kesal. Wajahku terasa panas karena ditegur di depan teman-teman. Dalam hati, kupikir teman-temanku yang terlalu lamban."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sore itu Pak Amran menghampiriku. “Dayung yang kuat itu bagus, Fi. Namun, jalur melaju karena dayung yang seirama,” katanya pelan. Aku malu dan hanya mengangguk. Malam harinya, aku terus teringat kata-katanya."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Pada hari lomba, tepian sungai dipenuhi penonton yang bersorak. Tabuhan gendang bersahutan di sepanjang sungai. Aku mengatur napas dan mendengarkan aba-aba. Kali ini aku mengikuti irama dayung temanku di depan. Jalur meluncur lurus dan cepat. Kami tiba di garis akhir sedikit di belakang jalur lawan."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kami memang belum menang pada lomba itu. Namun, aku tidak lagi merasa teman-temanku lamban. Aku memeluk mereka satu per satu. Dadaku terasa lapang, dan aku tersenyum lega."
+   }
+  ],
+  "pertanyaan": "Bagaimana perubahan sikap Rafi dari awal sampai akhir cerita? Tentukan Benar atau Salah untuk setiap pernyataan!",
+  "pernyataan": [
+   "Pada awal cerita, Rafi menganggap teman-temannya terlalu lamban.",
+   "Rafi tetap menganggap teman-temannya lamban sampai lomba selesai.",
+   "Rafi mulai menyesuaikan dayungnya setelah lomba selesai."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 16",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam belas. Baca dulu ceritanya dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Pahami pertanyaan",
+    "langkah": "Pahami",
+    "ringkas": "Bandingkan awal dan akhir",
+    "narasi": "Kita mulai dari pertanyaannya.",
+    "butir": [
+     {
+      "narasi": "Kata kuncinya: perubahan sikap Rafi. Jadi kita bandingkan sikap Rafi di awal dan di akhir cerita.",
+      "tanda": [
+       {
+        "kutip": "perubahan sikap Rafi",
+        "alat": "lingkar",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       "awal Rafi: ? → akhir Rafi: ?"
+      ]
+     },
+     {
+      "narasi": "Arti pilihannya. Benar artinya ada kalimat di cerita yang mendukung. Salah artinya bertentangan dengan cerita atau tidak ada buktinya.",
+      "tulis": [
+       {
+        "teks": "BENAR = ada kalimat buktinya",
+        "warna": "hijau"
+       },
+       {
+        "teks": "SALAH = bertentangan / tanpa bukti",
+        "warna": "merah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Pikiran Rafi di awal",
+    "narasi": "Pernyataan satu: pada awal cerita, Rafi menganggap teman-temannya terlalu lamban.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah di awal cerita Rafi memang menganggap teman-temannya lamban?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Setelah ditegur saat latihan, Rafi berkata dalam hati bahwa temannya terlalu lamban.",
+      "tulis": [
+       "awal: Rafi pikir teman lamban"
+      ],
+      "tanda": [
+       {
+        "kutip": "Dalam hati, kupikir teman-temanku yang terlalu lamban",
+        "alat": "stabilo",
+        "label": "PIKIRAN RAFI"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini pikiran Rafi, dan pernyataan kita memang tentang apa yang Rafi anggap."
+     },
+     {
+      "narasi": "Kalimat buktinya ada dan isinya sama. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "pikiran Rafi di awal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Bagaimana di akhir?",
+    "narasi": "Pernyataan dua: Rafi tetap menganggap teman-temannya lamban sampai lomba selesai.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah anggapan itu bertahan sampai akhir cerita?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di akhir cerita, Rafi justru bilang ia tidak lagi merasa temannya lamban. Ini bertentangan dengan pernyataan dua.",
+      "tanda": [
+       {
+        "kutip": "aku tidak lagi merasa teman-temanku lamban",
+        "alat": "stabilo",
+        "label": "SIKAP AKHIR"
+       }
+      ],
+      "tulis": [
+       "awal: teman lamban → akhir: tidak lagi",
+       {
+        "teks": "sikap Rafi berubah",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Karena bertentangan dengan cerita, pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "di akhir sudah berubah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Sebelum atau sesudah lomba?",
+    "narasi": "Pernyataan tiga: Rafi mulai menyesuaikan dayungnya setelah lomba selesai.",
+    "butir": [
+     {
+      "narasi": "Yang kita cek: kapan Rafi mulai menyesuaikan dayungnya, saat lomba atau sesudahnya?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada hari lomba, Rafi sudah mengikuti irama dayung temannya. Jadi penyesuaian itu terjadi saat lomba berlangsung.",
+      "tanda": [
+       {
+        "kutip": "Kali ini aku mengikuti irama dayung temanku di depan",
+        "alat": "stabilo",
+        "label": "SAAT LOMBA"
+       }
+      ],
+      "tulis": [
+       "saat lomba: ikut irama teman"
+      ]
+     },
+     {
+      "narasi": "Baru sesudah itu mereka tiba di garis akhir. Lomba selesai belakangan, jadi urutannya terbalik dari pernyataan tiga.",
+      "tanda": [
+       {
+        "kutip": "Kami tiba di garis akhir sedikit di belakang jalur lawan",
+        "alat": "stabilo",
+        "label": "LOMBA SELESAI"
+       }
+      ],
+      "tulis": [
+       "urutan: ikut irama → tiba di garis akhir"
+      ]
+     },
+     {
+      "narasi": "Rafi berubah sebelum lomba selesai, bukan sesudahnya. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "berubah saat lomba"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Cek urutan waktu",
+    "narasi": "Pernyataan tiga paling sering menjebak.",
+    "butir": [
+     {
+      "narasi": "Perubahan Rafi dimulai dari nasihat sore hari, lalu tampak nyata saat lomba."
+     },
+     {
+      "narasi": "Jangan mengira perubahan itu baru terjadi di akhir cerita.",
+      "tulis": [
+       {
+        "teks": "✗ mengira perubahan terjadi di akhir",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ cek urutan: sebelum, saat, atau sesudah?",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bandingkan awal dan akhir",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perubahan sikap tokoh. Tipsnya, bandingkan sikap tokoh di awal dengan di akhir, lalu cek kapan perubahan itu terjadi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: perubahan sikap tokoh",
+       {
+        "teks": "Tips: bandingkan awal vs akhir + cek waktu",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

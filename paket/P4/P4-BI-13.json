@@ -1,0 +1,234 @@
+{
+ "versi_format": "bahas-smp-0.7",
+ "id": "P4-BI-13",
+ "paket": 4,
+ "mapel": "Bahasa Indonesia",
+ "nomor": 13,
+ "subelemen": "Menjelaskan ide pokok atau fokus utama teks",
+ "level": "Pemahaman Inferensial",
+ "bentuk": "MCMA",
+ "kunci": [
+  "C",
+  "D"
+ ],
+ "judul": "Brosur Museum Geologi Bandung",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Museum Geologi Bandung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Menelusuri jejak bumi, dari batu hingga fosil."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 900 420\"><rect x=\"10\" y=\"10\" width=\"880\" height=\"400\" rx=\"14\" fill=\"#FFFBEB\" stroke=\"#78350F\" stroke-width=\"3\"/><g id=\"ruang-1\"><rect x=\"30\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#FDE68A\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"165\" y=\"100\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Batuan</text><text x=\"165\" y=\"130\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">dan Mineral</text></g><g id=\"ruang-2\"><rect x=\"315\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#BAE6FD\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"450\" y=\"100\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Gunung Api</text><text x=\"450\" y=\"130\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">dan Gempa</text></g><g id=\"ruang-3\"><rect x=\"600\" y=\"30\" width=\"270\" height=\"160\" rx=\"10\" fill=\"#BBF7D0\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"735\" y=\"115\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Fosil</text></g><g id=\"loket\"><rect x=\"30\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#E5E7EB\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"165\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Loket</text></g><g id=\"pintu-keluar\"><rect x=\"315\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#E5E7EB\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"450\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Pintu Keluar</text></g><g id=\"ruang-4\"><rect x=\"600\" y=\"250\" width=\"270\" height=\"140\" rx=\"10\" fill=\"#FBCFE8\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"735\" y=\"327\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#451A03\">Ruang Sumber Daya</text></g><g id=\"nomor-1\"><circle cx=\"60\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"60\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">1</text></g><g id=\"nomor-2\"><circle cx=\"345\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"345\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">2</text></g><g id=\"nomor-3\"><circle cx=\"630\" cy=\"62\" r=\"22\" fill=\"#B45309\"/><text x=\"630\" y=\"70\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">3</text></g><g id=\"nomor-4\"><circle cx=\"630\" cy=\"282\" r=\"22\" fill=\"#B45309\"/><text x=\"630\" y=\"290\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#FFFFFF\">4</text></g><path id=\"jalur\" d=\"M165,250 L165,164 L735,164 L735,252 M645,364 L572,364\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"5\" stroke-dasharray=\"12 8\"/><polygon points=\"312,152 312,176 328,164\" fill=\"#DC2626\"/><polygon points=\"597,152 597,176 613,164\" fill=\"#DC2626\"/><polygon points=\"722,250 748,250 735,268\" fill=\"#DC2626\"/><polygon points=\"574,351 574,377 556,364\" fill=\"#DC2626\"/><text id=\"label-jalur\" x=\"450\" y=\"229\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#DC2626\">Jalur kunjungan</text><rect id=\"semua-denah\" x=\"10\" y=\"10\" width=\"880\" height=\"400\" fill=\"none\"/></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Museum Geologi terletak di Jalan Diponegoro, Kota Bandung. Di sini pengunjung dapat mengenal bumi yang kita tempati melalui koleksi batuan, mineral, dan fosil. Penjelasan tiap koleksi disusun sederhana sehingga cocok untuk pelajar dan keluarga. Museum ini nyaman dikunjungi saat libur sekolah maupun akhir pekan."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Jelajahi Empat Ruang Pamer"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ruang pertama adalah Ruang Batuan dan Mineral. Di sini pengunjung mengenal batuan beku, batuan sedimen, dan batuan malihan. Selanjutnya, Ruang Gunung Api dan Gempa menjelaskan mengapa gunung meletus dan bumi bergetar. Ruang Fosil memamerkan sisa makhluk hidup masa lampau yang membatu. Terakhir, Ruang Sumber Daya menunjukkan manfaat bahan tambang bagi kehidupan sehari-hari. Setiap ruang memiliki penjelasan singkat di dekat koleksi."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Tips Berkunjung"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Ikuti jalur kunjungan pada denah agar tidak ada ruang yang terlewat. Mulailah dari loket, lalu menuju ruang bernomor satu sampai ruang bernomor empat. Tersedia pemandu yang siap menjawab pertanyaan pengunjung. Pengunjung dimohon tidak menyentuh koleksi yang dilindungi kaca. Bawalah buku catatan untuk mencatat hal menarik."
+   },
+   {
+    "tipe": "judul",
+    "teks": "Ayo Berkunjung!"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Belajar tentang bumi tidak harus membosankan. Ajak teman dan keluarga untuk menemukan keajaiban di bawah kaki kita. Dengan memahami bumi, kita juga belajar menjaganya. Mari jadikan kunjungan berikutnya lebih bermakna."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Informasi kunjungan: 0800-0000-0000"
+   }
+  ],
+  "pertanyaan": "Apa tujuan utama brosur tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Memberi tahu pembaca bahwa Museum Geologi terletak di Jalan Diponegoro, Bandung."
+   },
+   {
+    "huruf": "B",
+    "teks": "Menjelaskan proses terbentuknya batuan beku, batuan sedimen, dan batuan malihan."
+   },
+   {
+    "huruf": "C",
+    "teks": "Memperkenalkan koleksi dan ruang pamer Museum Geologi kepada pengunjung."
+   },
+   {
+    "huruf": "D",
+    "teks": "Mengajak pembaca berkunjung dan belajar tentang bumi di museum."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu brosur dan pertanyaannya.",
+    "butir": [
+     {
+      "jeda": 6,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Cari isi pokok",
+    "langkah": "Pahami",
+    "ringkas": "Utama ≠ rincian",
+    "narasi": "Tujuan utama adalah hal yang paling banyak dibahas dan menjadi alasan brosur dibuat.",
+    "butir": [
+     {
+      "narasi": "Sebagian besar brosur memperkenalkan koleksi dan ruang pamer, dari batuan sampai sumber daya.",
+      "tanda": [
+       {
+        "kutip": "Jelajahi Empat Ruang Pamer",
+        "alat": "stabilo",
+        "label": "RUANG PAMER"
+       },
+       {
+        "svg": "semua-denah",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di bagian akhir, brosur mengajak pembaca berkunjung dan belajar tentang bumi.",
+      "tanda": [
+       {
+        "kutip": "Ajak teman dan keluarga untuk menemukan keajaiban di bawah kaki kita.",
+        "alat": "stabilo",
+        "label": "AJAKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi pokok: perkenalan koleksi + ajakan berkunjung",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sesuai teks atau tidak?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, letak museum di Jalan Diponegoro. Ini keterangan singkat di awal, bukan tujuan brosur dibuat.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya info lokasi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, proses terbentuknya batuan. Brosur hanya menyebut jenis batuan, tidak menjelaskan prosesnya.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "proses tidak dibahas"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, memperkenalkan koleksi dan ruang pamer. Ini isi terbanyak brosur, lengkap dengan denah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "isi terbanyak brosur"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, mengajak berkunjung dan belajar tentang bumi. Ini ajakan di bagian penutup brosur.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "ajakan di bagian akhir"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Rincian ≠ tujuan",
+    "narasi": "Ini jebakan di soal tujuan utama.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, memilih rincian kecil yang tertulis jelas, seperti alamat atau jenis batuan, padahal itu hanya pelengkap.",
+      "tulis": [
+       {
+        "teks": "✗ rincian kecil = tujuan utama",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tujuan = isi terbanyak + ajakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari isi pokok & ajakan",
+    "narasi": "Jadi jawabannya opsi C dan opsi D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya ide pokok atau fokus utama teks. Tipsnya, pada brosur, perhatikan isi terbanyak dan kalimat ajakan di akhir.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C dan D",
+        "warna": "biru"
+       },
+       "Konsep: ide pokok / fokus utama",
+       {
+        "teks": "Tips: isi terbanyak + kalimat ajakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "kompetensi": "Pemahaman Inferensial"
+}

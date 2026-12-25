@@ -1,303 +1,381 @@
 {
-  "versi_format": "bahas-smp-0.7",
-  "id": "P2-MTK-29",
-  "paket": 2,
-  "mapel": "Matematika",
-  "nomor": 29,
-  "elemen": "Data dan Peluang",
-  "subelemen": "Peluang",
-  "level": "Aplikasi",
-  "bentuk": "PG",
-  "kunci": "D",
-  "judul": "Roda Undian Melati",
-  "lembar": {
-    "blok": [
-      {
-        "tipe": "judul",
-        "teks": "Roda Undian Melati"
-      },
-      {
-        "tipe": "paragraf",
-        "teks": "Melati mengikuti permainan undian di bazar sekolah di Pekanbaru. Panitia menyediakan roda undian yang dibagi menjadi delapan juring sama besar. Sepeda, Tas, dan Buku adalah hadiah. Juring bertuliskan Ulang berarti peserta tidak mendapat hadiah."
-      },
-      {
-        "tipe": "svg",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 400 400\"><g id=\"roda\"><path id=\"buku-a\" d=\"M200,200 L200,30 A170,170 0 0 1 320,80 Z\" fill=\"#93C5FD\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"tas-a\" d=\"M200,200 L320,80 A170,170 0 0 1 370,200 Z\" fill=\"#FCD34D\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"ulang-a\" d=\"M200,200 L370,200 A170,170 0 0 1 320,320 Z\" fill=\"#E5E7EB\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"buku-b\" d=\"M200,200 L320,320 A170,170 0 0 1 200,370 Z\" fill=\"#93C5FD\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"sepeda\" d=\"M200,200 L200,370 A170,170 0 0 1 80,320 Z\" fill=\"#86EFAC\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"tas-b\" d=\"M200,200 L80,320 A170,170 0 0 1 30,200 Z\" fill=\"#FCD34D\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"buku-c\" d=\"M200,200 L30,200 A170,170 0 0 1 80,80 Z\" fill=\"#93C5FD\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"ulang-b\" d=\"M200,200 L80,80 A170,170 0 0 1 200,30 Z\" fill=\"#E5E7EB\" stroke=\"#fff\" stroke-width=\"3\"/></g><text x=\"244\" y=\"102\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Buku</text><text x=\"306\" y=\"172\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tas</text><text x=\"306\" y=\"252\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ulang</text><text x=\"244\" y=\"314\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Buku</text><text x=\"156\" y=\"314\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sepeda</text><text x=\"94\" y=\"252\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tas</text><text x=\"94\" y=\"172\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Buku</text><text x=\"156\" y=\"102\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ulang</text><circle cx=\"200\" cy=\"200\" r=\"10\" fill=\"#1E1B4B\"/><polygon id=\"panah\" points=\"186,6 214,6 200,38\" fill=\"#DC2626\"/></svg>",
-        "lebar": 0.5
-      },
-      {
-        "tipe": "paragraf",
-        "teks": "Melati memutar roda satu kali. Panah dapat berhenti pada juring mana pun dengan peluang yang sama."
-      }
-    ],
-    "pertanyaan": "Berapakah peluang panah berhenti pada juring hadiah selain buku?",
-    "opsi": [
-      {
-        "huruf": "A",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text></svg>",
-        "lebar": 0.2
-      },
-      {
-        "huruf": "B",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></svg>",
-        "lebar": 0.2
-      },
-      {
-        "huruf": "C",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></svg>",
-        "lebar": 0.2
-      },
-      {
-        "huruf": "D",
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></svg>",
-        "lebar": 0.2
-      }
+ "versi_format": "bahas-smp-0.8",
+ "id": "P2-MTK-29",
+ "paket": 2,
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Peluang",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Roda Undian Melati",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "judul",
+    "teks": "Roda Undian Melati"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melati mengikuti permainan undian di bazar sekolah di Pekanbaru. Panitia menyediakan roda undian yang dibagi menjadi delapan juring sama besar. Sepeda, Tas, dan Buku adalah hadiah. Juring bertuliskan Ulang berarti peserta tidak mendapat hadiah."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 400 400\"><g id=\"roda\"><path id=\"buku-a\" d=\"M200,200 L200,30 A170,170 0 0 1 320,80 Z\" fill=\"#93C5FD\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"tas-a\" d=\"M200,200 L320,80 A170,170 0 0 1 370,200 Z\" fill=\"#FCD34D\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"ulang-a\" d=\"M200,200 L370,200 A170,170 0 0 1 320,320 Z\" fill=\"#E5E7EB\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"buku-b\" d=\"M200,200 L320,320 A170,170 0 0 1 200,370 Z\" fill=\"#93C5FD\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"sepeda\" d=\"M200,200 L200,370 A170,170 0 0 1 80,320 Z\" fill=\"#86EFAC\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"tas-b\" d=\"M200,200 L80,320 A170,170 0 0 1 30,200 Z\" fill=\"#FCD34D\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"buku-c\" d=\"M200,200 L30,200 A170,170 0 0 1 80,80 Z\" fill=\"#93C5FD\" stroke=\"#fff\" stroke-width=\"3\"/><path id=\"ulang-b\" d=\"M200,200 L80,80 A170,170 0 0 1 200,30 Z\" fill=\"#E5E7EB\" stroke=\"#fff\" stroke-width=\"3\"/></g><text x=\"244\" y=\"102\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Buku</text><text x=\"306\" y=\"172\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tas</text><text x=\"306\" y=\"252\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ulang</text><text x=\"244\" y=\"314\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Buku</text><text x=\"156\" y=\"314\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Sepeda</text><text x=\"94\" y=\"252\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Tas</text><text x=\"94\" y=\"172\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Buku</text><text x=\"156\" y=\"102\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">Ulang</text><circle cx=\"200\" cy=\"200\" r=\"10\" fill=\"#1E1B4B\"/><polygon id=\"panah\" points=\"186,6 214,6 200,38\" fill=\"#DC2626\"/></svg>",
+    "lebar": 0.5
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Melati memutar roda satu kali. Panah dapat berhenti pada juring mana pun dengan peluang yang sama."
+   }
+  ],
+  "pertanyaan": "Berapakah peluang panah berhenti pada juring hadiah selain buku?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">1</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">2</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "B",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">5</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "C",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">4</text></svg>",
+    "lebar": 0.2
+   },
+   {
+    "huruf": "D",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 120 110\"><text x=\"60.0\" y=\"44\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">3</text><line x1=\"26.0\" y1=\"56\" x2=\"94.0\" y2=\"56\" stroke=\"#1E1B4B\" stroke-width=\"4\"/><text x=\"60.0\" y=\"98\" font-size=\"40\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1E1B4B\">8</text></svg>",
+    "lebar": 0.2
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 5,
+      "narasi": ""
+     }
     ]
-  },
-  "bahas": {
-    "adegan": [
-      {
-        "jenis": "buka",
-        "judul": "Soal nomor 29",
-        "langkah": "Soal",
-        "ringkas": "Baca dulu, ya!",
-        "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
-        "butir": [
-          {
-            "jeda": 5,
-            "narasi": ""
-          }
-        ]
-      },
-      {
-        "jenis": "baca",
-        "judul": "Tandai poin penting",
-        "langkah": "Pahami",
-        "ringkas": "Hadiah selain buku",
-        "narasi": "Kita tandai dulu poin pentingnya.",
-        "butir": [
-          {
-            "narasi": "Rodanya dibagi menjadi delapan juring sama besar. Jadi semua juring punya peluang yang sama.",
-            "tanda": [
-              {
-                "kutip": "delapan juring sama besar",
-                "alat": "lingkar",
-                "label": "8 JURING"
-              }
-            ],
-            "tulis": [
-              "8 juring sama besar"
-            ]
-          },
-          {
-            "narasi": "Yang disebut hadiah hanya sepeda, tas, dan buku.",
-            "tanda": [
-              {
-                "kutip": "Sepeda, Tas, dan Buku adalah hadiah",
-                "alat": "stabilo",
-                "label": "HADIAH"
-              }
-            ]
-          },
-          {
-            "narasi": "Juring Ulang bukan hadiah, jadi tidak boleh ikut dihitung.",
-            "tanda": [
-              {
-                "kutip": "Ulang berarti peserta tidak mendapat hadiah",
-                "alat": "stabilo",
-                "label": "BUKAN HADIAH"
-              }
-            ]
-          },
-          {
-            "narasi": "Yang ditanyakan adalah peluang berhenti di hadiah selain buku.",
-            "tanda": [
-              {
-                "kutip": "hadiah selain buku",
-                "alat": "garis",
-                "label": "YANG DICARI"
-              }
-            ],
-            "tulis": [
-              "dicari: hadiah selain buku"
-            ]
-          }
-        ]
-      },
-      {
-        "jenis": "hitung",
-        "judul": "Hitung juringnya",
-        "langkah": "Hitung",
-        "ringkas": "Sepeda + Tas = 3 juring",
-        "narasi": "Sekarang kita hitung juring yang kita butuhkan.",
-        "butir": [
-          {
-            "narasi": "Pertama, seluruh juring ada delapan. Ini akan jadi pembagi peluang.",
-            "tanda": [
-              {
-                "svg": "roda",
-                "alat": "sorot",
-                "label": "TOTAL 8"
-              }
-            ],
-            "tulis": [
-              "total juring = 8"
-            ]
-          },
-          {
-            "narasi": "Buku ada tiga juring, tetapi buku tidak termasuk yang dicari. Jadi kita coret.",
-            "tanda": [
-              {
-                "svg": "buku-a",
-                "alat": "coret",
-                "label": "BUKU"
-              },
-              {
-                "svg": "buku-b",
-                "alat": "coret"
-              },
-              {
-                "svg": "buku-c",
-                "alat": "coret"
-              }
-            ],
-            "tulis": [
-              {
-                "teks": "Buku = 3 juring ✗",
-                "warna": "merah"
-              }
-            ]
-          },
-          {
-            "narasi": "Hadiah selain buku adalah sepeda satu juring dan tas dua juring. Jumlahnya tiga juring.",
-            "tanda": [
-              {
-                "svg": "sepeda",
-                "alat": "sorot",
-                "label": "SEPEDA 1"
-              },
-              {
-                "svg": "tas-a",
-                "alat": "sorot",
-                "label": "TAS"
-              },
-              {
-                "svg": "tas-b",
-                "alat": "sorot"
-              }
-            ],
-            "tulis": [
-              {
-                "teks": "Sepeda 1 + Tas 2 = 3 juring",
-                "warna": "biru"
-              }
-            ]
-          },
-          {
-            "narasi": "Peluangnya tiga per delapan. Pecahan ini sudah paling sederhana.",
-            "tulis": [
-              {
-                "teks": "P = 3/8",
-                "warna": "hijau"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "jenis": "uji",
-        "judul": "Cek setiap opsi",
-        "langkah": "Opsi",
-        "ringkas": "Dari mana opsi salah?",
-        "narasi": "Kita cek keempat opsi.",
-        "butir": [
-          {
-            "narasi": "Opsi A, satu per dua, muncul kalau tiga dibagi enam, yaitu banyak juring hadiah. Padahal pembaginya harus seluruh juring.",
-            "tanda": [
-              {
-                "opsi": "A",
-                "benar": false,
-                "catatan": "3/6, pembagi salah"
-              }
-            ]
-          },
-          {
-            "narasi": "Opsi B, tiga per lima, muncul kalau tiga dibagi lima, yaitu juring selain buku. Pembaginya lagi-lagi bukan seluruh juring.",
-            "tanda": [
-              {
-                "opsi": "B",
-                "benar": false,
-                "catatan": "dibagi juring selain buku"
-              }
-            ]
-          },
-          {
-            "narasi": "Opsi C, tiga per empat, sama dengan enam per delapan. Ini muncul kalau buku ikut dihitung sebagai hadiah yang dicari.",
-            "tanda": [
-              {
-                "opsi": "C",
-                "benar": false,
-                "catatan": "buku ikut dihitung"
-              }
-            ]
-          },
-          {
-            "narasi": "Opsi D, tiga per delapan, sesuai hasil hitungan kita.",
-            "tanda": [
-              {
-                "opsi": "D",
-                "benar": true,
-                "catatan": "3/8"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "jenis": "jebakan",
-        "judul": "Awas jebakan",
-        "langkah": "Jebakan",
-        "ringkas": "Pembagi = semua juring",
-        "narasi": "Ini jebakan yang sering terjadi.",
-        "butir": [
-          {
-            "narasi": "Kesalahannya, membagi dengan banyak juring tertentu saja, atau ikut menghitung buku. Padahal pembaginya selalu seluruh juring.",
-            "tulis": [
-              {
-                "teks": "✗ pembagi = juring hadiah atau bukan buku",
-                "warna": "merah"
-              },
-              {
-                "teks": "✓ pembagi = semua juring = 8",
-                "warna": "hijau"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "jenis": "jawab",
-        "judul": "Jawaban",
-        "langkah": "Jawaban",
-        "ringkas": "Peluang = 3/8",
-        "narasi": "Jadi jawabannya D, tiga per delapan.",
-        "butir": [
-          {
-            "narasi": "Konsepnya peluang kejadian sederhana. Tipsnya, hitung dulu juring yang diminta soal, lalu bagi dengan seluruh juring pada roda.",
-            "tulis": [
-              {
-                "teks": "Jawaban: D · 3/8",
-                "warna": "biru"
-              },
-              "Konsep: peluang = juring yang dicari : seluruh juring",
-              {
-                "teks": "Tips: pembagi selalu semua juring",
-                "warna": "hijau"
-              }
-            ]
-          }
-        ]
-      }
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Hadiah selain buku",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Rodanya dibagi menjadi delapan juring sama besar. Jadi semua juring punya peluang yang sama.",
+      "tanda": [
+       {
+        "kutip": "delapan juring sama besar",
+        "alat": "lingkar",
+        "label": "8 JURING"
+       }
+      ],
+      "tulis": [
+       "semua juring sama besar → peluang sama"
+      ]
+     },
+     {
+      "narasi": "Yang disebut hadiah hanya sepeda, tas, dan buku.",
+      "tanda": [
+       {
+        "kutip": "Sepeda, Tas, dan Buku adalah hadiah",
+        "alat": "stabilo",
+        "label": "HADIAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Juring Ulang bukan hadiah, jadi tidak boleh ikut dihitung.",
+      "tanda": [
+       {
+        "kutip": "Ulang berarti peserta tidak mendapat hadiah",
+        "alat": "stabilo",
+        "label": "BUKAN HADIAH"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanyakan adalah peluang berhenti di hadiah selain buku.",
+      "tanda": [
+       {
+        "kutip": "hadiah selain buku",
+        "alat": "garis",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       "dicari: hadiah selain buku"
+      ]
+     }
     ]
-  }
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung peluangnya",
+    "langkah": "Hitung",
+    "ringkas": "Juring dicari : semua juring",
+    "narasi": "Sekarang kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Pertama, yang diketahui: roda dibagi menjadi delapan juring sama besar. Ini jadi pembagi peluang.",
+      "tanda": [
+       {
+        "svg": "roda",
+        "alat": "sorot",
+        "label": "TOTAL JURING"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "semua juring = 8",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "delapan juring sama besar"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: peluang panah berhenti di hadiah selain buku.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "peluang hadiah selain buku = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Rumusnya: peluang sama dengan juring yang dicari dibagi semua juring.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "peluang = juring dicari : semua juring"
+       }
+      ]
+     },
+     {
+      "narasi": "Juring buku ada tiga, tetapi buku tidak dicari. Jadi kita coret.",
+      "tanda": [
+       {
+        "svg": "buku-a",
+        "alat": "coret",
+        "label": "BUKU"
+       },
+       {
+        "svg": "buku-b",
+        "alat": "coret"
+       },
+       {
+        "svg": "buku-c",
+        "alat": "coret"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hitung juring yang dicari. Juring sepeda dan dua juring tas kita hitung satu per satu.",
+      "tanda": [
+       {
+        "svg": "sepeda",
+        "alat": "sorot",
+        "label": "SEPEDA"
+       },
+       {
+        "svg": "tas-a",
+        "alat": "sorot",
+        "label": "TAS"
+       },
+       {
+        "svg": "tas-b",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu tambah satu tambah satu, hasilnya tiga.",
+      "tulis": [
+       {
+        "label": "① Juring",
+        "teks": "1 + 1 + 1 = 3",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "sepeda"
+         },
+         {
+          "angka": "1",
+          "svg": "tas-a"
+         },
+         {
+          "angka": "1",
+          "svg": "tas-b"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ganti ke rumus. Tiga dibagi delapan, hasilnya tiga per delapan. Pecahan ini sudah paling sederhana.",
+      "tulis": [
+       {
+        "label": "② Ganti",
+        "teks": "3 : 8 = 3/8",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "h1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "3/8",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi peluangnya tiga per delapan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "peluang = 3/8",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "3/8",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Kita cek keempat opsi.",
+    "butir": [
+     {
+      "narasi": "Opsi A, satu per dua, muncul kalau tiga dibagi enam, yaitu banyak juring hadiah. Padahal pembaginya harus seluruh juring.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "3/6, pembagi salah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga per lima, muncul kalau tiga dibagi lima, yaitu juring selain buku. Pembaginya lagi-lagi bukan seluruh juring.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "dibagi juring selain buku"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga per empat, sama dengan enam per delapan. Ini muncul kalau buku ikut dihitung sebagai hadiah yang dicari.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "buku ikut dihitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tiga per delapan, sesuai hasil hitungan kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "3/8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pembagi = semua juring",
+    "narasi": "Ini jebakan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kesalahannya, membagi dengan banyak juring tertentu saja, atau ikut menghitung buku. Padahal pembaginya selalu seluruh juring.",
+      "tulis": [
+       {
+        "teks": "✗ pembagi = juring hadiah atau bukan buku",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pembagi = semua juring = 8",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Peluang = 3/8",
+    "narasi": "Jadi jawabannya D, tiga per delapan.",
+    "butir": [
+     {
+      "narasi": "Konsepnya peluang kejadian sederhana. Tipsnya, hitung dulu juring yang diminta soal, lalu bagi dengan seluruh juring pada roda.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 3/8",
+        "warna": "biru"
+       },
+       "Konsep: peluang = juring yang dicari : seluruh juring",
+       {
+        "teks": "Tips: pembagi selalu semua juring",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }
