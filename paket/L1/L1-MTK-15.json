@@ -1,0 +1,279 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-15",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 15,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Kekongruenan dan Kesebangunan",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Pasti",
+  "Belum tentu"
+ ],
+ "kunci": [
+  "Belum tentu",
+  "Pasti",
+  "Belum tentu"
+ ],
+ "judul": "Potongan Kain Perca",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Bu Halimah di Martapura membuat selimut dari kain perca. Ia memotong kain secara berpasangan, dan hanya mencatat satu keterangan untuk setiap pasang potongan."
+   }
+  ],
+  "pertanyaan": "Tentukan Pasti atau Belum tentu bahwa setiap pasang potongan berikut kongruen!",
+  "pernyataan": [
+   "Dua potongan persegi panjang yang luasnya sama-sama 24 dm².",
+   "Dua potongan persegi yang kelilingnya sama-sama 12 dm.",
+   "Dua potongan belah ketupat yang panjang sisinya sama-sama 2 dm."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 15",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Cari contoh yang berbeda",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Kongruen artinya bentuk dan ukurannya sama persis, sehingga bisa saling menutupi.",
+      "tanda": [
+       {
+        "kutip": "kongruen",
+        "alat": "garis",
+        "label": "SYARATNYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "kongruen = sama bentuk, sama ukuran",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Caranya, coba cari dua potongan yang berbeda tetapi keterangannya sama. Kalau ketemu, jawabannya belum tentu.",
+      "tulis": [
+       {
+        "teks": "ada contoh berbeda → belum tentu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Luas sama, ukuran?",
+    "narasi": "Pernyataan satu: dua persegi panjang dengan luas dua puluh empat desimeter persegi.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah ukurannya pasti sama?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Persegi panjang pertama bisa berukuran enam kali empat.",
+      "tulis": [
+       {
+        "teks": "6 × 4 = 24"
+       }
+      ]
+     },
+     {
+      "narasi": "Persegi panjang kedua bisa berukuran delapan kali tiga.",
+      "tulis": [
+       {
+        "teks": "8 × 3 = 24"
+       }
+      ]
+     },
+     {
+      "narasi": "Luasnya sama, tetapi ukurannya berbeda. Jadi pernyataan satu: belum tentu.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Belum tentu",
+        "catatan": "6 × 4 dan 8 × 3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Persegi: satu ukuran cukup",
+    "narasi": "Pernyataan dua: dua persegi dengan keliling dua belas desimeter.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah sisinya pasti sama?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Keempat sisi persegi sama panjang. Dua belas dibagi empat sama dengan tiga desimeter.",
+      "tulis": [
+       {
+        "teks": "sisi = 12 : 4 = 3 dm",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "12 dm"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Semua sudut persegi siku-siku. Jadi bentuknya juga pasti sama.",
+      "tulis": [
+       {
+        "teks": "sisi sama, sudut 90° semua"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi dan sudutnya pasti sama. Jadi pernyataan dua: pasti.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Pasti",
+        "catatan": "sisi = 3 dm"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Sudutnya bisa beda",
+    "narasi": "Pernyataan tiga: dua belah ketupat dengan sisi dua desimeter.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah bentuknya pasti sama?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Keempat sisinya memang sama. Tetapi belah ketupat bisa lebih pipih atau lebih tegak.",
+      "tanda": [
+       {
+        "kutip": "panjang sisinya sama-sama 2 dm",
+        "alat": "garis",
+        "label": "HANYA SISI"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang satu sudutnya bisa enam puluh derajat, yang lain delapan puluh derajat.",
+      "tulis": [
+       {
+        "teks": "sisi 2 dm: sudut 60° atau 80°"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisinya sama, sudutnya bisa berbeda. Jadi pernyataan tiga: belum tentu.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Belum tentu",
+        "catatan": "sudut bisa berbeda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sama satu hal belum cukup",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Luas sama belum tentu kongruen. Sisi sama juga belum tentu kongruen. Sudutnya harus ikut diperiksa.",
+      "tulis": [
+       {
+        "teks": "✗ luas atau sisi sama → kongruen",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sisi dan sudut bersesuaian harus sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari contoh penyangkal",
+    "narasi": "Jadi jawabannya: belum tentu, pasti, belum tentu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya syarat bangun datar kongruen. Tipsnya, cari satu contoh yang berbeda. Kalau ada, jawabannya belum tentu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Belum tentu · Pasti · Belum tentu",
+        "warna": "biru"
+       },
+       "Konsep: syarat bangun kongruen",
+       {
+        "teks": "Tips: periksa sisi dan sudutnya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

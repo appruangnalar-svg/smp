@@ -1,0 +1,374 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-10",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 10,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Pita Tepi Mading",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Pengurus OSIS di Kendari menempelkan pita di sekeliling tepi papan mading yang berbentuk persegi panjang. Pita yang terpakai tepat 56 dm. Ukuran mading ditunjukkan pada gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 650 295\"><rect width=\"650\" height=\"295\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"mading\"><rect x=\"110\" y=\"50\" width=\"380\" height=\"180\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"6\"/></g><text x=\"300\" y=\"150\" font-size=\"34\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#B45309\">MADING</text><text id=\"panjang\" x=\"300\" y=\"268\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">(3x + 1) dm</text><text id=\"lebar\" x=\"502\" y=\"148\" font-size=\"24\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">(x + 3) dm</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Lebar papan mading tersebut adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "6 dm"
+   },
+   {
+    "huruf": "B",
+    "teks": "9 dm"
+   },
+   {
+    "huruf": "C",
+    "teks": "16 dm"
+   },
+   {
+    "huruf": "D",
+    "teks": "19 dm"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 10",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sepuluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Pita = keliling",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Pita menempel di sekeliling tepi. Jadi panjang pita sama dengan keliling mading.",
+      "tanda": [
+       {
+        "kutip": "di sekeliling tepi",
+        "alat": "garis",
+        "label": "KELILING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "panjang pita = keliling",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya lebarnya, bukan nilai x. Ini penting.",
+      "tanda": [
+       {
+        "kutip": "Lebar papan mading",
+        "alat": "stabilo",
+        "label": "YANG DITANYA"
+       },
+       {
+        "svg": "lebar",
+        "alat": "lingkar",
+        "label": "LEBAR"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari x, lalu lebarnya",
+    "langkah": "Hitung",
+    "ringkas": "Dua tahap",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui kelilingnya lima puluh enam desimeter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "keliling = 56 dm",
+        "dari": [
+         {
+          "angka": "56",
+          "kutip": "56 dm"
+         }
+        ],
+        "hasil": {
+         "angka": "56",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Panjangnya tiga x tambah satu, dan lebarnya x tambah tiga.",
+      "tulis": [
+       {
+        "teks": "p = 3x + 1 ; l = x + 3",
+        "dari": [
+         {
+          "angka": "3x + 1",
+          "svg": "panjang"
+         },
+         {
+          "angka": "x + 3",
+          "svg": "lebar"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3x + 1",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "x + 3",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: lebarnya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "lebar = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Keliling persegi panjang sama dengan dua kali panjang tambah lebar.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "K = 2 × (p + l)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan panjang dan lebar. Tiga x tambah x sama dengan empat x. Satu tambah tiga sama dengan empat.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "p + l = 3x + 1 + x + 3 = 4x + 4",
+        "dari": [
+         {
+          "angka": "3x + 1",
+          "hasil": "d2"
+         },
+         {
+          "angka": "x + 3",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "4x + 4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: keliling dibagi dua, hasilnya panjang tambah lebar. Lima puluh enam dibagi dua sama dengan dua puluh delapan.",
+      "tulis": [
+       {
+        "label": "② Bagi 2",
+        "teks": "4x + 4 = 56 : 2 = 28",
+        "dari": [
+         {
+          "angka": "4x + 4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "56",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "28",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kurangi empat. Empat x sama dengan dua puluh empat, jadi x sama dengan enam.",
+      "tulis": [
+       {
+        "label": "③ Cari x",
+        "teks": "4x = 28 − 4 = 24 → x = 6",
+        "dari": [
+         {
+          "angka": "28",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: lebarnya x tambah tiga. Enam tambah tiga sama dengan sembilan.",
+      "tulis": [
+       {
+        "label": "④ Lebar",
+        "teks": "l = 6 + 3 = 9",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "9",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, lebar mading sembilan desimeter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "lebar = 9 dm",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam desimeter. Itu nilai x, belum ditambah tiga.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "baru nilai x"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sembilan desimeter, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "6 + 3 = 9"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam belas desimeter. Ini muncul kalau kelilingnya tidak dibagi dua dulu, sehingga x menjadi tiga belas.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "4x + 4 = 56, lupa 2 kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, sembilan belas desimeter. Itu panjangnya, bukan lebarnya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu panjang: 3 × 6 + 1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "x belum tentu jawabannya",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Setelah menemukan x, lihat lagi pertanyaannya. Yang diminta adalah lebar.",
+      "tulis": [
+       {
+        "teks": "✗ x = 6, jadi lebarnya 6",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ lebar = x + 3 = 9",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Baca lagi yang ditanya",
+    "narasi": "Jadi jawabannya B, sembilan desimeter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya persamaan linear dari keliling. Tipsnya, setelah menemukan x, masukkan lagi ke ukuran yang ditanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 9 dm",
+        "warna": "biru"
+       },
+       "Konsep: persamaan linear dari keliling",
+       {
+        "teks": "Tips: x ketemu → masukkan ke yang ditanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

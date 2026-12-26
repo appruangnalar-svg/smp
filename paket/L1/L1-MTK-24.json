@@ -1,0 +1,418 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-24",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 24,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Penalaran",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "C",
+  "D"
+ ],
+ "judul": "Desain Stiker Diperbesar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Meutia dari Banda Aceh membuat desain stiker berbentuk persegi panjang. Ukurannya ditunjukkan pada gambar. Garis putus-putus adalah diagonalnya."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 260\"><rect width=\"600\" height=\"260\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"stiker\"><rect x=\"200\" y=\"50\" width=\"200\" height=\"150\" fill=\"#FBCFE8\" stroke=\"#BE185D\" stroke-width=\"5\"/></g><g id=\"diagonal\"><line x1=\"200\" y1=\"200\" x2=\"400\" y2=\"50\" stroke=\"#475569\" stroke-width=\"3\" stroke-dasharray=\"10 7\"/></g><text id=\"panjang\" x=\"300\" y=\"236\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">4 cm</text><text id=\"lebar\" x=\"414\" y=\"134\" font-size=\"28\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">3 cm</text></svg>",
+    "lebar": 0.75
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Desain itu diperbesar dengan dilatasi berfaktor skala 3."
+   }
+  ],
+  "pertanyaan": "Pernyataan mana saja yang benar tentang stiker setelah diperbesar? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Kelilingnya menjadi 42 cm."
+   },
+   {
+    "huruf": "B",
+    "teks": "Luasnya menjadi 36 cm²."
+   },
+   {
+    "huruf": "C",
+    "teks": "Besar setiap sudutnya tetap 90°."
+   },
+   {
+    "huruf": "D",
+    "teks": "Panjang diagonalnya menjadi 15 cm."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 24",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Semua sisi dikali 3",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Stiker semula panjangnya empat sentimeter dan lebarnya tiga sentimeter.",
+      "tanda": [
+       {
+        "svg": "panjang",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "lebar",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "panjang 4 cm, lebar 3 cm",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "panjang"
+         },
+         {
+          "angka": "3",
+          "svg": "lebar"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Faktor skalanya tiga, jadi setiap ukuran panjang dikali tiga.",
+      "tanda": [
+       {
+        "kutip": "faktor skala 3",
+        "alat": "garis",
+        "label": "SKALA"
+       }
+      ]
+     },
+     {
+      "narasi": "Panjang barunya dua belas sentimeter, dan lebar barunya sembilan sentimeter.",
+      "tulis": [
+       {
+        "teks": "panjang baru = 4 × 3 = 12 cm",
+        "warna": "biru"
+       },
+       {
+        "teks": "lebar baru = 3 × 3 = 9 cm",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Keliling",
+    "langkah": "A",
+    "ringkas": "Pakai ukuran baru",
+    "narasi": "Opsi A: keliling empat puluh dua sentimeter.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa keliling stiker yang baru?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Keliling sama dengan dua kali panjang tambah lebar. Dua belas tambah sembilan sama dengan dua puluh satu.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "12 + 9 = 21",
+        "hasil": {
+         "angka": "21",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua kali dua puluh satu sama dengan empat puluh dua.",
+      "tulis": [
+       {
+        "label": "② Kali 2",
+        "teks": "2 × 21 = 42 cm",
+        "dari": [
+         {
+          "angka": "21",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "42",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kelilingnya empat puluh dua sentimeter. Jadi opsi A benar.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "2 × (12 + 9) = 42"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Luas",
+    "langkah": "B",
+    "ringkas": "Skala dikuadratkan",
+    "narasi": "Opsi B: luas tiga puluh enam sentimeter persegi.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa luas stiker yang baru?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua belas kali sembilan sama dengan seratus delapan.",
+      "tulis": [
+       {
+        "label": "① Luas baru",
+        "teks": "12 × 9 = 108 cm²",
+        "hasil": {
+         "angka": "108",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luas semula dua belas. Seratus delapan itu sembilan kali lipat, bukan tiga kali lipat, karena panjang dan lebar dua-duanya dikali tiga.",
+      "tulis": [
+       {
+        "teks": "12 × 3² = 108",
+        "dari": [
+         {
+          "angka": "108",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Luasnya seratus delapan, bukan tiga puluh enam. Jadi opsi B salah.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "harusnya 108 cm²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Besar sudut",
+    "langkah": "C",
+    "ringkas": "Bentuk tidak berubah",
+    "narasi": "Opsi C: besar sudutnya tetap.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah sudut ikut diperbesar?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dilatasi mengubah ukuran, tetapi bentuknya tetap. Persegi panjang tetap persegi panjang.",
+      "tulis": [
+       {
+        "teks": "bentuk tetap → sudut tetap 90°"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudutnya tetap sembilan puluh derajat. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "sudut tidak berubah"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Diagonal",
+    "langkah": "D",
+    "ringkas": "Pythagoras, lalu kali 3",
+    "narasi": "Opsi D: diagonal lima belas sentimeter.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa panjang diagonal yang baru?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagonal semula dicari dengan Pythagoras. Empat kuadrat tambah tiga kuadrat sama dengan dua puluh lima, akarnya lima.",
+      "tanda": [
+       {
+        "svg": "diagonal",
+        "alat": "sorot",
+        "label": "DIAGONAL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Semula",
+        "teks": "√(4² + 3²) = √25 = 5 cm",
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diagonal juga ukuran panjang, jadi dikali tiga. Lima kali tiga sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "② Kali 3",
+        "teks": "5 × 3 = 15 cm",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Diagonalnya lima belas sentimeter. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "5 × 3 = 15"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Luas dikali kuadrat skala",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, luas ikut dikali tiga. Padahal luas dikali tiga kuadrat, yaitu sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ luas baru = 12 × 3 = 36",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ luas baru = 12 × 3² = 108",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira sudutnya ikut membesar.",
+      "tulis": [
+       {
+        "teks": "✗ sudut 90° × 3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sudut tetap 90°",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Panjang ×3, luas ×9",
+    "narasi": "Jadi jawabannya A, C, dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya akibat dilatasi pada ukuran bangun. Tipsnya, ukuran panjang dikali skala, luas dikali kuadrat skala, dan sudut tetap.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, C, dan D",
+        "warna": "biru"
+       },
+       "Konsep: pengaruh faktor skala pada bangun",
+       {
+        "teks": "Tips: panjang × k, luas × k², sudut tetap",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

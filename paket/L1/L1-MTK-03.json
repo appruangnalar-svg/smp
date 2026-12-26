@@ -1,0 +1,519 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-03",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 3,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "D"
+ ],
+ "judul": "Persiapan Lomba Tujuh Belasan",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Karang taruna di Ambon menyiapkan lomba tujuh belasan. Empat panitia menaksir kebutuhan dengan membulatkan bilangan ke angka terdekat yang mudah dihitung."
+   }
+  ],
+  "pertanyaan": "Taksiran mana saja yang masuk akal? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Mendata 118 peserta, masing-masing 2 menit, membutuhkan waktu sekitar 2 jam."
+   },
+   {
+    "huruf": "B",
+    "teks": "Memotong 19 pita, masing-masing 48 cm, membutuhkan pita sekitar 10 meter."
+   },
+   {
+    "huruf": "C",
+    "teks": "Menyediakan 31 kardus berisi 22 botol air berarti ada sekitar 6.000 botol."
+   },
+   {
+    "huruf": "D",
+    "teks": "Panggung berukuran 7,9 m × 6,1 m mempunyai luas sekitar 48 m²."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 3",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Bulatkan, lalu cek satuan",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Taksiran masuk akal kalau nilainya dekat dengan hasil sebenarnya.",
+      "tanda": [
+       {
+        "kutip": "masuk akal",
+        "alat": "garis",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "masuk akal = dekat dengan hasil tepat",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Bilangannya dibulatkan dulu supaya mudah. Setelah itu, perhatikan satuannya.",
+      "tanda": [
+       {
+        "kutip": "membulatkan bilangan ke angka terdekat yang mudah dihitung",
+        "alat": "garis",
+        "label": "CARANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawaban benarnya lebih dari satu, jadi keempat opsi harus dicek.",
+      "tanda": [
+       {
+        "kutip": "Jawaban benar lebih dari satu.",
+        "alat": "garis",
+        "label": "CEK SEMUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Waktu mendata",
+    "langkah": "A",
+    "ringkas": "Ubah menit ke jam",
+    "narasi": "Opsi A: waktu mendata peserta.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah seratus delapan belas kali dua menit sekitar dua jam?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus delapan belas dibulatkan menjadi seratus dua puluh.",
+      "tulis": [
+       {
+        "label": "① Bulatkan",
+        "teks": "118 → 120",
+        "dari": [
+         {
+          "angka": "118",
+          "opsi": "A"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan dua menit. Hasilnya dua ratus empat puluh menit.",
+      "tulis": [
+       {
+        "label": "② Kalikan",
+        "teks": "120 × 2 = 240 menit",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "240",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu jam enam puluh menit. Dua ratus empat puluh dibagi enam puluh sama dengan empat jam.",
+      "tulis": [
+       {
+        "label": "③ Ke jam",
+        "teks": "240 : 60 = 4 jam",
+        "dari": [
+         {
+          "angka": "240",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seharusnya sekitar empat jam, bukan dua jam. Jadi opsi A tidak masuk akal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "± 4 jam, bukan 2 jam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Panjang pita",
+    "langkah": "B",
+    "ringkas": "Ubah cm ke m",
+    "narasi": "Opsi B: panjang pita.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah sembilan belas kali empat puluh delapan sentimeter sekitar sepuluh meter?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan belas dibulatkan menjadi dua puluh. Empat puluh delapan dibulatkan menjadi lima puluh.",
+      "tulis": [
+       {
+        "label": "① Bulatkan",
+        "teks": "19 → 20 ; 48 → 50",
+        "dari": [
+         {
+          "angka": "19",
+          "opsi": "B"
+         },
+         {
+          "angka": "48",
+          "opsi": "B"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "20",
+          "id": "h1"
+         },
+         {
+          "angka": "50",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh kali lima puluh sama dengan seribu sentimeter.",
+      "tulis": [
+       {
+        "label": "② Kalikan",
+        "teks": "20 × 50 = 1.000 cm",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "h1"
+         },
+         {
+          "angka": "50",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "1.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu meter seratus sentimeter. Seribu dibagi seratus sama dengan sepuluh meter.",
+      "tulis": [
+       {
+        "label": "③ Ke meter",
+        "teks": "1.000 : 100 = 10 m",
+        "dari": [
+         {
+          "angka": "1.000",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Taksirannya sepuluh meter. Jadi opsi B masuk akal.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "20 × 50 cm = 10 m"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Jumlah botol",
+    "langkah": "C",
+    "ringkas": "Hitung nolnya",
+    "narasi": "Opsi C: jumlah botol.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tiga puluh satu kali dua puluh dua sekitar enam ribu?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh satu dibulatkan menjadi tiga puluh. Dua puluh dua dibulatkan menjadi dua puluh.",
+      "tulis": [
+       {
+        "label": "① Bulatkan",
+        "teks": "31 → 30 ; 22 → 20",
+        "dari": [
+         {
+          "angka": "31",
+          "opsi": "C"
+         },
+         {
+          "angka": "22",
+          "opsi": "C"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "30",
+          "id": "h1"
+         },
+         {
+          "angka": "20",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Tiga puluh kali dua puluh sama dengan enam ratus.",
+      "tulis": [
+       {
+        "label": "② Kalikan",
+        "teks": "30 × 20 = 600",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h1"
+         },
+         {
+          "angka": "20",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "600",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Seharusnya sekitar enam ratus botol. Enam ribu itu sepuluh kali terlalu banyak. Jadi opsi C tidak masuk akal.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "± 600, bukan 6.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Luas panggung",
+    "langkah": "D",
+    "ringkas": "Bulatkan desimalnya",
+    "narasi": "Opsi D: luas panggung.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tujuh koma sembilan kali enam koma satu sekitar empat puluh delapan?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh koma sembilan dibulatkan menjadi delapan. Enam koma satu dibulatkan menjadi enam.",
+      "tulis": [
+       {
+        "label": "① Bulatkan",
+        "teks": "7,9 → 8 ; 6,1 → 6",
+        "dari": [
+         {
+          "angka": "7,9",
+          "opsi": "D"
+         },
+         {
+          "angka": "6,1",
+          "opsi": "D"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "h1"
+         },
+         {
+          "angka": "6",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan kali enam sama dengan empat puluh delapan meter persegi.",
+      "tulis": [
+       {
+        "label": "② Kalikan",
+        "teks": "8 × 6 = 48 m²",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "h1"
+         },
+         {
+          "angka": "6",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "48",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Taksirannya empat puluh delapan meter persegi. Jadi opsi D masuk akal.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "8 × 6 = 48 m²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satuan dan nol",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengubah satuan. Dua ratus empat puluh menit bukan dua jam empat puluh menit. Bagi dulu dengan enam puluh.",
+      "tulis": [
+       {
+        "teks": "✗ 240 menit = 2 jam 40 menit",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 240 : 60 = 4 jam",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, salah menghitung nol saat mengalikan puluhan.",
+      "tulis": [
+       {
+        "teks": "✗ 30 × 20 = 6.000",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 30 × 20 = 600",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bulatkan, hitung, cek satuan",
+    "narasi": "Jadi jawabannya B dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya estimasi pada berbagai satuan. Tipsnya, setelah membulatkan dan menghitung, ubah dulu ke satuan yang ditanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B (pita) dan D (panggung)",
+        "warna": "biru"
+       },
+       "Konsep: estimasi dalam berbagai satuan",
+       {
+        "teks": "Tips: samakan satuan sebelum membandingkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

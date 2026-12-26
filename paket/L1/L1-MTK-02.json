@@ -1,0 +1,403 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-02",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 2,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Belanja Perlengkapan Melukis",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Marlina dari Kupang ingin membeli empat perlengkapan melukis. Ia membawa uang Rp90.000."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 290\"><rect width=\"600\" height=\"290\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"r0\"><rect x=\"65\" y=\"20\" width=\"250\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c0\" x=\"190\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Barang</text><rect x=\"315\" y=\"20\" width=\"220\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c1\" x=\"425\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Harga</text></g><g id=\"r1\"><rect x=\"65\" y=\"70\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c0\" x=\"190\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Buku gambar</text><rect x=\"315\" y=\"70\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c1\" x=\"425\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Rp38.500</text></g><g id=\"r2\"><rect x=\"65\" y=\"120\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c0\" x=\"190\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Kuas</text><rect x=\"315\" y=\"120\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c1\" x=\"425\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Rp21.800</text></g><g id=\"r3\"><rect x=\"65\" y=\"170\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r3c0\" x=\"190\" y=\"203.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Cat air</text><rect x=\"315\" y=\"170\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r3c1\" x=\"425\" y=\"203.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Rp12.900</text></g><g id=\"r4\"><rect x=\"65\" y=\"220\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r4c0\" x=\"190\" y=\"253.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Palet</text><rect x=\"315\" y=\"220\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r4c1\" x=\"425\" y=\"253.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Rp9.400</text></g></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Sebelum ke kasir, Marlina membulatkan setiap harga ke puluhan ribu terdekat, lalu menjumlahkannya."
+   }
+  ],
+  "pertanyaan": "Taksiran total belanja dan keadaan uang Marlina yang tepat adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Rp60.000, uangnya tersisa sekitar Rp30.000"
+   },
+   {
+    "huruf": "B",
+    "teks": "Rp70.000, uangnya tersisa sekitar Rp20.000"
+   },
+   {
+    "huruf": "C",
+    "teks": "Rp80.000, uangnya tersisa sekitar Rp10.000"
+   },
+   {
+    "huruf": "D",
+    "teks": "Rp100.000, uangnya kurang sekitar Rp10.000"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 2",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Bulatkan tiap harga",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Uang yang dibawa sembilan puluh ribu rupiah. Ini nanti dibandingkan dengan taksiran total.",
+      "tanda": [
+       {
+        "kutip": "uang Rp90.000",
+        "alat": "stabilo",
+        "label": "UANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap harga dibulatkan dulu ke puluhan ribu terdekat, baru dijumlahkan.",
+      "tanda": [
+       {
+        "kutip": "membulatkan setiap harga ke puluhan ribu terdekat",
+        "alat": "garis",
+        "label": "CARANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "bulatkan ke puluhan ribu, lalu jumlahkan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Taksir total belanja",
+    "langkah": "Hitung",
+    "ringkas": "Lihat angka ribuannya",
+    "narasi": "Kita bulatkan harga satu per satu.",
+    "butir": [
+     {
+      "narasi": "Kita lihat harga buku gambar dan kuas.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "38.500 ; 21.800",
+        "dari": [
+         {
+          "angka": "38.500",
+          "svg": "r1c1"
+         },
+         {
+          "angka": "21.800",
+          "svg": "r2c1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "38.500",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "21.800",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Lalu harga cat air dan palet.",
+      "tulis": [
+       {
+        "teks": "12.900 ; 9.400",
+        "dari": [
+         {
+          "angka": "12.900",
+          "svg": "r3c1"
+         },
+         {
+          "angka": "9.400",
+          "svg": "r4c1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12.900",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "9.400",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: taksiran total, lalu cukup atau tidak uangnya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "total taksiran = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: tiga puluh delapan ribu lima ratus lebih dekat ke empat puluh ribu.",
+      "tulis": [
+       {
+        "label": "① Bulatkan",
+        "teks": "38.500 → 40.000",
+        "dari": [
+         {
+          "angka": "38.500",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "40.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh satu ribu delapan ratus lebih dekat ke dua puluh ribu.",
+      "tulis": [
+       {
+        "teks": "21.800 → 20.000",
+        "dari": [
+         {
+          "angka": "21.800",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "20.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua belas ribu sembilan ratus lebih dekat ke sepuluh ribu.",
+      "tulis": [
+       {
+        "teks": "12.900 → 10.000",
+        "dari": [
+         {
+          "angka": "12.900",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan ribu empat ratus juga lebih dekat ke sepuluh ribu, bukan ke nol.",
+      "tulis": [
+       {
+        "teks": "9.400 → 10.000",
+        "dari": [
+         {
+          "angka": "9.400",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "10.000",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: jumlahkan dalam ribuan. Empat puluh tambah dua puluh tambah sepuluh tambah sepuluh, sama dengan delapan puluh.",
+      "tulis": [
+       {
+        "label": "② Jumlah",
+        "teks": "40 + 20 + 10 + 10 = 80 (ribu)",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "h1"
+         },
+         {
+          "angka": "20",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "80",
+         "id": "h5"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: bandingkan dengan uangnya. Sembilan puluh ribu dikurangi delapan puluh ribu, sisa sepuluh ribu.",
+      "tulis": [
+       {
+        "label": "③ Sisa",
+        "teks": "90 − 80 = 10 (ribu)",
+        "dari": [
+         {
+          "angka": "90",
+          "kutip": "Rp90.000"
+         },
+         {
+          "angka": "80",
+          "hasil": "h5"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "h6"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi taksirannya delapan puluh ribu rupiah, dan uangnya tersisa sekitar sepuluh ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "Rp80.000, sisa ± Rp10.000",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam puluh ribu. Ini muncul kalau semua harga dibulatkan ke bawah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "30 + 20 + 10 + 0"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tujuh puluh ribu. Ini muncul kalau harga palet dianggap nol. Padahal sembilan ribu empat ratus dekat ke sepuluh ribu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "palet dianggap 0"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, delapan puluh ribu dengan sisa sekitar sepuluh ribu, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "40 + 20 + 10 + 10 = 80"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, seratus ribu. Ini muncul kalau semua harga dibulatkan ke atas.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "40 + 30 + 20 + 10"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tiap harga beda arah",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan membulatkan semua harga ke arah yang sama. Setiap harga dilihat sendiri, lebih dekat ke mana.",
+      "tulis": [
+       {
+        "teks": "✗ semua ke atas atau semua ke bawah",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ tiap harga ke puluhan ribu terdekat",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bulatkan satu per satu",
+    "narasi": "Jadi jawabannya C, delapan puluh ribu rupiah dan uangnya tersisa sekitar sepuluh ribu rupiah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya estimasi jumlah. Tipsnya, bulatkan setiap harga ke nilai terdekat, baru dijumlahkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · Rp80.000, sisa ± Rp10.000",
+        "warna": "biru"
+       },
+       "Konsep: estimasi jumlah beberapa harga",
+       {
+        "teks": "Tips: lihat angka ribuan tiap harga",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

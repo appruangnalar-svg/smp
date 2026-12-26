@@ -1,0 +1,554 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-17",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 17,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Menggeser Stensil Batik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Rini dari Lasem membuat motif batik dengan stensil segitiga. Stensil dicap di segitiga ABC, lalu digeser dan dicap lagi di segitiga A'B'C' seperti gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 584 486\"><rect width=\"584\" height=\"486\" rx=\"16\" fill=\"#fff\"/><line x1=\"50\" y1=\"45\" x2=\"50\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"45\" x2=\"94\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"138\" y1=\"45\" x2=\"138\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"182\" y1=\"45\" x2=\"182\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"226\" y1=\"45\" x2=\"226\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"314\" y1=\"45\" x2=\"314\" y2=\"441\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"358\" y1=\"45\" x2=\"358\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"402\" y1=\"45\" x2=\"402\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"490\" y1=\"45\" x2=\"490\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"534\" y1=\"45\" x2=\"534\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"441\" x2=\"534\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"397\" x2=\"534\" y2=\"397\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"353\" x2=\"534\" y2=\"353\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"309\" x2=\"534\" y2=\"309\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line id=\"sumbu-x\" x1=\"50\" y1=\"265\" x2=\"534\" y2=\"265\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"50\" y1=\"221\" x2=\"534\" y2=\"221\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"177\" x2=\"534\" y2=\"177\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"133\" x2=\"534\" y2=\"133\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"89\" x2=\"534\" y2=\"89\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"45\" x2=\"534\" y2=\"45\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><rect id=\"sumbu-y\" x=\"307\" y=\"45\" width=\"14\" height=\"396\" fill=\"none\"/><text x=\"50\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−6</text><text x=\"94\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−5</text><text x=\"138\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−4</text><text x=\"182\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−3</text><text x=\"226\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−2</text><text x=\"270\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−1</text><text x=\"358\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">1</text><text x=\"402\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">2</text><text x=\"446\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">3</text><text x=\"490\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">4</text><text x=\"534\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">5</text><text x=\"305\" y=\"448\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−4</text><text x=\"305\" y=\"404\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−3</text><text x=\"305\" y=\"360\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−2</text><text x=\"305\" y=\"316\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−1</text><text x=\"305\" y=\"228\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">1</text><text x=\"305\" y=\"184\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">2</text><text x=\"305\" y=\"140\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">3</text><text x=\"305\" y=\"96\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">4</text><text x=\"305\" y=\"52\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">5</text><text x=\"554\" y=\"272\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#334155\">x</text><text x=\"314\" y=\"31\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#334155\">y</text><polygon id=\"seg-abc\" points=\"94,221 226,221 138,89\" fill=\"#FDBA74\" fill-opacity=\".45\" stroke=\"#C2410C\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polygon id=\"seg-bay\" points=\"358,397 490,397 402,265\" fill=\"#93C5FD\" fill-opacity=\".45\" stroke=\"#1D4ED8\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><g id=\"titik-a\"><circle cx=\"94\" cy=\"221\" r=\"8\" fill=\"#C2410C\"/></g><text x=\"80\" y=\"211\" font-size=\"26\" text-anchor=\"end\" font-weight=\"700\" fill=\"#C2410C\">A</text><g id=\"titik-b\"><circle cx=\"226\" cy=\"221\" r=\"8\" fill=\"#C2410C\"/></g><text x=\"240\" y=\"211\" font-size=\"26\" text-anchor=\"start\" font-weight=\"700\" fill=\"#C2410C\">B</text><g id=\"titik-c\"><circle cx=\"138\" cy=\"89\" r=\"8\" fill=\"#C2410C\"/></g><text x=\"124\" y=\"79\" font-size=\"26\" text-anchor=\"end\" font-weight=\"700\" fill=\"#C2410C\">C</text><g id=\"bay-a\"><circle cx=\"358\" cy=\"397\" r=\"8\" fill=\"#1D4ED8\"/></g><text x=\"344\" y=\"427\" font-size=\"26\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1D4ED8\">A'</text><g id=\"bay-b\"><circle cx=\"490\" cy=\"397\" r=\"8\" fill=\"#1D4ED8\"/></g><text x=\"504\" y=\"427\" font-size=\"26\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1D4ED8\">B'</text><g id=\"bay-c\"><circle cx=\"402\" cy=\"265\" r=\"8\" fill=\"#1D4ED8\"/></g><text x=\"416\" y=\"253\" font-size=\"26\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1D4ED8\">C'</text></svg>",
+    "lebar": 0.85
+   }
+  ],
+  "pertanyaan": "Pergeseran yang dilakukan Rini adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "6 satuan ke kiri dan 4 satuan ke atas"
+   },
+   {
+    "huruf": "B",
+    "teks": "4 satuan ke kanan dan 6 satuan ke bawah"
+   },
+   {
+    "huruf": "C",
+    "teks": "6 satuan ke kanan dan 4 satuan ke bawah"
+   },
+   {
+    "huruf": "D",
+    "teks": "3 satuan ke kanan dan 4 satuan ke bawah"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 17",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Pilih sepasang titik",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Segitiga ABC adalah cap pertama. Segitiga A aksen B aksen C aksen adalah hasil gesernya.",
+      "tanda": [
+       {
+        "svg": "seg-abc",
+        "alat": "sorot",
+        "label": "ASAL"
+       },
+       {
+        "svg": "seg-bay",
+        "alat": "sorot",
+        "label": "HASIL"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada translasi, semua titik bergeser sama jauh. Jadi cukup pakai sepasang titik, yaitu A dan A aksen.",
+      "tanda": [
+       {
+        "svg": "titik-a",
+        "alat": "lingkar",
+        "label": "A"
+       },
+       {
+        "svg": "bay-a",
+        "alat": "lingkar",
+        "label": "A AKSEN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cukup cek 1 pasang titik",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung pergeserannya",
+    "langkah": "Hitung",
+    "ringkas": "Akhir dikurangi awal",
+    "narasi": "Kita hitung dari titik A ke A aksen.",
+    "butir": [
+     {
+      "narasi": "Diketahui titik A di minus lima koma satu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A(−5, 1)",
+        "dari": [
+         {
+          "angka": "−5",
+          "svg": "titik-a"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−5",
+          "id": "a1",
+          "kotak": false
+         },
+         {
+          "angka": "1",
+          "id": "a2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Titik A aksen di satu koma minus tiga.",
+      "tulis": [
+       {
+        "teks": "A'(1, −3)",
+        "dari": [
+         {
+          "angka": "1",
+          "svg": "bay-a"
+         },
+         {
+          "angka": "−3",
+          "svg": "bay-a"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "1",
+          "id": "b1",
+          "kotak": false
+         },
+         {
+          "angka": "−3",
+          "id": "b2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Yang ditanya: bergeser berapa, dan ke arah mana.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "pergeseran = … ?"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Langkah satu: x akhir dikurangi x awal. Satu dikurangi minus lima sama dengan enam. Positif, jadi ke kanan.",
+      "tulis": [
+       {
+        "label": "① Mendatar",
+        "teks": "x: 1 − (−5) = 6 → kanan",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "b1"
+         },
+         {
+          "angka": "−5",
+          "hasil": "a1"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         6,
+         -4
+        ]
+       },
+       "arah": "A"
+      }
+     },
+     {
+      "narasi": "Langkah dua: y akhir dikurangi y awal. Minus tiga dikurangi satu sama dengan minus empat. Negatif, jadi ke bawah.",
+      "tulis": [
+       {
+        "label": "② Tegak",
+        "teks": "y: −3 − 1 = −4 → bawah",
+        "dari": [
+         {
+          "angka": "−3",
+          "hasil": "b2"
+         },
+         {
+          "angka": "1",
+          "hasil": "a2"
+         }
+        ],
+        "hasil": {
+         "angka": "−4",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         6,
+         -4
+        ]
+       },
+       "arah": "A"
+      }
+     },
+     {
+      "narasi": "Jadi, pergeserannya enam satuan ke kanan dan empat satuan ke bawah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "6 kanan, 4 bawah",
+        "warna": "hijau"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         6,
+         -4
+        ]
+       },
+       "penuh": true
+      }
+     },
+     {
+      "narasi": "Cek dengan titik B. Minus dua ditambah enam sama dengan empat, satu dikurangi empat sama dengan minus tiga. Cocok dengan B aksen.",
+      "tanda": [
+       {
+        "svg": "bay-b",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "B(−2, 1) → (4, −3) = B' ✓"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -6,
+        5
+       ],
+       "y": [
+        -4,
+        5
+       ],
+       "asal": {
+        "A": [
+         -5,
+         1
+        ],
+        "B": [
+         -2,
+         1
+        ],
+        "C": [
+         -4,
+         4
+        ]
+       },
+       "ubah": {
+        "geser": [
+         6,
+         -4
+        ]
+       },
+       "penuh": true,
+       "jadi": true
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek arah dan angkanya",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A arahnya terbalik. Itu pergeseran dari hasil kembali ke asal.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dari hasil ke asal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B angkanya tertukar antara mendatar dan tegak.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "6 dan 4 tertukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam ke kanan dan empat ke bawah, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "−5 + 6 = 1 ; 1 − 4 = −3"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D menghitung dari titik B ke A aksen. Itu bukan pasangan yang benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "B ke A' bukan sepasang"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Titiknya harus sepasang",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan menghitung jarak antara dua gambar dari tepi yang berdekatan. Pakai titik yang sepasang.",
+      "tulis": [
+       {
+        "teks": "✗ dari B ke A': 3 satuan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ dari A ke A': 6 satuan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Akhir dikurangi awal",
+    "narasi": "Jadi jawabannya C, enam satuan ke kanan dan empat satuan ke bawah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menentukan translasi dari gambar. Tipsnya, pilih sepasang titik, lalu hitung akhir dikurangi awal.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 6 kanan, 4 bawah",
+        "warna": "biru"
+       },
+       "Konsep: menentukan translasi dari gambar",
+       {
+        "teks": "Tips: pakai titik sepasang, misalnya A dan A'",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

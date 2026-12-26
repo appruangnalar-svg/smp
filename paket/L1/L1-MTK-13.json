@@ -1,0 +1,341 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-13",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 13,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Kekongruenan dan Kesebangunan",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Dua Segitiga Beda Posisi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Segitiga ABC dan segitiga DEF berikut kongruen, tetapi posisinya berbeda. Besar sudut-sudutnya tertulis pada gambar."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 680 330\"><rect width=\"680\" height=\"330\" rx=\"16\" fill=\"#fff\"/><g id=\"seg-abc\"><polygon points=\"60.0,225.9 294.9,225.9 199.2,60.0\" fill=\"#FDBA74\" fill-opacity=\".5\" stroke=\"#C2410C\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"36.436\" y=\"245.842\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#C2410C\">A</text><text id=\"sudut-a\" x=\"114.378\" y=\"207.496\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">50°</text><text x=\"317.44\" y=\"247.853\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#C2410C\">B</text><text id=\"sudut-b\" x=\"242.962\" y=\"202.853\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">60°</text><text x=\"201.434\" y=\"43.0989\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#C2410C\">C</text><text id=\"sudut-c\" x=\"193.938\" y=\"126.772\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">70°</text><g id=\"seg-def\"><polygon points=\"582.9,159.3 370.0,60.0 386.7,250.8\" fill=\"#93C5FD\" fill-opacity=\".5\" stroke=\"#1D4ED8\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><text x=\"608.913\" y=\"168.283\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1D4ED8\">E</text><text id=\"sudut-e\" x=\"522.913\" y=\"166.283\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">50°</text><text x=\"355.087\" y=\"47.702\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1D4ED8\">F</text><text id=\"sudut-f\" x=\"404.415\" y=\"116.149\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">60°</text><text x=\"373.691\" y=\"282.299\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1D4ED8\">D</text><text id=\"sudut-d\" x=\"416.691\" y=\"205.821\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">70°</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Pasangan sisi yang sama panjang adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "AB dan DE"
+   },
+   {
+    "huruf": "B",
+    "teks": "AB dan EF"
+   },
+   {
+    "huruf": "C",
+    "teks": "BC dan DE"
+   },
+   {
+    "huruf": "D",
+    "teks": "AC dan DF"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 13",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Cocokkan lewat sudut",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Kedua segitiga kongruen. Artinya bentuk dan ukurannya sama persis, hanya posisinya berbeda.",
+      "tanda": [
+       {
+        "kutip": "kongruen",
+        "alat": "garis",
+        "label": "SAMA PERSIS"
+       }
+      ]
+     },
+     {
+      "narasi": "Karena posisinya diputar, jangan mencocokkan urutan hurufnya. Cocokkan besar sudutnya.",
+      "tanda": [
+       {
+        "svg": "seg-abc",
+        "alat": "sorot"
+       },
+       {
+        "svg": "seg-def",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "cocokkan sudut, bukan urutan huruf",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Pasangkan titik sudutnya",
+    "langkah": "Hitung",
+    "ringkas": "Sudut sama → titik sepasang",
+    "narasi": "Kita pasangkan sudut yang sama besar.",
+    "butir": [
+     {
+      "narasi": "Diketahui sudut A lima puluh derajat, B enam puluh derajat, dan C tujuh puluh derajat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = 50°, B = 60°, C = 70°",
+        "dari": [
+         {
+          "angka": "50°",
+          "svg": "sudut-a"
+         },
+         {
+          "angka": "60°",
+          "svg": "sudut-b"
+         },
+         {
+          "angka": "70°",
+          "svg": "sudut-c"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut D tujuh puluh derajat, E lima puluh derajat, dan F enam puluh derajat.",
+      "tulis": [
+       {
+        "teks": "D = 70°, E = 50°, F = 60°",
+        "dari": [
+         {
+          "angka": "70°",
+          "svg": "sudut-d"
+         },
+         {
+          "angka": "50°",
+          "svg": "sudut-e"
+         },
+         {
+          "angka": "60°",
+          "svg": "sudut-f"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: pasangan sisi yang sama panjang.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisi yang sama = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: A berpasangan dengan E, karena sama-sama lima puluh derajat.",
+      "tanda": [
+       {
+        "svg": "sudut-a",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "sudut-e",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Pasangkan",
+        "teks": "A ↔ E (50°)"
+       }
+      ]
+     },
+     {
+      "narasi": "B berpasangan dengan F, dan C berpasangan dengan D.",
+      "tanda": [
+       {
+        "svg": "sudut-b",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "sudut-f",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "B ↔ F (60°)"
+       },
+       {
+        "teks": "C ↔ D (70°)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ganti huruf pada sisi dengan pasangannya. Sisi AB menjadi EF, sisi BC menjadi FD, dan sisi AC menjadi ED.",
+      "tulis": [
+       {
+        "label": "② Sisi",
+        "teks": "AB = EF",
+        "warna": "biru"
+       },
+       {
+        "teks": "BC = FD"
+       },
+       {
+        "teks": "AC = ED"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, sisi AB sama panjang dengan sisi EF.",
+      "tanda": [
+       {
+        "svg": "sudut-a",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "sudut-b",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "sudut-e",
+        "alat": "lingkar"
+       },
+       {
+        "svg": "sudut-f",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "AB = EF",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Ganti hurufnya",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A mencocokkan huruf pertama dan kedua saja. Padahal pasangan AB adalah EF.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "hanya ikut urutan huruf"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, AB dan EF. Keduanya mengapit sudut lima puluh dan enam puluh derajat. Tepat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "A↔E, B↔F"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C salah. Pasangan BC adalah FD.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "BC pasangannya FD"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D salah. Pasangan AC adalah ED.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "AC pasangannya ED"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Huruf urut belum tentu sepasang",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mencocokkan A dengan D, B dengan E, dan C dengan F karena urut abjad.",
+      "tulis": [
+       {
+        "teks": "✗ AB = DE karena hurufnya urut",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ lihat sudutnya: A ↔ E, B ↔ F",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sudut dulu, baru sisi",
+    "narasi": "Jadi jawabannya B, AB dan EF.",
+    "butir": [
+     {
+      "narasi": "Konsepnya bagian yang bersesuaian pada segitiga kongruen. Tipsnya, pasangkan sudut yang sama besar, baru tentukan sisinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · AB dan EF",
+        "warna": "biru"
+       },
+       "Konsep: unsur bersesuaian pada segitiga kongruen",
+       {
+        "teks": "Tips: pasangkan sudut yang sama besar",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

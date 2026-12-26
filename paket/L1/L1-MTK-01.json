@@ -1,0 +1,321 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-01",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 1,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Bibit Kopi di Kintamani",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nyoman membantu ayahnya menanam bibit kopi di Kintamani. Di lahan itu ada 42 baris tanaman. Setiap baris berisi 29 bibit kopi."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Nyoman ingin menaksir banyak bibit dengan cepat. Ia membulatkan kedua bilangan ke puluhan terdekat, lalu mengalikannya."
+   }
+  ],
+  "pertanyaan": "Taksiran banyak bibit kopi yang diperoleh Nyoman adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "800 bibit"
+   },
+   {
+    "huruf": "B",
+    "teks": "1.200 bibit"
+   },
+   {
+    "huruf": "C",
+    "teks": "1.500 bibit"
+   },
+   {
+    "huruf": "D",
+    "teks": "12.000 bibit"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 1",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Bulatkan ke puluhan",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ada empat puluh dua baris. Setiap baris berisi dua puluh sembilan bibit.",
+      "tanda": [
+       {
+        "kutip": "42 baris tanaman",
+        "alat": "stabilo",
+        "label": "BARIS"
+       },
+       {
+        "kutip": "29 bibit kopi",
+        "alat": "stabilo",
+        "label": "ISI TIAP BARIS"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua bilangan dibulatkan ke puluhan terdekat. Jadi kita tidak mencari hasil tepatnya.",
+      "tanda": [
+       {
+        "kutip": "membulatkan kedua bilangan ke puluhan terdekat",
+        "alat": "garis",
+        "label": "CARANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "dibulatkan ke puluhan terdekat",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Bulatkan, lalu kalikan",
+    "langkah": "Hitung",
+    "ringkas": "Lihat angka satuannya",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Kita tulis dulu yang diketahui. Banyak baris empat puluh dua, isi tiap baris dua puluh sembilan.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "baris = 42 ; isi = 29",
+        "dari": [
+         {
+          "angka": "42",
+          "kutip": "42 baris tanaman"
+         },
+         {
+          "angka": "29",
+          "kutip": "29 bibit kopi"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "42",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "29",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: taksiran banyak bibit.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "taksiran bibit = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: bulatkan empat puluh dua. Satuannya dua, kurang dari lima, jadi dibulatkan ke bawah menjadi empat puluh.",
+      "tulis": [
+       {
+        "label": "① Bulatkan",
+        "teks": "42 → 40",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "40",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: bulatkan dua puluh sembilan. Satuannya sembilan, lebih dari lima, jadi dibulatkan ke atas menjadi tiga puluh.",
+      "tulis": [
+       {
+        "label": "② Bulatkan",
+        "teks": "29 → 30",
+        "dari": [
+         {
+          "angka": "29",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kalikan. Empat puluh kali tiga puluh sama dengan seribu dua ratus.",
+      "tulis": [
+       {
+        "label": "③ Kalikan",
+        "teks": "40 × 30 = 1.200",
+        "dari": [
+         {
+          "angka": "40",
+          "hasil": "h1"
+         },
+         {
+          "angka": "30",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "1.200",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, taksirannya seribu dua ratus bibit.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "taksiran = 1.200 bibit",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.200",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Cek cara membulatkannya",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, delapan ratus. Ini muncul kalau dua puluh sembilan dibulatkan menjadi dua puluh. Padahal dua puluh sembilan lebih dekat ke tiga puluh.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "29 → 20: 40 × 20"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, seribu dua ratus, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "40 × 30 = 1.200"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, seribu lima ratus. Ini muncul kalau empat puluh dua dibulatkan menjadi lima puluh. Padahal empat puluh dua lebih dekat ke empat puluh.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "42 → 50: 50 × 30"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua belas ribu. Pembulatannya benar, tetapi nolnya kelebihan satu.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "nol kelebihan satu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung nolnya",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Saat mengalikan puluhan, banyak yang salah menghitung nol. Kalikan angka depannya dulu, lalu tempelkan dua nol.",
+      "tulis": [
+       {
+        "teks": "✗ 40 × 30 = 12.000",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 4 × 3 = 12, tambah dua nol → 1.200",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bulatkan ke yang terdekat",
+    "narasi": "Jadi jawabannya B, seribu dua ratus bibit.",
+    "butir": [
+     {
+      "narasi": "Konsepnya estimasi hasil kali. Tipsnya, lihat angka satuannya. Kurang dari lima ke bawah, lima atau lebih ke atas.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · 1.200 bibit",
+        "warna": "biru"
+       },
+       "Konsep: estimasi dengan pembulatan",
+       {
+        "teks": "Tips: satuan < 5 ke bawah, ≥ 5 ke atas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-36",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 36,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Tinggi Bibit Mangrove",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Siswa pencinta alam di Indramayu mengukur tinggi lima bibit mangrove, dalam cm. Satu hasil pengukuran belum terbaca sehingga ditulis n."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "20, 12, n, 17, 15"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Jangkauan data tersebut adalah 11 cm. Bibit yang tingginya n adalah bibit paling tinggi."
+   }
+  ],
+  "pertanyaan": "Nilai n adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "9"
+   },
+   {
+    "huruf": "B",
+    "teks": "11"
+   },
+   {
+    "huruf": "C",
+    "teks": "31"
+   },
+   {
+    "huruf": "D",
+    "teks": "23"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 36",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "n paling besar",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Jangkauannya sebelas sentimeter. Jangkauan adalah selisih data terbesar dan terkecil.",
+      "tanda": [
+       {
+        "kutip": "Jangkauan data tersebut adalah 11 cm",
+        "alat": "garis",
+        "label": "JANGKAUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "jangkauan = terbesar − terkecil",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Bibit n paling tinggi. Jadi n adalah data terbesar.",
+      "tanda": [
+       {
+        "kutip": "bibit paling tinggi",
+        "alat": "stabilo",
+        "label": "TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "n = data terbesar",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari nilai n",
+    "langkah": "Hitung",
+    "ringkas": "Terkecil + jangkauan",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui jangkauannya sebelas, dan data terbesarnya n.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "jangkauan = 11 ; terbesar = n",
+        "dari": [
+         {
+          "angka": "11",
+          "kutip": "11 cm"
+         }
+        ],
+        "hasil": {
+         "angka": "11",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: nilai n.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "n = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Jangkauan sama dengan data terbesar dikurangi data terkecil.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "J = terbesar − terkecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: cari data terkecil. Di antara dua puluh, dua belas, tujuh belas, dan lima belas, yang terkecil dua belas.",
+      "tulis": [
+       {
+        "label": "① Terkecil",
+        "teks": "terkecil = 12",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "20, 12, n, 17, 15"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        20,
+        12,
+        17,
+        15
+       ],
+       "nama": [
+        "1",
+        "2",
+        "4",
+        "5"
+       ],
+       "jangkauan": [
+        "min"
+       ]
+      }
+     },
+     {
+      "narasi": "Langkah dua: masukkan ke rumus. n dikurangi dua belas sama dengan sebelas.",
+      "tulis": [
+       {
+        "label": "② Masukkan",
+        "teks": "n − 12 = 11",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h1"
+         },
+         {
+          "angka": "11",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: n sama dengan sebelas ditambah dua belas, yaitu dua puluh tiga.",
+      "tulis": [
+       {
+        "label": "③ Hitung",
+        "teks": "n = 11 + 12 = 23",
+        "dari": [
+         {
+          "angka": "11",
+          "hasil": "d1"
+         },
+         {
+          "angka": "12",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "23",
+         "id": "h2"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        20,
+        12,
+        23,
+        17,
+        15
+       ],
+       "nama": [
+        "1",
+        "2",
+        "n",
+        "4",
+        "5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ]
+      }
+     },
+     {
+      "narasi": "Jadi, nilai n dua puluh tiga. Cek, dua puluh tiga memang paling besar.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "n = 23",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "23",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, sembilan. Selisihnya memang sebelas dari dua puluh, tetapi sembilan malah menjadi yang terkecil.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "20 − 11, malah terpendek"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, sebelas. Itu jangkauannya, bukan nilai n.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "itu jangkauan"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga puluh satu. Ini muncul kalau sebelas ditambahkan ke dua puluh, bukan ke data terkecil.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "20 + 11, harusnya 12 + 11"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua puluh tiga, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "23 − 12 = 11"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tambahkan ke yang terkecil",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangkauan diukur dari data terkecil. Jadi sebelas ditambahkan ke dua belas.",
+      "tulis": [
+       {
+        "teks": "✗ n = 20 + 11 = 31",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ n = 12 + 11 = 23",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jangkauan dari yang terkecil",
+    "narasi": "Jadi jawabannya D, dua puluh tiga.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jangkauan data. Tipsnya, tentukan dulu apakah data yang hilang itu yang terbesar atau yang terkecil.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 23",
+        "warna": "biru"
+       },
+       "Konsep: jangkauan data",
+       {
+        "teks": "Tips: terbesar = terkecil + jangkauan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

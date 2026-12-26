@@ -1,0 +1,331 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-06",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 6,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Papan Tulis Dewi",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Dewi menulis tiga pernyataan tentang bilangan berpangkat di papan tulis, lalu meminta teman-temannya memeriksa."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "−3² dan (−3)² mempunyai nilai yang sama.",
+   "7⁰ + 2⁻¹ = 1,5",
+   "(−2)³ × (−2)² = (−2)⁵"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 6",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ingat dulu sifatnya",
+    "langkah": "Pahami",
+    "ringkas": "Tiga sifat pangkat",
+    "narasi": "Kita ingat dulu sifat yang dibutuhkan.",
+    "butir": [
+     {
+      "narasi": "Bilangan selain nol, kalau dipangkatkan nol, hasilnya satu.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "a⁰ = 1"
+       }
+      ]
+     },
+     {
+      "narasi": "Pangkat negatif berarti satu per bilangan itu dengan pangkat positif.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "a⁻ⁿ = 1/aⁿ"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau bilangan pokoknya sama dan dikali, pangkatnya dijumlah.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Ada kurung atau tidak?",
+    "narasi": "Pernyataan satu: minus tiga kuadrat, dengan dan tanpa kurung.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah nilai keduanya sama?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tanpa kurung, yang dikuadratkan hanya tiga. Tanda minusnya dipasang setelah itu. Hasilnya minus sembilan.",
+      "tulis": [
+       {
+        "teks": "−3² = −(3 × 3) = −9"
+       }
+      ]
+     },
+     {
+      "narasi": "Dengan kurung, minus tiga ikut dikuadratkan. Minus tiga kali minus tiga sama dengan sembilan.",
+      "tulis": [
+       {
+        "teks": "(−3)² = (−3) × (−3) = 9"
+       }
+      ]
+     },
+     {
+      "narasi": "Minus sembilan tidak sama dengan sembilan. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "−9 ≠ 9"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Pangkat nol dan negatif",
+    "narasi": "Pernyataan dua: tujuh pangkat nol ditambah dua pangkat minus satu.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah hasilnya satu koma lima?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh pangkat nol sama dengan satu.",
+      "tulis": [
+       {
+        "teks": "7⁰ = 1",
+        "dari": [
+         {
+          "angka": "7⁰",
+          "kutip": "7⁰"
+         }
+        ],
+        "hasil": {
+         "angka": "1",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Dua pangkat minus satu sama dengan setengah, atau nol koma lima.",
+      "tulis": [
+       {
+        "teks": "2⁻¹ = 1/2 = 0,5",
+        "dari": [
+         {
+          "angka": "2⁻¹",
+          "kutip": "2⁻¹"
+         }
+        ],
+        "hasil": {
+         "angka": "0,5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Satu ditambah nol koma lima sama dengan satu koma lima.",
+      "tulis": [
+       {
+        "teks": "1 + 0,5 = 1,5",
+        "dari": [
+         {
+          "angka": "1",
+          "hasil": "h1"
+         },
+         {
+          "angka": "0,5",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sesuai. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "1 + 0,5 = 1,5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Pokok sama, pangkat dijumlah",
+    "narasi": "Pernyataan tiga: minus dua pangkat tiga kali minus dua pangkat dua.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah hasilnya minus dua pangkat lima?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Bilangan pokoknya sama, yaitu minus dua. Jadi pangkatnya dijumlah. Tiga tambah dua sama dengan lima.",
+      "tulis": [
+       {
+        "teks": "(−2)³⁺² = (−2)⁵"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita buktikan. Minus delapan kali empat sama dengan minus tiga puluh dua, dan minus dua pangkat lima juga minus tiga puluh dua.",
+      "tulis": [
+       {
+        "teks": "−8 × 4 = −32"
+       },
+       {
+        "teks": "(−2)⁵ = −32"
+       }
+      ]
+     },
+     {
+      "narasi": "Keduanya sama. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "pangkat 3 + 2 = 5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Kurung menentukan",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, menganggap minus tiga kuadrat tanpa kurung hasilnya sembilan.",
+      "tulis": [
+       {
+        "teks": "✗ −3² = 9",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ −3² = −9, sedangkan (−3)² = 9",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira pangkat minus membuat hasilnya negatif.",
+      "tulis": [
+       {
+        "teks": "✗ 2⁻¹ = −2",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2⁻¹ = 1/2",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Lihat kurungnya",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sifat bilangan berpangkat bulat. Tipsnya, perhatikan apakah tanda minus berada di dalam kurung atau di luar.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: sifat bilangan berpangkat bulat",
+       {
+        "teks": "Tips: minus dalam kurung ikut dipangkatkan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

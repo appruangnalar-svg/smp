@@ -1,0 +1,434 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-29",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 29,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C"
+ ],
+ "judul": "Peminjaman Alat Musik Sanggar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Sanggar seni di Kota Padang meminjamkan alat musik kepada anggotanya. Banyak peminjam selama lima hari ditunjukkan pada diagram berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 700 390\"><rect width=\"700\" height=\"390\" rx=\"16\" fill=\"#F8FAFC\"/><text x=\"350\" y=\"36\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">PEMINJAM ALAT MUSIK</text><line x1=\"80\" y1=\"310\" x2=\"670\" y2=\"310\" stroke=\"#CBD5E1\" stroke-width=\"2\"/><text x=\"68\" y=\"318\" font-size=\"22\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">0</text><line x1=\"80\" y1=\"251.25\" x2=\"670\" y2=\"251.25\" stroke=\"#CBD5E1\" stroke-width=\"2\"/><text x=\"68\" y=\"259.25\" font-size=\"22\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">5</text><line x1=\"80\" y1=\"192.5\" x2=\"670\" y2=\"192.5\" stroke=\"#CBD5E1\" stroke-width=\"2\"/><text x=\"68\" y=\"200.5\" font-size=\"22\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">10</text><line x1=\"80\" y1=\"133.75\" x2=\"670\" y2=\"133.75\" stroke=\"#CBD5E1\" stroke-width=\"2\"/><text x=\"68\" y=\"141.75\" font-size=\"22\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">15</text><line x1=\"80\" y1=\"75\" x2=\"670\" y2=\"75\" stroke=\"#CBD5E1\" stroke-width=\"2\"/><text x=\"68\" y=\"83\" font-size=\"22\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">20</text><g id=\"b0\"><rect x=\"101.2\" y=\"169.0\" width=\"75.5\" height=\"141.0\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text id=\"n0\" x=\"139\" y=\"161\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">12</text></g><text id=\"h0\" x=\"139\" y=\"340\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Senin</text><g id=\"b1\"><rect x=\"219.2\" y=\"216.0\" width=\"75.5\" height=\"94.0\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text id=\"n1\" x=\"257\" y=\"208\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">8</text></g><text id=\"h1\" x=\"257\" y=\"340\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Selasa</text><g id=\"b2\"><rect x=\"337.2\" y=\"133.8\" width=\"75.5\" height=\"176.2\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text id=\"n2\" x=\"375\" y=\"125.75\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">15</text></g><text id=\"h2\" x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Rabu</text><g id=\"b3\"><rect x=\"455.2\" y=\"192.5\" width=\"75.5\" height=\"117.5\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text id=\"n3\" x=\"493\" y=\"184.5\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">10</text></g><text id=\"h3\" x=\"493\" y=\"340\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Kamis</text><g id=\"b4\"><rect x=\"573.2\" y=\"75.0\" width=\"75.5\" height=\"235.0\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text id=\"n4\" x=\"611\" y=\"67\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">20</text></g><text id=\"h4\" x=\"611\" y=\"340\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">Jumat</text><text x=\"370\" y=\"376\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#475569\">Hari</text></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Pertanyaan mana saja yang dapat dijawab hanya dengan melihat diagram tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Alat musik apa yang paling sering dipinjam?"
+   },
+   {
+    "huruf": "B",
+    "teks": "Pada hari apa peminjam paling banyak?"
+   },
+   {
+    "huruf": "C",
+    "teks": "Berapa selisih banyak peminjam hari Rabu dan Selasa?"
+   },
+   {
+    "huruf": "D",
+    "teks": "Mengapa peminjam pada hari Jumat paling banyak?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 29",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Data apa yang ada?",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Diagram ini hanya memuat dua hal, yaitu nama hari dan banyak peminjamnya.",
+      "tanda": [
+       {
+        "svg": "h0",
+        "alat": "sorot",
+        "label": "HARI"
+       },
+       {
+        "svg": "n0",
+        "alat": "lingkar",
+        "label": "BANYAK"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "isi diagram: hari dan banyak peminjam",
+        "warna": "biru"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        8,
+        15,
+        10,
+        20
+       ],
+       "nama": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat"
+       ],
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Jadi pertanyaan yang bisa dijawab hanya yang memakai hari dan banyak peminjam.",
+      "tanda": [
+       {
+        "kutip": "hanya dengan melihat diagram tersebut",
+        "alat": "garis",
+        "label": "SYARAT"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Jenis alat musik",
+    "langkah": "A",
+    "ringkas": "Ada di diagram?",
+    "narasi": "Opsi A: alat musik yang paling sering dipinjam.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah nama alat musik ada di diagram?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram tidak menyebut gitar, talempong, atau alat musik lain.",
+      "tulis": [
+       {
+        "teks": "jenis alat musik: tidak ada",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Datanya tidak ada. Jadi opsi A tidak dapat dijawab.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "jenis alat tidak tercatat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Hari terbanyak",
+    "langkah": "B",
+    "ringkas": "Cari batang tertinggi",
+    "narasi": "Opsi B: hari dengan peminjam paling banyak.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah bisa dibaca dari diagram?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Batang tertinggi ada di hari Jumat, yaitu dua puluh peminjam.",
+      "tanda": [
+       {
+        "svg": "b4",
+        "alat": "sorot",
+        "label": "TERTINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "terbanyak: Jumat, 20",
+        "dari": [
+         {
+          "angka": "20",
+          "svg": "n4"
+         },
+         {
+          "angka": "Jumat",
+          "svg": "h4"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        8,
+        15,
+        10,
+        20
+       ],
+       "nama": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat"
+       ],
+       "sorot": [
+        4
+       ]
+      }
+     },
+     {
+      "narasi": "Bisa dijawab, yaitu hari Jumat. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "Jumat, 20 peminjam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Selisih dua hari",
+    "langkah": "C",
+    "ringkas": "Baca, lalu kurangkan",
+    "narasi": "Opsi C: selisih peminjam Rabu dan Selasa.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah angkanya ada di diagram?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Rabu lima belas peminjam, dan Selasa delapan peminjam.",
+      "tanda": [
+       {
+        "svg": "b2",
+        "alat": "sorot"
+       },
+       {
+        "svg": "b1",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "Rabu = 15 ; Selasa = 8",
+        "dari": [
+         {
+          "angka": "15",
+          "svg": "n2"
+         },
+         {
+          "angka": "8",
+          "svg": "n1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "15",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "8",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        12,
+        8,
+        15,
+        10,
+        20
+       ],
+       "nama": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat"
+       ],
+       "sorot": [
+        1,
+        2
+       ]
+      }
+     },
+     {
+      "narasi": "Lima belas dikurangi delapan sama dengan tujuh.",
+      "tulis": [
+       {
+        "teks": "15 − 8 = 7",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "d1"
+         },
+         {
+          "angka": "8",
+          "hasil": "d2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Bisa dijawab, selisihnya tujuh. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "15 − 8 = 7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Alasannya",
+    "langkah": "D",
+    "ringkas": "Diagram tidak memuat alasan",
+    "narasi": "Opsi D: mengapa hari Jumat paling banyak.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah alasannya tertulis di diagram?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Diagram menunjukkan berapa, bukan mengapa. Alasannya harus ditanyakan langsung kepada anggota.",
+      "tulis": [
+       {
+        "teks": "“mengapa” → perlu data lain",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasannya tidak ada di diagram. Jadi opsi D tidak dapat dijawab.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "alasan tidak tercatat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan menebak alasan",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kita bisa menebak, misalnya karena Jumat ada latihan. Tetapi itu dugaan, bukan isi diagram.",
+      "tulis": [
+       {
+        "teks": "✗ Jumat ramai karena ada latihan",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ diagram hanya menunjukkan banyaknya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jawab dari data yang ada",
+    "narasi": "Jadi jawabannya B dan C.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pertanyaan yang sesuai dengan data. Tipsnya, sebutkan dulu isi diagramnya, lalu cek apakah pertanyaannya memakai isi itu.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B dan C",
+        "warna": "biru"
+       },
+       "Konsep: pertanyaan yang dapat dijawab dari data",
+       {
+        "teks": "Tips: “mengapa” biasanya butuh data tambahan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

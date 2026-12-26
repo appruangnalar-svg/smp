@@ -1,0 +1,313 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-08",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 8,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Kebun Bunga Persegi Pak Togar",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Pak Togar di Samosir mempunyai kebun bunga berbentuk persegi. Luas kebun itu 72 m²."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 330\"><rect width=\"600\" height=\"330\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"kebun\"><rect x=\"185\" y=\"30\" width=\"230\" height=\"230\" fill=\"#BBF7D0\" stroke=\"#15803D\" stroke-width=\"5\"/></g><text id=\"luas\" x=\"300\" y=\"155\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Luas = 72 m²</text><text id=\"sisi\" x=\"300\" y=\"300\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1D4ED8\">sisi = … ?</text></svg>",
+    "lebar": 0.7
+   }
+  ],
+  "pertanyaan": "Panjang sisi kebun bunga dalam bentuk akar yang paling sederhana adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "36 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "18 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "6√2 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "2√6 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 8",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Sisi = akar dari luas",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Kebunnya persegi, jadi semua sisinya sama panjang.",
+      "tanda": [
+       {
+        "svg": "kebun",
+        "alat": "sorot",
+        "label": "PERSEGI"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang diminta bentuk akar paling sederhana. Artinya, bilangan di dalam akar dibuat sekecil mungkin.",
+      "tanda": [
+       {
+        "kutip": "bentuk akar yang paling sederhana",
+        "alat": "garis",
+        "label": "YANG DIMINTA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari panjang sisi",
+    "langkah": "Hitung",
+    "ringkas": "Cari faktor kuadrat",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui luasnya tujuh puluh dua meter persegi.",
+      "tanda": [
+       {
+        "svg": "luas",
+        "alat": "lingkar",
+        "label": "LUAS"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "luas = 72 m²",
+        "dari": [
+         {
+          "angka": "72",
+          "svg": "luas"
+         }
+        ],
+        "hasil": {
+         "angka": "72",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: panjang sisinya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sisi = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas persegi sama dengan sisi kali sisi. Jadi sisinya akar dari luas.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "sisi = √luas"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisinya akar tujuh puluh dua.",
+      "tulis": [
+       {
+        "label": "① Akar",
+        "teks": "sisi = √72",
+        "dari": [
+         {
+          "angka": "72",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "√72",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: cari perkalian yang memuat bilangan kuadrat terbesar. Tujuh puluh dua sama dengan tiga puluh enam kali dua.",
+      "tulis": [
+       {
+        "label": "② Pecah",
+        "teks": "√72 = √(36 × 2)",
+        "dari": [
+         {
+          "angka": "√72",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "36",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: akar tiga puluh enam adalah enam, jadi enam keluar dari akar. Dua tetap di dalam.",
+      "tulis": [
+       {
+        "label": "③ Sederhana",
+        "teks": "√36 × √2 = 6√2",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "6√2",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, panjang sisinya enam akar dua meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sisi = 6√2 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "6√2",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Kuadratkan untuk mengecek",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga puluh enam. Ini muncul kalau luasnya dibagi dua. Akar bukan dibagi dua.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "72 : 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, delapan belas. Ini muncul kalau luasnya dibagi empat, seperti mencari sisi dari keliling.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "72 : 4, itu keliling"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, enam akar dua. Kalau dikuadratkan, tiga puluh enam kali dua sama dengan tujuh puluh dua. Cocok.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "36 × 2 = 72"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua akar enam. Letak angkanya tertukar. Kuadratnya hanya dua puluh empat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "4 × 6 = 24"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Yang keluar akarnya",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Saat menyederhanakan, yang keluar dari akar adalah akar dari bilangan kuadratnya, bukan bilangan kuadratnya sendiri.",
+      "tulis": [
+       {
+        "teks": "✗ √(36 × 2) = 36√2",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ √(36 × 2) = 6√2",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari faktor kuadrat terbesar",
+    "narasi": "Jadi jawabannya C, enam akar dua meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya menyederhanakan bentuk akar. Tipsnya, cari faktor kuadrat terbesar, lalu cek dengan mengkuadratkan hasilnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 6√2 m",
+        "warna": "biru"
+       },
+       "Konsep: menyederhanakan bentuk akar",
+       {
+        "teks": "Tips: cek: (6√2)² = 72",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

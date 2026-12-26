@@ -1,0 +1,362 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-25",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 25,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Tali Pembatas Area Pameran",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia pameran batik di Pekalongan memasang tali pembatas mengelilingi area pameran. Bentuk area ditunjukkan pada gambar berikut. Semua sudutnya siku-siku."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 345\"><rect width=\"600\" height=\"345\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"area\"><polygon points=\"130,45 326,45 326,157 466,157 466,297 130,297\" fill=\"#BAE6FD\" stroke=\"#0369A1\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><text id=\"atas\" x=\"228\" y=\"31\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">7 m</text><text id=\"kiri\" x=\"114\" y=\"180\" font-size=\"26\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1E293B\">9 m</text><text id=\"bawah\" x=\"298\" y=\"331\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">12 m</text><text id=\"kanan\" x=\"480\" y=\"236\" font-size=\"26\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">5 m</text><rect id=\"tegak-dalam\" x=\"317\" y=\"45\" width=\"18\" height=\"112\" fill=\"none\"/><rect id=\"datar-dalam\" x=\"326\" y=\"148\" width=\"140\" height=\"18\" fill=\"none\"/></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Panjang tali pembatas yang dibutuhkan adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "33 m"
+   },
+   {
+    "huruf": "B",
+    "teks": "37 m"
+   },
+   {
+    "huruf": "C",
+    "teks": "42 m"
+   },
+   {
+    "huruf": "D",
+    "teks": "88 m"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 25",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Ada dua sisi tanpa angka",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Talinya mengelilingi area. Jadi yang dicari adalah keliling.",
+      "tanda": [
+       {
+        "kutip": "mengelilingi area pameran",
+        "alat": "garis",
+        "label": "KELILING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "mengelilingi → keliling",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Perhatikan, ada dua sisi yang belum ada ukurannya. Kita cari dulu.",
+      "tanda": [
+       {
+        "svg": "tegak-dalam",
+        "alat": "sorot",
+        "label": "BELUM ADA"
+       },
+       {
+        "svg": "datar-dalam",
+        "alat": "sorot",
+        "label": "BELUM ADA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari sisi yang kosong",
+    "langkah": "Hitung",
+    "ringkas": "Kurangkan sisi sejajar",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui empat ukuran: tujuh, sembilan, dua belas, dan lima meter.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "7 ; 9 ; 12 ; 5",
+        "dari": [
+         {
+          "angka": "7",
+          "svg": "atas"
+         },
+         {
+          "angka": "9",
+          "svg": "kiri"
+         },
+         {
+          "angka": "12",
+          "svg": "bawah"
+         },
+         {
+          "angka": "5",
+          "svg": "kanan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "7",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "9",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "12",
+          "id": "d3",
+          "kotak": false
+         },
+         {
+          "angka": "5",
+          "id": "d4",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: kelilingnya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "keliling = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: sisi mendatar yang kosong. Dua belas dikurangi tujuh sama dengan lima.",
+      "tanda": [
+       {
+        "svg": "datar-dalam",
+        "alat": "sorot",
+        "label": "5 METER"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Mendatar",
+        "teks": "12 − 7 = 5 m",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d3"
+         },
+         {
+          "angka": "7",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: sisi tegak yang kosong. Sembilan dikurangi lima sama dengan empat.",
+      "tanda": [
+       {
+        "svg": "tegak-dalam",
+        "alat": "sorot",
+        "label": "4 METER"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "② Tegak",
+        "teks": "9 − 5 = 4 m",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d2"
+         },
+         {
+          "angka": "5",
+          "hasil": "d4"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: jumlahkan keenam sisinya. Hasilnya empat puluh dua.",
+      "tulis": [
+       {
+        "label": "③ Jumlah",
+        "teks": "7 + 4 + 5 + 5 + 12 + 9 = 42",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h2"
+         },
+         {
+          "angka": "5",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "42",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, tali yang dibutuhkan empat puluh dua meter.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tali = 42 m",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "42",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Sudah enam sisi?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, tiga puluh tiga. Ini hanya menjumlahkan empat ukuran yang tertulis.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "dua sisi belum dihitung"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga puluh tujuh. Baru satu sisi kosong yang ditambahkan.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "33 + 4, kurang satu sisi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat puluh dua meter, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "keenam sisi lengkap"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, delapan puluh delapan. Itu luasnya, bukan kelilingnya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "12 × 9 − 5 × 4 = luas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Hitung banyak sisinya",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Bangun ini punya enam sisi. Pastikan ada enam bilangan yang dijumlahkan.",
+      "tulis": [
+       {
+        "teks": "✗ 7 + 9 + 12 + 5 (hanya 4 sisi)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jumlahkan 6 sisi = 42",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Enam sisi, enam bilangan",
+    "narasi": "Jadi jawabannya C, empat puluh dua meter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya keliling segi banyak. Tipsnya, cari dulu sisi yang belum diketahui, lalu hitung jumlah sisinya supaya tidak ada yang terlewat.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 42 m",
+        "warna": "biru"
+       },
+       "Konsep: keliling bangun gabungan",
+       {
+        "teks": "Tips: kelilingnya sama dengan 2 × (12 + 9)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

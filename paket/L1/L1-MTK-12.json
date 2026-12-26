@@ -1,0 +1,398 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-12",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 12,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "A",
+  "B",
+  "D"
+ ],
+ "judul": "Bentuk Aljabar yang Senilai",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perhatikan bentuk aljabar berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "6(2x − 3) + 4x"
+   }
+  ],
+  "pertanyaan": "Bentuk mana saja yang senilai dengan bentuk aljabar tersebut? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "16x − 18"
+   },
+   {
+    "huruf": "B",
+    "teks": "2(8x − 9)"
+   },
+   {
+    "huruf": "C",
+    "teks": "16x − 3"
+   },
+   {
+    "huruf": "D",
+    "teks": "−18 + 16x"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 12",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Kenali bentuknya",
+    "langkah": "Pahami",
+    "ringkas": "Senilai = hasil selalu sama",
+    "narasi": "Kita pahami dulu yang diminta.",
+    "butir": [
+     {
+      "narasi": "Dua bentuk disebut senilai kalau setelah disederhanakan hasilnya sama.",
+      "tanda": [
+       {
+        "kutip": "senilai",
+        "alat": "garis",
+        "label": "YANG DICARI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "senilai = bentuk sederhananya sama",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Di sini ada kurung dengan pengali enam, lalu ada tambahan empat x.",
+      "tanda": [
+       {
+        "kutip": "6(2x − 3) + 4x",
+        "alat": "sorot",
+        "label": "BENTUK SOAL"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Sederhanakan dulu",
+    "langkah": "Hitung",
+    "ringkas": "Buka kurung, gabung sejenis",
+    "narasi": "Kita sederhanakan dulu bentuk soalnya.",
+    "butir": [
+     {
+      "narasi": "Diketahui bentuknya enam kali dua x kurang tiga, ditambah empat x.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "6(2x − 3) + 4x",
+        "dari": [
+         {
+          "angka": "6(2x − 3) + 4x",
+          "kutip": "6(2x − 3) + 4x"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: bentuk lain yang senilai.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "bentuk senilai = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: buka kurung. Enam kali dua x sama dengan dua belas x. Enam kali minus tiga sama dengan minus delapan belas.",
+      "tulis": [
+       {
+        "label": "① Buka",
+        "teks": "12x − 18 + 4x",
+        "hasil": [
+         {
+          "angka": "12x",
+          "id": "h1"
+         },
+         {
+          "angka": "4x",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: gabungkan yang sejenis. Dua belas x tambah empat x sama dengan enam belas x.",
+      "tulis": [
+       {
+        "label": "② Gabung",
+        "teks": "12x + 4x = 16x",
+        "dari": [
+         {
+          "angka": "12x",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4x",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "16x",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bentuk sederhananya enam belas x dikurangi delapan belas. Ini patokan kita.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "16x − 18",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "16x",
+          "hasil": "h3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi A",
+    "langkah": "A",
+    "ringkas": "Cocokkan dengan patokan",
+    "narasi": "Opsi A: enam belas x dikurangi delapan belas.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah sama dengan patokan?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Persis sama dengan patokan. Jadi opsi A senilai.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sama persis"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi B",
+    "langkah": "B",
+    "ringkas": "Buka kurungnya",
+    "narasi": "Opsi B: dua kali delapan x kurang sembilan.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah hasilnya enam belas x dikurangi delapan belas?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua kali delapan x sama dengan enam belas x. Dua kali minus sembilan sama dengan minus delapan belas.",
+      "tulis": [
+       {
+        "teks": "2(8x − 9) = 16x − 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasilnya sama dengan patokan. Jadi opsi B senilai.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "2 × 8x − 2 × 9"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi C",
+    "langkah": "C",
+    "ringkas": "Pengali masuk semua?",
+    "narasi": "Opsi C: enam belas x dikurangi tiga.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah angkanya sama?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Di sini minus tiga belum dikalikan enam. Seharusnya minus delapan belas.",
+      "tulis": [
+       {
+        "teks": "6 × (−3) = −18, bukan −3",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Berbeda dengan patokan. Jadi opsi C tidak senilai.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "−3 belum dikali 6"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Opsi D",
+    "langkah": "D",
+    "ringkas": "Urutannya dibalik",
+    "narasi": "Opsi D: minus delapan belas ditambah enam belas x.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah menukar urutan mengubah nilainya?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Ini sifat komutatif. Pada penjumlahan, urutan suku boleh ditukar asalkan tandanya ikut.",
+      "tulis": [
+       {
+        "teks": "−18 + 16x = 16x − 18"
+       }
+      ]
+     },
+     {
+      "narasi": "Nilainya tetap sama. Jadi opsi D senilai.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "sifat komutatif"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tanda ikut sukunya",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, lupa mengalikan bilangan kedua di dalam kurung.",
+      "tulis": [
+       {
+        "teks": "✗ 6(2x − 3) = 12x − 3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 6(2x − 3) = 12x − 18",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira bentuk yang urutannya berbeda pasti tidak senilai.",
+      "tulis": [
+       {
+        "teks": "✗ −18 + 16x berbeda dari 16x − 18",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ suku boleh ditukar bersama tandanya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sederhanakan, baru cocokkan",
+    "narasi": "Jadi jawabannya A, B, dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sifat distributif dan komutatif. Tipsnya, sederhanakan semua bentuk dulu, lalu bandingkan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A, B, dan D",
+        "warna": "biru"
+       },
+       "Konsep: sifat distributif dan komutatif",
+       {
+        "teks": "Tips: samakan ke bentuk paling sederhana",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

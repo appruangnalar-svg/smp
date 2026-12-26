@@ -1,0 +1,325 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-09",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 9,
+ "elemen": "Aljabar",
+ "subelemen": "Persamaan dan Pertidaksamaan Linear",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Menimbang Karung Cengkih",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Rafli menimbang cengkih di gudang ayahnya di Ternate. Tiga karung cengkih yang massanya sama diletakkan bersama beban 6 kg. Timbangan menjadi seimbang seperti gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 295\"><rect width=\"600\" height=\"295\" rx=\"16\" fill=\"#F8FAFC\"/><rect x=\"150\" y=\"150\" width=\"300\" height=\"8\" rx=\"4\" fill=\"#475569\"/><path d=\"M300 154 L262 262 H338Z\" fill=\"#94A3B8\" stroke=\"#475569\" stroke-width=\"3\"/><rect x=\"230\" y=\"262\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#475569\"/><path d=\"M40 150 H285 L270 166 H55Z\" fill=\"#CBD5E1\" stroke=\"#475569\" stroke-width=\"3\"/><path d=\"M315 150 H560 L545 166 H330Z\" fill=\"#CBD5E1\" stroke=\"#475569\" stroke-width=\"3\"/><g id=\"kiri\"><g id=\"karung0\"><path d=\"M78 148 q-34 -10 -26 -52 q4 -16 14 -20 h24 q10 4 14 20 q8 42 -26 52z\" fill=\"#FDE68A\" stroke=\"#B45309\" stroke-width=\"3\"/><text x=\"78\" y=\"126\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#78350F\">x kg</text></g><g id=\"karung1\"><path d=\"M136 148 q-34 -10 -26 -52 q4 -16 14 -20 h24 q10 4 14 20 q8 42 -26 52z\" fill=\"#FDE68A\" stroke=\"#B45309\" stroke-width=\"3\"/><text x=\"136\" y=\"126\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#78350F\">x kg</text></g><g id=\"karung2\"><path d=\"M194 148 q-34 -10 -26 -52 q4 -16 14 -20 h24 q10 4 14 20 q8 42 -26 52z\" fill=\"#FDE68A\" stroke=\"#B45309\" stroke-width=\"3\"/><text x=\"194\" y=\"126\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#78350F\">x kg</text></g></g><g id=\"beban-kiri\"><rect x=\"226\" y=\"98\" width=\"54\" height=\"50\" rx=\"6\" fill=\"#93C5FD\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"253\" y=\"130\" font-size=\"21\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E3A8A\">6 kg</text></g><g id=\"kanan\"><rect x=\"390\" y=\"68\" width=\"96\" height=\"80\" rx=\"8\" fill=\"#93C5FD\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><text x=\"438\" y=\"117\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E3A8A\">21 kg</text></g></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Massa satu karung cengkih adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "5 kg"
+   },
+   {
+    "huruf": "B",
+    "teks": "7 kg"
+   },
+   {
+    "huruf": "C",
+    "teks": "9 kg"
+   },
+   {
+    "huruf": "D",
+    "teks": "15 kg"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 9",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Seimbang = sama berat",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Di sebelah kiri ada tiga karung dan beban enam kilogram.",
+      "tanda": [
+       {
+        "svg": "kiri",
+        "alat": "sorot",
+        "label": "3 KARUNG"
+       },
+       {
+        "svg": "beban-kiri",
+        "alat": "lingkar",
+        "label": "6 KG"
+       }
+      ]
+     },
+     {
+      "narasi": "Di sebelah kanan ada beban dua puluh satu kilogram. Karena seimbang, kiri sama dengan kanan.",
+      "tanda": [
+       {
+        "svg": "kanan",
+        "alat": "sorot",
+        "label": "21 KG"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "seimbang: kiri = kanan",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Susun persamaannya",
+    "langkah": "Hitung",
+    "ringkas": "Kurangi dulu, lalu bagi",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Misalkan massa satu karung x kilogram. Tiga karung berarti tiga x.",
+      "tanda": [
+       {
+        "svg": "kiri",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "3 karung = 3x"
+       }
+      ]
+     },
+     {
+      "narasi": "Kiri sama dengan kanan. Jadi tiga x ditambah enam sama dengan dua puluh satu.",
+      "tulis": [
+       {
+        "teks": "3x + 6 = 21",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "beban-kiri"
+         },
+         {
+          "angka": "21",
+          "svg": "kanan"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "6",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "21",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: massa satu karung, yaitu x.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "x = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: ambil enam kilogram dari kedua sisi. Dua puluh satu dikurangi enam sama dengan lima belas.",
+      "tulis": [
+       {
+        "label": "① Kurangi",
+        "teks": "3x = 21 − 6 = 15",
+        "dari": [
+         {
+          "angka": "21",
+          "hasil": "d2"
+         },
+         {
+          "angka": "6",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "15",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: lima belas kilogram itu untuk tiga karung, jadi dibagi tiga. Hasilnya lima.",
+      "tulis": [
+       {
+        "label": "② Bagi",
+        "teks": "x = 15 : 3 = 5",
+        "dari": [
+         {
+          "angka": "15",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "5",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, satu karung cengkih massanya lima kilogram.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "1 karung = 5 kg",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "5",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Kita cek. Tiga kali lima ditambah enam sama dengan dua puluh satu. Cocok.",
+      "tulis": [
+       {
+        "teks": "cek: 3 × 5 + 6 = 21 ✓"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Coba masukkan ke timbangan",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, lima kilogram, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "3 × 5 + 6 = 21"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tujuh kilogram. Ini muncul kalau dua puluh satu langsung dibagi tiga. Beban enam kilogram terlupa.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "21 : 3, beban 6 lupa"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, sembilan kilogram. Ini muncul kalau enam ditambahkan, bukan dikurangkan.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "(21 + 6) : 3"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, lima belas kilogram. Itu massa tiga karung sekaligus.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu 3 karung"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan berhenti di 3x",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Setelah mendapat lima belas, banyak yang langsung menjawab. Padahal itu masih tiga karung.",
+      "tulis": [
+       {
+        "teks": "✗ 3x = 15, jadi jawabannya 15",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ x = 15 : 3 = 5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kiri sama dengan kanan",
+    "narasi": "Jadi jawabannya A, lima kilogram.",
+    "butir": [
+     {
+      "narasi": "Konsepnya persamaan linear satu variabel. Tipsnya, perlakukan kedua sisi sama. Kurangi dulu, baru bagi.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 5 kg",
+        "warna": "biru"
+       },
+       "Konsep: persamaan linear satu variabel",
+       {
+        "teks": "Tips: masukkan hasilnya kembali untuk mengecek",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-11",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 11,
+ "elemen": "Aljabar",
+ "subelemen": "Bentuk Aljabar",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Madu Hutan Sumbawa",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Lalu membeli 12 botol madu hutan Sumbawa untuk oleh-oleh. Harga setiap botol Rp99.000. Ia ingin menghitung total harga dengan cepat menggunakan sifat distributif."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Lalu menulis 99.000 sebagai 100.000 − 1.000."
+   }
+  ],
+  "pertanyaan": "Bentuk perhitungan yang tepat adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "12 × 100.000 − 1.000"
+   },
+   {
+    "huruf": "B",
+    "teks": "12 × 100.000 + 12 × 1.000"
+   },
+   {
+    "huruf": "C",
+    "teks": "(12 − 1.000) × 100.000"
+   },
+   {
+    "huruf": "D",
+    "teks": "12 × 100.000 − 12 × 1.000"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 11",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sebelas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Pengali masuk ke semua",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ada dua belas botol. Setiap botol harganya sembilan puluh sembilan ribu rupiah.",
+      "tanda": [
+       {
+        "kutip": "12 botol",
+        "alat": "stabilo",
+        "label": "BANYAK"
+       },
+       {
+        "kutip": "Rp99.000",
+        "alat": "stabilo",
+        "label": "HARGA"
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan puluh sembilan ribu ditulis sebagai seratus ribu dikurangi seribu, supaya mudah dikalikan.",
+      "tanda": [
+       {
+        "kutip": "100.000 − 1.000",
+        "alat": "garis",
+        "label": "DIPECAH"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Pakai sifat distributif",
+    "langkah": "Hitung",
+    "ringkas": "Kalikan ke dua-duanya",
+    "narasi": "Kita kerjakan langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui dua belas botol, dan harga satu botol seratus ribu dikurangi seribu.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "12 × (100.000 − 1.000)",
+        "dari": [
+         {
+          "angka": "12",
+          "kutip": "12 botol"
+         },
+         {
+          "angka": "100.000 − 1.000",
+          "kutip": "100.000 − 1.000"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "d1",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: bentuk hitungannya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "dijabarkan menjadi … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Sifat distributif: pengali di luar kurung dikalikan ke setiap bilangan di dalam kurung.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "a × (b − c) = a × b − a × c"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: dua belas dikalikan ke seratus ribu, dan dua belas juga dikalikan ke seribu.",
+      "tulis": [
+       {
+        "label": "① Jabarkan",
+        "teks": "12 × 100.000 − 12 × 1.000",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: hitung masing-masing. Satu juta dua ratus ribu dikurangi dua belas ribu.",
+      "tulis": [
+       {
+        "label": "② Hitung",
+        "teks": "1.200.000 − 12.000 = 1.188.000",
+        "hasil": {
+         "angka": "1.188.000",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi bentuknya dua belas kali seratus ribu dikurangi dua belas kali seribu. Totalnya satu juta seratus delapan puluh delapan ribu rupiah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "total = Rp1.188.000",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "1.188.000",
+          "hasil": "h1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Apakah pengalinya lengkap?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A hanya mengurangi seribu satu kali. Padahal ada dua belas botol, jadi pengurangannya dua belas kali.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "−1.000 baru untuk 1 botol"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B memakai tanda tambah. Itu untuk harga seratus satu ribu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "tandanya harus kurang"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C mengurangkan seribu dari banyak botol. Padahal yang dikurangi adalah harganya.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "botol dikurangi rupiah"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D mengalikan dua belas ke seratus ribu dan ke seribu. Ini tepat.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "12 masuk ke keduanya"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Dua-duanya dikalikan",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pengali sering hanya dikalikan ke bilangan pertama. Yang kedua terlupa.",
+      "tulis": [
+       {
+        "teks": "✗ 12 × (100 − 1) = 12 × 100 − 1",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 12 × (100 − 1) = 12 × 100 − 12 × 1",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kalikan ke semua isi kurung",
+    "narasi": "Jadi jawabannya D, dua belas kali seratus ribu dikurangi dua belas kali seribu.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sifat distributif. Tipsnya, pengali di luar kurung harus masuk ke setiap bilangan di dalam kurung.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 12 × 100.000 − 12 × 1.000",
+        "warna": "biru"
+       },
+       "Konsep: sifat distributif",
+       {
+        "teks": "Tips: pengali masuk ke semua isi kurung",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

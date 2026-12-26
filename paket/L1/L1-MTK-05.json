@@ -1,0 +1,363 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-05",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 5,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Sel Ragi Membelah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Pada percobaan membuat tapai di laboratorium sekolah, Sari mengamati sel ragi. Mula-mula ada 8 sel. Setiap 20 menit, setiap sel membelah menjadi 2 sel."
+   }
+  ],
+  "pertanyaan": "Banyak sel ragi setelah 2 jam, jika ditulis dalam bentuk pangkat, adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "2⁶ sel"
+   },
+   {
+    "huruf": "B",
+    "teks": "2⁸ sel"
+   },
+   {
+    "huruf": "C",
+    "teks": "2¹⁸ sel"
+   },
+   {
+    "huruf": "D",
+    "teks": "2⁹ sel"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 5",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Berapa kali membelah?",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Mula-mula sudah ada delapan sel, bukan satu.",
+      "tanda": [
+       {
+        "kutip": "Mula-mula ada 8 sel",
+        "alat": "stabilo",
+        "label": "AWAL"
+       }
+      ]
+     },
+     {
+      "narasi": "Setiap dua puluh menit, banyaknya menjadi dua kali lipat.",
+      "tanda": [
+       {
+        "kutip": "Setiap 20 menit",
+        "alat": "garis",
+        "label": "WAKTU MEMBELAH"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tiap 20 menit → dikali 2",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Hitung banyak sel",
+    "langkah": "Hitung",
+    "ringkas": "Awal × pembelahan",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui: sel awal delapan, membelah tiap dua puluh menit, selama dua jam.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "awal = 8 ; tiap 20 menit",
+        "dari": [
+         {
+          "angka": "8",
+          "kutip": "8 sel"
+         },
+         {
+          "angka": "20",
+          "kutip": "20 menit"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "8",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "20",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Dua jam sama dengan seratus dua puluh menit.",
+      "tulis": [
+       {
+        "teks": "2 jam = 120 menit",
+        "dari": [
+         {
+          "angka": "2",
+          "kutip": "2 jam"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: banyak sel setelah dua jam.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "banyak sel = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: hitung berapa kali membelah. Seratus dua puluh dibagi dua puluh sama dengan enam kali.",
+      "tulis": [
+       {
+        "label": "① Membelah",
+        "teks": "120 : 20 = 6 kali",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d3"
+         },
+         {
+          "angka": "20",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "6",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: tulis sel awal sebagai pangkat dua. Delapan sama dengan dua pangkat tiga.",
+      "tulis": [
+       {
+        "label": "② Awal",
+        "teks": "8 = 2 × 2 × 2 = 2³",
+        "dari": [
+         {
+          "angka": "8",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "2³",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Enam kali membelah berarti dikali dua sebanyak enam kali, yaitu dua pangkat enam.",
+      "tulis": [
+       {
+        "teks": "6 kali membelah → × 2⁶",
+        "dari": [
+         {
+          "angka": "6",
+          "hasil": "h1"
+         }
+        ],
+        "hasil": {
+         "angka": "2⁶",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau bilangan pokoknya sama dan dikali, pangkatnya dijumlah.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "aᵐ × aⁿ = aᵐ⁺ⁿ"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kalikan. Dua pangkat tiga kali dua pangkat enam sama dengan dua pangkat sembilan.",
+      "tulis": [
+       {
+        "label": "③ Kalikan",
+        "teks": "2³ × 2⁶ = 2⁹",
+        "dari": [
+         {
+          "angka": "2³",
+          "hasil": "h2"
+         },
+         {
+          "angka": "2⁶",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "2⁹",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, banyak sel ragi dua pangkat sembilan.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "banyak sel = 2⁹",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "2⁹",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua pangkat enam. Ini hanya menghitung pembelahannya. Delapan sel awal terlupa.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "lupa 8 sel awal"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, dua pangkat delapan. Ini muncul kalau pembelahannya dihitung lima kali saja, satu pembelahan terlewat.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "3 + 5: kurang satu kali"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua pangkat delapan belas. Ini muncul kalau pangkatnya dikalikan. Padahal seharusnya dijumlah.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "3 × 6, harusnya 3 + 6"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, dua pangkat sembilan, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "2³ × 2⁶ = 2⁹"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan lupa jumlah awal",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang langsung menjawab dua pangkat enam. Itu benar hanya kalau mula-mula ada satu sel.",
+      "tulis": [
+       {
+        "teks": "✗ 6 kali membelah → 2⁶",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 8 sel awal ikut dikalikan → 2³ × 2⁶",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Awal ikut dikalikan",
+    "narasi": "Jadi jawabannya D, dua pangkat sembilan sel.",
+    "butir": [
+     {
+      "narasi": "Konsepnya perkalian bilangan berpangkat pada pertumbuhan berlipat. Tipsnya, ubah jumlah awal ke pangkat dua dulu, lalu jumlahkan pangkatnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · 2⁹ sel",
+        "warna": "biru"
+       },
+       "Konsep: perkalian bilangan berpangkat",
+       {
+        "teks": "Tips: pokok sama dikali → pangkat dijumlah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

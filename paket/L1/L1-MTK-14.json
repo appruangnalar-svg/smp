@@ -1,0 +1,225 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-14",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 14,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Kekongruenan dan Kesebangunan",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Potongan Bendera Pramuka",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Regu pramuka di Kupang memotong kain flanel berbentuk segitiga untuk membuat bendera regu. Setiap pasang potongan diharapkan kongruen."
+   }
+  ],
+  "pertanyaan": "Pasangan segitiga yang pasti kongruen adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "dua segitiga siku-siku dengan sisi siku-siku 6 cm dan 8 cm"
+   },
+   {
+    "huruf": "B",
+    "teks": "dua segitiga dengan besar sudut 40°, 60°, dan 80°"
+   },
+   {
+    "huruf": "C",
+    "teks": "dua segitiga sama kaki dengan panjang kaki 10 cm"
+   },
+   {
+    "huruf": "D",
+    "teks": "dua segitiga dengan luas 24 cm²"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 14",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Kata kunci: pasti",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Kata kuncinya pasti kongruen. Kalau masih bisa dibuat dua segitiga yang berbeda, berarti belum pasti.",
+      "tanda": [
+       {
+        "kutip": "pasti kongruen",
+        "alat": "garis",
+        "label": "KATA KUNCI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pasti = hanya ada satu bentuk",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Ingat syarat kongruen",
+    "langkah": "Hitung",
+    "ringkas": "Tiga syarat baku",
+    "narasi": "Kita ingat dulu syarat dua segitiga kongruen.",
+    "butir": [
+     {
+      "narasi": "Syarat pertama, ketiga sisinya sama panjang.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "sisi – sisi – sisi"
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat kedua, dua sisi dan sudut yang diapitnya sama.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "sisi – sudut – sisi"
+       }
+      ]
+     },
+     {
+      "narasi": "Syarat ketiga, dua sudut dan sisi di antaranya sama.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "sudut – sisi – sudut"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua syarat memuat paling sedikit satu sisi. Sudut saja atau luas saja tidak cukup.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "minimal ada 1 sisi yang sama",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Bisa dibuat berbeda?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A. Sisi enam dan delapan sentimeter mengapit sudut siku-siku. Ini syarat sisi, sudut, sisi. Pasti kongruen.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "sisi – 90° – sisi"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B hanya menyebut sudut. Segitiganya bisa besar atau kecil, jadi belum pasti.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "sudut saja: bisa beda ukuran"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C hanya menyebut kakinya. Alasnya bisa delapan atau dua belas sentimeter, jadi belum pasti.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "alasnya bisa beda"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D hanya menyebut luas. Alas enam tinggi delapan, atau alas dua belas tinggi empat, luasnya sama tetapi bentuknya berbeda.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "6 × 8 dan 12 × 4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sudut sama = sebangun saja",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kalau ketiga sudutnya sama, segitiganya pasti sebangun. Tetapi ukurannya bisa berbeda, jadi belum tentu kongruen.",
+      "tulis": [
+       {
+        "teks": "✗ sudut sama semua → kongruen",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ sudut sama semua → sebangun",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cari syarat yang lengkap",
+    "narasi": "Jadi jawabannya A, dua segitiga siku-siku dengan sisi siku-siku enam dan delapan sentimeter.",
+    "butir": [
+     {
+      "narasi": "Konsepnya syarat dua segitiga kongruen. Tipsnya, coba bayangkan dua segitiga berbeda yang memenuhi keterangan itu. Kalau bisa, berarti belum pasti.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · siku-siku 6 cm dan 8 cm",
+        "warna": "biru"
+       },
+       "Konsep: syarat segitiga kongruen",
+       {
+        "teks": "Tips: sudut saja atau luas saja tidak cukup",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

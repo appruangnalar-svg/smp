@@ -1,0 +1,308 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-31",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 31,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Sesuai",
+  "Tidak sesuai"
+ ],
+ "kunci": [
+  "Tidak sesuai",
+  "Tidak sesuai",
+  "Sesuai"
+ ],
+ "judul": "Angket Lomba Olahraga Remaja",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Karang taruna di Sleman ingin mengetahui olahraga yang paling diminati oleh 120 remaja di desanya. Hasilnya dipakai untuk memilih satu cabang lomba. Ada tiga usulan cara mengumpulkan data."
+   }
+  ],
+  "pertanyaan": "Tentukan Sesuai atau Tidak sesuai setiap usulan berikut dengan tujuan tersebut!",
+  "pernyataan": [
+   "Menanyakan olahraga favorit hanya kepada 30 remaja anggota klub voli.",
+   "Menanyakan kepada semua remaja, “Kamu setuju, kan, futsal adalah olahraga paling seru?”",
+   "Mengundi 40 nama dari daftar 120 remaja, lalu menanyakan, “Olahraga apa yang paling kamu minati?”"
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 31",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh satu. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Cek orang dan pertanyaannya",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Tujuannya mengetahui olahraga yang paling diminati seluruh remaja di desa.",
+      "tanda": [
+       {
+        "kutip": "olahraga yang paling diminati oleh 120 remaja",
+        "alat": "garis",
+        "label": "TUJUAN"
+       }
+      ]
+     },
+     {
+      "narasi": "Ada dua hal yang diperiksa. Pertama, apakah orang yang ditanya mewakili semua remaja?",
+      "tulis": [
+       {
+        "teks": "① yang ditanya mewakili semua?",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, apakah pertanyaannya netral, tidak mengarahkan jawaban?",
+      "tulis": [
+       {
+        "teks": "② pertanyaannya netral?",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Usulan 1",
+    "langkah": "P1",
+    "ringkas": "Siapa yang ditanya?",
+    "narasi": "Pernyataan satu: hanya bertanya kepada anggota klub voli.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah anggota klub voli mewakili semua remaja?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Anggota klub voli kemungkinan besar memilih voli. Peminat olahraga lain tidak ikut terdengar.",
+      "tanda": [
+       {
+        "kutip": "hanya kepada 30 remaja anggota klub voli",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "klub voli → cenderung memilih voli",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya tidak mewakili semua remaja. Jadi pernyataan satu: tidak sesuai.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Tidak sesuai",
+        "catatan": "hanya satu kelompok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Usulan 2",
+    "langkah": "P2",
+    "ringkas": "Pertanyaannya mengarahkan",
+    "narasi": "Pernyataan dua: menanyakan apakah setuju futsal paling seru.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah pertanyaannya netral?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Semua remaja ditanya, itu bagus. Tetapi pertanyaannya sudah menggiring ke futsal.",
+      "tanda": [
+       {
+        "kutip": "Kamu setuju, kan",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "“Kamu setuju, kan …” → menggiring",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Jawabannya hanya setuju atau tidak. Olahraga lain yang diminati tidak akan diketahui.",
+      "tulis": [
+       {
+        "teks": "jawaban: setuju / tidak"
+       }
+      ]
+     },
+     {
+      "narasi": "Pertanyaannya tidak netral. Jadi pernyataan dua: tidak sesuai.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Tidak sesuai",
+        "catatan": "pertanyaan menggiring"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Usulan 3",
+    "langkah": "P3",
+    "ringkas": "Diundi dan netral",
+    "narasi": "Pernyataan tiga: mengundi empat puluh nama, lalu menanyakan olahraga yang diminati.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah orangnya mewakili dan pertanyaannya netral?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Namanya diundi dari daftar semua remaja. Setiap remaja punya kesempatan yang sama untuk terpilih.",
+      "tanda": [
+       {
+        "kutip": "Mengundi 40 nama",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "diundi → adil, mewakili",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Pertanyaannya terbuka, tidak menggiring ke olahraga tertentu.",
+      "tanda": [
+       {
+        "kutip": "Olahraga apa yang paling kamu minati?",
+        "alat": "stabilo"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "pertanyaan terbuka → netral",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua-duanya terpenuhi. Jadi pernyataan tiga: sesuai.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Sesuai",
+        "catatan": "mewakili dan netral"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tidak harus semua ditanya",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengira semua orang harus ditanya. Padahal sebagian saja boleh, asalkan dipilih secara adil.",
+      "tulis": [
+       {
+        "teks": "✗ 40 dari 120 → pasti tidak sesuai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ diundi adil → bisa mewakili",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira data pasti baik kalau semua orang ditanya. Pertanyaannya juga harus netral.",
+      "tulis": [
+       {
+        "teks": "✗ semua ditanya → pasti baik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pertanyaan harus netral",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Orangnya adil, pertanyaannya netral",
+    "narasi": "Jadi jawabannya: tidak sesuai, tidak sesuai, sesuai.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merancang pengumpulan data. Tipsnya, periksa siapa yang ditanya dan bagaimana cara bertanyanya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Tidak sesuai · Tidak sesuai · Sesuai",
+        "warna": "biru"
+       },
+       "Konsep: merancang pengumpulan data",
+       {
+        "teks": "Tips: cek siapa yang ditanya dan pertanyaannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

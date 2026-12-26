@@ -1,0 +1,567 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-32",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 32,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "C",
+ "judul": "Anggota Keluarga di RT 04",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Ketua RT 04 di Balikpapan mendata banyak anggota keluarga di setiap rumah. Hasilnya disajikan pada tabel berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 290\"><rect width=\"600\" height=\"290\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"r0\"><rect x=\"65\" y=\"20\" width=\"250\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c0\" x=\"190\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Anggota keluarga</text><rect x=\"315\" y=\"20\" width=\"220\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c1\" x=\"425\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Banyak rumah</text></g><g id=\"r1\"><rect x=\"65\" y=\"70\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c0\" x=\"190\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">3 orang</text><rect x=\"315\" y=\"70\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c1\" x=\"425\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">3</text></g><g id=\"r2\"><rect x=\"65\" y=\"120\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c0\" x=\"190\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">4 orang</text><rect x=\"315\" y=\"120\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c1\" x=\"425\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">7</text></g><g id=\"r3\"><rect x=\"65\" y=\"170\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r3c0\" x=\"190\" y=\"203.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">5 orang</text><rect x=\"315\" y=\"170\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r3c1\" x=\"425\" y=\"203.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">6</text></g><g id=\"r4\"><rect x=\"65\" y=\"220\" width=\"250\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r4c0\" x=\"190\" y=\"253.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">6 orang</text><rect x=\"315\" y=\"220\" width=\"220\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r4c1\" x=\"425\" y=\"253.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">4</text></g></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Median banyak anggota keluarga di RT 04 adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "4 orang"
+   },
+   {
+    "huruf": "B",
+    "teks": "5 orang"
+   },
+   {
+    "huruf": "C",
+    "teks": "4,5 orang"
+   },
+   {
+    "huruf": "D",
+    "teks": "4,55 orang"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 32",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Kolom kanan = berapa kali",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Datanya adalah banyak anggota keluarga. Kolom kanan menunjukkan berapa rumah.",
+      "tanda": [
+       {
+        "svg": "r0c0",
+        "alat": "sorot",
+        "label": "DATA"
+       },
+       {
+        "svg": "r0c1",
+        "alat": "sorot",
+        "label": "BERAPA KALI"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "data = anggota keluarga",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Median adalah nilai tengah setelah semua data diurutkan. Di tabel ini datanya sudah urut.",
+      "tanda": [
+       {
+        "kutip": "Median",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "median = nilai tengah data urut",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari data tengah",
+    "langkah": "Hitung",
+    "ringkas": "Jumlahkan, cari posisi",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui banyak rumahnya tiga, tujuh, enam, dan empat.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "3 ; 7 ; 6 ; 4",
+        "dari": [
+         {
+          "angka": "3",
+          "svg": "r1c1"
+         },
+         {
+          "angka": "7",
+          "svg": "r2c1"
+         },
+         {
+          "angka": "6",
+          "svg": "r3c1"
+         },
+         {
+          "angka": "4",
+          "svg": "r4c1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "3",
+          "id": "f1",
+          "kotak": false
+         },
+         {
+          "angka": "7",
+          "id": "f2",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "f3",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "f4",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        3,
+        7,
+        6,
+        4
+       ],
+       "nama": [
+        "3 orang",
+        "4 orang",
+        "5 orang",
+        "6 orang"
+       ],
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Yang ditanya: mediannya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "median = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan banyak rumah. Hasilnya dua puluh rumah.",
+      "tulis": [
+       {
+        "label": "① Banyak data",
+        "teks": "3 + 7 + 6 + 4 = 20",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "f1"
+         },
+         {
+          "angka": "7",
+          "hasil": "f2"
+         },
+         {
+          "angka": "6",
+          "hasil": "f3"
+         },
+         {
+          "angka": "4",
+          "hasil": "f4"
+         }
+        ],
+        "hasil": {
+         "angka": "20",
+         "id": "n"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        3,
+        7,
+        6,
+        4
+       ],
+       "nama": [
+        "3 orang",
+        "4 orang",
+        "5 orang",
+        "6 orang"
+       ],
+       "total": "20"
+      }
+     },
+     {
+      "narasi": "Langkah dua: dua puluh itu genap, jadi ada dua data tengah, yaitu data kesepuluh dan kesebelas.",
+      "tulis": [
+       {
+        "label": "② Posisi",
+        "teks": "20 : 2 = 10 → data ke-10 dan ke-11",
+        "dari": [
+         {
+          "angka": "20",
+          "hasil": "n"
+         }
+        ],
+        "hasil": {
+         "angka": "10",
+         "id": "p"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+       ],
+       "dari": 20,
+       "tengah": true
+      }
+     },
+     {
+      "narasi": "Langkah tiga: cari data kesepuluh. Tiga tambah tujuh sama dengan sepuluh. Jadi data kesepuluh adalah empat.",
+      "tulis": [
+       {
+        "label": "③ Ke-10",
+        "teks": "3 + 7 = 10 → data ke-10 = 4",
+        "dari": [
+         {
+          "angka": "3",
+          "hasil": "f1"
+         },
+         {
+          "angka": "7",
+          "hasil": "f2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "a"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+       ],
+       "dari": 20,
+       "tengah": true,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Data kesebelas sudah masuk kelompok berikutnya, yaitu lima.",
+      "tulis": [
+       {
+        "teks": "data ke-11 = 5",
+        "hasil": {
+         "angka": "5",
+         "id": "b"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+       ],
+       "dari": 20,
+       "tengah": true,
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Langkah empat: ambil tengahnya. Empat tambah lima sama dengan sembilan, dibagi dua sama dengan empat koma lima.",
+      "tulis": [
+       {
+        "label": "④ Median",
+        "teks": "(4 + 5) : 2 = 4,5",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "a"
+         },
+         {
+          "angka": "5",
+          "hasil": "b"
+         }
+        ],
+        "hasil": {
+         "angka": "4,5",
+         "id": "m"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+       ],
+       "dari": 20,
+       "tengah": true,
+       "tetap": true,
+       "median": "4,5"
+      }
+     },
+     {
+      "narasi": "Jadi, mediannya empat koma lima orang.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "median = 4,5 orang",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4,5",
+          "hasil": "m"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "urut",
+       "data": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6
+       ],
+       "dari": 20,
+       "tengah": true,
+       "tetap": true,
+       "median": "4,5",
+       "tunda": 0
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Dari mana opsi salah?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, empat orang. Itu baru data kesepuluh. Data kesebelas belum dipakai.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "baru data ke-10"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima orang. Itu hanya data kesebelas.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "baru data ke-11"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, empat koma lima orang, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "(4 + 5) : 2"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, empat koma lima lima. Itu rata-rata, yaitu sembilan puluh satu dibagi dua puluh.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "itu rata-rata: 91 : 20"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan tengah tabel",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Jangan mencari nilai tengah dari kolom banyak rumah. Kolom itu hanya menunjukkan berapa kali.",
+      "tulis": [
+       {
+        "teks": "✗ median dari 3, 4, 6, 7 = 5",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ median dari 20 data = 4,5",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Genap → dua data tengah",
+    "narasi": "Jadi jawabannya C, empat koma lima orang.",
+    "butir": [
+     {
+      "narasi": "Konsepnya median dari tabel frekuensi. Tipsnya, jumlahkan banyak data dulu, lalu cari posisi tengahnya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: C · 4,5 orang",
+        "warna": "biru"
+       },
+       "Konsep: median dari tabel frekuensi",
+       {
+        "teks": "Tips: data genap → rata-rata dua data tengah",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-19",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 19,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Cermin Miring",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Titik M terletak pada bidang koordinat berikut. Garis putus-putus adalah garis y = x."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 496 486\"><rect width=\"496\" height=\"486\" rx=\"16\" fill=\"#fff\"/><line x1=\"50\" y1=\"45\" x2=\"50\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"45\" x2=\"94\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"138\" y1=\"45\" x2=\"138\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"182\" y1=\"45\" x2=\"182\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"226\" y1=\"45\" x2=\"226\" y2=\"441\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"314\" y1=\"45\" x2=\"314\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"358\" y1=\"45\" x2=\"358\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"402\" y1=\"45\" x2=\"402\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"441\" x2=\"446\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"397\" x2=\"446\" y2=\"397\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"353\" x2=\"446\" y2=\"353\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"309\" x2=\"446\" y2=\"309\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line id=\"sumbu-x\" x1=\"50\" y1=\"265\" x2=\"446\" y2=\"265\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"50\" y1=\"221\" x2=\"446\" y2=\"221\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"177\" x2=\"446\" y2=\"177\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"133\" x2=\"446\" y2=\"133\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"89\" x2=\"446\" y2=\"89\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"45\" x2=\"446\" y2=\"45\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><rect id=\"sumbu-y\" x=\"219\" y=\"45\" width=\"14\" height=\"396\" fill=\"none\"/><text x=\"50\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−4</text><text x=\"94\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−3</text><text x=\"138\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−2</text><text x=\"182\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−1</text><text x=\"270\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">1</text><text x=\"314\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">2</text><text x=\"358\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">3</text><text x=\"402\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">4</text><text x=\"446\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">5</text><text x=\"217\" y=\"448\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−4</text><text x=\"217\" y=\"404\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−3</text><text x=\"217\" y=\"360\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−2</text><text x=\"217\" y=\"316\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−1</text><text x=\"217\" y=\"228\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">1</text><text x=\"217\" y=\"184\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">2</text><text x=\"217\" y=\"140\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">3</text><text x=\"217\" y=\"96\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">4</text><text x=\"217\" y=\"52\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">5</text><text x=\"466\" y=\"272\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#334155\">x</text><text x=\"226\" y=\"31\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#334155\">y</text><g id=\"cermin\"><line x1=\"50\" y1=\"441\" x2=\"446\" y2=\"45\" stroke=\"#DB2777\" stroke-width=\"4\" stroke-dasharray=\"12 8\"/></g><text x=\"406.4\" y=\"49.4\" font-size=\"24\" text-anchor=\"end\" font-weight=\"700\" fill=\"#DB2777\">y = x</text><g id=\"titik-m\"><circle cx=\"94\" cy=\"89\" r=\"8\" fill=\"#C2410C\"/></g><text x=\"80\" y=\"77\" font-size=\"26\" text-anchor=\"end\" font-weight=\"700\" fill=\"#C2410C\">M</text></svg>",
+    "lebar": 0.85
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Titik M dicerminkan terhadap garis y = x."
+   }
+  ],
+  "pertanyaan": "Koordinat bayangan titik M adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "(4, −3)"
+   },
+   {
+    "huruf": "B",
+    "teks": "(3, 4)"
+   },
+   {
+    "huruf": "C",
+    "teks": "(−3, −4)"
+   },
+   {
+    "huruf": "D",
+    "teks": "(−4, 3)"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 19",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor sembilan belas. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Cerminnya garis miring",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Cerminnya bukan sumbu x atau sumbu y, melainkan garis miring y sama dengan x.",
+      "tanda": [
+       {
+        "kutip": "dicerminkan terhadap garis y = x",
+        "alat": "garis",
+        "label": "CERMIN"
+       },
+       {
+        "svg": "cermin",
+        "alat": "sorot",
+        "label": "GARIS CERMIN"
+       }
+      ]
+     },
+     {
+      "narasi": "Titik yang dicerminkan adalah titik M.",
+      "tanda": [
+       {
+        "svg": "titik-m",
+        "alat": "lingkar",
+        "label": "TITIK M"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari bayangan M",
+    "langkah": "Hitung",
+    "ringkas": "Tukar x dan y",
+    "narasi": "Kita kerjakan langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui titik M ada di minus tiga koma empat.",
+      "tanda": [
+       {
+        "svg": "titik-m",
+        "alat": "lingkar"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "M(−3, 4)",
+        "dari": [
+         {
+          "angka": "−3",
+          "svg": "titik-m"
+         },
+         {
+          "angka": "4",
+          "svg": "titik-m"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "−3",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: koordinat bayangannya.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "M' = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada garis y sama dengan x, nilai x dan y selalu sama. Karena itu, pencerminannya menukar x dengan y.",
+      "tanda": [
+       {
+        "svg": "cermin",
+        "alat": "sorot"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "(x, y) → (y, x)"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: nilai y, yaitu empat, pindah ke depan.",
+      "tulis": [
+       {
+        "label": "① Depan",
+        "teks": "x' = 4",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "4",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: nilai x, yaitu minus tiga, pindah ke belakang. Tandanya ikut.",
+      "tulis": [
+       {
+        "label": "② Belakang",
+        "teks": "y' = −3",
+        "dari": [
+         {
+          "angka": "−3",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": {
+         "angka": "−3",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, bayangannya di empat koma minus tiga.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "M'(4, −3)",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "4",
+          "hasil": "h1"
+         },
+         {
+          "angka": "−3",
+          "hasil": "h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Itu cermin yang mana?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, empat koma minus tiga, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "x dan y ditukar"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, tiga koma empat. Itu bayangan terhadap sumbu y.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "cermin sumbu-y"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, minus tiga koma minus empat. Itu bayangan terhadap sumbu x.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "cermin sumbu-x"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, minus empat koma tiga. Angkanya ditukar, tetapi tandanya ikut dibalik. Itu untuk garis y sama dengan minus x.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "cermin y = −x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Tukar, jangan ubah tanda",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pada cermin y sama dengan x, cukup ditukar. Tandanya tidak dibalik.",
+      "tulis": [
+       {
+        "teks": "✗ (−3, 4) → (−4, 3)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ (−3, 4) → (4, −3)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "y = x: tukar tempat",
+    "narasi": "Jadi jawabannya A, empat koma minus tiga.",
+    "butir": [
+     {
+      "narasi": "Konsepnya refleksi terhadap garis y sama dengan x. Tipsnya, tukar saja letak kedua bilangan, tanda ikut bilangannya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · (4, −3)",
+        "warna": "biru"
+       },
+       "Konsep: refleksi terhadap garis y = x",
+       {
+        "teks": "Tips: tukar x dan y, tanda tetap ikut",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

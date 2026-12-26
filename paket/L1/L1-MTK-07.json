@@ -1,0 +1,389 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-07",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 7,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Paket Buku Taman Baca",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Taman baca di Sentani menerima sumbangan 36 buku cerita, 48 buku pengetahuan, dan 60 majalah anak. Semuanya akan dibagi habis ke dalam beberapa paket."
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Isi setiap paket harus sama. Artinya, banyak buku cerita di setiap paket sama, begitu pula buku pengetahuan dan majalahnya."
+   }
+  ],
+  "pertanyaan": "Paling banyak berapa paket yang dapat dibuat?",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "12 paket"
+   },
+   {
+    "huruf": "B",
+    "teks": "6 paket"
+   },
+   {
+    "huruf": "C",
+    "teks": "24 paket"
+   },
+   {
+    "huruf": "D",
+    "teks": "720 paket"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 7",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tujuh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "FPB atau KPK?",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ada tiga jenis barang dengan jumlah berbeda.",
+      "tanda": [
+       {
+        "kutip": "36 buku cerita, 48 buku pengetahuan, dan 60 majalah",
+        "alat": "stabilo",
+        "label": "TIGA JENIS"
+       }
+      ]
+     },
+     {
+      "narasi": "Dibagi habis, isinya sama, dan paketnya paling banyak. Itu ciri faktor persekutuan terbesar, atau FPB.",
+      "tanda": [
+       {
+        "kutip": "Isi setiap paket harus sama",
+        "alat": "garis",
+        "label": "SAMA"
+       },
+       {
+        "kutip": "Paling banyak",
+        "alat": "garis",
+        "label": "TERBESAR"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "dibagi sama, paling banyak → FPB",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari FPB",
+    "langkah": "Hitung",
+    "ringkas": "Faktor sama, pangkat terkecil",
+    "narasi": "Kita cari FPB dengan faktorisasi prima.",
+    "butir": [
+     {
+      "narasi": "Diketahui banyak barangnya tiga puluh enam, empat puluh delapan, dan enam puluh.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "36 ; 48 ; 60",
+        "dari": [
+         {
+          "angka": "36",
+          "kutip": "36 buku cerita"
+         },
+         {
+          "angka": "48",
+          "kutip": "48 buku pengetahuan"
+         },
+         {
+          "angka": "60",
+          "kutip": "60 majalah"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "36",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "48",
+          "id": "d2",
+          "kotak": false
+         },
+         {
+          "angka": "60",
+          "id": "d3",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: paket paling banyak.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "FPB = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: faktorisasi prima tiga puluh enam. Dua kuadrat kali tiga kuadrat.",
+      "tulis": [
+       {
+        "label": "① Faktor",
+        "teks": "36 = 2² × 3²",
+        "dari": [
+         {
+          "angka": "36",
+          "hasil": "d1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2²",
+          "id": "a1"
+         },
+         {
+          "angka": "3²",
+          "id": "a2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh delapan sama dengan dua pangkat empat kali tiga.",
+      "tulis": [
+       {
+        "teks": "48 = 2⁴ × 3",
+        "dari": [
+         {
+          "angka": "48",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2⁴",
+          "id": "b1"
+         },
+         {
+          "angka": "3",
+          "id": "b2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Enam puluh sama dengan dua kuadrat kali tiga kali lima.",
+      "tulis": [
+       {
+        "teks": "60 = 2² × 3 × 5",
+        "dari": [
+         {
+          "angka": "60",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "2²",
+         "id": "c1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: ambil faktor yang ada di ketiganya, dengan pangkat terkecil. Dua kuadrat dan tiga. Lima tidak diambil karena hanya ada di enam puluh.",
+      "tulis": [
+       {
+        "label": "② Pilih",
+        "teks": "faktor sama: 2² dan 3",
+        "dari": [
+         {
+          "angka": "2²",
+          "hasil": "c1"
+         },
+         {
+          "angka": "3",
+          "hasil": "b2"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2²",
+          "id": "h1"
+         },
+         {
+          "angka": "3",
+          "id": "h2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: kalikan. Empat kali tiga sama dengan dua belas.",
+      "tulis": [
+       {
+        "label": "③ FPB",
+        "teks": "2² × 3 = 12",
+        "dari": [
+         {
+          "angka": "2²",
+          "hasil": "h1"
+         },
+         {
+          "angka": "3",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "12",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, paling banyak dua belas paket. Isinya tiga buku cerita, empat buku pengetahuan, dan lima majalah.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "paling banyak 12 paket",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "h3"
+         }
+        ]
+       },
+       "isi: 3 cerita, 4 pengetahuan, 5 majalah"
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Terbesar dan pas untuk semua",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, dua belas paket, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "FPB = 12"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, enam paket. Enam memang bisa membagi ketiganya, tetapi belum yang terbesar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "masih bisa lebih banyak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, dua puluh empat paket. Dua puluh empat membagi empat puluh delapan, tetapi tidak membagi habis tiga puluh enam.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "36 : 24 bersisa"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, tujuh ratus dua puluh. Itu KPK, bukan FPB. Paketnya tidak mungkin lebih banyak dari bukunya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "ini KPK"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan tertukar KPK",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang memakai pangkat terbesar, sehingga yang didapat KPK. Untuk membagi barang, pakai pangkat terkecil dari faktor yang sama.",
+      "tulis": [
+       {
+        "teks": "✗ 2⁴ × 3² × 5 = 720",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 2² × 3 = 12",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Dibagi sama rata → FPB",
+    "narasi": "Jadi jawabannya A, dua belas paket.",
+    "butir": [
+     {
+      "narasi": "Konsepnya FPB dari faktorisasi prima. Tipsnya, kalau barang dibagi sama rata sebanyak mungkin, cari FPB.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 12 paket",
+        "warna": "biru"
+       },
+       "Konsep: FPB dari faktorisasi prima",
+       {
+        "teks": "Tips: faktor yang sama, pangkat terkecil",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

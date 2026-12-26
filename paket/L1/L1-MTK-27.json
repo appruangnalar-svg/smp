@@ -1,0 +1,370 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-27",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 27,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Objek Geometri",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "A",
+ "judul": "Sudut pada Rangka Layang-Layang",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Made di Sanur menggambar rancangan ekor layang-layang berbentuk segitiga ABC. Titik B, C, dan D terletak pada satu garis lurus seperti gambar berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 355\"><rect width=\"600\" height=\"355\" rx=\"16\" fill=\"#fff\"/><g id=\"segitiga\"><polygon points=\"80,300 324.7,300 214.1,108.5\" fill=\"#DDD6FE\" stroke=\"#6D28D9\" stroke-width=\"4\"/></g><line x1=\"324.7\" y1=\"300\" x2=\"514.7\" y2=\"300\" stroke=\"#6D28D9\" stroke-width=\"4\"/><path d=\"M360.7 300 A36 36 0 0 0 306.7 268.8\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"4\"/><text x=\"214.118\" y=\"94.4603\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">A</text><text x=\"62\" y=\"310\" font-size=\"28\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1E293B\">B</text><text x=\"324.703\" y=\"334\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">C</text><text x=\"514.703\" y=\"334\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">D</text><text id=\"sudut-a\" x=\"216.118\" y=\"206.46\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">(2x + 5)°</text><text id=\"sudut-b\" x=\"114\" y=\"286\" font-size=\"22\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">(x + 25)°</text><text id=\"sudut-luar\" x=\"370.703\" y=\"280\" font-size=\"24\" text-anchor=\"start\" font-weight=\"700\" fill=\"#DC2626\">120°</text></svg>",
+    "lebar": 0.9
+   }
+  ],
+  "pertanyaan": "Besar sudut BAC adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "65°"
+   },
+   {
+    "huruf": "B",
+    "teks": "55°"
+   },
+   {
+    "huruf": "C",
+    "teks": "30°"
+   },
+   {
+    "huruf": "D",
+    "teks": "60°"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 27",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh tujuh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Sudut luar segitiga",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Sudut seratus dua puluh derajat ada di luar segitiga, bersebelahan dengan sudut C.",
+      "tanda": [
+       {
+        "svg": "sudut-luar",
+        "alat": "lingkar",
+        "label": "SUDUT LUAR"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya sudut BAC. Huruf tengahnya A, jadi sudutnya di titik A.",
+      "tanda": [
+       {
+        "kutip": "sudut BAC",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       },
+       {
+        "svg": "sudut-a",
+        "alat": "lingkar",
+        "label": "SUDUT A"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "sudut BAC = sudut di titik A",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cari x, lalu sudut A",
+    "langkah": "Hitung",
+    "ringkas": "Luar = jumlah dua sudut dalam",
+    "narasi": "Kita hitung langkah demi langkah.",
+    "butir": [
+     {
+      "narasi": "Diketahui sudut A dua x tambah lima, dan sudut B x tambah dua puluh lima.",
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "A = 2x + 5 ; B = x + 25",
+        "dari": [
+         {
+          "angka": "2x + 5",
+          "svg": "sudut-a"
+         },
+         {
+          "angka": "x + 25",
+          "svg": "sudut-b"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "2x + 5",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "x + 25",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut luar di C seratus dua puluh derajat.",
+      "tulis": [
+       {
+        "teks": "sudut luar C = 120°",
+        "dari": [
+         {
+          "angka": "120°",
+          "svg": "sudut-luar"
+         }
+        ],
+        "hasil": {
+         "angka": "120",
+         "id": "d3",
+         "kotak": false
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Yang ditanya: besar sudut A.",
+      "tulis": [
+       {
+        "label": "Ditanya",
+        "teks": "sudut A = … ?"
+       }
+      ]
+     },
+     {
+      "narasi": "Sudut luar segitiga sama dengan jumlah dua sudut dalam yang tidak bersebelahan dengannya.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "sudut luar C = A + B"
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah satu: jumlahkan sudut A dan B. Dua x tambah x sama dengan tiga x. Lima tambah dua puluh lima sama dengan tiga puluh.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "2x + 5 + x + 25 = 3x + 30",
+        "dari": [
+         {
+          "angka": "2x + 5",
+          "hasil": "d1"
+         },
+         {
+          "angka": "x + 25",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3x + 30",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah dua: samakan dengan seratus dua puluh. Tiga x sama dengan sembilan puluh.",
+      "tulis": [
+       {
+        "label": "② Kurangi",
+        "teks": "3x = 120 − 30 = 90",
+        "dari": [
+         {
+          "angka": "120",
+          "hasil": "d3"
+         }
+        ],
+        "hasil": {
+         "angka": "90",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah tiga: x sama dengan sembilan puluh dibagi tiga, yaitu tiga puluh.",
+      "tulis": [
+       {
+        "label": "③ Cari x",
+        "teks": "x = 90 : 3 = 30",
+        "dari": [
+         {
+          "angka": "90",
+          "hasil": "h2"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h3"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Langkah empat: sudut A sama dengan dua kali tiga puluh tambah lima, yaitu enam puluh lima.",
+      "tulis": [
+       {
+        "label": "④ Sudut A",
+        "teks": "A = 2 × 30 + 5 = 65",
+        "dari": [
+         {
+          "angka": "30",
+          "hasil": "h3"
+         }
+        ],
+        "hasil": {
+         "angka": "65",
+         "id": "h4"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, besar sudut BAC enam puluh lima derajat.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "sudut BAC = 65°",
+        "warna": "hijau",
+        "dari": [
+         {
+          "angka": "65",
+          "hasil": "h4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Itu sudut yang mana?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A, enam puluh lima derajat, sama dengan hasil kita.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": true,
+        "catatan": "2 × 30 + 5"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B, lima puluh lima derajat. Itu besar sudut B.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "30 + 25, itu sudut B"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C, tiga puluh derajat. Itu nilai x saja.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "baru nilai x"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D, enam puluh derajat. Itu sudut dalam di C, pelurus dari seratus dua puluh.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "180° − 120°, itu sudut C"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Jangan samakan 180°",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Seratus dua puluh itu sudut luar. Jangan ikut dijumlahkan dengan A dan B menjadi seratus delapan puluh.",
+      "tulis": [
+       {
+        "teks": "✗ A + B + 120 = 180",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ A + B = 120",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Sudut luar = A + B",
+    "narasi": "Jadi jawabannya A, enam puluh lima derajat.",
+    "butir": [
+     {
+      "narasi": "Konsepnya sudut luar segitiga. Tipsnya, sudut luar sama dengan jumlah dua sudut dalam yang jauh darinya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: A · 65°",
+        "warna": "biru"
+       },
+       "Konsep: sudut luar segitiga",
+       {
+        "teks": "Tips: cek: 65 + 55 = 120",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

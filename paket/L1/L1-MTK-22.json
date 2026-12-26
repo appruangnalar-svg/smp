@@ -1,0 +1,448 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-22",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 22,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Transformasi Geometri",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Benar",
+  "Salah"
+ ],
+ "judul": "Tiga Putaran Satu Titik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Titik P pada bidang koordinat berikut diputar dengan pusat O(0, 0)."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 540 530\"><rect width=\"540\" height=\"530\" rx=\"16\" fill=\"#fff\"/><line x1=\"50\" y1=\"45\" x2=\"50\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"94\" y1=\"45\" x2=\"94\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"138\" y1=\"45\" x2=\"138\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"182\" y1=\"45\" x2=\"182\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"226\" y1=\"45\" x2=\"226\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"485\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"314\" y1=\"45\" x2=\"314\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"358\" y1=\"45\" x2=\"358\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"402\" y1=\"45\" x2=\"402\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"490\" y1=\"45\" x2=\"490\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"485\" x2=\"490\" y2=\"485\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"441\" x2=\"490\" y2=\"441\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"397\" x2=\"490\" y2=\"397\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"353\" x2=\"490\" y2=\"353\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"309\" x2=\"490\" y2=\"309\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line id=\"sumbu-x\" x1=\"50\" y1=\"265\" x2=\"490\" y2=\"265\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"50\" y1=\"221\" x2=\"490\" y2=\"221\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"177\" x2=\"490\" y2=\"177\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"133\" x2=\"490\" y2=\"133\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"89\" x2=\"490\" y2=\"89\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"45\" x2=\"490\" y2=\"45\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><rect id=\"sumbu-y\" x=\"263\" y=\"45\" width=\"14\" height=\"440\" fill=\"none\"/><text x=\"50\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−5</text><text x=\"94\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−4</text><text x=\"138\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−3</text><text x=\"182\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−2</text><text x=\"226\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">−1</text><text x=\"314\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">1</text><text x=\"358\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">2</text><text x=\"402\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">3</text><text x=\"446\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">4</text><text x=\"490\" y=\"289\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#475569\">5</text><text x=\"261\" y=\"492\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−5</text><text x=\"261\" y=\"448\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−4</text><text x=\"261\" y=\"404\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−3</text><text x=\"261\" y=\"360\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−2</text><text x=\"261\" y=\"316\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">−1</text><text x=\"261\" y=\"228\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">1</text><text x=\"261\" y=\"184\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">2</text><text x=\"261\" y=\"140\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">3</text><text x=\"261\" y=\"96\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">4</text><text x=\"261\" y=\"52\" font-size=\"20\" text-anchor=\"end\" font-weight=\"400\" fill=\"#475569\">5</text><text x=\"510\" y=\"272\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#334155\">x</text><text x=\"270\" y=\"31\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#334155\">y</text><g id=\"titik-p\"><circle cx=\"446\" cy=\"221\" r=\"8\" fill=\"#C2410C\"/></g><text x=\"462\" y=\"209\" font-size=\"26\" text-anchor=\"start\" font-weight=\"700\" fill=\"#C2410C\">P</text><g id=\"pusat\"><circle cx=\"270\" cy=\"265\" r=\"8\" fill=\"#DB2777\"/></g><text x=\"280\" y=\"292\" font-size=\"24\" text-anchor=\"start\" font-weight=\"700\" fill=\"#DB2777\">O</text></svg>",
+    "lebar": 0.8
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Rotasi 90° berlawanan arah jarum jam memindahkan titik P ke (−1, 4).",
+   "Rotasi 270° berlawanan arah jarum jam memberikan bayangan yang sama dengan rotasi 90° searah jarum jam.",
+   "Rotasi 180° memindahkan titik P ke (−4, 1)."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 22",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh dua. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Ingat aturannya",
+    "langkah": "Pahami",
+    "ringkas": "Tiga putaran, tiga aturan",
+    "narasi": "Kita ingat dulu aturannya.",
+    "butir": [
+     {
+      "narasi": "Titik P ada di empat koma satu. Pusat putarnya O.",
+      "tanda": [
+       {
+        "svg": "titik-p",
+        "alat": "lingkar",
+        "label": "TITIK P"
+       },
+       {
+        "svg": "pusat",
+        "alat": "lingkar",
+        "label": "PUSAT"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "Diketahui",
+        "teks": "P(4, 1)",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -5,
+        5
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "P": [
+         4,
+         1
+        ],
+        " ": [
+         3.999,
+         0.999
+        ]
+       }
+      }
+     },
+     {
+      "narasi": "Sembilan puluh derajat berlawanan arah jarum jam: tukar, lalu nilai di depan berubah tanda.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "90° berlawanan: (x, y) → (−y, x)"
+       }
+      ]
+     },
+     {
+      "narasi": "Seratus delapan puluh derajat: tidak ditukar, tetapi kedua tandanya berubah.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "180°: (x, y) → (−x, −y)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Putar 90° berlawanan",
+    "narasi": "Pernyataan satu: putaran sembilan puluh derajat berlawanan arah jarum jam.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah bayangannya di minus satu koma empat?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tukar dulu, empat koma satu menjadi satu koma empat. Lalu nilai di depan berubah tanda.",
+      "tulis": [
+       {
+        "teks": "(4, 1) → (−1, 4)",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -5,
+        5
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "P": [
+         4,
+         1
+        ],
+        " ": [
+         3.999,
+         0.999
+        ]
+       },
+       "ubah": {
+        "putar": 90
+       },
+       "pusat": true,
+       "titik": [
+        "P"
+       ]
+      }
+     },
+     {
+      "narasi": "Bayangannya di minus satu koma empat. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "(−y, x) = (−1, 4)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Satu putaran 360°",
+    "narasi": "Pernyataan dua: dua ratus tujuh puluh derajat berlawanan sama dengan sembilan puluh derajat searah.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah keduanya berhenti di tempat yang sama?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu putaran penuh tiga ratus enam puluh derajat. Dikurangi dua ratus tujuh puluh, sisanya sembilan puluh derajat dari arah sebaliknya.",
+      "tulis": [
+       {
+        "teks": "360° − 270° = 90°"
+       }
+      ]
+     },
+     {
+      "narasi": "Lihat, putaran dua ratus tujuh puluh derajat berhenti di satu koma minus empat.",
+      "tulis": [
+       {
+        "teks": "270° berlawanan → (1, −4)"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -5,
+        5
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "P": [
+         4,
+         1
+        ],
+        " ": [
+         3.999,
+         0.999
+        ]
+       },
+       "ubah": {
+        "putar": 270
+       },
+       "pusat": true,
+       "titik": [
+        "P"
+       ]
+      }
+     },
+     {
+      "narasi": "Putaran sembilan puluh derajat searah jarum jam juga berhenti di satu koma minus empat.",
+      "tulis": [
+       {
+        "teks": "90° searah → (1, −4)"
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -5,
+        5
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "P": [
+         4,
+         1
+        ],
+        " ": [
+         3.999,
+         0.999
+        ]
+       },
+       "ubah": {
+        "putar": -90
+       },
+       "pusat": true,
+       "titik": [
+        "P"
+       ]
+      }
+     },
+     {
+      "narasi": "Letaknya sama. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "sama-sama di (1, −4)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Dua-duanya berubah",
+    "narasi": "Pernyataan tiga: putaran seratus delapan puluh derajat ke minus empat koma satu.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah kedua tandanya sudah berubah?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Pada putaran setengah lingkaran, x dan y dua-duanya berubah tanda.",
+      "tulis": [
+       {
+        "teks": "(4, 1) → (−4, −1)",
+        "dari": [
+         {
+          "angka": "4",
+          "svg": "titik-p"
+         },
+         {
+          "angka": "1",
+          "svg": "titik-p"
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "bidang",
+       "x": [
+        -5,
+        5
+       ],
+       "y": [
+        -5,
+        5
+       ],
+       "asal": {
+        "P": [
+         4,
+         1
+        ],
+        " ": [
+         3.999,
+         0.999
+        ]
+       },
+       "ubah": {
+        "putar": 180
+       },
+       "pusat": true,
+       "titik": [
+        "P"
+       ]
+      }
+     },
+     {
+      "narasi": "Seharusnya minus empat koma minus satu. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "harusnya (−4, −1)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "180° bukan cermin",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Mengubah satu tanda saja itu pencerminan. Untuk seratus delapan puluh derajat, dua-duanya berubah.",
+      "tulis": [
+       {
+        "teks": "✗ 180°: (4, 1) → (−4, 1)",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ 180°: (4, 1) → (−4, −1)",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Bayangkan putarannya",
+    "narasi": "Jadi jawabannya: benar, benar, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya rotasi dengan pusat O. Tipsnya, putaran ke dua arah yang jumlahnya tiga ratus enam puluh derajat berhenti di tempat yang sama.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · B · S",
+        "warna": "biru"
+       },
+       "Konsep: rotasi berpusat di O(0, 0)",
+       {
+        "teks": "Tips: 270° ke kiri = 90° ke kanan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

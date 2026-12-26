@@ -1,0 +1,323 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-04",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 4,
+ "elemen": "Bilangan",
+ "subelemen": "Bilangan Real",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Lebih besar",
+  "Lebih kecil"
+ ],
+ "kunci": [
+  "Lebih kecil",
+  "Lebih besar",
+  "Lebih kecil"
+ ],
+ "judul": "Taksiran Panitia Bakti Sosial",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Panitia bakti sosial di Banjarmasin menaksir beberapa kebutuhan. Sebelum dihitung, setiap bilangan dibulatkan supaya mudah."
+   }
+  ],
+  "pertanyaan": "Tentukan apakah hasil taksiran berikut Lebih besar atau Lebih kecil daripada hasil tepatnya!",
+  "pernyataan": [
+   "Banyak bungkus mi dari 52 kardus, masing-masing 31 bungkus, ditaksir dengan 50 × 30.",
+   "Uang santunan untuk 48 anak, masing-masing Rp19.000, ditaksir dengan 50 × Rp20.000.",
+   "Beras 612 kg yang dibagi rata kepada 28 keluarga ditaksir dengan 600 : 30."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 4",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor empat. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Lihat arah pembulatan",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Yang dibandingkan adalah taksiran dengan hasil tepatnya.",
+      "tanda": [
+       {
+        "kutip": "Lebih besar atau Lebih kecil daripada hasil tepatnya",
+        "alat": "garis",
+        "label": "YANG DITANYA"
+       }
+      ]
+     },
+     {
+      "narasi": "Kuncinya ada pada arah pembulatan. Setiap bilangan naik atau turun?",
+      "tulis": [
+       {
+        "teks": "naik = dibulatkan ke atas",
+        "warna": "biru"
+       },
+       {
+        "teks": "turun = dibulatkan ke bawah",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Dua-duanya turun",
+    "narasi": "Pernyataan satu: banyak bungkus mi.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: lima puluh dua kali tiga puluh satu ditaksir dengan lima puluh kali tiga puluh.",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Lima puluh dua menjadi lima puluh, turun. Tiga puluh satu menjadi tiga puluh, juga turun.",
+      "tulis": [
+       {
+        "teks": "52 → 50 turun",
+        "warna": "merah"
+       },
+       {
+        "teks": "31 → 30 turun",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua pengali mengecil, jadi hasil kalinya juga mengecil.",
+      "tulis": [
+       {
+        "teks": "turun × turun → lebih kecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita buktikan. Taksirannya seribu lima ratus. Hasil tepatnya seribu enam ratus dua belas.",
+      "tulis": [
+       {
+        "teks": "50 × 30 = 1.500"
+       },
+       {
+        "teks": "52 × 31 = 1.612"
+       }
+      ]
+     },
+     {
+      "narasi": "Seribu lima ratus lebih kecil dari seribu enam ratus dua belas. Jadi pernyataan satu: lebih kecil.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Lebih kecil",
+        "catatan": "1.500 < 1.612"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Dua-duanya naik",
+    "narasi": "Pernyataan dua: uang santunan.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: empat puluh delapan kali sembilan belas ribu ditaksir dengan lima puluh kali dua puluh ribu.",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Empat puluh delapan menjadi lima puluh, naik. Sembilan belas ribu menjadi dua puluh ribu, juga naik.",
+      "tulis": [
+       {
+        "teks": "48 → 50 naik",
+        "warna": "hijau"
+       },
+       {
+        "teks": "19.000 → 20.000 naik",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua pengali membesar, jadi hasil kalinya juga membesar.",
+      "tulis": [
+       {
+        "teks": "naik × naik → lebih besar"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita buktikan. Taksirannya satu juta. Hasil tepatnya sembilan ratus dua belas ribu.",
+      "tulis": [
+       {
+        "teks": "50 × 20.000 = 1.000.000"
+       },
+       {
+        "teks": "48 × 19.000 = 912.000"
+       }
+      ]
+     },
+     {
+      "narasi": "Satu juta lebih besar dari sembilan ratus dua belas ribu. Jadi pernyataan dua: lebih besar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Lebih besar",
+        "catatan": "1.000.000 > 912.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Hati-hati pembaginya",
+    "narasi": "Pernyataan tiga: beras untuk tiap keluarga.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: enam ratus dua belas dibagi dua puluh delapan ditaksir dengan enam ratus dibagi tiga puluh.",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Enam ratus dua belas menjadi enam ratus, turun. Berasnya dianggap lebih sedikit.",
+      "tulis": [
+       {
+        "teks": "612 → 600 turun (dibagi)",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh delapan menjadi tiga puluh, naik. Keluarganya dianggap lebih banyak.",
+      "tulis": [
+       {
+        "teks": "28 → 30 naik (pembagi)",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Beras lebih sedikit dan pembaginya lebih banyak, jadi bagian tiap keluarga makin kecil.",
+      "tulis": [
+       {
+        "teks": "dibagi turun, pembagi naik → lebih kecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Kita buktikan. Taksirannya dua puluh kilogram. Hasil tepatnya hampir dua puluh dua kilogram.",
+      "tulis": [
+       {
+        "teks": "600 : 30 = 20"
+       },
+       {
+        "teks": "612 : 28 ≈ 21,9"
+       }
+      ]
+     },
+     {
+      "narasi": "Dua puluh lebih kecil dari dua puluh satu koma sembilan. Jadi pernyataan tiga: lebih kecil.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Lebih kecil",
+        "catatan": "20 < 21,9"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Pembagi berlawanan arah",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pada pembagian, pembagi yang naik justru membuat hasilnya turun. Jangan disamakan dengan perkalian.",
+      "tulis": [
+       {
+        "teks": "✗ pembagi naik → hasil naik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ pembagi naik → hasil turun",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Cek arah pembulatannya",
+    "narasi": "Jadi jawabannya: lebih kecil, lebih besar, lebih kecil.",
+    "butir": [
+     {
+      "narasi": "Konsepnya arah pembulatan pada estimasi. Tipsnya, tandai dulu setiap bilangan naik atau turun, dan ingat pembagi bekerja berlawanan arah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: Lebih kecil · Lebih besar · Lebih kecil",
+        "warna": "biru"
+       },
+       "Konsep: arah pembulatan pada estimasi",
+       {
+        "teks": "Tips: pembagi naik, hasilnya turun",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

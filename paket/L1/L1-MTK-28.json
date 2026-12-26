@@ -1,0 +1,230 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-28",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 28,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Pengetahuan & Pemahaman",
+ "bentuk": "PG",
+ "kunci": "D",
+ "judul": "Tugas Pertanyaan Statistik",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Bu Martha, guru di Ende, meminta setiap kelompok menulis satu pertanyaan statistik. Pertanyaan statistik adalah pertanyaan yang dijawab dengan mengumpulkan data, dan jawabannya bervariasi."
+   }
+  ],
+  "pertanyaan": "Pertanyaan yang termasuk pertanyaan statistik adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Berapa banyak hari dalam bulan Agustus?"
+   },
+   {
+    "huruf": "B",
+    "teks": "Siapa nama kepala sekolah kita saat ini?"
+   },
+   {
+    "huruf": "C",
+    "teks": "Berapa tinggi tiang bendera di halaman sekolah?"
+   },
+   {
+    "huruf": "D",
+    "teks": "Berapa menit siswa kelas VIII membaca buku setiap hari?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 28",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh delapan. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Dua cirinya",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ciri pertama, untuk menjawabnya harus mengumpulkan data.",
+      "tanda": [
+       {
+        "kutip": "mengumpulkan data",
+        "alat": "garis",
+        "label": "CIRI SATU"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "① perlu mengumpulkan data",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Ciri kedua, jawabannya bervariasi, jadi tidak hanya satu.",
+      "tanda": [
+       {
+        "kutip": "jawabannya bervariasi",
+        "alat": "garis",
+        "label": "CIRI DUA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "② jawabannya bervariasi",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cara memeriksanya",
+    "langkah": "Hitung",
+    "ringkas": "Tanya: jawabannya satu?",
+    "narasi": "Kita buat cara cepat untuk memeriksa.",
+    "butir": [
+     {
+      "narasi": "Bayangkan pertanyaan itu ditanyakan kepada banyak orang.",
+      "tulis": [
+       {
+        "label": "① Coba",
+        "teks": "tanyakan ke banyak orang"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau jawabannya pasti satu, itu bukan pertanyaan statistik.",
+      "tulis": [
+       {
+        "label": "② Lihat",
+        "teks": "jawaban satu → bukan statistik",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Kalau jawabannya berbeda-beda, itu pertanyaan statistik.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "jawaban beragam → statistik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Satu jawaban atau beragam?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A. Agustus selalu tiga puluh satu hari. Jawabannya hanya satu.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "selalu 31 hari"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B. Kepala sekolahnya satu orang. Jawabannya hanya satu.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": false,
+        "catatan": "hanya satu orang"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C. Ini memang diukur, tetapi tiangnya hanya satu. Jadi jawabannya juga satu.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "satu tiang, satu jawaban"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D. Setiap siswa bisa berbeda, ada yang sepuluh menit, ada yang tiga puluh menit. Harus dikumpulkan datanya.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "jawaban siswa beragam"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Ada angka belum tentu statistik",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Banyak yang mengira pertanyaan yang jawabannya angka pasti pertanyaan statistik.",
+      "tulis": [
+       {
+        "teks": "✗ jawabannya angka → statistik",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jawabannya beragam → statistik",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Jawabannya harus beragam",
+    "narasi": "Jadi jawabannya D, berapa menit siswa kelas delapan membaca buku setiap hari.",
+    "butir": [
+     {
+      "narasi": "Konsepnya pertanyaan statistik. Tipsnya, bayangkan pertanyaan itu dijawab banyak orang. Kalau jawabannya beragam, itu pertanyaan statistik.",
+      "tulis": [
+       {
+        "teks": "Jawaban: D · lama membaca siswa kelas VIII",
+        "warna": "biru"
+       },
+       "Konsep: ciri pertanyaan statistik",
+       {
+        "teks": "Tips: jawaban beragam dan perlu data",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

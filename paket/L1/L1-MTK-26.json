@@ -1,0 +1,389 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-26",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 26,
+ "elemen": "Geometri dan Pengukuran",
+ "subelemen": "Pengukuran",
+ "level": "Penalaran",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Benar",
+  "Salah",
+  "Salah"
+ ],
+ "judul": "Denah Teras Balai Desa",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Teras balai desa di Bantaeng terdiri atas dua bagian, yaitu bagian kuning berbentuk trapesium dan bagian hijau berbentuk jajargenjang. Denahnya sebagai berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 310\"><rect width=\"600\" height=\"310\" rx=\"16\" fill=\"#fff\"/><g id=\"trapesium\"><polygon points=\"128,40 332,40 400,176 60,176\" fill=\"#FDE68A\" stroke=\"#B45309\" stroke-width=\"4\"/></g><g id=\"jajar\"><polygon points=\"60,176 400,176 536,278 196,278\" fill=\"#BBF7D0\" stroke=\"#15803D\" stroke-width=\"4\"/></g><path d=\"M162,40 L162,176\" stroke=\"#B45309\" stroke-width=\"3\" stroke-dasharray=\"9 7\"/><path d=\"M230,176 L230,278\" stroke=\"#15803D\" stroke-width=\"3\" stroke-dasharray=\"9 7\"/><text id=\"atas\" x=\"230\" y=\"28\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">6 m</text><text id=\"tinggi-t\" x=\"172\" y=\"116\" font-size=\"24\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">4 m</text><text id=\"alas\" x=\"230\" y=\"166\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">10 m</text><text id=\"tinggi-j\" x=\"240\" y=\"235\" font-size=\"24\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">3 m</text><text id=\"miring\" x=\"482\" y=\"221\" font-size=\"24\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1E293B\">5 m</text></svg>",
+    "lebar": 1
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Seluruh teras akan dipasangi keramik dengan biaya Rp50.000 untuk setiap m²."
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Luas bagian trapesium adalah 32 m².",
+   "Luas bagian jajargenjang adalah 50 m².",
+   "Biaya pemasangan keramik seluruh teras adalah Rp4.100.000."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 26",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor dua puluh enam. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Dua bangun, satu biaya",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Bagian kuning trapesium. Bagian hijau jajargenjang. Keduanya memakai sisi sepuluh meter yang sama.",
+      "tanda": [
+       {
+        "svg": "trapesium",
+        "alat": "sorot",
+        "label": "TRAPESIUM"
+       },
+       {
+        "svg": "jajar",
+        "alat": "sorot",
+        "label": "JAJARGENJANG"
+       }
+      ]
+     },
+     {
+      "narasi": "Garis putus-putus adalah tingginya. Sisi lima meter itu sisi miring, bukan tinggi.",
+      "tanda": [
+       {
+        "svg": "tinggi-j",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       },
+       {
+        "svg": "miring",
+        "alat": "lingkar",
+        "label": "SISI MIRING"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tinggi = garis tegak lurus alas",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Jumlah sisi sejajar",
+    "narasi": "Pernyataan satu: luas trapesium tiga puluh dua meter persegi.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa luas trapesiumnya?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas trapesium sama dengan setengah kali jumlah sisi sejajar kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = ½ × (a + b) × t"
+       }
+      ]
+     },
+     {
+      "narasi": "Sisi sejajarnya enam dan sepuluh, jumlahnya enam belas.",
+      "tulis": [
+       {
+        "label": "① Jumlah",
+        "teks": "6 + 10 = 16",
+        "dari": [
+         {
+          "angka": "6",
+          "svg": "atas"
+         },
+         {
+          "angka": "10",
+          "svg": "alas"
+         }
+        ],
+        "hasil": {
+         "angka": "16",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Setengah kali enam belas kali empat sama dengan tiga puluh dua.",
+      "tulis": [
+       {
+        "label": "② Luas",
+        "teks": "½ × 16 × 4 = 32 m²",
+        "dari": [
+         {
+          "angka": "16",
+          "hasil": "h1"
+         },
+         {
+          "angka": "4",
+          "svg": "tinggi-t"
+         }
+        ],
+        "hasil": {
+         "angka": "32",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luasnya tiga puluh dua. Jadi pernyataan satu: benar.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Benar",
+        "catatan": "½ × 16 × 4 = 32"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Pilih tinggi yang benar",
+    "narasi": "Pernyataan dua: luas jajargenjang lima puluh meter persegi.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa luas jajargenjangnya?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Luas jajargenjang sama dengan alas kali tinggi.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "L = a × t"
+       }
+      ]
+     },
+     {
+      "narasi": "Alasnya sepuluh dan tingginya tiga. Hasilnya tiga puluh.",
+      "tanda": [
+       {
+        "svg": "tinggi-j",
+        "alat": "lingkar",
+        "label": "TINGGI"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Luas",
+        "teks": "10 × 3 = 30 m²",
+        "dari": [
+         {
+          "angka": "10",
+          "svg": "alas"
+         },
+         {
+          "angka": "3",
+          "svg": "tinggi-j"
+         }
+        ],
+        "hasil": {
+         "angka": "30",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Luasnya tiga puluh, bukan lima puluh. Lima puluh muncul kalau memakai sisi miring. Jadi pernyataan dua: salah.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Salah",
+        "catatan": "10 × 3 = 30"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Jumlahkan, lalu kali biaya",
+    "narasi": "Pernyataan tiga: biayanya empat juta seratus ribu rupiah.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa biaya seluruhnya?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Jumlahkan kedua luas. Tiga puluh dua tambah tiga puluh sama dengan enam puluh dua.",
+      "tulis": [
+       {
+        "label": "① Total",
+        "teks": "32 + 30 = 62 m²",
+        "hasil": {
+         "angka": "62",
+         "id": "h1"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Kalikan lima puluh ribu. Hasilnya tiga juta seratus ribu.",
+      "tulis": [
+       {
+        "label": "② Biaya",
+        "teks": "62 × 50.000 = 3.100.000",
+        "dari": [
+         {
+          "angka": "62",
+          "hasil": "h1"
+         },
+         {
+          "angka": "50.000",
+          "kutip": "50.000"
+         }
+        ],
+        "hasil": {
+         "angka": "3.100.000",
+         "id": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "narasi": "Biayanya tiga juta seratus ribu rupiah. Jadi pernyataan tiga: salah.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Salah",
+        "catatan": "62 × 50.000 = 3.100.000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Sisi miring bukan tinggi",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, sisi miring dipakai sebagai tinggi.",
+      "tulis": [
+       {
+        "teks": "✗ luas jajargenjang = 10 × 5",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ luas jajargenjang = 10 × 3",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, lupa mengalikan setengah pada trapesium.",
+      "tulis": [
+       {
+        "teks": "✗ (6 + 10) × 4 = 64",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ ½ × (6 + 10) × 4 = 32",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Tinggi harus tegak lurus",
+    "narasi": "Jadi jawabannya: benar, salah, salah.",
+    "butir": [
+     {
+      "narasi": "Konsepnya luas trapesium dan jajargenjang. Tipsnya, cari garis yang tegak lurus dengan alas. Itulah tingginya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · S · S",
+        "warna": "biru"
+       },
+       "Konsep: luas trapesium dan jajargenjang",
+       {
+        "teks": "Tips: tinggi selalu tegak lurus alas",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

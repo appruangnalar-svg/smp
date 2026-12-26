@@ -1,0 +1,416 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-35",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 35,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Aplikasi",
+ "bentuk": "MCMA",
+ "kunci": [
+  "B",
+  "C",
+  "D"
+ ],
+ "judul": "Nilai Kuis Bahasa Daerah",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Nilai kuis bahasa daerah delapan siswa di Garut adalah sebagai berikut."
+   },
+   {
+    "tipe": "rumus",
+    "teks": "7, 8, 6, 8, 9, 7, 5, 10"
+   },
+   {
+    "tipe": "paragraf",
+    "teks": "Kemudian, seorang siswa baru mengikuti kuis susulan sehingga nilainya ditambahkan ke data tersebut."
+   }
+  ],
+  "pertanyaan": "Pernyataan mana saja yang benar? Klik pada setiap pilihan jawaban benar! Jawaban benar lebih dari satu.",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Modus data semula adalah 7,5."
+   },
+   {
+    "huruf": "B",
+    "teks": "Data semula mempunyai dua modus, yaitu 7 dan 8."
+   },
+   {
+    "huruf": "C",
+    "teks": "Jika nilai siswa baru 8, modus data menjadi 8 saja."
+   },
+   {
+    "huruf": "D",
+    "teks": "Jika nilai siswa baru 9, modus data menjadi 7, 8, dan 9."
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 35",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh lima. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Hitung kemunculannya",
+    "langkah": "Pahami",
+    "ringkas": "Turus dulu",
+    "narasi": "Kita hitung dulu berapa kali setiap nilai muncul.",
+    "butir": [
+     {
+      "narasi": "Lima, enam, sembilan, dan sepuluh masing-masing muncul satu kali.",
+      "tanda": [
+       {
+        "kutip": "7, 8, 6, 8, 9, 7, 5, 10",
+        "alat": "sorot",
+        "label": "DATA SEMULA"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "5, 6, 9, 10 → masing-masing 1 kali"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        8,
+        6,
+        8,
+        9,
+        7,
+        5,
+        10
+       ],
+       "aktif": [
+        5,
+        6,
+        9,
+        10
+       ]
+      }
+     },
+     {
+      "narasi": "Tujuh muncul dua kali. Delapan juga muncul dua kali.",
+      "tulis": [
+       {
+        "teks": "7 → 2 kali",
+        "warna": "biru"
+       },
+       {
+        "teks": "8 → 2 kali",
+        "warna": "biru"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        8,
+        6,
+        8,
+        9,
+        7,
+        5,
+        10
+       ],
+       "sudah": [
+        5,
+        6,
+        9,
+        10
+       ],
+       "aktif": [
+        7,
+        8
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Modus 7,5?",
+    "langkah": "A",
+    "ringkas": "Modus tidak dirata-rata",
+    "narasi": "Opsi A: modusnya tujuh koma lima.",
+    "sasaran": {
+     "opsi": "A"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apakah tujuh koma lima ada di data?",
+      "tanda": [
+       {
+        "opsi": "A",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tidak ada siswa yang nilainya tujuh koma lima. Dua modus tidak dirata-ratakan. Itu cara mencari median.",
+      "tulis": [
+       {
+        "teks": "7,5 tidak ada di data",
+        "warna": "merah"
+       }
+      ]
+     },
+     {
+      "narasi": "Modus harus nilai yang benar-benar muncul. Jadi opsi A salah.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "7,5 tidak pernah muncul"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Dua modus",
+    "langkah": "B",
+    "ringkas": "Sama-sama terbanyak",
+    "narasi": "Opsi B: modusnya tujuh dan delapan.",
+    "sasaran": {
+     "opsi": "B"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: nilai apa yang paling sering muncul?",
+      "tanda": [
+       {
+        "opsi": "B",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Tujuh dan delapan sama-sama dua kali, dan itu yang terbanyak.",
+      "tulis": [
+       {
+        "teks": "7 → 2 kali ; 8 → 2 kali"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        8,
+        6,
+        8,
+        9,
+        7,
+        5,
+        10
+       ],
+       "sudah": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      }
+     },
+     {
+      "narasi": "Data boleh punya lebih dari satu modus. Jadi opsi B benar.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "sama-sama 2 kali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Ditambah nilai 8",
+    "langkah": "C",
+    "ringkas": "Delapan unggul",
+    "narasi": "Opsi C: ditambah nilai delapan.",
+    "sasaran": {
+     "opsi": "C"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa modusnya setelah ditambah delapan?",
+      "tanda": [
+       {
+        "opsi": "C",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Delapan menjadi tiga kali, sedangkan tujuh tetap dua kali.",
+      "tulis": [
+       {
+        "teks": "8 → 3 kali ; 7 → 2 kali"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        8,
+        6,
+        8,
+        9,
+        7,
+        5,
+        10,
+        8
+       ],
+       "sudah": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "menang": 8
+      }
+     },
+     {
+      "narasi": "Sekarang hanya delapan yang terbanyak. Jadi opsi C benar.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": true,
+        "catatan": "8 muncul 3 kali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Ditambah nilai 9",
+    "langkah": "D",
+    "ringkas": "Sembilan menyusul",
+    "narasi": "Opsi D: ditambah nilai sembilan.",
+    "sasaran": {
+     "opsi": "D"
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa modusnya setelah ditambah sembilan?",
+      "tanda": [
+       {
+        "opsi": "D",
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Sembilan menjadi dua kali, sama dengan tujuh dan delapan.",
+      "tulis": [
+       {
+        "teks": "7, 8, 9 → masing-masing 2 kali"
+       }
+      ],
+      "gerak": {
+       "bentuk": "kelompok",
+       "data": [
+        7,
+        8,
+        6,
+        8,
+        9,
+        7,
+        5,
+        10,
+        9
+       ],
+       "sudah": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      }
+     },
+     {
+      "narasi": "Ada tiga nilai yang sama-sama terbanyak. Jadi opsi D benar.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": true,
+        "catatan": "sama-sama 2 kali"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Modus boleh lebih dari satu",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Kalau ada dua nilai yang sama-sama terbanyak, jangan pilih salah satu dan jangan dirata-ratakan.",
+      "tulis": [
+       {
+        "teks": "✗ modus = (7 + 8) : 2 = 7,5",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ modus = 7 dan 8",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Hitung ulang setelah ditambah",
+    "narasi": "Jadi jawabannya B, C, dan D.",
+    "butir": [
+     {
+      "narasi": "Konsepnya data yang mempunyai lebih dari satu modus. Tipsnya, hitung kemunculan setiap nilai, lalu hitung ulang setelah data bertambah.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B, C, dan D",
+        "warna": "biru"
+       },
+       "Konsep: data dengan lebih dari satu modus",
+       {
+        "teks": "Tips: modus tidak pernah dirata-ratakan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

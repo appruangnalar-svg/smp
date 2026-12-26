@@ -1,0 +1,513 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-37",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 37,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Aplikasi",
+ "bentuk": "Kategori",
+ "labels": [
+  "Benar",
+  "Salah"
+ ],
+ "kunci": [
+  "Salah",
+  "Benar",
+  "Benar"
+ ],
+ "judul": "Latihan Memanah Dua Regu",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Dua regu berlatih memanah tradisional di Kudus. Banyak anak panah yang mengenai sasaran dalam lima ronde adalah sebagai berikut."
+   },
+   {
+    "tipe": "svg",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" viewBox=\"0 0 600 190\"><rect width=\"600\" height=\"190\" rx=\"16\" fill=\"#F8FAFC\"/><g id=\"r0\"><rect x=\"30\" y=\"20\" width=\"180\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c0\" x=\"120\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Ronde</text><rect x=\"210\" y=\"20\" width=\"72\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c1\" x=\"246\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">1</text><rect x=\"282\" y=\"20\" width=\"72\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c2\" x=\"318\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">2</text><rect x=\"354\" y=\"20\" width=\"72\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c3\" x=\"390\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">3</text><rect x=\"426\" y=\"20\" width=\"72\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c4\" x=\"462\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">4</text><rect x=\"498\" y=\"20\" width=\"72\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r0c5\" x=\"534\" y=\"53.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">5</text></g><g id=\"r1\"><rect x=\"30\" y=\"70\" width=\"180\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c0\" x=\"120\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Regu Elang</text><rect x=\"210\" y=\"70\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c1\" x=\"246\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">4</text><rect x=\"282\" y=\"70\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c2\" x=\"318\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">9</text><rect x=\"354\" y=\"70\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c3\" x=\"390\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">6</text><rect x=\"426\" y=\"70\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c4\" x=\"462\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">12</text><rect x=\"498\" y=\"70\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r1c5\" x=\"534\" y=\"103.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">7</text></g><g id=\"r2\"><rect x=\"30\" y=\"120\" width=\"180\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c0\" x=\"120\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1E293B\">Regu Merak</text><rect x=\"210\" y=\"120\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c1\" x=\"246\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">7</text><rect x=\"282\" y=\"120\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c2\" x=\"318\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">8</text><rect x=\"354\" y=\"120\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c3\" x=\"390\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">6</text><rect x=\"426\" y=\"120\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c4\" x=\"462\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">9</text><rect x=\"498\" y=\"120\" width=\"72\" height=\"50\" fill=\"#fff\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text id=\"r2c5\" x=\"534\" y=\"153.4\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"400\" fill=\"#1E293B\">8</text></g></svg>",
+    "lebar": 1
+   }
+  ],
+  "pertanyaan": "Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+  "pernyataan": [
+   "Jangkauan data Regu Elang adalah 3.",
+   "Jangkauan data Regu Merak lebih kecil daripada jangkauan data Regu Elang.",
+   "Berdasarkan jangkauannya, hasil Regu Merak lebih seragam daripada hasil Regu Elang."
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 37",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh tujuh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 4,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Terbesar − terkecil",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Ada dua regu, masing-masing lima ronde.",
+      "tanda": [
+       {
+        "svg": "r1",
+        "alat": "sorot",
+        "label": "ELANG"
+       },
+       {
+        "svg": "r2",
+        "alat": "sorot",
+        "label": "MERAK"
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        4,
+        9,
+        6,
+        12,
+        7,
+        7,
+        8,
+        6,
+        9,
+        8
+       ],
+       "nama": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+       ],
+       "pisah": 5,
+       "judul": "E = Elang, M = Merak",
+       "tumbuh": true
+      }
+     },
+     {
+      "narasi": "Jangkauan sama dengan data terbesar dikurangi data terkecil.",
+      "tulis": [
+       {
+        "label": "Rumus",
+        "gaya": "rumus",
+        "teks": "J = terbesar − terkecil"
+       }
+      ]
+     },
+     {
+      "narasi": "Makin kecil jangkauannya, makin seragam datanya.",
+      "tulis": [
+       {
+        "teks": "jangkauan kecil → lebih seragam",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 1",
+    "langkah": "P1",
+    "ringkas": "Jangkauan Regu Elang",
+    "narasi": "Pernyataan satu: jangkauan Regu Elang tiga.",
+    "sasaran": {
+     "pernyataan": 1
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jangkauan Regu Elang?",
+      "tanda": [
+       {
+        "pernyataan": 1,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang terbesar dua belas, di ronde empat. Yang terkecil empat, di ronde satu.",
+      "tanda": [
+       {
+        "svg": "r1c4",
+        "alat": "lingkar",
+        "label": "TERBESAR"
+       },
+       {
+        "svg": "r1c1",
+        "alat": "lingkar",
+        "label": "TERKECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cari",
+        "teks": "terbesar = 12 ; terkecil = 4",
+        "dari": [
+         {
+          "angka": "12",
+          "svg": "r1c4"
+         },
+         {
+          "angka": "4",
+          "svg": "r1c1"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "12",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "4",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        4,
+        9,
+        6,
+        12,
+        7
+       ],
+       "nama": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min"
+       ]
+      }
+     },
+     {
+      "narasi": "Dua belas dikurangi empat sama dengan delapan.",
+      "tulis": [
+       {
+        "label": "② Kurangi",
+        "teks": "12 − 4 = 8",
+        "dari": [
+         {
+          "angka": "12",
+          "hasil": "d1"
+         },
+         {
+          "angka": "4",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "8",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        4,
+        9,
+        6,
+        12,
+        7
+       ],
+       "nama": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Jangkauannya delapan, bukan tiga. Tiga itu ronde terakhir dikurangi ronde pertama. Jadi pernyataan satu: salah.",
+      "tanda": [
+       {
+        "jawab": 1,
+        "label": "Salah",
+        "catatan": "12 − 4 = 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 2",
+    "langkah": "P2",
+    "ringkas": "Jangkauan Regu Merak",
+    "narasi": "Pernyataan dua: jangkauan Regu Merak lebih kecil.",
+    "sasaran": {
+     "pernyataan": 2
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: berapa jangkauan Regu Merak?",
+      "tanda": [
+       {
+        "pernyataan": 2,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Yang terbesar sembilan, dan yang terkecil enam.",
+      "tanda": [
+       {
+        "svg": "r2c4",
+        "alat": "lingkar",
+        "label": "TERBESAR"
+       },
+       {
+        "svg": "r2c3",
+        "alat": "lingkar",
+        "label": "TERKECIL"
+       }
+      ],
+      "tulis": [
+       {
+        "label": "① Cari",
+        "teks": "terbesar = 9 ; terkecil = 6",
+        "dari": [
+         {
+          "angka": "9",
+          "svg": "r2c4"
+         },
+         {
+          "angka": "6",
+          "svg": "r2c3"
+         }
+        ],
+        "hasil": [
+         {
+          "angka": "9",
+          "id": "d1",
+          "kotak": false
+         },
+         {
+          "angka": "6",
+          "id": "d2",
+          "kotak": false
+         }
+        ]
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        7,
+        8,
+        6,
+        9,
+        8
+       ],
+       "nama": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min"
+       ]
+      }
+     },
+     {
+      "narasi": "Sembilan dikurangi enam sama dengan tiga. Regu Elang tadi delapan.",
+      "tulis": [
+       {
+        "label": "② Kurangi",
+        "teks": "9 − 6 = 3",
+        "dari": [
+         {
+          "angka": "9",
+          "hasil": "d1"
+         },
+         {
+          "angka": "6",
+          "hasil": "d2"
+         }
+        ],
+        "hasil": {
+         "angka": "3",
+         "id": "h1"
+        }
+       }
+      ],
+      "gerak": {
+       "bentuk": "batang",
+       "data": [
+        7,
+        8,
+        6,
+        9,
+        8
+       ],
+       "nama": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "jangkauan": [
+        "maks",
+        "min",
+        "selisih"
+       ],
+       "tetap": true
+      }
+     },
+     {
+      "narasi": "Tiga lebih kecil dari delapan. Jadi pernyataan dua: benar.",
+      "tanda": [
+       {
+        "jawab": 2,
+        "label": "Benar",
+        "catatan": "3 < 8"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "pernyataan",
+    "judul": "Pernyataan 3",
+    "langkah": "P3",
+    "ringkas": "Mana yang lebih seragam?",
+    "narasi": "Pernyataan tiga: hasil Regu Merak lebih seragam.",
+    "sasaran": {
+     "pernyataan": 3
+    },
+    "butir": [
+     {
+      "narasi": "Yang kita cek: apa arti jangkauan yang lebih kecil?",
+      "tanda": [
+       {
+        "pernyataan": 3,
+        "alat": "sorot"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil Regu Merak hanya antara enam dan sembilan. Hasil Regu Elang antara empat dan dua belas.",
+      "tulis": [
+       {
+        "teks": "Merak: 6 sampai 9",
+        "warna": "hijau"
+       },
+       {
+        "teks": "Elang: 4 sampai 12"
+       }
+      ]
+     },
+     {
+      "narasi": "Hasil Regu Merak tidak jauh berbeda dari ronde ke ronde. Jadi pernyataan tiga: benar.",
+      "tanda": [
+       {
+        "jawab": 3,
+        "label": "Benar",
+        "catatan": "jangkauan lebih kecil"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Bukan akhir dikurangi awal",
+    "narasi": "Ada dua kesalahan yang sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Pertama, mengurangkan ronde terakhir dengan ronde pertama.",
+      "tulis": [
+       {
+        "teks": "✗ 7 − 4 = 3",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ terbesar − terkecil = 12 − 4 = 8",
+        "warna": "hijau"
+       }
+      ]
+     },
+     {
+      "narasi": "Kedua, mengira jangkauan besar berarti hasilnya lebih bagus.",
+      "tulis": [
+       {
+        "teks": "✗ jangkauan besar → lebih hebat",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jangkauan besar → hasil naik turun",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Kecil = seragam",
+    "narasi": "Jadi jawabannya: salah, benar, benar.",
+    "butir": [
+     {
+      "narasi": "Konsepnya jangkauan sebagai ukuran sebaran. Tipsnya, cari data terbesar dan terkecil dulu, jangan melihat urutan rondenya.",
+      "tulis": [
+       {
+        "teks": "Jawaban: S · B · B",
+        "warna": "biru"
+       },
+       "Konsep: jangkauan sebagai ukuran sebaran",
+       {
+        "teks": "Tips: jangkauan kecil → data lebih seragam",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

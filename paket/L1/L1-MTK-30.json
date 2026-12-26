@@ -1,0 +1,229 @@
+{
+ "versi_format": "bahas-smp-0.8",
+ "id": "L1-MTK-30",
+ "paket": "L1",
+ "mapel": "Matematika",
+ "nomor": 30,
+ "elemen": "Data dan Peluang",
+ "subelemen": "Data",
+ "level": "Aplikasi",
+ "bentuk": "PG",
+ "kunci": "B",
+ "judul": "Jam Buka Perpustakaan Sore",
+ "lembar": {
+  "blok": [
+   {
+    "tipe": "paragraf",
+    "teks": "Perpustakaan sekolah di Palopo akan dibuka pada sore hari, tetapi hanya selama satu jam. Pengelola ingin menentukan jam buka yang paling sesuai dengan waktu luang siswa."
+   }
+  ],
+  "pertanyaan": "Pertanyaan yang paling sesuai untuk diajukan kepada siswa adalah ....",
+  "opsi": [
+   {
+    "huruf": "A",
+    "teks": "Apakah kamu suka membaca di perpustakaan?"
+   },
+   {
+    "huruf": "B",
+    "teks": "Pukul berapa kamu biasanya punya waktu luang pada sore hari?"
+   },
+   {
+    "huruf": "C",
+    "teks": "Berapa banyak buku yang kamu pinjam bulan lalu?"
+   },
+   {
+    "huruf": "D",
+    "teks": "Jenis buku apa yang paling ingin kamu baca?"
+   }
+  ]
+ },
+ "bahas": {
+  "adegan": [
+   {
+    "jenis": "buka",
+    "judul": "Soal nomor 30",
+    "langkah": "Soal",
+    "ringkas": "Baca dulu, ya!",
+    "narasi": "Pembahasan soal nomor tiga puluh. Baca dulu soalnya baik-baik.",
+    "butir": [
+     {
+      "jeda": 3,
+      "narasi": ""
+     }
+    ]
+   },
+   {
+    "jenis": "baca",
+    "judul": "Tandai poin penting",
+    "langkah": "Pahami",
+    "ringkas": "Apa tujuannya?",
+    "narasi": "Kita tandai dulu poin pentingnya.",
+    "butir": [
+     {
+      "narasi": "Tujuannya menentukan jam buka.",
+      "tanda": [
+       {
+        "kutip": "menentukan jam buka",
+        "alat": "garis",
+        "label": "TUJUAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "tujuan: menentukan jam buka",
+        "warna": "biru"
+       }
+      ]
+     },
+     {
+      "narasi": "Patokannya waktu luang siswa. Jadi data yang dicari adalah waktu.",
+      "tanda": [
+       {
+        "kutip": "waktu luang siswa",
+        "alat": "stabilo",
+        "label": "PATOKAN"
+       }
+      ],
+      "tulis": [
+       {
+        "teks": "data yang dicari: waktu luang",
+        "warna": "biru"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "hitung",
+    "judul": "Cocokkan dengan tujuan",
+    "langkah": "Hitung",
+    "ringkas": "Jawabannya berupa jam?",
+    "narasi": "Kita tentukan jawaban seperti apa yang dibutuhkan.",
+    "butir": [
+     {
+      "narasi": "Pengelola harus memilih jam, misalnya pukul tiga atau pukul empat.",
+      "tulis": [
+       {
+        "label": "① Butuh",
+        "teks": "hasil: memilih satu jam buka"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, jawaban siswa harus berupa jam.",
+      "tulis": [
+       {
+        "label": "② Data",
+        "teks": "jawaban siswa harus berupa jam"
+       }
+      ]
+     },
+     {
+      "narasi": "Jadi, pertanyaan yang sesuai adalah pertanyaan tentang jam luang siswa.",
+      "tulis": [
+       {
+        "label": "Jadi",
+        "teks": "tanyakan jam luang siswa",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "uji",
+    "judul": "Cek setiap opsi",
+    "langkah": "Opsi",
+    "ringkas": "Jawabannya membantu tujuan?",
+    "narasi": "Sekarang kita cek semua opsi, termasuk dari mana opsi yang salah muncul.",
+    "butir": [
+     {
+      "narasi": "Opsi A. Jawabannya ya atau tidak. Itu tidak memberi tahu jamnya.",
+      "tanda": [
+       {
+        "opsi": "A",
+        "benar": false,
+        "catatan": "jawaban: ya atau tidak"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi B. Jawabannya berupa jam luang siswa. Ini langsung dipakai untuk menentukan jam buka.",
+      "tanda": [
+       {
+        "opsi": "B",
+        "benar": true,
+        "catatan": "jawaban: jam luang"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi C. Jawabannya banyak buku. Itu cocok untuk mengetahui minat meminjam, bukan jam buka.",
+      "tanda": [
+       {
+        "opsi": "C",
+        "benar": false,
+        "catatan": "jawaban: banyak buku"
+       }
+      ]
+     },
+     {
+      "narasi": "Opsi D. Jawabannya jenis buku. Itu cocok untuk memilih buku yang akan dibeli.",
+      "tanda": [
+       {
+        "opsi": "D",
+        "benar": false,
+        "catatan": "jawaban: jenis buku"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jebakan",
+    "judul": "Awas jebakan",
+    "langkah": "Jebakan",
+    "ringkas": "Satu topik belum tentu satu tujuan",
+    "narasi": "Ini kesalahan yang paling sering terjadi.",
+    "butir": [
+     {
+      "narasi": "Semua opsi tentang perpustakaan, tetapi hanya satu yang menjawab tujuannya.",
+      "tulis": [
+       {
+        "teks": "✗ topiknya sama → pasti sesuai",
+        "warna": "merah"
+       },
+       {
+        "teks": "✓ jawabannya dipakai untuk tujuan",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "jenis": "jawab",
+    "judul": "Jawaban",
+    "langkah": "Jawaban",
+    "ringkas": "Mulai dari tujuannya",
+    "narasi": "Jadi jawabannya B, pukul berapa siswa biasanya punya waktu luang pada sore hari.",
+    "butir": [
+     {
+      "narasi": "Konsepnya merumuskan pertanyaan sesuai tujuan penyelidikan. Tipsnya, bayangkan dulu jawabannya, lalu tanya apakah jawaban itu membantu mengambil keputusan.",
+      "tulis": [
+       {
+        "teks": "Jawaban: B · jam luang pada sore hari",
+        "warna": "biru"
+       },
+       "Konsep: pertanyaan sesuai tujuan penyelidikan",
+       {
+        "teks": "Tips: bayangkan jawabannya, cocokkan tujuannya",
+        "warna": "hijau"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
